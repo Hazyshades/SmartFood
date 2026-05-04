@@ -1,0 +1,1079 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/yajtsa",
+    "fetched_at": "2026-05-04T01:45:09.624642+00:00"
+  },
+  "section": {
+    "slug": "moloko-sir-yajtsa-rastitelnie-produkti",
+    "name": "Молоко, сыр, яйца, растительные продукты"
+  },
+  "category": {
+    "slug": "yajtsa",
+    "name": "Яйца",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Яйца"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/39173554-yaytso-kurinoe-metro-chef-ekstra-yarkiy-zheltok-so-10-sht",
+      "external_id": "39173554",
+      "name": "Яйцо куриное METRO Chef Экстра яркий желток СО 10 шт",
+      "price_text": "Цена за 1 шт.148,01 ₽",
+      "old_price_text": "Цена за 1 шт.148,01 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5MTczNTU0L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0E0MS41MjA3NzElMkIwMCUzQTAwLzM5MTczNTU0XzEuanBn.avif",
+      "card_text": "мало оценок\n1\nЯйцо куриное METRO Chef Экстра яркий желток СО 10 шт\n700 г\nЦена за 1 шт.\n148,01 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/34529102-yaytso-kurinoe-metro-chef-ekstra-so-20-sht-edd36f8",
+      "external_id": "34529102",
+      "name": "Яйцо куриное METRO Chef Экстра СО 20 шт",
+      "price_text": "Цена за 1 шт.299,00 ₽",
+      "old_price_text": "Цена за 1 шт.299,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0NTI5MTAyL29yaWdpbmFsLzEvMjAyNS0wOC0yOCUyMDE3JTNBMDQlM0E1NS43OTM4NzQlMkIwMCUzQTAwLzM0NTI5MTAyXzEuanBn.avif",
+      "card_text": "4,6\n6\nЯйцо куриное METRO Chef Экстра СО 20 шт\n1 200 г\nЦена за 1 шт.\n299,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/10583-yaytso-kurinoe-otbornoe-ekstra-10-sht-f35b0f0",
+      "external_id": "10583",
+      "name": "Яйцо куриное отборное экстра 10 шт",
+      "price_text": "Цена за 1 шт.149,01 ₽",
+      "old_price_text": "Цена за 1 шт.149,01 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwNTgzL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTQ3JTNBMjIuMzI1NDU2JTJCMDAlM0EwMC8xMDU4M18xLmpwZw==.avif",
+      "card_text": "4,3\n2\nЯйцо куриное отборное экстра 10 шт\n700 г\nЦена за 1 шт.\n149,01 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1522011-yaytso-kurinoe-ptitsefabrika-roskar-so-15-sht-9fc2587",
+      "external_id": "1522011",
+      "name": "Яйцо куриное Птицефабрика Роскар СО 15 шт",
+      "price_text": "Цена за 1 шт.224,00 ₽",
+      "old_price_text": "Цена за 1 шт.224,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjIwMTEvb3JpZ2luYWwvMS8yMDI0LTA0LTAyVDA4JTNBNDIlM0EzNS43MDY5NjYlMkIwMCUzQTAwLzE1MjIwMTFfMS5qcGc=.avif",
+      "card_text": "4,6\n20\nЯйцо куриное Птицефабрика Роскар СО 15 шт\n1 050 г\nЦена за 1 шт.\n224,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/35565748-yaytso-kurinoe-metro-chef-ekstra-s1-20-sht-d1458f8",
+      "external_id": "35565748",
+      "name": "Яйцо куриное METRO Chef Экстра С1 20 шт",
+      "price_text": "Цена за 1 шт.279,00 ₽",
+      "old_price_text": "Цена за 1 шт.279,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM1NTY1NzQ4L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTMlM0EwMi42MTY2NDklMkIwMCUzQTAwLzM1NTY1NzQ4XzEuanBn.avif",
+      "card_text": "мало оценок\n1\nЯйцо куриное METRO Chef Экстра С1 20 шт\n1 200 г\nЦена за 1 шт.\n279,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22440343-belok-yaichnyy-metro-chef-pasterizovannyy-500-g-d4d6d89",
+      "external_id": "22440343",
+      "name": "Белок яичный METRO Chef пастеризованный 500 г",
+      "price_text": "Цена за 1 шт.199,00 ₽",
+      "old_price_text": "Цена за 1 шт.199,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyNDQwMzQzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDYlM0EzOC41ODkzNDglMkIwMCUzQTAwLzIyNDQwMzQzXzEuanBn.avif",
+      "card_text": "4,4\n14\nБелок яичный METRO Chef пастеризованный 500 г\n500 г\nЦена за 1 шт.\n199,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1396780-yaytso-perepelinoe-pervaya-perepelinaya-kompaniya-20-sht-2c6cff5",
+      "external_id": "1396780",
+      "name": "Яйцо перепелиное Первая перепелиная компания 20 шт",
+      "price_text": "Цена за 1 шт.156,00 ₽",
+      "old_price_text": "Цена за 1 шт.156,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzOTY3ODAvb3JpZ2luYWwvMS8yMDI2LTA0LTI3JTIwMTQlM0EwMiUzQTE5LjQzNjc0MCUyQjAwJTNBMDAvMTM5Njc4MF8xLmpwZw==.avif",
+      "card_text": "4,3\n24\nЯйцо перепелиное Первая перепелиная компания 20 шт\n200 г\nЦена за 1 шт.\n156,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/41219-belok-yaichnyy-grovo-pasterizovannyy-900-ml-3d32d03",
+      "external_id": "41219",
+      "name": "Белок яичный Grovo пастеризованный 900 мл",
+      "price_text": "Цена за 1 шт.334,00 ₽",
+      "old_price_text": "Цена за 1 шт.334,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQxMjE5L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA4JTNBNDUlM0ExMS44MDM4MTIlMkIwMCUzQTAwLzQxMjE5XzEuanBn.avif",
+      "card_text": "4,9\n36\nБелок яичный Grovo пастеризованный 900 мл\n900 г\nЦена за 1 шт.\n334,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/39173555-yaytso-kurinoe-metro-chef-ekstra-yarkiy-zheltok-s1-10-sht",
+      "external_id": "39173555",
+      "name": "Яйцо куриное METRO Chef Экстра яркий желток С1 10 шт",
+      "price_text": "Цена за 1 шт.139,00 ₽",
+      "old_price_text": "Цена за 1 шт.139,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5MTczNTU1L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTMlM0ExMy44MTA0MDMlMkIwMCUzQTAwLzM5MTczNTU1XzEuanBn.avif",
+      "card_text": "Яйцо куриное METRO Chef Экстра яркий желток С1 10 шт\n650 г\nЦена за 1 шт.\n139,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/10582-yaytso-kurinoe-ptitsefabrika-roskar-ekstra-s1-10-sht-03fb73f",
+      "external_id": "10582",
+      "name": "Яйцо куриное Птицефабрика Роскар Экстра С1 10 шт",
+      "price_text": "Цена за 1 шт.144,00 ₽",
+      "old_price_text": "Цена за 1 шт.144,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwNTgyL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQwJTNBMjYuNzI2MTg0JTJCMDAlM0EwMC8xMDU4Ml8xLmpwZw==.avif",
+      "card_text": "4,4\n14\nЯйцо куриное Птицефабрика Роскар Экстра С1 10 шт\n600 г\nЦена за 1 шт.\n144,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/35134287-zheltok-yaichnyy-metro-chef-zhidkiy-pasterizovannyy-ohlazhdennyy-500-ml-a8a21f7",
+      "external_id": "35134287",
+      "name": "Желток яичный METRO Chef жидкий пастеризованный охлажденный...",
+      "price_text": "Цена за 1 шт.263,00 ₽",
+      "old_price_text": "Цена за 1 шт.263,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM1MTM0Mjg3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTQlM0EwMi43NjA4NTglMkIwMCUzQTAwLzM1MTM0Mjg3XzEuanBn.avif",
+      "card_text": "4,3\n2\nЖелток яичный METRO Chef жидкий пастеризованный охлажденный...\n500 г\nЦена за 1 шт.\n263,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/132068-yaytso-kurinoe-roskar-ekstra-s1-korichnevoe-lotok-25-sht",
+      "external_id": "132068",
+      "name": "Яйцо куриное Роскар Экстра С1 коричневое лоток 25 шт",
+      "price_text": "Цена за 1 шт.356,00 ₽",
+      "old_price_text": "Цена за 1 шт.356,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzMjA2OC9vcmlnaW5hbC8xLzIwMjYtMDQtMDMlMjAwOCUzQTE5JTNBNTcuODM3MjU4JTJCMDAlM0EwMC8xMzIwNjhfMS5qcGc=.avif",
+      "card_text": "3,7\n1\nЯйцо куриное Роскар Экстра С1 коричневое лоток 25 шт\n1 500 г\nЦена за 1 шт.\n356,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/106141-yaytso-kurinoe-pol-ziki-s1-6-sht-df192c6",
+      "external_id": "106141",
+      "name": "Яйцо куриное Пользики С1 6 шт",
+      "price_text": "Цена за 1 шт.96,00 ₽",
+      "old_price_text": "Цена за 1 шт.96,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwNjE0MS9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E0MCUzQTI3LjUwMzQzNyUyQjAwJTNBMDAvMTA2MTQxXzEuanBn.avif",
+      "card_text": "мало оценок\n1\nЯйцо куриное Пользики С1 6 шт\n360 г\nЦена за 1 шт.\n96,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/39173554-yaytso-kurinoe-metro-chef-ekstra-yarkiy-zheltok-so-10-sht",
+      "external_id": "39173554",
+      "name": "Яйцо куриное METRO Chef Экстра яркий желток СО 10 шт",
+      "price_line": "148,01 ₽ за 700 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Цвет": "Коричневый",
+        "Тип продукта": "Яйца",
+        "Вид яиц": "Куриные",
+        "Категория": "СО",
+        "Количество в упаковке": "10 шт",
+        "Вес": "700.0 г",
+        "Условия хранения": "при температуре от 0°С до +20°С",
+        "Срок хранения": "25 мес"
+      },
+      "description": "Яйцо экстра имеет яркий желток, не содержит ГМО. Это богатый источник высококачественных протеинов, витаминов, минералов и незаменимых жирных кислот. Один из немногих продуктов, способных обеспечить организм протеинами, так как он содержит все необходимые для человека аминокислоты. Полезно для зрения, снижает риск кардиозаболеваний, способствует потере лишнего веса. Широко применяется в кулинарии, в косметологии.",
+      "collections_line": "В подборках Бренд: METRO ChefКалорийность на 100 гр, ккал: 100 - 200Тип продукта: ЯйцаКатегория яиц: Отборное СОВид яиц: КуриныеКоличество яиц в упаковке: 10Цвет яйца: Коричневые",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Людмила",
+          "date": "2025-08-13",
+          "text": "Вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5MTczNTU0L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0E0MS41MjA3NzElMkIwMCUzQTAwLzM5MTczNTU0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Яйца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/34529102-yaytso-kurinoe-metro-chef-ekstra-so-20-sht-edd36f8",
+      "external_id": "34529102",
+      "name": "Яйцо куриное METRO Chef Экстра СО 20 шт",
+      "price_line": "299,00 ₽ за 1 200 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Цвет": "Коричневый",
+        "Тип продукта": "Яйца",
+        "Вид яиц": "Куриные",
+        "Категория": "СО",
+        "Количество в упаковке": "20 шт",
+        "Вес": "1200.0 г",
+        "Условия хранения": "при температуре от 0°C до +20°C",
+        "Срок хранения": "25 мес",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Это один из самых универсальных продуктов. Яйца обладают ярко выраженным богатым вкусом и укрепляют иммунитет. В них содержится полный комплекс полезных веществ, жизненно необходимых для полноценного развития человека.",
+      "collections_line": "В подборках Бренд: METRO ChefВид упаковки: Бугорчатая прокладкаКалорийность на 100 гр, ккал: 100 - 200Тип продукта: ЯйцаКатегория яиц: Отборное СОВид яиц: КуриныеКоличество яиц в упаковке: 20Цвет яйца: Коричневые",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Лариса",
+          "date": "2025-07-27",
+          "text": "Каждый раз когда я думаю что эти яйца дороговаты, и покупаю другие, потом жалею и снова беру эти)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Сергей",
+          "date": "2025-02-09",
+          "text": "Яйца супер, цена правда завышена.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2024-12-15",
+          "text": "МЕТРО на высоте! качество отличное",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0NTI5MTAyL29yaWdpbmFsLzEvMjAyNS0wOC0yOCUyMDE3JTNBMDQlM0E1NS43OTM4NzQlMkIwMCUzQTAwLzM0NTI5MTAyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Яйца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/10583-yaytso-kurinoe-otbornoe-ekstra-10-sht-f35b0f0",
+      "external_id": "10583",
+      "name": "Яйцо куриное отборное экстра 10 шт",
+      "price_line": "0,00 ₽ за 700 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Цвет": "Коричневый",
+        "Тип продукта": "Яйца",
+        "Вид яиц": "Куриные",
+        "Категория": "СО",
+        "Количество в упаковке": "10 шт",
+        "Вес": "700.0 г",
+        "Условия хранения": "при температуре от 0°С до +20°С и относительной влажности воздуха 85-88%",
+        "Срок хранения": "25 сут"
+      },
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwNTgzL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTQ3JTNBMjIuMzI1NDU2JTJCMDAlM0EwMC8xMDU4M18xLmpwZw=="
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1522011-yaytso-kurinoe-ptitsefabrika-roskar-so-15-sht-9fc2587",
+      "external_id": "1522011",
+      "name": "Яйцо куриное Птицефабрика Роскар СО 15 шт",
+      "price_line": "224,00 ₽ за 1 050 г",
+      "composition": null,
+      "general_info": {
+        "Цвет": "Коричневый",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Яйца",
+        "Вид яиц": "Куриные",
+        "Категория": "СО",
+        "Количество в упаковке": "15 шт",
+        "Вес": "1050.0 г",
+        "Условия хранения": "При температуре от 0°С до +20°С и относительной влажности воздуха не более 85-88%",
+        "Срок хранения": "3 мес"
+      },
+      "description": "Яйца куриные от ТМ «Экстра» – это превосходство в каждом яйце, рацион успеха каждого человека.",
+      "collections_line": "В подборках Бренд: Без брендаКалорийность на 100 гр, ккал: 100 - 200Тип продукта: ЯйцаКатегория яиц: Отборное СОВид яиц: КуриныеКоличество яиц в упаковке: 15Цвет яйца: Коричневые",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 20,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ульяна",
+          "date": "2025-11-07",
+          "text": "Вкусные яйца, желтый желток. Только их покупаю.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2024-11-06",
+          "text": "Отличные яйца, свежие, без трещин",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-11-03",
+          "text": "Ну, очень мелкое как С2.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjIwMTEvb3JpZ2luYWwvMS8yMDI0LTA0LTAyVDA4JTNBNDIlM0EzNS43MDY5NjYlMkIwMCUzQTAwLzE1MjIwMTFfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Яйца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/35565748-yaytso-kurinoe-metro-chef-ekstra-s1-20-sht-d1458f8",
+      "external_id": "35565748",
+      "name": "Яйцо куриное METRO Chef Экстра С1 20 шт",
+      "price_line": "279,00 ₽ за 1 200 г",
+      "composition": null,
+      "general_info": {
+        "Цвет": "Коричневый",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Яйца",
+        "Вид яиц": "Куриные",
+        "Категория": "С1",
+        "Количество в упаковке": "20 шт",
+        "Вес": "1200.0 г",
+        "Условия хранения": "при температуре от 0°С до +20°С",
+        "Срок хранения": "25 мес",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Яйца имеют прочную скорлупу и яркий желток. Продукт помыт и полностью подготовлен к дальнейшему использованию. Бренд известен высоким качеством продукции и заботой о потребителях. Относятся к первому сорту и имеют средние размеры. Яйца хорошо сочетаются с большинством продуктов и используются в широком спектре блюд.",
+      "collections_line": "В подборках Категория яиц: Первая С1Количество яиц в упаковке: 20Калорийность на 100 гр, ккал: 100 - 200Вид яиц: КуриныеЦвет яйца: КоричневыеБренд: METRO ChefВид упаковки: КоробкаТип продукта: Яйца",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Галина",
+          "date": "2025-01-17",
+          "text": "Любим яйца METRO Chef, желток яркий",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM1NTY1NzQ4L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTMlM0EwMi42MTY2NDklMkIwMCUzQTAwLzM1NTY1NzQ4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Яйца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22440343-belok-yaichnyy-metro-chef-pasterizovannyy-500-g-d4d6d89",
+      "external_id": "22440343",
+      "name": "Белок яичный METRO Chef пастеризованный 500 г",
+      "price_line": "199,00 ₽ за 500 г",
+      "composition": "Белок куриного яйца",
+      "general_info": {
+        "Цвет": "Белый",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Белок яичный",
+        "Вид яиц": "Куриные",
+        "Количество в упаковке": "1 шт",
+        "Вес": "500.0 г",
+        "Способ обработки": "Пастеризованные",
+        "Условия хранения": "При температуре от 0°С до +4°С",
+        "Срок хранения": "2 мес"
+      },
+      "description": "Жидкий пастеризованный белок обладает хорошей пенообразующей способностью, используется для получения взбитых кондитерских изделий, таких как зефир, пастила, суфле. Пастеризованный яичный белок применяется в хлебопекарном, кондитерском и мясоперерабатывающем производствах. Удобен и в домашнем использовании&#34;, &#34;min-quantity&#34;: &#34;0&#34;, &#34;additional_info&#34;: {&#34;Состав&#34;: &#34;Белок куриного яйца&#34;, &#34;Белки, г&#34;: &#34;13&#34;, &#34;Обработка&#34;: &#34;Пастеризация&#34;, &#34;Углеводы, г&#34;: &#34;1&#34;, &#34;Длина упаковки, см&#34;: &#34;6,5&#34;, &#34;Высота упаковки, см&#34;: &#34;20,5&#34;, &#34;Ширина упаковки, см&#34;: &#34;6,5&#34;, &#34;Стандарт производства&#34;: &#34;ГОСТ 30363-2013&#34;, &#34;Количество штук в упаковке&#34;: &#34;1&#34;, &#34;Энергетическая ценность, ккал/100 г&#34;: &#34;52&#34;, &#34;Рекомендуемая температура хранения, °C&#34;: &#34;От 0 до +4&#34;}}",
+      "collections_line": "В подборках Вид упаковки: ГазонаполненнаяТип продукта: Белок яичныйВид яиц: КуриныеЦвет яйца: БелыеБренд: METRO ChefКалорийность на 100 гр, ккал: 201 - 300",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 14,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Галина",
+          "date": "2025-08-13",
+          "text": "Отличный продукт, покупаю для кексов, зефира.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2025-06-05",
+          "text": "отличный продукт для увеличения количества белка",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Светлана",
+          "date": "2024-11-04",
+          "text": "Удобно для тех, кому нужен дополнительный белок в пище. Выходит дешевле чем отделять белок от яиц.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyNDQwMzQzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDYlM0EzOC41ODkzNDglMkIwMCUzQTAwLzIyNDQwMzQzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Яйца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1396780-yaytso-perepelinoe-pervaya-perepelinaya-kompaniya-20-sht-2c6cff5",
+      "external_id": "1396780",
+      "name": "Яйцо перепелиное Первая перепелиная компания 20 шт",
+      "price_line": "156,00 ₽ за 200 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Цвет": "Коричневый",
+        "Тип продукта": "Яйца",
+        "Вид яиц": "Перепелиные",
+        "Категория": "Без категории",
+        "Количество в упаковке": "20 шт",
+        "Вес": "200.0 г",
+        "Условия хранения": "При температуре от 0°С до +15°С",
+        "Срок хранения": "3 мес"
+      },
+      "description": "Польза перепелиных яиц для детей неоценима-они как нельзя лучше способствуют нормальному умственному развитию малышей.",
+      "collections_line": "В подборках Бренд: Первая перепелиная компанияКалорийность на 100 гр, ккал: 100 - 200Тип продукта: ЯйцаКатегория яиц: Без категорииВид яиц: ПерепелиныеЦвет яйца: КоричневыеКоличество яиц в упаковке: 20",
+      "reviews_summary": {
+        "rating_value": 4.3,
+        "review_count": 24,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Вячеслав",
+          "date": "2025-02-05",
+          "text": "Вкусные, крупные яйца.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алексей",
+          "date": "2025-01-03",
+          "text": "Не первый раз их покупаем! Хорошие яички)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ильнар",
+          "date": "2024-11-15",
+          "text": "Неплохие яйца, пришли все не битые",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzOTY3ODAvb3JpZ2luYWwvMS8yMDI2LTA0LTI3JTIwMTQlM0EwMiUzQTE5LjQzNjc0MCUyQjAwJTNBMDAvMTM5Njc4MF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Яйца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/41219-belok-yaichnyy-grovo-pasterizovannyy-900-ml-3d32d03",
+      "external_id": "41219",
+      "name": "Белок яичный Grovo пастеризованный 900 мл",
+      "price_line": "334,00 ₽ за 900 г",
+      "composition": "белок яичный",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Цвет": "Белый",
+        "Тип продукта": "Белок яичный",
+        "Вид яиц": "Куриные",
+        "Категория": "Без категории",
+        "Количество в упаковке": "1 шт",
+        "Вес": "900.0 г",
+        "Способ обработки": "Пастеризованные",
+        "Условия хранения": "При температуре от 0°C до +4°C",
+        "Срок хранения": "1,0 мес"
+      },
+      "description": "Пастеризованный яичный белок - это чистейший продукт, изготовленный по технологии, позволяющей сохранить всю питательную ценность. Яичный белок намного менее калориен, чем желток, зато протеина в нем очень и очень много. Кроме того, в нем содержится ниацин и холин, которые способствуют стимуляции работы нашего мозга и улучшению памяти, а витамин H особенно рекомендован людям, страдающим плохой свертываемостью крови. Очень богат пастеризованный яичный белок и витаминами группы В.",
+      "collections_line": "В подборках Вид упаковки: БутылкаКалорийность на 100 гр, ккал: До 99Бренд: GrovoТип продукта: Белок яичныйКатегория яиц: Без категорииВид яиц: КуриныеЦвет яйца: Белые",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 36,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2025-11-10",
+          "text": "Отличный белок, лет 5 уже покупаю, очень выручает когда нет дома мяса, с гарниром самое то",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Мария",
+          "date": "2025-08-26",
+          "text": "Очень удобно и не нужно выкидывать желтки) я их не ем и если покупать, в том же количестве обычные яйца, выходит намного дороже(",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-08-14",
+          "text": "Хорошие",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQxMjE5L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA4JTNBNDUlM0ExMS44MDM4MTIlMkIwMCUzQTAwLzQxMjE5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Яйца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/39173555-yaytso-kurinoe-metro-chef-ekstra-yarkiy-zheltok-s1-10-sht",
+      "external_id": "39173555",
+      "name": "Яйцо куриное METRO Chef Экстра яркий желток С1 10 шт",
+      "price_line": "139,00 ₽ за 650 г",
+      "composition": null,
+      "general_info": {
+        "Цвет": "Коричневый",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Яйца",
+        "Вид яиц": "Куриные",
+        "Категория": "С1",
+        "Количество в упаковке": "10 шт",
+        "Вес": "650.0 г",
+        "Условия хранения": "при температуре от 0°С до +20°С",
+        "Срок хранения": "25 мес"
+      },
+      "description": "Metro Chef Яйцо куриное Экстра яркий желток С1, 10шт имеет яркий желток, не содержит ГМО. Это богатый источник высококачественных протеинов, витаминов, минералов и незаменимых жирных кислот. Один из немногих продуктов, способных обеспечить организм протеинами, так как он содержит все необходимые для человека аминокислоты. Полезно для зрения, снижает риск кардиозаболеваний, способствует потере лишнего веса. Широко применяется в кулинарии, в косметологии.",
+      "collections_line": "В подборках Вид яиц: КуриныеКоличество яиц в упаковке: 10Бренд: METRO ChefЦвет яйца: КоричневыеКалорийность на 100 гр, ккал: 100 - 200Тип продукта: ЯйцаКатегория яиц: Первая С1",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5MTczNTU1L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTMlM0ExMy44MTA0MDMlMkIwMCUzQTAwLzM5MTczNTU1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Яйца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/10582-yaytso-kurinoe-ptitsefabrika-roskar-ekstra-s1-10-sht-03fb73f",
+      "external_id": "10582",
+      "name": "Яйцо куриное Птицефабрика Роскар Экстра С1 10 шт",
+      "price_line": "144,00 ₽ за 600 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Цвет": "Коричневый",
+        "Тип продукта": "Яйца",
+        "Вид яиц": "Куриные",
+        "Категория": "С1",
+        "Количество в упаковке": "10 шт",
+        "Вес": "600.0 г",
+        "Условия хранения": "При температуре от 0°С до +20°С и относительной влажности воздуха 85-88%",
+        "Срок хранения": "25 сут"
+      },
+      "description": "Белок яйца идеален для обеспечения организма человека незаменимыми аминокислотами и уступает только материнскому молоку. Желток яйца – поставщик 12 витаминов, в том числе витаминов группы В, Д, Е, РР и др.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 100 - 200Категория яиц: Первая С1Цвет яйца: КоричневыеБренд: РоскарТип продукта: ЯйцаВид яиц: КуриныеКоличество яиц в упаковке: 10",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 14,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2025-03-29",
+          "text": "Свежие",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-18",
+          "text": "почти в каждом яйце сгустки крови. неприятно. больше не возьму",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2024-05-30",
+          "text": "Сочетание цена-качество!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwNTgyL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQwJTNBMjYuNzI2MTg0JTJCMDAlM0EwMC8xMDU4Ml8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Яйца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/35134287-zheltok-yaichnyy-metro-chef-zhidkiy-pasterizovannyy-ohlazhdennyy-500-ml-a8a21f7",
+      "external_id": "35134287",
+      "name": "Желток яичный METRO Chef жидкий пастеризованный охлажденный 500 мл",
+      "price_line": "263,00 ₽ за 500 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Желток яичный",
+        "Вид яиц": "Куриные",
+        "Количество в упаковке": "1 шт",
+        "Вес": "500.0 г",
+        "Способ обработки": "Пастеризованные",
+        "Условия хранения": "при температуре от 0°С до +4°С",
+        "Срок хранения": "14 мес",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "5 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Незаменимый источник аминокислот, витаминов и микроэлементов для человека. Как в производственных масштабах, заведениях общепита, так и на личных кухнях он используется при приготовлении множества блюд: соусов, майонезов, кремов, ликеров, макаронных изделий, мороженого и прочих. Пастеризованный яичный желток в бутылках - идеальное решение для любого вида применения. Яичный желток представляет собой однородный продукт без посторонних примесей, без осколков скорлупы и пленок. В охлажденном состоянии густой и текучий, непрозрачный. Цвет - от желтого до оранжевого. Имеет естественный яичный запах и вкус. Обладает высокой питательной ценностью. Легко использовать в рецептах, для которых яичный белок не нужен, - это могут быть соусы, в том числе майонез, мороженое, кондитерский крем, различная выпечка и даже напитки.",
+      "collections_line": "В подборках Бренд: METRO ChefВид упаковки: БутылкаКалорийность на 100 гр, ккал: 301 - 400Тип продукта: Желток яичныйВид яиц: Куриные",
+      "reviews_summary": {
+        "rating_value": 4.3,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Вадим",
+          "date": "2026-04-02",
+          "text": "Очень удобно.. Хватает на 5.. 6 раз приготовить омлет... Вместе с белком",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Максим",
+          "date": "2025-08-04",
+          "text": "Очень дорого. По цене - можно купить недорогих яиц, отделить желтки, выбросить белки и получится как минимум не дороже на тот же объём. Белки конечно же можно не выбрасывать и тогда получится сильно дешевле. Ну и яйца в скорлупе хранятся намного дольше. А тут всего 5 дней после вскрытия бутылки. Удобно, конечно, что просто взял и налил, вкусно, калорийно, жирно и питательно. Брать можно. Блинчики мазаные яйцом очень удобно готовить.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM1MTM0Mjg3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTQlM0EwMi43NjA4NTglMkIwMCUzQTAwLzM1MTM0Mjg3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Яйца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/132068-yaytso-kurinoe-roskar-ekstra-s1-korichnevoe-lotok-25-sht",
+      "external_id": "132068",
+      "name": "Яйцо куриное Роскар Экстра С1 коричневое лоток 25 шт",
+      "price_line": "356,00 ₽ за 1 500 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Цвет": "Коричневый",
+        "Тип продукта": "Яйца",
+        "Вид яиц": "Куриные",
+        "Категория": "С1",
+        "Количество в упаковке": "25 шт",
+        "Вес": "1500.0 г",
+        "Условия хранения": "при температуре от 0°С до +20°С и относительной влажности воздуха не более 85%",
+        "Срок хранения": "25 сут"
+      },
+      "description": "Главная польза куриных яиц состоит в наличии легкоусвояемого белка, который при регулярном употреблении способствует улучшению здоровья и самочувствия. Яйца несут куры разных пород, в связи с чем они могут быть как белого, так и светло-коричневого цвета.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 100 - 200Тип продукта: ЯйцаКатегория яиц: Первая С1Цвет яйца: КоричневыеБренд: РоскарВид яиц: Куриные",
+      "reviews_summary": {
+        "rating_value": 3.7,
+        "review_count": 1,
+        "best_rating": 1,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Руслан",
+          "date": "2022-08-17",
+          "text": "Странный запах даже после жарки с луком, на вкус обычные яйца. Создаётся впечатление что курочки питаются не понятно чем, не рекомендую к употреблению.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzMjA2OC9vcmlnaW5hbC8xLzIwMjYtMDQtMDMlMjAwOCUzQTE5JTNBNTcuODM3MjU4JTJCMDAlM0EwMC8xMzIwNjhfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Яйца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/106141-yaytso-kurinoe-pol-ziki-s1-6-sht-df192c6",
+      "external_id": "106141",
+      "name": "Яйцо куриное Пользики С1 6 шт",
+      "price_line": "96,00 ₽ за 360 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Цвет": "Коричневый",
+        "Тип продукта": "Яйца",
+        "Вид яиц": "Куриные",
+        "Категория": "С1",
+        "Количество в упаковке": "6 шт",
+        "Вес": "360.0 г",
+        "Условия хранения": "При температуре от 0°С до +20°С и относительной влажности воздуха 85-88%",
+        "Срок хранения": "3,0 мес"
+      },
+      "description": "Яйца под маркой «Пользики» отличаются повышенным содержанием йода (в среднем 50 мкг в 100 г яйца) и ярким дизайном упаковки, который привлечет внимание, в первую очередь, детей. Потребление йода детским и взрослым населением России составляет, в среднем, 40-80 мкг в день, что ниже нормы в 2-3 раза.",
+      "collections_line": "В подборках Бренд: ПользикиТип продукта: ЯйцаКатегория яиц: Первая С1Вид яиц: КуриныеКоличество яиц в упаковке: 6Цвет яйца: КоричневыеКалорийность на 100 гр, ккал: 100 - 200",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 1,
+        "best_rating": 4,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2023-03-15",
+          "text": "Ну в общем, брать буду. Но хотелось бы, чтобы в начале срока после сортировки яйца в воде реально на донышке были, а не уже макушки поднимали. Так получается, что сортировали их уже спустя какое-то время",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwNjE0MS9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E0MCUzQTI3LjUwMzQzNyUyQjAwJTNBMDAvMTA2MTQxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Яйца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

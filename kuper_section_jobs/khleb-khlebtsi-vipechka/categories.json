@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Собственное производство",
+    "slug": "proizvodstvo-sobstvennoe"
+  },
+  {
+    "name": "Хлеб, лаваш, лепешки",
+    "slug": "khleb-lavash-lepeshki"
+  },
+  {
+    "name": "Хлебцы, тарталетки",
+    "slug": "khlebtsi-tartaletki"
+  },
+  {
+    "name": "Круассаны, пироги, выпечка",
+    "slug": "kruassani-pirogi-vipechka"
+  },
+  {
+    "name": "Сушки, сухари, соломка",
+    "slug": "sushki-sukhari-solomka"
+  }
+]

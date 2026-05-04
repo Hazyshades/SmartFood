@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Чипсы",
+    "slug": "chipsi"
+  },
+  {
+    "name": "Сухарики, гренки",
+    "slug": "sukhariki-grenki"
+  },
+  {
+    "name": "Кукурузные палочки, попкорн",
+    "slug": "kukuruznie-palochki-popkorn"
+  },
+  {
+    "name": "Орехи, сухофрукты, семечки",
+    "slug": "semechki-orekhi-sukhofrukti"
+  },
+  {
+    "name": "Хлебцы, крекер",
+    "slug": "khlebtsi-kreker"
+  },
+  {
+    "name": "Батончики",
+    "slug": "batonchiki"
+  },
+  {
+    "name": "Вяленая рыба, кальмары",
+    "slug": "vyalenaya-riba-kalmari"
+  },
+  {
+    "name": "Мясные снеки",
+    "slug": "myasnie-sneki"
+  }
+]

@@ -1,0 +1,3851 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/sosiski-sardelki",
+    "fetched_at": "2026-05-04T04:39:05.815805+00:00"
+  },
+  "section": {
+    "slug": "kolbasi-sosiski-delikatesi",
+    "name": "Колбасы, сосиски, деликатесы"
+  },
+  "category": {
+    "slug": "sosiski-sardelki",
+    "name": "Сосиски, сардельки",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Колбасы, сосиски, деликатесы",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Сосиски, сардельки"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/19544103-sosiski-blizhnie-gorki-bavarskie-450-g",
+      "external_id": "19544103",
+      "name": "Сосиски Ближние Горки Баварские 450 г",
+      "price_text": "Цена без скидки за 1 шт.459,00 ₽Цена со скидкой за 1 шт.259,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.259,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NTQ0MTAzL29yaWdpbmFsLzEvMjAyNi0wNC0yNyUyMDE3JTNBMTclM0ExMi41OTEwOTQlMkIwMCUzQTAwLzE5NTQ0MTAzXzEuanBn.avif",
+      "card_text": "4,9\n4\nСкидка\n-44%\nСосиски Ближние Горки Баварские 450 г\n450 г\nЦена без скидки за 1 шт.\n459,00 ₽\nЦена со скидкой за 1 шт.\n259,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/35553-sosiski-okraina-slivochnye-varenye-420-g-8bc3815",
+      "external_id": "35553",
+      "name": "Сосиски Окраина Сливочные вареные 420 г",
+      "price_text": "Цена без скидки за 1 шт.409,00 ₽Цена со скидкой за 1 шт.369,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.369,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM1NTUzL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTMxJTNBNDIuMjA5ODcwJTJCMDAlM0EwMC8zNTU1M18xLmpwZw==.avif",
+      "card_text": "5\n4\nСкидка\n-10%\nСосиски Окраина Сливочные вареные 420 г\n420 г\nЦена без скидки за 1 шт.\n409,00 ₽\nЦена со скидкой за 1 шт.\n369,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20939082-sosiski-dymov-molochnye-gost-varenye-464-g",
+      "external_id": "20939082",
+      "name": "Сосиски Дымов Молочные ГОСТ вареные 464 г",
+      "price_text": "Цена без скидки за 1 шт.339,00 ₽Цена со скидкой за 1 шт.229,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.229,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwOTM5MDgyL29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTUzJTNBMzQuNjM1NjI5JTJCMDAlM0EwMC8yMDkzOTA4Ml8xLmpwZw==.avif",
+      "card_text": "4,8\n7\nСкидка\n-32%\nСосиски Дымов Молочные ГОСТ вареные 464 г\n464 г\nЦена без скидки за 1 шт.\n339,00 ₽\nЦена со скидкой за 1 шт.\n229,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/48847973-sosiski-myasnitskiy-ryad-bavarskie-klassicheskie-varyonye-320-g-c497666",
+      "external_id": "48847973",
+      "name": "Сосиски Мясницкий Ряд Баварские Классические варёные 320 г",
+      "price_text": "Цена без скидки за 1 шт.167,00 ₽Цена со скидкой за 1 шт.115,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.115,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4ODQ3OTczL29yaWdpbmFsLzEvMjAyNS0xMC0zMCUyMDE4JTNBMDQlM0EwNy44ODk2MDclMkIwMCUzQTAwLzQ4ODQ3OTczXzEuanBn.avif",
+      "card_text": "мало оценок\n1\nСкидка\n-31%\nСосиски Мясницкий Ряд Баварские Классические варёные 320 г\n320 г\nЦена без скидки за 1 шт.\n167,00 ₽\nЦена со скидкой за 1 шт.\n115,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/275416-sosiski-indilayt-molochnye-iz-indeyki-varenye-440-g-248d2e3",
+      "external_id": "275416",
+      "name": "Сосиски Индилайт Молочные из индейки вареные 440 г",
+      "price_text": "Цена без скидки за 1 шт.389,00 ₽Цена со скидкой за 1 шт.299,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.299,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3NTQxNi9vcmlnaW5hbC8xLzIwMjUtMDMtMjElMjAxMSUzQTUwJTNBMzUuMDc0NzIxJTJCMDAlM0EwMC8yNzU0MTZfMS5qcGc=.avif",
+      "card_text": "4,6\n4\nСкидка\n-23%\nСосиски Индилайт Молочные из индейки вареные 440 г\n440 г\nЦена без скидки за 1 шт.\n389,00 ₽\nЦена со скидкой за 1 шт.\n299,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/35751049-sosiski-cherkizovo-premium-bremenskie-s-syrom-varenye-336-g",
+      "external_id": "35751049",
+      "name": "Сосиски Черкизово Премиум Бременские с сыром вареные 336 г",
+      "price_text": "Цена без скидки за 1 шт.259,00 ₽Цена со скидкой за 1 шт.199,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.199,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM1NzUxMDQ5L29yaWdpbmFsLzEvMjAyNC0wNy0xMFQxNiUzQTIyJTNBMDIuNzU1NzQ1JTJCMDAlM0EwMC8zNTc1MTA0OV8xLmpwZw==.avif",
+      "card_text": "мало оценок\n1\nСкидка\n-23%\nСосиски Черкизово Премиум Бременские с сыром вареные 336 г\n336 г\nЦена без скидки за 1 шт.\n259,00 ₽\nЦена со скидкой за 1 шт.\n199,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/43279711-sosiski-latifa-musul-manskie-varenye-s-govyadinoy-halyal-350-g-90d942d",
+      "external_id": "43279711",
+      "name": "Сосиски Латифа Мусульманские вареные с говядиной Халяль 350...Халяль",
+      "price_text": "Цена без скидки за 1 шт.202,00 ₽Цена со скидкой за 1 шт.139,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.139,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQzMjc5NzExL29yaWdpbmFsLzEvMjAyNC0xMi0xMyUyMDE1JTNBNTklM0E1MC4xMzIwMDMlMkIwMCUzQTAwLzQzMjc5NzExXzEuanBn.avif",
+      "card_text": "мало оценок\n1\nСкидка\n-31%\nСосиски Латифа Мусульманские вареные с говядиной Халяль 350...\nХаляль\n350 г\nЦена без скидки за 1 шт.\n202,00 ₽\nЦена со скидкой за 1 шт.\n139,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1575924-sosiski-rublevskiy-doktorskie-430-g-960a0e8",
+      "external_id": "1575924",
+      "name": "Сосиски Рублевский Докторские 430 г",
+      "price_text": "Цена без скидки за 1 шт.389,00 ₽Цена со скидкой за 1 шт.219,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.219,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NzU5MjQvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBNTYlM0EwOS41NjI3NTUlMkIwMCUzQTAwLzE1NzU5MjRfMS5qcGc=.avif",
+      "card_text": "мало оценок\nСкидка\n-44%\nСосиски Рублевский Докторские 430 г\n430 г\nЦена без скидки за 1 шт.\n389,00 ₽\nЦена со скидкой за 1 шт.\n219,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/54817-sosiski-blizhnie-gorki-molochnye-varenye-450-g",
+      "external_id": "54817",
+      "name": "Сосиски Ближние Горки Молочные вареные 450 г",
+      "price_text": "Цена без скидки за 1 шт.359,00 ₽Цена со скидкой за 1 шт.269,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.269,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU0ODE3L29yaWdpbmFsLzEvMjAyNi0wNC0yMyUyMDE0JTNBMjElM0E0NS4xMDM4NjAlMkIwMCUzQTAwLzU0ODE3XzEuanBn.avif",
+      "card_text": "4,9\n9\nСкидка\n-25%\nСосиски Ближние Горки Молочные вареные 450 г\n450 г\nЦена без скидки за 1 шт.\n359,00 ₽\nЦена со скидкой за 1 шт.\n269,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/33917-sosiski-okraina-kroha-varenye-420-g-c64ffdc",
+      "external_id": "33917",
+      "name": "Сосиски Окраина Кроха вареные 420 г",
+      "price_text": "Цена без скидки за 1 шт.469,00 ₽Цена со скидкой за 1 шт.349,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.349,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzOTE3L29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDIwJTNBNDElM0E0OC4zMjU5NjYlMkIwMCUzQTAwLzMzOTE3XzEuanBn.avif",
+      "card_text": "4,6\n20\nСкидка\n-26%\nСосиски Окраина Кроха вареные 420 г\n420 г\nЦена без скидки за 1 шт.\n469,00 ₽\nЦена со скидкой за 1 шт.\n349,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19644714-sosiski-velkom-varenye-s-syrom-450-g",
+      "external_id": "19644714",
+      "name": "Сосиски Велком вареные с сыром 450 г",
+      "price_text": "Цена без скидки за 1 шт.369,00 ₽Цена со скидкой за 1 шт.289,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.289,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NjQ0NzE0L29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDIwJTNBNDIlM0EwMS4xNTY3NzklMkIwMCUzQTAwLzE5NjQ0NzE0XzEuanBn.avif",
+      "card_text": "4,6\n16\nСкидка\n-22%\nСосиски Велком вареные с сыром 450 г\n450 г\nЦена без скидки за 1 шт.\n369,00 ₽\nЦена со скидкой за 1 шт.\n289,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/27075-sosiski-rublevskiy-venskie-varenye-330-g",
+      "external_id": "27075",
+      "name": "Сосиски Рублевский Венские вареные 330 г",
+      "price_text": "Цена без скидки за 1 шт.409,00 ₽Цена со скидкой за 1 шт.239,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.239,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MDc1L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTI3JTNBMjEuNDI4MjM1JTJCMDAlM0EwMC8yNzA3NV8xLmpwZw==.avif",
+      "card_text": "4\n1\nСкидка\n-42%\nСосиски Рублевский Венские вареные 330 г\n330 г\nЦена без скидки за 1 шт.\n409,00 ₽\nЦена со скидкой за 1 шт.\n239,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/29659-sosiski-klinskiy-molochnye-varenye-750-g-0408508",
+      "external_id": "29659",
+      "name": "Сосиски Клинский Молочные вареные ~750 г",
+      "price_text": "Цена без скидки за 1 шт.741,75 ₽Цена со скидкой за 1 шт.606,75 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.606,75 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI5NjU5L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTI5JTNBMDEuODgwMDM5JTJCMDAlM0EwMC8yOTY1OV8xLmpwZw==.jpg",
+      "card_text": "5\n2\nСкидка\n-18%\nСосиски Клинский Молочные вареные ~750 г\n750 г\nЦена без скидки за 1 шт.\n741,75 ₽\nЦена со скидкой за 1 шт.\n606,75 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/73340-sosiski-myasnoy-dom-borodina-molochnye-480-g-922c3d8",
+      "external_id": "73340",
+      "name": "Сосиски Мясной дом Бородина Молочные 480 г",
+      "price_text": "Цена без скидки за 1 шт.499,00 ₽Цена со скидкой за 1 шт.295,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.295,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzczMzQwL29yaWdpbmFsLzEvMjAyNi0wNC0wNyUyMDE1JTNBMjYlM0EwMS45OTM2MTglMkIwMCUzQTAwLzczMzQwXzEuanBn.jpg",
+      "card_text": "4,8\n12\nСкидка\n-41%\nСосиски Мясной дом Бородина Молочные 480 г\n480 г\nЦена без скидки за 1 шт.\n499,00 ₽\nЦена со скидкой за 1 шт.\n295,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20334179-sosiski-myasnitskiy-ryad-venskie-varenye-1-kg-960b145",
+      "external_id": "20334179",
+      "name": "Сосиски Мясницкий Ряд Венские вареные ~1 кг",
+      "price_text": "Цена без скидки за 1 шт.639,00 ₽Цена со скидкой за 1 шт.399,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.399,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMzM0MTc5L29yaWdpbmFsLzEvMjAyNS0xMi0xOSUyMDExJTNBNTAlM0EyMy40Mjg4MTQlMkIwMCUzQTAwLzIwMzM0MTc5XzEuanBn.jpg",
+      "card_text": "мало оценок\nСкидка\n-38%\nСосиски Мясницкий Ряд Венские вареные ~1 кг\n1 кг\nЦена без скидки за 1 шт.\n639,00 ₽\nЦена со скидкой за 1 шт.\n399,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15161244-kolbaski-remit-myunhenskie-belye-varenye-400-g-2f0cc9f",
+      "external_id": "15161244",
+      "name": "Колбаски Ремит Мюнхенские белые вареные 400 г",
+      "price_text": "Цена без скидки за 1 шт.459,00 ₽Цена со скидкой за 1 шт.299,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.299,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MTYxMjQ0L29yaWdpbmFsLzEvMjAyNS0wNS0yNyUyMDExJTNBMDklM0E1My4xOTQwMjklMkIwMCUzQTAwLzE1MTYxMjQ0XzEuanBn.jpg",
+      "card_text": "4,2\n2\nСкидка\n-35%\nКолбаски Ремит Мюнхенские белые вареные 400 г\n400 г\nЦена без скидки за 1 шт.\n459,00 ₽\nЦена со скидкой за 1 шт.\n299,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15151580-sardel-ki-rublevskiy-rublevskie-govyazh-i-lyuks-varenye-400-g",
+      "external_id": "15151580",
+      "name": "Сардельки Рублевский Рублевские говяжьи люкс вареные 400 г",
+      "price_text": "Цена без скидки за 1 шт.459,00 ₽Цена со скидкой за 1 шт.349,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.349,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MTUxNTgwL29yaWdpbmFsLzEvMjAyNi0wMy0yMyUyMDA3JTNBMDYlM0ExMi44Mzg1MjUlMkIwMCUzQTAwLzE1MTUxNTgwXzEuanBn.jpg",
+      "card_text": "3,4\n3\nСкидка\n-24%\nСардельки Рублевский Рублевские говяжьи люкс вареные 400 г\n400 г\nЦена без скидки за 1 шт.\n459,00 ₽\nЦена со скидкой за 1 шт.\n349,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/33915-sosiski-okraina-molochnye-varenye-420-g-e57d77d",
+      "external_id": "33915",
+      "name": "Сосиски Окраина Молочные вареные 420 г",
+      "price_text": "Цена за 1 шт.439,00 ₽",
+      "old_price_text": "Цена за 1 шт.439,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzOTE1L29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDIwJTNBNDElM0E0Mi4wOTY5MTIlMkIwMCUzQTAwLzMzOTE1XzEuanBn.jpg",
+      "card_text": "4,8\n6\nBMPL 5% от 2 шт\nСосиски Окраина Молочные вареные 420 г\n420 г\nЦена за 1 шт.\n439,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/26832846-sosiski-blizhnie-gorki-molochnye-klassicheskie-varenye-450-g-fc53811",
+      "external_id": "26832846",
+      "name": "Сосиски Ближние Горки Молочные Классические вареные 450 г",
+      "price_text": "Цена без скидки за 1 шт.296,00 ₽Цена со скидкой за 1 шт.199,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.199,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2ODMyODQ2L29yaWdpbmFsLzEvMjAyNC0wNC0wOVQxNiUzQTQ3JTNBNTAuMDY0NDE5JTJCMDAlM0EwMC8yNjgzMjg0Nl8xLmpwZw==.jpg",
+      "card_text": "мало оценок\nСкидка\n-33%\nСосиски Ближние Горки Молочные Классические вареные 450 г\n450 г\nЦена без скидки за 1 шт.\n296,00 ₽\nЦена со скидкой за 1 шт.\n199,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19622506-sosiski-velkom-molochnye-450-g",
+      "external_id": "19622506",
+      "name": "Сосиски Велком Молочные 450 г",
+      "price_text": "Цена без скидки за 1 шт.399,00 ₽Цена со скидкой за 1 шт.269,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.269,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NjIyNTA2L29yaWdpbmFsLzEvMjAyNS0wOC0yOSUyMDE0JTNBMTIlM0E0OS4zMzIxMzYlMkIwMCUzQTAwLzE5NjIyNTA2XzEuanBn.jpg",
+      "card_text": "4,4\n10\nСкидка\n-33%\nСосиски Велком Молочные 450 г\n450 г\nЦена без скидки за 1 шт.\n399,00 ₽\nЦена со скидкой за 1 шт.\n269,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16191031-sardel-ki-dymov-svinye-varenye-920-g",
+      "external_id": "16191031",
+      "name": "Сардельки Дымов Свиные вареные 920 г",
+      "price_text": "Цена без скидки за 1 шт.679,00 ₽Цена со скидкой за 1 шт.499,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.499,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MTkxMDMxL29yaWdpbmFsLzEvMjAyMy0xMS0zMFQxOCUzQTUzJTNBNDEuODUzMzcyJTJCMDAlM0EwMC8xNjE5MTAzMV8xLmpwZw==.jpg",
+      "card_text": "4,9\n9\nСкидка\n-27%\nСардельки Дымов Свиные вареные 920 г\n920 г\nЦена без скидки за 1 шт.\n679,00 ₽\nЦена со скидкой за 1 шт.\n499,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/27037-sosiski-dymov-bavarskie-varenye-600-g-19c4cf7",
+      "external_id": "27037",
+      "name": "Сосиски Дымов Баварские вареные 600 г",
+      "price_text": "Цена без скидки за 1 шт.499,00 ₽Цена со скидкой за 1 шт.329,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.329,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MDM3L29yaWdpbmFsLzEvMjAyNS0xMS0yNSUyMDA3JTNBMTQlM0ExNC4zNDA2MjclMkIwMCUzQTAwLzI3MDM3XzEuanBn.jpg",
+      "card_text": "3,9\n6\nСкидка\n-34%\nСосиски Дымов Баварские вареные 600 г\n600 г\nЦена без скидки за 1 шт.\n499,00 ₽\nЦена со скидкой за 1 шт.\n329,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/119404-sosiski-vyazanka-slivushki-varyonye-450-g-7248006",
+      "external_id": "119404",
+      "name": "Сосиски Вязанка Сливушки варёные 450 г",
+      "price_text": "Цена без скидки за 1 шт.329,00 ₽Цена со скидкой за 1 шт.209,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.209,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExOTQwNC9vcmlnaW5hbC8xLzIwMjYtMDEtMjQlMjAwOCUzQTI2JTNBMTcuMDkwMDM4JTJCMDAlM0EwMC8xMTk0MDRfMS5qcGc=.jpg",
+      "card_text": "5\n2\nСкидка\n-36%\nСосиски Вязанка Сливушки варёные 450 г\n450 г\nЦена без скидки за 1 шт.\n329,00 ₽\nЦена со скидкой за 1 шт.\n209,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20447250-mayonez-ya-lyublyu-gotovit-moskovskiy-provansal-klassicheskiy-67-700-ml-f72ce14",
+      "external_id": "20447250",
+      "name": "Майонез Я люблю готовить Московский Провансаль классический...",
+      "price_text": "Цена без скидки за 1 шт.243,00 ₽Цена со скидкой за 1 шт.189,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.189,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNDQ3MjUwL29yaWdpbmFsLzEvMjAyNS0xMi0yMCUyMDEyJTNBMzglM0EwMC44NDI3MTglMkIwMCUzQTAwLzIwNDQ3MjUwXzEuanBn.avif",
+      "card_text": "мало оценок\nСкидка\n-22%\nМайонез Я люблю готовить Московский Провансаль классический...\n700 мл\nЦена без скидки за 1 шт.\n243,00 ₽\nЦена со скидкой за 1 шт.\n189,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/18265306-mayonez-sloboda-olivkovyy-67-200-ml",
+      "external_id": "18265306",
+      "name": "Майонез Слобода Оливковый 67% 200 мл",
+      "price_text": "Цена без скидки за 1 шт.75,90 ₽Цена со скидкой за 1 шт.65,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.65,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4MjY1MzA2L29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDE1JTNBNTElM0E0MS4wOTIyNDAlMkIwMCUzQTAwLzE4MjY1MzA2XzEuanBn.avif",
+      "card_text": "Скидка\n-13%\nМайонез Слобода Оливковый 67% 200 мл\n200 г\nЦена без скидки за 1 шт.\n75,90 ₽\nЦена со скидкой за 1 шт.\n65,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/43187-mayonez-sloboda-postnyy-56-200-ml",
+      "external_id": "43187",
+      "name": "Майонез Слобода Постный 56% 200 мл",
+      "price_text": "Цена без скидки за 1 шт.78,90 ₽Цена со скидкой за 1 шт.55,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.55,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQzMTg3L29yaWdpbmFsLzEvMjAyNi0wNC0wOSUyMDEwJTNBNTglM0EyMC40NDUxMjMlMkIwMCUzQTAwLzQzMTg3XzEuanBn.avif",
+      "card_text": "мало оценок\nСкидка\n-30%\nМайонез Слобода Постный 56% 200 мл\n200 мл\nЦена без скидки за 1 шт.\n78,90 ₽\nЦена со скидкой за 1 шт.\n55,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/30145-mayonez-hellmann-s-nastoyaschiy-78-944-g",
+      "external_id": "30145",
+      "name": "Майонез Hellmann's Настоящий 78% 944 гВыгодная упаковка",
+      "price_text": "Цена за 1 шт.619,00 ₽",
+      "old_price_text": "Цена за 1 шт.619,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwMTQ1L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTI5JTNBMTEuMzk1MTA0JTJCMDAlM0EwMC8zMDE0NV8xLmpwZw==.avif",
+      "card_text": "5\n10\nМайонез Hellmann's Настоящий 78% 944 г\nВыгодная упаковка\n944 г\nЦена за 1 шт.\n619,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15169978-mayonez-ya-lyublyu-gotovit-moskovskiy-provansal-klassicheskiy-67-390-ml-fe5117e",
+      "external_id": "15169978",
+      "name": "Майонез Я люблю готовить Московский провансаль Классический...",
+      "price_text": "Цена за 1 шт.151,00 ₽",
+      "old_price_text": "Цена за 1 шт.151,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MTY5OTc4L29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDE1JTNBNTIlM0E1Ny4yNjAyNDklMkIwMCUzQTAwLzE1MTY5OTc4XzEuanBn.avif",
+      "card_text": "4\n2\nМайонез Я люблю готовить Московский провансаль Классический...\n374 г\nЦена за 1 шт.\n151,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/37744942-mayonez-sloboda-na-perepelinyh-yaytsah-67-700-ml",
+      "external_id": "37744942",
+      "name": "Майонез Слобода на перепелиных яйцах 67% 700 мл",
+      "price_text": "Цена за 1 шт.219,00 ₽",
+      "old_price_text": "Цена за 1 шт.219,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM3NzQ0OTQyL29yaWdpbmFsLzEvMjAyNi0wMi0xMSUyMDE1JTNBMDYlM0EwMy45OTIxNDclMkIwMCUzQTAwLzM3NzQ0OTQyXzEuanBn.avif",
+      "card_text": "5\n2\nМайонез Слобода на перепелиных яйцах 67% 700 мл\n700 мл\nЦена за 1 шт.\n219,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/208442-mayonez-pechagin-professional-67-760-g",
+      "external_id": "208442",
+      "name": "Майонез Pechagin Professional 67% 760 г",
+      "price_text": "Цена без скидки за 1 шт.206,00 ₽Цена со скидкой за 1 шт.189,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.189,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwODQ0Mi9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E0NyUzQTU4LjgwMjY5OSUyQjAwJTNBMDAvMjA4NDQyXzEuanBn.avif",
+      "card_text": "4\n4\nСкидка\n-8%\nМайонез Pechagin Professional 67% 760 г\n760 г\nЦена без скидки за 1 шт.\n206,00 ₽\nЦена со скидкой за 1 шт.\n189,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/133920-mayonez-sloboda-olivkovyy-67-800-ml-0e7d9e1",
+      "external_id": "133920",
+      "name": "Майонез Слобода Оливковый 67% 800 мл",
+      "price_text": "Цена за 1 шт.239,00 ₽",
+      "old_price_text": "Цена за 1 шт.239,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzMzkyMC9vcmlnaW5hbC8xLzIwMjUtMTAtMzElMjAwOCUzQTUxJTNBMjQuMDg1NjI5JTJCMDAlM0EwMC8xMzM5MjBfMS5qcGc=.avif",
+      "card_text": "5\n6\nBMPL 5% от 3 шт\nМайонез Слобода Оливковый 67% 800 мл\n800 мл\nЦена за 1 шт.\n239,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/17246387-mayonez-metro-chef-provansal-78-1-kg-c922110",
+      "external_id": "17246387",
+      "name": "Майонез Metro Chef Провансаль 78% 1 кгВыгодная упаковка",
+      "price_text": "Цена за 1 шт.284,00 ₽",
+      "old_price_text": "Цена за 1 шт.284,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3MjQ2Mzg3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0E1Ny41OTA1OTIlMkIwMCUzQTAwLzE3MjQ2Mzg3XzEuanBn.avif",
+      "card_text": "4,9\n46\nМайонез Metro Chef Провансаль 78% 1 кг\nВыгодная упаковка\n1 кг\nЦена за 1 шт.\n284,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24880134-mayonez-sloboda-olivkovyy-67-400-ml-456f91b",
+      "external_id": "24880134",
+      "name": "Майонез Слобода Оливковый 67% 400 мл",
+      "price_text": "Цена без скидки за 1 шт.142,00 ₽Цена со скидкой за 1 шт.129,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0ODgwMTM0L29yaWdpbmFsLzEvMjAyNS0wNC0wOCUyMDEwJTNBMTElM0EwNi40NDg5MTUlMkIwMCUzQTAwLzI0ODgwMTM0XzEuanBn.avif",
+      "card_text": "5\nСкидка\n-9%\nМайонез Слобода Оливковый 67% 400 мл\n400 мл\nЦена без скидки за 1 шт.\n142,00 ₽\nЦена со скидкой за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/25521769-mayonez-ya-lyublyu-gotovit-chistyy-mayonez-s-limonnym-sokom-67-350-ml",
+      "external_id": "25521769",
+      "name": "Майонез Я люблю готовить Чистый майонез с лимонным соком...",
+      "price_text": "Цена без скидки за 1 шт.143,00 ₽Цена со скидкой за 1 шт.129,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1NTIxNzY5L29yaWdpbmFsLzEvMjAyNi0wNC0yMyUyMDExJTNBMzglM0EzNC4yNTY3MjElMkIwMCUzQTAwLzI1NTIxNzY5XzEuanBn.avif",
+      "card_text": "5\n4\nСкидка\n-10%\nМайонез Я люблю готовить Чистый майонез с лимонным соком...\n350 г\nЦена без скидки за 1 шт.\n143,00 ₽\nЦена со скидкой за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19922744-mayonez-sloboda-provansal-67-200-ml-579cd13",
+      "external_id": "19922744",
+      "name": "Майонез Слобода Провансаль 67% 200 мл",
+      "price_text": "Цена без скидки за 1 шт.77,90 ₽Цена со скидкой за 1 шт.65,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.65,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5OTIyNzQ0L29yaWdpbmFsLzEvMjAyNS0xMC0xMCUyMDE2JTNBMzAlM0E0MC4xMDE1NTYlMkIwMCUzQTAwLzE5OTIyNzQ0XzEuanBn.avif",
+      "card_text": "мало оценок\n1\nСкидка\n-15%\nМайонез Слобода Провансаль 67% 200 мл\n200 мл\nЦена без скидки за 1 шт.\n77,90 ₽\nЦена со скидкой за 1 шт.\n65,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1170850-mayonez-mr-ricco-na-perepelinom-yaytse-67-375-g",
+      "external_id": "1170850",
+      "name": "Майонез Mr.Ricco на перепелином яйце 67% 375 г",
+      "price_text": "Цена за 1 шт.129,00 ₽",
+      "old_price_text": "Цена за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExNzA4NTAvb3JpZ2luYWwvMS8yMDI1LTA1LTE1JTIwMTQlM0EyMiUzQTM1LjQ1MTY2OCUyQjAwJTNBMDAvMTE3MDg1MF8xLmpwZw==.avif",
+      "card_text": "мало оценок\nМайонез Mr.Ricco на перепелином яйце 67% 375 г\n375 г\nЦена за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/17360520-mayonez-metro-chef-provansal-67-1-l",
+      "external_id": "17360520",
+      "name": "Майонез Metro Chef Провансаль 67% 1 лВыгодная упаковка",
+      "price_text": "Цена за 1 шт.235,00 ₽",
+      "old_price_text": "Цена за 1 шт.235,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3MzYwNTIwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0ExMC45NjM4NzAlMkIwMCUzQTAwLzE3MzYwNTIwXzEuanBn.avif",
+      "card_text": "4,6\n40\nМайонез Metro Chef Провансаль 67% 1 л\nВыгодная упаковка\n1 кг\nЦена за 1 шт.\n235,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/31332-mayonez-sloboda-na-perepelinyh-yaytsah-67-400-ml",
+      "external_id": "31332",
+      "name": "Майонез Слобода На перепелиных яйцах 67% 400 мл",
+      "price_text": "Цена без скидки за 1 шт.132,00 ₽Цена со скидкой за 1 шт.119,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.119,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxMzMyL29yaWdpbmFsLzEvMjAyNS0wNC0wOCUyMDEwJTNBMTAlM0E1Ny4zMzMyMDYlMkIwMCUzQTAwLzMxMzMyXzEuanBn.avif",
+      "card_text": "4,8\n19\nСкидка\n-10%\nМайонез Слобода На перепелиных яйцах 67% 400 мл\n400 мл\nЦена без скидки за 1 шт.\n132,00 ₽\nЦена со скидкой за 1 шт.\n119,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/67303-mayonez-sloboda-na-perepelinyh-yaytsah-67-200-ml",
+      "external_id": "67303",
+      "name": "Майонез Слобода На перепелиных яйцах 67% 200 мл",
+      "price_text": "Цена без скидки за 1 шт.79,90 ₽Цена со скидкой за 1 шт.69,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.69,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY3MzAzL29yaWdpbmFsLzEvMjAyNi0wMi0xMSUyMDEyJTNBMzIlM0EyMC41NTIxODglMkIwMCUzQTAwLzY3MzAzXzEuanBn.avif",
+      "card_text": "5\nСкидка\n-14%\nМайонез Слобода На перепелиных яйцах 67% 200 мл\n200 мл\nЦена без скидки за 1 шт.\n79,90 ₽\nЦена со скидкой за 1 шт.\n69,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/793244-mayonez-sloboda-olivkovyy-s-maslom-extra-virgin-67-400-ml",
+      "external_id": "793244",
+      "name": "Майонез Слобода Оливковый с маслом Extra Virgin 67% 400 мл",
+      "price_text": "Цена без скидки за 1 шт.146,00 ₽Цена со скидкой за 1 шт.129,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzc5MzI0NC9vcmlnaW5hbC8xLzIwMjUtMDQtMDglMjAxMCUzQTExJTNBMDIuNjQ2MzY2JTJCMDAlM0EwMC83OTMyNDRfMS5qcGc=.jpg",
+      "card_text": "4,8\n5\nСкидка\n-12%\nМайонез Слобода Оливковый с маслом Extra Virgin 67% 400 мл\n400 мл\nЦена без скидки за 1 шт.\n146,00 ₽\nЦена со скидкой за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/114931-mayonez-sloboda-provansal-67-400-ml-c62fc64",
+      "external_id": "114931",
+      "name": "Майонез Слобода Провансаль 67% 400 мл",
+      "price_text": "Цена без скидки за 1 шт.143,00 ₽Цена со скидкой за 1 шт.129,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExNDkzMS9vcmlnaW5hbC8xLzIwMjYtMDQtMTclMjAxMyUzQTQ3JTNBNDMuMjk4OTY1JTJCMDAlM0EwMC8xMTQ5MzFfMS5qcGc=.jpg",
+      "card_text": "5\n5\nСкидка\n-10%\nМайонез Слобода Провансаль 67% 400 мл\n400 мл\nЦена без скидки за 1 шт.\n143,00 ₽\nЦена со скидкой за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/31323-mayonez-mr-ricco-na-perepelinyh-yaytsah-67-800-ml",
+      "external_id": "31323",
+      "name": "Майонез Mr.Ricco На перепелиных яйцах 67% 800 мл",
+      "price_text": "Цена за 1 шт.252,00 ₽",
+      "old_price_text": "Цена за 1 шт.252,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxMzIzL29yaWdpbmFsLzEvMjAyNS0xMi0xOSUyMDEyJTNBMzclM0EyNi45ODU4MDQlMkIwMCUzQTAwLzMxMzIzXzEuanBn.jpg",
+      "card_text": "5\n2\nМайонез Mr.Ricco На перепелиных яйцах 67% 800 мл\n750 г\nЦена за 1 шт.\n252,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/23117352-mayonez-ryaba-provansal-67-630-g-2f228e5",
+      "external_id": "23117352",
+      "name": "Майонез Ряба Провансаль 67% 630 г",
+      "price_text": "Цена без скидки за 1 шт.209,00 ₽Цена со скидкой за 1 шт.179,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.179,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzMTE3MzUyL29yaWdpbmFsLzEvMjAyMy0xMC0zMFQxNCUzQTMyJTNBMjIuNzY2OTY3JTJCMDAlM0EwMC8yMzExNzM1Ml8xLmpwZw==.jpg",
+      "card_text": "мало оценок\n1\nСкидка\n-14%\nМайонез Ряба Провансаль 67% 630 г\n630 г\nЦена без скидки за 1 шт.\n209,00 ₽\nЦена со скидкой за 1 шт.\n179,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/31327-mayonez-mr-ricco-olivkovyy-67-375-g",
+      "external_id": "31327",
+      "name": "Майонез Mr.Ricco Оливковый 67% 375 г",
+      "price_text": "Цена без скидки за 1 шт.136,00 ₽Цена со скидкой за 1 шт.119,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.119,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxMzI3L29yaWdpbmFsLzEvMjAyNi0wNC0yNyUyMDE4JTNBMTIlM0EwMS43NjY2MzElMkIwMCUzQTAwLzMxMzI3XzEuanBn.jpg",
+      "card_text": "мало оценок\nСкидка\n-13%\nМайонез Mr.Ricco Оливковый 67% 375 г\n375 г\nЦена без скидки за 1 шт.\n136,00 ₽\nЦена со скидкой за 1 шт.\n119,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/27799713-mayonez-heinz-klassicheskiy-67-300-g-54c20e4",
+      "external_id": "27799713",
+      "name": "Майонез Heinz Классический 67% 300 г",
+      "price_text": "Цена без скидки за 1 шт.167,00 ₽Цена со скидкой за 1 шт.129,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3Nzk5NzEzL29yaWdpbmFsLzEvMjAyNi0wNC0wMSUyMDEyJTNBMDclM0E0MC4zNjY1OTglMkIwMCUzQTAwLzI3Nzk5NzEzXzEuanBn.jpg",
+      "card_text": "4,6\n5\nСкидка\n-23%\nМайонез Heinz Классический 67% 300 г\n300 г\nЦена без скидки за 1 шт.\n167,00 ₽\nЦена со скидкой за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/23160108-mayonez-heinz-klassicheskiy-67-500-g",
+      "external_id": "23160108",
+      "name": "Майонез Heinz Классический 67% 500 г",
+      "price_text": "Цена без скидки за 1 шт.253,00 ₽Цена со скидкой за 1 шт.199,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.199,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzMTYwMTA4L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBMzclM0EyNi4xODM3NTIlMkIwMCUzQTAwLzIzMTYwMTA4XzEuanBn.jpg",
+      "card_text": "5\n4\nСкидка\n-21%\nМайонез Heinz Классический 67% 500 г\n500 г\nЦена без скидки за 1 шт.\n253,00 ₽\nЦена со скидкой за 1 шт.\n199,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/208444-mayonez-pechagin-professional-profi-56-5-l",
+      "external_id": "208444",
+      "name": "Майонез Pechagin Professional Profi 56% 5 лВыгодная упаковка",
+      "price_text": "Цена за 1 шт.899,00 ₽",
+      "old_price_text": "Цена за 1 шт.899,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwODQ0NC9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E0OCUzQTAxLjUxMDcyMiUyQjAwJTNBMDAvMjA4NDQ0XzEuanBn.jpg",
+      "card_text": "Майонез Pechagin Professional Profi 56% 5 л\nВыгодная упаковка\n5 кг\nЦена за 1 шт.\n899,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/19544103-sosiski-blizhnie-gorki-bavarskie-450-g",
+      "external_id": "19544103",
+      "name": "Сосиски Ближние Горки Баварские 450 г",
+      "price_line": "459,00 ₽ за 450 г",
+      "composition": "Свинина,вода,говядина, жир-сырец свиной, нитритно- посолочная смесь (соль, фиксатор окраски- нитрит натрия), белок животный (говяжий, свиной), молоко сухое обезжиренное, пряности, сахар, стабилизаторы- дигидропирофосфат натрия, полифосфат натрия, Е470; регуляторы кислотности- трифосфат натрия 5-замещенный, ацетат натрия, цитрат натрия 3-замещенный, антиокислители - изоаскорбат натрия, аскорбиновая кислота, аскорбат натрия, экстракты пряностей, загуститель - альгинат натрия, уплотнитель - сульфат кальция, мальтодекстрин, ароматизаторы, лактоза, краситель - кармин.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сорт": "Баварские",
+        "Вид мяса": "Говядина, Свинина",
+        "Способ обработки": "Вареные",
+        "Вес": "450.0 г",
+        "Оболочка": "Натуральная",
+        "Добавки": "Пряности",
+        "Вид упаковки": "Лоток",
+        "Примечание к составу": "Возможно наличие следов горчицы, злаков, яиц, соевого белка, орехов и продуктов их переработки.",
+        "Условия хранения": "При температуре от 0°C до +6°C",
+        "Срок хранения": "27 сут",
+        "Условия хранения 2": "После вскрытия хранить при температуре от 0°C до +6°C",
+        "Срок хранения 2": "3 сут",
+        "Условия хранения 3": "Избегать попадания прямых солнечных лучей"
+      },
+      "description": "Аппетитные сосиски «Баварские» от «Ближних горок» изготовлены из отборного мяса с собственной фермы компании в селе Дмитрова Гора. Производятся из свинины и говядины, дополненных ароматными пряностями. Мясо получено от животных, которых на протяжении всей жизни кормили натуральными кормами — без ГМО и гормонов роста. Сосиски отлично подходят для сытного перекуса, полноценного обеда или пикника на свежем воздухе. Продукция соответствует строгим требованиям к экологичности и санитарному состоянию.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 201 - 300Вид мяса: ГовядинаСпособ обработки: ВареныеСорт: БаварскиеБренд: Ближние ГоркиВид упаковки: ЛотокВес, гр: 401 - 500Оболочка: НатуральнаяТип продукта: Сосиски",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Евгения",
+          "date": "2024-10-03",
+          "text": "Вкус неплохой, но меня очень смутила оболочка, хоть и написано что натуральная, но откровенно ощущение, будто прогрызашь искусственную, и при всем желании снять ее нельзя (только вместе с половиной сосиски)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-19",
+          "text": "Вкусные, в натуральной оболочке, цена по акции приятная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-18",
+          "text": "Прекрасные сосиски!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NTQ0MTAzL29yaWdpbmFsLzEvMjAyNi0wNC0yNyUyMDE3JTNBMTclM0ExMi41OTEwOTQlMkIwMCUzQTAwLzE5NTQ0MTAzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сосиски, сардельки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/35553-sosiski-okraina-slivochnye-varenye-420-g-8bc3815",
+      "external_id": "35553",
+      "name": "Сосиски Окраина Сливочные вареные 420 г",
+      "price_line": "369,00 ₽ за 420 г",
+      "composition": "Говядина, свинина, вода, сливки, соль, пряности, сахар, стабилизаторы - (Е450, Е452), регулятор кислотности - (Е451), усилитель вкуса и аромата (Е621), антиокислитель - аскорбиновая кислота, фиксатор окраски - нитрит натрия",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сорт": "Сливочные",
+        "Вид мяса": "Говядина, Свинина",
+        "Способ обработки": "Вареные",
+        "Вес": "420.0 г",
+        "Оболочка": "Натуральная",
+        "Добавки": "Пряности",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "При температуре от 0°С до +6°С",
+        "Срок хранения": "25 сут",
+        "Условия хранения 2": "После вскрытия хранить при температуре от 0°С до +6°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Сливочные сосиски к любому гарниру Название сосиски сливочные говорит само за себя Это нежный, сливочный вкус и сочная, мясная текстура Произведенные в строгом соответствии с требованиями ГОСТа, в их основе охлажденная говядина, отборная свинина и настоящие сливки Новаторская оболочка амицел усиливает сливочный вкус продукта, придает ему тонкую нотку копчения и однородную консистенцию Нежные сосиски сливочные могут стать как чудесным дополнением к холодным и горячим гарнирам, так и полноценным блюдом Потушите их в соусе карри, добавьте к тушеной капусте или жареному картофелю Какой бы способ приготовления вы не выбрали, сливочные сосиски останутся сочными, румяными и ароматными",
+      "collections_line": "В подборках Способ обработки: ВареныеВид упаковки: КонтейнерТип продукта: СосискиВес, гр: 401 - 500Оболочка: НатуральнаяСорт: СливочныеБренд: ОкраинаКалорийность на 100 гр, ккал: 201 - 300Вид мяса: Говядина",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2025-08-22",
+          "text": "Очень вкусные сосиски, даже не ожидала!)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2025-08-14",
+          "text": "Мне очень понравился товар.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-02-15",
+          "text": "Спешу сообщить, что это лучшие сосиски, что я пробовала за последнее время. До этого мои фаворитом были сосиски \"Кроха\" этой же фирмы . Теперь эти - сливочные! В меру соли, сочные, упругие после варки. Опять-таки, состав хороший. Очень ркомендую!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM1NTUzL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTMxJTNBNDIuMjA5ODcwJTJCMDAlM0EwMC8zNTU1M18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сосиски, сардельки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20939082-sosiski-dymov-molochnye-gost-varenye-464-g",
+      "external_id": "20939082",
+      "name": "Сосиски Дымов Молочные ГОСТ вареные 464 г",
+      "price_line": "229,00 ₽ за 464 г",
+      "composition": "Свинина,говядина,вода,яичный меланж, молоко питьевое,соль,регулятор кислотности (трифосфат натрия,ацетат натрия,цитрат натрия),усилитель вкуса и аромата(глутамат натрия),сахар,пряности (в т.ч. мускатный орех),антиокислитель(аскорбиновая кислота),фиксатор окраски(нитрит натрия).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сорт": "Молочные",
+        "Вид мяса": "Говядина, Свинина",
+        "Способ обработки": "Вареные",
+        "Вес": "464.0 г",
+        "Оболочка": "Искусственная",
+        "Добавки": "Без добавок",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от 0°С до +6°С",
+        "Срок хранения": "27 сут"
+      },
+      "description": "Сосиски любят и взрослые, и дети. Быстрое и сытное блюдо не оставит никого голодным! Наши сосиски мы делаем в полном соответствии с ГОСТ, чтобы вы были уверены в качестве и вкусе продукции. В составе отборная свинина и говядина, молоко и специи, которые придают Молочным сосискам такой знакомый нежный вкус. Все сосиски проходят натуральное копчение на буке, благодаря проницаемой натуральной оболочке они приобретают аппетитный аромат. Молочные сосиски можно просто отварить, можно сделать из них домашние хот-доги или использовать как начинку для лазаньи!",
+      "collections_line": "В подборках Тип продукта: СосискиВид мяса: СвининаСпособ обработки: ВареныеСорт: МолочныеБренд: ДымовВид упаковки: ПакетКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 401 - 500Оболочка: Искусственная",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2026-02-02",
+          "text": "Очень вкусные. Рекомендую",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Инна",
+          "date": "2025-06-07",
+          "text": "Очень вкусные и очень сочные! Вся семья ест с удовольствием! Из всех марок предпочитаем эту и состав и вкус радует! Еще немаловажно что этот продукт отмечен «знаком качества» от Роскачества! Так что рекомендуем однозначно!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Виктория",
+          "date": "2025-06-03",
+          "text": "Лучшие сосиски!!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwOTM5MDgyL29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTUzJTNBMzQuNjM1NjI5JTJCMDAlM0EwMC8yMDkzOTA4Ml8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сосиски, сардельки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/48847973-sosiski-myasnitskiy-ryad-bavarskie-klassicheskie-varyonye-320-g-c497666",
+      "external_id": "48847973",
+      "name": "Сосиски Мясницкий Ряд Баварские Классические варёные 320 г",
+      "price_line": "167,00 ₽ за 320 г",
+      "composition": "свинина, говядина, вода, стабилизатор белковый, молоко сухое обезжиренное, животный белок, нитритная соль (соль поваренная, фиксатор окраски (нитрит натрия), меланж сухой яичный, стабилизаторы (Е450, Е452, Е341), регуляторы кислотности (Е451, Е333, Е270), глюкоза, усилитель вкуса (глутамат натрия), антиокислители (аскорбиновая кислота, аскорбат натрия), специи (перец черный, перец душистый, кардамон), экстракты специй (перец черный), загуститель Е401, белок пшеничный, волокно пищевое инулин, сырный порошок, сливочное масло, красители (экстракт паприки, кармин)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сорт": "Баварские",
+        "Вид мяса": "Говядина, Свинина",
+        "Способ обработки": "Вареные",
+        "Вес": "320.0 г",
+        "Оболочка": "Искусственная",
+        "Добавки": "Специи",
+        "Вид упаковки": "Персональная упаковка",
+        "Условия хранения": "при температуре от 0°С до +6°С",
+        "Срок хранения": "1 мес",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от 0°С до +6°С и относительной влажности воздуха не более 75-78%",
+        "Срок хранения 2": "5 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид мяса: ГовядинаБренд: Мясницкий РядВид упаковки: Персональная упаковкаТип продукта: СосискиОболочка: ИскусственнаяСпособ обработки: ВареныеСорт: БаварскиеКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 301 - 400",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Михаил",
+          "date": "2026-04-27",
+          "text": "Вполне съедобные. Буду брать. Жаль упаковка маловат😃",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4ODQ3OTczL29yaWdpbmFsLzEvMjAyNS0xMC0zMCUyMDE4JTNBMDQlM0EwNy44ODk2MDclMkIwMCUzQTAwLzQ4ODQ3OTczXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сосиски, сардельки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/275416-sosiski-indilayt-molochnye-iz-indeyki-varenye-440-g-248d2e3",
+      "external_id": "275416",
+      "name": "Сосиски Индилайт Молочные из индейки вареные 440 г",
+      "price_line": "299,00 ₽ за 440 г",
+      "composition": "Мясо индейки, вода, масло сливочное, молоко сухое, посолочная смесь нитритная (соль, фиксатор окраски нитрит натрия), экстракты специй, усилитель вкуса и аромата глутамат натрия, регулятор кислотности трифосфаты, специи, соль, антиокислитель аскорбиновая кислота, сливки сухие, лактоза, ароматизатор, декстроза, экстракт монаскуса.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сорт": "Молочные",
+        "Вид мяса": "Индейка",
+        "Способ обработки": "Вареные",
+        "Вес": "440.0 г",
+        "Оболочка": "Искусственная",
+        "Добавки": "Специи, Пряности",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "20 сут",
+        "Условия хранения 2": "При температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Группа компаний «Дамате» — российский сельскохозяйственный холдинг, развивает параллельно несколько направлений: производство и переработка индейки, молочное животноводство, переработка молока и производство баранины. География деятельности компании охватывает несколько регионов. В Пензенской области расположены мощности крупнейшего в России вертикально-интегрированного комплекса «Дамате» по производству и переработке индейки, здесь же находится ведущий переработчик молока в регионе — «Молочный комбинат «Пензенский» и хладокомбинат «Пензахолод». В Тюменской области динамично развивается одна из самых современных молочных ферм в Сибири. А в 2018 году «Дамате» открыла новое направление и приступила к реализации проекта по производству баранины в Северо-Кавказском федеральном округе.",
+      "collections_line": "В подборках Вес, гр: 401 - 500Способ обработки: ВареныеВид упаковки: ПакетКалорийность на 100 гр, ккал: 201 - 300Вид мяса: ИндейкаОболочка: ИскусственнаяСорт: МолочныеБренд: ИндилайтТип продукта: Сосиски",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Светлана",
+          "date": "2024-12-12",
+          "text": "Отличный вкус и хороший состав",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Zhanna",
+          "date": "2024-11-10",
+          "text": "Вкусные сосиски",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Антон",
+          "date": "2024-02-17",
+          "text": "Испоавьте КБЖУ, у вас информация не совпадает с упаковокой. Реалтно жиров тут 18 грамм, белков 11, а клорийность 210",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3NTQxNi9vcmlnaW5hbC8xLzIwMjUtMDMtMjElMjAxMSUzQTUwJTNBMzUuMDc0NzIxJTJCMDAlM0EwMC8yNzU0MTZfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сосиски, сардельки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/35751049-sosiski-cherkizovo-premium-bremenskie-s-syrom-varenye-336-g",
+      "external_id": "35751049",
+      "name": "Сосиски Черкизово Премиум Бременские с сыром вареные 336 г",
+      "price_line": "199,00 ₽ за 336 г",
+      "composition": "свинина, мясо птицы механической обвалки, белковый стабилизатор (шкурка свиная, вода питьевая), шпик, вода питьевая, крахмал картофельный, соевый белок, соль пищевая, комплексные пищевые добавки (нитритно-посолочная смесь (соль, фиксатор окраски – нитрит натрия), регулятор кислотности – трифосфат натрия, стабилизатор – пирофосфат натрия, глюкоза, антиокислитель – аскорбат натрия, изоаскорбат натрия, лимонная кислота, декстроза, усилитель вкуса и аромата – глутамат натрия, пищевые волокна, сахар",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сорт": "Бременские",
+        "Вид мяса": "Курица, Свинина",
+        "Способ обработки": "Вареные",
+        "Вес": "336.0 г",
+        "Добавки": "Сыр",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "при температуре от +2°С до +6°С",
+        "Срок хранения": "7 сут"
+      },
+      "description": "Сосиски с натуральным сыром. Производятся из отборной свинины, говядины и куриного мяса с добавлением натуральных специй. Сочные, мясные с нежным сливочным послевкусием. Станут отличным дополнением к любому столу.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 301 - 400Бренд: ЧеркизовоВид упаковки: ЛотокТип продукта: СосискиВес, гр: 301 - 400Вид мяса: КурицаСпособ обработки: ВареныеСорт: Бременские",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Анастасия",
+          "date": "2025-06-10",
+          "text": "Сочные вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM1NzUxMDQ5L29yaWdpbmFsLzEvMjAyNC0wNy0xMFQxNiUzQTIyJTNBMDIuNzU1NzQ1JTJCMDAlM0EwMC8zNTc1MTA0OV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сосиски, сардельки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/43279711-sosiski-latifa-musul-manskie-varenye-s-govyadinoy-halyal-350-g-90d942d",
+      "external_id": "43279711",
+      "name": "Сосиски Латифа Мусульманские вареные с говядиной Халяль 350 г",
+      "price_line": "139,00 ₽ за 350 г · Халяль",
+      "composition": "мясо куриное механической обвалки, вода, кожа куриная, картофельный крахмал, соль, говяжий белок, говядина, регуляторы кислотности (пирофосфаты, трифосфаты, ацетаты натрия), усилитель вкуса и аромата (глутамат натрия 1-замещенный)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сорт": "Мусульманские",
+        "Вид мяса": "Курица, Говядина",
+        "Способ обработки": "Вареные",
+        "Вес": "350.0 г",
+        "Оболочка": "Искусственная",
+        "Добавки": "Без добавок",
+        "Вид упаковки": "Вакуумная упаковка",
+        "Условия хранения": "при температуре +4(±2)°С",
+        "Срок хранения": "1 мес"
+      },
+      "description": "Полностью готовый к употреблению продукт, не требующий затраты времени на приготовление. Сосиски изготовлены из мяса, а мясо — это важнейший энергоемкий продукт. Сосиски можно назвать самым народным видом колбасных изделий. Продукт универсален. Он хорош и как в виде гарнира, так и в виде бутербродов.",
+      "collections_line": "В подборках Вид упаковки: ВакуумнаяОболочка: ИскусственнаяСорт: МусульманскиеБренд: ЛатифаТип продукта: СосискиКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 301 - 400Вид мяса: КурицаОсобенности: ХаляльСпособ обработки: Вареные",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Айсу",
+          "date": "2025-02-06",
+          "text": "Сосиски вкусные 👍👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQzMjc5NzExL29yaWdpbmFsLzEvMjAyNC0xMi0xMyUyMDE1JTNBNTklM0E1MC4xMzIwMDMlMkIwMCUzQTAwLzQzMjc5NzExXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сосиски, сардельки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1575924-sosiski-rublevskiy-doktorskie-430-g-960a0e8",
+      "external_id": "1575924",
+      "name": "Сосиски Рублевский Докторские 430 г",
+      "price_line": "219,00 ₽ за 430 г",
+      "composition": "Свинина, говядина, вода, белковый стабилизатор, мясо птицы, яйцо куриное, посолочная смесь (соль поваренная, фиксатор окраски нитрит натрия), молоко сухое цельное, сыворотка молочная, животный белок, молочный белок, стабилизаторы (полифосфат натрия, пирофосфат натрия), регулятор кислотности трифосфат натрия, пряности, экстракты пряностей, усилитель вкуса и аромата глутамат натрия, антиокислители (аскорбиновая кислота, аскорбат натрия), сахар, клетчатка (картофельная, цитрусовая), загустители (каррагинан, гуаровая камедь, ксантановая камедь), ароматизаторы (говядина, молоко, горчица), мускатный орех, краситель пищевой кармин.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сорт": "Классические",
+        "Вид мяса": "Птица, Говядина, Свинина",
+        "Способ обработки": "Вареные",
+        "Вес": "430.0 г",
+        "Оболочка": "Искусственная",
+        "Добавки": "Пряности",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от 0°С до +6°С",
+        "Срок хранения": "21 сут"
+      },
+      "description": "Сосиски Рублевский Докторские, 430г — это мясная продукция, которая используются для приготовления различных блюд и закусок. Такой перекус является вкусным решением для насыщения и быстрого утоления чувства голода. Сосиски можно поджарить на решетке гриль или сковороде до румяной со всех сторон корочки либо отварить. Колбасное изделие отлично сочетается с кашей, отварным картофелем, макаронами и другим гарниром, а дополняют сосиски кетчуп, майонез, зелень и огурцы. Ежедневно более полумиллиона москвичей и жителей области покупают к завтраку, обеду и ужину рублёвскую мясную продукцию. МПЗ Рублевский уделяет серьезное внимание гигиене производства, чистоте сырья и качеству выпускаемой продукции. На предприятии реализовано сертифицированное управление качеством и безопасностью пищевых продуктов на основе принципов международной системы ХАССП, предусматривающей систематическую идентификацию, оценку и превентивное управление опасными факторами, существенно влияющими на безопасность продукции.",
+      "collections_line": "В подборках Вид мяса: СвининаОболочка: ИскусственнаяСпособ обработки: ВареныеСорт: КлассическиеТип продукта: СосискиВес, гр: 401 - 500Бренд: РублевскийВид упаковки: ПакетКалорийность на 100 гр, ккал: 100 - 200",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NzU5MjQvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBNTYlM0EwOS41NjI3NTUlMkIwMCUzQTAwLzE1NzU5MjRfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сосиски, сардельки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/54817-sosiski-blizhnie-gorki-molochnye-varenye-450-g",
+      "external_id": "54817",
+      "name": "Сосиски Ближние Горки Молочные вареные 450 г",
+      "price_line": "269,00 ₽ за 450 г",
+      "composition": "Свинина, говядина, вода, молоко отборное пастеризованное, порошок яичный, нитритно-посолочная смесь (соль, фиксатор окраски нитрит натрия), виноградный сахар, пряности (перец черный, перец душистый, кардамон), стабилизаторы фосфаты пищевые (пирофосфат натрия, полифосфат натрия), регулятор кислотности трифосфат натрия, антиокислитель аскорбиновая кислота, экстракты пряностей (перец черный)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сорт": "Молочные",
+        "Вид мяса": "Говядина, Свинина",
+        "Способ обработки": "Вареные",
+        "Вес": "450.0 г",
+        "Оболочка": "Искусственная",
+        "Добавки": "Пряности",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Примечание к составу": "На производстве используются: горчица, злаки, яйца, соевый белок и продукты их переработки",
+        "Условия хранения": "При температуре от 0˚С до +6˚С",
+        "Срок хранения": "20 сут",
+        "Условия хранения 2": "После вскрытия хранить при температуре от 0°С до +6°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Благодаря цельному молоку с нашей фермы Молочные сосиски имеют такой мягкий вкус и аппетитный аромат Прекрасно подходят для семейного завтрака",
+      "collections_line": "В подборках Бренд: Ближние ГоркиВид упаковки: КонтейнерТип продукта: СосискиВес, гр: 401 - 500Вид мяса: СвининаСпособ обработки: ВареныеСорт: МолочныеКалорийность на 100 гр, ккал: 201 - 300Оболочка: Искусственная",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 9,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2026-04-17",
+          "text": "Хорошие сосиски.Всегда их беру.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2026-04-14",
+          "text": "Вкусные сосиски, состав хороший. Рекомендую",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дмитрий",
+          "date": "2024-05-21",
+          "text": "Вкусные сосиски. Одни из лучших.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU0ODE3L29yaWdpbmFsLzEvMjAyNi0wNC0yMyUyMDE0JTNBMjElM0E0NS4xMDM4NjAlMkIwMCUzQTAwLzU0ODE3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сосиски, сардельки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/33917-sosiski-okraina-kroha-varenye-420-g-c64ffdc",
+      "external_id": "33917",
+      "name": "Сосиски Окраина Кроха вареные 420 г",
+      "price_line": "349,00 ₽ за 420 г",
+      "composition": "Свинина, говядина, вода, шпик, молоко цельное, яйцо куриное, белковый стабилизатор, соль, сахар, пряности, стабилизатор - пищевые фосфаты (Е450, Е452), усилитель вкуса и аромата (Е621), регулятор кислотности (Е451), антиокислитель - аскорбиновая кислота, натуральный краситель - кармин, фиксатор окраски - нитрит натрия.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сорт": "Кроха",
+        "Вид мяса": "Говядина, Свинина",
+        "Способ обработки": "Вареные",
+        "Вес": "420.0 г",
+        "Оболочка": "Искусственная",
+        "Добавки": "Пряности",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "При температуре 0°С до +6°С",
+        "Срок хранения": "25 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре 0°С до +6°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Сосиски Кроха - лакомство для детей и взрослых Сосиски Кроха - сосиски на один укус. Это своеобразный мясной попкорн, который отлично подойдет для закуски на дружескую вечеринку. Эти нежирные сосиски придутся по вкусу людям, следящим за своим здоровьем или количеством потребляемых калорий. Приготовленные из отборной свинины и нежнейшей говядины, сосиски кроха идеально сочетают в себе лучшие качества мяса: сочность и неповторимый вкус. А натуральное молоко и свежие яйца делают продукт мягким и придают нежно-сливочную нотку.",
+      "collections_line": "В подборках Вид упаковки: КонтейнерТип продукта: СосискиКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 401 - 500Способ обработки: ВареныеВид мяса: СвининаОболочка: ИскусственнаяСорт: КрохаБренд: Окраина",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 20,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Владимир",
+          "date": "2025-07-29",
+          "text": "Повелся на хорошие отзывы и довольно высокий рейтинг,и как это часто бывает, напрасно. Сосиски мне не понравилось ( не вкусные). Свинину они в них,конечно, добавили, но она скорее всего была не первой свежести, поэтому добавили приличное количество специй для удаления запаха. Моя оценка -3.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2024-05-26",
+          "text": "Самые вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2024-03-05",
+          "text": "Очень вкусные буду покупать",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzOTE3L29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDIwJTNBNDElM0E0OC4zMjU5NjYlMkIwMCUzQTAwLzMzOTE3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сосиски, сардельки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19644714-sosiski-velkom-varenye-s-syrom-450-g",
+      "external_id": "19644714",
+      "name": "Ничего не нашлось",
+      "price_line": null,
+      "composition": null,
+      "general_info": {},
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://kuper.ru/_next/static/media/logo_share_kuper.48436a09.png"
+      ],
+      "categories": [],
+      "store_name": null,
+      "store_names": []
+    },
+    {
+      "product_url": "https://kuper.ru/products/27075-sosiski-rublevskiy-venskie-varenye-330-g",
+      "external_id": "27075",
+      "name": "Сосиски Рублевский Венские вареные 330 г",
+      "price_line": "239,00 ₽ за 330 г",
+      "composition": "Говядина, свинина, вода, белковый стабилизатор, молоко сухое цельное, яйцо куриное, посолочная смесь (соль пищевая, фиксатор окраски нитрит натрия), молочный белок, регулятор кислотности трифосфат натрия, стабилизатор пирофосфат натрия, антиокислитель аскорбиновая кислота, пряности и их экстракты (перец черный и белый, мускатный орех), сахар, усилителъ вкуса и аромата: глутамат натрия, загуститель альгинат натрия, уплотнитель сульфат кальция, животный белок, пищевой краситель (кармин)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сорт": "Венские",
+        "Вид мяса": "Говядина, Свинина",
+        "Способ обработки": "Вареные",
+        "Вес": "330.0 г",
+        "Оболочка": "Натуральная",
+        "Добавки": "Пряности",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "При температуре от 0°С до +6°С",
+        "Срок хранения": "20 сут",
+        "Условия хранения 2": "После вскрытия хранить при температуре от 0°С до +6°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "История сосисок, какими мы их сегодня знаем, началась именно в Вене в начале 19 века Рублевские Венские продолжают традиции классических сосисок, сделанных из смеси говядины и свинины с добавлением небольшого количества пряностей",
+      "collections_line": "В подборках Вид упаковки: КонтейнерТип продукта: СосискиКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 301 - 400Вид мяса: СвининаСпособ обработки: ВареныеБренд: РублевскийОболочка: НатуральнаяСорт: Венские",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 1,
+        "best_rating": 2,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Алла",
+          "date": "2023-09-28",
+          "text": "Обман! В описании товара указано, что в составе на первом месте по соотношению говядина, по этому принципу и выбирала, а по факту на самом продукте указана в составе свинина и вода на первом месте, и только на четвертом - говядина (ещё и после стабилизатора)! К сожалению, нельзя прикрепить фото сюда",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MDc1L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTI3JTNBMjEuNDI4MjM1JTJCMDAlM0EwMC8yNzA3NV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сосиски, сардельки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/29659-sosiski-klinskiy-molochnye-varenye-750-g-0408508",
+      "external_id": "29659",
+      "name": "Сосиски Клинский Молочные вареные ~750 г",
+      "price_line": "606,75 ₽ за 750 г",
+      "composition": "Свинина, говядина, вода, меланж яичный, молоко сухое, посолочная смесь (соль, фиксатор окраски нитрит натрия), черный перец, душистый перец, мускатный орех, регуляторы кислотности пирофосфат натрия, трифосфат натрия, ацетат натрия, цитрат натрия, антиокислитель аскорбиновая кислота",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сорт": "Молочные",
+        "Вид мяса": "Говядина, Свинина",
+        "Способ обработки": "Вареные",
+        "Вес": "750.0 г",
+        "Оболочка": "Искусственная",
+        "Добавки": "Без добавок",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от 0°С до +6°С",
+        "Срок хранения": "10 мес",
+        "Условия хранения 2": "После вскрытия хранить при температуре от 0°С до +6°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Сосиски Молочные производят в строгом соответствии с ГОСТ и используют только сырье наивысшего качества — отборную свинину и говядину, коровье молоко, куриные яйца, черный и душистый перец и мускатный орех",
+      "collections_line": "В подборках Вид упаковки: ПакетКалорийность на 100 гр, ккал: 201 - 300Вид мяса: СвининаСпособ обработки: ВареныеСорт: МолочныеТип продукта: СосискиВес, гр: 701 - 1000Оболочка: ИскусственнаяБренд: Клинский",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Сергей",
+          "date": "2025-06-09",
+          "text": "Очень хорошие сосиски, одни из лучших. Похожи на качественные советские. Рекомендую.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-02-12",
+          "text": "Одни из любимых сосисок. Оч вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI5NjU5L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTI5JTNBMDEuODgwMDM5JTJCMDAlM0EwMC8yOTY1OV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сосиски, сардельки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/73340-sosiski-myasnoy-dom-borodina-molochnye-480-g-922c3d8",
+      "external_id": "73340",
+      "name": "Сосиски Мясной дом Бородина Молочные 480 г",
+      "price_line": "295,00 ₽ за 480 г",
+      "composition": "свинина, говядина, вода, меланж яичный, молоко сухое, соль, регуляторы кислотности трифосфат и пирофосфат натрия, сахар, перец черный, кардамон, перец душистый, антиокислитель аскорбиновая кислота, нитритно-посолочная смесь (соль, фиксатор окраски нитрит натрия)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сорт": "Молочные",
+        "Вид мяса": "Говядина, Свинина",
+        "Способ обработки": "Вареные",
+        "Вес": "480.0 г",
+        "Оболочка": "Искусственная",
+        "Добавки": "Пряности",
+        "Вид упаковки": "Вакуумная упаковка",
+        "Примечание к составу": "продукт может содержать следы орехов, сельдерея, горчицы",
+        "Условия хранения": "при температуре от 0°С до +6°С",
+        "Срок хранения": "1 мес",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от 0°С до +6°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Мягкий молочный аромат, нежная текстура, легкий запах изысканных специй, натуральный мясной вкус. Сосиски Молочные — вкус, знакомый с детства, совершенно свободный от вредных добавок.",
+      "collections_line": "В подборках Бренд: Мясной Дом БородинаТип продукта: СосискиВид мяса: СвининаСпособ обработки: ВареныеСорт: МолочныеВид упаковки: ВакуумнаяКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 401 - 500Оболочка: Искусственная",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 12,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Виктор",
+          "date": "2024-10-23",
+          "text": "Только их и беру уже который год. Хорошо себя показывают даже при варке в замороженном виде. Когда срок подходит, не выкидываю, а кладу в заморозку😉",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2024-09-12",
+          "text": "Свежие, вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Любовь",
+          "date": "2024-05-29",
+          "text": "Взрослые дети (по 22 года) сказали, что теперь они знают, что сосиски бывают вкусными, и раньше они всегда ели что-то не то🤣🤣🤣🙈.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzczMzQwL29yaWdpbmFsLzEvMjAyNi0wNC0wNyUyMDE1JTNBMjYlM0EwMS45OTM2MTglMkIwMCUzQTAwLzczMzQwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сосиски, сардельки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20334179-sosiski-myasnitskiy-ryad-venskie-varenye-1-kg-960b145",
+      "external_id": "20334179",
+      "name": "Сосиски Мясницкий Ряд Венские вареные ~1 кг",
+      "price_line": "399,00 ₽ за 1 кг",
+      "composition": "Свинина, говядина, вода, стабилизатор белковый, молоко сухое обезжиренное, животный белок, нитритная соль (соль поваренная, фиксатор окраски (нитрит натрия)), меланж сухой яичный, стабилизаторы (Е450, Е452, Е341), регулятор кислотности (Е 451, Е575, Е333), специи (перец, мацис, мускат, чеснок), усилитель вкуса и аромата (глутамат натрия 1-замещенный), антиокислители (изоаскорбиновая кислота, изоаскорбат натрия), эмульгатор (Е471), белок пшеничный, загуститель (Е401), волокно пищевое инулин, глюкоза, красный перец, краситель (кармины).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сорт": "Венские",
+        "Вид мяса": "Говядина, Свинина",
+        "Способ обработки": "Вареные",
+        "Вес": "1.0 кг",
+        "Оболочка": "Натуральная",
+        "Добавки": "Без добавок",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от 0°С до +6°С",
+        "Срок хранения": "1 мес",
+        "Условия хранения 2": "При температуре от 0°С до +6°С и относительной влажности воздуха 75-78%",
+        "Срок хранения 2": "5 сут"
+      },
+      "description": "Сосиски обладают оригинальным вкусом сладковатым и острым одновременно. Натуральная проницаемая оболочка позволяет дыму проникать в продукт, придавая ему вкус и аромат натурального копчения.",
+      "collections_line": "В подборках Тип продукта: СосискиОболочка: НатуральнаяСпособ обработки: ВареныеКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 701 - 1000Вид мяса: СвининаСорт: ВенскиеБренд: Мясницкий РядВид упаковки: Пакет",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMzM0MTc5L29yaWdpbmFsLzEvMjAyNS0xMi0xOSUyMDExJTNBNTAlM0EyMy40Mjg4MTQlMkIwMCUzQTAwLzIwMzM0MTc5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сосиски, сардельки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15161244-kolbaski-remit-myunhenskie-belye-varenye-400-g-2f0cc9f",
+      "external_id": "15161244",
+      "name": "Колбаски Ремит Мюнхенские белые вареные 400 г",
+      "price_line": "299,00 ₽ за 400 г",
+      "composition": "Свинина, вода, шпик, соль, пшеничные волокна, стабилизатор дигидропирофосфат натрия), пряности (горчица, перец черный, лук, куркума), сахар, зелень петрушки, лук репчатый, загуститель трагакант камедь, регулятор кислотности лимонная кислота, антиокислитель, аскорбиновая кислота, консервант сорбат калия, экстракты пряностей (мускатный цвет, перец, лимон).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сорт": "Мюнхенские",
+        "Вид мяса": "Свинина",
+        "Способ обработки": "Вареные",
+        "Вес": "400.0 г",
+        "Оболочка": "Натуральная",
+        "Добавки": "Пряности",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Производится на предприятии, где также используются горчица, молоко, орехи, пшеница, сельдерей, соя и яйца.",
+        "Условия хранения": "При температуре 0°С до +6°С",
+        "Срок хранения": "1 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре 0°С до +6°С и относительной влажности воздуха не более 75%",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Уж если и мечтать о путешествиях по Баварии, так под аккомпанемент Белых Мюнхенских колбасок. Аутентичный нежнейший вкус. А если добавить сладкую горчицу, то погружение в атмосферу немецкого ресторана обеспечено!",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 201 - 300Вес, гр: 301 - 400Вид мяса: СвининаБренд: РемитОболочка: НатуральнаяСпособ обработки: ВареныеСорт: МюнхенскиеВид упаковки: ПакетТип продукта: Колбаски",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2025-06-09",
+          "text": "Вкусные. Свежие.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алексей",
+          "date": "2024-10-11",
+          "text": "Вкусные, ароматные, очень похожы на те что дают в Баварии на завтрак 😺",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MTYxMjQ0L29yaWdpbmFsLzEvMjAyNS0wNS0yNyUyMDExJTNBMDklM0E1My4xOTQwMjklMkIwMCUzQTAwLzE1MTYxMjQ0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сосиски, сардельки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15151580-sardel-ki-rublevskiy-rublevskie-govyazh-i-lyuks-varenye-400-g",
+      "external_id": "15151580",
+      "name": "Сардельки Рублевский Рублевские говяжьи люкс вареные 400 г",
+      "price_line": "349,00 ₽ за 400 г",
+      "composition": "Говядина, вода, соль, стабилизаторы Е 450-452, пряности, сахар, усилитель вкуса и запаха Е621, антиокислитель Е301, вещество, способствующее сохранению окраски Е 250, пирофосфат натрия, регулятор кислотности трифосфат натрия, антиокислители (аскорбат натрия, изоаскорбат натрия), усилитель вкуса и аромата: глутамат натрия, специи и их экстракты (чили, перец черный,мускатный цвет, тмин), сахар, пищевой краситель кармин",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сорт": "Люкс",
+        "Вид мяса": "Говядина",
+        "Способ обработки": "Вареные",
+        "Вес": "400.0 г",
+        "Оболочка": "Натуральная",
+        "Добавки": "Специи",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от 0°C до +6°C",
+        "Срок хранения": "1 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от 0°C до +6°C",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Сардельки докторские, их особенный вкус, десятки лет привлекательны для самых разных потребителей",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 100 - 200Способ обработки: ВареныеСорт: ЛюксБренд: РублевскийВид упаковки: ПакетТип продукта: СарделькиВес, гр: 301 - 400Вид мяса: ГовядинаОболочка: Натуральная",
+      "reviews_summary": {
+        "rating_value": 3.4,
+        "review_count": 3,
+        "best_rating": 3,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Константин",
+          "date": "2023-11-01",
+          "text": "Обман. Это не Люкс и не говяжьи. категория Б. В рецептуру стали добавлять куриное мясо.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2023-05-05",
+          "text": "В них теперь добавляют куриное мясо",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2022-11-24",
+          "text": "На любителя",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MTUxNTgwL29yaWdpbmFsLzEvMjAyNi0wMy0yMyUyMDA3JTNBMDYlM0ExMi44Mzg1MjUlMkIwMCUzQTAwLzE1MTUxNTgwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сосиски, сардельки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/33915-sosiski-okraina-molochnye-varenye-420-g-e57d77d",
+      "external_id": "33915",
+      "name": "Сосиски Окраина Молочные вареные 420 г",
+      "price_line": "439,00 ₽ за 420 г",
+      "composition": "Свинина, говядина, вода, молоко цельное, яйцо куриное, соль, пряности, сахар, стабилизатор - пищевые фосфаты (Е450, Е452), усилитель вкуса и аромата (Е621), регулятор кислотности (Е451), антиокислитель - аскорбиновая кислота, фиксатор окраски - нитрит натрия",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сорт": "Молочные",
+        "Вид мяса": "Говядина, Свинина",
+        "Способ обработки": "Вареные",
+        "Вес": "420.0 г",
+        "Оболочка": "Искусственная",
+        "Добавки": "Пряности",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "При температуре от 0°С до +6°С",
+        "Срок хранения": "25 сут",
+        "Условия хранения 2": "После вскрытия хранить при температуре от 0°С до +6°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Молочные сосиски с непередаваемым вкусом В основе молочных сосисок охлажденная свинина, отборная говядина, пряности, настоящее коровье молоко и куриные яйца Благодаря последним продукт имеет нежную консистенцию и насыщенный молочный вкус, а оболочка придает ему умеренные нотки копчения Нежные молочные сосиски можно есть просто так: с любым гарниром или хлебом",
+      "collections_line": "В подборках Вид упаковки: КонтейнерКалорийность на 100 гр, ккал: 201 - 300Оболочка: ИскусственнаяСпособ обработки: ВареныеБренд: ОкраинаТип продукта: СосискиВес, гр: 401 - 500Вид мяса: СвининаСорт: Молочные",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Марина",
+          "date": "2025-08-27",
+          "text": "Очень вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2024-08-31",
+          "text": "Отличные сосиски. Семье только они нравятся.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Мария",
+          "date": "2024-02-26",
+          "text": "Отличные сосиски, вкуснее пока не нашла! Бабушка 82 лет сказала «как раньше». Никаких посторонних привкусов, дети едят с удовольствием.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzOTE1L29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDIwJTNBNDElM0E0Mi4wOTY5MTIlMkIwMCUzQTAwLzMzOTE1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сосиски, сардельки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/26832846-sosiski-blizhnie-gorki-molochnye-klassicheskie-varenye-450-g-fc53811",
+      "external_id": "26832846",
+      "name": "Сосиски Ближние Горки Молочные Классические вареные 450 г",
+      "price_line": "296,00 ₽ за 450 г",
+      "composition": "Свинина, вода, мясо птицы механической обвалки, жир-сырец свиной, белковый стабилизатор, говяжий стабилизатор, молоко сухое обезжиренное, крахмал картофельный, нитритно-посолочная смесь (соль, фиксатор окраски - нитрит натрия), меланж яичный, сахар, пряности, экстракты пряностей (с сельдереем), стабилизаторы - пирофосфат натрия, полифосфат натрия; регуляторы кислотности - трифосфат натрия 5-замещенный, диацетат натрия, цитрат натрия 3-замещенный; антиокислители - аскорбиновая кислота.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сорт": "Молочные",
+        "Вид мяса": "Птица, Свинина",
+        "Способ обработки": "Вареные",
+        "Вес": "450.0 г",
+        "Оболочка": "Искусственная",
+        "Добавки": "Без добавок",
+        "Вид упаковки": "Газонаполненная упаковка",
+        "Условия хранения": "При температуре от 0˚С до +6˚С",
+        "Срок хранения": "20 сут",
+        "Условия хранения 2": "После вскрытия хранить при температуре от 0°С до +6°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Сосиски Молочные Классические порадуют настоящим мясным вкусом и удивят своей очаровательной упитанностью, плотностью. Упитанные, но совсем нежирные сосиски еще никого не оставили равнодушными. Особенно хороши в обжаренном виде. Их можно подавать как угощение на мероприятиях, готовить на гриле или варить в качестве основного или второго блюда.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 201 - 300Вес, гр: 401 - 500Оболочка: ИскусственнаяСорт: МолочныеБренд: Ближние ГоркиВид упаковки: ГазонаполненнаяТип продукта: СосискиВид мяса: СвининаСпособ обработки: Вареные",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2ODMyODQ2L29yaWdpbmFsLzEvMjAyNC0wNC0wOVQxNiUzQTQ3JTNBNTAuMDY0NDE5JTJCMDAlM0EwMC8yNjgzMjg0Nl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сосиски, сардельки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19622506-sosiski-velkom-molochnye-450-g",
+      "external_id": "19622506",
+      "name": "Сосиски Велком Молочные 450 г",
+      "price_line": "429,00 ₽ за 450 г",
+      "composition": "Свинина, говядина, вода, меланж яичный, молоко сухое, соль, стабилизаторы фосфаты пищевые, сахар, экстракты черного перца, кориандра, усилитель вкуса и аромата глутамат натрия, антиокислитель аскорбиновая кислота, фиксатор окраски нитрит натрия.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сорт": "Молочные",
+        "Вид мяса": "Свинина",
+        "Способ обработки": "Охлажденные",
+        "Вес": "450.0 г",
+        "Оболочка": "Искусственная",
+        "Добавки": "Без добавок",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше +6°С",
+        "Срок хранения": "1 мес",
+        "Условия хранения 2": "При температуре +4(±2)°С",
+        "Срок хранения 2": "7 сут"
+      },
+      "description": "Классические сосиски, приготовленные по рецептуре ГОСТ, идеальное сочетание неизменно высокого качества и неповторимого вкуса от Велком. Оптимальный вес делает этот продукт удобным для перекуса, завтрака или ужина в небольшой семье.",
+      "collections_line": "В подборках Оболочка: ИскусственнаяБренд: ВелкомКалорийность на 100 гр, ккал: 201 - 300Способ обработки: ВареныеСорт: МолочныеВид упаковки: ПакетТип продукта: СосискиВес, гр: 401 - 500Вид мяса: Свинина",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 10,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Екатерина",
+          "date": "2024-01-20",
+          "text": "Самые вкусные сосиски. В меру соли и специй, плотненькие. Дети едят только их",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2023-11-30",
+          "text": "Хорошие сосиски.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2023-08-10",
+          "text": "Очень понравились шпицам💋🐾",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NjIyNTA2L29yaWdpbmFsLzEvMjAyNS0wOC0yOSUyMDE0JTNBMTIlM0E0OS4zMzIxMzYlMkIwMCUzQTAwLzE5NjIyNTA2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сосиски, сардельки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16191031-sardel-ki-dymov-svinye-varenye-920-g",
+      "external_id": "16191031",
+      "name": "Сардельки Дымов Свиные вареные 920 г",
+      "price_line": "672,99 ₽ за 920 г",
+      "composition": "Свинина, вода, белковый стабилизатор, соль, специи (перец белый, кориандр), сахар, чеснок, регуляторы кислотности ( трифосфат калия, ацетат натрия, цитрат натрия), антиокислитель (аскорбиновая кислота), стабилизатор (пирофосфат натрия), усилитель вкуса и аромата (глутамат натрия), фиксатор окраски (нитрит натрия)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сорт": "Свиные",
+        "Вид мяса": "Свинина",
+        "Способ обработки": "Вареные",
+        "Вес": "920.0 г",
+        "Оболочка": "Натуральная",
+        "Добавки": "Чеснок",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от 0°С до +6°С",
+        "Срок хранения": "30 сут"
+      },
+      "description": "Свиные сардельки — это сытное, а самое главное, быстрое блюдо. Они выполнены их в строгом соответствии с ГОСТ из отборной свинины, чтобы получить такой любимый многими вкус. Благодаря натуральной проницаемой оболочке и копчению на натуральной буковой щепе эти сардельки приобретают аппетитный аромат. Свиные сардельки — универсальное блюдо: их можно отварить или пожарить, добавить к яичнице или омлету. Особенно вкусно добавить их к солянке или к немецко-польскому рагу бигусу с тушеной капустой и другими копченостями. Белый перец и чеснок придадут блюду особый аромат и пряную нотку.",
+      "collections_line": "В подборках Тип продукта: СарделькиВес, гр: 701 - 1000Вид мяса: СвининаСпособ обработки: ВареныеСорт: СвиныеВид упаковки: ПакетКалорийность на 100 гр, ккал: 301 - 400Особенности: КошерныйОболочка: НатуральнаяБренд: Дымов",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2024-02-03",
+          "text": "Очень вкусные, сочные, специй в меру. Буду брать ещё. Рекомендую.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2023-08-12",
+          "text": "Консистенция плотная, это порадовало. Отличные сардельки.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Софья",
+          "date": "2023-07-14",
+          "text": "Я бы поставила 10 баллов.очень вкусные.на мой взгляд Дымов,самая вкусная продукция.. спасибо производителю",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MTkxMDMxL29yaWdpbmFsLzEvMjAyMy0xMS0zMFQxOCUzQTUzJTNBNDEuODUzMzcyJTJCMDAlM0EwMC8xNjE5MTAzMV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сосиски, сардельки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/27037-sosiski-dymov-bavarskie-varenye-600-g-19c4cf7",
+      "external_id": "27037",
+      "name": "Сосиски Дымов Баварские вареные 600 г",
+      "price_line": "509,00 ₽ за 600 г",
+      "composition": "Свинина, вода, говядина, белковый стабилизатор, соль, молоко сухое, регуляторы кислотности (трифосфат натрия, ацетат натрия, цитрат натрия), специи (чеснок, перец белый) и экстракты специй (паприка, перец черный), усилитель вкуса и аромата (глутамат натрия), антиокислитель (аскорбиновая к-та), сахар, пищевые волокна (растительные), краситель (кармины), фиксатор окраски (нитрит натрия)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сорт": "Баварские",
+        "Вид мяса": "Говядина, Свинина",
+        "Способ обработки": "Вареные",
+        "Вес": "600.0 г",
+        "Оболочка": "Натуральная",
+        "Добавки": "Специи",
+        "Вид упаковки": "Вакуумная упаковка",
+        "Примечание к составу": "Продукт может содержать следы орехов, сои, глютена, молока, горчицы и сельдерея",
+        "Условия хранения": "При температуре от 0°С до +6°С",
+        "Срок хранения": "1 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от 0°C до +6°C",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Баварские сосиски отлично подойдут для отдыха на природе, благодаря съедобной оболочке их можно пожарить на открытом огне или гриле и подать с горчицей и соусом барбекю Их также легко приготовить дома Баварские сосиски хорошо сочетаются с традиционными немецкими гарнирами: картофельным салатом и тушеной капустой",
+      "collections_line": "В подборках Бренд: ДымовВид упаковки: ВакуумнаяТип продукта: СосискиКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 501 - 700Сорт: БаварскиеВид мяса: ГовядинаОболочка: НатуральнаяСпособ обработки: Вареные",
+      "reviews_summary": {
+        "rating_value": 3.9,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Эдуард",
+          "date": "2024-04-25",
+          "text": "в описании в приложении не указана курица в составе",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2023-10-22",
+          "text": "Вкусные ! Дети их особенно любят. Оболочка не чистится, но она ведь и должна быть у Баварских сосисек. Советую всем. Дымов лучшая продукция!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2023-04-20",
+          "text": "Не почистить, - очень плохо отходит оболочка. И вкус не понравился.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MDM3L29yaWdpbmFsLzEvMjAyNS0xMS0yNSUyMDA3JTNBMTQlM0ExNC4zNDA2MjclMkIwMCUzQTAwLzI3MDM3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сосиски, сардельки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/119404-sosiski-vyazanka-slivushki-varyonye-450-g-7248006",
+      "external_id": "119404",
+      "name": "Сосиски Вязанка Сливушки варёные 450 г",
+      "price_line": "199,99 ₽ за 450 г",
+      "composition": "Свинина, филе куриных грудок, говядина, вода питьевая, сливки сухие, белковый стабилизатор свиной, молоко коровье сухое, смесь посолочно-нитритная (соль, фиксатор окраски: нитрит натрия), соль, стабилизаторы (пирофосфаты, полифосфаты), регулятор кислотности: трифосфаты, загустители (ксантановая камедь, каррагинан из водорослей Euchema, агар), виноградный сахар, натуральные пряности и экстракты пряностей, антиокислители (аскорбиновая кислота, лимонная кислота), краситель: кармины",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сорт": "Сливушки",
+        "Вид мяса": "Курица, Говядина, Свинина",
+        "Способ обработки": "Вареные",
+        "Вес": "450.0 г",
+        "Оболочка": "Искусственная",
+        "Добавки": "Пряности",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Примечание к составу": "С заботой о вашем здоровье считаем важным предупредить, что продукт может содержать следы горчицы, злаков, содержащих глютен и клетчатку, сельдерея, сои, яиц и продуктов их переработки",
+        "Условия хранения": "При температуре от 0°С до +6°С",
+        "Срок хранения": "45 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от 0°C до +6°C",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Сосиски без жгучих специй, в них волшебно связаны сливки и натуральное мясо, поэтомуСливушки такие нежные! Особенно понравятся детям!",
+      "collections_line": "В подборках Бренд: ВязанкаВид упаковки: КонтейнерВес, гр: 401 - 500Оболочка: ИскусственнаяСорт: СливушкиТип продукта: СосискиКалорийность на 100 гр, ккал: 100 - 200Вид мяса: ГовядинаСпособ обработки: Вареные",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 14,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2025-02-04",
+          "text": "Вкус у сосисок чудесный, такой нежный и в тоже самое время мясной. Закажу еще, как эти съедим.)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Андрей",
+          "date": "2024-01-29",
+          "text": "Самые лучшие",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExOTQwNC9vcmlnaW5hbC8xLzIwMjYtMDEtMjQlMjAwOCUzQTI2JTNBMTcuMDkwMDM4JTJCMDAlM0EwMC8xMTk0MDRfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сосиски, сардельки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20447250-mayonez-ya-lyublyu-gotovit-moskovskiy-provansal-klassicheskiy-67-700-ml-f72ce14",
+      "external_id": "20447250",
+      "name": "Майонез Я люблю готовить Московский Провансаль классический 67% 700 мл",
+      "price_line": "189,00 ₽ за 700 мл",
+      "composition": "Масло подсолнечное рафинированное дезодорированное, вода питьевая, сахар, яичный желток, соль, уксус, стабилизатор ксантановая камедь, эфирное масло горчичное, натуральный краситель каротины.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Классический",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Объем": "700.0 мл",
+        "Вид упаковки": "Дой-пак",
+        "Примечание к составу": "Может содержать следы продуктов переработки молока.",
+        "Условия хранения": "При температуре от 0°С до +10°С",
+        "Срок хранения": "4,0 мес",
+        "Условия хранения 2": "При температуре от +10°С до +18°С",
+        "Срок хранения 2": "2 мес"
+      },
+      "description": "Только натуральные ингредиенты. Собственное чистое масло в составе. Обладает приятным запахом, густой консистенцией и идеально сбалансированной текстурой, благодаря строго продуманному количеству желтка, масла, уксуса и специй. Эталон вкуса настоящего Провансаля. Производится в соответствии с уникальной рецептурой и традициями известного производителя.",
+      "collections_line": "В подборках Вид упаковки: Дой-пакВид майонеза: КлассическийБренд: Я люблю готовитьКалорийность на 100 гр, ккал: 601 - 700Тип продукта: МайонезЖирность, %: 60 - 69,99",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNDQ3MjUwL29yaWdpbmFsLzEvMjAyNS0xMi0yMCUyMDEyJTNBMzglM0EwMC44NDI3MTglMkIwMCUzQTAwLzIwNDQ3MjUwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/18265306-mayonez-sloboda-olivkovyy-67-200-ml",
+      "external_id": "18265306",
+      "name": "Майонез Слобода Оливковый 67% 200 мл",
+      "price_line": "65,90 ₽ за 200 г",
+      "composition": "Подсолнечное и оливковое масла, вода, сахар, яичный желток, соль поваренная, лимонный сок, уксус, горчичное масло.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Оливковый",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Вес": "200.0 г",
+        "Объем": "200.0 мл",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "При температуре от 0°С до +10°С",
+        "Срок хранения": "3 мес",
+        "Условия хранения 2": "При температуре +10°С до +18°С",
+        "Срок хранения 2": "45 сут",
+        "Условия хранения 3": "После вскрытия упаковки хранить при температуре +4(±2)°С"
+      },
+      "description": "Благородный вкус и изысканный аромат с тонким и изящным оттенком настоящего испанского оливкового масла.",
+      "collections_line": "В подборках Вид упаковки: Дой-пакКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 101 - 200Бренд: СлободаТип продукта: МайонезЖирность, %: 60 - 69,99Вид майонеза: Оливковый",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4MjY1MzA2L29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDE1JTNBNTElM0E0MS4wOTIyNDAlMkIwMCUzQTAwLzE4MjY1MzA2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/43187-mayonez-sloboda-postnyy-56-200-ml",
+      "external_id": "43187",
+      "name": "Майонез Слобода Постный 56% 200 мл",
+      "price_line": "55,00 ₽ за 200 мл",
+      "composition": "подсолнечное масло, вода, сахар, соль поваренная, растительный белок, уксус, горчичное масло",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Постный",
+        "Добавки": "Без добавок",
+        "Жирность": "56 %",
+        "Объем": "200.0 мл",
+        "Вид упаковки": "Дой-пак",
+        "Примечание к составу": "Не содержит продуктов животного происхождения.",
+        "Условия хранения": "При температуре от 0°С до +10°С",
+        "Срок хранения": "90 сут",
+        "Условия хранения 2": "При температуре от +10°С до +18°С",
+        "Срок хранения 2": "45 сут",
+        "Условия хранения 3": "После вскрытия хранить при температуре +4(±2)°С"
+      },
+      "description": "Слобода Постный — это альтернативная версия традиционного соуса, который идеально подойдет для всех, кто придерживается постной или вегетарианской диеты. Слегка облегченный, но все с тем же привычным вкусом, майонез Постный приготовлен исключительно на основе растительных ингредиентов. Майонез Слобода Постный прекрасно подходит для заправки салатов, гармонирует с печеным картофелем и другими овощами, а также является идеальной основой домашних заправок и маринадов. У Слободы есть предложение для каждого! Слобода — бренд, который знают и любят многие россияне уже на протяжении 30 лет. Все продукты «Слобода» отличаются настоящим вкусом и неизменным высоким качеством. Они не просто соответствуют ГОСТу, а обладают настоящей силой природы и производятся с заботой о будущем!",
+      "collections_line": "В подборках Вид упаковки: Дой-пакОбъём, л: До 0,33Тип продукта: Растительный аналог майонезаКалорийность на 100 гр, ккал: 501 - 600Бренд: Слобода",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQzMTg3L29yaWdpbmFsLzEvMjAyNi0wNC0wOSUyMDEwJTNBNTglM0EyMC40NDUxMjMlMkIwMCUzQTAwLzQzMTg3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Растительные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/30145-mayonez-hellmann-s-nastoyaschiy-78-944-g",
+      "external_id": "30145",
+      "name": "Майонез Hellmann's Настоящий 78% 944 г",
+      "price_line": "659,00 ₽ за 944 г · Выгодная упаковка",
+      "composition": "Масло подсолнечное, вода, яичный желток, уксус столовый, сахар, соль, ароматизаторы: горчицы, паприки натуральный; сок лимонный, антиокислитель Е385, краситель каротин.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Классический",
+        "Добавки": "Без добавок",
+        "Жирность": "78 %",
+        "Вес": "944.0 г",
+        "Объем": "1.0 л",
+        "Вид упаковки": "Пластиковое ведро",
+        "Аннотация к содержанию углеводов": "в том числе сахарозы 1,5 г",
+        "Условия хранения": "При температуре 0°C до +10°C",
+        "Срок хранения": "5 мес",
+        "Условия хранения 2": "При температуре от +10°С до +18°С",
+        "Срок хранения 2": "3 мес"
+      },
+      "description": "Майонез премиум-класса для авторских блюд любой сложности; натуральные ингредиенты (масло подсолнечное, яичные желтки, уксус столовый, специи); густая консистенция (78%), идеально запекается, ровно обволакивает ингредиенты блюд, не отсекается, держит форму, хорошо смешивается с молочными продуктами, водой и другими жидкостями; универсальность применения: подходит для запекания, заправки салатов, как основа для соусов, для бургеров, сэндвичей.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 701 - 800Вес, гр: 701 - 1000Вид майонеза: КлассическийВид упаковки: Пластиковое ведроТип продукта: МайонезЖирность, %: 70 - 79,99Бренд: Hellmann's",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 10,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2025-03-14",
+          "text": "Самый классный в мире майо!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2025-03-01",
+          "text": "Майонез покупаем для салатов два раза в год - к новому году и к 8 марта. Остальное время ПП. Покупаем много лет только этот. Вкус, качество на высоте.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-19",
+          "text": "Насыщенный вкус с выраженным оттенком горчицы. Отличный майонез!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwMTQ1L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTI5JTNBMTEuMzk1MTA0JTJCMDAlM0EwMC8zMDE0NV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15169978-mayonez-ya-lyublyu-gotovit-moskovskiy-provansal-klassicheskiy-67-390-ml-fe5117e",
+      "external_id": "15169978",
+      "name": "Майонез Я люблю готовить Московский провансаль Классический 67% 390 мл",
+      "price_line": "103,99 ₽ за 374 г",
+      "composition": "Масло подсолнечное, вода, сахар, яичный желток, соль, уксус, эфирное масло горчичное, краситель каротины.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Провансаль",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Вес": "374.0 г",
+        "Объем": "390.0 мл",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Дой-пак",
+        "Примечание к составу": "Может содержать следы продуктов переработки молока.",
+        "Условия хранения": "При температуре от 0°C до +10°C и относительной влажности не более 75%",
+        "Срок хранения": "4 мес",
+        "Условия хранения 2": "При температуре от +10°C до +18°C и относительной влажности не более 75%",
+        "Срок хранения 2": "2 мес",
+        "Условия хранения 3": "После вскрытия хранить при температуре от +2°С до +6°С"
+      },
+      "description": "Майонез Классический 67% марки Московский провансаль должен быть на кухне у каждого. Ведь блюда, приготовленные с добавлением этого универсального соуса, становятся ярче и богаче. Он отлично подходит для заправки как супов, так и салатов. Кроме того, майонез станет прекрасной основой для маринадов. А вкусу вареников с картофелем и грибами придаст сбалансированность и полноту.",
+      "collections_line": "В подборках Вид упаковки: Дой-пакКалорийность на 100 гр, ккал: 601 - 700Тип продукта: МайонезЖирность, %: 60 - 69,99Бренд: Я люблю готовитьВес, гр: 301 - 400Вид майонеза: Провансаль",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Альбина",
+          "date": "2025-01-17",
+          "text": "Раньше продавался в стеклянных баночках, вкусный и по сей день!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Зинфира",
+          "date": "2024-03-30",
+          "text": "Всегда этот майонез был лучший для салата идеально!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MTY5OTc4L29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDE1JTNBNTIlM0E1Ny4yNjAyNDklMkIwMCUzQTAwLzE1MTY5OTc4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/37744942-mayonez-sloboda-na-perepelinyh-yaytsah-67-700-ml",
+      "external_id": "37744942",
+      "name": "Майонез Слобода на перепелиных яйцах 67% 700 мл",
+      "price_line": "249,00 ₽ за 700 мл",
+      "composition": "подсолнечное и оливковое масла, вода, продукты яичные (яичный желток, меланж из перепелиных яиц), сахар, соль поваренная, уксус, экстракт паприки, горчичное масло",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "На перепелиных яйцах",
+        "Добавки": "Перепелиные яйца",
+        "Жирность": "67 %",
+        "Объем": "700.0 мл",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "при температуре от +5°С до +20°С",
+        "Срок хранения": "1 мес"
+      },
+      "description": "Слобода На Перепелиных Яйцах — классический майонез, дополненный пользой перепелиных яиц. В состав майонеза входят только натуральные ингредиенты, а свежие яичные желтки в рецептуре делают Слободу такой уникальной и неповторимой. Майонез на перепелиных яйцах обладает идеально сбалансированным вкусом и станет отличным дополнением к вашим любимым блюдам. Используйте его в качестве заправки для салата, маринада для рыбы и мяса, добавляйте в любимые бутерброды. Слобода объединяет вкус и пользу в одном продукте! Слобода — бренд, который знают и любят многие россияне уже на протяжении 30 лет. Все продукты «Слобода» отличаются настоящим вкусом и неизменным высоким качеством. Они не просто соответствуют ГОСТу, а обладают настоящей силой природы и производятся с заботой о будущем!",
+      "collections_line": "В подборках Вид упаковки: Дой-пакТип продукта: МайонезБренд: СлободаКалорийность на 100 гр, ккал: 601 - 700Жирность, %: 60 - 69,99Вид майонеза: На перепелиных яйцах",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2025-09-29",
+          "text": "Мой любимый майонез, беру всегда",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2025-07-29",
+          "text": "Регулярно беру для приготовления домашних соусов — вкус насыщенный и натуральный.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM3NzQ0OTQyL29yaWdpbmFsLzEvMjAyNi0wMi0xMSUyMDE1JTNBMDYlM0EwMy45OTIxNDclMkIwMCUzQTAwLzM3NzQ0OTQyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/208442-mayonez-pechagin-professional-67-760-g",
+      "external_id": "208442",
+      "name": "Майонез Pechagin Professional 67% 760 г",
+      "price_line": "189,00 ₽ за 760 г",
+      "composition": "Масло подсолнечное рафинированное дезодорированное, вода, яичный желток, соль поваренная пищевая, загуститель крахмал картофельный (Е1414), регуляторы кислотности (уксусная кислота, лимонная кислота), натуральные стабилизаторы (ксантановая камедь, гуаровая камедь), консерванты (сорбат калия, бензоат натрия), подсластитель Сладин (Сахар, Е954, Е952), эфирное масло горчицы, антиокислитель (Е385), натуральный краситель бета-каротин.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Классический",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Вес": "760.0 г",
+        "Вид упаковки": "Дой-пак",
+        "Примечание к составу": "Без ГМО",
+        "Условия хранения": "При температуре от 0°С до +10°С",
+        "Срок хранения": "4 мес",
+        "Условия хранения 2": "При температуре от +10°С до +14°С",
+        "Срок хранения 2": "120 сут",
+        "Условия хранения 3": "При температуре от +14°С до +18°С",
+        "Срок хранения 3": "30 сут"
+      },
+      "description": "Традиционный холодный соус с массовой долей жирности 67%. Предназначен в качестве заправки к салатам, приправы для горячих и холодных блюд. Майонез для профессионального использования в удобной упаковке.",
+      "collections_line": "В подборках Вес, гр: 701 - 1000Жирность, %: 60 - 69,99Вид майонеза: КлассическийБренд: Pechagin ProfessionalВид упаковки: Дой-пакКалорийность на 100 гр, ккал: 601 - 700Тип продукта: Майонез",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2026-01-14",
+          "text": "Нам нравится, в меру и соли и сахара. Постоянно приобретаем, часто скидка в Метро.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2025-02-23",
+          "text": "Очень хороший!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Нина",
+          "date": "2023-12-09",
+          "text": "очень хороший майонез",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwODQ0Mi9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E0NyUzQTU4LjgwMjY5OSUyQjAwJTNBMDAvMjA4NDQyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/133920-mayonez-sloboda-olivkovyy-67-800-ml-0e7d9e1",
+      "external_id": "133920",
+      "name": "Майонез Слобода Оливковый 67% 800 мл",
+      "price_line": "241,00 ₽ за 800 мл",
+      "composition": "подсолнечное и оливковое масла, вода, сахар, яичный желток, соль поваренная, лимонный сок, уксус, горчичное масло",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Оливковый",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Объем": "800.0 мл",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "При температуре от 0°С до +10°С",
+        "Срок хранения": "90 сут",
+        "Условия хранения 2": "При температуре от +10°С до +18°С",
+        "Срок хранения 2": "45 сут"
+      },
+      "description": "Слобода Оливковый — классический майонез с добавлением масла испанских оливок. В состав майонеза входят только натуральные ингредиенты: свежие яичные желтки, отборные масла, уксус и специи. Майонез Оливковый обладает нежной кремовой текстурой и насыщенным вкусом. Он прекрасно подходит для заправки салатов, гармонирует с мясом и рыбой, а также является идеальной основой для маринадов. Попробуйте натуральный майонез Слобода и сделайте любимые блюда еще вкуснее! Слобода — бренд, который знают и любят многие россияне уже на протяжении 30 лет. Все продукты «Слобода» отличаются настоящим вкусом и неизменным высоким качеством. Они не просто соответствуют ГОСТу, а обладают настоящей силой природы и производятся с заботой о будущем!",
+      "collections_line": "В подборках Вид упаковки: Дой-пакТип продукта: МайонезВид майонеза: ОливковыйКалорийность на 100 гр, ккал: 601 - 700Жирность, %: 60 - 69,99Бренд: Слобода",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2024-12-20",
+          "text": "Слобода - это просто лучший майонез всех времён. Много лет уже не могу больше покупать никакую другую марку",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алтынай",
+          "date": "2024-03-20",
+          "text": "Вкусный и нежный майонез без горечи и других непонятных вкусов.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Людмила",
+          "date": "2024-02-24",
+          "text": "Отличный майонез. Покупаю всегда его. Рекомендую.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzMzkyMC9vcmlnaW5hbC8xLzIwMjUtMTAtMzElMjAwOCUzQTUxJTNBMjQuMDg1NjI5JTJCMDAlM0EwMC8xMzM5MjBfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/17246387-mayonez-metro-chef-provansal-78-1-kg-c922110",
+      "external_id": "17246387",
+      "name": "Майонез Metro Chef Провансаль 78% 1 кг",
+      "price_line": "283,00 ₽ за 1 кг · Выгодная упаковка",
+      "composition": "Подсолнечное масло, вода, сахар, яичный желток, соль поваренная, горчичное масло, уксус.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Провансаль",
+        "Добавки": "Без добавок",
+        "Жирность": "78 %",
+        "Вес": "1.0 кг",
+        "Объем": "1.07 л",
+        "Вид упаковки": "Пластиковое ведро",
+        "Условия хранения": "При температуре 0°С до +6°С",
+        "Срок хранения": "4 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefКалорийность на 100 гр, ккал: 701 - 800Вид упаковки: Пластиковое ведроВес, гр: 701 - 1000Тип продукта: МайонезЖирность, %: 70 - 79,99Вид майонеза: Провансаль",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 46,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2026-04-25",
+          "text": "Очень вкусный.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2026-04-18",
+          "text": "Вкусный майонез",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2026-01-13",
+          "text": "Такого вкуса и качества майонез был в далёкие восьмидесятые. Очень вкусный, очень!!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3MjQ2Mzg3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0E1Ny41OTA1OTIlMkIwMCUzQTAwLzE3MjQ2Mzg3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24880134-mayonez-sloboda-olivkovyy-67-400-ml-456f91b",
+      "external_id": "24880134",
+      "name": "Майонез Слобода Оливковый 67% 400 мл",
+      "price_line": "129,00 ₽ за 400 мл",
+      "composition": "подсолнечное и оливковое масла, вода, сахар, яичный желток, соль поваренная, лимонный сок, уксус, горчичное масло",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Оливковый",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Объем": "400.0 мл",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "При температуре от 0°С до +10°С",
+        "Срок хранения": "90 сут",
+        "Условия хранения 2": "При температуре от +10°С до +18°С",
+        "Срок хранения 2": "45 сут",
+        "Условия хранения 3": "После вскрытия упаковки хранить при температуре от 0°С до +6°С",
+        "Срок хранения 3": "15 сут"
+      },
+      "description": "Слобода Оливковый — классический майонез с добавлением масла испанских оливок. В состав майонеза входят только натуральные ингредиенты: свежие яичные желтки, отборные масла, уксус и специи. Майонез Оливковый обладает нежной кремовой текстурой и насыщенным вкусом. Он прекрасно подходит для заправки салатов, гармонирует с мясом и рыбой, а также является идеальной основой для маринадов. Попробуйте натуральный майонез Слобода и сделайте любимые блюда еще вкуснее! Слобода — бренд, который знают и любят многие россияне уже на протяжении 30 лет. Все продукты «Слобода» отличаются настоящим вкусом и неизменным высоким качеством. Они не просто соответствуют ГОСТу, а обладают настоящей силой природы и производятся с заботой о будущем!",
+      "collections_line": "В подборках Бренд: СлободаКалорийность на 100 гр, ккал: 601 - 700Вид майонеза: ОливковыйВид упаковки: Дой-пакТип продукта: МайонезЖирность, %: 60 - 69,99",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0ODgwMTM0L29yaWdpbmFsLzEvMjAyNS0wNC0wOCUyMDEwJTNBMTElM0EwNi40NDg5MTUlMkIwMCUzQTAwLzI0ODgwMTM0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/25521769-mayonez-ya-lyublyu-gotovit-chistyy-mayonez-s-limonnym-sokom-67-350-ml",
+      "external_id": "25521769",
+      "name": "Майонез Я люблю готовить Чистый майонез с лимонным соком 67% 350 мл",
+      "price_line": "129,00 ₽ за 350 г",
+      "composition": "Масло подсолнечное, вода, яичный желток, сироп агавы, соль, молочный белок, яблочный и лимонный соки, экстракт специй, эфирное масло горчичное.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Классический",
+        "Добавки": "Сок лимона",
+        "Жирность": "67 %",
+        "Вес": "350.0 г",
+        "Объем": "350.0 мл",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "При температуре от 0°С до +10°С",
+        "Срок хранения": "4 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Вес, гр: 301 - 400Тип продукта: МайонезЖирность, %: 60 - 69,99Вид майонеза: КлассическийВид упаковки: Дой-пакКалорийность на 100 гр, ккал: 601 - 700Бренд: Я люблю готовить",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Валентина",
+          "date": "2025-10-06",
+          "text": "Отличный майонез без сахара! В меру густой, в меру кислый, в меру все, будто домашний. Советую!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2025-02-11",
+          "text": "Подсела на этот мазик) Жаль, что только в Метро пока купить можно 😅",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2024-12-17",
+          "text": "Конечно для любителей майонеза \"Новосибирский\", максимально приближен вкус, на мой взгляд очень вкусный.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1NTIxNzY5L29yaWdpbmFsLzEvMjAyNi0wNC0yMyUyMDExJTNBMzglM0EzNC4yNTY3MjElMkIwMCUzQTAwLzI1NTIxNzY5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19922744-mayonez-sloboda-provansal-67-200-ml-579cd13",
+      "external_id": "19922744",
+      "name": "Майонез Слобода Провансаль 67% 200 мл",
+      "price_line": "65,90 ₽ за 200 мл",
+      "composition": "Подсолнечное масло, вода, сахар, яичный желток, соль поваренная, уксус, горчичное масло.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Провансаль",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Объем": "200.0 мл",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "При температуре от 0°С до +10°С",
+        "Срок хранения": "3 мес",
+        "Условия хранения 2": "При температуре от +10°С до +18°С",
+        "Срок хранения 2": "45 сут"
+      },
+      "description": "Традиционный подход к приготовлению майонеза Провансаль, использование исключительно натуральных ингредиентов, а также современный и изысканный дизайн делают майонез особенно аппетитным.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5OTIyNzQ0L29yaWdpbmFsLzEvMjAyNS0xMC0xMCUyMDE2JTNBMzAlM0E0MC4xMDE1NTYlMkIwMCUzQTAwLzE5OTIyNzQ0XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1170850-mayonez-mr-ricco-na-perepelinom-yaytse-67-375-g",
+      "external_id": "1170850",
+      "name": "Майонез Mr.Ricco на перепелином яйце 67% 375 г",
+      "price_line": "129,00 ₽ за 375 г",
+      "composition": "Масло подсолнечное рафинированное дезодорированное, вода, сахар, яичный желток, соль, яйца перепелиные, пищевые волокна цитрусовые, уксусная кислота, масло горчичное, каротин.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "На перепелиных яйцах",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Вес": "375.0 г",
+        "Объем": "400.0 мл",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от 0°С до +20°С",
+        "Срок хранения": "3 мес"
+      },
+      "description": "Mr.Ricco Organic — 100% натуральный продукт, из рецептуры которого полностью исключены ароматизаторы, искусственные консерванты и красители. В майонезе Mr.Ricco используется только свежее растительное масло, яйца и специи. Ингредиенты используемые в майонезе Mr.Ricco проходят многоуровневую внутреннюю систему контроля качества Био-контроль.",
+      "collections_line": "В подборках Вид упаковки: ПакетКалорийность на 100 гр, ккал: 601 - 700Вес, гр: 301 - 400Тип продукта: МайонезЖирность, %: 60 - 69,99Вид майонеза: На перепелиных яйцахБренд: Mr.Ricco",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExNzA4NTAvb3JpZ2luYWwvMS8yMDI1LTA1LTE1JTIwMTQlM0EyMiUzQTM1LjQ1MTY2OCUyQjAwJTNBMDAvMTE3MDg1MF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/17360520-mayonez-metro-chef-provansal-67-1-l",
+      "external_id": "17360520",
+      "name": "Майонез Metro Chef Провансаль 67% 1 л",
+      "price_line": "219,00 ₽ за 1 кг · Выгодная упаковка",
+      "composition": "Масло подсолнечное рафинированное дезодорированное, вода питьевая, яичный желток, соль, сахар, загуститель: E1422, E1450, регулятор кислотности уксусная кислота, стабилизаторы: ксантановая и гуаровая камеди, консерванты: сорбат калия, бензоат натрия, ароматизатор, смесь подсластителей: мальтодекстрин, сахаринат натрия, сукралоза, краситель каротины.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Провансаль",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Вес": "1.0 кг",
+        "Объем": "1.0 л",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковое ведро",
+        "Примечание к составу": "Не содержит ГМО. Может содержать следы продуктов переработки молока и горчицы.",
+        "Условия хранения": "При температуре +4(±2)°С",
+        "Срок хранения": "4 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: Пластиковое ведроКалорийность на 100 гр, ккал: 601 - 700Жирность, %: 60 - 69,99Вид майонеза: ПровансальВес, гр: 701 - 1000Тип продукта: МайонезБренд: METRO Chef",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 40,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2026-02-02",
+          "text": "Вкусный!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Станислав",
+          "date": "2025-09-23",
+          "text": "очень густой, невозможно размазать, кусками",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Галина",
+          "date": "2025-01-31",
+          "text": "Понравился,вкус настоящего,свежего майонеза.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3MzYwNTIwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0ExMC45NjM4NzAlMkIwMCUzQTAwLzE3MzYwNTIwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/31332-mayonez-sloboda-na-perepelinyh-yaytsah-67-400-ml",
+      "external_id": "31332",
+      "name": "Майонез Слобода На перепелиных яйцах 67% 400 мл",
+      "price_line": "99,99 ₽ за 400 мл",
+      "composition": "подсолнечное и оливковое масла, вода, продукты яичные (яичный желток, меланж из перепелиных яиц), сахар, соль поваренная, уксус, экстракт паприки, горчичное масло",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "На перепелиных яйцах",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Объем": "400.0 мл",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "При температуре от 0°С до +10°С",
+        "Срок хранения": "90 сут",
+        "Условия хранения 2": "При температуре от +10°С до +18°С",
+        "Срок хранения 2": "45 сут"
+      },
+      "description": "Слобода На Перепелиных Яйцах — классический майонез, дополненный пользой перепелиных яиц. В состав майонеза входят только натуральные ингредиенты, а свежие яичные желтки в рецептуре делают Слободу такой уникальной и неповторимой. Майонез на перепелиных яйцах обладает идеально сбалансированным вкусом и станет отличным дополнением к вашим любимым блюдам. Используйте его в качестве заправки для салата, маринада для рыбы и мяса, добавляйте в любимые бутерброды. Слобода объединяет вкус и пользу в одном продукте! Слобода — бренд, который знают и любят многие россияне уже на протяжении 30 лет. Все продукты «Слобода» отличаются настоящим вкусом и неизменным высоким качеством. Они не просто соответствуют ГОСТу, а обладают настоящей силой природы и производятся с заботой о будущем!",
+      "collections_line": "В подборках Бренд: СлободаТип продукта: МайонезЖирность, %: 60 - 69,99Вид майонеза: На перепелиных яйцахВид упаковки: Дой-пакКалорийность на 100 гр, ккал: 601 - 700",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 26,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Фатима",
+          "date": "2024-11-13",
+          "text": "Отличный продукт для праздничных блюд, гости оценили.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Есения",
+          "date": "2024-11-06",
+          "text": "Добавляет пикантности блюдам, особенно нравится с рыбой.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ульяна",
+          "date": "2024-11-05",
+          "text": "Нежный вкус, я в восторге",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxMzMyL29yaWdpbmFsLzEvMjAyNS0wNC0wOCUyMDEwJTNBMTAlM0E1Ny4zMzMyMDYlMkIwMCUzQTAwLzMxMzMyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/67303-mayonez-sloboda-na-perepelinyh-yaytsah-67-200-ml",
+      "external_id": "67303",
+      "name": "Майонез Слобода На перепелиных яйцах 67% 200 мл",
+      "price_line": "69,00 ₽ за 200 мл",
+      "composition": "подсолнечное и оливковое масла, вода, продукты яичные (яичный желток, меланж из перепелиных яиц), сахар, соль поваренная, уксус, экстракт паприки, горчичное масло",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "На перепелиных яйцах",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Объем": "200.0 мл",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "При температуре от 0°С до +10°С",
+        "Срок хранения": "3 мес"
+      },
+      "description": "Слобода На Перепелиных Яйцах — классический майонез, дополненный пользой перепелиных яиц. В состав майонеза входят только натуральные ингредиенты, а свежие яичные желтки в рецептуре делают Слободу такой уникальной и неповторимой. Майонез на перепелиных яйцах обладает идеально сбалансированным вкусом и станет отличным дополнением к вашим любимым блюдам. Используйте его в качестве заправки для салата, маринада для рыбы и мяса, добавляйте в любимые бутерброды. Слобода объединяет вкус и пользу в одном продукте! Слобода — бренд, который знают и любят многие россияне уже на протяжении 30 лет. Все продукты «Слобода» отличаются настоящим вкусом и неизменным высоким качеством. Они не просто соответствуют ГОСТу, а обладают настоящей силой природы и производятся с заботой о будущем!",
+      "collections_line": "В подборках Вид упаковки: Дой-пакЖирность, %: 60 - 69,99Вид майонеза: На перепелиных яйцахБренд: СлободаКалорийность на 100 гр, ккал: 601 - 700Тип продукта: Майонез",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY3MzAzL29yaWdpbmFsLzEvMjAyNi0wMi0xMSUyMDEyJTNBMzIlM0EyMC41NTIxODglMkIwMCUzQTAwLzY3MzAzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/793244-mayonez-sloboda-olivkovyy-s-maslom-extra-virgin-67-400-ml",
+      "external_id": "793244",
+      "name": "Майонез Слобода Оливковый с маслом Extra Virgin 67% 400 мл",
+      "price_line": "129,00 ₽ за 400 мл",
+      "composition": "подсолнечное масло, вода, оливковое масло extra virgin, сахар, яичный желток, соль поваренная, лимонный сок, уксус, горчичное масло",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Оливковый",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Объем": "400.0 мл",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "При температуре от 0°С до +10°С",
+        "Срок хранения": "90 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "14 сут",
+        "Условия хранения 3": "При температуре от +10°С до +18°С",
+        "Срок хранения 3": "45 сут"
+      },
+      "description": "Слобода Оливковый с маслом Extra Virgin — классический майонез с добавлением натурального оливкового масла высшего качества. Майонез Оливковый Extra Virgin обладает выраженной оливковой ноткой и богатым вкусом. Он прекрасно подходит для заправки салатов, гармонирует с мясом, рыбой и овощами, а также является идеальной основой домашних заправок и маринадов. Попробуйте натуральный майонез Слобода и сделайте любимые блюда еще вкуснее! Слобода — бренд, который знают и любят многие россияне уже на протяжении 30 лет. Все продукты «Слобода» отличаются настоящим вкусом и неизменным высоким качеством. Они не просто соответствуют ГОСТу, а обладают настоящей силой природы и производятся с заботой о будущем!",
+      "collections_line": "В подборках Тип продукта: МайонезЖирность, %: 60 - 69,99Вид майонеза: ОливковыйБренд: СлободаВид упаковки: Дой-пакКалорийность на 100 гр, ккал: 601 - 700",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Светлана",
+          "date": "2025-12-06",
+          "text": "Вкусный!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Сергей",
+          "date": "2025-08-05",
+          "text": "Нежный вкус с яркой ноткой настоящего оливкового масла, очень густой и кремовый.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-07-29",
+          "text": "Отлично подходит для заправки свежих овощей, вкус становится насыщеннее.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzc5MzI0NC9vcmlnaW5hbC8xLzIwMjUtMDQtMDglMjAxMCUzQTExJTNBMDIuNjQ2MzY2JTJCMDAlM0EwMC83OTMyNDRfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/114931-mayonez-sloboda-provansal-67-400-ml-c62fc64",
+      "external_id": "114931",
+      "name": "Майонез Слобода Провансаль 67% 400 мл",
+      "price_line": "129,00 ₽ за 400 мл",
+      "composition": "подсолнечное масло, вода, сахар, яичный желток, соль поваренная, уксус, горчичное масло",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Провансаль",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Объем": "400.0 мл",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "При температуре от 0°С до +10°С",
+        "Срок хранения": "90 сут",
+        "Условия хранения 2": "При температуре от +10°С до +18°С",
+        "Срок хранения 2": "45 сут",
+        "Условия хранения 3": "После вскрытия хранить при температуре +4(±2)°С"
+      },
+      "description": "Слобода Провансаль — классический майонез, приготовленный по традиционному рецепту. В состав майонеза входят только натуральные ингредиенты: свежие яичные желтки, подсолнечное и горчичное масла, уксус и специи. Майонез Провансаль обладает насыщенным вкусом и станет отличным дополнением к вашим любимым блюдам. Его можно добавить в любимый суп, использовать как заправку для салата или в качестве маринада для рыбы и мяса. Дайте волю кулинарной фантазии и удивляйте близких оригинальными рецептами! Слобода — бренд, который знают и любят многие россияне уже на протяжении 30 лет. Все продукты «Слобода» отличаются настоящим вкусом и неизменным высоким качеством. Они не просто соответствуют ГОСТу, а обладают настоящей силой природы и производятся с заботой о будущем!",
+      "collections_line": "В подборках Бренд: СлободаЖирность, %: 60 - 69,99Вид упаковки: Дой-пакКалорийность на 100 гр, ккал: 601 - 700Тип продукта: МайонезВид майонеза: Провансаль",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2024-02-18",
+          "text": "Вкусный майонез, хороший состав, покупаем только его.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Зулфия",
+          "date": "2023-12-14",
+          "text": "Вкусный майонез",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2023-07-23",
+          "text": "Нежный, приятный, почти нетральный вкус принемает на себя вкусы и ароматы других продуктов и блюд. И не забивает их. Наоборот! Поддерживает и обогащает.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExNDkzMS9vcmlnaW5hbC8xLzIwMjYtMDQtMTclMjAxMyUzQTQ3JTNBNDMuMjk4OTY1JTJCMDAlM0EwMC8xMTQ5MzFfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/31323-mayonez-mr-ricco-na-perepelinyh-yaytsah-67-800-ml",
+      "external_id": "31323",
+      "name": "Майонез Mr.Ricco На перепелиных яйцах 67% 800 мл",
+      "price_line": "263,00 ₽ за 750 г",
+      "composition": "Масло подсолнечное рафинированное дезодорированное, вода, сахар, яичный желток, соль, яйца перепелиные, пищевые волокна цитрусовые, регулятор кислотности уксусная кислота, масло горчичное, масло оливковое рафинированное, краситель - каротин.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "На перепелиных яйцах",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Вес": "750.0 г",
+        "Объем": "800.0 мл",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "При температуре не выше +5°С",
+        "Срок хранения": "5.0 мес"
+      },
+      "description": "Главный ингредиент, определяющий уникальный и узнаваемый вкус майонеза Mr.Ricco На перепелином яйце — перепелиные яйца, благодаря которому майонез получается таким вкусным. Перепелиные яйца — уникальный по своей питательной ценности компонент, который способен восполнить и поддерживать в норме уровень необходимых питательных человеку веществ. Отсутствие в составе консервантов, крахмала и ароматизаторов и наличие такого полезного компонента как перепелиные яйца позволяет майонезу Mr.Ricco На перепелином яйце радовать Вас не только отличным вкусом, но и нести в себе массу веществ, полезных для Вашего здоровья.",
+      "collections_line": "В подборках Вид упаковки: Дой-пакКалорийность на 100 гр, ккал: 601 - 700Тип продукта: МайонезЖирность, %: 60 - 69,99Бренд: Mr.RiccoВес, гр: 701 - 1000Вид майонеза: На перепелиных яйцах",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2023-02-01",
+          "text": "Любимый майонез. Вкуснее слободы, берите :) Оливковый и провансаль этой марки тоже супер.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2022-11-04",
+          "text": "Лучший мазик!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxMzIzL29yaWdpbmFsLzEvMjAyNS0xMi0xOSUyMDEyJTNBMzclM0EyNi45ODU4MDQlMkIwMCUzQTAwLzMxMzIzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/23117352-mayonez-ryaba-provansal-67-630-g-2f228e5",
+      "external_id": "23117352",
+      "name": "Майонез Ряба Провансаль 67% 630 г",
+      "price_line": "179,00 ₽ за 630 г",
+      "composition": "Масло подсолнечное, вода, сахар, яичный желток, соль, уксус, эфирное горчичное масло, бета-каротин (провитамин А).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Провансаль",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Вес": "630.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "3 мес"
+      },
+      "description": "Высококалорийный майонез жирностью 67% представляет собой гармоничное сочетание желтков, горчицы и подсолнечного масла. Классический соус с нежной текстурой и приятным ароматом.",
+      "collections_line": "В подборках Тип продукта: МайонезЖирность, %: 60 - 69,99Вид упаковки: Дой-пакКалорийность на 100 гр, ккал: 601 - 700Вес, гр: 501 - 700Вид майонеза: ПровансальБренд: Ряба",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Оксана",
+          "date": "2024-10-31",
+          "text": "Очень вкусный 👍🏻",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzMTE3MzUyL29yaWdpbmFsLzEvMjAyMy0xMC0zMFQxNCUzQTMyJTNBMjIuNzY2OTY3JTJCMDAlM0EwMC8yMzExNzM1Ml8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/31327-mayonez-mr-ricco-olivkovyy-67-375-g",
+      "external_id": "31327",
+      "name": "Майонез Mr.Ricco Оливковый 67% 375 г",
+      "price_line": "119,00 ₽ за 375 г",
+      "composition": "Масло подсолнечное рафинированное дезодорированное, вода, масло оливковое рафинированное, сахар, яичный желток, соль, пищевые волокна цитрусовые, регулятор кислотности уксусная кислота, масло горчичное, масло оливковое Extra Virgin, краситель - В-каротин.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Оливковый",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Вес": "375.0 г",
+        "Объем": "400.0 мл",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "При температуре 0°C до +14°C",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "При температуре от +14°C до +18°C",
+        "Срок хранения 2": "3 мес"
+      },
+      "description": "Традиционный нежный сбалансированный вкус с добавлением натурального оливкового масла.",
+      "collections_line": "В подборках Вид упаковки: Дой-пакТип продукта: МайонезВид майонеза: ОливковыйБренд: Mr.RiccoКалорийность на 100 гр, ккал: 601 - 700Вес, гр: 301 - 400Жирность, %: 60 - 69,99",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxMzI3L29yaWdpbmFsLzEvMjAyNi0wNC0yNyUyMDE4JTNBMTIlM0EwMS43NjY2MzElMkIwMCUzQTAwLzMxMzI3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/27799713-mayonez-heinz-klassicheskiy-67-300-g-54c20e4",
+      "external_id": "27799713",
+      "name": "Майонез Heinz Классический 67% 300 г",
+      "price_line": "129,00 ₽ за 300 г",
+      "composition": "Масло подсолнечное рафинированное дезодорированное, вода, желток яичный, сахар, уксус натуральный, соль, горчица, загуститель камедь ксантановая.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Классический",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Вес": "300.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от 0°C до +10°C",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Классический майонез Heinz обладает густой консистенцией и особенно нежным и бархатистым вкусом. Знаменитый соус на основе подсолнечного масла, яичного желтка и горчицы в исполнении компании Heinz давно любим и широко распространен среди ценителей хорошей кухни. Майонез Heinz производится по уникальным рецептам с использованием только натуральных ингредиентов высочайшего качества. Многолетний опыт и любовь экспертов Heinz делает майонез таким, как он должен быть, чтобы сделать ваши блюда еще вкуснее. — Густой, нежный и бархатистый вкус; — 100% натуральные ингредиенты; — Без красителей и ароматизаторов; — Без консервантов и ГМО. Благодаря своему богатому вкусу классический майонез Heinz идеально подходит для салатов, супов, запеченного мяса и сэндвичей. Бархатистая текстура майонеза объединяет компоненты так, что отдельные вкусы раскрываются в общей гармонии блюда. Майонез Heinz представлен в упаковке дой-пак с завинчивающимися крышками весом 300 г, которые очень удобно хранить в холодильнике или брать с собой.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 601 - 700Вид майонеза: КлассическийБренд: HeinzВид упаковки: ПакетВес, гр: 201 - 300Тип продукта: МайонезЖирность, %: 60 - 69,99",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2026-03-19",
+          "text": "Вкус уксуса, совсем не вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Оксана",
+          "date": "2025-02-18",
+          "text": "Самый вкусный майонез! Очень нежный вкус.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2024-07-09",
+          "text": "Отличный классический майонез.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3Nzk5NzEzL29yaWdpbmFsLzEvMjAyNi0wNC0wMSUyMDEyJTNBMDclM0E0MC4zNjY1OTglMkIwMCUzQTAwLzI3Nzk5NzEzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/23160108-mayonez-heinz-klassicheskiy-67-500-g",
+      "external_id": "23160108",
+      "name": "Майонез Heinz Классический 67% 500 г",
+      "price_line": "199,00 ₽ за 500 г",
+      "composition": "Масло подсолнечное рафинированное, дезодорированное, вода, желток яичный, сахар, уксус натуральный, крахмал кукурузный, соль, горчица.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Классический",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Вес": "500.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "При температуре от 0°С до +10°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "При температуре от 0°С до +10°С",
+        "Срок хранения 2": "6 мес"
+      },
+      "description": "Классический майонез Heinz обладает густой консистенцией и особенно нежным и бархатистым вкусом. Знаменитый соус на основе подсолнечного масла, яичного желтка и горчицы в исполнении компании Heinz давно любим и широко распространен среди ценителей хорошей кухни. Майонез Heinz производится по уникальным рецептам с использованием только натуральных ингредиентов высочайшего качества. Многолетний опыт и любовь экспертов Heinz делает майонез таким, как он должен быть, чтобы сделать ваши блюда еще вкуснее. — Густой, нежный и бархатистый вкус; — 100% натуральные ингредиенты; — Без красителей и ароматизаторов; — Без консервантов и ГМО. Благодаря своему богатому вкусу классический майонез Heinz идеально подходит для салатов, супов, запеченного мяса и сэндвичей. Бархатистая текстура майонеза объединяет компоненты так, что отдельные вкусы раскрываются в общей гармонии блюда. Майонез Heinz представлен в удобной упаковке дой-пак с завинчивающимися крышками весом 500 г. Такой формат упаковки классического майонеза отлично походит для большой любителей майонеза.",
+      "collections_line": "В подборках Вес, гр: 401 - 500Тип продукта: МайонезЖирность, %: 60 - 69,99Вид майонеза: КлассическийВид упаковки: Дой-пакКалорийность на 100 гр, ккал: 601 - 700Бренд: Heinz",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2026-02-19",
+          "text": "Классный майонез! Очень нежная консистенция и приятный вкус",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2025-09-13",
+          "text": "Густой, не острый, сливочный. Отличается от всех остальных. Для салатов, на хлеб, для всего.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александр",
+          "date": "2024-05-14",
+          "text": "Майонез огонь. Густой и очень насыщенный вкус",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzMTYwMTA4L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBMzclM0EyNi4xODM3NTIlMkIwMCUzQTAwLzIzMTYwMTA4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/208444-mayonez-pechagin-professional-profi-56-5-l",
+      "external_id": "208444",
+      "name": "Майонез Pechagin Professional Profi 56% 5 л",
+      "price_line": "899,00 ₽ за 5 кг · Выгодная упаковка",
+      "composition": "Масло подсолнечное рафинированное дезодорированное, вода, загуститель крахмал картофельный (Е1414), яичный желток, соль поваренная пищевая, регуляторы кислотности (уксусная кислота, лимонная кислота), натуральные стабилизаторы (ксантановая камедь, гуаровая камедь), консерванты (сорбат калия, бензоат натрия), подсластитель Сладин (сахар, Е954, Е952), ароматизатор Горчица, натуральный краситель бета-каротин.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Классический",
+        "Добавки": "Без добавок",
+        "Жирность": "56 %",
+        "Вес": "5.0 кг",
+        "Объем": "5.0 л",
+        "Вид упаковки": "Пластиковое ведро",
+        "Условия хранения": "При температуре 0°С до +10°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "При температуре от +10°С до +14°С",
+        "Срок хранения 2": "4 мес",
+        "Условия хранения 3": "При температуре от +14°С до +18°С",
+        "Срок хранения 3": "1 мес"
+      },
+      "description": "Майонез Pechagin Professional Profi 56% предназначен для предприятий общественного питания и салатных производств. Имеет оптимальную консистенцию для использования в салатах всех видов. Идеально размешивается, обволакивает продукт и удерживает структуру салата. Благодаря сбалансированному рецептурному составу, позволяет длительное время сохраняться салату, не изменяя потребительских свойств. Майонез Profi 56% имеет традиционный вкус, который гармонично дополнит основные ингредиенты блюда.",
+      "collections_line": "В подборках Тип продукта: МайонезЖирность, %: 55 - 59,99Вид майонеза: КлассическийБренд: Pechagin ProfessionalВес, гр: 3001 - 5000Вид упаковки: Пластиковое ведроКалорийность на 100 гр, ккал: 501 - 600",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwODQ0NC9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E0OCUzQTAxLjUxMDcyMiUyQjAwJTNBMDAvMjA4NDQ0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

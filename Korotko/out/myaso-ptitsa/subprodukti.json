@@ -1,0 +1,1468 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/subprodukti",
+    "fetched_at": "2026-05-04T03:18:17.158112+00:00"
+  },
+  "section": {
+    "slug": "myaso-ptitsa",
+    "name": "Мясо, птица"
+  },
+  "category": {
+    "slug": "subprodukti",
+    "name": "Субпродукты",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Мясо, птица",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Субпродукты"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/16637455-pechen-kurinaya-troekurovo-ohlazhdennaya-500-g-d34a4cd",
+      "external_id": "16637455",
+      "name": "Печень куриная Троекурово охлажденная 500 г",
+      "price_text": "Цена за 1 шт.169,00 ₽",
+      "old_price_text": "Цена за 1 шт.169,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NjM3NDU1L29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDEyJTNBMDUlM0EwNC40NTc3NzIlMkIwMCUzQTAwLzE2NjM3NDU1XzEuanBn.avif",
+      "card_text": "4,8\n8\nПечень куриная Троекурово охлажденная 500 г\n500 г\nЦена за 1 шт.\n169,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1123096-serdechki-tsyplyat-broylerov-petruha-ohlazhdennye-450-g",
+      "external_id": "1123096",
+      "name": "Сердечки цыплят-бройлеров Петруха охлажденные 450 г",
+      "price_text": "Цена за 1 шт.285,00 ₽",
+      "old_price_text": "Цена за 1 шт.285,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMjMwOTYvb3JpZ2luYWwvMS8yMDI1LTA0LTA5JTIwMTAlM0E1MiUzQTU1LjQwMzI1MCUyQjAwJTNBMDAvMTEyMzA5Nl8xLmpwZw==.avif",
+      "card_text": "4,5\n3\nСердечки цыплят-бройлеров Петруха охлажденные 450 г\n450 г\nЦена за 1 шт.\n285,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/33569-pechen-kurinaya-yasnye-zori-ohlazhdennaya-800-g-c61caf2",
+      "external_id": "33569",
+      "name": "Печень куриная Ясные Зори охлажденная ~800 г",
+      "price_text": "Цена за 1 шт.191,20 ₽",
+      "old_price_text": "Цена за 1 шт.191,20 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzNTY5L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUwJTNBMTAuODc2MDY3JTJCMDAlM0EwMC8zMzU2OV8xLmpwZw==.avif",
+      "card_text": "3,4\n54\nПечень куриная Ясные Зори охлажденная ~800 г\n800 г\nЦена за 1 шт.\n191,20 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/48610773-yazyk-govyazhiy-offal-zamorozhennyy-1-5-kg",
+      "external_id": "48610773",
+      "name": "Язык говяжий Offal замороженный ~1,5 кгЗаморозка",
+      "price_text": "Цена за 1 шт.1 498,50 ₽",
+      "old_price_text": "Цена за 1 шт.1 498,50 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4NjEwNzczL29yaWdpbmFsLzEvMjAyNS0xMC0xNiUyMDE3JTNBMTQlM0EzNy44Nzg5NzIlMkIwMCUzQTAwLzQ4NjEwNzczXzEuanBn.avif",
+      "card_text": "5\n2\nЯзык говяжий Offal замороженный ~1,5 кг\nЗаморозка\n1,5 кг\nЦена за 1 шт.\n1 498,50 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22548404-serdtse-svinoe-miratorg-ohlazhdennoe-0-8-kg",
+      "external_id": "22548404",
+      "name": "Сердце свиное «Мираторг» охлажденное ~ 0,8 кг",
+      "price_text": "Цена за 1 шт.348,80 ₽",
+      "old_price_text": "Цена за 1 шт.348,80 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyNTQ4NDA0L29yaWdpbmFsLzEvMjAyNS0xMi0xOCUyMDExJTNBMDclM0EyNC44MjEzODglMkIwMCUzQTAwLzIyNTQ4NDA0XzEuanBn.avif",
+      "card_text": "5\n7\nСердце свиное «Мираторг» охлажденное ~ 0,8 кг\n850 г\nЦена за 1 шт.\n348,80 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/48087420-pechen-tsyplyonka-broylera-petelinka-ohlazhdyonnaya-450-g",
+      "external_id": "48087420",
+      "name": "Печень цыплёнка-бройлера Петелинка охлаждённая 450 г",
+      "price_text": "Цена за 1 шт.219,03 ₽",
+      "old_price_text": "Цена за 1 шт.219,03 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4MDg3NDIwL29yaWdpbmFsLzEvMjAyNi0wNC0yMyUyMDE1JTNBMzYlM0E0Ni42MjE3MzQlMkIwMCUzQTAwLzQ4MDg3NDIwXzEuanBn.avif",
+      "card_text": "мало оценок\nПечень цыплёнка-бройлера Петелинка охлаждённая 450 г\n450 г\nЦена за 1 шт.\n219,03 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/134185-shei-kurinye-troekurovo-ohlazhdennye-500-g-03d17fa",
+      "external_id": "134185",
+      "name": "Шеи куриные Троекурово охлажденные 500 г",
+      "price_text": "Цена за 1 шт.109,00 ₽",
+      "old_price_text": "Цена за 1 шт.109,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNDE4NS9vcmlnaW5hbC8xLzIwMjUtMDctMjglMjAwOCUzQTI1JTNBMDYuMjQzMjIwJTJCMDAlM0EwMC8xMzQxODVfMS5qcGc=.avif",
+      "card_text": "4,6\n8\nШеи куриные Троекурово охлажденные 500 г\n500 г\nЦена за 1 шт.\n109,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/48087424-serdtse-tsyplenka-broylera-petelinka-ohlazhdyonnoe-450-g",
+      "external_id": "48087424",
+      "name": "Сердце цыпленка-бройлера Петелинка охлаждённое 450 г",
+      "price_text": "Цена за 1 шт.349,06 ₽",
+      "old_price_text": "Цена за 1 шт.349,06 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4MDg3NDI0L29yaWdpbmFsLzEvMjAyNS0xMC0wMSUyMDEyJTNBNTIlM0EyNS43NTc3MDglMkIwMCUzQTAwLzQ4MDg3NDI0XzEuanBn.avif",
+      "card_text": "мало оценок\n1\nСердце цыпленка-бройлера Петелинка охлаждённое 450 г\n450 г\nЦена за 1 шт.\n349,06 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/248677-serdechki-kurinye-troekurovo-ohlazhdennoe-500-g-825f487",
+      "external_id": "248677",
+      "name": "Сердечки куриные Троекурово охлажденное 500 г",
+      "price_text": "Цена за 1 шт.325,00 ₽",
+      "old_price_text": "Цена за 1 шт.325,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0ODY3Ny9vcmlnaW5hbC8xLzIwMjUtMTAtMzAlMjAxNyUzQTE5JTNBNTUuOTAxMzY1JTJCMDAlM0EwMC8yNDg2NzdfMS5qcGc=.avif",
+      "card_text": "4,8\n2\nСердечки куриные Троекурово охлажденное 500 г\n500 г\nЦена за 1 шт.\n325,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15563978-supovoy-nabor-govyazhiy-ekol-ohlazhdennyy-400-g-ee76968",
+      "external_id": "15563978",
+      "name": "Суповой набор говяжий Эколь охлажденный 400 г",
+      "price_text": "Цена за 1 шт.219,00 ₽",
+      "old_price_text": "Цена за 1 шт.219,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NTYzOTc4L29yaWdpbmFsLzEvMjAyNi0wNC0wMyUyMDExJTNBMDAlM0EyMy41MjYyOTIlMkIwMCUzQTAwLzE1NTYzOTc4XzEuanBn.avif",
+      "card_text": "3,4\n12\nСуповой набор говяжий Эколь охлажденный 400 г\n400 г\nЦена за 1 шт.\n219,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/29640291-pechen-tsyplenka-broylera-servolux-professional-ohlazhdennaya-2-5-kg-16c6a71",
+      "external_id": "29640291",
+      "name": "Печень цыпленка-бройлера Servolux Professional охлажденная...",
+      "price_text": "Цена за 1 шт.962,50 ₽",
+      "old_price_text": "Цена за 1 шт.962,50 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI5NjQwMjkxL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQ5JTNBMjIuNjM5MTgyJTJCMDAlM0EwMC8yOTY0MDI5MV8xLmpwZw==.avif",
+      "card_text": "5\n5\nПечень цыпленка-бройлера Servolux Professional охлажденная...\n2,5 кг\nЦена за 1 шт.\n962,50 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20886501-pechen-kurinaya-an-noor-halyal-ohlazhdennaya-490-g-f0e2e0b",
+      "external_id": "20886501",
+      "name": "Печень куриная An-Noor Халяль охлажденная 490 гХаляль",
+      "price_text": "Цена за 1 шт.195,00 ₽",
+      "old_price_text": "Цена за 1 шт.195,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwODg2NTAxL29yaWdpbmFsLzEvMjAyNi0wMy0yNSUyMDE0JTNBMzElM0EzMC4yMjgzMzglMkIwMCUzQTAwLzIwODg2NTAxXzEuanBn.avif",
+      "card_text": "4,8\n5\nПечень куриная An-Noor Халяль охлажденная 490 г\nХаляль\n490 г\nЦена за 1 шт.\n195,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/46878331-schyochki-govyazh-i-agroal-yans-mt-ohlazhdyonnye-400-g",
+      "external_id": "46878331",
+      "name": "Щёчки говяжьи Агроальянс МТ охлаждённые ~400 г",
+      "price_text": "Цена за 1 шт.419,60 ₽",
+      "old_price_text": "Цена за 1 шт.419,60 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2ODc4MzMxL29yaWdpbmFsLzEvMjAyNS0wOC0yNyUyMDE0JTNBMjQlM0E0Ny41MDkxODklMkIwMCUzQTAwLzQ2ODc4MzMxXzEuanBn.avif",
+      "card_text": "мало оценок\n1\nЩёчки говяжьи Агроальянс МТ охлаждённые ~400 г\n400 г\nЦена за 1 шт.\n419,60 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/123017-zheludki-kurinye-troekurovo-ohlazhdennye-500-g-21f5c75",
+      "external_id": "123017",
+      "name": "Желудки куриные Троекурово охлажденные 500 г",
+      "price_text": "Цена за 1 шт.175,00 ₽",
+      "old_price_text": "Цена за 1 шт.175,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMzAxNy9vcmlnaW5hbC8xLzIwMjUtMTAtMzAlMjAxNyUzQTE4JTNBMTQuMzcyMDUwJTJCMDAlM0EwMC8xMjMwMTdfMS5qcGc=.avif",
+      "card_text": "3,7\n1\nЖелудки куриные Троекурово охлажденные 500 г\n500 г\nЦена за 1 шт.\n175,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1496660-pechen-indeyki-indilayt-ohlazhdennaya-500-g-38c5ea6",
+      "external_id": "1496660",
+      "name": "Печень индейки Индилайт охлажденная 500 г",
+      "price_text": "Цена за 1 шт.349,00 ₽",
+      "old_price_text": "Цена за 1 шт.349,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0OTY2NjAvb3JpZ2luYWwvMS8yMDI1LTEwLTE0JTIwMTQlM0E0NSUzQTA1LjgzMTEwMiUyQjAwJTNBMDAvMTQ5NjY2MF8xLmpwZw==.avif",
+      "card_text": "4,8\n7\nПечень индейки Индилайт охлажденная 500 г\n500 г\nЦена за 1 шт.\n349,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/48087390-zheludki-tsyplenka-broylera-petelinka-ohlazhdyonnye-450-g",
+      "external_id": "48087390",
+      "name": "Желудки цыпленка-бройлера Петелинка охлаждённые 450 г",
+      "price_text": "Цена за 1 шт.179,00 ₽",
+      "old_price_text": "Цена за 1 шт.179,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4MDg3MzkwL29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDIwJTNBNDclM0ExNy4wODczMjIlMkIwMCUzQTAwLzQ4MDg3MzkwXzEuanBn.avif",
+      "card_text": "мало оценок\n1\nЖелудки цыпленка-бройлера Петелинка охлаждённые 450 г\n450 г\nЦена за 1 шт.\n179,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/29493927-serdtse-kurinoe-servolux-professional-ohlazhdennoe-2-5-kg-d7f02f4",
+      "external_id": "29493927",
+      "name": "Сердце куриное Servolux Professional охлажденное ~2,5 кг",
+      "price_text": "Цена за 1 шт.1 547,50 ₽",
+      "old_price_text": "Цена за 1 шт.1 547,50 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI5NDkzOTI3L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQ5JTNBMjEuMjIxODAxJTJCMDAlM0EwMC8yOTQ5MzkyN18xLmpwZw==.jpg",
+      "card_text": "4,3\n2\nСердце куриное Servolux Professional охлажденное ~2,5 кг\n2,5 кг\nЦена за 1 шт.\n1 547,50 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1393079-pechen-indeyki-pava-pava-ohlazhdennaya-600-g",
+      "external_id": "1393079",
+      "name": "Печень индейки Пава-Пава охлажденная 600 г",
+      "price_text": "Цена за 1 шт.399,00 ₽",
+      "old_price_text": "Цена за 1 шт.399,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzOTMwNzkvb3JpZ2luYWwvMS8yMDI2LTAyLTA0JTIwMDklM0EyNCUzQTQ2LjA5NDUyMiUyQjAwJTNBMDAvMTM5MzA3OV8xLmpwZw==.jpg",
+      "card_text": "4,2\n6\nПечень индейки Пава-Пава охлажденная 600 г\n600 г\nЦена за 1 шт.\n399,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15245725-nogi-svinye-zamorozhennye",
+      "external_id": "15245725",
+      "name": "Ноги свиные замороженныеЗаморозка",
+      "price_text": "Цена за 1 кг67,00 ₽",
+      "old_price_text": "Цена за 1 кг67,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjQ1NzI1L29yaWdpbmFsLzEvMjAyNS0xMC0yNCUyMDE0JTNBNTklM0EwMC4zNDgxNTIlMkIwMCUzQTAwLzE1MjQ1NzI1XzEuanBn.jpg",
+      "card_text": "4,6\n7\nНоги свиные замороженные\nЗаморозка\n134,00 ₽ за 1 кг\nЦена за 1 кг\n67,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/16637455-pechen-kurinaya-troekurovo-ohlazhdennaya-500-g-d34a4cd",
+      "external_id": "16637455",
+      "name": "Печень куриная Троекурово охлажденная 500 г",
+      "price_line": "0,00 ₽ за 500 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид субпродукта": "Печень",
+        "Вид мяса": "Курица",
+        "Режим хранения": "Охлажденные",
+        "Вес": "500.0 г",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "При температуре от -2°С до +2°С",
+        "Срок хранения": "10 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от -2°С до +2°С",
+        "Срок хранения 2": "12 ч"
+      },
+      "description": "Куриные субпродукты упакованы в модифицированную газовую атмосферу, позволяющую сохранить свежесть продукта.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NjM3NDU1L29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDEyJTNBMDUlM0EwNC40NTc3NzIlMkIwMCUzQTAwLzE2NjM3NDU1XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1123096-serdechki-tsyplyat-broylerov-petruha-ohlazhdennye-450-g",
+      "external_id": "1123096",
+      "name": "Сердечки цыплят-бройлеров Петруха охлажденные 450 г",
+      "price_line": "285,00 ₽ за 450 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид субпродукта": "Сердце",
+        "Вид мяса": "Курица",
+        "Режим хранения": "Охлажденные",
+        "Вес": "450.0 г",
+        "Вид упаковки": "Лоток",
+        "Примечание к составу": "Без ГМО",
+        "Условия хранения": "При температуре от 0°C до +2°C",
+        "Срок хранения": "9 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от -1°С до +1°С",
+        "Срок хранения 2": "48 ч"
+      },
+      "description": "Базовые продукты из мяса птицы, для всех сегментов потребительского рынка. По мнению покупателей, Петруха — это бренд, которому доверяют, в качестве которого нет сомнений, его рекомендуют друзьям и близким.",
+      "collections_line": "В подборках Вес, гр: 401 - 500Режим хранения: В холодильникеВид упаковки: ЛотокКалорийность на 100 гр, ккал: 100 - 200Вид мяса: КурицаВид субпродукта: СердцеБренд: Петруха",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2024-04-13",
+          "text": "Брали раз 5, если не больше. Оч любим петрухины сердца👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Михаил",
+          "date": "2024-01-17",
+          "text": "На упаковку 450 грамм сердечек приходится 65 грамм торчащих сосудов. Они практически на каждом сердечке. Брали 2 пачки, в сумме минус 130 грамм... Это 14% переплаты. У других производителей такого нет.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Полина",
+          "date": "2023-09-05",
+          "text": "Свежие, мало жилок, хорошая упаковка, выходит много сердечек",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMjMwOTYvb3JpZ2luYWwvMS8yMDI1LTA0LTA5JTIwMTAlM0E1MiUzQTU1LjQwMzI1MCUyQjAwJTNBMDAvMTEyMzA5Nl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Субпродукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/33569-pechen-kurinaya-yasnye-zori-ohlazhdennaya-800-g-c61caf2",
+      "external_id": "33569",
+      "name": "Печень куриная Ясные Зори охлажденная ~800 г",
+      "price_line": "134,00 ₽ за 1 кг",
+      "composition": "Печень куриная.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид субпродукта": "Печень",
+        "Вид мяса": "Курица",
+        "Режим хранения": "Охлажденные",
+        "Вес": "800.0 г",
+        "Вид упаковки": "Газонаполненная упаковка",
+        "Условия хранения": "При температуре от -1°С до +1°С",
+        "Срок хранения": "5 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от 0°С до +6°С",
+        "Срок хранения 2": "3 сут",
+        "Условия хранения 3": "При температуре не выше -18°С",
+        "Срок хранения 3": "3 мес"
+      },
+      "description": "Печень куриная охлажденная на подложке — это натуральный продукт, который подойдет для создания разнообразных блюд. Она быстро готовится и обладает нежным вкусом. С печенью можно готовить горячие блюда, супы, различные паштеты и теплые салаты. Она богата железом, поэтому помогает повысить гемоглобин. Также в ее составе содержится холин, который благоприятно воздействует на работу мозга, фолиевая кислота, оказывающая положительный эффект на иммунную и кровеносную системы и тиамин, защищающий от вредного воздействия тяжелых металлов. Куриная печень отличается невысокой калорийностью и повышенным содержанием белка, поэтому легко усваивается и подходит тем, кто придерживается правильного питания.",
+      "collections_line": "В подборках Бренд: Ясные зориКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 701 - 1000Вид мяса: КурицаРежим хранения: В холодильникеВид упаковки: ГазонаполненнаяВид субпродукта: Печень",
+      "reviews_summary": {
+        "rating_value": 3.4,
+        "review_count": 54,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Алексей",
+          "date": "2025-11-21",
+          "text": "Шикарно без претензий",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Яна",
+          "date": "2025-09-17",
+          "text": "Хорошая",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Аминат",
+          "date": "2025-08-14",
+          "text": "Привезли очень свежий продукт. Сейчас летом тяжело найти свежие продукты",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzNTY5L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUwJTNBMTAuODc2MDY3JTJCMDAlM0EwMC8zMzU2OV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Субпродукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/48610773-yazyk-govyazhiy-offal-zamorozhennyy-1-5-kg",
+      "external_id": "48610773",
+      "name": "Язык говяжий Offal замороженный ~1,5 кг",
+      "price_line": "134,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид субпродукта": "Язык",
+        "Вид мяса": "Говядина",
+        "Режим хранения": "Замороженные",
+        "Вес": "1.5 кг",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: OffalКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 1001 - 1500Режим хранения: В морозилкеВид субпродукта: ЯзыкВид мяса: Говядина",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Кристина",
+          "date": "2025-12-18",
+          "text": "Хороший язык. Не жирный. Вкусный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Эльмира",
+          "date": "2025-12-05",
+          "text": "Очень вкусный и нежный язык,Аргентина,без посторонних запахов,годен до 04.26,буду брать еще)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4NjEwNzczL29yaWdpbmFsLzEvMjAyNS0xMC0xNiUyMDE3JTNBMTQlM0EzNy44Nzg5NzIlMkIwMCUzQTAwLzQ4NjEwNzczXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Субпродукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22548404-serdtse-svinoe-miratorg-ohlazhdennoe-0-8-kg",
+      "external_id": "22548404",
+      "name": "Сердце свиное «Мираторг» охлажденное ~ 0,8 кг",
+      "price_line": "303,99 ₽ за 850 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид субпродукта": "Сердце",
+        "Вид мяса": "Свинина",
+        "Режим хранения": "Охлажденные",
+        "Вес": "850.0 г",
+        "Вид упаковки": "Пакет",
+        "Условия хранения": "При температуре от +2°C до +6°C",
+        "Срок хранения": "12 сут"
+      },
+      "description": "Свиное сердце обладает насыщенным мясным вкусом и характерным, чуть солоноватым ароматом. Это сочное мясо, богатое микроэлементами и витаминами — идеальный вариант для тех, кто заботится о своем рационе. Готовить его можно очень по-разному: его тушат, жарят, добавляют в салаты или готовят холодные закуски.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyNTQ4NDA0L29yaWdpbmFsLzEvMjAyNS0xMi0xOCUyMDExJTNBMDclM0EyNC44MjEzODglMkIwMCUzQTAwLzIyNTQ4NDA0XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/48087420-pechen-tsyplyonka-broylera-petelinka-ohlazhdyonnaya-450-g",
+      "external_id": "48087420",
+      "name": "Печень цыплёнка-бройлера Петелинка охлаждённая 450 г",
+      "price_line": "134,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид субпродукта": "Печень",
+        "Вид мяса": "Курица",
+        "Режим хранения": "Охлажденные",
+        "Вес": "450.0 г",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "при температуре от +2°С до +6°С",
+        "Срок хранения": "10 сут"
+      },
+      "description": "Субпродукты цыплят бройлеров: печень охлажденная.",
+      "collections_line": "В подборках Бренд: ПетелинкаВид упаковки: ЛотокВес, гр: 401 - 500Режим хранения: В холодильникеКалорийность на 100 гр, ккал: 100 - 200Вид мяса: КурицаВид субпродукта: Печень",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4MDg3NDIwL29yaWdpbmFsLzEvMjAyNi0wNC0yMyUyMDE1JTNBMzYlM0E0Ni42MjE3MzQlMkIwMCUzQTAwLzQ4MDg3NDIwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Субпродукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/134185-shei-kurinye-troekurovo-ohlazhdennye-500-g-03d17fa",
+      "external_id": "134185",
+      "name": "Шеи куриные Троекурово охлажденные 500 г",
+      "price_line": "0,00 ₽ за 500 г",
+      "composition": "Куриные шеи.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид субпродукта": "Шеи",
+        "Вид мяса": "Курица",
+        "Режим хранения": "Охлажденные",
+        "Вес": "500.0 г",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "При температуре от 0°С до +4°С",
+        "Срок хранения": "5,0 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до +5°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Продукция Троекурово проходит предельно строгий контроль качества на всех этапах производства. На предприятиях бренда работают настоящие эксперты с многолетним опытом. Оборудование регулярно модернизируется для расширения ассортимента и обеспечения качества продукции, отвечающей запросам потребителей. Курочки Троекурово выращиваются исключительно на отечественных кормах без ГМО и гормонов роста, что обеспечивает максимальную пользу и натуральный вкус продукции. Миллионы российских семей уже выбрали Троекурово. Попробуйте и вы!",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNDE4NS9vcmlnaW5hbC8xLzIwMjUtMDctMjglMjAwOCUzQTI1JTNBMDYuMjQzMjIwJTJCMDAlM0EwMC8xMzQxODVfMS5qcGc="
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/48087424-serdtse-tsyplenka-broylera-petelinka-ohlazhdyonnoe-450-g",
+      "external_id": "48087424",
+      "name": "Сердце цыпленка-бройлера Петелинка охлаждённое 450 г",
+      "price_line": "134,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид субпродукта": "Сердце",
+        "Вид мяса": "Курица",
+        "Режим хранения": "Охлажденные",
+        "Вес": "450.0 г",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "при температуре от +2°C до +6°C",
+        "Срок хранения": "10 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 100 - 200Вид мяса: КурицаВид субпродукта: СердцеБренд: ПетелинкаВид упаковки: КонтейнерВес, гр: 401 - 500Режим хранения: В холодильнике",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2026-02-23",
+          "text": "Хорошие сердечки, чистые. Отходы минимальные, для такого продукта.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4MDg3NDI0L29yaWdpbmFsLzEvMjAyNS0xMC0wMSUyMDEyJTNBNTIlM0EyNS43NTc3MDglMkIwMCUzQTAwLzQ4MDg3NDI0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Субпродукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/248677-serdechki-kurinye-troekurovo-ohlazhdennoe-500-g-825f487",
+      "external_id": "248677",
+      "name": "Сердечки куриные Троекурово охлажденное 500 г",
+      "price_line": "134,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид субпродукта": "Сердце",
+        "Вид мяса": "Курица",
+        "Режим хранения": "Охлажденные",
+        "Вес": "500.0 г",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "При температуре от -1°С до +1°С",
+        "Срок хранения": "14 сут"
+      },
+      "description": "Продукция Троекурово проходит предельно строгий контроль качества на всех этапах производства. На предприятиях бренда работают настоящие эксперты с многолетним опытом. Оборудование регулярно модернизируется для расширения ассортимента и обеспечения качества продукции, отвечающей запросам потребителей.",
+      "collections_line": "В подборках Вид мяса: КурицаРежим хранения: В холодильникеБренд: ТроекуровоВид упаковки: ЛотокКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 401 - 500Вид субпродукта: Сердце",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2023-11-22",
+          "text": "Сердечки очень понравились! Получились нежные,готовила в сметане их!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Лариса",
+          "date": "2023-09-09",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0ODY3Ny9vcmlnaW5hbC8xLzIwMjUtMTAtMzAlMjAxNyUzQTE5JTNBNTUuOTAxMzY1JTJCMDAlM0EwMC8yNDg2NzdfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Субпродукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15563978-supovoy-nabor-govyazhiy-ekol-ohlazhdennyy-400-g-ee76968",
+      "external_id": "15563978",
+      "name": "Суповой набор говяжий Эколь охлажденный 400 г",
+      "price_line": "134,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид субпродукта": "Суповой набор",
+        "Вид мяса": "Говядина",
+        "Режим хранения": "Охлажденные",
+        "Вес": "400.0 г",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "При температуре от 0°С до +6°С",
+        "Срок хранения": "3 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от 0°C до +6°C",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: ЭкольВес, гр: 301 - 400Режим хранения: В холодильникеВид субпродукта: Суповой наборВид упаковки: ЛотокКалорийность на 100 гр, ккал: 100 - 200Вид мяса: Говядина",
+      "reviews_summary": {
+        "rating_value": 3.4,
+        "review_count": 12,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Коваль",
+          "date": "2025-01-19",
+          "text": "Мяса оказалось сильно меньше, чем на фото, но бульон получился вкусный, беру повторно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-10-12",
+          "text": "Ужас, а не говядина, деньги на ветер",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наиля",
+          "date": "2024-09-18",
+          "text": "Я честно брала на лакомство собакам (у нас их 3), но даже суп из рих можно было сделать. Мяса надо сказать не так много, но косточки свежие, отменные. Примерно 3-4 кости в наборе",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NTYzOTc4L29yaWdpbmFsLzEvMjAyNi0wNC0wMyUyMDExJTNBMDAlM0EyMy41MjYyOTIlMkIwMCUzQTAwLzE1NTYzOTc4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Субпродукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/29640291-pechen-tsyplenka-broylera-servolux-professional-ohlazhdennaya-2-5-kg-16c6a71",
+      "external_id": "29640291",
+      "name": "Печень цыпленка-бройлера Servolux Professional охлажденная ~2,5 кг",
+      "price_line": "134,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид субпродукта": "Печень",
+        "Вид мяса": "Курица",
+        "Режим хранения": "Охлажденные",
+        "Вес": "2.5 кг",
+        "Вид упаковки": "Газонаполненная упаковка",
+        "Условия хранения": "При температуре от 0°С до +2°С",
+        "Срок хранения": "10 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от 0°С до +2°С",
+        "Срок хранения 2": "2 сут"
+      },
+      "description": "Без специфической горечи и ярко выраженного мясного аромата. Подходит для тушения с картофелем, грибами, овощами, а также обжаривания на сковороде. Из печени можно приготовить блины, домашний паштет, разнообразные горячие и холодные закуски, вкусные начинки для пирожков, мясных запеканок и рулетов.",
+      "collections_line": "В подборках Вес, гр: 2001 - 3000Режим хранения: В холодильникеБренд: Servolux ProfessionalКалорийность на 100 гр, ккал: 100 - 200Вид мяса: КурицаВид субпродукта: ПеченьВид упаковки: Газонаполненная",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Альбина",
+          "date": "2025-03-12",
+          "text": "Отличная печень, вкус нежный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2025-01-18",
+          "text": "Печень свежая, с хорошим сроком годности!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2024-08-30",
+          "text": "Отличная!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI5NjQwMjkxL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQ5JTNBMjIuNjM5MTgyJTJCMDAlM0EwMC8yOTY0MDI5MV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Субпродукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20886501-pechen-kurinaya-an-noor-halyal-ohlazhdennaya-490-g-f0e2e0b",
+      "external_id": "20886501",
+      "name": "Печень куриная An-Noor Халяль охлажденная 490 г",
+      "price_line": "134,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид субпродукта": "Печень",
+        "Вид мяса": "Курица",
+        "Режим хранения": "Охлажденные",
+        "Вес": "490.0 г",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "При температуре +4(±2)°С",
+        "Срок хранения": "4 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: ЛотокВес, гр: 401 - 500Вид мяса: КурицаКалорийность на 100 гр, ккал: 100 - 200Режим хранения: В холодильникеОсобенности: ХаляльВид субпродукта: ПеченьБренд: An-Noor",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Анна",
+          "date": "2024-04-28",
+          "text": "Очень хорошая печень, нежная свежая, ниже кто-то написал «крови много» ничего такого покупаю постоянно еще такого не было, печенка прекрасная, готовится за 5-10 минут, мягкая вкусная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алена",
+          "date": "2024-03-18",
+          "text": "Вкусная,нам понравилась.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дмитрий",
+          "date": "2023-06-18",
+          "text": "Очень нежная и очень вкусная!!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwODg2NTAxL29yaWdpbmFsLzEvMjAyNi0wMy0yNSUyMDE0JTNBMzElM0EzMC4yMjgzMzglMkIwMCUzQTAwLzIwODg2NTAxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Субпродукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/46878331-schyochki-govyazh-i-agroal-yans-mt-ohlazhdyonnye-400-g",
+      "external_id": "46878331",
+      "name": "Щёчки говяжьи Агроальянс МТ охлаждённые ~400 г",
+      "price_line": "0,00 ₽ за 400 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид субпродукта": "Щечки",
+        "Вид мяса": "Говядина",
+        "Режим хранения": "Охлажденные",
+        "Вес": "400.0 г",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "при температуре +4(±2)°С",
+        "Срок хранения": "14 сут"
+      },
+      "description": "Щёки говядины - это мясо, которое берётся с лицевой стороны головы животного и является настоящим деликатесом. Цвет мяса - тёмно-красный насыщенный, такой субпродукт отличается высокой мясистостью. Говяжьи щечки очень универсальный продукт - их можно варить, жарить, тушить, готовить в су-виде и так далее. Лучше всего для них подходит умеренное длительное температурное воздействие.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2ODc4MzMxL29yaWdpbmFsLzEvMjAyNS0wOC0yNyUyMDE0JTNBMjQlM0E0Ny41MDkxODklMkIwMCUzQTAwLzQ2ODc4MzMxXzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/123017-zheludki-kurinye-troekurovo-ohlazhdennye-500-g-21f5c75",
+      "external_id": "123017",
+      "name": "Желудки куриные Троекурово охлажденные 500 г",
+      "price_line": "134,00 ₽ за 1 кг",
+      "composition": "Мышечные желудки цыплят-бройлеров.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид субпродукта": "Желудки",
+        "Вид мяса": "Курица",
+        "Режим хранения": "Охлажденные",
+        "Вес": "500.0 г",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "При температуре от -2°C до +2°C",
+        "Срок хранения": "5,0 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от -2°C до +2°C",
+        "Срок хранения 2": "12 ч"
+      },
+      "description": "Более 9 лет ценности бренда остаются неизменными: свежесть продукции, высшее качество и, конечно же, широкий ассортимент.",
+      "collections_line": "В подборках Бренд: ТроекуровоВид мяса: КурицаВид субпродукта: ЖелудкиВид упаковки: ЛотокКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 401 - 500Режим хранения: В холодильнике",
+      "reviews_summary": {
+        "rating_value": 3.7,
+        "review_count": 1,
+        "best_rating": 1,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Лариса",
+          "date": "2022-10-29",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMzAxNy9vcmlnaW5hbC8xLzIwMjUtMTAtMzAlMjAxNyUzQTE4JTNBMTQuMzcyMDUwJTJCMDAlM0EwMC8xMjMwMTdfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Субпродукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1496660-pechen-indeyki-indilayt-ohlazhdennaya-500-g-38c5ea6",
+      "external_id": "1496660",
+      "name": "Печень индейки Индилайт охлажденная 500 г",
+      "price_line": "134,00 ₽ за 1 кг",
+      "composition": "Печень индейки.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид субпродукта": "Печень",
+        "Вид мяса": "Индейка",
+        "Режим хранения": "Охлажденные",
+        "Вес": "500.0 г",
+        "Вид упаковки": "Лоток",
+        "Примечание к составу": "Без ГМО",
+        "Условия хранения": "При температуре +4(±2)°С",
+        "Срок хранения": "3 сут",
+        "Условия хранения 2": "При температуре не выше -18°С",
+        "Срок хранения 2": "15 сут"
+      },
+      "description": "Печень индейки содержит большое количество необходимых человеку веществ. Она богата витамином А, а также витаминами РР, В5, В6, B12, В9, Е. В ней содержится практически полный набор жизненно важных элементов: селен, калий, натрий, железо, магний, а также фосфор, медь, цинк, кобальт, хром.",
+      "collections_line": "В подборках Бренд: ИндилайтКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 401 - 500Вид мяса: ИндейкаРежим хранения: В холодильникеВид субпродукта: ПеченьВид упаковки: Лоток",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юлия",
+          "date": "2025-03-29",
+          "text": "Очень приятно готовить такую печень. Свежая, чистая, сухая. Кайф.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Margarita",
+          "date": "2025-02-10",
+          "text": "Печень индейки просто идеальная! Спасибо покупателям за отзывы, купила именно по отзывам, я в восторге! Ни одной горькой, а как почищена, не всякая хозяйка так всё вы чистит! ОГРОМНОЕ СПАСИБО ИНДИЛАЙТ за такое высокое качество!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2024-09-07",
+          "text": "Всегда беру, нежнее по вкусу. Дети обожают оладьи именно из печени индейки",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0OTY2NjAvb3JpZ2luYWwvMS8yMDI1LTEwLTE0JTIwMTQlM0E0NSUzQTA1LjgzMTEwMiUyQjAwJTNBMDAvMTQ5NjY2MF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Субпродукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/48087390-zheludki-tsyplenka-broylera-petelinka-ohlazhdyonnye-450-g",
+      "external_id": "48087390",
+      "name": "Желудки цыпленка-бройлера Петелинка охлаждённые 450 г",
+      "price_line": "134,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид субпродукта": "Желудки",
+        "Вид мяса": "Курица",
+        "Режим хранения": "Охлажденные",
+        "Вес": "450.0 г",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "при температуре от +2°C до +6°C",
+        "Срок хранения": "10 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид мяса: КурицаБренд: ПетелинкаКалорийность на 100 гр, ккал: 100 - 200Режим хранения: В холодильникеВид субпродукта: ЖелудкиВид упаковки: КонтейнерВес, гр: 401 - 500",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Марина",
+          "date": "2025-11-04",
+          "text": "Хорошие, чистые желудки.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4MDg3MzkwL29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDIwJTNBNDclM0ExNy4wODczMjIlMkIwMCUzQTAwLzQ4MDg3MzkwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Субпродукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/29493927-serdtse-kurinoe-servolux-professional-ohlazhdennoe-2-5-kg-d7f02f4",
+      "external_id": "29493927",
+      "name": "Сердце куриное Servolux Professional охлажденное ~2,5 кг",
+      "price_line": "134,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид субпродукта": "Сердце",
+        "Вид мяса": "Курица",
+        "Режим хранения": "Охлажденные",
+        "Вес": "2.5 кг",
+        "Вид упаковки": "Газонаполненная упаковка",
+        "Условия хранения": "При температуре от 0°С до +2°С",
+        "Срок хранения": "10 сут"
+      },
+      "description": "Подходит для приготовления холодных и горячих закусок, а также разнообразных вторых блюд. Сердечки можно обжаривать с морковью и луком, тушить в соусе с грибами, томить в горшочках с картофелем, рисом и гречкой. Их также используют для добавления в различные начинки для пирогов, запеканок и блинчиков.",
+      "collections_line": "В подборках Вид упаковки: ГазонаполненнаяКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 2001 - 3000Бренд: Servolux ProfessionalВид мяса: КурицаРежим хранения: В холодильникеВид субпродукта: Сердце",
+      "reviews_summary": {
+        "rating_value": 4.3,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2024-02-17",
+          "text": "Очень много жира на сердечках. Не рекомендую к покупке.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Мария",
+          "date": "2024-01-25",
+          "text": "Понравились сердечки. Чистенькие,большинство без крови внутри. Свежие и крупные.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI5NDkzOTI3L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQ5JTNBMjEuMjIxODAxJTJCMDAlM0EwMC8yOTQ5MzkyN18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Субпродукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1393079-pechen-indeyki-pava-pava-ohlazhdennaya-600-g",
+      "external_id": "1393079",
+      "name": "Печень индейки Пава-Пава охлажденная 600 г",
+      "price_line": "134,00 ₽ за 1 кг",
+      "composition": "Субпродукты индейки.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид субпродукта": "Печень",
+        "Вид мяса": "Индейка",
+        "Режим хранения": "Охлажденные",
+        "Вес": "600.0 г",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "При температуре от -1°C до +2°C",
+        "Срок хранения": "6 сут"
+      },
+      "description": "При тепловой обработке довести до полной кулинарной готовности.",
+      "collections_line": "В подборках Вид упаковки: ЛотокКалорийность на 100 гр, ккал: 100 - 200Режим хранения: В холодильникеВид субпродукта: ПеченьБренд: Пава-ПаваВес, гр: 501 - 700Вид мяса: Индейка",
+      "reviews_summary": {
+        "rating_value": 3.8,
+        "review_count": 9,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Анастасия",
+          "date": "2024-04-17",
+          "text": "Отвратительного качества товар!Черные,заветренные куски печени с характерным запахом залежалого .",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Людмила",
+          "date": "2024-03-14",
+          "text": "Вкусная, свежая. Часто покупаю",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2023-12-27",
+          "text": "Печень привезли свеженькую. Очень нежная, вкусная. Спасибо.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzOTMwNzkvb3JpZ2luYWwvMS8yMDI2LTAyLTA0JTIwMDklM0EyNCUzQTQ2LjA5NDUyMiUyQjAwJTNBMDAvMTM5MzA3OV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Субпродукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15245725-nogi-svinye-zamorozhennye",
+      "external_id": "15245725",
+      "name": "Ноги свиные замороженные",
+      "price_line": "134,00 ₽ за 1 кг",
+      "composition": "ноги свиные",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид субпродукта": "Ноги",
+        "Вид мяса": "Свинина",
+        "Режим хранения": "Замороженные",
+        "Вид упаковки": "Пакет",
+        "Примечание к составу": "без гмо",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "продукт повторно не замораживать",
+        "Условия хранения 3": "избегать прямых солнечных лучей"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: Без брендаВид упаковки: ПакетКалорийность на 100 гр, ккал: 201 - 300Режим хранения: В морозилкеВид субпродукта: НогиВид мяса: Свинина",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Лариса",
+          "date": "2026-03-21",
+          "text": "Для холодца отлично.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Эмма",
+          "date": "2025-07-29",
+          "text": ",чистые, хорошо застыл холодец.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2025-03-05",
+          "text": "На холодец и костный бульон просто на ура, нога чистая.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjQ1NzI1L29yaWdpbmFsLzEvMjAyNS0xMC0yNCUyMDE0JTNBNTklM0EwMC4zNDgxNTIlMkIwMCUzQTAwLzE1MjQ1NzI1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Субпродукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

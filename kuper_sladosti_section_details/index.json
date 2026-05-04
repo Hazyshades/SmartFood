@@ -1,0 +1,86 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "section": "Сладости",
+    "fetched_at": "2026-05-02T11:59:23.069655+00:00"
+  },
+  "summary": {
+    "categories": 9,
+    "items_by_category_sum": 1968,
+    "unique_product_urls": 1192
+  },
+  "categories": [
+    {
+      "name": "Печенье, пряники, вафли",
+      "slug": "pechene-pryaniki-vafli",
+      "url": "https://kuper.ru/categories/pechene-pryaniki-vafli",
+      "file": "C:/github/0. Main/SmartFood/kuper_sladosti_section_details/pechene-pryaniki-vafli.json",
+      "items": 253,
+      "done": true
+    },
+    {
+      "name": "Конфеты",
+      "slug": "konfeti",
+      "url": "https://kuper.ru/categories/konfeti",
+      "file": "C:/github/0. Main/SmartFood/kuper_sladosti_section_details/konfeti.json",
+      "items": 158,
+      "done": true
+    },
+    {
+      "name": "Шоколад, батончики",
+      "slug": "shokolad-batonchiki",
+      "url": "https://kuper.ru/categories/shokolad-batonchiki",
+      "file": "C:/github/0. Main/SmartFood/kuper_sladosti_section_details/shokolad-batonchiki.json",
+      "items": 31,
+      "done": true
+    },
+    {
+      "name": "Торты, пирожные",
+      "slug": "torti-pirozhnie",
+      "url": "https://kuper.ru/categories/torti-pirozhnie",
+      "file": "C:/github/0. Main/SmartFood/kuper_sladosti_section_details/torti-pirozhnie.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Выпечка, пироги, кексы",
+      "slug": "vipechka-pirogi-keksi",
+      "url": "https://kuper.ru/categories/vipechka-pirogi-keksi",
+      "file": "C:/github/0. Main/SmartFood/kuper_sladosti_section_details/vipechka-pirogi-keksi.json",
+      "items": 26,
+      "done": true
+    },
+    {
+      "name": "Мармелад, зефир, халва",
+      "slug": "marmelad-zefir-khalva",
+      "url": "https://kuper.ru/categories/marmelad-zefir-khalva",
+      "file": "C:/github/0. Main/SmartFood/kuper_sladosti_section_details/marmelad-zefir-khalva.json",
+      "items": 500,
+      "done": true
+    },
+    {
+      "name": "Мед, варенье, сиропы",
+      "slug": "med-varene-siropi",
+      "url": "https://kuper.ru/categories/med-varene-siropi",
+      "file": "C:/github/0. Main/SmartFood/kuper_sladosti_section_details/med-varene-siropi.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Жевательная резинка, освежающие конфеты",
+      "slug": "zhevatelnaya-rezinka",
+      "url": "https://kuper.ru/categories/zhevatelnaya-rezinka",
+      "file": "C:/github/0. Main/SmartFood/kuper_sladosti_section_details/zhevatelnaya-rezinka.json",
+      "items": 500,
+      "done": true
+    },
+    {
+      "name": "Мороженое",
+      "slug": "morozhenoe",
+      "url": "https://kuper.ru/categories/morozhenoe",
+      "file": "C:/github/0. Main/SmartFood/kuper_sladosti_section_details/morozhenoe.json",
+      "items": 500,
+      "done": true
+    }
+  ]
+}

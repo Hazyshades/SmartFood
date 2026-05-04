@@ -1,0 +1,1941 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/ikrra",
+    "fetched_at": "2026-05-04T05:57:27.964091+00:00"
+  },
+  "section": {
+    "slug": "riba-ikra-dari-morya",
+    "name": "Рыба, икра, дары моря"
+  },
+  "category": {
+    "slug": "ikrra",
+    "name": "Икра",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Рыба, икра, дары моря",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Икра"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/45027582-ikra-sel-di-russkoe-more-150-g",
+      "external_id": "45027582",
+      "name": "Икра сельди Русское море 150 г",
+      "price_text": "Цена без скидки за 1 шт.224,00 ₽Цена со скидкой за 1 шт.179,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.179,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ1MDI3NTgyL29yaWdpbmFsLzEvMjAyNS0wNC0xNyUyMDE0JTNBMDYlM0EyMC4yMjcyNzIlMkIwMCUzQTAwLzQ1MDI3NTgyXzEuanBn.jpg",
+      "card_text": "4,3\n4\nСкидка\n-20%\nИкра сельди Русское море 150 г\n150 г\nЦена без скидки за 1 шт.\n224,00 ₽\nЦена со скидкой за 1 шт.\n179,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/48200523-ikra-gorbushi-krasnoe-zoloto-zernistaya-500-g-af52aa5",
+      "external_id": "48200523",
+      "name": "Икра горбуши Красное Золото зернистая 500 г",
+      "price_text": "Цена за 1 шт.5 299,00 ₽",
+      "old_price_text": "Цена за 1 шт.5 299,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4MjAwNTIzL29yaWdpbmFsLzEvMjAyNS0wOS0xNSUyMDEzJTNBMDYlM0ExMS44NDM3NDclMkIwMCUzQTAwLzQ4MjAwNTIzXzEuanBn.jpg",
+      "card_text": "5\n3\nИкра горбуши Красное Золото зернистая 500 г\n500 г\nЦена за 1 шт.\n5 299,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/56848-ikra-mintaya-rozovaya-russkoe-more-proboynaya-solenaya-130-g",
+      "external_id": "56848",
+      "name": "Икра минтая розовая Русское море пробойная соленая 130 г",
+      "price_text": "Цена без скидки за 1 шт.182,00 ₽Цена со скидкой за 1 шт.129,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU2ODQ4L29yaWdpbmFsLzEvMjAyNi0wMi0xMCUyMDE2JTNBMTYlM0ExNi4xMTk4MjclMkIwMCUzQTAwLzU2ODQ4XzEuanBn.jpg",
+      "card_text": "3,9\n24\nСкидка\n-29%\nИкра минтая розовая Русское море пробойная соленая 130 г\n130 г\nЦена без скидки за 1 шт.\n182,00 ₽\nЦена со скидкой за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/31576220-ikra-sel-di-putina-yastychnaya-v-masle-160-g-6a2116b",
+      "external_id": "31576220",
+      "name": "Икра сельди Путина ястычная в масле 160 г",
+      "price_text": "Цена за 1 шт.231,00 ₽",
+      "old_price_text": "Цена за 1 шт.231,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxNTc2MjIwL29yaWdpbmFsLzEvMjAyNi0wNC0wMyUyMDE1JTNBNTYlM0E1Mi42NjEzNjElMkIwMCUzQTAwLzMxNTc2MjIwXzEuanBn.jpg",
+      "card_text": "4,7\n15\nИкра сельди Путина ястычная в масле 160 г\n160 г\nЦена за 1 шт.\n231,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/21257037-ikra-sel-di-belaya-russkoe-more-zernistaya-v-masle-100-g",
+      "external_id": "21257037",
+      "name": "Икра сельди белая Русское море зернистая в масле 100 г",
+      "price_text": "Цена за 1 шт.162,00 ₽",
+      "old_price_text": "Цена за 1 шт.162,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxMjU3MDM3L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQ1JTNBMDIuMzE0ODk5JTJCMDAlM0EwMC8yMTI1NzAzN18xLmpwZw==.jpg",
+      "card_text": "4,4\n23\nИкра сельди белая Русское море зернистая в масле 100 г\n100 г\nЦена за 1 шт.\n162,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1548348-ikra-treski-russkoe-more-klassicheskaya-130-g",
+      "external_id": "1548348",
+      "name": "Икра трески Русское море Классическая 130 г",
+      "price_text": "Цена без скидки за 1 шт.191,00 ₽Цена со скидкой за 1 шт.159,01 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.159,01 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NDgzNDgvb3JpZ2luYWwvMS8yMDI2LTAyLTEwJTIwMTYlM0ExNSUzQTA2LjM0NDQ1NiUyQjAwJTNBMDAvMTU0ODM0OF8xLmpwZw==.jpg",
+      "card_text": "3,1\n5\nСкидка\n-17%\nИкра трески Русское море Классическая 130 г\n130 г\nЦена без скидки за 1 шт.\n191,00 ₽\nЦена со скидкой за 1 шт.\n159,01 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/108780-ikra-osetrovaya-imitirovannaya-tsarskaya-osobaya-okrashennaya-220-g",
+      "external_id": "108780",
+      "name": "Икра осетровая имитированная Царская Особая окрашенная 220 г",
+      "price_text": "Цена за 1 шт.114,00 ₽",
+      "old_price_text": "Цена за 1 шт.114,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwODc4MC9vcmlnaW5hbC8xLzIwMjUtMTAtMjclMjAxNiUzQTEwJTNBMDIuMjIzODA1JTJCMDAlM0EwMC8xMDg3ODBfMS5qcGc=.jpg",
+      "card_text": "4,7\n17\nИкра осетровая имитированная Царская Особая окрашенная 220 г\n220 г\nЦена за 1 шт.\n114,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/45914345-ikra-sel-di-russkoe-more-yastychnaya-pryanogo-posola-v-maslyanoy-zalivke-150g-04e50c2",
+      "external_id": "45914345",
+      "name": "Икра сельди Русское море ястычная пряного посола в масляной...",
+      "price_text": "Цена без скидки за 1 шт.276,00 ₽Цена со скидкой за 1 шт.209,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.209,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ1OTE0MzQ1L29yaWdpbmFsLzEvMjAyNS0wMy0zMSUyMDEyJTNBMzklM0ExNi43NzU0NjklMkIwMCUzQTAwLzQ1OTE0MzQ1XzEuanBn.jpg",
+      "card_text": "4,3\n2\nСкидка\n-24%\nИкра сельди Русское море ястычная пряного посола в масляной...\n150 г\nЦена без скидки за 1 шт.\n276,00 ₽\nЦена со скидкой за 1 шт.\n209,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1575351-ikra-lososevaya-tungutun-zernistaya-95-g",
+      "external_id": "1575351",
+      "name": "Икра лососевая Тунгутун зернистая 95 г",
+      "price_text": "Цена за 1 шт.899,00 ₽",
+      "old_price_text": "Цена за 1 шт.899,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NzUzNTEvb3JpZ2luYWwvMS8yMDI0LTEwLTI0JTIwMDYlM0E1MiUzQTA3LjA2NjkxNCUyQjAwJTNBMDAvMTU3NTM1MV8xLmpwZw==.jpg",
+      "card_text": "3,7\n17\nИкра лососевая Тунгутун зернистая 95 г\n95 г\nЦена за 1 шт.\n899,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/32724438-ikra-sel-di-putina-yastychnaya-v-masle-s-ukropom-i-lukom-160-g",
+      "external_id": "32724438",
+      "name": "Икра сельди Путина ястычная в масле с укропом и луком 160 г",
+      "price_text": "Цена без скидки за 1 шт.231,00 ₽Цена со скидкой за 1 шт.219,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.219,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMyNzI0NDM4L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTU2JTNBMjIuMjk1MTQ1JTJCMDAlM0EwMC8zMjcyNDQzOF8xLmpwZw==.jpg",
+      "card_text": "4,7\n5\nСкидка\n-5%\nИкра сельди Путина ястычная в масле с укропом и луком 160 г\n160 г\nЦена без скидки за 1 шт.\n231,00 ₽\nЦена со скидкой за 1 шт.\n219,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/35290962-ikra-kety-krasnaya-gorchakov-group-zernistaya-100-g-d6096ef",
+      "external_id": "35290962",
+      "name": "Икра кеты красная Gorchakov Group зернистая 100 г",
+      "price_text": "Цена за 1 шт.1 289,00 ₽",
+      "old_price_text": "Цена за 1 шт.1 289,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM1MjkwOTYyL29yaWdpbmFsLzEvMjAyNC0wNy0wMVQxNiUzQTAzJTNBNDkuNDc3Njc5JTJCMDAlM0EwMC8zNTI5MDk2Ml8xLmpwZw==.jpg",
+      "card_text": "5\n3\nИкра кеты красная Gorchakov Group зернистая 100 г\n100 г\nЦена за 1 шт.\n1 289,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20199546-ikra-paltusa-chernaya-lunskoe-more-90-g",
+      "external_id": "20199546",
+      "name": "Икра палтуса черная Лунское море 90 г",
+      "price_text": "Цена за 1 шт.559,00 ₽",
+      "old_price_text": "Цена за 1 шт.559,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMTk5NTQ2L29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDIwJTNBNDQlM0EwNC4xODIzODElMkIwMCUzQTAwLzIwMTk5NTQ2XzEuanBn.jpg",
+      "card_text": "Икра палтуса черная Лунское море 90 г\n90 г\nЦена за 1 шт.\n559,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/123932-ikra-lososevaya-kamchatskoe-more-zernistaya-100-g",
+      "external_id": "123932",
+      "name": "Икра лососевая Камчатское море зернистая 100 г",
+      "price_text": "Цена за 1 шт.1 099,00 ₽",
+      "old_price_text": "Цена за 1 шт.1 099,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMzkzMi9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E0MCUzQTU4LjgyOTIwOCUyQjAwJTNBMDAvMTIzOTMyXzEuanBn.jpg",
+      "card_text": "4,2\n25\nИкра лососевая Камчатское море зернистая 100 г\n100 г\nЦена за 1 шт.\n1 099,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/28322357-ikra-nerki-krasnaya-gorchakov-group-pasterizovannaya-100-g",
+      "external_id": "28322357",
+      "name": "Икра нерки красная Gorchakov Group пастеризованная 100 г",
+      "price_text": "Цена за 1 шт.1 099,00 ₽",
+      "old_price_text": "Цена за 1 шт.1 099,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4MzIyMzU3L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQ4JTNBNTYuMTM1MjQzJTJCMDAlM0EwMC8yODMyMjM1N18xLmpwZw==.jpg",
+      "card_text": "4,5\n6\nИкра нерки красная Gorchakov Group пастеризованная 100 г\n100 г\nЦена за 1 шт.\n1 099,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19460194-ikra-gorbushi-vostochnyy-bereg-zernistaya-solenaya-125-g-d2d3157",
+      "external_id": "19460194",
+      "name": "Икра горбуши Восточный Берег зернистая соленая 125 г",
+      "price_text": "Цена за 1 шт.1 569,00 ₽",
+      "old_price_text": "Цена за 1 шт.1 569,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NDYwMTk0L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQ0JTNBMTUuMjQ1ODM4JTJCMDAlM0EwMC8xOTQ2MDE5NF8xLmpwZw==.jpg",
+      "card_text": "5\n5\nИкра горбуши Восточный Берег зернистая соленая 125 г\n125 г\nЦена за 1 шт.\n1 569,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16440906-ikra-krasnaya-metro-chef-gorbushi-zernistaya-220-g-e4f2485",
+      "external_id": "16440906",
+      "name": "Икра красная METRO Chef горбуши зернистая 220 г",
+      "price_text": "Цена за 1 шт.2 699,00 ₽",
+      "old_price_text": "Цена за 1 шт.2 699,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NDQwOTA2L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0EwNi4zNTYxNjIlMkIwMCUzQTAwLzE2NDQwOTA2XzEuanBn.jpg",
+      "card_text": "4,6\n110\nИкра красная METRO Chef горбуши зернистая 220 г\n220 г\nЦена за 1 шт.\n2 699,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/21133492-ikra-schuki-pasterizovannaya-112-g-b6fc396",
+      "external_id": "21133492",
+      "name": "Икра щуки пастеризованная 112 г",
+      "price_text": "Цена за 1 шт.1 569,00 ₽",
+      "old_price_text": "Цена за 1 шт.1 569,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxMTMzNDkyL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQ0JTNBNTguOTM4Njc3JTJCMDAlM0EwMC8yMTEzMzQ5Ml8xLmpwZw==.jpg",
+      "card_text": "5\n7\nИкра щуки пастеризованная 112 г\n112 г\nЦена за 1 шт.\n1 569,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24334453-ikra-moyvy-santa-bremor-ikra-1-delikatesnaya-s-kopchenym-lososem-180-g",
+      "external_id": "24334453",
+      "name": "Икра мойвы Санта Бремор Икра № 1 деликатесная с копченым...",
+      "price_text": "Цена за 1 шт.179,00 ₽",
+      "old_price_text": "Цена за 1 шт.179,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MzM0NDUzL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBMzklM0ExMi4zMzQyMDQlMkIwMCUzQTAwLzI0MzM0NDUzXzEuanBn.jpg",
+      "card_text": "4,4\n3\nИкра мойвы Санта Бремор Икра № 1 деликатесная с копченым...\n180 г\nЦена за 1 шт.\n179,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/202440-ikra-moyvy-santa-bremor-delikatesnaya-s-krevetkoy-180-g-31ca1a3",
+      "external_id": "202440",
+      "name": "Икра мойвы Санта Бремор деликатесная с креветкой 180 г",
+      "price_text": "Цена за 1 шт.178,00 ₽",
+      "old_price_text": "Цена за 1 шт.178,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMjQ0MC9vcmlnaW5hbC8xLzIwMjUtMTAtMzElMjAwOCUzQTU3JTNBNDYuMDg1NDAyJTJCMDAlM0EwMC8yMDI0NDBfMS5qcGc=.jpg",
+      "card_text": "4,5\n13\nИкра мойвы Санта Бремор деликатесная с креветкой 180 г\n180 г\nЦена за 1 шт.\n178,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/48112810-ikra-lososevaya-gorbushi-fine-life-zernistaya-100-g-68d8461",
+      "external_id": "48112810",
+      "name": "Икра лососевая горбуши Fine Life зернистая 100 г",
+      "price_text": "Цена за 1 шт.999,00 ₽",
+      "old_price_text": "Цена за 1 шт.999,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4MTEyODEwL29yaWdpbmFsLzEvMjAyNS0wOS0wOCUyMDEyJTNBNTglM0E1My42MjQ4MjAlMkIwMCUzQTAwLzQ4MTEyODEwXzEuanBn.jpg",
+      "card_text": "4,6\n4\nИкра лососевая горбуши Fine Life зернистая 100 г\n100 г\nЦена за 1 шт.\n999,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/23693700-ikra-mintaya-metro-chef-proboynaya-130-g",
+      "external_id": "23693700",
+      "name": "Икра минтая METRO Chef пробойная 130 г",
+      "price_text": "Цена без скидки за 1 шт.163,00 ₽Цена со скидкой за 1 шт.119,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.119,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzNjkzNzAwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0ExMS4zOTk4MTAlMkIwMCUzQTAwLzIzNjkzNzAwXzEuanBn.jpg",
+      "card_text": "3,3\n6\nСкидка\n-27%\nИкра минтая METRO Chef пробойная 130 г\n130 г\nЦена без скидки за 1 шт.\n163,00 ₽\nЦена со скидкой за 1 шт.\n119,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/23693694-ikra-schuki-metro-chef-proboynaya-130-g",
+      "external_id": "23693694",
+      "name": "Икра щуки METRO Chef пробойная 130 г",
+      "price_text": "Цена без скидки за 1 шт.1 789,00 ₽Цена со скидкой за 1 шт.1 509,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.1 509,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzNjkzNjk0L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0E0NS40Njk5NTQlMkIwMCUzQTAwLzIzNjkzNjk0XzEuanBn.jpg",
+      "card_text": "3,6\n5\nСкидка\n-16%\nИкра щуки METRO Chef пробойная 130 г\n130 г\nЦена без скидки за 1 шт.\n1 789,00 ₽\nЦена со скидкой за 1 шт.\n1 509,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/45027582-ikra-sel-di-russkoe-more-150-g",
+      "external_id": "45027582",
+      "name": "Икра сельди Русское море 150 г",
+      "price_line": "179,00 ₽ за 150 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид икры": "Ястычная",
+        "Вид рыбы": "Сельдь",
+        "Вес": "150.0 г",
+        "Добавки": "Без добавок",
+        "Условия хранения": "при температуре от +3°С до +6°С"
+      },
+      "description": null,
+      "collections_line": "В подборках Вес, гр: 101 - 200Добавки: Без добавокВид рыбы: СельдьВид икры: ЯстычнаяБренд: Русское море",
+      "reviews_summary": {
+        "rating_value": 4.3,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2026-03-23",
+          "text": "Очень-очень соленая!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Кристина",
+          "date": "2025-09-26",
+          "text": "Вкусная икра",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Альбина",
+          "date": "2025-07-26",
+          "text": "Нам очень нравится. Вкуснова-то,но малома-то) заказываем каждый раз",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ1MDI3NTgyL29yaWdpbmFsLzEvMjAyNS0wNC0xNyUyMDE0JTNBMDYlM0EyMC4yMjcyNzIlMkIwMCUzQTAwLzQ1MDI3NTgyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Икра"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/48200523-ikra-gorbushi-krasnoe-zoloto-zernistaya-500-g-af52aa5",
+      "external_id": "48200523",
+      "name": "Икра горбуши Красное Золото зернистая 500 г",
+      "price_line": "6 199,00 ₽ за 500 г",
+      "composition": "Икра горбуши, соль пищевая содержит антислеживающий агент е536, масло растительное, консерванты е200, e211.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид икры": "Красная",
+        "Вид рыбы": "Горбуша",
+        "Способ обработки": "Зернистая",
+        "Вес": "500.0 г",
+        "Добавки": "Без добавок",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "при температуре от +3°С до +6°С",
+        "Срок хранения": "1 мес"
+      },
+      "description": "Икра лососевая зернистая «Красное Золото» является изысканным деликатесом, который прекрасно дополнит праздничный стол. Насладитесь непередаваемым вкусом лососевой зернистой икры «Красное Золото». В составе продукта натуральная икра без добавления ГМО и красителей. Это прекрасное украшение праздничного стола, которое сочетается с различными продуктами.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 201 - 300Способ обработки: ЗернистаяВид рыбы: ГорбушаВид икры: КраснаяБренд: Красное ЗолотоВид упаковки: Стеклянная банкаВес, гр: 401 - 500Добавки: Без добавок",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Сидорова",
+          "date": "2026-04-10",
+          "text": "Вкусно!!!!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Екатерина",
+          "date": "2026-01-19",
+          "text": "И правда отличная икра, хотя я не люблю в тарах таких, качество отличное, стоит своих денег",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Сергей",
+          "date": "2025-12-15",
+          "text": "Вкусная) Берём именно этой фирмы и 500гр. Икра в меру солёная и нет лишней жидкости) Икринка одна к одной, лопаются) За бонусы спасибо и по акции такую икру надо брать)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4MjAwNTIzL29yaWdpbmFsLzEvMjAyNS0wOS0xNSUyMDEzJTNBMDYlM0ExMS44NDM3NDclMkIwMCUzQTAwLzQ4MjAwNTIzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Икра"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/56848-ikra-mintaya-rozovaya-russkoe-more-proboynaya-solenaya-130-g",
+      "external_id": "56848",
+      "name": "Икра минтая розовая Русское море пробойная соленая 130 г",
+      "price_line": "129,00 ₽ за 130 г",
+      "composition": "Икра минтая соленая (икра, соль, сахар), масло растительное, вода питьевая, загустители Е 1414 (модифицированный крахмал), ксантовая камедь, консерванты (бензоат натрия, сорбат калия, горчица деликатесная (вода питьевая, уксус, горчица, сахар, соль, клетчатка овсяная, специи, красители, кармины, экстракт паприки).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид икры": "Розовая",
+        "Вид рыбы": "Минтай",
+        "Способ обработки": "Пробойная",
+        "Вес": "130.0 г",
+        "Добавки": "Без добавок",
+        "Заливка": "Масло",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "При температуре от -3°С до +5°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от -3°С до +5°С",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Икра минтая Русское море приготовлена по традиционному дальневосточному рецепту, благодаря которому сохраняет свой терпкий природный вкус с легкой горчинкой и выраженной зернистостью. Продукт является богатейшим источником витаминов, минералов, Омега-3 и белка.",
+      "collections_line": "В подборках Бренд: Русское мореВид упаковки: Стеклянная банкаДобавки: Без добавокВид рыбы: МинтайВид икры: РозоваяКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 101 - 200Способ обработки: Пробойная",
+      "reviews_summary": {
+        "rating_value": 3.9,
+        "review_count": 24,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2025-02-08",
+          "text": "Свежая",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Зульфия",
+          "date": "2024-09-02",
+          "text": "Рекомендую 👍👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Тамилла",
+          "date": "2023-05-18",
+          "text": "Не горчит ни пересоленая.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU2ODQ4L29yaWdpbmFsLzEvMjAyNi0wMi0xMCUyMDE2JTNBMTYlM0ExNi4xMTk4MjclMkIwMCUzQTAwLzU2ODQ4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Икра"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/31576220-ikra-sel-di-putina-yastychnaya-v-masle-160-g-6a2116b",
+      "external_id": "31576220",
+      "name": "Икра сельди Путина ястычная в масле 160 г",
+      "price_line": "244,00 ₽ за 160 г",
+      "composition": "Икра ястычная сельди тихоокеанской, масло подсолнечное рафинированное дезодорированное, соль пищевая, консерванты (сорбиновая кислота, бензоат натрия).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид икры": "Ястычная",
+        "Вид рыбы": "Сельдь",
+        "Вес": "160.0 г",
+        "Добавки": "Без добавок",
+        "Заливка": "Масло",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от -4°С до +4°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Ястычную икру засаливают прямо в том виде, в котором извлекли из рыбы, то есть с ястыками, отсюда и название разновидности продукта. Под ястыками понимают естественную оболочку рыбьих икринок. Икринки относительно мелкие, они не лопаются на зубах, при раскусывании приятно похрустывают. Икра сельди очень питательна. Она обладает ярким характерным ароматом. Пикантный деликатес, который обладает сбалансированным вкусом, оптимальной соленостью и нежным ароматом. Он готовится по классической технологии с добавлением соли и растительного масла. Великолепный продукт, подходящий для приготовления сытного бутерброда или любимой закуски. Особенность этой икры в том, что ее засолили прямо в том виде, в котором извлекли из рыбы, то есть с ястыками (естественной оболочкой икринок). Отсюда и появилось ее название. Икринки сельди имеют довольно мелкий размер. Они не лопаются на зубах, но приятно хрустят. Обладают солоноватым вкусом и классическим селедочным ароматом. Ее можно употреблять в самостоятельном виде или в сочетании с отварным молодым картофелем.",
+      "collections_line": "В подборках Добавки: Без добавокВид рыбы: СельдьВид икры: ЯстычнаяБренд: ПутинаВид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 101 - 200",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxNTc2MjIwL29yaWdpbmFsLzEvMjAyNi0wNC0wMyUyMDE1JTNBNTYlM0E1Mi42NjEzNjElMkIwMCUzQTAwLzMxNTc2MjIwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Икра"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/21257037-ikra-sel-di-belaya-russkoe-more-zernistaya-v-masle-100-g",
+      "external_id": "21257037",
+      "name": "Икра сельди белая Русское море зернистая в масле 100 г",
+      "price_line": "158,00 ₽ за 100 г",
+      "composition": "Икра сельди, масло растительное, соль, усилители вкуса и аромата: Е621, Е635, Е640; регуляторы кислотности: Е350і, Е327, Е331ііі; антиокислитель аскорбат натрия, консерванты: бензоат натрия, сорбат калия.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид икры": "Белая",
+        "Вид рыбы": "Сельдь",
+        "Способ обработки": "Зернистая",
+        "Вес": "100.0 г",
+        "Добавки": "Без добавок",
+        "Заливка": "Масло",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от 0°С до +5°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Икра сельди обладает приятным, выраженным вкусом соленой икры. Икринки крупные, хорошо ощутимы, отличаются приятным хрустом. Уникальный продукт с ярко выраженным эффектом «криспи». Икра сельди натурального светло-золотистого цвета.",
+      "collections_line": "В подборках Бренд: Русское мореВес, гр: 51 - 100Способ обработки: ЗернистаяДобавки: Без добавокВид рыбы: СельдьВид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: 100 - 200Вид икры: Белая",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 23,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2025-10-23",
+          "text": "Очень вкусная!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2025-06-11",
+          "text": "Слабосоленая, сладковатая, есть вкус селедочной икры, хрустит, маслянистая. Но небольшой химический привкус есть. Понятное дело, что консерванты, о них и написано. На бутерброде смотрится красиво, есть блеск.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Сергей",
+          "date": "2025-01-28",
+          "text": "Ужасный вкус. Выкинул, не смог доесть",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxMjU3MDM3L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQ1JTNBMDIuMzE0ODk5JTJCMDAlM0EwMC8yMTI1NzAzN18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Икра"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1548348-ikra-treski-russkoe-more-klassicheskaya-130-g",
+      "external_id": "1548348",
+      "name": "Икра трески Русское море Классическая 130 г",
+      "price_line": "159,01 ₽ за 130 г",
+      "composition": "Икра трески, масло растительное, соль, сахар, консерванты: сорбат калия.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид икры": "Белая",
+        "Вид рыбы": "Треска",
+        "Способ обработки": "Зернистая",
+        "Вес": "130.0 г",
+        "Добавки": "Без добавок",
+        "Заливка": "Масло",
+        "Вид упаковки": "Жестяная банка",
+        "Примечание к составу": "Произведено из мороженого сырья. Упаковано под вакуумом.",
+        "Условия хранения": "При температуре от -3°С до +6°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После вскрытия хранить при температуре от -3°С до +6°С"
+      },
+      "description": "Санта Бремор – мульти категорийный производитель. Компания начинала свою работу в 1998 году, с переработки сельди. Сегодня выпускает более 1000 наименований продуктов питания в 13 категориях: сельдь, красная рыба, икра натуральная, икра мойвы в соусе, спреды, морепродукты, сурими, консервы, салаты, водоросли, полуфабрикаты, мороженое, вода и напитки. Продукция предприятия реализуется в 45 странах мира.",
+      "collections_line": "В подборках Бренд: Русское мореВид упаковки: Металлическая банкаСпособ обработки: ЗернистаяКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 101 - 200Добавки: Без добавокВид рыбы: ТрескаВид икры: Белая",
+      "reviews_summary": {
+        "rating_value": 3.1,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2026-03-14",
+          "text": "Мне нравится именно эта икра для бутербродов с маслом. В меру соленая,не сладкая и не пересоленная. Не сухая и не жидкая,классика! Не горчит и очень вкусная.👌🏼",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дарья",
+          "date": "2025-11-07",
+          "text": "Горчит, непонятная красная масса",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наиля",
+          "date": "2025-04-27",
+          "text": "Хорошая икра. Не жидкая (но это из-за загустителей и крахмала) не пересоленая, главное не пастеризованная, последнее время трудно найти просто солёную икру трески, ещё бы без лишних добавок было бы вообще супер.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NDgzNDgvb3JpZ2luYWwvMS8yMDI2LTAyLTEwJTIwMTYlM0ExNSUzQTA2LjM0NDQ1NiUyQjAwJTNBMDAvMTU0ODM0OF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Икра"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/108780-ikra-osetrovaya-imitirovannaya-tsarskaya-osobaya-okrashennaya-220-g",
+      "external_id": "108780",
+      "name": "Икра осетровая имитированная Царская Особая окрашенная 220 г",
+      "price_line": "119,00 ₽ за 220 г",
+      "composition": "Натуральный рыбный бульон из филе горбуши; вода питьевая; экстракт бурых водорослей (альгинат натрия); загустители - Е1422, E466; соль; масло растительное; ароматизатор (усилитель вкуса и аромата - E621; специи); рыбий жир пищевой из лосося атлантического; краситель - уголь растительный; регулятор кислотности - лимонная кислота; антиокислитель - E321.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид икры": "Имитированная",
+        "Вид рыбы": "Лосось",
+        "Способ обработки": "Окрашенная",
+        "Вес": "220.0 г",
+        "Добавки": "Без добавок",
+        "Вид упаковки": "Стеклянная банка",
+        "Примечание к составу": "Может содержать следы продуктов переработки молока, яиц, сои, ракообразных, моллюсков, горчицы.",
+        "Условия хранения": "При температуре от 0°С до +5°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°C до +6°C",
+        "Срок хранения 2": "2 сут"
+      },
+      "description": "Икорный аналог, полностью идентичный настоящей икре. Каждая икринка, заключенная в нежную тающую оболочку, лопается на языке, как настоящая. Идеально для приготовления бутербродов, закусок и декора блюд. Продукт пастеризован.",
+      "collections_line": "В подборках Вид упаковки: Стеклянная банкаВес, гр: 201 - 300Вид рыбы: ЛососьВид икры: ИмитированнаяКалорийность на 100 гр, ккал: До 99Способ обработки: ОкрашеннаяДобавки: Без добавокБренд: Царская",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 17,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Галина",
+          "date": "2025-05-29",
+          "text": "Нормальная искуственная икра, настоящую я ела в СССР, дочь с мужем едят, на бутербродах",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-12-24",
+          "text": "Купила из любопытства, очень неплохо на вкус, приятная текстура. Действительно похожа на черную, в том числе запахом.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2024-08-04",
+          "text": "не смотря на то, что она иммитация, но достаточно вкусная, лично мне нравится бутерброд с плавленым сыром и этой икрой",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwODc4MC9vcmlnaW5hbC8xLzIwMjUtMTAtMjclMjAxNiUzQTEwJTNBMDIuMjIzODA1JTJCMDAlM0EwMC8xMDg3ODBfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Икра"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/45914345-ikra-sel-di-russkoe-more-yastychnaya-pryanogo-posola-v-maslyanoy-zalivke-150g-04e50c2",
+      "external_id": "45914345",
+      "name": "Икра сельди Русское море ястычная пряного посола в масляной заливке 150г",
+      "price_line": "209,00 ₽ за 150 г",
+      "composition": "икра ястычная сельди, масло растительное, вода питьевая, соль, пряности (кориандр, душистый перец, черный перец, лавровый лист, корица, гвоздика), усилитель вкуса и аромата глутамат натрия 1-замещенный, регулятор кислотности лимонная кислота, консерванты: бензоат натрия, сорбат калия; красители: Е150c, Е124, Е110",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид икры": "Ястычная",
+        "Вид рыбы": "Сельдь",
+        "Способ обработки": "Ястычная",
+        "Вес": "150.0 г",
+        "Добавки": "Пряности",
+        "Вид упаковки": "Вакуумная упаковка",
+        "Условия хранения": "при температуре от 0°С до +5°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Икра сельди тихоокеанская соленая в масле - это цельные ястыки в масляной заливке с ароматными пряностями (кориандр, душистый перец, черный перец, лавровый лист, корица, гвоздика). Ястык представляет собой естественную оболочку, внутри которой созревает икра. Ястык имеет достаточно плотную консистенцию. Вкус и цвет продукта соответствуют используемому сырью. Икре сельди присущ эффект криспи. Подойдет для приготовления бутербродов, сэндвичей и холодных закусок. Продукт с выразительным, в меру солоноватым вкусом вносит разнообразие в привычный рацион и полезен для здоровья. Икра сельди снижает риск анемии, улучшает кроветворение и работу сердца, способствует нормализации артериального давления.",
+      "collections_line": "В подборках Бренд: Русское мореВид упаковки: ВакуумнаяКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 101 - 200Добавки: ПряностиСпособ обработки: ЯстычнаяВид рыбы: СельдьВид икры: Ястычная",
+      "reviews_summary": {
+        "rating_value": 4.3,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Светлана",
+          "date": "2026-02-16",
+          "text": "Икра натуральная, 2 шт. , но она кусочками. Внешний вид не очень .",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2025-05-31",
+          "text": "Нам очень понравилась! К пиву самое то! Теперь покупаем постоянно!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ1OTE0MzQ1L29yaWdpbmFsLzEvMjAyNS0wMy0zMSUyMDEyJTNBMzklM0ExNi43NzU0NjklMkIwMCUzQTAwLzQ1OTE0MzQ1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Икра"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1575351-ikra-lososevaya-tungutun-zernistaya-95-g",
+      "external_id": "1575351",
+      "name": "Икра лососевая Тунгутун зернистая 95 г",
+      "price_line": "879,00 ₽ за 95 г",
+      "composition": "Икра, соль, консерванты: E200 (сорбиновая кислота), Е211 (бензоат натрия)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид икры": "Красная",
+        "Вид рыбы": "Лосось",
+        "Способ обработки": "Зернистая",
+        "Вес": "95.0 г",
+        "Добавки": "Без добавок",
+        "Вид упаковки": "Консервная банка",
+        "Условия хранения": "При температуре от 0°C до +5°C",
+        "Срок хранения": "3 мес"
+      },
+      "description": "Красная икра — икра лососевых пород рыб, таких как: тихоокеанские лососи — горбуша, кета, нерка, кижуч, атлантический лосось (семга), форель с ее различными формами (палья и проч.), кумжа (в том числе — каспийский лосось), таймень и других. Икра лососевых рыб очень калорийна, содержит большое количество белка, который содержит все незаменимые аминокислоты и обладает высокой биологической усвояемостью. Также, в лососевой икре содержится практически полный и сбалансированный набор жирорастворимых витаминов, и собственно, жиров с высоким содержанием полиненасыщенных жирных кислот.",
+      "collections_line": "В подборках Бренд: ТунгутунКалорийность на 100 гр, ккал: 201 - 300Способ обработки: ЗернистаяВид рыбы: ЛососьВид икры: КраснаяВид упаковки: Металлическая банкаВес, гр: 51 - 100Добавки: Без добавок",
+      "reviews_summary": {
+        "rating_value": 3.7,
+        "review_count": 17,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2025-03-19",
+          "text": "Для украшения некоторых салатов подходит.Или на лету ,ну очень хочется хоть какой икры. Цену учитывайте.хочется большего,платите больше😉выбор за ваии",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анатолий",
+          "date": "2025-01-09",
+          "text": "Горькая, несъедобная, странный вкус. Есть не стали",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2025-01-02",
+          "text": "Ужасная. Очень жидкая, не вкусная.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NzUzNTEvb3JpZ2luYWwvMS8yMDI0LTEwLTI0JTIwMDYlM0E1MiUzQTA3LjA2NjkxNCUyQjAwJTNBMDAvMTU3NTM1MV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Икра"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/32724438-ikra-sel-di-putina-yastychnaya-v-masle-s-ukropom-i-lukom-160-g",
+      "external_id": "32724438",
+      "name": "Икра сельди Путина ястычная в масле с укропом и луком 160 г",
+      "price_line": "219,00 ₽ за 160 г",
+      "composition": "Икра ястычная сельди тихоокеанской, масло подсолнечное рафинированное дезодорированное, соль пищевая, лук сушеный, укроп сушеный, консерванты: сорбиновая кислота, бензоат натрия.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид икры": "Ястычная",
+        "Вид рыбы": "Сельдь",
+        "Вес": "160.0 г",
+        "Добавки": "Лук, Укроп",
+        "Заливка": "Масло",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "При температуре от 0°С до +4°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 201 - 300Вес, гр: 101 - 200Добавки: УкропВид рыбы: СельдьВид икры: ЯстычнаяБренд: ПутинаВид упаковки: Лоток",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Алексей",
+          "date": "2025-08-27",
+          "text": "Типа вареной",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2025-04-05",
+          "text": "Очень вкусная, в меру соленая",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Оксана",
+          "date": "2024-10-22",
+          "text": "Очень вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMyNzI0NDM4L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTU2JTNBMjIuMjk1MTQ1JTJCMDAlM0EwMC8zMjcyNDQzOF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Икра"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/35290962-ikra-kety-krasnaya-gorchakov-group-zernistaya-100-g-d6096ef",
+      "external_id": "35290962",
+      "name": "Икра кеты красная Gorchakov Group зернистая 100 г",
+      "price_line": "1 289,00 ₽ за 100 г",
+      "composition": "икра кеты, соль, масло растительное, Е422, Е200, Е211",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид икры": "Красная",
+        "Вид рыбы": "Кета",
+        "Способ обработки": "Зернистая",
+        "Вес": "100.0 г",
+        "Добавки": "Без добавок",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "при температуре от +5°С до +25°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Красная икра Кета. Отлично смотрятся в различных закусках на праздничном столе, для легкого завтрака они тоже подходят. Икра идеальна для приготовления канапе, тарталеток, фаршированных блинов.",
+      "collections_line": "В подборках Добавки: Без добавокВид рыбы: КетаБренд: Gorchakov GroupВид упаковки: Стеклянная банкаВес, гр: 51 - 100Вид икры: КраснаяКалорийность на 100 гр, ккал: 201 - 300Способ обработки: Зернистая",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM1MjkwOTYyL29yaWdpbmFsLzEvMjAyNC0wNy0wMVQxNiUzQTAzJTNBNDkuNDc3Njc5JTJCMDAlM0EwMC8zNTI5MDk2Ml8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Икра"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20199546-ikra-paltusa-chernaya-lunskoe-more-90-g",
+      "external_id": "20199546",
+      "name": "Икра палтуса черная Лунское море 90 г",
+      "price_line": "559,00 ₽ за 90 г",
+      "composition": "Икра палтуса черного (синекорого), соль, масло растительное, консерванты: Е200 (сорбиновая кислота), Е211 (бензоат натрия), комплексная пищевая добавка: уплотнитель Е509 (хлорид кальция), регуляторы кислотности (Е450, Е332, Е331); комплексная пищевая добавка: регулятор кислотности (Е330, Е290), антиокислитель (Е300), краситель Е153 (уголь растительный), подсластители: Е952, Е954.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид икры": "Чёрная",
+        "Вид рыбы": "Палтус",
+        "Способ обработки": "Непастеризованная",
+        "Вес": "90.0 г",
+        "Добавки": "Пряности",
+        "Заливка": "Масло",
+        "Вид упаковки": "Стеклянная банка",
+        "Примечание к составу": "Содержит подсластители.",
+        "Условия хранения": "При температуре от -4°С до +4°С",
+        "Срок хранения": "1,0 г",
+        "Условия хранения 2": "После вскрытия упаковки при температуре от 0°С до +6°С",
+        "Срок хранения 2": "36 ч"
+      },
+      "description": "Черная икра палтуса — деликатес, который может быть украшением любого праздничного блюда или стола. Не важно сделаете ли бутерброды с черной икрой или добавите ее в салат, к роллам или даже бургерам — Вы наверняка останетесь довольны ее изысканным вкусом. Икра содержит в себе жизненно необходимые витамины и омега-3 кислоты. Мы не используем никакой химии при производстве, наша икра окрашивается натуральным красителем — растительным углем. Икра палтуса — вкусный и полезный продукт, содержащий витамины В, А, С, Е, натрий, калий, магний, фосфор, кальций, йод и другие полезные микро- и макроэлементы.",
+      "collections_line": "В подборках Вид упаковки: Стеклянная банкаВид икры: ЧёрнаяКалорийность на 100 гр, ккал: До 99Вес, гр: 51 - 100Способ обработки: НепастеризованнаяДобавки: ПряностиВид рыбы: ПалтусБренд: Лунское море",
+      "reviews_summary": {
+        "rating_value": null,
+        "review_count": null,
+        "best_rating": 3,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Дмитрий",
+          "date": "2024-03-14",
+          "text": "Вкуса нет, только кислый привкус. Икринки слипшиися и сухие. Стоимость продукта 30-50 рублей за баночку максимум. Не рекомендую!!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2023-12-16",
+          "text": "Икра очень вкусная была ДО.... момента, когда там не проскользнул паразит. Белый гиблый червяк. Сначала подумали, что это просто слизь, но после передачи про икру и червяков - сомнений не осталось.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMTk5NTQ2L29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDIwJTNBNDQlM0EwNC4xODIzODElMkIwMCUzQTAwLzIwMTk5NTQ2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Икра"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/123932-ikra-lososevaya-kamchatskoe-more-zernistaya-100-g",
+      "external_id": "123932",
+      "name": "Икра лососевая Камчатское море зернистая 100 г",
+      "price_line": "1 079,00 ₽ за 100 г",
+      "composition": "Икра лососевая зернистая, соль, растительное масло, консерванты Е200, Е211.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид икры": "Красная",
+        "Вид рыбы": "Лосось",
+        "Способ обработки": "Зернистая",
+        "Вес": "100.0 г",
+        "Добавки": "Без добавок",
+        "Заливка": "Масло",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "При температуре от -6°С до -4°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "При температуре от +2°С до +5°С",
+        "Срок хранения 2": "10 мес",
+        "Условия хранения 3": "После вскрытия упаковки хранить при температуре от 0°C до +6°C",
+        "Срок хранения 3": "2 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: Камчатское мореКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 51 - 100Способ обработки: ЗернистаяДобавки: Без добавокВид рыбы: ЛососьВид упаковки: Стеклянная банкаВид икры: Красная",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 25,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2025-12-21",
+          "text": "Икра не плохая..на твердую четверку",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Лариса",
+          "date": "2025-11-23",
+          "text": "Икра хорошая, вкусная, не горчит, нет жидкости, свежая. Только для горбуши мелковата ( на крышке- горбуша, а в составе - икра лососевых), скорее похожа на икру форели.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Полина",
+          "date": "2025-07-18",
+          "text": "Отвратительная жижа, целых икринок практически нет",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMzkzMi9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E0MCUzQTU4LjgyOTIwOCUyQjAwJTNBMDAvMTIzOTMyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Икра"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/28322357-ikra-nerki-krasnaya-gorchakov-group-pasterizovannaya-100-g",
+      "external_id": "28322357",
+      "name": "Икра нерки красная Gorchakov Group пастеризованная 100 г",
+      "price_line": "1 279,00 ₽ за 100 г",
+      "composition": "икра, соль, масло растительное",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид икры": "Красная",
+        "Вид рыбы": "Нерка",
+        "Вес": "100.0 г",
+        "Добавки": "Без добавок",
+        "Заливка": "Масло",
+        "Вид упаковки": "Персональная упаковка",
+        "Условия хранения": "При температуре +4(±2)°С",
+        "Срок хранения": "1 мес"
+      },
+      "description": "Обладает глубоким вкусом с легкой горчинкой, за который ее ценят и любят многие гурманы. Она послужит эффектным украшением не только новогоднего, но и любого другого праздничного стола. Небольшие икринки имеют красивый рубиновый цвет и упругую структуру. В меру соленый продукт изготовлен исключительно из премиального сырья. Высококачественная икра не содержит лишней жидкости и посторонних привкусов.Будет идеальным вариантом для эффектных закусок, аппетитных бутербродов, аккуратных канапе, румяных блинчиков, сытных роллов и питательных салатов.",
+      "collections_line": "В подборках Вид упаковки: Персональная упаковкаКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 51 - 100Добавки: Без добавокВид икры: КраснаяБренд: ГорчаковВид рыбы: Нерка",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Макар",
+          "date": "2026-03-01",
+          "text": "Очень вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2026-01-02",
+          "text": "Хорошая икра. Горчинка как и должна быть у икры нерки)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2025-03-16",
+          "text": "Икра нерки не может не горчить.Замечательная икра.Не испортите лишь,горчаков.Покупаю ваш продукт.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4MzIyMzU3L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQ4JTNBNTYuMTM1MjQzJTJCMDAlM0EwMC8yODMyMjM1N18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Икра"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19460194-ikra-gorbushi-vostochnyy-bereg-zernistaya-solenaya-125-g-d2d3157",
+      "external_id": "19460194",
+      "name": "Икра горбуши Восточный Берег зернистая соленая 125 г",
+      "price_line": "1 549,00 ₽ за 125 г",
+      "composition": "Икра-зерно горбуши, соль, масло растительное; пищевые добавки: агент влагоудерживающий глицерин Е422, консерванты бензоат натрия Е211, сорбиновая кислота Е200.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид икры": "Красная",
+        "Вид рыбы": "Горбуша",
+        "Способ обработки": "Зернистая",
+        "Вес": "125.0 г",
+        "Добавки": "Без добавок",
+        "Заливка": "Масло",
+        "Вид упаковки": "Жестяная банка",
+        "Примечание к составу": "Витамины: В1 - 0,2 мг, В2 - 0,11 мг, РР - 1,2 мг.",
+        "Условия хранения": "При температуре от -6°С до -4°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "После вскрытия при температуре от 0°С до +6°С",
+        "Срок хранения 2": "36 ч"
+      },
+      "description": "Горбуша — наиболее распространенный представитель семейства лососевых, именно поэтому икра этой рыбы является самой популярной и привычной для большинства. Обладает поистине классическим вкусом, с легким оттенком горечи.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 201 - 300Вес, гр: 101 - 200Способ обработки: ЗернистаяДобавки: Без добавокВид икры: КраснаяВид упаковки: Металлическая банкаВид рыбы: ГорбушаБренд: Восточный Берег",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Александра",
+          "date": "2026-02-25",
+          "text": "Замечательная икра, сколько не покупала, то испорчена, то горчит,а эта идеальная.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2025-12-13",
+          "text": "\"Восточный берег\" никогда не подводит, три года берём, всегда отличная икра! И в этот раз плотная, без жидкости, икринки целые, среднего размера. Икра нежная, очень вкусная, соли в меру, есть лёгкая естественная горчинка.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александра",
+          "date": "2025-02-15",
+          "text": "Отличная икра, вкусная, икринка к икринке😍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NDYwMTk0L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQ0JTNBMTUuMjQ1ODM4JTJCMDAlM0EwMC8xOTQ2MDE5NF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Икра"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16440906-ikra-krasnaya-metro-chef-gorbushi-zernistaya-220-g-e4f2485",
+      "external_id": "16440906",
+      "name": "Икра красная METRO Chef горбуши зернистая 220 г",
+      "price_line": "2 699,00 ₽ за 220 г",
+      "composition": "Икра-зерно горбуши (Oncorhynchus gorbuscha), соль пищевая, масло подсолнечное рафинированное, консерванты: сорбиновая кислота, бензоат натрия, Может содержать следы молочных продуктов, яичных продуктов, горчицы, кунжута, ракообразных.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид икры": "Красная",
+        "Вид рыбы": "Горбуша",
+        "Способ обработки": "Зернистая",
+        "Вес": "220.0 г",
+        "Добавки": "Без добавок",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "9 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Добавки: Без добавокБренд: METRO ChefСпособ обработки: ЗернистаяВид рыбы: ГорбушаВид икры: КраснаяВид упаковки: Стеклянная банкаКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 201 - 300",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 110,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2026-03-26",
+          "text": "Вкусная!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2026-03-12",
+          "text": "Не крупная, но вкусная, без лишней соли и жидкости. Хорошая икра.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2026-02-07",
+          "text": "Вкуснятина!!! 😋 средние зерна с легкой горчинкой- как и положено икре! Супер, теперь самая любимая)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NDQwOTA2L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0EwNi4zNTYxNjIlMkIwMCUzQTAwLzE2NDQwOTA2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Икра"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/21133492-ikra-schuki-pasterizovannaya-112-g-b6fc396",
+      "external_id": "21133492",
+      "name": "Икра щуки пастеризованная 112 г",
+      "price_line": "1 499,00 ₽ за 112 г",
+      "composition": "Икра, соль.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид икры": "Белая",
+        "Вид рыбы": "Щука",
+        "Способ обработки": "Пастеризованная",
+        "Вес": "112.0 г",
+        "Добавки": "Без добавок",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "При температуре от -4°С до -2°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от 0°С до +6°С",
+        "Срок хранения 2": "5 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: Без брендаВид упаковки: Стеклянная банкаВес, гр: 101 - 200Вид рыбы: ЩукаКалорийность на 100 гр, ккал: 100 - 200Способ обработки: ПастеризованнаяДобавки: Без добавокВид икры: Белая",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталия",
+          "date": "2026-01-03",
+          "text": "Икра хорошая, хоть и очень мелкая, но вкусная и сухая, без лишней жидкости.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Надежда",
+          "date": "2025-12-14",
+          "text": "Мне нравится купила 3 баночки на завтрак само то",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Оксана",
+          "date": "2025-11-20",
+          "text": "Хорошая икра. Вкусно со сливочным маслом и черным хлебом. Соленая вмеру. Икринка к икринке.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxMTMzNDkyL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQ0JTNBNTguOTM4Njc3JTJCMDAlM0EwMC8yMTEzMzQ5Ml8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Икра"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24334453-ikra-moyvy-santa-bremor-ikra-1-delikatesnaya-s-kopchenym-lososem-180-g",
+      "external_id": "24334453",
+      "name": "Икра мойвы Санта Бремор Икра № 1 деликатесная с копченым лососем 180 г",
+      "price_line": "177,00 ₽ за 180 г",
+      "composition": "Икра (икра мойвы, икра сельди атлантической), масло растительное, вода питьевая, кусочки лососевых рыб подкопченные (форель радужная, лосось атлантический (семга)), сахар, соль, яичный желток, красители (кармины, экстракт паприки), картофельный крахмал, сухое обезжиренное молоко, загуститель ксантановая камедь, регулятор кислотности уксусная кислота ледяная.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид икры": "Белая",
+        "Вид рыбы": "Мойва",
+        "Способ обработки": "Зернистая",
+        "Вес": "180.0 г",
+        "Добавки": "Копченый лосось",
+        "Заливка": "Крем",
+        "Вид упаковки": "Стеклянная банка",
+        "Примечание к составу": "Произведено из мороженого сырья. Возможно наличие единичных рыбных косточек.",
+        "Условия хранения": "При температуре от -2°С до +4°С",
+        "Срок хранения": "6,0 мес",
+        "Условия хранения 2": "После вскрытия упаковки при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Икра мойвы деликатесная с копченым лососем «Икра №1» САНТА БРЕМОР — отличный вариант для легких бутербродов или закусок, для завтрака или быстрого перекуса. Закуски из этого продукта очень вкусны и питательны, а главное, просты в приготовлении. В состав входит икра мойвы и маленькие кусочки копченой рыбы лососевых пород (радужной форели и семги). Все это сдобрено нежным соусом и экстрактом паприки. Вкус у этой икры сложный, многосоставный.",
+      "collections_line": "В подборках Добавки: Копченый лососьВид рыбы: МойваБренд: Санта БреморВид упаковки: Стеклянная банкаКалорийность на 100 гр, ккал: 401 - 500Вес, гр: 101 - 200Способ обработки: ЗернистаяВид икры: Белая",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юлия",
+          "date": "2024-11-11",
+          "text": "Отвратительно сладко и майонезно. Есть невозможно.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Иван",
+          "date": "2024-09-15",
+          "text": "Лучшее что я пробывал",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2024-03-18",
+          "text": "Вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MzM0NDUzL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBMzklM0ExMi4zMzQyMDQlMkIwMCUzQTAwLzI0MzM0NDUzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Икра"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/202440-ikra-moyvy-santa-bremor-delikatesnaya-s-krevetkoy-180-g-31ca1a3",
+      "external_id": "202440",
+      "name": "Икра мойвы Санта Бремор деликатесная с креветкой 180 г",
+      "price_line": "178,00 ₽ за 180 г",
+      "composition": "Икра мойвы, икра сельди атлантической; масло растительное, вода питьевая, мясо креветки вареное, мясо антарктического криля, сахар, соль, ароматизаторы, яичный желток, картофельный крахмал, сухое обезжиренное молоко, загуститель ксантановая камедь, регулятор кислотности уксусная кислота ледяная, красители: кармины, экстракт паприки.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид икры": "Белая",
+        "Вид рыбы": "Мойва",
+        "Способ обработки": "Пастеризованная",
+        "Вес": "180.0 г",
+        "Добавки": "Креветки",
+        "Заливка": "Соус",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "При температуре от -2°С до +4°С",
+        "Срок хранения": "6,0 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°C до +6°C",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "-без консервантов, -омега-3, -витамины, -минеральные вещества.",
+      "collections_line": "В подборках Вид упаковки: Стеклянная банкаСпособ обработки: ПастеризованнаяВид рыбы: МойваБренд: Санта БреморКалорийность на 100 гр, ккал: 401 - 500Вес, гр: 101 - 200Добавки: КреветкиВид икры: Белая",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 13,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Тамара",
+          "date": "2025-08-07",
+          "text": "Давно не брала, но не прогадала.Вкусная, на бутерброды самое хорошее,и майонез в норме.Спасибо",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Галина",
+          "date": "2025-05-29",
+          "text": "Всё хорошо, нормально с бутербродом",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2025-02-22",
+          "text": "понравилось",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMjQ0MC9vcmlnaW5hbC8xLzIwMjUtMTAtMzElMjAwOCUzQTU3JTNBNDYuMDg1NDAyJTJCMDAlM0EwMC8yMDI0NDBfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Икра"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/48112810-ikra-lososevaya-gorbushi-fine-life-zernistaya-100-g-68d8461",
+      "external_id": "48112810",
+      "name": "Икра лососевая горбуши Fine Life зернистая 100 г",
+      "price_line": "999,00 ₽ за 100 г",
+      "composition": "икра-зерно горбуши, соль пищевая, масло подсолнечное рафинированное дезодорированное, консерванты сорбиновая кислота, бензоат натрия",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид икры": "Красная",
+        "Вид рыбы": "Горбуша",
+        "Способ обработки": "Зернистая",
+        "Вес": "100.0 г",
+        "Добавки": "Без добавок",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "при температуре от -6°С до -4°С",
+        "Срок хранения": "7 мес",
+        "Условия хранения 2": "после вскрытия при температуре от 0°С до +6°С",
+        "Срок хранения 2": "2 сут"
+      },
+      "description": "Икра зернистая лососевая горбуши Fine Life из Камчатского края. Удобная банка с ключом.",
+      "collections_line": "В подборках Бренд: Fine LifeВид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 51 - 100Добавки: Без добавокСпособ обработки: ЗернистаяВид рыбы: ГорбушаВид икры: Красная",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2026-04-25",
+          "text": "Очень соленая. Не жидкая, не очень мелкая. В целом съедобная.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2026-04-25",
+          "text": "Вкусная. Не соленая.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2026-03-05",
+          "text": "По вкусу не соленая, консистенция не жидкая. По цене со скидкой рекомендую.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4MTEyODEwL29yaWdpbmFsLzEvMjAyNS0wOS0wOCUyMDEyJTNBNTglM0E1My42MjQ4MjAlMkIwMCUzQTAwLzQ4MTEyODEwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Икра"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/23693700-ikra-mintaya-metro-chef-proboynaya-130-g",
+      "external_id": "23693700",
+      "name": "Ничего не нашлось",
+      "price_line": null,
+      "composition": null,
+      "general_info": {},
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://kuper.ru/_next/static/media/logo_share_kuper.48436a09.png"
+      ],
+      "categories": [],
+      "store_name": null,
+      "store_names": []
+    },
+    {
+      "product_url": "https://kuper.ru/products/23693694-ikra-schuki-metro-chef-proboynaya-130-g",
+      "external_id": "23693694",
+      "name": "Икра щуки METRO Chef пробойная 130 г",
+      "price_line": "1 509,00 ₽ за 130 г",
+      "composition": "Икра-зерно щуки обыкновенной,масло подсолнечное рафинированное дезодорированное,соль пищевая,консерванты:сорбиновая кислота,бензоат натрия.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид икры": "Белая",
+        "Вид рыбы": "Щука",
+        "Способ обработки": "Пробойная",
+        "Вес": "130.0 г",
+        "Добавки": "Без добавок",
+        "Заливка": "Масло",
+        "Вид упаковки": "Стеклянная банка",
+        "Примечание к составу": "Изготовлено на предприятии,перерабатывающем яичные продукты,кунжут,молочные продукты,горчицу,ракообразных.",
+        "Условия хранения": "При температуре от 0°С до +4°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от 0°С до +4°С",
+        "Срок хранения 2": "2 сут"
+      },
+      "description": "Икра щуки пробойная — желанный гость на любом столе. Продукт обладает приятной консистенцией, легко намазывается на хлеб и батон. Вкус у икры слегка солоноватый. Такой продукт дополнит собой бутерброды, блинчики, тарталетки и прочих закусок, а также подойдет для оформления разных блюд. Икра богата белком и очень полезна для организма человека. Ее рекомендуется включать в повседневный рацион. Состав продукта натуральный, без искусственных добавок.",
+      "collections_line": "В подборках Вид икры: БелаяВид упаковки: Стеклянная банкаКалорийность на 100 гр, ккал: 100 - 200Способ обработки: ПробойнаяДобавки: Без добавокВид рыбы: ЩукаБренд: METRO ChefВес, гр: 101 - 200",
+      "reviews_summary": {
+        "rating_value": 3.6,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юлия",
+          "date": "2026-02-21",
+          "text": "На Новый год была лучше, сейчас видимо не правильно хранили, икра не плотная и сухая как должна быть, а какая-то полужидкая, а белым осадком и более водянистым вкусом((",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Евгений",
+          "date": "2025-11-09",
+          "text": "Отличная икра",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2025-10-27",
+          "text": "Икра свежая, но очень солёная. Покупать не буду этот товар. Так на любителя.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzNjkzNjk0L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0E0NS40Njk5NTQlMkIwMCUzQTAwLzIzNjkzNjk0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Икра"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

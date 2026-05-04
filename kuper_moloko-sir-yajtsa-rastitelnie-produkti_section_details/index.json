@@ -1,0 +1,134 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "section": "Молоко, сыр, яйца, растительные продукты",
+    "fetched_at": "2026-05-02T16:23:02.309983+00:00"
+  },
+  "summary": {
+    "categories": 15,
+    "items_by_category_sum": 1048,
+    "unique_product_urls": 843
+  },
+  "categories": [
+    {
+      "name": "Молоко",
+      "slug": "moloko",
+      "url": "https://kuper.ru/categories/moloko",
+      "file": "C:/github/0. Main/SmartFood/kuper_moloko-sir-yajtsa-rastitelnie-produkti_section_details/moloko.json",
+      "items": 500,
+      "done": true
+    },
+    {
+      "name": "Сыры",
+      "slug": "siyri",
+      "url": "https://kuper.ru/categories/siyri",
+      "file": "C:/github/0. Main/SmartFood/kuper_moloko-sir-yajtsa-rastitelnie-produkti_section_details/siyri.json",
+      "items": 26,
+      "done": true
+    },
+    {
+      "name": "Сметана",
+      "slug": "smetana",
+      "url": "https://kuper.ru/categories/smetana",
+      "file": "C:/github/0. Main/SmartFood/kuper_moloko-sir-yajtsa-rastitelnie-produkti_section_details/smetana.json",
+      "items": 500,
+      "done": true
+    },
+    {
+      "name": "Сливки",
+      "slug": "slivki",
+      "url": "https://kuper.ru/categories/slivki",
+      "file": "C:/github/0. Main/SmartFood/kuper_moloko-sir-yajtsa-rastitelnie-produkti_section_details/slivki.json",
+      "items": 22,
+      "done": true
+    },
+    {
+      "name": "Масло сливочное, маргарин",
+      "slug": "maslo-slivochnoe-margarin",
+      "url": "https://kuper.ru/categories/maslo-slivochnoe-margarin",
+      "file": "C:/github/0. Main/SmartFood/kuper_moloko-sir-yajtsa-rastitelnie-produkti_section_details/maslo-slivochnoe-margarin.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Кисломолочные продукты",
+      "slug": "kislomolochnie-produkti",
+      "url": "https://kuper.ru/categories/kislomolochnie-produkti",
+      "file": "C:/github/0. Main/SmartFood/kuper_moloko-sir-yajtsa-rastitelnie-produkti_section_details/kislomolochnie-produkti.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Творог, творожки",
+      "slug": "tvorog-tvorozhki",
+      "url": "https://kuper.ru/categories/tvorog-tvorozhki",
+      "file": "C:/github/0. Main/SmartFood/kuper_moloko-sir-yajtsa-rastitelnie-produkti_section_details/tvorog-tvorozhki.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Йогурты",
+      "slug": "jogurti",
+      "url": "https://kuper.ru/categories/jogurti",
+      "file": "C:/github/0. Main/SmartFood/kuper_moloko-sir-yajtsa-rastitelnie-produkti_section_details/jogurti.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Глазированные сырки, десерты",
+      "slug": "glazirovannie-sirki-deserti",
+      "url": "https://kuper.ru/categories/glazirovannie-sirki-deserti",
+      "file": "C:/github/0. Main/SmartFood/kuper_moloko-sir-yajtsa-rastitelnie-produkti_section_details/glazirovannie-sirki-deserti.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Сгущенное молоко",
+      "slug": "sgushchennoe-moloko",
+      "url": "https://kuper.ru/categories/sgushchennoe-moloko",
+      "file": "C:/github/0. Main/SmartFood/kuper_moloko-sir-yajtsa-rastitelnie-produkti_section_details/sgushchennoe-moloko.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Мороженое",
+      "slug": "morojenoe",
+      "url": "https://kuper.ru/categories/morojenoe",
+      "file": "C:/github/0. Main/SmartFood/kuper_moloko-sir-yajtsa-rastitelnie-produkti_section_details/morojenoe.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Яйца",
+      "slug": "yajtsa",
+      "url": "https://kuper.ru/categories/yajtsa",
+      "file": "C:/github/0. Main/SmartFood/kuper_moloko-sir-yajtsa-rastitelnie-produkti_section_details/yajtsa.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Майонез",
+      "slug": "maionez",
+      "url": "https://kuper.ru/categories/maionez",
+      "file": "C:/github/0. Main/SmartFood/kuper_moloko-sir-yajtsa-rastitelnie-produkti_section_details/maionez.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Детские молочные продукты",
+      "slug": "detskie-molochnie-produkti",
+      "url": "https://kuper.ru/categories/detskie-molochnie-produkti",
+      "file": "C:/github/0. Main/SmartFood/kuper_moloko-sir-yajtsa-rastitelnie-produkti_section_details/detskie-molochnie-produkti.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Растительные продукты",
+      "slug": "rastitelnie-molochnie-produkti",
+      "url": "https://kuper.ru/categories/rastitelnie-molochnie-produkti",
+      "file": "C:/github/0. Main/SmartFood/kuper_moloko-sir-yajtsa-rastitelnie-produkti_section_details/rastitelnie-molochnie-produkti.json",
+      "items": 0,
+      "done": false
+    }
+  ]
+}

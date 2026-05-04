@@ -1,0 +1,1631 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/sgushchennoe-moloko",
+    "fetched_at": "2026-05-04T01:18:03.470379+00:00"
+  },
+  "section": {
+    "slug": "moloko-sir-yajtsa-rastitelnie-produkti",
+    "name": "Молоко, сыр, яйца, растительные продукты"
+  },
+  "category": {
+    "slug": "sgushchennoe-moloko",
+    "name": "Сгущенное молоко",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Сгущенное молоко"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/15598779-sguschennoe-moloko-rogachev-8-5-bzmzh-270-g-7200896",
+      "external_id": "15598779",
+      "name": "Сгущенное молоко Рогачевъ 8,5% БЗМЖ 270 г",
+      "price_text": "Цена без скидки за 1 шт.171,00 ₽Цена со скидкой за 1 шт.129,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NTk4Nzc5L29yaWdpbmFsLzEvMjAyNS0xMS0wNSUyMDEzJTNBMDUlM0EzNS45ODgwNjMlMkIwMCUzQTAwLzE1NTk4Nzc5XzEuanBn.avif",
+      "card_text": "4,5\n8\nСкидка\n-25%\nСгущенное молоко Рогачевъ 8,5% БЗМЖ 270 г\n270 г\nЦена без скидки за 1 шт.\n171,00 ₽\nЦена со скидкой за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/11993-sguschennoe-moloko-alekseevskoe-tsel-noe-s-saharom-8-5-bzmzh-270-g",
+      "external_id": "11993",
+      "name": "Сгущенное молоко Алексеевское цельное с сахаром 8,5% БЗМЖ...",
+      "price_text": "Цена за 1 шт.166,00 ₽",
+      "old_price_text": "Цена за 1 шт.166,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExOTkzL29yaWdpbmFsLzEvMjAyNi0wNC0yNCUyMDExJTNBMDklM0E1MC45OTcwMjclMkIwMCUzQTAwLzExOTkzXzEuanBn.avif",
+      "card_text": "5\n5\nСгущенное молоко Алексеевское цельное с сахаром 8,5% БЗМЖ...\n270 г\nЦена за 1 шт.\n166,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/97222-sguschennoe-varenoe-moloko-rogachev-egorka-tsel-noe-s-saharom-8-5-bzmzh-360-g-50dfd41",
+      "external_id": "97222",
+      "name": "Сгущенное вареное молоко Рогачевъ Егорка цельное с сахаром...",
+      "price_text": "Цена без скидки за 1 шт.206,00 ₽Цена со скидкой за 1 шт.149,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.149,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzk3MjIyL29yaWdpbmFsLzEvMjAyNS0xMi0xMyUyMDExJTNBMzYlM0EyMy4yNjYwMDglMkIwMCUzQTAwLzk3MjIyXzEuanBn.avif",
+      "card_text": "3,8\n10\nСкидка\n-28%\nСгущенное вареное молоко Рогачевъ Егорка цельное с сахаром...\n360 г\nЦена без скидки за 1 шт.\n206,00 ₽\nЦена со скидкой за 1 шт.\n149,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/195686-sguschennoe-moloko-alekseevskoe-tsel-noe-s-saharom-8-5-bzmzh-650-g-46f8abe",
+      "external_id": "195686",
+      "name": "Сгущенное молоко Алексеевское цельное с сахаром 8,5% БЗМЖ...",
+      "price_text": "Цена за 1 шт.319,00 ₽",
+      "old_price_text": "Цена за 1 шт.319,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NTY4Ni9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1NCUzQTU3LjEzODg0OSUyQjAwJTNBMDAvMTk1Njg2XzEuanBn.avif",
+      "card_text": "4,2\n17\nСгущенное молоко Алексеевское цельное с сахаром 8,5% БЗМЖ...\n650 г\nЦена за 1 шт.\n319,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1248659-sguschennyy-molokosoderzhaschiy-produkt-fitelle-bez-sahara-szmzh-100-g-65bea1f",
+      "external_id": "1248659",
+      "name": "Сгущенный молокосодержащий продукт Fitelle без сахара СЗМЖ...",
+      "price_text": "Цена за 1 шт.191,00 ₽",
+      "old_price_text": "Цена за 1 шт.191,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNDg2NTkvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBNDclM0E0NS4zNzc4NDMlMkIwMCUzQTAwLzEyNDg2NTlfMS5qcGc=.avif",
+      "card_text": "4,2\n3\nBMPL 10% от 3 шт\nСгущенный молокосодержащий продукт Fitelle без сахара СЗМЖ...\n100 г\nЦена за 1 шт.\n191,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15260197-krem-desert-fitelle-varenoe-sguschennoe-moloko-bez-sahara-szmzh-100-g-f2793f5",
+      "external_id": "15260197",
+      "name": "Крем-десерт Fitelle Вареное сгущенное молоко без сахара...",
+      "price_text": "Цена за 1 шт.191,00 ₽",
+      "old_price_text": "Цена за 1 шт.191,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjYwMTk3L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDIlM0ExMy4xOTgzODAlMkIwMCUzQTAwLzE1MjYwMTk3XzEuanBn.avif",
+      "card_text": "3\n5\nBMPL 10% от 3 шт\nКрем-десерт Fitelle Вареное сгущенное молоко без сахара...\n100 г\nЦена за 1 шт.\n191,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/207846-sguschennoe-varenoe-moloko-metro-chef-s-saharom-4-bzmzh-3-7-kg-03a3dcb",
+      "external_id": "207846",
+      "name": "Сгущенное вареное молоко Metro Chef с сахаром 4% БЗМЖ 3,7 кг",
+      "price_text": "Цена за 1 шт.1 319,00 ₽",
+      "old_price_text": "Цена за 1 шт.1 319,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNzg0Ni9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTA0JTNBNTQuMzMwNzYzJTJCMDAlM0EwMC8yMDc4NDZfMS5qcGc=.avif",
+      "card_text": "3\n2\nСгущенное вареное молоко Metro Chef с сахаром 4% БЗМЖ 3,7 кг\n3,7 кг\nЦена за 1 шт.\n1 319,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/184756-sguschennoe-moloko-metro-chef-s-saharom-0-2-bzmzh-1-25-kg-1b88a11",
+      "external_id": "184756",
+      "name": "Сгущенное молоко Metro Chef с сахаром 0,2% БЗМЖ 1,25 кг",
+      "price_text": "Цена за 1 шт.389,00 ₽",
+      "old_price_text": "Цена за 1 шт.389,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4NDc1Ni9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTEwJTNBMTEuNjkzNDA4JTJCMDAlM0EwMC8xODQ3NTZfMS5qcGc=.avif",
+      "card_text": "4,7\n29\nBMPL 10% от 3 шт\nСгущенное молоко Metro Chef с сахаром 0,2% БЗМЖ 1,25 кг\n1,25 кг\nЦена за 1 шт.\n389,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/18316914-sguschennoe-varenoe-moloko-metro-chef-tsel-noe-s-saharom-8-5-bzmzh-360-g-8cb2822",
+      "external_id": "18316914",
+      "name": "Сгущенное вареное молоко Metro Chef цельное с сахаром 8,5%...",
+      "price_text": "Цена за 1 шт.169,00 ₽",
+      "old_price_text": "Цена за 1 шт.169,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4MzE2OTE0L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDQlM0E1My40NzM3NzAlMkIwMCUzQTAwLzE4MzE2OTE0XzEuanBn.avif",
+      "card_text": "4,6\n34\nBMPL 10% от 3 шт\nСгущенное вареное молоко Metro Chef цельное с сахаром 8,5%...\n360 г\nЦена за 1 шт.\n169,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19523643-sguschennoe-moloko-metro-chef-tsel-noe-s-saharom-8-5-bzmzh-380-g-62a2ab2",
+      "external_id": "19523643",
+      "name": "Сгущенное молоко Metro Chef цельное с сахаром 8,5% БЗМЖ 380...",
+      "price_text": "Цена за 1 шт.162,00 ₽",
+      "old_price_text": "Цена за 1 шт.162,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NTIzNjQzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDYlM0E0My4zMTE2MzYlMkIwMCUzQTAwLzE5NTIzNjQzXzEuanBn.avif",
+      "card_text": "4,6\n22\nBMPL 10% от 3 шт\nСгущенное молоко Metro Chef цельное с сахаром 8,5% БЗМЖ 380...\n380 г\nЦена за 1 шт.\n162,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/68234-sguschennoe-moloko-glavprodukt-tsel-noe-s-saharom-8-5-bzmzh-270-g-054a412",
+      "external_id": "68234",
+      "name": "Сгущенное молоко Главпродукт цельное с сахаром 8,5% БЗМЖ...",
+      "price_text": "Цена за 1 шт.125,00 ₽",
+      "old_price_text": "Цена за 1 шт.125,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY4MjM0L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDElM0E1MS4xMzM0NDclMkIwMCUzQTAwLzY4MjM0XzEuanBn.avif",
+      "card_text": "4,9\n7\nBMPL 10% от 3 шт\nСгущенное молоко Главпродукт цельное с сахаром 8,5% БЗМЖ...\n270 г\nЦена за 1 шт.\n125,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/124575-sguschennoe-varenoe-moloko-alekseevskoe-8-5-bzmzh-360-g-b29447e",
+      "external_id": "124575",
+      "name": "Сгущенное вареное молоко Алексеевское 8,5% БЗМЖ 360 г",
+      "price_text": "Цена за 1 шт.221,00 ₽",
+      "old_price_text": "Цена за 1 шт.221,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNDU3NS9vcmlnaW5hbC8xLzIwMjUtMTEtMDElMjAwOCUzQTI1JTNBNDguOTM2Mzg5JTJCMDAlM0EwMC8xMjQ1NzVfMS5qcGc=.avif",
+      "card_text": "5\n26\nСгущенное вареное молоко Алексеевское 8,5% БЗМЖ 360 г\n360 г\nЦена за 1 шт.\n221,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16273082-sguschennoe-moloko-alekseevskoe-tsel-noe-s-saharom-8-5-bzmzh-360-g-8cfcda8",
+      "external_id": "16273082",
+      "name": "Сгущенное молоко Алексеевское цельное с сахаром 8,5% БЗМЖ...",
+      "price_text": "Цена за 1 шт.204,00 ₽",
+      "old_price_text": "Цена за 1 шт.204,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MjczMDgyL29yaWdpbmFsLzEvMjAyMy0xMS0zMFQxOCUzQTU0JTNBMjMuNzQ1MzQ1JTJCMDAlM0EwMC8xNjI3MzA4Ml8xLmpwZw==.avif",
+      "card_text": "4,6\n5\nСгущенное молоко Алексеевское цельное с сахаром 8,5% БЗМЖ...\n360 г\nЦена за 1 шт.\n204,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/184757-molokosoderzhaschiy-produkt-aro-sguschenka-s-saharom-1-szmzh-270-g-7ad7d80",
+      "external_id": "184757",
+      "name": "Молокосодержащий продукт Aro Сгущенка с сахаром 1% СЗМЖ 270...",
+      "price_text": "Цена за 1 шт.70,90 ₽",
+      "old_price_text": "Цена за 1 шт.70,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4NDc1Ny9vcmlnaW5hbC8xLzIwMjUtMTItMDUlMjAwNiUzQTQ1JTNBMTAuMjM2MTMzJTJCMDAlM0EwMC8xODQ3NTdfMS5qcGc=.avif",
+      "card_text": "4\n3\nМолокосодержащий продукт Aro Сгущенка с сахаром 1% СЗМЖ 270...\n270 г\nЦена за 1 шт.\n70,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/246572-sguschennye-slivki-alekseevskie-s-saharom-19-bzmzh-270-g-e2bba0c",
+      "external_id": "246572",
+      "name": "Сгущенные сливки Алексеевские с сахаром 19% БЗМЖ 270 г",
+      "price_text": "Цена за 1 шт.211,00 ₽",
+      "old_price_text": "Цена за 1 шт.211,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NjU3Mi9vcmlnaW5hbC8xLzIwMjUtMTAtMjElMjAxMCUzQTI2JTNBMjkuNzg2OTM0JTJCMDAlM0EwMC8yNDY1NzJfMS5qcGc=.avif",
+      "card_text": "4,4\n2\nСгущенные сливки Алексеевские с сахаром 19% БЗМЖ 270 г\n270 г\nЦена за 1 шт.\n211,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/25213-sguschennoe-moloko-metro-chef-tsel-noe-s-saharom-8-5-bzmzh-3-8-kg-b4b7740",
+      "external_id": "25213",
+      "name": "Сгущенное молоко Metro Chef цельное с сахаром 8,5% БЗМЖ 3,8...",
+      "price_text": "Цена за 1 шт.1 429,00 ₽",
+      "old_price_text": "Цена за 1 шт.1 429,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1MjEzL29yaWdpbmFsLzEvMjAyNS0wMi0yNyUyMDA4JTNBNTYlM0EwMi4xODYyMDElMkIwMCUzQTAwLzI1MjEzXzEuanBn.avif",
+      "card_text": "5\n3\nСгущенное молоко Metro Chef цельное с сахаром 8,5% БЗМЖ 3,8...\n3,8 кг\nЦена за 1 шт.\n1 429,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/61354-sguschennoe-moloko-alekseevskoe-tsel-noe-s-saharom-8-5-bzmzh-100-g-faa741d",
+      "external_id": "61354",
+      "name": "Сгущенное молоко Алексеевское цельное с сахаром 8,5% БЗМЖ...",
+      "price_text": "Цена за 1 шт.65,90 ₽",
+      "old_price_text": "Цена за 1 шт.65,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzYxMzU0L29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDExJTNBMTQlM0EwMC42MTk4NzclMkIwMCUzQTAwLzYxMzU0XzEuanBn.jpg",
+      "card_text": "Сгущенное молоко Алексеевское цельное с сахаром 8,5% БЗМЖ...\n100 г\nЦена за 1 шт.\n65,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/21155005-karamel-korovka-iz-korenovki-myagkaya-na-slivkah-s-koritsey-i-sol-yu-19-340-g-1953de9",
+      "external_id": "21155005",
+      "name": "Карамель Коровка из Кореновки мягкая на сливках с корицей и...",
+      "price_text": "Цена за 1 шт.349,00 ₽",
+      "old_price_text": "Цена за 1 шт.349,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxMTU1MDA1L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTU1JTNBNTkuOTUzNzc5JTJCMDAlM0EwMC8yMTE1NTAwNV8xLmpwZw==.jpg",
+      "card_text": "4,4\n21\nКарамель Коровка из Кореновки мягкая на сливках с корицей и...\n340 г\nЦена за 1 шт.\n349,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/15598779-sguschennoe-moloko-rogachev-8-5-bzmzh-270-g-7200896",
+      "external_id": "15598779",
+      "name": "Сгущенное молоко Рогачевъ 8,5% БЗМЖ 270 г",
+      "price_line": "129,00 ₽ за 270 г",
+      "composition": "Цельное молоко, обезжиренное молоко, сахар (сахароза, лактоза).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сгущённое молоко",
+        "Жирность": "8,5 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Без добавок",
+        "Вес": "270.0 г",
+        "Способ обработки": "Стерилизованное",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре +4(±2)°С",
+        "Срок хранения": "1,0 г"
+      },
+      "description": "Любимая сгущёнка с насыщенным и выразительным сладко-сливочным вкусом, приятным ароматом и густой, однородной консистенцией, которую удобно набирать ложкой. В составе — только натуральное молоко и сахар.",
+      "collections_line": "В подборках Вес, гр: 201 - 300Жирность, %: 7 - 9,99Особенности: БЗМЖБренд: РогачевъВид упаковки: ПакетКалорийность на 100 гр, ккал: 301 - 400Тип продукта: Сгущённое молокоДобавки: Без добавок",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 8,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2025-11-24",
+          "text": "Лучшее",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2025-09-08",
+          "text": "вкус,консистенция",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александр",
+          "date": "2024-07-03",
+          "text": "Упаковка рвется в месте соединения с пластиковой крышкой",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NTk4Nzc5L29yaWdpbmFsLzEvMjAyNS0xMS0wNSUyMDEzJTNBMDUlM0EzNS45ODgwNjMlMkIwMCUzQTAwLzE1NTk4Nzc5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сгущенное молоко"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/11993-sguschennoe-moloko-alekseevskoe-tsel-noe-s-saharom-8-5-bzmzh-270-g",
+      "external_id": "11993",
+      "name": "Сгущенное молоко Алексеевское цельное с сахаром 8,5% БЗМЖ 270 г",
+      "price_line": "124,99 ₽ за 270 г",
+      "composition": "Молоко нормализованное, сахар (сахароза), сахар молочный пищевой (лактоза).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сгущённое молоко",
+        "Жирность": "8,5 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Без добавок",
+        "Вес": "270.0 г",
+        "Способ обработки": "Пастеризованное",
+        "Вид упаковки": "Пластиковый пакет",
+        "Аннотация к содержанию углеводов": "В том числе сахарозы 43,5 г",
+        "Условия хранения": "при температуре от 0°C до +10°C и относительной влажности воздуха не более 85%",
+        "Срок хранения": "18,0 мес",
+        "Условия хранения 2": "При температуре от +21°С до +25°С и относительной влажности воздуха не более 85%",
+        "Срок хранения 2": "1 г",
+        "Условия хранения 3": "После вскрытия упаковки хранить в закрытом виде при температуре 0°C до +10°C",
+        "Срок хранения 3": "10 сут"
+      },
+      "description": "Любимая сгущёнка с насыщенным и выразительным сладко-сливочным вкусом, приятным ароматом и густой, однородной консистенцией, которую удобно набирать ложкой. В составе — только натуральное молоко и сахар.",
+      "collections_line": "В подборках Бренд: АлексеевскоеВид упаковки: ПакетКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 201 - 300Особенности: БЗМЖТип продукта: Сгущённое молокоЖирность, %: 7 - 9,99Добавки: Без добавок",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2026-02-11",
+          "text": "Беру для крема. Молоко хорошее: густая, однородная консистенция без кристалликов сахара. Аромат классический.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-09",
+          "text": "Ок",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Айназ",
+          "date": "2023-10-17",
+          "text": "Самая вкусная сгущёнка !",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExOTkzL29yaWdpbmFsLzEvMjAyNi0wNC0yNCUyMDExJTNBMDklM0E1MC45OTcwMjclMkIwMCUzQTAwLzExOTkzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сгущенное молоко"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/97222-sguschennoe-varenoe-moloko-rogachev-egorka-tsel-noe-s-saharom-8-5-bzmzh-360-g-50dfd41",
+      "external_id": "97222",
+      "name": "Сгущенное вареное молоко Рогачевъ Егорка цельное с сахаром 8,5% БЗМЖ 360 г",
+      "price_line": "149,00 ₽ за 360 г",
+      "composition": "Молоко нормализованное, сахар (сахароза, лактоза), технологическое вспомогательное средство: ферментный препарат микробного происхождения - лактаза.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сгущенное вареное молоко",
+        "Жирность": "8,5 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Без добавок",
+        "Вес": "360.0 г",
+        "Способ обработки": "Пастеризованное",
+        "Вид упаковки": "Жестяная банка",
+        "Аннотация к содержанию углеводов": "В том числе сахарозы 43,5 г",
+        "Условия хранения": "При температуре 0°C до +10°C и относительной влажности воздуха не более 85%",
+        "Срок хранения": "4,0 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре 0°С до +6°С",
+        "Условия хранения 3": "Не рекомендуется хранить в октрытой жестяной таре"
+      },
+      "description": "Егорка — вареное сгущенное с сахаром молоко Рогачевъ жирностью 8,5%. Густое, карамельного цвета, с манящим сладко-карамельным ароматом — кто сможет устоять? Используется в качестве начинки в пирожные и торты, к белому хлебу, как топпинг к мороженому или кофе или как самостоятельный десерт. У этого натурального продукта, производимого из высококачественного сырья без искусственных добавок.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzk3MjIyL29yaWdpbmFsLzEvMjAyNS0xMi0xMyUyMDExJTNBMzYlM0EyMy4yNjYwMDglMkIwMCUzQTAwLzk3MjIyXzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/195686-sguschennoe-moloko-alekseevskoe-tsel-noe-s-saharom-8-5-bzmzh-650-g-46f8abe",
+      "external_id": "195686",
+      "name": "Сгущенное молоко Алексеевское цельное с сахаром 8,5% БЗМЖ 650 г",
+      "price_line": "309,00 ₽ за 650 г",
+      "composition": "Молоко нормализованное, сахар (сахароза), сахар молочный пищевой (лактоза).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сгущённое молоко",
+        "Жирность": "8,5 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Без добавок",
+        "Вес": "650.0 г",
+        "Способ обработки": "Стерилизованное",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от 0°С до +10°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "18,0 мес",
+        "Условия хранения 2": "При температуре +23(±2)°С и относительной влажности воздуха не более 75%",
+        "Срок хранения 2": "12 мес",
+        "Условия хранения 3": "После вскрытия упаковки хранить при температуре от 0°С до +10°С",
+        "Срок хранения 3": "10 сут"
+      },
+      "description": "Та самая сгущёнка с приятным молочным вкусом, возвращающим в детство. В составе продукта только натуральные ингредиенты — молоко и сахар. Рецептура — классическая. Консистенция — кремовая и в меру густая.",
+      "collections_line": "В подборках Тип продукта: Сгущённое молокоБренд: АлексеевскоеКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 501 - 700Жирность, %: 7 - 9,99Особенности: БЗМЖДобавки: Без добавокВид упаковки: Пакет",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 17,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Михаил",
+          "date": "2026-02-21",
+          "text": "Отличная сгущенка.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2025-01-24",
+          "text": "Отличная сгущёнка.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Нина",
+          "date": "2024-12-25",
+          "text": "Вкусная, сахаринок нету",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NTY4Ni9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1NCUzQTU3LjEzODg0OSUyQjAwJTNBMDAvMTk1Njg2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сгущенное молоко"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1248659-sguschennyy-molokosoderzhaschiy-produkt-fitelle-bez-sahara-szmzh-100-g-65bea1f",
+      "external_id": "1248659",
+      "name": "Сгущенный молокосодержащий продукт Fitelle без сахара СЗМЖ 100 г",
+      "price_line": "187,00 ₽ за 100 г",
+      "composition": "Смесь подсластителей (мальтит, стевиозид), вода, молоко сухое обезжиренное с жирностью не более 1,5%, заменитель молочного жира, инулин, загустители (гуаровая камедь, камедь рожкового дерева, пектин, кукурузный крахмал), ароматизатор Сгущенное молоко, натуральный пищевой консервант натамицин.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сгущённое молоко",
+        "Жирность": "13,7 %",
+        "Вкус/Добавки": "Без добавок",
+        "Вес": "100.0 г",
+        "Способ обработки": "Стерилизованное",
+        "Вид упаковки": "Пластиковая банка",
+        "Условия хранения": "При температуре не выше +25°С",
+        "Срок хранения": "5,0 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре +4(±2)°С",
+        "Срок хранения 2": "10 сут",
+        "Условия хранения 3": "Избегать попадания солнечных лучей"
+      },
+      "description": "Низкоуглеводное лакомство с любимым с детства вкусом сгущенного молока. Обогащен растительными пищевыми волокнами с пробиотическими свойствами, не содержит сахара. Прекрасен как самостоятельный десерт и как дополнение к блинчикам, выпечке, кашам, горячим напиткам,смузи.",
+      "collections_line": "В подборках Бренд: FitelleВид упаковки: Пластиковая банкаКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 51 - 100Жирность, %: 10 - 14,99Добавки: Без добавокТип продукта: Сгущённое молоко",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2024-08-21",
+          "text": "Всю жизнь я ждала это сгущенное молоко без сахара. У других брендов вкус не сгущенного молока, но у этого именно тот вкус, но без сахара! Рекомендую!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-10",
+          "text": "Кбжу указан в приложении неверно. Кбжу на упаковке - 190/5/4/52. Для диабетика критично",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Олег",
+          "date": "2023-11-04",
+          "text": "Вкусно!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNDg2NTkvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBNDclM0E0NS4zNzc4NDMlMkIwMCUzQTAwLzEyNDg2NTlfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сгущенное молоко"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15260197-krem-desert-fitelle-varenoe-sguschennoe-moloko-bez-sahara-szmzh-100-g-f2793f5",
+      "external_id": "15260197",
+      "name": "Крем-десерт Fitelle Вареное сгущенное молоко без сахара СЗМЖ 100 г",
+      "price_line": "191,00 ₽ за 100 г",
+      "composition": "Смесь подсластителей (мальтит, стевиозид), вода, молоко сухое обезжиренное с жирностью не более 1, 5%, заменитель молочного жира, инулин, загустители (гуаровая камедь, камедь рожкового дерева, пектин, кукурузный крахмал), ароматизатор Вареное сгущенное молоко, натуральный пищевой консервант натамицин.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сгущенный молокосодержащий продукт",
+        "Жирность": "13,7 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Без добавок",
+        "Вес": "100.0 г",
+        "Способ обработки": "Стерилизованное",
+        "Вид упаковки": "Блистер",
+        "Примечание к составу": "Без сахара.",
+        "Условия хранения": "При температуре не выше +25°С",
+        "Срок хранения": "6,0 мес",
+        "Условия хранения 2": "При температуре +4(±2)°С",
+        "Срок хранения 2": "7 сут"
+      },
+      "description": "Низкоуглеводное лакомство с классическим любимым с детства вкусом вареного сгущенного молока. Обогащен растительными пищевыми волокнами с пребиотическими свойствами, не содержит сахара. Прекрасен как самостоятельный десерт и как дополнение к блинчикам, выпечке, кашам и горячим напиткам, смузи.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 201 - 300Жирность, %: 10 - 14,99Бренд: FitelleВид упаковки: БлистерВес, гр: 51 - 100Тип продукта: Сгущенный молокосодержащий продуктДобавки: Без добавок",
+      "reviews_summary": {
+        "rating_value": 3,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Анастасия",
+          "date": "2023-08-31",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Надежда",
+          "date": "2023-08-26",
+          "text": "Абсолютно невкусный десерт. Никакая это не варенка. И жирнючий, прям масло сочится.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александра",
+          "date": "2023-03-18",
+          "text": "Вообще непонятная масса, очень сладкая",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjYwMTk3L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDIlM0ExMy4xOTgzODAlMkIwMCUzQTAwLzE1MjYwMTk3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сгущенное молоко"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/207846-sguschennoe-varenoe-moloko-metro-chef-s-saharom-4-bzmzh-3-7-kg-03a3dcb",
+      "external_id": "207846",
+      "name": "Сгущенное вареное молоко Metro Chef с сахаром 4% БЗМЖ 3,7 кг",
+      "price_line": "1 319,00 ₽ за 3,7 кг",
+      "composition": "Молоко нормализованное, сахар (сахароза), сыворотка молочная восстановленная, сливки, мука рисовая, сахар молочный пищевой (лактоза).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сгущенное вареное молоко",
+        "Жирность": "4 %",
+        "Вкус/Добавки": "Без добавок",
+        "Вес": "3.7 кг",
+        "Способ обработки": "Стерилизованное",
+        "Вид упаковки": "Жестяная банка",
+        "Аннотация к содержанию углеводов": "в том числе сахарозы 46 г",
+        "Условия хранения": "При температуре 0°С до +10°С",
+        "Срок хранения": "12,0 мес",
+        "Условия хранения 2": "При температуре +23(±2)°С",
+        "Срок хранения 2": "8 мес",
+        "Условия хранения 3": "После вскрытия упаковки хранить при температуре +4(±2)°С",
+        "Срок хранения 3": "3 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefВес, гр: 3001 - 5000Тип продукта: Сгущенное вареное молокоЖирность, %: 3,6 - 4,9Вид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: 201 - 300Особенности: БЗМЖДобавки: Без добавок",
+      "reviews_summary": {
+        "rating_value": 3,
+        "review_count": 2,
+        "best_rating": 3,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Галина",
+          "date": "2024-10-06",
+          "text": "Это не сгущённое вареное молоко. Это сгущёнка, молокосодержащий продукт.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Павел",
+          "date": "2024-02-11",
+          "text": "Неестественная консистенция, какая то густая «химоза», не очень сладкая и довольно быстро засохла",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNzg0Ni9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTA0JTNBNTQuMzMwNzYzJTJCMDAlM0EwMC8yMDc4NDZfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сгущенное молоко"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/184756-sguschennoe-moloko-metro-chef-s-saharom-0-2-bzmzh-1-25-kg-1b88a11",
+      "external_id": "184756",
+      "name": "Сгущенное молоко Metro Chef с сахаром 0,2% БЗМЖ 1,25 кг",
+      "price_line": "389,00 ₽ за 1,25 кг",
+      "composition": "Обезжиренное молоко, сахар (сахароза), цельное молоко.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сгущённое молоко",
+        "Жирность": "0,2 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Без добавок",
+        "Вес": "1.25 кг",
+        "Способ обработки": "Стерилизованное",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "При температуре 0°С до +20°С",
+        "Срок хранения": "6,0 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре +4(±2)°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: Пластиковая бутылкаКалорийность на 100 гр, ккал: 201 - 300Добавки: Без добавокБренд: METRO ChefВес, гр: 1001 - 1500Тип продукта: Сгущённое молокоОсобенности: БЗМЖ",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 29,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Максим",
+          "date": "2025-11-24",
+          "text": "Отличная сгущёнка, густая, вкусная. Берите смело, не пожалеете!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Владимир",
+          "date": "2025-10-28",
+          "text": "Менее вкусное, но значительно менее жирное, а это мне важно.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2024-08-25",
+          "text": "Очень нравится, приятный вкус, покупаю уже не в первый раз",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4NDc1Ni9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTEwJTNBMTEuNjkzNDA4JTJCMDAlM0EwMC8xODQ3NTZfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сгущенное молоко"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/18316914-sguschennoe-varenoe-moloko-metro-chef-tsel-noe-s-saharom-8-5-bzmzh-360-g-8cb2822",
+      "external_id": "18316914",
+      "name": "Сгущенное вареное молоко Metro Chef цельное с сахаром 8,5% БЗМЖ 360 г",
+      "price_line": "173,00 ₽ за 360 г",
+      "composition": "Молоко нормализованное, сахар (сахароза), сыворотка молочная восстановленная, сливки, мука экструдированная рисовая, сахар молочный пищевой (лактоза).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сгущенное вареное молоко",
+        "Жирность": "8,5 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Без добавок",
+        "Вес": "360.0 г",
+        "Способ обработки": "Пастеризованное",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре 0°С до +22°С и относительной влажности воздуха не более 85%",
+        "Срок хранения": "1,0 г",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре 0°С до +10°С",
+        "Срок хранения 2": "5 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Особенности: БЗМЖТип продукта: Сгущенное вареное молокоДобавки: Без добавокБренд: METRO ChefВид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 301 - 400Жирность, %: 7 - 9,99",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 34,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Лилия",
+          "date": "2025-12-10",
+          "text": "Хорошая сгущенка, но в некоторых десертах вытекает, не сильно стабильная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2025-01-31",
+          "text": "Очень вкусно!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-30",
+          "text": "Очень вкусная.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4MzE2OTE0L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDQlM0E1My40NzM3NzAlMkIwMCUzQTAwLzE4MzE2OTE0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сгущенное молоко"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19523643-sguschennoe-moloko-metro-chef-tsel-noe-s-saharom-8-5-bzmzh-380-g-62a2ab2",
+      "external_id": "19523643",
+      "name": "Сгущенное молоко Metro Chef цельное с сахаром 8,5% БЗМЖ 380 г",
+      "price_line": "167,00 ₽ за 380 г",
+      "composition": "Цельное молоко, обезжиренное молоко, сахар (сахароза, лактоза).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сгущённое молоко",
+        "Жирность": "8,5 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Без добавок",
+        "Вес": "380.0 г",
+        "Способ обработки": "Пастеризованное",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от 0°С до +22°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Изготовлено в соответствии с ГОСТом из цельного коровьего молока и сахара. Продукт станет незаменимым ингредиентом для многих десертов - кремов, мороженого, выпечки, сладких соусов и многие других десертов. Сгущенное молоко не содержит консервантов и пищевых добавок, поэтому его вкус отличается натуральностью.",
+      "collections_line": "В подборках Вес, гр: 301 - 400Жирность, %: 7 - 9,99Особенности: БЗМЖБренд: METRO ChefКалорийность на 100 гр, ккал: 301 - 400Тип продукта: Сгущённое молокоДобавки: Без добавокВид упаковки: Металлическая банка",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 22,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2026-04-25",
+          "text": "Очень вкусно. Берём всегда только ее.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2025-07-09",
+          "text": "Сгущенка вкусная. Но банку нужно открывать открывашкой",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2025-06-28",
+          "text": "Очень вкусное.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NTIzNjQzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDYlM0E0My4zMTE2MzYlMkIwMCUzQTAwLzE5NTIzNjQzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сгущенное молоко"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/68234-sguschennoe-moloko-glavprodukt-tsel-noe-s-saharom-8-5-bzmzh-270-g-054a412",
+      "external_id": "68234",
+      "name": "Сгущенное молоко Главпродукт цельное с сахаром 8,5% БЗМЖ 270 г",
+      "price_line": "143,99 ₽ за 270 г",
+      "composition": "Цельное коровье молоко, сахар-песок (сахароза).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сгущённое молоко",
+        "Жирность": "8,5 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Без добавок",
+        "Вес": "270.0 г",
+        "Способ обработки": "Пастеризованное",
+        "Вид упаковки": "Пластиковый пакет",
+        "Аннотация к содержанию углеводов": "В том числе сахарозы 43,5 г",
+        "Условия хранения": "При температуре от 0°С до +10°С и относительной влажности воздуха не более 85%",
+        "Срок хранения": "1,0 г",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°C до 6°C",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Мы искренне верим, что консервы – это вкусная и качественная еда, поэтому мы постоянно ищем оригинальные рецепты, необычные ингредиенты, чтобы удивить вас, порадовать и предложить нечто новое. Мы хотим, чтобы наши продукты помогали вам экономить время для более важных вещей: семьи, друзей и самого себя. А главное, чтобы вы были уверены, что кормите близких вкусной, полезной и натуральной едой. Ведь только такая достойна занять место на вашей кухне!",
+      "collections_line": "В подборках Вес, гр: 201 - 300Добавки: Без добавокБренд: ГлавпродуктВид упаковки: ПакетКалорийность на 100 гр, ккал: 301 - 400Тип продукта: Сгущённое молокоЖирность, %: 7 - 9,99Особенности: БЗМЖ",
+      "reviews_summary": {
+        "rating_value": 2,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Евгения",
+          "date": "2025-03-18",
+          "text": "Мне понравилась,не жидкая,вкусная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александр",
+          "date": "2024-03-02",
+          "text": "Вкусное",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2024-01-16",
+          "text": "Неплохая сгущенка, жидковата.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY4MjM0L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDElM0E1MS4xMzM0NDclMkIwMCUzQTAwLzY4MjM0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сгущенное молоко"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/124575-sguschennoe-varenoe-moloko-alekseevskoe-8-5-bzmzh-360-g-b29447e",
+      "external_id": "124575",
+      "name": "Сгущенное вареное молоко Алексеевское 8,5% БЗМЖ 360 г",
+      "price_line": "228,00 ₽ за 360 г",
+      "composition": "Молоко цельное, сливки, сахар (сахароза), с использованием ферментного препарата Галактаза, сахар молочный пищевой (лактоза).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сгущенное вареное молоко",
+        "Жирность": "8,5 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Без добавок",
+        "Вес": "360.0 г",
+        "Способ обработки": "Стерилизованное",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от 0°С до +10°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "1,0 г",
+        "Условия хранения 2": "При температуре +23(±2)°С и относительной влажности воздуха не более 75%",
+        "Срок хранения 2": "8 мес",
+        "Условия хранения 3": "После вскрытия упаковки хранить при температуре от 0°С до +10°С",
+        "Срок хранения 3": "10 сут"
+      },
+      "description": "Варёная сгущёнка отличается нежным, в меру сладким вкусом и приятным сливочным ароматом. У неё в меру густая консистенция и натуральный состав. Подойдёт для приготовления любимых десертов и выпечки.",
+      "collections_line": "В подборках Бренд: АлексеевскоеВид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 301 - 400Тип продукта: Сгущенное вареное молокоОсобенности: БЗМЖЖирность, %: 7 - 9,99Добавки: Без добавок",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 26,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2026-03-20",
+          "text": "Качественное вареное молоко. Вкусно, сладкое, но не приторно.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2026-02-17",
+          "text": "Было вкусно 😋🥰👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Олеся",
+          "date": "2025-02-23",
+          "text": "Очень вкусная, как когда-то сами варили",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNDU3NS9vcmlnaW5hbC8xLzIwMjUtMTEtMDElMjAwOCUzQTI1JTNBNDguOTM2Mzg5JTJCMDAlM0EwMC8xMjQ1NzVfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сгущенное молоко"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16273082-sguschennoe-moloko-alekseevskoe-tsel-noe-s-saharom-8-5-bzmzh-360-g-8cfcda8",
+      "external_id": "16273082",
+      "name": "Сгущенное молоко Алексеевское цельное с сахаром 8,5% БЗМЖ 360 г",
+      "price_line": "219,00 ₽ за 360 г",
+      "composition": "Молоко нормализованное, сахар (сахароза), сахар молочный пищевой (лактоза).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сгущённое молоко",
+        "Жирность": "8,5 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Без добавок",
+        "Вес": "360.0 г",
+        "Способ обработки": "Стерилизованное",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от 0°С до +10°С и относительной влажности воздуха не более 85%",
+        "Срок хранения": "18,0 мес",
+        "Условия хранения 2": "При температуре +23(±2)°С и относительной влажности воздуха не более 85%",
+        "Срок хранения 2": "1 г"
+      },
+      "description": "ТМ Алексеевское – знаменитый российский бренд из Белгородской области, бережно сохраняющий традиции качества натуральных молочных продуктов. Современные технологии и строгое соблюдение рецептур по ГОСТу дают возможность донести до покупателей всю пользу и безупречный вкус нашей продукции. Обратите внимание, в зависимости от поставки, товар может быть без крышки.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 301 - 400Вес, гр: 301 - 400Особенности: БЗМЖДобавки: Без добавокВид упаковки: Металлическая банкаТип продукта: Сгущённое молокоЖирность, %: 7 - 9,99Бренд: Алексеевское",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Галина",
+          "date": "2026-02-23",
+          "text": "Не плохой",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2023-12-22",
+          "text": "Хорошая сгущёное молоко, густая Ключ 👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Мария",
+          "date": "2023-04-11",
+          "text": "Пришёл с зелёной плесенью внутри , первый раз такое вижу",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MjczMDgyL29yaWdpbmFsLzEvMjAyMy0xMS0zMFQxOCUzQTU0JTNBMjMuNzQ1MzQ1JTJCMDAlM0EwMC8xNjI3MzA4Ml8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сгущенное молоко"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/184757-molokosoderzhaschiy-produkt-aro-sguschenka-s-saharom-1-szmzh-270-g-7ad7d80",
+      "external_id": "184757",
+      "name": "Молокосодержащий продукт Aro Сгущенка с сахаром 1% СЗМЖ 270 г",
+      "price_line": "72,90 ₽ за 270 г",
+      "composition": "Сахар (сахароза, лактоза), обезжиренное молоко, восстановленная сухая молочная сыворотка, масло сливочное, заменитель молочного жира (рафинированные дезодорированные растительные масла (пальмовое и его фракции, подсолнечное), антиокислитель концентрат смеси токоферолов), мальтодекстрин, смесь молочно-белковая, загуститель Е407, консервант сорбат калия.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сгущенный молокосодержащий продукт",
+        "Жирность": "1 %",
+        "Вкус/Добавки": "Без добавок",
+        "Вес": "270.0 г",
+        "Способ обработки": "Стерилизованное",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре 0°С до +10°С",
+        "Срок хранения": "12,0 мес",
+        "Условия хранения 2": "При температуре 0°С до +20°С",
+        "Срок хранения 2": "9 мес",
+        "Условия хранения 3": "После вскрытия упаковки хранить при температуре +4(±2)°С"
+      },
+      "description": "Сгущенка с сахаром Aro 1%, 270 г БЗМЖ;— полюбившаяся многим взрослым и детям вкусная сливочная сладость. Это гармоничная добавка к блинчикам и оладьям. Также нежная сгущенка — незаменимый ингредиент для приготовления многих десертов и выпечки, например, трубочек и тортов. Ее можно добавлять в чай или кофе, делая напитки более сладкими и сливочными. Сгущенка не требует особых условий хранения — она прекрасно сохраняет свои вкусо-ароматические качества при температуре от 0 до 22°С. Сгущенка обладает богатым составом, который включает витамины из группы В, РР, А, Е, С и D, фтор, калий, фосфор, натрий и другие микро- и макроэлементы, а также важные для здоровья аминокислоты. ARO – это широкий ассортимент продовольственных и непродовольственных товаров базовой потребительской корзины. Приобрести Сгущенка с сахаром Aro 1%, 270 г БЗМЖ можно #incity в торговом центре METRO.",
+      "collections_line": "В подборках Тип продукта: Сгущенный молокосодержащий продуктЖирность, %: 0,9 - 1,5Бренд: AROДобавки: Без добавокВид упаковки: ПакетКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 201 - 300",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2023-11-07",
+          "text": "Сьедобная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2023-11-01",
+          "text": "Нормальная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Мария",
+          "date": "2023-02-20",
+          "text": "Отличается цвет и вкус от «настоящей»",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4NDc1Ny9vcmlnaW5hbC8xLzIwMjUtMTItMDUlMjAwNiUzQTQ1JTNBMTAuMjM2MTMzJTJCMDAlM0EwMC8xODQ3NTdfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сгущенное молоко"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/246572-sguschennye-slivki-alekseevskie-s-saharom-19-bzmzh-270-g-e2bba0c",
+      "external_id": "246572",
+      "name": "Сгущенные сливки Алексеевские с сахаром 19% БЗМЖ 270 г",
+      "price_line": "232,00 ₽ за 270 г",
+      "composition": "Молоко нормализованное, сливки, сахар (сахароза, лактоза).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сгущенные сливки",
+        "Жирность": "19 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Без добавок",
+        "Вес": "270.0 г",
+        "Способ обработки": "Пастеризованное",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от 0°С до +10°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "12.0 мес",
+        "Условия хранения 2": "При температуре +23(±2)°С и относительной влажности воздуха не более 75%",
+        "Срок хранения 2": "8 мес",
+        "Условия хранения 3": "После вскрытия упаковки хранить при температуре от 0°С до +10°С",
+        "Срок хранения 3": "10 сут"
+      },
+      "description": "Выбирая Алексеевское, вы выбираете традиционный вкус молочных продуктов, произведенных с помощью современных технологий с бережной заботой о природе. Алексеевское - свое, родное, настоящее - сохраняет традиции, делает нашу жизнь вкуснее и насыщеннее.",
+      "collections_line": "В подборках Вид упаковки: ПакетВес, гр: 201 - 300Тип продукта: Сгущенные сливкиЖирность, %: 15 - 19,99Добавки: Без добавокБренд: АлексеевскоеКалорийность на 100 гр, ккал: 301 - 400Особенности: БЗМЖ",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Валентина",
+          "date": "2025-09-24",
+          "text": "Мне нравится",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-04-01",
+          "text": "Сливочнее, чем сгущеное молоко. Причтный нежный вкус",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NjU3Mi9vcmlnaW5hbC8xLzIwMjUtMTAtMjElMjAxMCUzQTI2JTNBMjkuNzg2OTM0JTJCMDAlM0EwMC8yNDY1NzJfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сгущенное молоко"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/25213-sguschennoe-moloko-metro-chef-tsel-noe-s-saharom-8-5-bzmzh-3-8-kg-b4b7740",
+      "external_id": "25213",
+      "name": "Сгущенное молоко Metro Chef цельное с сахаром 8,5% БЗМЖ 3,8 кг",
+      "price_line": "1 429,00 ₽ за 3,8 кг",
+      "composition": "Цельное молоко, обезжиренное молоко, сахар (сахароза, лактоза).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сгущённое молоко",
+        "Жирность": "8,5 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Без добавок",
+        "Вес": "3.8 кг",
+        "Способ обработки": "Пастеризованное",
+        "Вид упаковки": "Жестяная банка",
+        "Аннотация к содержанию углеводов": "В том числе сахарозы 43,5 г",
+        "Условия хранения": "при температуре от 0°C до +10°C и относительной влажности воздуха не более 85%",
+        "Срок хранения": "18,0 мес",
+        "Условия хранения 2": "При температуре от +21°С до +25°С и относительной влажности воздуха не более 85%",
+        "Срок хранения 2": "1 г",
+        "Условия хранения 3": "После вскрытия упаковки хранить в закрытом виде при температуре 0°C до +10°C",
+        "Срок хранения 3": "10 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 301 - 400Тип продукта: Сгущённое молокоЖирность, %: 7 - 9,99Бренд: METRO ChefВес, гр: 3001 - 5000Особенности: БЗМЖДобавки: Без добавокВид упаковки: Металлическая банка",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Булат",
+          "date": "2026-04-15",
+          "text": "Очень хороший качественный продукт, съели за месяц. Сегодня заказал ещё одну большую банку",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ксения",
+          "date": "2025-12-30",
+          "text": "Цвет,вкус, консистенция-огонь",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Сергей",
+          "date": "2024-09-17",
+          "text": "Одна из лучших по качеству сгущенок",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1MjEzL29yaWdpbmFsLzEvMjAyNS0wMi0yNyUyMDA4JTNBNTYlM0EwMi4xODYyMDElMkIwMCUzQTAwLzI1MjEzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сгущенное молоко"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/61354-sguschennoe-moloko-alekseevskoe-tsel-noe-s-saharom-8-5-bzmzh-100-g-faa741d",
+      "external_id": "61354",
+      "name": "Сгущенное молоко Алексеевское цельное с сахаром 8,5% БЗМЖ 100 г",
+      "price_line": "52,99 ₽ за 100 г",
+      "composition": "молоко цельное, сахар белый (сахароза), обезжиренное молоко, сахар молочный пищевой (лактоза).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сгущённое молоко",
+        "Жирность": "8,5 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Без добавок",
+        "Вес": "100.0 г",
+        "Способ обработки": "Пастеризованное",
+        "Вид упаковки": "Пластиковый пакет",
+        "Аннотация к содержанию углеводов": "в том числе сахарозы 43,5 г",
+        "Условия хранения": "при температуре от 0°C до +23°C",
+        "Срок хранения": "1,0 г",
+        "Условия хранения 2": "при температуре от +21°С до +25°С",
+        "Срок хранения 2": "1 г",
+        "Условия хранения 3": "после вскрытия хранить при температуре 0°C до +10°C",
+        "Срок хранения 3": "10 сут"
+      },
+      "description": "Молоко цельное сгущенное с сахаром 8,5%.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzYxMzU0L29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDExJTNBMTQlM0EwMC42MTk4NzclMkIwMCUzQTAwLzYxMzU0XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/21155005-karamel-korovka-iz-korenovki-myagkaya-na-slivkah-s-koritsey-i-sol-yu-19-340-g-1953de9",
+      "external_id": "21155005",
+      "name": "Карамель Коровка из Кореновки мягкая на сливках с корицей и солью 19% 340 г",
+      "price_line": "349,00 ₽ за 340 г",
+      "composition": "Молоко нормализованное, сахар (сахароза), сливки, масло сливочное, вода, соль пищевая, стабилизаторы (ортофосфат натрия 2-замещенный, пектин), корица молотая, сахар молочный пищевой (лактоза).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сгущенный молокосодержащий продукт",
+        "Жирность": "19 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Карамель",
+        "Вес": "340.0 г",
+        "Способ обработки": "Пастеризованное",
+        "Вид упаковки": "Пластиковая банка",
+        "Условия хранения": "При температуре от 0°С до +10°С",
+        "Срок хранения": "8,0 мес"
+      },
+      "description": "Оригинальное лакомство с ярким и весёлым оформлением. У десерта нежно-сливочная консистенция и аппетитный аромат. Солоноватая нотка карамели идеально сочетается с лёгкой пряностью корицы. Лакомство удобно мазать на хлеб, оно отлично подойдёт для сытных бутербродов на завтрак.",
+      "collections_line": "В подборках Бренд: Коровка из КореновкиВид упаковки: Пластиковая банкаЖирность, %: 15 - 19,99Калорийность на 100 гр, ккал: 401 - 500Вес, гр: 301 - 400Тип продукта: Сгущенный молокосодержащий продуктОсобенности: БЗМЖДобавки: Карамель",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 21,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Галина",
+          "date": "2025-06-03",
+          "text": "самая любимая, как варёная сгущенка в советские времена",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Оксана",
+          "date": "2024-08-30",
+          "text": "Обожаю, безумно вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Екатерина",
+          "date": "2024-07-25",
+          "text": "Вареная сгущенка, чуть привкус корицы.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxMTU1MDA1L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTU1JTNBNTkuOTUzNzc5JTJCMDAlM0EwMC8yMTE1NTAwNV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сгущенное молоко"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

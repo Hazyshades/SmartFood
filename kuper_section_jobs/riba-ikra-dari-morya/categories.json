@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Рыба",
+    "slug": "riiba"
+  },
+  {
+    "name": "Морепродукты",
+    "slug": "moreprodukti"
+  },
+  {
+    "name": "Соленая, копченая рыба",
+    "slug": "solenaya-kopchenaya-riba"
+  },
+  {
+    "name": "Икра",
+    "slug": "ikrra"
+  },
+  {
+    "name": "Крабовые палочки, мясо",
+    "slug": "krabovie-palochki-myaso"
+  },
+  {
+    "name": "Закуски из рыбы, морепродуктов",
+    "slug": "zakuski-iz-ribi-moreproduktov"
+  },
+  {
+    "name": "Консервы из рыбы",
+    "slug": "konservi-iz-ribi"
+  },
+  {
+    "name": "Сушеная рыба, кальмары",
+    "slug": "sushenaya-riba-kalmari"
+  }
+]

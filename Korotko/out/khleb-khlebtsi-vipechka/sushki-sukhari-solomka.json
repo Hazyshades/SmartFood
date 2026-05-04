@@ -1,0 +1,1575 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/sushki-sukhari-solomka",
+    "fetched_at": "2026-05-04T12:02:26.467125+00:00"
+  },
+  "section": {
+    "slug": "khleb-khlebtsi-vipechka",
+    "name": "Хлеб, хлебцы, выпечка"
+  },
+  "category": {
+    "slug": "sushki-sukhari-solomka",
+    "name": "Сушки, сухари, соломка",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Хлеб, хлебцы, выпечка",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Сушки, сухари, соломка"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/15295655-krendel-ki-lorenz-saltletts-s-sol-yu-150-g-7e587b9",
+      "external_id": "15295655",
+      "name": "Крендельки Lorenz Saltletts с солью 150 г",
+      "price_text": "Цена без скидки за 1 шт.94,90 ₽Цена со скидкой за 1 шт.79,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.79,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1Mjk1NjU1L29yaWdpbmFsLzEvMjAyNi0wNC0xNyUyMDE4JTNBMDIlM0E0Ni40NjE1NTclMkIwMCUzQTAwLzE1Mjk1NjU1XzEuanBn.avif",
+      "card_text": "4\n3\nСкидка\n-16%\nКрендельки Lorenz Saltletts с солью 150 г\n150 г\nЦена без скидки за 1 шт.\n94,90 ₽\nЦена со скидкой за 1 шт.\n79,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22249826-hlebnye-palochki-baker-house-grissini-ital-yanskie-travy-morskaya-sol-80-g-f66c10d",
+      "external_id": "22249826",
+      "name": "Хлебные палочки Baker House Grissini итальянские...",
+      "price_text": "Цена за 1 шт.77,90 ₽",
+      "old_price_text": "Цена за 1 шт.77,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyMjQ5ODI2L29yaWdpbmFsLzEvMjAyNi0wMy0xOSUyMDA5JTNBMDIlM0EwMi4yMTEwMzklMkIwMCUzQTAwLzIyMjQ5ODI2XzEuanBn.avif",
+      "card_text": "4,8\n4\nBMPL 9% от 3 шт\nХлебные палочки Baker House Grissini итальянские...\n80 г\nЦена за 1 шт.\n77,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/63429-solomka-lorenz-saltletts-klassicheskaya-solenaya-150-g",
+      "external_id": "63429",
+      "name": "Соломка Lorenz Saltletts Классическая соленая 150 г",
+      "price_text": "Цена без скидки за 1 шт.94,90 ₽Цена со скидкой за 1 шт.79,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.79,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzYzNDI5L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDIlM0E0MC41ODIwMTAlMkIwMCUzQTAwLzYzNDI5XzEuanBn.avif",
+      "card_text": "5\n5\nСкидка\n-16%\nСоломка Lorenz Saltletts Классическая соленая 150 г\n150 г\nЦена без скидки за 1 шт.\n94,90 ₽\nЦена со скидкой за 1 шт.\n79,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/114682-sushki-semeyka-ozbi-kroha-s-vanil-yu-200-g",
+      "external_id": "114682",
+      "name": "Сушки Семейка ОЗБИ Кроха с ванилью 200 г",
+      "price_text": "Цена за 1 шт.58,90 ₽",
+      "old_price_text": "Цена за 1 шт.58,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExNDY4Mi9vcmlnaW5hbC8xLzIwMjUtMTAtMjclMjAwNSUzQTU5JTNBMzcuNDYwNjU4JTJCMDAlM0EwMC8xMTQ2ODJfMS5qcGc=.avif",
+      "card_text": "5\n3\nBMPL 10% от 3 шт\nСушки Семейка ОЗБИ Кроха с ванилью 200 г\n200 г\nЦена за 1 шт.\n58,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/203983-tarallini-nina-farina-klassicheskie-180-g-93799ab",
+      "external_id": "203983",
+      "name": "Тараллини Nina Farina Классические 180 гБез сахара",
+      "price_text": "Цена за 1 шт.74,90 ₽",
+      "old_price_text": "Цена за 1 шт.74,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMzk4My9vcmlnaW5hbC8xLzIwMjYtMDItMTAlMjAxNiUzQTE0JTNBNTAuODczODIwJTJCMDAlM0EwMC8yMDM5ODNfMS5qcGc=.avif",
+      "card_text": "4,9\n30\nТараллини Nina Farina Классические 180 г\nБез сахара\n180 г\nЦена за 1 шт.\n74,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22105957-tarallini-nina-farina-s-chesnokom-180-g-3d0ac26",
+      "external_id": "22105957",
+      "name": "Тараллини Nina Farina с чесноком 180 гБез сахара",
+      "price_text": "Цена за 1 шт.74,90 ₽",
+      "old_price_text": "Цена за 1 шт.74,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyMTA1OTU3L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDE5JTNBMTclM0EwNy42NTE5OTklMkIwMCUzQTAwLzIyMTA1OTU3XzEuanBn.avif",
+      "card_text": "5\n4\nТараллини Nina Farina с чесноком 180 г\nБез сахара\n180 г\nЦена за 1 шт.\n74,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24016-sushki-semeyka-ozbi-mini-prostye-150-g",
+      "external_id": "24016",
+      "name": "Сушки Семейка ОЗБИ мини простые 150 г",
+      "price_text": "Цена за 1 шт.50,90 ₽",
+      "old_price_text": "Цена за 1 шт.50,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MDE2L29yaWdpbmFsLzEvMjAyNC0xMS0xMyUyMDE1JTNBNTMlM0E0NC43MDUzNDAlMkIwMCUzQTAwLzI0MDE2XzEuanBn.avif",
+      "card_text": "4,5\n8\nBMPL 10% от 3 шт\nСушки Семейка ОЗБИ мини простые 150 г\n150 г\nЦена за 1 шт.\n50,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/21620502-tarallini-nina-farina-s-tomatom-i-aromatnymi-travami-180-g",
+      "external_id": "21620502",
+      "name": "Тараллини Nina Farina с томатом и ароматными травами 180 гБез сахара",
+      "price_text": "Цена за 1 шт.74,90 ₽",
+      "old_price_text": "Цена за 1 шт.74,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxNjIwNTAyL29yaWdpbmFsLzEvMjAyNS0wMS0yMiUyMDA5JTNBMzMlM0EyMS4wNzM0NzklMkIwMCUzQTAwLzIxNjIwNTAyXzEuanBn.avif",
+      "card_text": "мало оценок\n1\nТараллини Nina Farina с томатом и ароматными травами 180 г\nБез сахара\n180 г\nЦена за 1 шт.\n74,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24030-mini-sushki-semeyka-ozbi-s-sol-yu-150-g-579f3d9",
+      "external_id": "24030",
+      "name": "Мини-сушки Семейка ОЗБИ с солью 150 г",
+      "price_text": "Цена за 1 шт.55,90 ₽",
+      "old_price_text": "Цена за 1 шт.55,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MDMwL29yaWdpbmFsLzEvMjAyNi0wMi0xMCUyMDE2JTNBMDElM0ExNC4yODU4ODclMkIwMCUzQTAwLzI0MDMwXzEuanBn.avif",
+      "card_text": "4,4\n3\nМини-сушки Семейка ОЗБИ с солью 150 г\n150 г\nЦена за 1 шт.\n55,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15665-suhari-semeyka-ozbi-s-izyumom-v-sahare-300-g",
+      "external_id": "15665",
+      "name": "Сухари Семейка ОЗБИ с изюмом в сахаре 300 г",
+      "price_text": "Цена за 1 шт.105,00 ₽",
+      "old_price_text": "Цена за 1 шт.105,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NjY1L29yaWdpbmFsLzEvMjAyNC0wNi0yNFQxMSUzQTM0JTNBMTkuMDYyMzYzJTJCMDAlM0EwMC8xNTY2NV8xLmpwZw==.avif",
+      "card_text": "4,4\n15\nСухари Семейка ОЗБИ с изюмом в сахаре 300 г\n300 г\nЦена за 1 шт.\n105,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20688676-suhariki-roberto-crostini-dlya-supov-i-salatov-125-g",
+      "external_id": "20688676",
+      "name": "Сухарики Roberto Crostini для супов и салатов 125 г",
+      "price_text": "Цена за 1 шт.284,00 ₽",
+      "old_price_text": "Цена за 1 шт.284,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNjg4Njc2L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTU2JTNBMDIuODM4NTUzJTJCMDAlM0EwMC8yMDY4ODY3Nl8xLmpwZw==.avif",
+      "card_text": "4,8\n8\nBMPL 5% от 3 шт\nСухарики Roberto Crostini для супов и салатов 125 г\n125 г\nЦена за 1 шт.\n284,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/47496-mini-sushki-semeyka-ozbi-s-makom-150-g-c18fa2d",
+      "external_id": "47496",
+      "name": "Мини-сушки Семейка Озби с маком 150 г",
+      "price_text": "Цена за 1 шт.52,90 ₽",
+      "old_price_text": "Цена за 1 шт.52,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3NDk2L29yaWdpbmFsLzEvMjAyNS0wOS0wMyUyMDA3JTNBNTIlM0EzOC44MTA5NDglMkIwMCUzQTAwLzQ3NDk2XzEuanBn.avif",
+      "card_text": "5\n6\nBMPL 6% от 3 шт\nМини-сушки Семейка Озби с маком 150 г\n150 г\nЦена за 1 шт.\n52,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/48334-sushki-semeyka-ozbi-chelnochok-200-g",
+      "external_id": "48334",
+      "name": "Сушки Семейка Озби челночок 200 г",
+      "price_text": "Цена за 1 шт.57,90 ₽",
+      "old_price_text": "Цена за 1 шт.57,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4MzM0L29yaWdpbmFsLzEvMjAyNS0wOS0wMyUyMDA3JTNBNTIlM0EyMC42OTkwNzQlMkIwMCUzQTAwLzQ4MzM0XzEuanBn.avif",
+      "card_text": "5\n2\nСушки Семейка Озби челночок 200 г\n200 г\nЦена за 1 шт.\n57,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/49674312-krendel-fine-life-s-morskoy-sol-yu-250-g",
+      "external_id": "49674312",
+      "name": "Крендель Fine Life с морской солью 250 г",
+      "price_text": "Цена за 1 шт.81,90 ₽",
+      "old_price_text": "Цена за 1 шт.81,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ5Njc0MzEyL29yaWdpbmFsLzEvMjAyNi0wMS0xMyUyMDEwJTNBMDklM0E0Ny4wNDU4MjglMkIwMCUzQTAwLzQ5Njc0MzEyXzEuanBn.avif",
+      "card_text": "Крендель Fine Life с морской солью 250 г\n250 г\nЦена за 1 шт.\n81,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/75192-baranki-volzhskiy-pekar-volzhskie-sdobnye-350-g",
+      "external_id": "75192",
+      "name": "Баранки Волжский пекарь Волжские сдобные 350 г",
+      "price_text": "Цена за 1 шт.72,90 ₽",
+      "old_price_text": "Цена за 1 шт.72,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzc1MTkyL29yaWdpbmFsLzEvMjAyMi0wOC0yM1QyMyUzQTEzJTNBNTMuNDgyMDAwJTJCMDAlM0EwMC83NTE5Ml8xLmpwZw==.avif",
+      "card_text": "Баранки Волжский пекарь Волжские сдобные 350 г\n350 г\nЦена за 1 шт.\n72,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20458147-suhari-semeyka-ozbi-osennie-300-g",
+      "external_id": "20458147",
+      "name": "Сухари Семейка Озби Осенние 300 г",
+      "price_text": "Цена без скидки за 1 шт.105,00 ₽Цена со скидкой за 1 шт.95,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.95,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNDU4MTQ3L29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDIwJTNBMzklM0E1MS40NDQwNDMlMkIwMCUzQTAwLzIwNDU4MTQ3XzEuanBn.avif",
+      "card_text": "Скидка\n-9%\nСухари Семейка Озби Осенние 300 г\n300 г\nЦена без скидки за 1 шт.\n105,00 ₽\nЦена со скидкой за 1 шт.\n95,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/28158198-baranki-semeyka-ozbi-s-vanil-yu-220-g",
+      "external_id": "28158198",
+      "name": "Баранки Семейка ОЗБИ с ванилью 220 г",
+      "price_text": "Цена за 1 шт.61,90 ₽",
+      "old_price_text": "Цена за 1 шт.61,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4MTU4MTk4L29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDE2JTNBNDYlM0EzNC43ODMyMzclMkIwMCUzQTAwLzI4MTU4MTk4XzEuanBn.jpg",
+      "card_text": "мало оценок\n2\nБаранки Семейка ОЗБИ с ванилью 220 г\n220 г\nЦена за 1 шт.\n61,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/26658782-sushki-volzhskiy-pekar-prostye-250-g",
+      "external_id": "26658782",
+      "name": "Сушки Волжский пекарь Простые 250 г",
+      "price_text": "Цена без скидки за 1 шт.49,90 ₽Цена со скидкой за 1 шт.42,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.42,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2NjU4NzgyL29yaWdpbmFsLzEvMjAyNC0wMy0xM1QwOCUzQTQ5JTNBMDcuMjE2NjYwJTJCMDAlM0EwMC8yNjY1ODc4Ml8xLmpwZw==.jpg",
+      "card_text": "мало оценок\n1\nСкидка\n-14%\nСушки Волжский пекарь Простые 250 г\n250 г\nЦена без скидки за 1 шт.\n49,90 ₽\nЦена со скидкой за 1 шт.\n42,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/112016-suhariki-ogo-s-izyumom-250-g-506e78d",
+      "external_id": "112016",
+      "name": "Сухарики Ого! с изюмом 250 г",
+      "price_text": "Цена без скидки за 1 шт.90,90 ₽Цена со скидкой за 1 шт.80,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.80,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMjAxNi9vcmlnaW5hbC8xLzIwMjMtMDUtMDVUMDglM0E0MSUzQTQ2LjM5OTAwMCUyQjAwJTNBMDAvMTEyMDE2XzEuanBn.jpg",
+      "card_text": "Скидка\n-11%\nСухарики Ого! с изюмом 250 г\n250 г\nЦена без скидки за 1 шт.\n90,90 ₽\nЦена со скидкой за 1 шт.\n80,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15296136-solomka-lorenz-saltletts-klassicheskaya-s-sol-yu-75-g-66b3ab3",
+      "external_id": "15296136",
+      "name": "Соломка Lorenz Saltletts Классическая с солью 75 г",
+      "price_text": "Цена без скидки за 1 шт.44,90 ₽Цена со скидкой за 1 шт.37,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.37,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1Mjk2MTM2L29yaWdpbmFsLzEvMjAyNS0xMi0xNiUyMDEzJTNBMzMlM0ExOC4wOTcwMDclMkIwMCUzQTAwLzE1Mjk2MTM2XzEuanBn.jpg",
+      "card_text": "4,8\n6\nСкидка\n-16%\nСоломка Lorenz Saltletts Классическая с солью 75 г\n75 г\nЦена без скидки за 1 шт.\n44,90 ₽\nЦена со скидкой за 1 шт.\n37,90 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/15295655-krendel-ki-lorenz-saltletts-s-sol-yu-150-g-7e587b9",
+      "external_id": "15295655",
+      "name": "Крендельки Lorenz Saltletts с солью 150 г",
+      "price_line": "79,90 ₽ за 150 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта (88%), вода питьевая, масло подсолнечное, соль морская, соль, регулятор кислотности: гидроксид натрия, дрожжи хлебопекарные прессованные, экстракт солодовый жидкий (солод ячменный, ячмень), разрыхлители: гидрокарбонат аммония, гидрокарбонат натрия.",
+      "general_info": {
+        "Условия возврата": "Классика",
+        "Тип продукта": "Крендельки",
+        "Вкус/Добавки": "Морская соль",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Вес": "150.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Продукт может содержать следы семян кунжута.",
+        "Условия хранения": "При температуре не выше +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "9 мес"
+      },
+      "description": "Крендели с солью Saltletts – это отличный вариант подкрепиться. Крендели Saltletts выпекаются в печи из высококачественных ингредиентов и приправлены морской солью. При производстве кренделей Saltletts используется мука высшего сорта и подсолнечное масло. Продукт не содержит ГМО и подходит для веганов. Большая удобная упаковка поможет разделить радость вкуса с друзьями и близкими. Saltletts – настоящие, хрустящие, приносящие радость! Saltletts. Печем на радость!",
+      "collections_line": "В подборках Бренд: LorenzКалорийность на 100 гр, ккал: 301 - 400Вид муки: ПшеничнаяВид теста: ДрожжевоеВкус: СолёныйДобавки: Морская сольВид упаковки: ПакетТип продукта: КренделькиВес, гр: 101 - 200",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Валерия",
+          "date": "2024-08-07",
+          "text": "Вкусные крендельки",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Светлана",
+          "date": "2024-01-08",
+          "text": "Не вкусный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Галина",
+          "date": "2023-08-28",
+          "text": "Очень вкусные и хорошо солёные крендели.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1Mjk1NjU1L29yaWdpbmFsLzEvMjAyNi0wNC0xNyUyMDE4JTNBMDIlM0E0Ni40NjE1NTclMkIwMCUzQTAwLzE1Mjk1NjU1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сушки, сухари, соломка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22249826-hlebnye-palochki-baker-house-grissini-ital-yanskie-travy-morskaya-sol-80-g-f66c10d",
+      "external_id": "22249826",
+      "name": "Хлебные палочки Baker House Grissini итальянские травы-морская соль 80 г",
+      "price_line": "73,90 ₽ за 80 г",
+      "composition": "Мука пшеничная высший сорт, вода, семена подсолнечника, масло подсолнечное рафинированное дезодорированное, масло оливковое нерафинированное Extra Virgin, дрожжи хлебопекарные, чеснок сушеный, соль морская, приправа итальянские травы (базилик, чабер, тимьян, майоран, шалфей, розмарин, орегано).",
+      "general_info": {
+        "Тип продукта": "Хлебные палочки",
+        "Вкус/Добавки": "Пряные травы",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Вес": "80.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +2°С до +23°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Палочками Grissini с итальянскими травами и морской солью можно быстро и изящно украсить стол и скрасить ожидание подачи блюд.",
+      "collections_line": "В подборках Добавки: Пряные травыКалорийность на 100 гр, ккал: 501 - 600Вид теста: ДрожжевоеВкус: ПряныйБренд: Baker HouseВид упаковки: ПакетТип продукта: Хлебные палочкиВид муки: ПшеничнаяВес, гр: 51 - 100",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Любовь",
+          "date": "2025-08-13",
+          "text": "Вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александр",
+          "date": "2024-12-14",
+          "text": "Шикарные хлебцы на итальянский мотив.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-15",
+          "text": "К сырной тарелке супер заходят и к хумусу . Всегда беру именно эти палочки. Желтые совсем без вкуса",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyMjQ5ODI2L29yaWdpbmFsLzEvMjAyNi0wMy0xOSUyMDA5JTNBMDIlM0EwMi4yMTEwMzklMkIwMCUzQTAwLzIyMjQ5ODI2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сушки, сухари, соломка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/63429-solomka-lorenz-saltletts-klassicheskaya-solenaya-150-g",
+      "external_id": "63429",
+      "name": "Соломка Lorenz Saltletts Классическая соленая 150 г",
+      "price_line": "79,90 ₽ за 150 г",
+      "composition": "мука пшеничная хлебопекарная высшего сорта (90%), вода питьевая, масло подсолнечное, соль морская, соль, экстракт солодовый жидкий (солод ячменный, ячмень), регулятор кислотности: гидроксид натрия, дрожжи хлебопекарные прессованные. Продукт может содержать следы семян кунжута",
+      "general_info": {
+        "Условия возврата": "Классика",
+        "Тип продукта": "Соломка",
+        "Вкус/Добавки": "Морская соль",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Вес": "150.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Лоток",
+        "Примечание к составу": "продукт может содержать следы семян кунжута",
+        "Условия хранения": "при температуре не выше +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "210 сут"
+      },
+      "description": "Соленые палочки Saltletts уже давно являются бесспорной классикой. Хрустящая соломка радует потребителей разных стран с 1935 года. А рецепт изготовления остается неизменным. Морская соль, придает золотисто-коричневой соломке пикантность и изысканность. При производстве соленых палочек Saltletts используется мука высшего сорта и подсолнечное масло. Продукт не содержит ГМО и подходит для веганов. Удобная упаковка коррекс подойдет для угощения гостей дома. Saltletts. Печем на радость!",
+      "collections_line": "В подборках Бренд: LorenzВид упаковки: ЛотокВид муки: ПшеничнаяВес, гр: 101 - 200Вкус: СолёныйДобавки: Морская сольТип продукта: СоломкаКалорийность на 100 гр, ккал: 301 - 400Вид теста: Дрожжевое",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2025-05-22",
+          "text": "лучшая из всего ассортимента",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Евгения",
+          "date": "2024-10-22",
+          "text": "Вкусные, хрустящие",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2024-02-01",
+          "text": "Самая любимая саломка👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzYzNDI5L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDIlM0E0MC41ODIwMTAlMkIwMCUzQTAwLzYzNDI5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сушки, сухари, соломка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/114682-sushki-semeyka-ozbi-kroha-s-vanil-yu-200-g",
+      "external_id": "114682",
+      "name": "Сушки Семейка ОЗБИ Кроха с ванилью 200 г",
+      "price_line": "58,90 ₽ за 200 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, вода, сахар, масло растительное, дрожжи хлебопекарные прессованные, соль, ароматизатор ванилин, стручки ванили молотые. Продукт может содержать следы молочного белка, яиц, сои, кунжута.",
+      "general_info": {
+        "Условия возврата": "Кроха",
+        "Тип продукта": "Сушки",
+        "Вкус/Добавки": "Ваниль",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Вес": "200.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +8°C до +25°C",
+        "Срок хранения": "4 мес"
+      },
+      "description": "Пухленькие, кругленькие и хрустящие сушки. Стручки ванили в составе придают приятный ванильный аромат. Придутся по вкусу и взрослым и детям. Приготовлены по традиционной опарной технологии. Такое тесто получается более пышным и пластичным, а сушки более воздушными и рассыпчатыми.",
+      "collections_line": "В подборках Вид теста: ДрожжевоеДобавки: ВанильБренд: Семейка ОЗБИКалорийность на 100 гр, ккал: 301 - 400Вид муки: ПшеничнаяВес, гр: 101 - 200Вкус: СладкийВид упаковки: ПакетТип продукта: Сушки",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2024-05-30",
+          "text": "👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2023-07-22",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2022-10-02",
+          "text": "Вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExNDY4Mi9vcmlnaW5hbC8xLzIwMjUtMTAtMjclMjAwNSUzQTU5JTNBMzcuNDYwNjU4JTJCMDAlM0EwMC8xMTQ2ODJfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сушки, сухари, соломка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/203983-tarallini-nina-farina-klassicheskie-180-g-93799ab",
+      "external_id": "203983",
+      "name": "Тараллини Nina Farina Классические 180 г",
+      "price_line": "56,99 ₽ за 180 г · Без сахара",
+      "composition": "Мука пшеничная высший сорт, масло подсолнечное высокоолеиновое рафинированное дезодорированное, соль, спирт этиловый ректификованный из пищевого сырья.",
+      "general_info": {
+        "Тип продукта": "Таралли",
+        "Вкус/Добавки": "Без добавок",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Бездрожжевое",
+        "Вес": "180.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "1 г"
+      },
+      "description": "Миниатюрные рассыпчатые сушки. Итальянская сушка не содержит сахара, чего не скажешь о ее русской родственнице. В составе тараллини нет пальмового масла и консервантов.",
+      "collections_line": "В подборках Добавки: Без добавокБренд: Nina FarinaТип продукта: ТараллиКалорийность на 100 гр, ккал: 401 - 500Особенности: Без сахараВкус: НатуральныйВид упаковки: ПакетВид муки: ПшеничнаяВид теста: БездрожжевоеВес, гр: 101 - 200",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMzk4My9vcmlnaW5hbC8xLzIwMjYtMDItMTAlMjAxNiUzQTE0JTNBNTAuODczODIwJTJCMDAlM0EwMC8yMDM5ODNfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сушки, сухари, соломка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22105957-tarallini-nina-farina-s-chesnokom-180-g-3d0ac26",
+      "external_id": "22105957",
+      "name": "Тараллини Nina Farina с чесноком 180 г",
+      "price_line": "74,90 ₽ за 180 г · Без сахара",
+      "composition": "Мука пшеничная высшего сорта (содержит глютен), масло подсолнечное высокоолеиновое рафинированное дезодорированное, соль, спирт этиловый ректификованный из пищевого сырья, чеснок сушеный порошок.",
+      "general_info": {
+        "Тип продукта": "Таралли",
+        "Вкус/Добавки": "Чеснок",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Бездрожжевое",
+        "Вес": "180.0 г",
+        "Формат": "Мини",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "9 мес"
+      },
+      "description": "Миниатюрные рассыпчатые сушки. В составе тараллини (итальянские сушки диаметром 25 мм) только натуральные ингредиенты: мука высшего сорта, подсоленная вода, высокоолеиновое подсолнечное масло и сушеный чеснок.Итальянская сушка не содержит сахара, чего не скажешь о ее русской родственнице.",
+      "collections_line": "В подборках Вкус: ПряныйДобавки: ЧеснокБренд: Nina FarinaВид упаковки: ПакетТип продукта: ТараллиКалорийность на 100 гр, ккал: 401 - 500Вид муки: ПшеничнаяВид теста: БездрожжевоеОсобенности: Без сахараВес, гр: 101 - 200",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2025-06-12",
+          "text": "Ушли в лет ... Вкусно... Спасибо 🌹",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2024-09-24",
+          "text": "Вкусные, отличный вариант перекуса на ходу или в дороге",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-09-11",
+          "text": "Очень вкусная штука",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyMTA1OTU3L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDE5JTNBMTclM0EwNy42NTE5OTklMkIwMCUzQTAwLzIyMTA1OTU3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сушки, сухари, соломка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24016-sushki-semeyka-ozbi-mini-prostye-150-g",
+      "external_id": "24016",
+      "name": "Сушки Семейка ОЗБИ мини простые 150 г",
+      "price_line": "55,90 ₽ за 150 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта , вода, масло растительное, сахар, соль, дрожжи хлебопекарные прессованные.",
+      "general_info": {
+        "Условия возврата": "Мини",
+        "Тип продукта": "Сушки",
+        "Вкус/Добавки": "Без добавок",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Вес": "150.0 г",
+        "Формат": "Мини",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Продукт может содержать следы молочного белка, яиц, сои, кунжута, горчицы.",
+        "Условия хранения": "При температуре не выше +25°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "4 мес"
+      },
+      "description": "Нельзя представить себе традиционное русское чаепитие без сушек. Сушка – старинное славянское кулинарное изделие из теста. Сушки приобрели широкую популярность благодаря неприхотливости и способности подолгу и без потерь сохранять свои вкусовые, питательные и эстетические качества.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MDE2L29yaWdpbmFsLzEvMjAyNC0xMS0xMyUyMDE1JTNBNTMlM0E0NC43MDUzNDAlMkIwMCUzQTAwLzI0MDE2XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/21620502-tarallini-nina-farina-s-tomatom-i-aromatnymi-travami-180-g",
+      "external_id": "21620502",
+      "name": "Тараллини Nina Farina с томатом и ароматными травами 180 г",
+      "price_line": "74,90 ₽ за 180 г · Без сахара",
+      "composition": "Мука пшеничная высший сорт, масло подсолнечное высокоолеиновое рафинированное дезодорированное, паста томатная, соль, спирт этиловый ректификованный из пищевого сырья, базилик сушеный, орегано сушеный, перец красный.",
+      "general_info": {
+        "Тип продукта": "Таралли",
+        "Вкус/Добавки": "Пряные травы, Томаты",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Бездрожжевое",
+        "Вес": "180.0 г",
+        "Формат": "Мини",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "12 мес"
+      },
+      "description": "Мини-сушки (тараллини) Nina Farina с томатом и ароматными травами – это вкусный и полезный снек для любителей похрустеть любого возраста. Не содержат сахара, пальмового масла и консервантов.",
+      "collections_line": "В подборках Вид упаковки: ПакетТип продукта: ТараллиВид муки: ПшеничнаяВес, гр: 101 - 200Бренд: Nina FarinaКалорийность на 100 гр, ккал: 501 - 600Вид теста: БездрожжевоеОсобенности: Без сахараВкус: ПряныйДобавки: Пряные травы",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Снежана",
+          "date": "2024-05-19",
+          "text": "Самый любимый вид из всяких сушек и крендельков. Не пересушенные, не перенасыщщеные, цена почти адекватная. Очень хрустящие",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxNjIwNTAyL29yaWdpbmFsLzEvMjAyNS0wMS0yMiUyMDA5JTNBMzMlM0EyMS4wNzM0NzklMkIwMCUzQTAwLzIxNjIwNTAyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сушки, сухари, соломка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24030-mini-sushki-semeyka-ozbi-s-sol-yu-150-g-579f3d9",
+      "external_id": "24030",
+      "name": "Мини-сушки Семейка ОЗБИ с солью 150 г",
+      "price_line": "54,90 ₽ за 150 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта , вода, соль морская, масло растительное, сахар, соль, дрожжи хлебопекарные прессованные, регулятор кислотности – гидроксид натрия.",
+      "general_info": {
+        "Условия возврата": "Мини",
+        "Тип продукта": "Сушки",
+        "Вкус/Добавки": "Морская соль",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Вес": "150.0 г",
+        "Формат": "Мини",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Продукт может содержать следы молочного белка, яиц, сои, кунжута, горчицы.",
+        "Условия хранения": "При температуре не выше 25°C и относительной влажности воздуха 65 – 75%.",
+        "Срок хранения": "4 мес"
+      },
+      "description": "Сушки очень мелкие, соленые на вкус. В составе есть сушеный лук, во вкусе есть что-то такое пикантное. Сушки можно есть просто так, являются настоящей заменой всяким соленым орешкам и семечкам. Хрустящие, вкусные! Мелкие, хрустящие, рассыпчатые, соленые в меру, гладенькие.",
+      "collections_line": "В подборках Вкус: СолёныйВид муки: ПшеничнаяДобавки: Морская сольБренд: Семейка ОЗБИВид упаковки: ПакетТип продукта: СушкиКалорийность на 100 гр, ккал: 301 - 400Вид теста: ДрожжевоеВес, гр: 101 - 200",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Кристина",
+          "date": "2024-10-29",
+          "text": "у меня зависимость от этих сушек, они слишком вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Кира",
+          "date": "2024-01-31",
+          "text": "Как будто в составе творог есть Неприятеый привкус",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Кристина",
+          "date": "2022-09-29",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MDMwL29yaWdpbmFsLzEvMjAyNi0wMi0xMCUyMDE2JTNBMDElM0ExNC4yODU4ODclMkIwMCUzQTAwLzI0MDMwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сушки, сухари, соломка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15665-suhari-semeyka-ozbi-s-izyumom-v-sahare-300-g",
+      "external_id": "15665",
+      "name": "Сухари Семейка ОЗБИ с изюмом в сахаре 300 г",
+      "price_line": "107,00 ₽ за 300 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, вода питьевая, сахар-песок, виноград сушеный, шортенинг (100% рафинированное отбеленное дезодорированное пальмовое масло), разрыхлитель, дрожжи прессованные хлебопекарные, яичный порошок, соль поваренная пищевая.",
+      "general_info": {
+        "Условия возврата": "Классические",
+        "Тип продукта": "Сухари",
+        "Вкус/Добавки": "Изюм",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Сдобное",
+        "Вес": "300.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше 25°С и относительной влажности воздуха 65 – 75%.",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Сухари знакомы всем и любимы всеми с детства. Так приятно похрустеть рассыпчатым сухариком под чашку чая! С изюмом, маком, орешками или в сахарной обсыпке - просто объедение!",
+      "collections_line": "В подборках Вид упаковки: ПакетТип продукта: СухариКалорийность на 100 гр, ккал: 401 - 500Вес, гр: 201 - 300Бренд: Семейка ОЗБИВид муки: ПшеничнаяВид теста: СдобноеВкус: СладкийДобавки: Изюм",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 15,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2025-08-25",
+          "text": "вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ксения",
+          "date": "2025-06-01",
+          "text": "Очень вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Константин",
+          "date": "2024-02-10",
+          "text": "Вкусные сухари, покупаю время от времени",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NjY1L29yaWdpbmFsLzEvMjAyNC0wNi0yNFQxMSUzQTM0JTNBMTkuMDYyMzYzJTJCMDAlM0EwMC8xNTY2NV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сушки, сухари, соломка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20688676-suhariki-roberto-crostini-dlya-supov-i-salatov-125-g",
+      "external_id": "20688676",
+      "name": "Сухарики Roberto Crostini для супов и салатов 125 г",
+      "price_line": "284,00 ₽ за 125 г",
+      "composition": "Мука из мягких сортов пшеницы тип 0, масло растительное, сахар, дрожжи натуральные, соль, эмульгатор Е472е. Может содержать следы кунжутных семечек, молока и сои.",
+      "general_info": {
+        "Тип продукта": "Сухари",
+        "Вкус/Добавки": "Без добавок",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Вес": "125.0 г",
+        "Формат": "Фигурные",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +5°С до +20°С",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: ПакетТип продукта: СухариВид муки: ПшеничнаяВес, гр: 101 - 200Бренд: RobertoКалорийность на 100 гр, ккал: 401 - 500Вид теста: ДрожжевоеВкус: НатуральныйДобавки: Без добавок",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 8,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елизавета",
+          "date": "2025-06-03",
+          "text": "Лучшие сухарики, и в суп, и в цезарь, и так погрызть. Очень вкусный хлеб, из которого они сделаны. Стоят своих денег.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-09-01",
+          "text": "Великолепные сухарики, беру постоянно к супам -пюре",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2024-05-09",
+          "text": "Покупаю только эти сухарики, дя салата, для супа просто замечательно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNjg4Njc2L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTU2JTNBMDIuODM4NTUzJTJCMDAlM0EwMC8yMDY4ODY3Nl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сушки, сухари, соломка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/47496-mini-sushki-semeyka-ozbi-s-makom-150-g-c18fa2d",
+      "external_id": "47496",
+      "name": "Мини-сушки Семейка Озби с маком 150 г",
+      "price_line": "61,90 ₽ за 150 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, вода, масло растительное, сахар, мак пищевой, соль, дрожжи хлебопекарные прессованные.",
+      "general_info": {
+        "Условия возврата": "Мини",
+        "Тип продукта": "Сушки",
+        "Вкус/Добавки": "Мак",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Вес": "150.0 г",
+        "Формат": "Мини",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше +25°C и относительной влажности воздуха 65-75%",
+        "Срок хранения": "120 сут"
+      },
+      "description": "Мини-сушки Семейка ОЗБИ с маком. Изготовлен по старинной классической технологии. Натуральный продукт без консервантов. Не вызывает аллергии.",
+      "collections_line": "В подборках Бренд: Семейка ОЗБИТип продукта: СушкиВид муки: ПшеничнаяВид теста: ДрожжевоеВес, гр: 101 - 200Вид упаковки: ПакетКалорийность на 100 гр, ккал: 401 - 500Вкус: СладкийДобавки: Мак",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2024-04-26",
+          "text": "Очень вкусные сушки! Ешь и остановится не можешь))) Постоянно покупаем!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Евгений",
+          "date": "2024-04-03",
+          "text": "По моему эта компания делает лучшие сушки в рф",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2023-12-01",
+          "text": "Отличные вкусные сушки!! Много раз брали, качество не меняется.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3NDk2L29yaWdpbmFsLzEvMjAyNS0wOS0wMyUyMDA3JTNBNTIlM0EzOC44MTA5NDglMkIwMCUzQTAwLzQ3NDk2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сушки, сухари, соломка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/48334-sushki-semeyka-ozbi-chelnochok-200-g",
+      "external_id": "48334",
+      "name": "Сушки Семейка Озби челночок 200 г",
+      "price_line": "62,90 ₽ за 200 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, вода, сахар, масло растительное, маргарин (рафинированные дезодорированные растительные масла: пальмовое, фракции пальмового масла, соевое, рапсовое, вода питьевая, эмульгаторы моно- и диглицериды жирных кислот, эфиры полиглицерина и жирных кислот, консерванты сорбат калия, бензоат натрия, антиокислитель лимонная кислота, ароматизатор «Сливочное масло», комплексная пищевая добавка-краситель (аннато, куркумин)), соль, дрожжи хлебопекарные прессованные.",
+      "general_info": {
+        "Условия возврата": "Челночок",
+        "Тип продукта": "Сушки",
+        "Вкус/Добавки": "Без добавок",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Вес": "200.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Продукт может содержать следы молочного белка, янц, сои, кунжута, горчицы.",
+        "Условия хранения": "При температуре не выше +25°С и относительной влажности не более 75%",
+        "Срок хранения": "4 мес"
+      },
+      "description": "Нельзя представить себе традиционное русское чаепитие без сушек. Сушка – старинное славянское кулинарное изделие из теста: небольшого размера, тонкая, сухая баранка. Сушки приобрели широкую популярность благодаря неприхотливости и способности подолгу и без потерь сохранять свои вкусовые, питательные и эстетические качества.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4MzM0L29yaWdpbmFsLzEvMjAyNS0wOS0wMyUyMDA3JTNBNTIlM0EyMC42OTkwNzQlMkIwMCUzQTAwLzQ4MzM0XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/49674312-krendel-fine-life-s-morskoy-sol-yu-250-g",
+      "external_id": "49674312",
+      "name": "Крендель Fine Life с морской солью 250 г",
+      "price_line": "88,90 ₽ за 250 г",
+      "composition": "мука пшеничная хлебопекарная высшего сорта, вода, соль морская, масло растительное (олеин пальмовый), сахар, соль, разрыхлитель - гидрокарбонат аммония, эмульгатор - лецитин соевый, регулятор кислотности - гидроксид натрия",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Крендельки",
+        "Вкус/Добавки": "Соль",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Бездрожжевое",
+        "Вес": "250.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре не выше +25°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Крендель Fine Life с морской солью подойдут для быстрого перекуса. Классический крендель c кристалликами морской соли на глянцевой поверхности, готовятся без обжарки с масле",
+      "collections_line": "В подборках Вид упаковки: ПакетКалорийность на 100 гр, ккал: 401 - 500Вид муки: ПшеничнаяВид теста: БездрожжевоеДобавки: СольБренд: Fine LifeТип продукта: КренделькиВес, гр: 201 - 300Вкус: Солёный",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ5Njc0MzEyL29yaWdpbmFsLzEvMjAyNi0wMS0xMyUyMDEwJTNBMDklM0E0Ny4wNDU4MjglMkIwMCUzQTAwLzQ5Njc0MzEyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сушки, сухари, соломка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/75192-baranki-volzhskiy-pekar-volzhskie-sdobnye-350-g",
+      "external_id": "75192",
+      "name": "Баранки Волжский пекарь Волжские сдобные 350 г",
+      "price_line": "82,90 ₽ за 350 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, вода питьевая, сахар,масло подсолнечное, дрожжи хлебопекарные прессованные, соль, маргарин (рафинированные дезодорированные растительные масла в натуральном и отвержденном виде: подсолнечное, пальмовое; вода: эмульгаторы: E-471, E-475, антиокислители:E-320, E-321, E-310, лимонная кислота; пищевой краситель натуральный «Аннато»), пищевая добавка «Фреш»(мука пшеничная первого сорта, консервант: пропионат кальция, эмульгатор E-481, загустители: E-466, E-415, E-412).Может содержать следы переработки горчицы.",
+      "general_info": {
+        "Условия возврата": "Классическая",
+        "Тип продукта": "Баранки",
+        "Вкус/Добавки": "Без добавок",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Сдобное дрожжевое",
+        "Вес": "350.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +6°С до +25°С при относительной влажности воздуха от 65% до 75%.",
+        "Срок хранения": "2 мес"
+      },
+      "description": "Хлебобулочные изделия из муки пшеничной высшего сорта.",
+      "collections_line": "В подборках Вид упаковки: ПакетКалорийность на 100 гр, ккал: 301 - 400Вид теста: Сдобное дрожжевоеВес, гр: 301 - 400Вкус: СладкийБренд: Волжский пекарьТип продукта: БаранкиВид муки: ПшеничнаяДобавки: Без добавок",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzc1MTkyL29yaWdpbmFsLzEvMjAyMi0wOC0yM1QyMyUzQTEzJTNBNTMuNDgyMDAwJTJCMDAlM0EwMC83NTE5Ml8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сушки, сухари, соломка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20458147-suhari-semeyka-ozbi-osennie-300-g",
+      "external_id": "20458147",
+      "name": "Сухари Семейка Озби Осенние 300 г",
+      "price_line": "95,90 ₽ за 300 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, сахар, масло растительное, вода, дрожжи хлебопекарные прессованные, соль. Продукт может содержать следы молочного белка, орехов, яиц, сои, кунжута, горчицы.",
+      "general_info": {
+        "Условия возврата": "Классические",
+        "Тип продукта": "Сухари",
+        "Вкус/Добавки": "Сахар",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Сдобное дрожжевое",
+        "Вес": "300.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +6°C до +25°C",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Классические сухари посыпанные сахаром. Приготовлены традиционным опарным способом, благодаря чему тесто получается несравнимо более пышным и пластичным, а сухари более воздушные, хрустящие и рассыпчатые!",
+      "collections_line": "В подборках Бренд: Семейка ОЗБИТип продукта: СухариВид муки: ПшеничнаяВкус: СладкийДобавки: СахарВид упаковки: ПакетКалорийность на 100 гр, ккал: 401 - 500Вид теста: Сдобное дрожжевоеВес, гр: 201 - 300",
+      "reviews_summary": {
+        "rating_value": null,
+        "review_count": null,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2024-02-13",
+          "text": "Очень вкусные .",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNDU4MTQ3L29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDIwJTNBMzklM0E1MS40NDQwNDMlMkIwMCUzQTAwLzIwNDU4MTQ3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сушки, сухари, соломка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/28158198-baranki-semeyka-ozbi-s-vanil-yu-220-g",
+      "external_id": "28158198",
+      "name": "Баранки Семейка ОЗБИ с ванилью 220 г",
+      "price_line": "75,99 ₽ за 220 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, вода, сахар, масло подсолнечное рафинированное, дрожжи хлебопекарные прессованные, соль, ароматизатор ванилин, стручки ванили молотые.",
+      "general_info": {
+        "Условия возврата": "Классика",
+        "Тип продукта": "Баранки",
+        "Вкус/Добавки": "Ваниль",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Вес": "220.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Продукт может содержать следы молочного белка, орехов, яиц, сои, кунжута, горчицы.",
+        "Условия хранения": "При температуре не выше +25°С",
+        "Срок хранения": "40 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Добавки: ВанильБренд: Семейка ОЗБИВид упаковки: ПакетТип продукта: БаранкиКалорийность на 100 гр, ккал: 301 - 400Вид муки: ПшеничнаяВид теста: ДрожжевоеВес, гр: 201 - 300Вкус: Сладкий",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2025-09-19",
+          "text": "Баранки мягкие, ванильные очень вкусные. Спасибо... буду заказывать ещё...",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2024-09-08",
+          "text": "Вкусные баранки, мягкие, съедаются быстро )",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4MTU4MTk4L29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDE2JTNBNDYlM0EzNC43ODMyMzclMkIwMCUzQTAwLzI4MTU4MTk4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сушки, сухари, соломка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/26658782-sushki-volzhskiy-pekar-prostye-250-g",
+      "external_id": "26658782",
+      "name": "Сушки Волжский пекарь Простые 250 г",
+      "price_line": "42,90 ₽ за 250 г",
+      "composition": "Мука пшеничная хлебопекарная первого сорта, вода питьевая, масло подсолнечное высокоолеиновое рафинированное дезодорированное, сахар белый, соль, дрожжи хлебопекарные прессованные, антиокислитель - аскорбиновая кислота.",
+      "general_info": {
+        "Тип продукта": "Сушки",
+        "Вкус/Добавки": "Без добавок",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Вес": "250.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Может содержать следы переработки продуктов горчицы. Возможно присутствие мака.",
+        "Условия хранения": "При температуре не выше +25°С и относительной влажности воздуха 65-75%",
+        "Срок хранения": "5 мес"
+      },
+      "description": "Простые сушки от Волжского Пекаря - это классический перекус, который всегда актуален. Упаковка весом 250 г содержит хрустящие сушки с нейтральным вкусом, которые подходят для совмещения с различными напитками и дипами.",
+      "collections_line": "В подборках Вес, гр: 201 - 300Тип продукта: СушкиКалорийность на 100 гр, ккал: 301 - 400Вид муки: ПшеничнаяВкус: НатуральныйДобавки: Без добавокБренд: Хлебный ДомВид упаковки: ПакетВид теста: Дрожжевое",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Карина",
+          "date": "2026-02-17",
+          "text": "Очень вкусные сушки с хорошим составом.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2NjU4NzgyL29yaWdpbmFsLzEvMjAyNC0wMy0xM1QwOCUzQTQ5JTNBMDcuMjE2NjYwJTJCMDAlM0EwMC8yNjY1ODc4Ml8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сушки, сухари, соломка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/112016-suhariki-ogo-s-izyumom-250-g-506e78d",
+      "external_id": "112016",
+      "name": "Сухарики Ого! с изюмом 250 г",
+      "price_line": "0,00 ₽ за 250 г",
+      "composition": "мука пшеничная общего назначения М 55-23, сахар –песок, виноград сушеный, маргарин (высококачественные растительные жиры и масла рафинированные и дезодорированные, вода питьевая, эмульгатор (Е471), соль поваренная пищевая, регулятор кислотности (лимонная кислота)), дрожжи хлебопекарные прессованные, соль поваренная пищевая, яичный порошок.",
+      "general_info": {
+        "Тип продукта": "Сухари",
+        "Вкус/Добавки": "Изюм",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Вес": "250.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +20°C до +22°C",
+        "Срок хранения": "3 мес"
+      },
+      "description": "Сухарики ОГО! изготавливаются из пшеничной муки по исконно русскому рецепту. С ними ваше чаепитие всегда будет особенно вкусным и уютным!",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMjAxNi9vcmlnaW5hbC8xLzIwMjMtMDUtMDVUMDglM0E0MSUzQTQ2LjM5OTAwMCUyQjAwJTNBMDAvMTEyMDE2XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15296136-solomka-lorenz-saltletts-klassicheskaya-s-sol-yu-75-g-66b3ab3",
+      "external_id": "15296136",
+      "name": "Соломка Lorenz Saltletts Классическая с солью 75 г",
+      "price_line": "37,90 ₽ за 75 г",
+      "composition": "мука пшеничная хлебопекарная высшего сорта (90%), вода питьевая, масло подсолнечное, соль морская, соль, экстракт солодовый жидкий (солод ячменный, ячмень), регулятор кислотности: гидроксид натрия, дрожжи хлебопекарные прессованные",
+      "general_info": {
+        "Условия возврата": "Классика",
+        "Тип продукта": "Соломка",
+        "Вкус/Добавки": "Морская соль",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Вес": "75.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "продукт может содержать следы семян кунжута",
+        "Аннотация к содержанию жиров": "из них насыщенных 2,6 г",
+        "Аннотация к содержанию углеводов": "в том числе сахара 1,7 г",
+        "Условия хранения": "при температуре не выше +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "7 мес"
+      },
+      "description": "Соленые палочки Saltletts уже давно являются бесспорной классикой. Хрустящая соломка радует потребителей разных стран с 1935 года. А рецепт изготовления остается неизменным. Морская соль придает золотисто-коричневой соломке пикантность и изысканность. При производстве палочек Saltletts используется мука высшего сорта и подсолнечное масло. Продукт не содержит ГМО и подходит для веганов. Компактную упаковку палочек удобно взять с собой. Saltletts. Печем на радость!",
+      "collections_line": "В подборках Вид муки: ПшеничнаяВид теста: ДрожжевоеВкус: СолёныйВес, гр: 51 - 100Добавки: Морская сольБренд: LorenzВид упаковки: ПакетТип продукта: СоломкаКалорийность на 100 гр, ккал: 301 - 400",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Павел",
+          "date": "2025-01-27",
+          "text": "Лучшие. С детства их покупаю. Надеюсь, они не скатятся как чипсы, хотя как можно испортить тесто с солью)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2024-02-10",
+          "text": "Вкусная соломка, свежая, люблю с чаем.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Никита",
+          "date": "2024-01-27",
+          "text": "Вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1Mjk2MTM2L29yaWdpbmFsLzEvMjAyNS0xMi0xNiUyMDEzJTNBMzMlM0ExOC4wOTcwMDclMkIwMCUzQTAwLzE1Mjk2MTM2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сушки, сухари, соломка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

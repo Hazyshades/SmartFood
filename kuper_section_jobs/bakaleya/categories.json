@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Макароны",
+    "slug": "makaroni"
+  },
+  {
+    "name": "Крупы, бобовые",
+    "slug": "krupi-gorokh"
+  },
+  {
+    "name": "Сахар, соль",
+    "slug": "sakhar-sol"
+  },
+  {
+    "name": "Хлопья, мюсли, каши",
+    "slug": "khlopya-myusli-kashi"
+  },
+  {
+    "name": "Продукты быстрого приготовления",
+    "slug": "produkti-bistrogo-prigotovleniya"
+  },
+  {
+    "name": "Мука, смеси для выпечки",
+    "slug": "muka-smesi-dlya-vipechki"
+  },
+  {
+    "name": "Ингредиенты для выпечки",
+    "slug": "ingredienti-dlya-vipechki"
+  },
+  {
+    "name": "Смеси для напитков, десертов",
+    "slug": "smesi-dlya-napitkov-desertov"
+  }
+]

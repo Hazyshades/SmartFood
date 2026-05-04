@@ -1,0 +1,782 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "checked_at": "2026-04-27T13:41:32.826846+00:00",
+    "seed_url": "https://kuper.ru/categories/ovoshchi-frukti?retailer=5ka&page=1",
+    "method": "__NEXT_DATA__.props.pageProps.reactQueryDehydratedState.queries[10].state.data.categories"
+  },
+  "summary": {
+    "top_categories": 17,
+    "subcategories_total": 129
+  },
+  "products_root": {
+    "name": "Продукты",
+    "slug": "produkti",
+    "raw_slug": "katalog-seo/produkti"
+  },
+  "top_categories": [
+    {
+      "name": "Овощи, фрукты",
+      "slug": "ovoshchi-frukti",
+      "raw_slug": "katalog-seo/produkti/ovoshchi-frukti",
+      "subcategories": [
+        {
+          "name": "Овощи",
+          "slug": "ovoshchi",
+          "raw_slug": "katalog-seo/produkti/ovoshchi-frukti/ovoshchi"
+        },
+        {
+          "name": "Фрукты",
+          "slug": "frukti",
+          "raw_slug": "katalog-seo/produkti/ovoshchi-frukti/frukti"
+        },
+        {
+          "name": "Ягоды",
+          "slug": "yagodi",
+          "raw_slug": "katalog-seo/produkti/ovoshchi-frukti/yagodi"
+        },
+        {
+          "name": "Зелень, салаты",
+          "slug": "zelen-salati",
+          "raw_slug": "katalog-seo/produkti/ovoshchi-frukti/zelen-salati"
+        },
+        {
+          "name": "Грибы",
+          "slug": "gribi",
+          "raw_slug": "katalog-seo/produkti/ovoshchi-frukti/gribi"
+        },
+        {
+          "name": "Замороженные овощи, фрукты",
+          "slug": "zamorozhennie-ovoshchi-frukti",
+          "raw_slug": "katalog-seo/produkti/ovoshchi-frukti/zamorozhennie-ovoshchi-frukti"
+        },
+        {
+          "name": "Овощные консервы",
+          "slug": "ovoshchnie-konservi",
+          "raw_slug": "katalog-seo/produkti/ovoshchi-frukti/ovoshchnie-konservi"
+        },
+        {
+          "name": "Фруктовые, ягодные консервы",
+          "slug": "fruktovie-yagodnie-konservi",
+          "raw_slug": "katalog-seo/produkti/ovoshchi-frukti/fruktovie-yagodnie-konservi"
+        }
+      ]
+    },
+    {
+      "name": "Орехи, сухофрукты, семечки",
+      "slug": "orekhi-sukhofrukti-semechki",
+      "raw_slug": "katalog-seo/produkti/orekhi-sukhofrukti-semechki",
+      "subcategories": [
+        {
+          "name": "Орехи",
+          "slug": "orekhi",
+          "raw_slug": "katalog-seo/produkti/orekhi-sukhofrukti-semechki/orekhi"
+        },
+        {
+          "name": "Сухофрукты",
+          "slug": "sukhofrukti",
+          "raw_slug": "katalog-seo/produkti/orekhi-sukhofrukti-semechki/sukhofrukti"
+        },
+        {
+          "name": "Семечки",
+          "slug": "semechki",
+          "raw_slug": "katalog-seo/produkti/orekhi-sukhofrukti-semechki/semechki"
+        },
+        {
+          "name": "Фруктово-ореховые смеси",
+          "slug": "fruktovo-orekhovie-smesi",
+          "raw_slug": "katalog-seo/produkti/orekhi-sukhofrukti-semechki/fruktovo-orekhovie-smesi"
+        }
+      ]
+    },
+    {
+      "name": "Сладости",
+      "slug": "sladosti",
+      "raw_slug": "katalog-seo/produkti/sladosti",
+      "subcategories": [
+        {
+          "name": "Печенье, пряники, вафли",
+          "slug": "pechene-pryaniki-vafli",
+          "raw_slug": "katalog-seo/produkti/sladosti/pechene-pryaniki-vafli"
+        },
+        {
+          "name": "Конфеты",
+          "slug": "konfeti",
+          "raw_slug": "katalog-seo/produkti/sladosti/konfeti"
+        },
+        {
+          "name": "Шоколад, батончики",
+          "slug": "shokolad-batonchiki",
+          "raw_slug": "katalog-seo/produkti/sladosti/shokolad-batonchiki"
+        },
+        {
+          "name": "Торты, пирожные",
+          "slug": "torti-pirozhnie",
+          "raw_slug": "katalog-seo/produkti/sladosti/torti-pirozhnie"
+        },
+        {
+          "name": "Выпечка, пироги, кексы",
+          "slug": "vipechka-pirogi-keksi",
+          "raw_slug": "katalog-seo/produkti/sladosti/vipechka-pirogi-keksi"
+        },
+        {
+          "name": "Мармелад, зефир, халва",
+          "slug": "marmelad-zefir-khalva",
+          "raw_slug": "katalog-seo/produkti/sladosti/marmelad-zefir-khalva"
+        },
+        {
+          "name": "Мед, варенье, сиропы",
+          "slug": "med-varene-siropi",
+          "raw_slug": "katalog-seo/produkti/sladosti/med-varene-siropi"
+        },
+        {
+          "name": "Жевательная резинка, освежающие конфеты",
+          "slug": "zhevatelnaya-rezinka",
+          "raw_slug": "katalog-seo/produkti/sladosti/zhevatelnaya-rezinka"
+        },
+        {
+          "name": "Мороженое",
+          "slug": "morozhenoe",
+          "raw_slug": "katalog-seo/produkti/sladosti/morozhenoe"
+        }
+      ]
+    },
+    {
+      "name": "Молоко, сыр, яйца, растительные продукты",
+      "slug": "moloko-sir-yajtsa-rastitelnie-produkti",
+      "raw_slug": "katalog-seo/produkti/moloko-sir-yajtsa-rastitelnie-produkti",
+      "subcategories": [
+        {
+          "name": "Молоко",
+          "slug": "moloko",
+          "raw_slug": "katalog-seo/produkti/moloko-sir-yajtsa-rastitelnie-produkti/moloko"
+        },
+        {
+          "name": "Сыры",
+          "slug": "siyri",
+          "raw_slug": "katalog-seo/produkti/moloko-sir-yajtsa-rastitelnie-produkti/siyri"
+        },
+        {
+          "name": "Сметана",
+          "slug": "smetana",
+          "raw_slug": "katalog-seo/produkti/moloko-sir-yajtsa-rastitelnie-produkti/smetana"
+        },
+        {
+          "name": "Сливки",
+          "slug": "slivki",
+          "raw_slug": "katalog-seo/produkti/moloko-sir-yajtsa-rastitelnie-produkti/slivki"
+        },
+        {
+          "name": "Масло сливочное, маргарин",
+          "slug": "maslo-slivochnoe-margarin",
+          "raw_slug": "katalog-seo/produkti/moloko-sir-yajtsa-rastitelnie-produkti/maslo-slivochnoe-margarin"
+        },
+        {
+          "name": "Кисломолочные продукты",
+          "slug": "kislomolochnie-produkti",
+          "raw_slug": "katalog-seo/produkti/moloko-sir-yajtsa-rastitelnie-produkti/kislomolochnie-produkti"
+        },
+        {
+          "name": "Творог, творожки",
+          "slug": "tvorog-tvorozhki",
+          "raw_slug": "katalog-seo/produkti/moloko-sir-yajtsa-rastitelnie-produkti/tvorog-tvorozhki"
+        },
+        {
+          "name": "Йогурты",
+          "slug": "jogurti",
+          "raw_slug": "katalog-seo/produkti/moloko-sir-yajtsa-rastitelnie-produkti/jogurti"
+        },
+        {
+          "name": "Глазированные сырки, десерты",
+          "slug": "glazirovannie-sirki-deserti",
+          "raw_slug": "katalog-seo/produkti/moloko-sir-yajtsa-rastitelnie-produkti/glazirovannie-sirki-deserti"
+        },
+        {
+          "name": "Сгущенное молоко",
+          "slug": "sgushchennoe-moloko",
+          "raw_slug": "katalog-seo/produkti/moloko-sir-yajtsa-rastitelnie-produkti/sgushchennoe-moloko"
+        },
+        {
+          "name": "Мороженое",
+          "slug": "morojenoe",
+          "raw_slug": "katalog-seo/produkti/moloko-sir-yajtsa-rastitelnie-produkti/morojenoe"
+        },
+        {
+          "name": "Яйца",
+          "slug": "yajtsa",
+          "raw_slug": "katalog-seo/produkti/moloko-sir-yajtsa-rastitelnie-produkti/yajtsa"
+        },
+        {
+          "name": "Майонез",
+          "slug": "maionez",
+          "raw_slug": "katalog-seo/produkti/moloko-sir-yajtsa-rastitelnie-produkti/maionez"
+        },
+        {
+          "name": "Детские молочные продукты",
+          "slug": "detskie-molochnie-produkti",
+          "raw_slug": "katalog-seo/produkti/moloko-sir-yajtsa-rastitelnie-produkti/detskie-molochnie-produkti"
+        },
+        {
+          "name": "Растительные продукты",
+          "slug": "rastitelnie-molochnie-produkti",
+          "raw_slug": "katalog-seo/produkti/moloko-sir-yajtsa-rastitelnie-produkti/rastitelnie-molochnie-produkti"
+        }
+      ]
+    },
+    {
+      "name": "Мясо, птица",
+      "slug": "myaso-ptitsa",
+      "raw_slug": "katalog-seo/produkti/myaso-ptitsa",
+      "subcategories": [
+        {
+          "name": "Птица",
+          "slug": "ptitsa",
+          "raw_slug": "katalog-seo/produkti/myaso-ptitsa/ptitsa"
+        },
+        {
+          "name": "Мясо",
+          "slug": "myaso",
+          "raw_slug": "katalog-seo/produkti/myaso-ptitsa/myaso"
+        },
+        {
+          "name": "Фарш, полуфабрикаты",
+          "slug": "polufabrikati-iz-myasa-ptitsi",
+          "raw_slug": "katalog-seo/produkti/myaso-ptitsa/polufabrikati-iz-myasa-ptitsi"
+        },
+        {
+          "name": "Субпродукты",
+          "slug": "subprodukti",
+          "raw_slug": "katalog-seo/produkti/myaso-ptitsa/subprodukti"
+        },
+        {
+          "name": "Пельмени, манты",
+          "slug": "pelmeni-manti",
+          "raw_slug": "katalog-seo/produkti/myaso-ptitsa/pelmeni-manti"
+        },
+        {
+          "name": "Консервы из мяса",
+          "slug": "konservi-iz-myasa",
+          "raw_slug": "katalog-seo/produkti/myaso-ptitsa/konservi-iz-myasa"
+        },
+        {
+          "name": "Собственное производство",
+          "slug": "svezhee-myaso",
+          "raw_slug": "katalog-seo/produkti/myaso-ptitsa/svezhee-myaso"
+        },
+        {
+          "name": "Растительное мясо",
+          "slug": "rastitelnoe-myaso",
+          "raw_slug": "katalog-seo/produkti/myaso-ptitsa/rastitelnoe-myaso"
+        },
+        {
+          "name": "Шашлык, купаты",
+          "slug": "shashlik-kupati",
+          "raw_slug": "katalog-seo/produkti/myaso-ptitsa/shashlik-kupati"
+        }
+      ]
+    },
+    {
+      "name": "Колбасы, сосиски, деликатесы",
+      "slug": "kolbasi-sosiski-delikatesi",
+      "raw_slug": "katalog-seo/produkti/kolbasi-sosiski-delikatesi",
+      "subcategories": [
+        {
+          "name": "Колбасы",
+          "slug": "kolbasi",
+          "raw_slug": "katalog-seo/produkti/kolbasi-sosiski-delikatesi/kolbasi"
+        },
+        {
+          "name": "Сосиски, сардельки",
+          "slug": "sosiski-sardelki",
+          "raw_slug": "katalog-seo/produkti/kolbasi-sosiski-delikatesi/sosiski-sardelki"
+        },
+        {
+          "name": "Деликатесы, ветчина",
+          "slug": "vetchina-delikatesi",
+          "raw_slug": "katalog-seo/produkti/kolbasi-sosiski-delikatesi/vetchina-delikatesi"
+        },
+        {
+          "name": "Паштеты, холодцы",
+          "slug": "pashteti-kholodtsi",
+          "raw_slug": "katalog-seo/produkti/kolbasi-sosiski-delikatesi/pashteti-kholodtsi"
+        },
+        {
+          "name": "Мясные снеки",
+          "slug": "sneki-myasnie",
+          "raw_slug": "katalog-seo/produkti/kolbasi-sosiski-delikatesi/sneki-myasnie"
+        },
+        {
+          "name": "Собственное производство",
+          "slug": "sobstvennoe-proizvodstvo",
+          "raw_slug": "katalog-seo/produkti/kolbasi-sosiski-delikatesi/sobstvennoe-proizvodstvo"
+        }
+      ]
+    },
+    {
+      "name": "Рыба, икра, дары моря",
+      "slug": "riba-ikra-dari-morya",
+      "raw_slug": "katalog-seo/produkti/riba-ikra-dari-morya",
+      "subcategories": [
+        {
+          "name": "Рыба",
+          "slug": "riiba",
+          "raw_slug": "katalog-seo/produkti/riba-ikra-dari-morya/riiba"
+        },
+        {
+          "name": "Морепродукты",
+          "slug": "moreprodukti",
+          "raw_slug": "katalog-seo/produkti/riba-ikra-dari-morya/moreprodukti"
+        },
+        {
+          "name": "Соленая, копченая рыба",
+          "slug": "solenaya-kopchenaya-riba",
+          "raw_slug": "katalog-seo/produkti/riba-ikra-dari-morya/solenaya-kopchenaya-riba"
+        },
+        {
+          "name": "Икра",
+          "slug": "ikrra",
+          "raw_slug": "katalog-seo/produkti/riba-ikra-dari-morya/ikrra"
+        },
+        {
+          "name": "Крабовые палочки, мясо",
+          "slug": "krabovie-palochki-myaso",
+          "raw_slug": "katalog-seo/produkti/riba-ikra-dari-morya/krabovie-palochki-myaso"
+        },
+        {
+          "name": "Закуски из рыбы, морепродуктов",
+          "slug": "zakuski-iz-ribi-moreproduktov",
+          "raw_slug": "katalog-seo/produkti/riba-ikra-dari-morya/zakuski-iz-ribi-moreproduktov"
+        },
+        {
+          "name": "Консервы из рыбы",
+          "slug": "konservi-iz-ribi",
+          "raw_slug": "katalog-seo/produkti/riba-ikra-dari-morya/konservi-iz-ribi"
+        },
+        {
+          "name": "Сушеная рыба, кальмары",
+          "slug": "sushenaya-riba-kalmari",
+          "raw_slug": "katalog-seo/produkti/riba-ikra-dari-morya/sushenaya-riba-kalmari"
+        }
+      ]
+    },
+    {
+      "name": "Заморозка",
+      "slug": "zamorozka",
+      "raw_slug": "katalog-seo/produkti/zamorozka",
+      "subcategories": [
+        {
+          "name": "Мороженое, сладости",
+          "slug": "morozhenoe-sladosti",
+          "raw_slug": "katalog-seo/produkti/zamorozka/morozhenoe-sladosti"
+        },
+        {
+          "name": "Пельмени, вареники",
+          "slug": "pelmeni-vareniki",
+          "raw_slug": "katalog-seo/produkti/zamorozka/pelmeni-vareniki"
+        },
+        {
+          "name": "Наггетсы, котлеты, мясо",
+          "slug": "naggetsi-kotleti-myaso",
+          "raw_slug": "katalog-seo/produkti/zamorozka/naggetsi-kotleti-myaso"
+        },
+        {
+          "name": "Рыба, креветки, палочки",
+          "slug": "riba-krevetki-palochki",
+          "raw_slug": "katalog-seo/produkti/zamorozka/riba-krevetki-palochki"
+        },
+        {
+          "name": "Блины, оладьи, сырники",
+          "slug": "blini-oladi-sirniki",
+          "raw_slug": "katalog-seo/produkti/zamorozka/blini-oladi-sirniki"
+        },
+        {
+          "name": "Пицца, основа",
+          "slug": "pitstsa-osnova",
+          "raw_slug": "katalog-seo/produkti/zamorozka/pitstsa-osnova"
+        },
+        {
+          "name": "Супы, вторые блюда",
+          "slug": "supi-vtorie-blyuda",
+          "raw_slug": "katalog-seo/produkti/zamorozka/supi-vtorie-blyuda"
+        },
+        {
+          "name": "Хлеб, выпечка, тесто",
+          "slug": "khleb-vipechka-testo",
+          "raw_slug": "katalog-seo/produkti/zamorozka/khleb-vipechka-testo"
+        },
+        {
+          "name": "Овощи, смеси, грибы",
+          "slug": "ovoshchi-smesi-gribi",
+          "raw_slug": "katalog-seo/produkti/zamorozka/ovoshchi-smesi-gribi"
+        },
+        {
+          "name": "Фрукты, ягоды",
+          "slug": "frukti-yagodi",
+          "raw_slug": "katalog-seo/produkti/zamorozka/frukti-yagodi"
+        }
+      ]
+    },
+    {
+      "name": "Макароны, крупы, мука",
+      "slug": "bakaleya",
+      "raw_slug": "katalog-seo/produkti/bakaleya",
+      "subcategories": [
+        {
+          "name": "Макароны",
+          "slug": "makaroni",
+          "raw_slug": "katalog-seo/produkti/bakaleya/makaroni"
+        },
+        {
+          "name": "Крупы, бобовые",
+          "slug": "krupi-gorokh",
+          "raw_slug": "katalog-seo/produkti/bakaleya/krupi-gorokh"
+        },
+        {
+          "name": "Сахар, соль",
+          "slug": "sakhar-sol",
+          "raw_slug": "katalog-seo/produkti/bakaleya/sakhar-sol"
+        },
+        {
+          "name": "Хлопья, мюсли, каши",
+          "slug": "khlopya-myusli-kashi",
+          "raw_slug": "katalog-seo/produkti/bakaleya/khlopya-myusli-kashi"
+        },
+        {
+          "name": "Продукты быстрого приготовления",
+          "slug": "produkti-bistrogo-prigotovleniya",
+          "raw_slug": "katalog-seo/produkti/bakaleya/produkti-bistrogo-prigotovleniya"
+        },
+        {
+          "name": "Мука, смеси для выпечки",
+          "slug": "muka-smesi-dlya-vipechki",
+          "raw_slug": "katalog-seo/produkti/bakaleya/muka-smesi-dlya-vipechki"
+        },
+        {
+          "name": "Ингредиенты для выпечки",
+          "slug": "ingredienti-dlya-vipechki",
+          "raw_slug": "katalog-seo/produkti/bakaleya/ingredienti-dlya-vipechki"
+        },
+        {
+          "name": "Смеси для напитков, десертов",
+          "slug": "smesi-dlya-napitkov-desertov",
+          "raw_slug": "katalog-seo/produkti/bakaleya/smesi-dlya-napitkov-desertov"
+        }
+      ]
+    },
+    {
+      "name": "Хлеб, хлебцы, выпечка",
+      "slug": "khleb-khlebtsi-vipechka",
+      "raw_slug": "katalog-seo/produkti/khleb-khlebtsi-vipechka",
+      "subcategories": [
+        {
+          "name": "Собственное производство",
+          "slug": "proizvodstvo-sobstvennoe",
+          "raw_slug": "katalog-seo/produkti/khleb-khlebtsi-vipechka/proizvodstvo-sobstvennoe"
+        },
+        {
+          "name": "Хлеб, лаваш, лепешки",
+          "slug": "khleb-lavash-lepeshki",
+          "raw_slug": "katalog-seo/produkti/khleb-khlebtsi-vipechka/khleb-lavash-lepeshki"
+        },
+        {
+          "name": "Хлебцы, тарталетки",
+          "slug": "khlebtsi-tartaletki",
+          "raw_slug": "katalog-seo/produkti/khleb-khlebtsi-vipechka/khlebtsi-tartaletki"
+        },
+        {
+          "name": "Круассаны, пироги, выпечка",
+          "slug": "kruassani-pirogi-vipechka",
+          "raw_slug": "katalog-seo/produkti/khleb-khlebtsi-vipechka/kruassani-pirogi-vipechka"
+        },
+        {
+          "name": "Сушки, сухари, соломка",
+          "slug": "sushki-sukhari-solomka",
+          "raw_slug": "katalog-seo/produkti/khleb-khlebtsi-vipechka/sushki-sukhari-solomka"
+        }
+      ]
+    },
+    {
+      "name": "Готовая еда",
+      "slug": "gotovaya-eda",
+      "raw_slug": "katalog-seo/produkti/gotovaya-eda",
+      "subcategories": [
+        {
+          "name": "Завтраки",
+          "slug": "zavtraki",
+          "raw_slug": "katalog-seo/produkti/gotovaya-eda/zavtraki"
+        },
+        {
+          "name": "Салаты, закуски",
+          "slug": "salati-zakuski",
+          "raw_slug": "katalog-seo/produkti/gotovaya-eda/salati-zakuski"
+        },
+        {
+          "name": "Супы",
+          "slug": "supi",
+          "raw_slug": "katalog-seo/produkti/gotovaya-eda/supi"
+        },
+        {
+          "name": "Вторые блюда",
+          "slug": "vtorie-blyuda",
+          "raw_slug": "katalog-seo/produkti/gotovaya-eda/vtorie-blyuda"
+        },
+        {
+          "name": "Замороженные блюда, пицца",
+          "slug": "zamorozhennie-blyuda-pitstsa",
+          "raw_slug": "katalog-seo/produkti/gotovaya-eda/zamorozhennie-blyuda-pitstsa"
+        },
+        {
+          "name": "Консервированные блюда",
+          "slug": "konservirovannie-blyuda",
+          "raw_slug": "katalog-seo/produkti/gotovaya-eda/konservirovannie-blyuda"
+        },
+        {
+          "name": "Залить кипятком",
+          "slug": "zalit-kipyatkom",
+          "raw_slug": "katalog-seo/produkti/gotovaya-eda/zalit-kipyatkom"
+        },
+        {
+          "name": "Сэндвичи, пицца, пирожки",
+          "slug": "sendvichi-pitstsa-pirozhki",
+          "raw_slug": "katalog-seo/produkti/gotovaya-eda/sendvichi-pitstsa-pirozhki"
+        },
+        {
+          "name": "Суши, роллы, онигири",
+          "slug": "sushi-rolli-onigiri",
+          "raw_slug": "katalog-seo/produkti/gotovaya-eda/sushi-rolli-onigiri"
+        },
+        {
+          "name": "Десерты, выпечка, фрукты",
+          "slug": "deserti-vipechka-frukti",
+          "raw_slug": "katalog-seo/produkti/gotovaya-eda/deserti-vipechka-frukti"
+        },
+        {
+          "name": "Чай, кофе",
+          "slug": "chaj-kofe-2e0b973",
+          "raw_slug": "katalog-seo/produkti/gotovaya-eda/chaj-kofe-2e0b973"
+        },
+        {
+          "name": "Соки, лимонады",
+          "slug": "soki-limonadi-e7c9400",
+          "raw_slug": "katalog-seo/produkti/gotovaya-eda/soki-limonadi-e7c9400"
+        }
+      ]
+    },
+    {
+      "name": "Вода, соки, напитки",
+      "slug": "voda-soki-napitki",
+      "raw_slug": "katalog-seo/produkti/voda-soki-napitki",
+      "subcategories": [
+        {
+          "name": "Вода",
+          "slug": "voda",
+          "raw_slug": "katalog-seo/produkti/voda-soki-napitki/voda"
+        },
+        {
+          "name": "Соки, нектары",
+          "slug": "soki-nektari-morsi",
+          "raw_slug": "katalog-seo/produkti/voda-soki-napitki/soki-nektari-morsi"
+        },
+        {
+          "name": "Газированные напитки",
+          "slug": "gazirovannie-napitki",
+          "raw_slug": "katalog-seo/produkti/voda-soki-napitki/gazirovannie-napitki"
+        },
+        {
+          "name": "Морсы, кисели, компоты",
+          "slug": "morsi-kiseli-kompoti",
+          "raw_slug": "katalog-seo/produkti/voda-soki-napitki/morsi-kiseli-kompoti"
+        },
+        {
+          "name": "Энергетические напитки",
+          "slug": "energeticheskie-napitki",
+          "raw_slug": "katalog-seo/produkti/voda-soki-napitki/energeticheskie-napitki"
+        },
+        {
+          "name": "Холодный чай",
+          "slug": "kholodnij-chaj-kofe",
+          "raw_slug": "katalog-seo/produkti/voda-soki-napitki/kholodnij-chaj-kofe"
+        },
+        {
+          "name": "Квас",
+          "slug": "kvas",
+          "raw_slug": "katalog-seo/produkti/voda-soki-napitki/kvas"
+        },
+        {
+          "name": "Безалкогольное пиво, вино",
+          "slug": "bezalkogolnoe-pivo-vino",
+          "raw_slug": "katalog-seo/produkti/voda-soki-napitki/bezalkogolnoe-pivo-vino"
+        },
+        {
+          "name": "Растительные напитки",
+          "slug": "rastitelnie-napitki",
+          "raw_slug": "katalog-seo/produkti/voda-soki-napitki/rastitelnie-napitki"
+        }
+      ]
+    },
+    {
+      "name": "Чай, кофе",
+      "slug": "chaj-kofe",
+      "raw_slug": "katalog-seo/produkti/chaj-kofe",
+      "subcategories": [
+        {
+          "name": "Чай",
+          "slug": "chaj",
+          "raw_slug": "katalog-seo/produkti/chaj-kofe/chaj"
+        },
+        {
+          "name": "Растворимый кофе",
+          "slug": "rastvorimij-kofe",
+          "raw_slug": "katalog-seo/produkti/chaj-kofe/rastvorimij-kofe"
+        },
+        {
+          "name": "Молотый, зерновой кофе",
+          "slug": "molotij-zernovoj-kofe",
+          "raw_slug": "katalog-seo/produkti/chaj-kofe/molotij-zernovoj-kofe"
+        },
+        {
+          "name": "Какао, цикорий",
+          "slug": "kakao-tsikorij",
+          "raw_slug": "katalog-seo/produkti/chaj-kofe/kakao-tsikorij"
+        }
+      ]
+    },
+    {
+      "name": "Соусы, специи, масла",
+      "slug": "sousi-spetsii-masla",
+      "raw_slug": "katalog-seo/produkti/sousi-spetsii-masla",
+      "subcategories": [
+        {
+          "name": "Растительные масла",
+          "slug": "rastitelnie-masla",
+          "raw_slug": "katalog-seo/produkti/sousi-spetsii-masla/rastitelnie-masla"
+        },
+        {
+          "name": "Соусы, заправки",
+          "slug": "sousi-zapravki",
+          "raw_slug": "katalog-seo/produkti/sousi-spetsii-masla/sousi-zapravki"
+        },
+        {
+          "name": "Специи",
+          "slug": "spetsii",
+          "raw_slug": "katalog-seo/produkti/sousi-spetsii-masla/spetsii"
+        },
+        {
+          "name": "Кетчуп, томатная паста",
+          "slug": "ketchup-tomatnaya-pasta",
+          "raw_slug": "katalog-seo/produkti/sousi-spetsii-masla/ketchup-tomatnaya-pasta"
+        },
+        {
+          "name": "Горчица, хрен, аджика",
+          "slug": "gorchitsa-khren-adzhika",
+          "raw_slug": "katalog-seo/produkti/sousi-spetsii-masla/gorchitsa-khren-adzhika"
+        },
+        {
+          "name": "Майонез",
+          "slug": "majonez",
+          "raw_slug": "katalog-seo/produkti/sousi-spetsii-masla/majonez"
+        },
+        {
+          "name": "Уксус, лимонный сок",
+          "slug": "uksus-limonnij-sok",
+          "raw_slug": "katalog-seo/produkti/sousi-spetsii-masla/uksus-limonnij-sok"
+        },
+        {
+          "name": "Сахар, соль",
+          "slug": "sol-sakhar",
+          "raw_slug": "katalog-seo/produkti/sousi-spetsii-masla/sol-sakhar"
+        }
+      ]
+    },
+    {
+      "name": "Чипсы, снеки, сухофрукты",
+      "slug": "chipsi-sneki-sukhofrukti",
+      "raw_slug": "katalog-seo/produkti/chipsi-sneki-sukhofrukti",
+      "subcategories": [
+        {
+          "name": "Чипсы",
+          "slug": "chipsi",
+          "raw_slug": "katalog-seo/produkti/chipsi-sneki-sukhofrukti/chipsi"
+        },
+        {
+          "name": "Сухарики, гренки",
+          "slug": "sukhariki-grenki",
+          "raw_slug": "katalog-seo/produkti/chipsi-sneki-sukhofrukti/sukhariki-grenki"
+        },
+        {
+          "name": "Кукурузные палочки, попкорн",
+          "slug": "kukuruznie-palochki-popkorn",
+          "raw_slug": "katalog-seo/produkti/chipsi-sneki-sukhofrukti/kukuruznie-palochki-popkorn"
+        },
+        {
+          "name": "Орехи, сухофрукты, семечки",
+          "slug": "semechki-orekhi-sukhofrukti",
+          "raw_slug": "katalog-seo/produkti/chipsi-sneki-sukhofrukti/semechki-orekhi-sukhofrukti"
+        },
+        {
+          "name": "Хлебцы, крекер",
+          "slug": "khlebtsi-kreker",
+          "raw_slug": "katalog-seo/produkti/chipsi-sneki-sukhofrukti/khlebtsi-kreker"
+        },
+        {
+          "name": "Батончики",
+          "slug": "batonchiki",
+          "raw_slug": "katalog-seo/produkti/chipsi-sneki-sukhofrukti/batonchiki"
+        },
+        {
+          "name": "Вяленая рыба, кальмары",
+          "slug": "vyalenaya-riba-kalmari",
+          "raw_slug": "katalog-seo/produkti/chipsi-sneki-sukhofrukti/vyalenaya-riba-kalmari"
+        },
+        {
+          "name": "Мясные снеки",
+          "slug": "myasnie-sneki",
+          "raw_slug": "katalog-seo/produkti/chipsi-sneki-sukhofrukti/myasnie-sneki"
+        }
+      ]
+    },
+    {
+      "name": "Консервы, соленья, варенье",
+      "slug": "konservi-solenya",
+      "raw_slug": "katalog-seo/produkti/konservi-solenya",
+      "subcategories": [
+        {
+          "name": "Овощные консервы, грибы",
+          "slug": "ovoshchnie-konservi-gribi",
+          "raw_slug": "katalog-seo/produkti/konservi-solenya/ovoshchnie-konservi-gribi"
+        },
+        {
+          "name": "Кукуруза, горошек, фасоль",
+          "slug": "kukuruza-goroshek-fasol",
+          "raw_slug": "katalog-seo/produkti/konservi-solenya/kukuruza-goroshek-fasol"
+        },
+        {
+          "name": "Оливки, маслины, каперсы",
+          "slug": "olivki-maslini-kapersi",
+          "raw_slug": "katalog-seo/produkti/konservi-solenya/olivki-maslini-kapersi"
+        },
+        {
+          "name": "Рыбные консервы",
+          "slug": "ribnie-konservi",
+          "raw_slug": "katalog-seo/produkti/konservi-solenya/ribnie-konservi"
+        },
+        {
+          "name": "Консервированные фрукты, компоты",
+          "slug": "konservirovannie-frukti-kompoti",
+          "raw_slug": "katalog-seo/produkti/konservi-solenya/konservirovannie-frukti-kompoti"
+        },
+        {
+          "name": "Варенья, джемы, конфитюры",
+          "slug": "varene-dzhem-konfityury",
+          "raw_slug": "katalog-seo/produkti/konservi-solenya/varene-dzhem-konfityury"
+        }
+      ]
+    },
+    {
+      "name": "Подарочные корзины",
+      "slug": "podarochnie-korzini",
+      "raw_slug": "katalog-seo/produkti/podarochnie-korzini",
+      "subcategories": []
+    }
+  ]
+}

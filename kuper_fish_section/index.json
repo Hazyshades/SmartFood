@@ -1,0 +1,78 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "section": "Рыба, икра, дары моря",
+    "fetched_at": "2026-04-27T10:48:31.791179+00:00"
+  },
+  "summary": {
+    "categories": 8,
+    "items_by_category_sum": 169,
+    "unique_product_urls": 168
+  },
+  "categories": [
+    {
+      "name": "Рыба",
+      "slug": "riiba",
+      "url": "https://kuper.ru/categories/riiba",
+      "file": "C:/github/0. Main/SmartFood/kuper_fish_section/riiba.json",
+      "items": 20,
+      "done": true
+    },
+    {
+      "name": "Морепродукты",
+      "slug": "moreprodukti",
+      "url": "https://kuper.ru/categories/moreprodukti",
+      "file": "C:/github/0. Main/SmartFood/kuper_fish_section/moreprodukti.json",
+      "items": 19,
+      "done": true
+    },
+    {
+      "name": "Соленая, копченая рыба",
+      "slug": "solenaya-kopchenaya-riba",
+      "url": "https://kuper.ru/categories/solenaya-kopchenaya-riba",
+      "file": "C:/github/0. Main/SmartFood/kuper_fish_section/solenaya-kopchenaya-riba.json",
+      "items": 23,
+      "done": true
+    },
+    {
+      "name": "Икра",
+      "slug": "ikrra",
+      "url": "https://kuper.ru/categories/ikrra",
+      "file": "C:/github/0. Main/SmartFood/kuper_fish_section/ikrra.json",
+      "items": 21,
+      "done": true
+    },
+    {
+      "name": "Крабовые палочки, мясо",
+      "slug": "krabovie-palochki-myaso",
+      "url": "https://kuper.ru/categories/krabovie-palochki-myaso",
+      "file": "C:/github/0. Main/SmartFood/kuper_fish_section/krabovie-palochki-myaso.json",
+      "items": 21,
+      "done": true
+    },
+    {
+      "name": "Закуски из рыбы, морепродуктов",
+      "slug": "zakuski-iz-ribi-moreproduktov",
+      "url": "https://kuper.ru/categories/zakuski-iz-ribi-moreproduktov",
+      "file": "C:/github/0. Main/SmartFood/kuper_fish_section/zakuski-iz-ribi-moreproduktov.json",
+      "items": 22,
+      "done": true
+    },
+    {
+      "name": "Консервы из рыбы",
+      "slug": "konservi-iz-ribi",
+      "url": "https://kuper.ru/categories/konservi-iz-ribi",
+      "file": "C:/github/0. Main/SmartFood/kuper_fish_section/konservi-iz-ribi.json",
+      "items": 22,
+      "done": true
+    },
+    {
+      "name": "Сушеная рыба, кальмары",
+      "slug": "sushenaya-riba-kalmari",
+      "url": "https://kuper.ru/categories/sushenaya-riba-kalmari",
+      "file": "C:/github/0. Main/SmartFood/kuper_fish_section/sushenaya-riba-kalmari.json",
+      "items": 21,
+      "done": true
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Растительные масла",
+    "slug": "rastitelnie-masla"
+  },
+  {
+    "name": "Соусы, заправки",
+    "slug": "sousi-zapravki"
+  },
+  {
+    "name": "Специи",
+    "slug": "spetsii"
+  },
+  {
+    "name": "Кетчуп, томатная паста",
+    "slug": "ketchup-tomatnaya-pasta"
+  },
+  {
+    "name": "Горчица, хрен, аджика",
+    "slug": "gorchitsa-khren-adzhika"
+  },
+  {
+    "name": "Майонез",
+    "slug": "majonez"
+  },
+  {
+    "name": "Уксус, лимонный сок",
+    "slug": "uksus-limonnij-sok"
+  },
+  {
+    "name": "Сахар, соль",
+    "slug": "sol-sakhar"
+  }
+]

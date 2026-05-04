@@ -1,0 +1,2387 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/siyri",
+    "fetched_at": "2026-05-03T19:10:21.480662+00:00"
+  },
+  "section": {
+    "slug": "moloko-sir-yajtsa-rastitelnie-produkti",
+    "name": "Молоко, сыр, яйца, растительные продукты"
+  },
+  "category": {
+    "slug": "siyri",
+    "name": "Сыры",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Сыры"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/10399-syr-polutvyordyy-lamber-50-bzmzh-230-g",
+      "external_id": "10399",
+      "name": "Сыр полутвёрдый Ламбер 50% БЗМЖ 230 г",
+      "price_text": "Цена без скидки за 1 шт.359,00 ₽Цена со скидкой за 1 шт.319,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.319,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwMzk5L29yaWdpbmFsLzEvMjAyNi0wNC0yNyUyMDE3JTNBMTclM0ExNi41OTAwNjglMkIwMCUzQTAwLzEwMzk5XzEuanBn.jpg",
+      "card_text": "4,7\n30\nСкидка\n-11%\nСыр полутвёрдый Ламбер 50% БЗМЖ 230 г\n230 г\nЦена без скидки за 1 шт.\n359,00 ₽\nЦена со скидкой за 1 шт.\n319,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/10407-syr-rassol-nyy-galbani-motsarella-45-bzmzh-125-g-b881cb0",
+      "external_id": "10407",
+      "name": "Сыр рассольный Galbani Моцарелла 45% БЗМЖ 125 г",
+      "price_text": "Цена без скидки за 1 шт.222,00 ₽Цена со скидкой за 1 шт.175,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.175,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwNDA3L29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDEwJTNBMTYlM0EwNi4xOTQwNjAlMkIwMCUzQTAwLzEwNDA3XzEuanBn.avif",
+      "card_text": "4,6\n12\nСкидка\n-21%\nСыр рассольный Galbani Моцарелла 45% БЗМЖ 125 г\n125 г\nЦена без скидки за 1 шт.\n222,00 ₽\nЦена со скидкой за 1 шт.\n175,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/125870-syr-polutverdyy-metro-chef-gauda-tertyy-48-bzmzh-500-g",
+      "external_id": "125870",
+      "name": "Сыр полутвердый Metro Chef Гауда тертый 48% БЗМЖ 500 г",
+      "price_text": "Цена за 1 шт.569,00 ₽",
+      "old_price_text": "Цена за 1 шт.569,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNTg3MC9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTA3JTNBMTUuNjk4NTA4JTJCMDAlM0EwMC8xMjU4NzBfMS5qcGc=.avif",
+      "card_text": "5\n5\nBMPL 11% от 3 шт\nСыр полутвердый Metro Chef Гауда тертый 48% БЗМЖ 500 г\n500 г\nЦена за 1 шт.\n569,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/136908-syr-rassol-nyy-galbani-strachatella-52-bzmzh-250-g-3549a87",
+      "external_id": "136908",
+      "name": "Сыр рассольный Galbani Страчателла 52% БЗМЖ 250 г",
+      "price_text": "Цена без скидки за 1 шт.569,00 ₽Цена со скидкой за 1 шт.459,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.459,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNjkwOC9vcmlnaW5hbC8xLzIwMjQtMDItMTJUMTElM0ExMSUzQTUwLjQwMDA4NCUyQjAwJTNBMDAvMTM2OTA4XzEuanBn.avif",
+      "card_text": "4,2\n13\nСкидка\n-19%\nСыр рассольный Galbani Страчателла 52% БЗМЖ 250 г\n250 г\nЦена без скидки за 1 шт.\n569,00 ₽\nЦена со скидкой за 1 шт.\n459,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1375237-syr-myagkiy-metro-chef-kamamber-50-bzmzh-125-g",
+      "external_id": "1375237",
+      "name": "Сыр мягкий METRO Chef Камамбер 50% БЗМЖ 125 г",
+      "price_text": "Цена без скидки за 1 шт.239,00 ₽Цена со скидкой за 1 шт.169,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.169,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNzUyMzcvb3JpZ2luYWwvMS8yMDI1LTAyLTI1JTIwMTMlM0ExMCUzQTI4LjQ4NDU3OCUyQjAwJTNBMDAvMTM3NTIzN18xLmpwZw==.avif",
+      "card_text": "3,4\n19\nСкидка\n-29%\nСыр мягкий METRO Chef Камамбер 50% БЗМЖ 125 г\n125 г\nЦена без скидки за 1 шт.\n239,00 ₽\nЦена со скидкой за 1 шт.\n169,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/155223-syr-tverdyy-cheese-gallery-parmezan-granuly-tertyy-32-bzmzh-100-g",
+      "external_id": "155223",
+      "name": "Сыр твердый Cheese Gallery Пармезан гранулы тертый 32% БЗМЖ...",
+      "price_text": "Цена без скидки за 1 шт.274,00 ₽Цена со скидкой за 1 шт.189,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.189,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NTIyMy9vcmlnaW5hbC8xLzIwMjUtMTAtMzElMjAwOSUzQTM5JTNBMTMuMzQ1OTc5JTJCMDAlM0EwMC8xNTUyMjNfMS5qcGc=.avif",
+      "card_text": "4,2\n17\nСкидка\n-31%\nСыр твердый Cheese Gallery Пармезан гранулы тертый 32% БЗМЖ...\n100 г\nЦена без скидки за 1 шт.\n274,00 ₽\nЦена со скидкой за 1 шт.\n189,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15847497-syr-polutverdyy-metro-chef-maasdam-45-500-g",
+      "external_id": "15847497",
+      "name": "Сыр полутвердый METRO Chef Маасдам 45% 500 г",
+      "price_text": "Цена без скидки за 1 шт.729,00 ₽Цена со скидкой за 1 шт.585,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.585,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1ODQ3NDk3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0EwMy4yODUwMTAlMkIwMCUzQTAwLzE1ODQ3NDk3XzEuanBn.jpg",
+      "card_text": "3,9\n18\nСкидка\n-20%\nСыр полутвердый METRO Chef Маасдам 45% 500 г\n500 г\nЦена без скидки за 1 шт.\n729,00 ₽\nЦена со скидкой за 1 шт.\n585,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1590416-rastitel-nyy-analog-syra-sel-skiy-dom-tofu-klassicheskiy-soevyy-4-8-250-g",
+      "external_id": "1590416",
+      "name": "Растительный аналог сыра Сельский Дом Тофу Классический...Без лактозы",
+      "price_text": "Цена за 1 шт.147,00 ₽",
+      "old_price_text": "Цена за 1 шт.147,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1OTA0MTYvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBNDglM0ExMS43OTg0NzYlMkIwMCUzQTAwLzE1OTA0MTZfMS5qcGc=.avif",
+      "card_text": "4,5\n20\nРастительный аналог сыра Сельский Дом Тофу Классический...\nБез лактозы\n250 г\nЦена за 1 шт.\n147,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1592516-syrnyy-produkt-rassol-nyy-sirtaki-original-55-200-g",
+      "external_id": "1592516",
+      "name": "Сырный продукт рассольный Сиртаки Original 55% 200 г",
+      "price_text": "Цена без скидки за 1 шт.168,00 ₽Цена со скидкой за 1 шт.125,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.125,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1OTI1MTYvb3JpZ2luYWwvMS8yMDI2LTAzLTMxJTIwMTUlM0EyNSUzQTE4LjAwNzI4OSUyQjAwJTNBMDAvMTU5MjUxNl8xLmpwZw==.avif",
+      "card_text": "4,4\n22\nСкидка\n-26%\nСырный продукт рассольный Сиртаки Original 55% 200 г\n200 г\nЦена без скидки за 1 шт.\n168,00 ₽\nЦена со скидкой за 1 шт.\n125,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16496537-syr-tverdyy-metro-chef-parmezan-tertyy-33-bzmzh-150-g",
+      "external_id": "16496537",
+      "name": "Сыр твердый Metro Chef Пармезан тертый 33% БЗМЖ 150 г",
+      "price_text": "Цена за 1 шт.329,00 ₽",
+      "old_price_text": "Цена за 1 шт.329,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NDk2NTM3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDYlM0EyOC44Mjg2NzElMkIwMCUzQTAwLzE2NDk2NTM3XzEuanBn.avif",
+      "card_text": "3,3\n23\nСыр твердый Metro Chef Пармезан тертый 33% БЗМЖ 150 г\n150 г\nЦена за 1 шт.\n329,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16828983-syr-tvorozhnyy-savushkin-slivochnyy-65-2-4-kg-93ca079",
+      "external_id": "16828983",
+      "name": null,
+      "price_text": null,
+      "old_price_text": null,
+      "image": null,
+      "card_text": null
+    },
+    {
+      "product_url": "https://kuper.ru/products/17941271-syr-tverdyy-lamber-50-500-g-345cfcc",
+      "external_id": "17941271",
+      "name": "Сыр твердый Ламбер 50% ~500 г",
+      "price_text": "Цена за 1 шт.689,50 ₽",
+      "old_price_text": "Цена за 1 шт.689,50 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3OTQxMjcxL29yaWdpbmFsLzEvMjAyNi0wNC0yOCUyMDA5JTNBMDIlM0E0Ni40ODIxNjklMkIwMCUzQTAwLzE3OTQxMjcxXzEuanBn.avif",
+      "card_text": "4,6\n5\nСыр твердый Ламбер 50% ~500 г\n500 г\nЦена за 1 шт.\n689,50 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/18310165-syr-polutverdyy-metro-chef-tertyy-45-150-g-292f6c8",
+      "external_id": "18310165",
+      "name": "Сыр полутвердый METRO Chef тертый 45% 150 г",
+      "price_text": "Цена за 1 шт.179,00 ₽",
+      "old_price_text": "Цена за 1 шт.179,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4MzEwMTY1L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0ExNC40MzQ1OTQlMkIwMCUzQTAwLzE4MzEwMTY1XzEuanBn.avif",
+      "card_text": "4,2\n27\nСыр полутвердый METRO Chef тертый 45% 150 г\n150 г\nЦена за 1 шт.\n179,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/21533779-syr-tvorozhnyy-bonfesto-krem-chiz-70-400-g",
+      "external_id": "21533779",
+      "name": "Сыр творожный Bonfesto Крем Чиз 70% 400 г",
+      "price_text": "Цена без скидки за 1 шт.359,00 ₽Цена со скидкой за 1 шт.259,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.259,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxNTMzNzc5L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBMzklM0EwNy40ODI5ODIlMkIwMCUzQTAwLzIxNTMzNzc5XzEuanBn.jpg",
+      "card_text": "4,3\n27\nСкидка\n-28%\nСыр творожный Bonfesto Крем Чиз 70% 400 г\n400 г\nЦена без скидки за 1 шт.\n359,00 ₽\nЦена со скидкой за 1 шт.\n259,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/31538-syr-myagkiy-bonfesto-mascarpone-78-bzmzh-250-g-f5bdb4a",
+      "external_id": "31538",
+      "name": null,
+      "price_text": null,
+      "old_price_text": null,
+      "image": null,
+      "card_text": null
+    },
+    {
+      "product_url": "https://kuper.ru/products/31539-syr-myagkiy-bonfesto-mascarpone-78-bzmzh-500-g",
+      "external_id": "31539",
+      "name": "Сыр мягкий Bonfesto Mascarpone 78% БЗМЖ 500 г",
+      "price_text": "Цена без скидки за 1 шт.649,00 ₽Цена со скидкой за 1 шт.529,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.529,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxNTM5L29yaWdpbmFsLzEvMjAyNS0xMC0zMCUyMDE2JTNBMTElM0EyMy4yMjgzOTclMkIwMCUzQTAwLzMxNTM5XzEuanBn.avif",
+      "card_text": "4,7\n7\nСкидка\n-18%\nСыр мягкий Bonfesto Mascarpone 78% БЗМЖ 500 г\n500 г\nЦена без скидки за 1 шт.\n649,00 ₽\nЦена со скидкой за 1 шт.\n529,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/33101737-syr-tvorozhnyy-hochland-professional-cremette-65-bzmzh-1-kg-0afa6ff",
+      "external_id": "33101737",
+      "name": "Сыр творожный Hochland Professional Cremette 65% БЗМЖ 1 кг",
+      "price_text": "Цена без скидки за 1 шт.839,00 ₽Цена со скидкой за 1 шт.755,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.755,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzMTAxNzM3L29yaWdpbmFsLzEvMjAyNC0xMi0wNSUyMDA4JTNBMTclM0EyOC4xMjcxMTElMkIwMCUzQTAwLzMzMTAxNzM3XzEuanBn.avif",
+      "card_text": "4,8\n9\nСкидка\n-10%\nСыр творожный Hochland Professional Cremette 65% БЗМЖ 1 кг\n1 г\nЦена без скидки за 1 шт.\n839,00 ₽\nЦена со скидкой за 1 шт.\n755,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/332512-syr-rassol-nyy-umalat-suluguni-45-bzmzh-200-g",
+      "external_id": "332512",
+      "name": null,
+      "price_text": null,
+      "old_price_text": null,
+      "image": null,
+      "card_text": null
+    },
+    {
+      "product_url": "https://kuper.ru/products/36699-syr-myagkiy-grandblu-creamy-slivochnyy-s-goluboy-plesen-yu-56-100-g",
+      "external_id": "36699",
+      "name": "Сыр мягкий GrandBlu Creamy Сливочный с голубой плесенью 56%...",
+      "price_text": "Цена без скидки за 1 шт.329,00 ₽Цена со скидкой за 1 шт.309,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.309,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2Njk5L29yaWdpbmFsLzEvMjAyNi0wMi0xMCUyMDE2JTNBMTMlM0E0MC4yNjUyMjIlMkIwMCUzQTAwLzM2Njk5XzEuanBn.jpg",
+      "card_text": "4,7\n17\nСкидка\n-6%\nСыр мягкий GrandBlu Creamy Сливочный с голубой плесенью 56%...\n100 г\nЦена без скидки за 1 шт.\n329,00 ₽\nЦена со скидкой за 1 шт.\n309,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/446354-syr-rassol-nyy-galbani-motsarella-mini-45-bzmzh-100-g-96ea0f3",
+      "external_id": "446354",
+      "name": "Сыр рассольный Galbani Моцарелла мини 45% БЗМЖ 100 г",
+      "price_text": "Цена за 1 шт.154,00 ₽",
+      "old_price_text": "Цена за 1 шт.154,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ0NjM1NC9vcmlnaW5hbC8xLzIwMjUtMTEtMDUlMjAxMyUzQTA1JTNBMDAuMDY1NDAzJTJCMDAlM0EwMC80NDYzNTRfMS5qcGc=.avif",
+      "card_text": "4,9\n6\nСыр рассольный Galbani Моцарелла мини 45% БЗМЖ 100 г\n100 г\nЦена за 1 шт.\n154,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/917887-syr-myagkiy-white-cheese-from-zhukovka-kamamber-50-bzmzh-125-g",
+      "external_id": "917887",
+      "name": "Сыр мягкий White Cheese from Zhukovka Камамбер 50% БЗМЖ 125...",
+      "price_text": "Цена без скидки за 1 шт.296,00 ₽Цена со скидкой за 1 шт.249,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.249,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzkxNzg4Ny9vcmlnaW5hbC8xLzIwMjYtMDMtMjUlMjAxMSUzQTUwJTNBNTYuOTkxMTI0JTJCMDAlM0EwMC85MTc4ODdfMS5qcGc=.jpg",
+      "card_text": "4,1\n6\nСкидка\n-16%\nСыр мягкий White Cheese from Zhukovka Камамбер 50% БЗМЖ 125...\n125 г\nЦена без скидки за 1 шт.\n296,00 ₽\nЦена со скидкой за 1 шт.\n249,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/98201-syr-myagkiy-pretto-rikotta-45-bzmzh-200-g",
+      "external_id": "98201",
+      "name": "Сыр мягкий Pretto Рикотта 45% БЗМЖ 200 г",
+      "price_text": "Цена без скидки за 1 шт.147,00 ₽Цена со скидкой за 1 шт.99,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.99,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzk4MjAxL29yaWdpbmFsLzEvMjAyNi0wMy0xOSUyMDA5JTNBMDIlM0EwMi41NTczNTclMkIwMCUzQTAwLzk4MjAxXzEuanBn.avif",
+      "card_text": "4,9\n15\nСкидка\n-32%\nСыр мягкий Pretto Рикотта 45% БЗМЖ 200 г\n200 г\nЦена без скидки за 1 шт.\n147,00 ₽\nЦена со скидкой за 1 шт.\n99,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/340088-syr-myagkiy-white-cheese-from-zhukovka-bri-60-bzmzh-125-g",
+      "external_id": "340088",
+      "name": "Сыр мягкий White Cheese from Zhukovka Бри 60% БЗМЖ 125 г",
+      "price_text": "Цена без скидки за 1 шт.319,00 ₽Цена со скидкой за 1 шт.259,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.259,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0MDA4OC9vcmlnaW5hbC8xLzIwMjYtMDMtMjUlMjAxMSUzQTUwJTNBNTAuOTY3NzcxJTJCMDAlM0EwMC8zNDAwODhfMS5qcGc=.avif",
+      "card_text": "4,5\n5\nСкидка\n-19%\nСыр мягкий White Cheese from Zhukovka Бри 60% БЗМЖ 125 г\n125 г\nЦена без скидки за 1 шт.\n319,00 ₽\nЦена со скидкой за 1 шт.\n259,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/31479-syr-polutverdyy-bonfesto-motsarella-pitstsa-40-250-g-b51dfb8",
+      "external_id": "31479",
+      "name": "Сыр полутвердый Bonfesto Моцарелла Пицца 40% 250 г",
+      "price_text": "Цена без скидки за 1 шт.251,00 ₽Цена со скидкой за 1 шт.235,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.235,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxNDc5L29yaWdpbmFsLzEvMjAyNS0wNy0xMCUyMDEyJTNBMjglM0EwMi45NTA5NjMlMkIwMCUzQTAwLzMxNDc5XzEuanBn.avif",
+      "card_text": "4,9\n11\nСкидка\n-6%\nСыр полутвердый Bonfesto Моцарелла Пицца 40% 250 г\n250 г\nЦена без скидки за 1 шт.\n251,00 ₽\nЦена со скидкой за 1 шт.\n235,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/220019-syr-polutverdyy-lamber-klassicheskiy-50-1-kg-95c2b97",
+      "external_id": "220019",
+      "name": "Сыр полутвердый Ламбер Классический 50% ~1 кг",
+      "price_text": "Цена за 1 шт.1 299,00 ₽",
+      "old_price_text": "Цена за 1 шт.1 299,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyMDAxOS9vcmlnaW5hbC8xLzIwMjUtMDgtMDglMjAxMCUzQTQ5JTNBMTYuMzUwNDg2JTJCMDAlM0EwMC8yMjAwMTlfMS5qcGc=.jpg",
+      "card_text": "4,7\n96\nСыр полутвердый Ламбер Классический 50% ~1 кг\n1 кг\nЦена за 1 шт.\n1 299,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/21269779-syr-myagkiy-bluedelice-original-s-goluboy-plesen-yu-50-100-g",
+      "external_id": "21269779",
+      "name": "Сыр мягкий BlueDelice Original с голубой плесенью 50% 100 г",
+      "price_text": "Цена без скидки за 1 шт.249,00 ₽Цена со скидкой за 1 шт.199,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.199,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxMjY5Nzc5L29yaWdpbmFsLzEvMjAyNC0xMi0xOSUyMDEyJTNBMzYlM0E1NC4xNjU5NzMlMkIwMCUzQTAwLzIxMjY5Nzc5XzEuanBn.jpg",
+      "card_text": "3,4\n12\nСкидка\n-20%\nСыр мягкий BlueDelice Original с голубой плесенью 50% 100 г\n100 г\nЦена без скидки за 1 шт.\n249,00 ₽\nЦена со скидкой за 1 шт.\n199,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/10399-syr-polutvyordyy-lamber-50-bzmzh-230-g",
+      "external_id": "10399",
+      "name": "Сыр полутвёрдый Ламбер 50% БЗМЖ 230 г",
+      "price_line": "319,00 ₽ за 230 г",
+      "composition": "молоко нормализованное, соль, краситель – аннато, консерванты (нитрат калия, натамицин (для поверхностной обработки)), бактериальный концентрат мезофильных и термофильных бактерий, молокосвертывающий ферментный препарат микробного происхождения",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сыр",
+        "Тип сыра": "Полутвердый",
+        "Сорт": "Ламбер",
+        "Сорт (оригинальное наименование)": "Ламбер",
+        "Тип сырья": "Коровье",
+        "Вес": "230.0 г",
+        "Жирность": "50 %",
+        "Добавки": "Без добавок",
+        "Фасовка": "Кусок",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре от +2°С до +6°С",
+        "Срок хранения": "3,0 мес",
+        "Срок хранения 2": "10 сут"
+      },
+      "description": "Сыр Ламбер Классический 50% в формате 230г производится из 100% натурального молока и специальной закваски, продукт содержит белок и кальций. Формирование полутвердых сыров Ламбер происходит естественно и по уникальной технологии: сыр прессуется под собственным весом, придавая тот самый вкус. Формат бруска можно нарезать кубиками, а также натереть и добавить в блюдо.",
+      "collections_line": "В подборках Страна: РоссияВид упаковки: ПакетКалорийность на 100 гр, ккал: 301 - 400Тип сырья: Коровье молокоТип сыра: ПолутвердыйСорт сыра: ЛамберБренд: ЛамберОсобенности: БЗМЖВес, гр: 201 - 300Фасовка: КусокЖирность, %: 50 - 54,99",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 30,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Алла",
+          "date": "2025-01-25",
+          "text": "Неплохой сыр, нежный, приятный на вкус. Но если его заранее достать из холодильника, то он тает, прям через чур мягкий становится.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Олег",
+          "date": "2025-01-10",
+          "text": "Только этот сыр и покупаем, очень вкусный.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александр",
+          "date": "2024-05-04",
+          "text": "Вкусный сыр",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwMzk5L29yaWdpbmFsLzEvMjAyNi0wNC0yNyUyMDE3JTNBMTclM0ExNi41OTAwNjglMkIwMCUzQTAwLzEwMzk5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сыры"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/10407-syr-rassol-nyy-galbani-motsarella-45-bzmzh-125-g-b881cb0",
+      "external_id": "10407",
+      "name": "Сыр рассольный Galbani Моцарелла 45% БЗМЖ 125 г",
+      "price_line": "175,00 ₽ за 125 г",
+      "composition": "нормализованное молоко, регулятор кислотности лимонная кислота, молокосвертывающий ферментный препарат микробного происхождения; рассол (вода питьевая, соль)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сыр",
+        "Тип сыра": "Рассольный",
+        "Сорт": "Моцарелла",
+        "Сорт (оригинальное наименование)": "Mozzarella",
+        "Тип сырья": "Коровье",
+        "Вес": "125.0 г",
+        "Жирность": "45 %",
+        "Добавки": "Без добавок",
+        "Фасовка": "Шарики",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "1 сут"
+      },
+      "description": "Сыр мягкий Galbani Mozzarella — 100% натуральный продукт с нежным молочным вкусом. Сыр моцарелла производится из молочной сыворотки: ее нагревают до образования пластичной сырной массы, которой затем придают форму шара. В составе сыра нет красителей, ароматизаторов и усилителей вкуса. Сыр Galbani Mozzarella 125 г отлично сочетается со свежими овощами. Его можно использовать для салата Капрезе, а также для приготовления горячих блюд и закусок: гриль-сэндвича с соусом песто, зеленью и свежими томатами, итальянского омлета Фриттата, пиццы. Бренд Galbani известен с 1882 года. С этого момента и по сегодняшний день сыры Galbani производятся по уникальной рецептуре и технологии, чтобы вы могли оценить их превосходный вкус. Наслаждайтесь настоящим моментом вместе с итальянскими сырами высшего качества!",
+      "collections_line": "В подборках Фасовка: ШарикиТип сырья: Коровье молокоБренд: GalbaniЖирность, %: 45 - 49,99Особенности: БЗМЖСорт сыра: МоцареллаВес, гр: 101 - 200Тип сыра: РассольныйВид упаковки: ПакетСтрана: РоссияКалорийность на 100 гр, ккал: 201 - 300",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 12,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Нина",
+          "date": "2025-10-04",
+          "text": "Нежный и вкусный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алла",
+          "date": "2025-05-23",
+          "text": "Очень милый сырок. Жаль, что один кружок...",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2023-01-31",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwNDA3L29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDEwJTNBMTYlM0EwNi4xOTQwNjAlMkIwMCUzQTAwLzEwNDA3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сыры"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/125870-syr-polutverdyy-metro-chef-gauda-tertyy-48-bzmzh-500-g",
+      "external_id": "125870",
+      "name": "Сыр полутвердый Metro Chef Гауда тертый 48% БЗМЖ 500 г",
+      "price_line": "569,00 ₽ за 500 г",
+      "composition": "Молоко нормализованное пастеризованное, соль (соль, агент антислеживающий ферроцианид калия), уплотнитель хлорид кальция, ферментный препарат животного происхождения лизоцим, молокосвертывающий ферментный препарат животного.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сыр",
+        "Тип сыра": "Полутвердый",
+        "Сорт": "Гауда",
+        "Сорт (оригинальное наименование)": "Goudse",
+        "Тип сырья": "Коровье",
+        "Вес": "500.0 г",
+        "Жирность": "48 %",
+        "Добавки": "Без добавок",
+        "Фасовка": "Тертый",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "3,0 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до +6°С"
+      },
+      "description": null,
+      "collections_line": "В подборках Сорт сыра: ГаудаСтрана: РоссияВид упаковки: ПакетВес, гр: 401 - 500Фасовка: ТертыйТип сырья: Коровье молокоТип сыра: ПолутвердыйБренд: METRO ChefКалорийность на 100 гр, ккал: 301 - 400Жирность, %: 45 - 49,99",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2026-01-21",
+          "text": "Вкусный сыр",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2025-03-15",
+          "text": "Любимый сыр, берём для завтрака, быстро кинуть на лепешку, быстро плавится и тянется, вкусный, в холодильнике хранится у нас дней 5 нормально",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Helen",
+          "date": "2024-12-21",
+          "text": "Вкусный. Хватает надолго.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNTg3MC9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTA3JTNBMTUuNjk4NTA4JTJCMDAlM0EwMC8xMjU4NzBfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сыры"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/136908-syr-rassol-nyy-galbani-strachatella-52-bzmzh-250-g-3549a87",
+      "external_id": "136908",
+      "name": "Сыр рассольный Galbani Страчателла 52% БЗМЖ 250 г",
+      "price_line": "459,00 ₽ за 250 г",
+      "composition": "Молоко нормализованное, регулятор кислотности - лимонная кислота, молокосвертывающий ферментный препарат микробного происхождения, закваска - сливки, соль.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сыр",
+        "Тип сыра": "Рассольный",
+        "Сорт": "Страчателла",
+        "Тип сырья": "Коровье",
+        "Вес": "250.0 г",
+        "Жирность": "52 %",
+        "Добавки": "Без добавок",
+        "Фасовка": "Кусок",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "При температуре +4(±2)°С и относительной влажности воздуха не более 85%",
+        "Срок хранения": "20,0 сут"
+      },
+      "description": "Stracciatella (Страчателла) — это настоящий сырный деликатес, родиной которого считается итальянский регион Апулья. Stracciatella Galbani — это нежный итальянский сыр изготовленный из волокон моцареллы и сливок изготавливается по традиционной технологии вручную.",
+      "collections_line": "В подборках Страна: РоссияВид упаковки: КонтейнерКалорийность на 100 гр, ккал: 201 - 300Тип сырья: Коровье молокоБренд: GalbaniВес, гр: 201 - 300Фасовка: КусокЖирность, %: 50 - 54,99Тип сыра: РассольныйОсобенности: БЗМЖСорт сыра: Страчателла",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 13,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2026-01-13",
+          "text": "Хороший сыр, обожаю именно этого производителя",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алина",
+          "date": "2024-09-26",
+          "text": "Горькая страчателла",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ааа",
+          "date": "2024-07-22",
+          "text": "Слишком соленая",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNjkwOC9vcmlnaW5hbC8xLzIwMjQtMDItMTJUMTElM0ExMSUzQTUwLjQwMDA4NCUyQjAwJTNBMDAvMTM2OTA4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сыры"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1375237-syr-myagkiy-metro-chef-kamamber-50-bzmzh-125-g",
+      "external_id": "1375237",
+      "name": "Сыр мягкий METRO Chef Камамбер 50% БЗМЖ 125 г",
+      "price_line": "169,00 ₽ за 125 г",
+      "composition": "Молоко цельное, термофильные заквасочные микроорганизмы, культуры Penicillium cand, соль пищевая, молокосвертывающий ферментный препарат животного происхождения, уплотнитель: хлорид кальция.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сыр",
+        "Тип сыра": "Мягкий",
+        "Сорт": "Камамбер",
+        "Сорт (оригинальное наименование)": "Camembert",
+        "Тип сырья": "Коровье",
+        "Вес": "125.0 г",
+        "Жирность": "50 %",
+        "Добавки": "Без добавок",
+        "Тип плесени": "С белой плесенью",
+        "Фасовка": "Кусок",
+        "Вид упаковки": "Бумажная обёртка",
+        "Условия хранения": "При температуре от +1°С до +6°С",
+        "Срок хранения": "45,0 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefКалорийность на 100 гр, ккал: 201 - 300Жирность, %: 50 - 54,99Тип сыра: МягкийВид упаковки: ОбёрткаВес, гр: 101 - 200Фасовка: КусокТип сырья: Коровье молокоОсобенности: БЗМЖСтрана: РоссияСорт сыра: Камамбер",
+      "reviews_summary": {
+        "rating_value": 3.4,
+        "review_count": 19,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Залина",
+          "date": "2025-11-14",
+          "text": "Сыр был свежий и очень вкусный.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2024-10-19",
+          "text": "Сухой и невкусный. Не Камамбер а имитация",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2024-10-09",
+          "text": "В целом хороший ща свою цену",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNzUyMzcvb3JpZ2luYWwvMS8yMDI1LTAyLTI1JTIwMTMlM0ExMCUzQTI4LjQ4NDU3OCUyQjAwJTNBMDAvMTM3NTIzN18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сыры"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/155223-syr-tverdyy-cheese-gallery-parmezan-granuly-tertyy-32-bzmzh-100-g",
+      "external_id": "155223",
+      "name": "Сыр твердый Cheese Gallery Пармезан гранулы тертый 32% БЗМЖ 100 г",
+      "price_line": "189,00 ₽ за 100 г",
+      "composition": "Молоко пастеризованное, соль, уплотнитель хлорид кальция, бактериальная закваска мезофильных молочнокислых микроорганизмов, уплотнитель хлорид кальция, молокосвертывающий ферментный препарат животного происхождения, консервант нитрин натрия.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сыр",
+        "Тип сыра": "Твёрдый",
+        "Сорт": "Пармезан",
+        "Сорт (оригинальное наименование)": "Parmigiano",
+        "Тип сырья": "Коровье",
+        "Вес": "100.0 г",
+        "Жирность": "32 %",
+        "Добавки": "Без добавок",
+        "Обработка": "Вяленые",
+        "Фасовка": "Тертый",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "3,0 мес"
+      },
+      "description": "Мы знаем, что сыры для Вас — это не просто обычный продукт. Вы, как никто другой, понимаете, что сыры могут служить источником настоящего наслаждения и удовольствий. Удовольствий, доступных в самых разнообразных жизненных ситуациях. Посмаковать за завтраком маленький кусочек классического маасдам. Собрать компанию, чтобы насладиться вкусом изысканного раклет. Открыть новые вкусовые ощущения и превратить романтический вечер в незабываемое событие. Для каждой ситуации есть свое сырное удовольствие. Но, конечно, все это возможно лишь тогда, когда сыры сделаны в соответствии со всеми рецептурами и правилами. В коллекции сыров Cheese Gallery Вы всегда найдете сыры подлинного качества и вкуса. Мы с удовольствием составили галерею лучших, проверенных образцов самых признанных сыров — как традиционных, так и изысканных. Образцы лучших сырных удовольствий.",
+      "collections_line": "В подборках Страна: РоссияФасовка: ТертыйОсобенности: БЗМЖВес, гр: 51 - 100Тип сырья: Коровье молокоБренд: Cheese GalleryВид упаковки: ПакетКалорийность на 100 гр, ккал: 301 - 400Тип сыра: ТвёрдыйСорт сыра: ПармезанЖирность, %: 30 - 34,99",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 17,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ксения",
+          "date": "2025-10-02",
+          "text": "Вместо пармезана обычный сыр !!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александр",
+          "date": "2025-10-02",
+          "text": "Это сырная мука, мелкая. Не путайте с тёртым сыром! К тому же не вкусно.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-09-02",
+          "text": "Самый лучший вариант того, что можно добавить себе в макароны, вкусное становится еще вкуснее с этим сыром",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NTIyMy9vcmlnaW5hbC8xLzIwMjUtMTAtMzElMjAwOSUzQTM5JTNBMTMuMzQ1OTc5JTJCMDAlM0EwMC8xNTUyMjNfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сыры"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15847497-syr-polutverdyy-metro-chef-maasdam-45-500-g",
+      "external_id": "15847497",
+      "name": "Ничего не нашлось",
+      "price_line": null,
+      "composition": null,
+      "general_info": {},
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://kuper.ru/_next/static/media/logo_share_kuper.48436a09.png"
+      ],
+      "categories": [],
+      "store_name": null,
+      "store_names": []
+    },
+    {
+      "product_url": "https://kuper.ru/products/1590416-rastitel-nyy-analog-syra-sel-skiy-dom-tofu-klassicheskiy-soevyy-4-8-250-g",
+      "external_id": "1590416",
+      "name": "Растительный аналог сыра Сельский Дом Тофу Классический соевый 4,8% 250 г",
+      "price_line": "163,00 ₽ за 250 г · Без лактозы",
+      "composition": "Соевые бобы, вода питьевая, соль, уплотнитель кальция хлорид, уплотнитель ГДЛ ферментированная глюкоза винограда.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Растительный аналог сыра",
+        "Тип сыра": "Мягкий",
+        "Сорт": "Тофу",
+        "Сорт (оригинальное наименование)": "Tofu",
+        "Тип сырья": "Соевое",
+        "Вес": "250.0 г",
+        "Жирность": "4,8 %",
+        "Добавки": "Без добавок",
+        "Фасовка": "Кусок",
+        "Вид упаковки": "Пластиковая плёнка",
+        "Условия хранения": "При температуре от 0°С до +6°С и относительной влажности воздуха 60-85%",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Вкусный продукт на основе натуральных растительных ингредиентов. Не содержит консервантов, ГМО и компонентов животного происхождения.",
+      "collections_line": "В подборках Вид упаковки: Пластиковая плёнкаБренд: Сельский ДомКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 201 - 300Тип сырья: Соевое",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 20,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Яна",
+          "date": "2025-11-28",
+          "text": "Отличный, вкусный тофу со сливочным оттенком во вкусе. Использую для корейских супов. Не разваливается, держит форму.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Екатерина",
+          "date": "2025-09-23",
+          "text": "Растительный продукт странного вкуса, такое чувство что ешь бумагу . Химия какая-то .. Так хотелось попробовать его, но не было в магазинах и тут купила , нашла , но была сильно разочарована что очень-очень не вкусный .",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2025-04-01",
+          "text": "Мне нравится!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1OTA0MTYvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBNDglM0ExMS43OTg0NzYlMkIwMCUzQTAwLzE1OTA0MTZfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Растительные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1592516-syrnyy-produkt-rassol-nyy-sirtaki-original-55-200-g",
+      "external_id": "1592516",
+      "name": "Сырный продукт рассольный Сиртаки Original 55% 200 г",
+      "price_line": "125,00 ₽ за 200 г",
+      "composition": "Обезжиренное пастеризованное молоко, растительный жир, молочно-белковый концентрат, стабилизатор (каррагинан, гуаровая камедь, ксантановая камедь), соль, регулятор кислотности глюконо-дельта-лактон, молокосвретывающий фермент микробного происхождения.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сырный продукт",
+        "Тип сыра": "Рассольный",
+        "Сорт": "Сиртаки",
+        "Тип сырья": "Коровье",
+        "Вес": "200.0 г",
+        "Жирность": "55 %",
+        "Добавки": "Без добавок",
+        "Фасовка": "Кусок",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "При температуре не выше +5°С",
+        "Срок хранения": "1,0 г"
+      },
+      "description": "Сиртаки Original 200 г — нежный белый рассольный продукт для греческого салата и блюд средиземноморской кухни. Производится по настоящей греческой рецептуре, которая остается неизменной и по сей день. Для приготовления используются только молоко и закваска, без искусственных консервантов и красителей. Рассольный Сиртаки Original имеет нежный сливочный вкус с характерной солоноватостью и кислинкой.",
+      "collections_line": "В подборках Страна: РоссияВид упаковки: КартоннаяВес, гр: 101 - 200Фасовка: КусокЖирность, %: 55 - 59,99Калорийность на 100 гр, ккал: 201 - 300Тип сырья: Коровье молокоТип сыра: РассольныйСорт сыра: СиртакиБренд: Сиртаки",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1OTI1MTYvb3JpZ2luYWwvMS8yMDI2LTAzLTMxJTIwMTUlM0EyNSUzQTE4LjAwNzI4OSUyQjAwJTNBMDAvMTU5MjUxNl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сыры"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16496537-syr-tverdyy-metro-chef-parmezan-tertyy-33-bzmzh-150-g",
+      "external_id": "16496537",
+      "name": "Сыр твердый Metro Chef Пармезан тертый 33% БЗМЖ 150 г",
+      "price_line": "329,00 ₽ за 150 г",
+      "composition": "Пастеризованное молоко, соль, уплотнитель хлорид кальция, молокосвертывающий ферментный препарат животного происхождения, бактериальная закваска мезофильных молочнокислых микроорганизмов, консервант нитрат натрия.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сыр",
+        "Тип сыра": "Твёрдый",
+        "Сорт": "Пармезан",
+        "Сорт (оригинальное наименование)": "Parmesan",
+        "Тип сырья": "Коровье",
+        "Вес": "150.0 г",
+        "Жирность": "33 %",
+        "Добавки": "Без добавок",
+        "Фасовка": "Тертый",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от 0°C до +4°C",
+        "Срок хранения": "3 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от 0°С до +6°С"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefТип сыра: ТвёрдыйСтрана: РоссияЖирность, %: 30 - 34,99Тип сырья: Коровье молокоСорт сыра: ПармезанКалорийность на 100 гр, ккал: 301 - 400Фасовка: ТертыйВид упаковки: ПакетВес, гр: 101 - 200Особенности: БЗМЖ",
+      "reviews_summary": {
+        "rating_value": 3.3,
+        "review_count": 23,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2025-12-23",
+          "text": "Понравился",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2025-03-29",
+          "text": "Для салата Цезарь - самое ТО. Сыр мелко натерт, прям для салата... Погда сделала салат цезарь, друзья подумали что доставка. Этот сыр спасает любой салат",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Иллидан",
+          "date": "2024-05-27",
+          "text": "Отвратительный запах , вкус ток портит , не понравилсь",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NDk2NTM3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDYlM0EyOC44Mjg2NzElMkIwMCUzQTAwLzE2NDk2NTM3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сыры"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16828983-syr-tvorozhnyy-savushkin-slivochnyy-65-2-4-kg-93ca079",
+      "external_id": "16828983",
+      "name": "Сыр творожный Савушкин Сливочный 65% 2,4 кг",
+      "price_line": "1 319,00 ₽ за 2,4 кг",
+      "composition": "Сыр творожный (сливки нормализованные пастеризованные, закваска, состоящая из мезофильных молочнокислых лактококков, ферментный препарат животного происхождения - пепсин, химозин), комплексная пищевая добавка (молочный белок; стабилизаторы - камедь рожкового дерева, каррагинан), соль (содержит агент антислеживающий – ферроцианид калия).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сыр",
+        "Тип сыра": "Творожный",
+        "Сорт": "Сливочный",
+        "Тип сырья": "Коровье",
+        "Вес": "2.4 кг",
+        "Жирность": "65 %",
+        "Добавки": "Без добавок",
+        "Фасовка": "В банке",
+        "Вид упаковки": "Пластиковое ведро",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "4,0 мес"
+      },
+      "description": "Сыр творожный Савушкин — самый универсальный сыр, обладающий пластичной, кремовой консистенцией, нежным сливочным вкусом, позволяющим готовить блюда ресторанного уровня в домашних условиях.",
+      "collections_line": "В подборках Страна: БеларусьКалорийность на 100 гр, ккал: 201 - 300Жирность, %: 60 - 69,99Вид упаковки: Пластиковое ведроФасовка: В банкеТип сырья: Коровье молокоОсобенности: БЗМЖВес, гр: 2001 - 3000Тип сыра: ТворожныйСорт сыра: СливочныйБренд: Савушкин",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 44,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Алевтина",
+          "date": "2024-10-15",
+          "text": "Чудесный сыр",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2ODI4OTgzL29yaWdpbmFsLzEvMjAyMy0xMS0zMFQxOCUzQTUwJTNBMjQuMzg1MzI3JTJCMDAlM0EwMC8xNjgyODk4M18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сыры"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/17941271-syr-tverdyy-lamber-50-500-g-345cfcc",
+      "external_id": "17941271",
+      "name": "Сыр твердый Ламбер 50% ~500 г",
+      "price_line": "689,50 ₽ за 500 г",
+      "composition": "Молоко нормализованное, соль поваренная пищевая, консервант - нитрат калия, краситель - аннато, с использованием бактериального концентрата мезофильных и термофильных бактерий и молокосвертывающего ферментного препарата микробного происхождения.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сыр",
+        "Тип сыра": "Твёрдый",
+        "Сорт": "Ламбер",
+        "Сорт (оригинальное наименование)": "Ламбер",
+        "Тип сырья": "Коровье",
+        "Вес": "500.0 г",
+        "Жирность": "40 %",
+        "Добавки": "Без добавок",
+        "Обработка": "Вяленые",
+        "Фасовка": "Кусок",
+        "Вид упаковки": "Флоу-пак",
+        "Условия хранения": "При температуре от 0°С до +6°С",
+        "Срок хранения": "6,0 мес"
+      },
+      "description": "Ламбер — это сорт твердого сыра, который изготавливается на основе молока алтайских коров с добавлением сычужного фермента.",
+      "collections_line": "В подборках Особенности: БЗМЖБренд: ЛамберВид упаковки: Флоу-пакВес, гр: 401 - 500Фасовка: КусокКалорийность на 100 гр, ккал: 301 - 400Тип сыра: ТвёрдыйСтрана: РоссияЖирность, %: 40 - 44,99Сорт сыра: ЛамберТип сырья: Коровье молоко",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2025-12-09",
+          "text": "Не твердый сыр",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2025-09-07",
+          "text": "Вкусный сыр.Хорошо плавится.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ксения",
+          "date": "2025-05-29",
+          "text": "Сыр вкусный, но не очень твердый. Слипается при натирке",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3OTQxMjcxL29yaWdpbmFsLzEvMjAyNi0wNC0yOCUyMDA5JTNBMDIlM0E0Ni40ODIxNjklMkIwMCUzQTAwLzE3OTQxMjcxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сыры"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/18310165-syr-polutverdyy-metro-chef-tertyy-45-150-g-292f6c8",
+      "external_id": "18310165",
+      "name": "Сыр полутвердый METRO Chef тертый 45% 150 г",
+      "price_line": "179,00 ₽ за 150 г",
+      "composition": "Сыры полутвердые (молоко пастеризованное, соль (содержит агент антислеживающий ферроцианид калия), бактериальная закваска, мезофильных, термофильных, молочнокислых и пропионовокислых микроорганизмов, молокосвертывающие ферментные препараты микробного и животного происхождения, ферментный препарат животного происхождения лизоцим (содержит белок куриных яиц), уплотнитель хлорид кальция, консервант нитрат натрия, краситель аннато, консервант натамицин (для поверхностной обработки)).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сыр",
+        "Тип сыра": "Полутвердый",
+        "Сорт": "Без сорта",
+        "Тип сырья": "Коровье",
+        "Вес": "150.0 г",
+        "Жирность": "45 %",
+        "Добавки": "Без добавок",
+        "Фасовка": "Тертый",
+        "Вид упаковки": "Флоу-пак",
+        "Примечание к составу": "Упаковочные газы: диоксид углерода, азот.",
+        "Условия хранения": "При температуре от +2°С до +6°С и относительной влажности воздуха не более 85%",
+        "Срок хранения": "45 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре +4(±2)°С",
+        "Срок хранения 2": "12 ч"
+      },
+      "description": null,
+      "collections_line": "В подборках Жирность, %: 45 - 49,99Особенности: БЗМЖКалорийность на 100 гр, ккал: 301 - 400Тип сыра: ПолутвердыйСтрана: РоссияВес, гр: 101 - 200Тип сырья: Коровье молокоСорт сыра: Без сортаБренд: METRO ChefВид упаковки: Флоу-пакФасовка: Тертый",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 27,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Лилия",
+          "date": "2025-01-27",
+          "text": "Очень даже неплохой сыр. Покупала несколько пачек, везде был свежий, вкусный сыр. использовала для сырной пасты, для пиццы и макарон просто посыпкой. Везде сыр понравился по вкусу. Буду брать еще.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2025-01-20",
+          "text": "Хороший, в упаковке видно, что натерты разные сыры, для пиццы или картошку с мясом запекать самое то, удобно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Екатерина",
+          "date": "2024-10-18",
+          "text": "Понравился!!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4MzEwMTY1L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0ExNC40MzQ1OTQlMkIwMCUzQTAwLzE4MzEwMTY1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сыры"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/21533779-syr-tvorozhnyy-bonfesto-krem-chiz-70-400-g",
+      "external_id": "21533779",
+      "name": "Сыр творожный Bonfesto Крем Чиз 70% 400 г",
+      "price_line": "259,00 ₽ за 400 г",
+      "composition": "Молоко пастеризованное, сливки пастеризованные,вода питьевая,комплексная пищевая добавка ( стабилизаторы: камедь рожкового дерева, гуаровая камедь), соль ( содержит антислеживающий агент- ферроцианид калия), регулятор кислотности - лимонная кислота,бактериальная закваска мезофильных микроорганизмов, молокосвертывающий фермент животного происхождения.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сыр",
+        "Тип сыра": "Творожный",
+        "Сорт": "Крем Чиз",
+        "Тип сырья": "Коровье",
+        "Вес": "400.0 г",
+        "Жирность": "70 %",
+        "Добавки": "Без добавок",
+        "Фасовка": "В банке",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Примечание к составу": "Возможно наличие следов яиц, молока и продуктов их переработки.",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "2 мес"
+      },
+      "description": "Нежный сливочно-творожный сыр, изготовленный из свежего молока и густых сливок. Сыр кремчиз Bonfesto можно использовать как самостоятельное блюдо для вкусного и полезного перекуса, а также для приготовления различных закусок.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 301 - 400Жирность, %: 70 - 79,99Сорт сыра: Крем ЧизТип сыра: ТворожныйСтрана: РоссияФасовка: В банкеТип сырья: Коровье молокоБренд: BonfestoВид упаковки: КонтейнерВес, гр: 301 - 400Особенности: БЗМЖ",
+      "reviews_summary": {
+        "rating_value": 4.3,
+        "review_count": 27,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2025-11-04",
+          "text": "Сыр вкусный. Нам понравился",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Николай",
+          "date": "2025-10-02",
+          "text": "Очень вкусный сыр, на бутерброды очень даже здорово!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2025-09-23",
+          "text": "Отличный сыр,мягкий и сливочный вкус,добавляла даже в пирог для выпечки",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxNTMzNzc5L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBMzklM0EwNy40ODI5ODIlMkIwMCUzQTAwLzIxNTMzNzc5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сыры"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/31538-syr-myagkiy-bonfesto-mascarpone-78-bzmzh-250-g-f5bdb4a",
+      "external_id": "31538",
+      "name": "Сыр мягкий Bonfesto Mascarpone 78% БЗМЖ 250 г",
+      "price_line": "259,00 ₽ за 250 г",
+      "composition": "Молоко пастеризованное, сливки пастеризованные, лактоза, регулятор кислотности – лимонная кислота, антиокислитель – натуральный экстракт розмарина.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сыр",
+        "Тип сыра": "Мягкий",
+        "Сорт": "Маскарпоне",
+        "Сорт (оригинальное наименование)": "Mascarpone",
+        "Тип сырья": "Коровье",
+        "Вес": "250.0 г",
+        "Жирность": "78 %",
+        "Добавки": "Без добавок",
+        "Фасовка": "В банке",
+        "Вид упаковки": "Пластиковый стакан",
+        "Условия хранения": "При температуре +4(±2)°С и относительной влажности воздуха не более 85%",
+        "Срок хранения": "6,0 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре +4(±2)°С",
+        "Срок хранения 2": "2 сут"
+      },
+      "description": "Маскарпоне деликатно придает любому десерту сладкий сливочный оттенок и приятную кремообразную текстуру. Именно благодаря такому сочетанию качеств основного ингредиента появился многослойный нежный десерт тирамису, обожаемый во всем мире.",
+      "collections_line": "В подборках Жирность, %: 70 - 79,99Тип сыра: МягкийВид упаковки: Пластиковый стаканОсобенности: БЗМЖСтрана: БеларусьСорт сыра: МаскарпонеКалорийность на 100 гр, ккал: 401 - 500Вес, гр: 201 - 300Фасовка: В банкеТип сырья: Коровье молокоБренд: Bonfesto",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 9,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2025-02-09",
+          "text": "Беру постоянно. Нравится",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-16",
+          "text": "Отличный сыр",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2024-05-25",
+          "text": "Внусный сыр, как всегда на высоте.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxNTM4L29yaWdpbmFsLzEvMjAyNi0wNC0yOCUyMDE4JTNBMjAlM0EwMy42NDM0MzIlMkIwMCUzQTAwLzMxNTM4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сыры"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/31539-syr-myagkiy-bonfesto-mascarpone-78-bzmzh-500-g",
+      "external_id": "31539",
+      "name": "Сыр мягкий Bonfesto Mascarpone 78% БЗМЖ 500 г",
+      "price_line": "529,00 ₽ за 500 г",
+      "composition": "Молоко пастеризованное, сливки пастеризованные, лактоза, регулятор кислотности – лимонная кислота, антиокислитель – натуральный экстракт розмарина.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сыр",
+        "Тип сыра": "Мягкий",
+        "Сорт": "Маскарпоне",
+        "Сорт (оригинальное наименование)": "Mascarpone",
+        "Тип сырья": "Коровье",
+        "Вес": "500.0 г",
+        "Жирность": "78 %",
+        "Добавки": "Без добавок",
+        "Фасовка": "В банке",
+        "Вид упаковки": "Пластиковый стакан",
+        "Условия хранения": "При температуре +4(±2)°С и относительной влажности воздуха не более 85%",
+        "Срок хранения": "6,0 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре +4(±2)°С и относительной влажности воздуха 75-85%",
+        "Срок хранения 2": "2 сут"
+      },
+      "description": "Маскарпоне деликатно придает любому десерту сладкий сливочный оттенок и приятную кремообразную текстуру. Именно благодаря такому сочетанию качеств основного ингредиента появился многослойный нежный десерт тирамису, обожаемый во всем мире.",
+      "collections_line": "В подборках Фасовка: В банкеТип сырья: Коровье молокоСорт сыра: МаскарпонеВид упаковки: Пластиковый стаканКалорийность на 100 гр, ккал: 401 - 500Жирность, %: 70 - 79,99Тип сыра: МягкийБренд: BonfestoСтрана: БеларусьВес, гр: 401 - 500",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxNTM5L29yaWdpbmFsLzEvMjAyNS0xMC0zMCUyMDE2JTNBMTElM0EyMy4yMjgzOTclMkIwMCUzQTAwLzMxNTM5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сыры"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/33101737-syr-tvorozhnyy-hochland-professional-cremette-65-bzmzh-1-kg-0afa6ff",
+      "external_id": "33101737",
+      "name": "Сыр творожный Hochland Professional Cremette 65% БЗМЖ 1 кг",
+      "price_line": "755,00 ₽ за 1 г",
+      "composition": "творог (нормализованное пастеризованное коровье молоко, бактериальная закваска, молокосвертывающий фермент микробного происхождения), загуститель модифицированный крахмал, стабилизатор Video Gum (камедь рожкового дерева и гуаровая камедь), регулятор кислотности лимонная кислота, соль поваренная пищевая, вода питьевая",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сыр",
+        "Тип сыра": "Творожный",
+        "Сорт": "Без сорта",
+        "Тип сырья": "Коровье",
+        "Вес": "1.0 г",
+        "Жирность": "65 %",
+        "Добавки": "Без добавок",
+        "Фасовка": "В банке",
+        "Вид упаковки": "Пластиковое ведро",
+        "Условия хранения": "при температуре +4(±2)°С",
+        "Срок хранения": "4 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Страна: РоссияВид упаковки: Пластиковое ведроВес, гр: До 50Тип сыра: ТворожныйКалорийность на 100 гр, ккал: 201 - 300Фасовка: В банкеЖирность, %: 60 - 69,99Тип сырья: Коровье молокоСорт сыра: Без сортаБренд: Hochland",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 9,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Лейсан",
+          "date": "2026-04-09",
+          "text": "Отличный товар. Использую с удовольствием",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Мария",
+          "date": "2026-03-04",
+          "text": "Прекрасно!И упаковка удобная и содержимое на высоте.Беру для роллов,спрингроллов и т.д.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Виктор",
+          "date": "2026-02-22",
+          "text": "Не до конца запаян шов",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzMTAxNzM3L29yaWdpbmFsLzEvMjAyNC0xMi0wNSUyMDA4JTNBMTclM0EyOC4xMjcxMTElMkIwMCUzQTAwLzMzMTAxNzM3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сыры"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/332512-syr-rassol-nyy-umalat-suluguni-45-bzmzh-200-g",
+      "external_id": "332512",
+      "name": "Сыр рассольный Умалат Сулугуни 45% БЗМЖ 200 г",
+      "price_line": "225,00 ₽ за 200 г",
+      "composition": "Молоко пастеризованное, соль пищевая, термофильные бактериальные закваски, молокосвертывающий ферментный препарат микробиального происхождения.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сыр",
+        "Тип сыра": "Рассольный",
+        "Сорт": "Сулугуни",
+        "Тип сырья": "Коровье",
+        "Вес": "200.0 г",
+        "Жирность": "45 %",
+        "Добавки": "Без добавок",
+        "Обработка": "Копченые",
+        "Фасовка": "Кусок",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +2°С до +5°С",
+        "Срок хранения": "1 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до +5°С",
+        "Срок хранения 2": "1 мес",
+        "Условия хранения 3": "Избегать попадания прямых солнечных лучей"
+      },
+      "description": "Традиционный грузинский рассольный сыр сулугуни произведен по аутентичному рецепту. Имеет мягкий вкус и легкую слоистость, отлично плавится.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 201 - 300Вес, гр: 101 - 200Особенности: БЗМЖСтрана: РоссияФасовка: КусокСорт сыра: СулугуниБренд: УмалатВид упаковки: ПакетЖирность, %: 45 - 49,99Тип сырья: Коровье молокоТип сыра: Рассольный",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 12,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юлия",
+          "date": "2025-05-01",
+          "text": "Очень вкусный сыр",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2024-10-23",
+          "text": "Очень вкусный сыр. Ребенок ест с удовольствием. В меру соленый и не сухой. Консистенция однородная. Состав на высоте.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Никита",
+          "date": "2024-02-25",
+          "text": "Сыр Умалат Сулугуни - нежный и ароматный, отлично подходит для приготовления пиццы или закусок. Отменный выбор для любителей сырной темы!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzMjUxMi9vcmlnaW5hbC8xLzIwMjQtMDgtMjZUMTYlM0E0NCUzQTQ5Ljk1MzMxMiUyQjAwJTNBMDAvMzMyNTEyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сыры"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/36699-syr-myagkiy-grandblu-creamy-slivochnyy-s-goluboy-plesen-yu-56-100-g",
+      "external_id": "36699",
+      "name": "Сыр мягкий GrandBlu Creamy Сливочный с голубой плесенью 56% 100 г",
+      "price_line": "309,00 ₽ за 100 г",
+      "composition": "Пастеризованное молоко, пищевая соль, молокосвертывающий ферментный препарат микробного происхождения, плесневая культура ( penicillium roqueforti), закваска мезофильных молочнокислых бактерий.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сыр",
+        "Тип сыра": "Мягкий",
+        "Сорт": "Дор Блю",
+        "Сорт (оригинальное наименование)": "Dorblu",
+        "Тип сырья": "Коровье",
+        "Вес": "100.0 г",
+        "Жирность": "56 %",
+        "Добавки": "Без добавок",
+        "Тип плесени": "С голубой плесенью",
+        "Фасовка": "Кусок",
+        "Вид упаковки": "Порционная, Пластиковая плёнка",
+        "Примечание к составу": "Без ГМО.",
+        "Условия хранения": "При температуре +4(±2)°С",
+        "Срок хранения": "2,0 мес"
+      },
+      "description": "GrandBlu Cливочный имеет тающую сливочную текстуру и пикантный вкус, который идеально сочетаются с вином и фруктами. Сыр с благородной голубой плесенью и характерным сливочным вкусом с островатым оттенком. Этот сыр понравится тем, кто предпочитает сыры с голубой плесенью. Он в меру нежный, прекрасно дополнит сырную тарелку или станет основой для соуса блю чиз. Этот сыр прекрасно дополнит изысканный ужин, а также отлично подойдет в качестве легкой закуски.",
+      "collections_line": "В подборках Тип сырья: Коровье молокоСтрана: РоссияОсобенности: БЗМЖТип сыра: МягкийФасовка: КусокСорт сыра: Дор БлюБренд: GrandBluЖирность, %: 55 - 59,99Вид упаковки: ПорционнаяКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 51 - 100",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 17,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Анна",
+          "date": "2024-02-19",
+          "text": "Вкусный очень",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2024-01-06",
+          "text": "Соленый.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Руслан",
+          "date": "2023-12-23",
+          "text": "Хорошо, советую",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2Njk5L29yaWdpbmFsLzEvMjAyNi0wMi0xMCUyMDE2JTNBMTMlM0E0MC4yNjUyMjIlMkIwMCUzQTAwLzM2Njk5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сыры"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/446354-syr-rassol-nyy-galbani-motsarella-mini-45-bzmzh-100-g-96ea0f3",
+      "external_id": "446354",
+      "name": "Сыр рассольный Galbani Моцарелла мини 45% БЗМЖ 100 г",
+      "price_line": "139,90 ₽ за 100 г",
+      "composition": "Нормализованное молоко, регулятор кислотности - лимонная кислота, с использованием молокосвертывающего ферментного препарата микробного происхождения; рассол (вода питьевая, пищевая соль).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сыр",
+        "Тип сыра": "Рассольный",
+        "Сорт": "Моцарелла",
+        "Сорт (оригинальное наименование)": "Mozzarella",
+        "Тип сырья": "Коровье",
+        "Вес": "100.0 г",
+        "Жирность": "45 %",
+        "Добавки": "Без добавок",
+        "Фасовка": "Шарики",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "При температуре от +2°С до +6°С и относительной влажности воздуха не выше 85%",
+        "Срок хранения": "1,0 мес"
+      },
+      "description": "Моцарелла Galbani — это свежий итальянский сыр, который обладает нежным, пресноватым вкусом и имеет упругую волокнистую текстуру. Моцарелла — один из основных продуктов итальянской кухни. Небольшие шарики моцареллы отлично подходят для приготовления канапе, небольших закусок и салатов. Уменьшенный формат Идеально для одной порции.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 201 - 300Вес, гр: 51 - 100Жирность, %: 45 - 49,99Тип сыра: РассольныйВид упаковки: Дой-пакТип сырья: Коровье молокоБренд: GalbaniФасовка: ШарикиОсобенности: БЗМЖСорт сыра: МоцареллаСтрана: Россия",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Владимир",
+          "date": "2025-11-02",
+          "text": "очень нравится",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Людмила",
+          "date": "2024-12-28",
+          "text": "Очень вкусный сыр.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2024-09-21",
+          "text": "Очень вкусный сыр, когда появится ещё???",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ0NjM1NC9vcmlnaW5hbC8xLzIwMjUtMTEtMDUlMjAxMyUzQTA1JTNBMDAuMDY1NDAzJTJCMDAlM0EwMC80NDYzNTRfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сыры"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/917887-syr-myagkiy-white-cheese-from-zhukovka-kamamber-50-bzmzh-125-g",
+      "external_id": "917887",
+      "name": "Сыр мягкий White Cheese from Zhukovka Камамбер 50% БЗМЖ 125 г",
+      "price_line": "229,99 ₽ за 125 г",
+      "composition": "Молоко нормализованное, соль пищевая, молокосвертывающий фермент - препарат животного происхождения, заквасочная культура (термофильные и мезофильные молочнокислые микроорганизмы),культура белой плесени Penicillium candidum, уплотнитель - хлорид кальция.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сыр",
+        "Тип сыра": "Мягкий",
+        "Сорт": "Камамбер",
+        "Сорт (оригинальное наименование)": "Camembert",
+        "Тип сырья": "Коровье",
+        "Вес": "125.0 г",
+        "Жирность": "50 %",
+        "Добавки": "Без добавок",
+        "Тип плесени": "С белой плесенью",
+        "Фасовка": "Кусок",
+        "Вид упаковки": "Бумажная обёртка",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "2 мес"
+      },
+      "description": "Мягкий сыр с белой плесенью, мдж 50%.",
+      "collections_line": "В подборках Бренд: White Cheese from ZhukovkaВид упаковки: ОбёрткаФасовка: КусокСтрана: РоссияВес, гр: 101 - 200Тип сырья: Коровье молокоТип сыра: МягкийСорт сыра: КамамберКалорийность на 100 гр, ккал: 201 - 300Жирность, %: 50 - 54,99Особенности: БЗМЖ",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ксения",
+          "date": "2025-08-30",
+          "text": "Абсолютно не вкусный... я бы даже добавила безвкусный сыр . Полное разочарование ... это при том , что я очень люблю различные сыры 💛",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Олеся",
+          "date": "2025-03-09",
+          "text": "Ну из всех, что я брала, этот самый вкусный.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2024-12-17",
+          "text": "Не знаюкому в отзывах не понравился, но как любитель сыров, попробовав их не малое количество и из разных стран, этот сыр вполне хорош. Не пустой, серединка подтекает.... Мне понравился.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzkxNzg4Ny9vcmlnaW5hbC8xLzIwMjYtMDMtMjUlMjAxMSUzQTUwJTNBNTYuOTkxMTI0JTJCMDAlM0EwMC85MTc4ODdfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сыры"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/98201-syr-myagkiy-pretto-rikotta-45-bzmzh-200-g",
+      "external_id": "98201",
+      "name": "Сыр мягкий Pretto Рикотта 45% БЗМЖ 200 г",
+      "price_line": "99,90 ₽ за 200 г",
+      "composition": "Молочная сыворотка, соль пищевая.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сыр",
+        "Тип сыра": "Мягкий",
+        "Сорт": "Рикотта",
+        "Сорт (оригинальное наименование)": "Ricotta",
+        "Тип сырья": "Коровье",
+        "Вес": "200.0 г",
+        "Жирность": "45 %",
+        "Добавки": "Без добавок",
+        "Обработка": "Вяленые",
+        "Фасовка": "В банке",
+        "Вид упаковки": "Пластиковый стакан",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "4 мес"
+      },
+      "description": "Рикотта — классический итальянский свежий сыр из молочной сыворотки. Имеет нежный сливочный вкус, небольшую крупинчатость за счет высокого содержания белка альбумина. Благодаря своему составу рикотта богата кальцием и содержит мало калорий. Сыр отлично подходит для многих блюд: используют в приготовлении десертов, соусов для пасты и лазаньи, пирогов и другой выпечки вместо творога. Идеален и в качестве завтрака: тост с сыром рикотта и спелым авокадо особенно оценят приверженцы правильного питания. Не содержит глютена, консервантов и растительных жиров.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 100 - 200Вес, гр: 101 - 200Страна: РоссияВид упаковки: Пластиковый стаканФасовка: В банкеЖирность, %: 45 - 49,99Тип сырья: Коровье молокоСорт сыра: РикоттаБренд: PrettoТип сыра: МягкийОсобенности: БЗМЖ",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 15,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Владислав",
+          "date": "2025-12-23",
+          "text": "Хорошо подходит для салатов с овощами",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2024-04-13",
+          "text": "Очень понравилась! Покупала впервые, вкус похож на мягкую моцареллу. Буду брать ещё!!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2024-02-24",
+          "text": "Сроки в норме, яркий насыщенный вкус творога, бес отслоения и постороннего щапаха, маленькая упаковка сьедается быстро",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzk4MjAxL29yaWdpbmFsLzEvMjAyNi0wMy0xOSUyMDA5JTNBMDIlM0EwMi41NTczNTclMkIwMCUzQTAwLzk4MjAxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сыры"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/340088-syr-myagkiy-white-cheese-from-zhukovka-bri-60-bzmzh-125-g",
+      "external_id": "340088",
+      "name": "Сыр мягкий White Cheese from Zhukovka Бри 60% БЗМЖ 125 г",
+      "price_line": "259,00 ₽ за 125 г",
+      "composition": "Молоко нормализованное, соль пищевая, молокосвертывающий фермент - препарат животного происхождения, заквасочная культура (термофильные и мезофильные молочнокислые микроорганизмы),культура белой плесени Penicillium candidum, уплотнитель - хлорид кальция.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сыр",
+        "Тип сыра": "Мягкий",
+        "Сорт": "Бри",
+        "Сорт (оригинальное наименование)": "Brie",
+        "Тип сырья": "Коровье",
+        "Вес": "125.0 г",
+        "Жирность": "60 %",
+        "Добавки": "Без добавок",
+        "Тип плесени": "С белой плесенью",
+        "Обработка": "Вяленые",
+        "Фасовка": "Кусок",
+        "Вид упаковки": "Бумажная обёртка",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "2,0 мес"
+      },
+      "description": "Мягкий сыр с белой плесенью из коровьего молока, мдж 60%.",
+      "collections_line": "В подборках Фасовка: КусокСорт сыра: БриТип сыра: МягкийБренд: White Cheese from ZhukovkaСтрана: РоссияВид упаковки: ОбёрткаКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 101 - 200Жирность, %: 60 - 69,99Тип сырья: Коровье молокоОсобенности: БЗМЖ",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Сергей",
+          "date": "2025-06-27",
+          "text": "Великолепный!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2025-01-27",
+          "text": "Хороший сыр, для пирога с грушей зашёл )",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2025-01-16",
+          "text": "Вкусный бри, понравился!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0MDA4OC9vcmlnaW5hbC8xLzIwMjYtMDMtMjUlMjAxMSUzQTUwJTNBNTAuOTY3NzcxJTJCMDAlM0EwMC8zNDAwODhfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сыры"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/31479-syr-polutverdyy-bonfesto-motsarella-pitstsa-40-250-g-b51dfb8",
+      "external_id": "31479",
+      "name": "Сыр полутвердый Bonfesto Моцарелла Пицца 40% 250 г",
+      "price_line": "235,00 ₽ за 250 г",
+      "composition": "Молоко нормализованное пастеризованное, соль (содержит антислеживающий агент – ферроцианид калия), уплотнитель - хлорид кальция, бактериальная закваска термофильных и мезофильных микроорганизмов, молокосвертывающий фермент микробного происхождения.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сыр",
+        "Тип сыра": "Полутвердый",
+        "Сорт": "Моцарелла",
+        "Тип сырья": "Коровье",
+        "Вес": "250.0 г",
+        "Жирность": "40 %",
+        "Добавки": "Без добавок",
+        "Фасовка": "Кусок",
+        "Вид упаковки": "Термоусадочная плёнка",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Полутвердый сыр Mozzarella Pizza Bonfesto — самый известный сыр группы Паста Филата. Получил широкое распространение в качестве начинки для пиццы, лазаньи. Классическая разновидность с массовой долей жира в сухом веществе 45% заслуженно пользуется популярностью.",
+      "collections_line": "В подборках Фасовка: КусокТип сыра: ПолутвердыйБренд: BonfestoСтрана: БеларусьВид упаковки: Плёнка термоусадочнаяКалорийность на 100 гр, ккал: 301 - 400Сорт сыра: МоцареллаОсобенности: БЗМЖЖирность, %: 40 - 44,99Тип сырья: Коровье молокоВес, гр: 201 - 300",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 11,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юлия",
+          "date": "2024-09-18",
+          "text": "Плавится, тянется, но очень солёный.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2024-08-06",
+          "text": "Любимый сырик! Очень вкусный, потрясающе плавится, для пиццы, либо макарон с сыром подходит идеально :)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-03-31",
+          "text": "Приятный сливочный сыр,быстро плавится",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxNDc5L29yaWdpbmFsLzEvMjAyNS0wNy0xMCUyMDEyJTNBMjglM0EwMi45NTA5NjMlMkIwMCUzQTAwLzMxNDc5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сыры"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/220019-syr-polutverdyy-lamber-klassicheskiy-50-1-kg-95c2b97",
+      "external_id": "220019",
+      "name": "Сыр полутвердый Ламбер Классический 50% ~1 кг",
+      "price_line": "1 299,00 ₽ за 1 кг",
+      "composition": "Mолоко нормализованное, соль пищевая, краситель – аннато, консерванты (нитрат калия, натамицин (для поверхностной обработки)), бактериальный концентрат мезофильных и термофильных бактерий, молокосвертывающий ферментный препарат микробного происхождения-химозин",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сыр",
+        "Тип сыра": "Полутвердый",
+        "Сорт": "Ламбер",
+        "Сорт (оригинальное наименование)": "Ламбер",
+        "Тип сырья": "Коровье",
+        "Вес": "1.0 кг",
+        "Жирность": "50 %",
+        "Добавки": "Без добавок",
+        "Фасовка": "Кусок",
+        "Вид упаковки": "Полимерная плёнка",
+        "Условия хранения": "Хранить при температуре от 0 ⁰ С до +6 ⁰ С и относительной влажности воздуха не более 85%. После вскрытия упаковки продукт хранить в холодильнике плотно закрытым при температуре от +2°С до +6°С не более 10 суток.",
+        "Срок хранения": "270 сут"
+      },
+      "description": "Ламбер — это настоящий сыр, производимый из натурального молока. Именно поэтому он такой вкусный, и каждый его кусочек 30г содержит столько же белка, сколько целый стакан молока. Сыр Ламбер хорош как самостоятельное блюдо, а также для приготовления бутербродов, закусок, холодных и горячих блюд. Импровизируйте и наслаждайтесь! Из 100% натурального молока. Не содержит растительных жиров, трансжиров и заменителей молочного жира. Классический сливочный вкус. Семейный формат позволит воплотить все кулинарные идеи.",
+      "collections_line": "В подборках Вес, гр: 701 - 1000Фасовка: КусокЖирность, %: 50 - 54,99Тип сырья: Коровье молокоСорт сыра: ЛамберБренд: ЛамберСтрана: РоссияВид упаковки: Полимерная плёнкаКалорийность на 100 гр, ккал: 301 - 400Тип сыра: Полутвердый",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 96,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Светлана",
+          "date": "2026-03-29",
+          "text": "Вкусный сыр! Рекомендую!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2026-02-27",
+          "text": "Сливочный вкус ! Мягкий , всегда берем, вкусно с кофе и на будерброды обычные и в духовке,даже со спагетти когда ну уж очень хочется макароны с сыром как в детстве.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Павел",
+          "date": "2025-09-22",
+          "text": "Вкусный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyMDAxOS9vcmlnaW5hbC8xLzIwMjUtMDgtMDglMjAxMCUzQTQ5JTNBMTYuMzUwNDg2JTJCMDAlM0EwMC8yMjAwMTlfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сыры"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/21269779-syr-myagkiy-bluedelice-original-s-goluboy-plesen-yu-50-100-g",
+      "external_id": "21269779",
+      "name": "Сыр мягкий BlueDelice Original с голубой плесенью 50% 100 г",
+      "price_line": "199,00 ₽ за 100 г",
+      "composition": "Молоко пастеризованное, соль пищевая (содержит агент антислеживающий Е536), уплотнитель хлорид кальция, молокосвертывающий ферментный препарат микробного происхождения, мезофильная бактериальная заквасочная культура, плесневая культура Penicillum roqueforti.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сыр",
+        "Тип сыра": "Мягкий",
+        "Сорт": "БлюДелис",
+        "Сорт (оригинальное наименование)": "BlueDelice",
+        "Тип сырья": "Коровье",
+        "Вес": "100.0 г",
+        "Жирность": "50 %",
+        "Добавки": "Без добавок",
+        "Тип плесени": "С голубой плесенью",
+        "Фасовка": "Кусок",
+        "Вид упаковки": "Алюминиевая фольга",
+        "Условия хранения": "При температуре от 0°С до +6°С",
+        "Срок хранения": "2,0 мес"
+      },
+      "description": "Сыр BluDelice Original имеет красивый рисунок с прожилками голубой плесени. Изюминка этого сыра — многогранный пикантный вкус со сливочными нотками. Этот продукт безусловно завоюет популярность среди любителей необычной выпечки, острых закусок и пикантных соусов с голубым сыром. Экспериментируйте и открывайте новые сочетания! Сырное тесто BluDelice Сlassic цвета слоновой кости, украшено мраморным рисунком голубой плесени. Мягкий, нежный, сливочный вкус, кремовая консистенция с пикантными нотками удовлетворит требования самых взыскательных гурманов. Аромат сыра напоминает запах свежих грибов. BluDelice Сlassic прекрасен в соло и в составе сырной тарелки. Джемы и конфитюры составят ему отличную компанию. Паста, салаты, ризотто, пицца, соусы — этот сыр дополнит любое блюдо!",
+      "collections_line": "В подборках Страна: РоссияВид упаковки: ФольгаВес, гр: 51 - 100Тип сырья: Коровье молокоОсобенности: БЗМЖБренд: BluDeliceКалорийность на 100 гр, ккал: 301 - 400Тип сыра: МягкийСорт сыра: БлюДелисФасовка: КусокЖирность, %: 50 - 54,99",
+      "reviews_summary": {
+        "rating_value": 3.4,
+        "review_count": 12,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Мария",
+          "date": "2026-01-21",
+          "text": "Невкусный, есть с чем сравнить, не в пользу этого сыра",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Эльза",
+          "date": "2025-05-10",
+          "text": "Невкусный абсолютно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Раиль",
+          "date": "2025-04-16",
+          "text": "Очень вкусный сыр. Пахнет как и должен пахнуть сыр с плесенью.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxMjY5Nzc5L29yaWdpbmFsLzEvMjAyNC0xMi0xOSUyMDEyJTNBMzYlM0E1NC4xNjU5NzMlMkIwMCUzQTAwLzIxMjY5Nzc5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сыры"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

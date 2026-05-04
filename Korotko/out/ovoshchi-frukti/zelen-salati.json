@@ -1,0 +1,2029 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/zelen-salati",
+    "fetched_at": "2026-05-02T20:30:02.251257+00:00"
+  },
+  "section": {
+    "slug": "ovoshchi-frukti",
+    "name": "Овощи, фрукты"
+  },
+  "category": {
+    "slug": "zelen-salati",
+    "name": "Зелень, салаты",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Зелень, салаты"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/20240321-myata-50-g-7945aa6",
+      "external_id": "20240321",
+      "name": "Мята 50 г",
+      "price_text": "Цена без скидки за 1 шт.99,90 ₽Цена со скидкой за 1 шт.79,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.79,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMjQwMzIxL29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTUyJTNBNDEuMzQ5MjYwJTJCMDAlM0EwMC8yMDI0MDMyMV8xLmpwZw==.avif",
+      "card_text": "4\n3\nСкидка\n-20%\nМята 50 г\n50 г\nЦена без скидки за 1 шт.\n99,90 ₽\nЦена со скидкой за 1 шт.\n79,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/69256-salat-aysberg-600-g-51f64d2",
+      "external_id": "69256",
+      "name": "Салат Айсберг ~600 г",
+      "price_text": "Цена за 1 шт.177,60 ₽",
+      "old_price_text": "Цена за 1 шт.177,60 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY5MjU2L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUxJTNBMjAuNzQwMzkyJTJCMDAlM0EwMC82OTI1Nl8xLmpwZw==.avif",
+      "card_text": "3,9\n157\nСалат Айсберг ~600 г\n600 г\nЦена за 1 шт.\n177,60 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/921433-myata-metro-chef-svezhaya-50-g-395a34b",
+      "external_id": "921433",
+      "name": "Мята Metro Chef свежая 50 г",
+      "price_text": "Цена без скидки за 1 шт.108,99 ₽Цена со скидкой за 1 шт.79,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.79,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzkyMTQzMy9vcmlnaW5hbC8xLzIwMjUtMDItMjclMjAxNCUzQTMxJTNBMTguNDUyNzE5JTJCMDAlM0EwMC85MjE0MzNfMS5qcGc=.avif",
+      "card_text": "4,7\n13\nСкидка\n-27%\nМята Metro Chef свежая 50 г\n50 г\nЦена без скидки за 1 шт.\n108,99 ₽\nЦена со скидкой за 1 шт.\n79,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/88011-chesnok-e85fde2",
+      "external_id": "88011",
+      "name": "Чеснок",
+      "price_text": "Цена за 1 кг33,90 ₽",
+      "old_price_text": "Цена за 1 кг33,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg4MDExL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUxJTNBNDYuNDUzNzU5JTJCMDAlM0EwMC84ODAxMV8xLmpwZw==.avif",
+      "card_text": "4,2\n42\nЧеснок\n339,00 ₽ за 1 кг\nЦена за 1 кг\n33,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1125763-kinza-metro-chef-70-g-b3cf809",
+      "external_id": "1125763",
+      "name": "Кинза Metro Chef 70 г",
+      "price_text": "Цена за 1 шт.102,00 ₽",
+      "old_price_text": "Цена за 1 шт.102,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMjU3NjMvb3JpZ2luYWwvMS8yMDI1LTAyLTI1JTIwMTMlM0EwMyUzQTMyLjAwMzU2NCUyQjAwJTNBMDAvMTEyNTc2M18xLmpwZw==.avif",
+      "card_text": "3,9\n20\nКинза Metro Chef 70 г\n70 г\nЦена за 1 шт.\n102,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/645480-sel-derey-stebel-700-g",
+      "external_id": "645480",
+      "name": "Сельдерей стебель ~700 г",
+      "price_text": "Цена за 1 шт.111,31 ₽",
+      "old_price_text": "Цена за 1 шт.111,31 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY0NTQ4MC9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E1MCUzQTU4LjgwMTEzNCUyQjAwJTNBMDAvNjQ1NDgwXzEuanBn.avif",
+      "card_text": "4,2\n17\nСельдерей стебель ~700 г\n700 г\nЦена за 1 шт.\n111,31 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19983-salat-trio-krasno-zelenyy-listovoy-v-gorshochke-1-sht-230cc8d",
+      "external_id": "19983",
+      "name": "Салат Трио красно-зеленый листовой в горшочке 1 шт",
+      "price_text": "Цена за 1 шт.145,00 ₽",
+      "old_price_text": "Цена за 1 шт.145,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5OTgzL29yaWdpbmFsLzEvMjAyNS0xMi0xOSUyMDA3JTNBNDElM0ExNy4yMjE2MjclMkIwMCUzQTAwLzE5OTgzXzEuanBn.avif",
+      "card_text": "4,7\n2\nСалат Трио красно-зеленый листовой в горшочке 1 шт\n100 г\nЦена за 1 шт.\n145,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/727770-shpinat-metro-chef-mini-125-g-edec489",
+      "external_id": "727770",
+      "name": "Шпинат Metro Chef мини 125 г",
+      "price_text": "Цена за 1 шт.202,00 ₽",
+      "old_price_text": "Цена за 1 шт.202,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzcyNzc3MC9vcmlnaW5hbC8xLzIwMjUtMDItMjclMjAwOCUzQTU2JTNBMzIuMDkwNjUwJTJCMDAlM0EwMC83Mjc3NzBfMS5qcGc=.avif",
+      "card_text": "4,3\n47\nШпинат Metro Chef мини 125 г\n125 г\nЦена за 1 шт.\n202,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/10697-rozmarin-50-g-242b356",
+      "external_id": "10697",
+      "name": "Розмарин 50 г",
+      "price_text": "Цена за 1 шт.99,90 ₽",
+      "old_price_text": "Цена за 1 шт.99,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwNjk3L29yaWdpbmFsLzEvMjAyMi0wOC0yMlQxNCUzQTQ4JTNBMjYuNDg0MDAwJTJCMDAlM0EwMC8xMDY5N18xLmpwZw==.avif",
+      "card_text": "5\n2\nРозмарин 50 г\n50 г\nЦена за 1 шт.\n99,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24036148-salat-latuk-metro-chef-75-g-dc0bac2",
+      "external_id": "24036148",
+      "name": "Салат Латук Metro Chef 75 г",
+      "price_text": "Цена за 1 шт.84,89 ₽",
+      "old_price_text": "Цена за 1 шт.84,89 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MDM2MTQ4L29yaWdpbmFsLzEvMjAyNS0wMi0yNyUyMDA4JTNBNTUlM0E1NS42MDEzMjglMkIwMCUzQTAwLzI0MDM2MTQ4XzEuanBn.avif",
+      "card_text": "мало оценок\n2\nСалат Латук Metro Chef 75 г\n75 г\nЦена за 1 шт.\n84,89 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1521917-kapusta-pekinskaya-kitayskaya-1-kg-0df9bbb",
+      "external_id": "1521917",
+      "name": "Капуста пекинская Китайская ~1 кг",
+      "price_text": "Цена за 1 шт.165,00 ₽",
+      "old_price_text": "Цена за 1 шт.165,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjE5MTcvb3JpZ2luYWwvMS8yMDI0LTA0LTAyVDA4JTNBNDIlM0EzNS41MDg0NzQlMkIwMCUzQTAwLzE1MjE5MTdfMS5qcGc=.avif",
+      "card_text": "3,2\n66\nКапуста пекинская Китайская ~1 кг\n1 кг\nЦена за 1 шт.\n165,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/98090-imbir-koren-1a07ffa",
+      "external_id": "98090",
+      "name": "Имбирь корень",
+      "price_text": "Цена за 1 кг170,70 ₽",
+      "old_price_text": "Цена за 1 кг170,70 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzk4MDkwL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUyJTNBMDIuMzgxMjM1JTJCMDAlM0EwMC85ODA5MF8xLmpwZw==.avif",
+      "card_text": "4,5\n25\nИмбирь корень\n569,00 ₽ за 1 кг\nЦена за 1 кг\n170,70 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1125766-ukrop-metro-chef-70-g-b3ab77a",
+      "external_id": "1125766",
+      "name": "Укроп Metro Chef 70 г",
+      "price_text": "Цена за 1 шт.69,91 ₽",
+      "old_price_text": "Цена за 1 шт.69,91 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMjU3NjYvb3JpZ2luYWwvMS8yMDI1LTAyLTI1JTIwMTMlM0EwMyUzQTQ5LjQ1NjI3OCUyQjAwJTNBMDAvMTEyNTc2Nl8xLmpwZw==.avif",
+      "card_text": "4,1\n21\nУкроп Metro Chef 70 г\n70 г\nЦена за 1 шт.\n69,91 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1125764-petrushka-metro-chef-70-g-44fb0de",
+      "external_id": "1125764",
+      "name": "Петрушка METRO Chef 70 г",
+      "price_text": "Цена за 1 шт.68,90 ₽",
+      "old_price_text": "Цена за 1 шт.68,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMjU3NjQvb3JpZ2luYWwvMS8yMDI1LTAyLTI1JTIwMTMlM0EwMyUzQTM1Ljg5NzkyNyUyQjAwJTNBMDAvMTEyNTc2NF8xLmpwZw==.avif",
+      "card_text": "3,4\n10\nПетрушка METRO Chef 70 г\n70 г\nЦена за 1 шт.\n68,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19261951-bazilik-zelenyy-v-gorshochke-100-g-d9a3a1a",
+      "external_id": "19261951",
+      "name": "Базилик зеленый в горшочке 100 г",
+      "price_text": "Цена за 1 шт.129,00 ₽",
+      "old_price_text": "Цена за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5MjYxOTUxL29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDIwJTNBNDElM0EyNC4zOTE2NTUlMkIwMCUzQTAwLzE5MjYxOTUxXzEuanBn.avif",
+      "card_text": "Базилик зеленый в горшочке 100 г\n100 г\nЦена за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/773363-salatnaya-smes-metro-chef-mesklam-125-g-5cfc0b6",
+      "external_id": "773363",
+      "name": "Салатная смесь Metro Chef Месклам 125 г",
+      "price_text": "Цена за 1 шт.179,00 ₽",
+      "old_price_text": "Цена за 1 шт.179,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzc3MzM2My9vcmlnaW5hbC8xLzIwMjUtMDItMjclMjAwOCUzQTU4JTNBMzIuNTE3NjgwJTJCMDAlM0EwMC83NzMzNjNfMS5qcGc=.avif",
+      "card_text": "4,6\n18\nСалатная смесь Metro Chef Месклам 125 г\n125 г\nЦена за 1 шт.\n179,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19261958-myata-v-gorshochke-100-g-51b554e",
+      "external_id": "19261958",
+      "name": "Мята в горшочке 100 г",
+      "price_text": "Цена за 1 шт.129,00 ₽",
+      "old_price_text": "Цена за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5MjYxOTU4L29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDIwJTNBNDAlM0E0Ny42ODkyNTklMkIwMCUzQTAwLzE5MjYxOTU4XzEuanBn.jpg",
+      "card_text": "Мята в горшочке 100 г\n100 г\nЦена за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/40115716-salat-vyborzhets-salanova-kudryavyy-v-gorshochke-90-g",
+      "external_id": "40115716",
+      "name": "Салат Выборжец Саланова кудрявый в горшочке 90 г",
+      "price_text": "Цена за 1 шт.129,00 ₽",
+      "old_price_text": "Цена за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQwMTE1NzE2L29yaWdpbmFsLzEvMjAyNS0wMS0xNiUyMDE2JTNBMjAlM0EwNy45OTU4NzYlMkIwMCUzQTAwLzQwMTE1NzE2XzEuanBn.jpg",
+      "card_text": "мало оценок\nСалат Выборжец Саланова кудрявый в горшочке 90 г\n90 г\nЦена за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/45441-salat-romano-100-g-09bad5f",
+      "external_id": "45441",
+      "name": "Салат Романо 100 г",
+      "price_text": "Цена за 1 шт.269,01 ₽",
+      "old_price_text": "Цена за 1 шт.269,01 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ1NDQxL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTM0JTNBMDkuNTI3MTU4JTJCMDAlM0EwMC80NTQ0MV8xLmpwZw==.jpg",
+      "card_text": "4,8\n2\nСалат Романо 100 г\n100 г\nЦена за 1 шт.\n269,01 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/727771-salat-rukola-metro-chef-125-g-a70f036",
+      "external_id": "727771",
+      "name": "Салат Рукола Metro Chef 125 г",
+      "price_text": "Цена за 1 шт.189,00 ₽",
+      "old_price_text": "Цена за 1 шт.189,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzcyNzc3MS9vcmlnaW5hbC8xLzIwMjUtMDItMjclMjAwOCUzQTU1JTNBNDUuMjMxMzU2JTJCMDAlM0EwMC83Mjc3NzFfMS5qcGc=.jpg",
+      "card_text": "3,6\n67\nСалат Рукола Metro Chef 125 г\n125 г\nЦена за 1 шт.\n189,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/130080-chesnok-ranniy-05fbebc",
+      "external_id": "130080",
+      "name": "Чеснок ранний",
+      "price_text": "Цена за 1 кг27,60 ₽",
+      "old_price_text": "Цена за 1 кг27,60 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzMDA4MC9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E0MSUzQTEyLjM4NzIyNCUyQjAwJTNBMDAvMTMwMDgwXzEuanBn.jpg",
+      "card_text": "4,2\n31\nЧеснок ранний\n276,00 ₽ за 1 кг\nЦена за 1 кг\n27,60 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/134905-redis-ranniy-500-g-e133e48",
+      "external_id": "134905",
+      "name": "Редис ранний 500 г",
+      "price_text": "Цена без скидки за 1 шт.136,00 ₽Цена со скидкой за 1 шт.119,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.119,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNDkwNS9vcmlnaW5hbC8xLzIwMjItMDgtMjNUMDklM0EyMiUzQTQ3Ljk5NDAwMCUyQjAwJTNBMDAvMTM0OTA1XzEuanBn.jpg",
+      "card_text": "1,7\n3\nСкидка\n-13%\nРедис ранний 500 г\n500 г\nЦена без скидки за 1 шт.\n136,00 ₽\nЦена со скидкой за 1 шт.\n119,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1125765-luk-zelenyy-metro-chef-70-g-97af82e",
+      "external_id": "1125765",
+      "name": "Лук зеленый Metro Chef 70 г",
+      "price_text": "Цена за 1 шт.79,90 ₽",
+      "old_price_text": "Цена за 1 шт.79,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMjU3NjUvb3JpZ2luYWwvMS8yMDI1LTAyLTI1JTIwMTMlM0EwMyUzQTQyLjg3MzM2NyUyQjAwJTNBMDAvMTEyNTc2NV8xLmpwZw==.jpg",
+      "card_text": "4\n18\nЛук зеленый Metro Chef 70 г\n70 г\nЦена за 1 шт.\n79,90 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/20240321-myata-50-g-7945aa6",
+      "external_id": "20240321",
+      "name": "Мята 50 г",
+      "price_line": "229,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Зелень",
+        "Вид": "Мята",
+        "Способ обработки": "Мытые",
+        "Вес": "50.0 г",
+        "Условия хранения": "При температуре от +5°С до +20°С",
+        "Срок хранения": "14 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Способ обработки: МытыеТип продукта: ЗеленьСалаты: МятаЗелень, травы: МятаБренд: Без брендаВес, гр: До 50",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2025-06-07",
+          "text": "Это не мята(((",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Екатерина",
+          "date": "2025-04-22",
+          "text": "Свежая. Спасибо.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-08",
+          "text": "Беру постоянно, отличная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMjQwMzIxL29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTUyJTNBNDEuMzQ5MjYwJTJCMDAlM0EwMC8yMDI0MDMyMV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Зелень, салаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/69256-salat-aysberg-600-g-51f64d2",
+      "external_id": "69256",
+      "name": "Салат Айсберг ~600 г",
+      "price_line": "137,40 ₽ за 600 г",
+      "composition": "Салат айсберг",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Салат",
+        "Вид": "Салат Айсберг",
+        "Вес": "600.0 г",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "При температуре от +3°С до +4°С",
+        "Срок хранения": "10 сут"
+      },
+      "description": "Салат Айсберг очень богат минералами, клетчаткой и фолиевой кислотой, которая регулирует обмен веществ, работу нервной системы и мозга. Листочки Айсберга аппетитно хрустят, как свежая капуста. Однако на вкус этот продукт намного вкуснее и нежнее. Сочные (содержание воды в листьях доходит до 90%) и упругие листья можно использовать как основу для любого салата, гарнир горячим мясным и рыбным блюдам, добавлять к закускам и сэндвичам. Салат Айсберг прекрасно сочетается с оливковым маслом, майонезом, лимонным соком, горчицей и прованскими травами. Сок листьев этого растения очень полезен в качестве косметических масок, так как он укрепляет волосы.",
+      "collections_line": "В подборках Бренд: Без брендаВид упаковки: Без упаковкиВес, гр: 501 - 700Тип продукта: СалатСалаты: Айсберг",
+      "reviews_summary": {
+        "rating_value": 3.9,
+        "review_count": 157,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2026-03-17",
+          "text": "Половину кочана пришлось выбросить",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анатолий",
+          "date": "2025-09-03",
+          "text": "Свежий.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Инна",
+          "date": "2025-08-28",
+          "text": "Хороший кочан .",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY5MjU2L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUxJTNBMjAuNzQwMzkyJTJCMDAlM0EwMC82OTI1Nl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Зелень, салаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/921433-myata-metro-chef-svezhaya-50-g-395a34b",
+      "external_id": "921433",
+      "name": "Мята Metro Chef свежая 50 г",
+      "price_line": "108,99 ₽ за 50 г",
+      "composition": "Мята мытая.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Зелень",
+        "Вид": "Мята",
+        "Способ обработки": "Мытые",
+        "Вес": "50.0 г",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "При температуре 0°С до +4°С",
+        "Срок хранения": "5 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefВид упаковки: КонтейнерВес, гр: До 50Тип продукта: ЗеленьСпособ обработки: МытыеСалаты: МятаЗелень, травы: Мята",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 13,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2024-04-30",
+          "text": "Свежая,ароматная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дмитрий",
+          "date": "2024-03-20",
+          "text": "Хорошая свежая мята, чистая.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2024-02-16",
+          "text": "Ароматная, свежая",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzkyMTQzMy9vcmlnaW5hbC8xLzIwMjUtMDItMjclMjAxNCUzQTMxJTNBMTguNDUyNzE5JTJCMDAlM0EwMC85MjE0MzNfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Зелень, салаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/88011-chesnok-e85fde2",
+      "external_id": "88011",
+      "name": "Чеснок",
+      "price_line": "297,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Способ обработки": "Без обработки",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид овощей": "Чеснок",
+        "Сорт": "Без сорта",
+        "Вес": "100.0 г",
+        "Вид упаковки": "Полиэтиленовый пакет",
+        "Условия хранения": "При температуре от +2°С до +10°С",
+        "Срок хранения": "1 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Тип продукта: Свежие овощиБренд: Без брендаВид упаковки: ПакетСпособ обработки: Без обработкиВес, гр: 51 - 100",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 42,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2026-02-08",
+          "text": "Чеснок хороший*",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Нина",
+          "date": "2025-12-19",
+          "text": "Вяловатый",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2025-12-08",
+          "text": "Хороший чеснок",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg4MDExL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUxJTNBNDYuNDUzNzU5JTJCMDAlM0EwMC84ODAxMV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Зелень, салаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1125763-kinza-metro-chef-70-g-b3cf809",
+      "external_id": "1125763",
+      "name": "Кинза Metro Chef 70 г",
+      "price_line": "95,90 ₽ за 70 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Зелень",
+        "Вид": "Кинза",
+        "Вес": "70.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +2°С до +4°С",
+        "Срок хранения": "14 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: ПакетТип продукта: ЗеленьЗелень, травы: КинзаВес, гр: 51 - 100Салаты: КинзаБренд: METRO Chef",
+      "reviews_summary": {
+        "rating_value": 3.9,
+        "review_count": 20,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юэлинь",
+          "date": "2025-01-06",
+          "text": "Очень-очень горькая!!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Лидия",
+          "date": "2024-04-02",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Аревик",
+          "date": "2024-02-17",
+          "text": "Свежую кинзу привезли",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMjU3NjMvb3JpZ2luYWwvMS8yMDI1LTAyLTI1JTIwMTMlM0EwMyUzQTMyLjAwMzU2NCUyQjAwJTNBMDAvMTEyNTc2M18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Зелень, салаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/645480-sel-derey-stebel-700-g",
+      "external_id": "645480",
+      "name": "Сельдерей стебель ~700 г",
+      "price_line": "111,31 ₽ за 700 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Зелень",
+        "Вид": "Сельдерей",
+        "Вес": "700.0 г",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "4 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вес, гр: 501 - 700Салаты: СельдерейЗелень, травы: СельдерейБренд: Без брендаВид упаковки: Без упаковкиТип продукта: Зелень",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 17,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Светлана",
+          "date": "2026-02-27",
+          "text": "Стебли сельдерея свежие,хрустящие!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алла",
+          "date": "2026-02-24",
+          "text": "Горький",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2026-01-16",
+          "text": "Свежий сельдерей, большой пучок",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY0NTQ4MC9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E1MCUzQTU4LjgwMTEzNCUyQjAwJTNBMDAvNjQ1NDgwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Зелень, салаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19983-salat-trio-krasno-zelenyy-listovoy-v-gorshochke-1-sht-230cc8d",
+      "external_id": "19983",
+      "name": "Салат Трио красно-зеленый листовой в горшочке 1 шт",
+      "price_line": "145,00 ₽ за 100 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Салатная смесь",
+        "Вид": "Салат Саланова",
+        "Вес": "100.0 г",
+        "Вид упаковки": "Пластиковый пакет, Горшок",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "7 сут"
+      },
+      "description": "Салат Саланова - свежий, легкий в приготовлении салат с маленькими листьями, обладающими потрясающим вкусом. С помощью всего лишь одного разреза салат Саланова разделяется на многочисленные маленькие, готовые в пищу листья.Употребляйте свежий салат с различными заправками, чтобы попробовать настоящий вкус сладковатых листьев Используйте в качестве базовой составляющей для овощных салатов, например, с редисом, томатами или перцами. Салат Саланова очень красиво смотрится в горшке - декорируйте вашу кухню! Только держите горшок в прохладном освещенном месте. И вы всегда сможете отщипнуть несколько листиков для салата или бутерброда!",
+      "collections_line": "В подборках Бренд: Без брендаВид упаковки: ПакетВес, гр: 51 - 100Тип продукта: Салатная смесьСалаты: Саланова",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2026-04-22",
+          "text": "Вкусный ,красивый салат,но прислали несвежий.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алеся",
+          "date": "2023-01-12",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5OTgzL29yaWdpbmFsLzEvMjAyNS0xMi0xOSUyMDA3JTNBNDElM0ExNy4yMjE2MjclMkIwMCUzQTAwLzE5OTgzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Зелень, салаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/727770-shpinat-metro-chef-mini-125-g-edec489",
+      "external_id": "727770",
+      "name": "Шпинат Metro Chef мини 125 г",
+      "price_line": "184,00 ₽ за 125 г",
+      "composition": "Мини-шпинат",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Зелень",
+        "Вид": "Шпинат",
+        "Способ обработки": "Мытые",
+        "Вес": "125.0 г",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "При температуре от +1°С до +6°С",
+        "Срок хранения": "5 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: ЛотокСпособ обработки: МытыеТип продукта: ЗеленьСалаты: ШпинатВес, гр: 101 - 200Бренд: METRO Chef",
+      "reviews_summary": {
+        "rating_value": 4.3,
+        "review_count": 47,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Яна",
+          "date": "2026-04-02",
+          "text": "Отличный шпинат, свежий, целый, не вялый. Супер!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Надежда",
+          "date": "2026-03-22",
+          "text": "наисвежайший",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Леонид",
+          "date": "2024-05-10",
+          "text": "Заметно изменилось качество товара! Листья теперь свежие и хрустящие. Без гнилых, как раньше. Можно брать",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzcyNzc3MC9vcmlnaW5hbC8xLzIwMjUtMDItMjclMjAwOCUzQTU2JTNBMzIuMDkwNjUwJTJCMDAlM0EwMC83Mjc3NzBfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Зелень, салаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/10697-rozmarin-50-g-242b356",
+      "external_id": "10697",
+      "name": "Розмарин 50 г",
+      "price_line": "99,90 ₽ за 50 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Зелень",
+        "Вид": "Розмарин",
+        "Вес": "50.0 г",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "7 сут"
+      },
+      "description": "Свежие, слегка горьковатые листья розмарина источают чистый и яркий аромат, напоминающий сложную смесь камфары, эвкалипта, сосны и лимона. Розмарин входит в классические французские пряные смеси «травы Прованса» и «букет гарни», на его основе готовят ароматный уксус. Листья розмарина прекрасно сочетаются со всеми видами мяса. Его широко используют при мариновании свинины, баранины и крольчатины, чтобы отбить специфический, характерный для этих видов мяса запах и придать ему своеобразный «лесной» аромат дичи. Очень важно, что розмарин не теряет свой аромат при длительной тепловой обработке, поэтому его можно добавлять при жарке, тушении или запекании продуктов. Розмарин добавляют в соусы и супы, а особенно хорошо он подходит к блюдам из сыра. Несколько листочков розмарина можно добавить в десерт.",
+      "collections_line": "В подборках Вес, гр: До 50Зелень, травы: РозмаринБренд: Без брендаТип продукта: ЗеленьСалаты: Розмарин",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Евгений",
+          "date": "2024-04-06",
+          "text": "Свежий хороший",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2022-08-09",
+          "text": "Как будто с грядки. Добавляю при варке рыбного супа, при жарке мяса и рыбы в разогретое масло вместе с чесноком.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwNjk3L29yaWdpbmFsLzEvMjAyMi0wOC0yMlQxNCUzQTQ4JTNBMjYuNDg0MDAwJTJCMDAlM0EwMC8xMDY5N18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Зелень, салаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24036148-salat-latuk-metro-chef-75-g-dc0bac2",
+      "external_id": "24036148",
+      "name": "Салат Латук Metro Chef 75 г",
+      "price_line": "84,89 ₽ за 75 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Салат",
+        "Вид": "Салат Латук",
+        "Вес": "75.0 г",
+        "Вид упаковки": "Горшок",
+        "Условия хранения": "При температуре +4(±2)°С",
+        "Срок хранения": "8 сут"
+      },
+      "description": "Отличается ярким зеленым цветом и насыщенным сочным вкусом. Его нежные широкие листья имеют необычную гофрированную форму.Незаменимый ингредиент для приготовления салатов и закусок. Сочные листья не имеют ярко выраженного вкуса, поэтому отлично дополнят любые продукты.Листовой салат обладает низкой калорийностью и очень полезен для нашего организма. Он поможет укрепить иммунитет, очистить организм от шлаков и токсинов и устранить усталость.",
+      "collections_line": "В подборках Тип продукта: СалатСалаты: ЛатукВид упаковки: ГоршокБренд: METRO ChefВес, гр: 51 - 100",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2023-07-01",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2023-06-27",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MDM2MTQ4L29yaWdpbmFsLzEvMjAyNS0wMi0yNyUyMDA4JTNBNTUlM0E1NS42MDEzMjglMkIwMCUzQTAwLzI0MDM2MTQ4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Зелень, салаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1521917-kapusta-pekinskaya-kitayskaya-1-kg-0df9bbb",
+      "external_id": "1521917",
+      "name": "Капуста пекинская Китайская ~1 кг",
+      "price_line": "147,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Салат",
+        "Вид": "Капуста пекинская",
+        "Вес": "1.0 кг",
+        "Вид упаковки": "Полиэтиленовый пакет",
+        "Условия хранения": "При температуре +4(±2)°С",
+        "Срок хранения": "15 сут"
+      },
+      "description": "METRO Cash&amp;Carry; – это имя стоит за одной из величайших историй успеха в современной торговле. На протяжении почти более 50 лет компания предлагает профессиональным клиентам широчайший ассортимент товаров, специально подобранных для их нужд.",
+      "collections_line": "В подборках Вид упаковки: ПакетВес, гр: 701 - 1000Тип продукта: СалатСалаты: Капуста пекинскаяБренд: Без бренда",
+      "reviews_summary": {
+        "rating_value": 3.3,
+        "review_count": 66,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Светлана",
+          "date": "2026-03-07",
+          "text": "Капуста норм, но большой вилок...",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Валентина",
+          "date": "2025-12-28",
+          "text": "Вполне хорошая.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Мария",
+          "date": "2025-05-28",
+          "text": "Привезли чистую, вкусную, хрустящую капусту. Для салата идеально.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjE5MTcvb3JpZ2luYWwvMS8yMDI0LTA0LTAyVDA4JTNBNDIlM0EzNS41MDg0NzQlMkIwMCUzQTAwLzE1MjE5MTdfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Зелень, салаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/98090-imbir-koren-1a07ffa",
+      "external_id": "98090",
+      "name": "Имбирь корень",
+      "price_line": "569,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Способ обработки": "Без обработки",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид овощей": "Корень имбиря",
+        "Сорт": "Без сорта",
+        "Вес": "300.0 г",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "При температуре от +3°С до +8°С",
+        "Срок хранения": "1 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: Без брендаВид упаковки: Без упаковкиВес, гр: 201 - 300Способ обработки: Без обработкиТип продукта: Свежие овощи",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 25,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Алина",
+          "date": "2026-04-21",
+          "text": "Хороший имбирь, свежий!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2026-01-13",
+          "text": "очень мелкий",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Егор",
+          "date": "2024-11-03",
+          "text": "Привезли уже немного подсохший, а так отличный имбирь",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzk4MDkwL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUyJTNBMDIuMzgxMjM1JTJCMDAlM0EwMC85ODA5MF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Зелень, салаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1125766-ukrop-metro-chef-70-g-b3ab77a",
+      "external_id": "1125766",
+      "name": "Укроп Metro Chef 70 г",
+      "price_line": "59,91 ₽ за 70 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Зелень",
+        "Вид": "Укроп",
+        "Вес": "70.0 г",
+        "Вид упаковки": "Подложка",
+        "Условия хранения": "При температуре от +2°С до +4°С",
+        "Срок хранения": "7 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefВид упаковки: ПодложкаВес, гр: 51 - 100Салаты: УкропТип продукта: ЗеленьЗелень, травы: Укроп",
+      "reviews_summary": {
+        "rating_value": 4.1,
+        "review_count": 21,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Алина",
+          "date": "2025-04-14",
+          "text": "Это не укроп... Через пару дней в холодильнике как трава без запаха и вкуса.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2025-04-03",
+          "text": "Привезли очень хороший свежий укроп, покупкой довольна",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2024-05-12",
+          "text": "Мне привезли свежий. Спасибо!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMjU3NjYvb3JpZ2luYWwvMS8yMDI1LTAyLTI1JTIwMTMlM0EwMyUzQTQ5LjQ1NjI3OCUyQjAwJTNBMDAvMTEyNTc2Nl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Зелень, салаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1125764-petrushka-metro-chef-70-g-44fb0de",
+      "external_id": "1125764",
+      "name": "Петрушка METRO Chef 70 г",
+      "price_line": "59,91 ₽ за 70 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Зелень",
+        "Вид": "Петрушка",
+        "Способ обработки": "Резаные",
+        "Вес": "70.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +2°С до +4°С",
+        "Срок хранения": "7 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Способ обработки: РезаныеТип продукта: ЗеленьСалаты: ПетрушкаБренд: METRO ChefВес, гр: 51 - 100Зелень, травы: ПетрушкаВид упаковки: Пакет",
+      "reviews_summary": {
+        "rating_value": 3.4,
+        "review_count": 10,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Яна",
+          "date": "2024-12-17",
+          "text": "Впервые такое вижу, чтобы пол пачки было из одних стеблей без листочков",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-07",
+          "text": "Зелень идеальная!!!!! Просто восторг! ❤️",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Лидия",
+          "date": "2024-04-02",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMjU3NjQvb3JpZ2luYWwvMS8yMDI1LTAyLTI1JTIwMTMlM0EwMyUzQTM1Ljg5NzkyNyUyQjAwJTNBMDAvMTEyNTc2NF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Зелень, салаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19261951-bazilik-zelenyy-v-gorshochke-100-g-d9a3a1a",
+      "external_id": "19261951",
+      "name": "Базилик зеленый в горшочке 100 г",
+      "price_line": "229,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Зелень",
+        "Вид": "Базилик",
+        "Вес": "100.0 г",
+        "Вид упаковки": "Горшок",
+        "Условия хранения": "При температуре от +3°С до +6°С",
+        "Срок хранения": "10 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Салаты: БазиликЗелень, травы: БазиликБренд: Без брендаВид упаковки: ГоршокВес, гр: 51 - 100Тип продукта: Зелень",
+      "reviews_summary": {
+        "rating_value": 3.4,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Лариса",
+          "date": "2023-07-11",
+          "text": "Свежий, листики не мятые, прекрасный товар. Спасибо за аккуратную упаковку👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ксения",
+          "date": "2023-06-16",
+          "text": "Если бы я знала, то выбрала бы соседний без горшочка по той же цене, очень расстроена",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Екатерина",
+          "date": "2023-05-11",
+          "text": "Вес в горшке 75г , без горшка 17г . Совсем мало зелени , ничего общего с фото в карточке",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5MjYxOTUxL29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDIwJTNBNDElM0EyNC4zOTE2NTUlMkIwMCUzQTAwLzE5MjYxOTUxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Зелень, салаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/773363-salatnaya-smes-metro-chef-mesklam-125-g-5cfc0b6",
+      "external_id": "773363",
+      "name": "Салатная смесь Metro Chef Месклам 125 г",
+      "price_line": "179,00 ₽ за 125 г",
+      "composition": "Рукола; Шпинат; Мангольд красный; Мангольд зеленый",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Салатная смесь",
+        "Вид": "Салат Месклам",
+        "Способ обработки": "Мытые",
+        "Вес": "125.0 г",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "При температуре от +1°С до +6°С",
+        "Срок хранения": "5 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Салаты: Салат МескламВид упаковки: ЛотокСпособ обработки: МытыеТип продукта: Салатная смесьБренд: METRO ChefВес, гр: 101 - 200",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 18,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2026-03-17",
+          "text": "Салат шикарный, свежий, зелёный, долго не вянет, много шпината.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Рената",
+          "date": "2026-02-03",
+          "text": "Вкусная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2025-08-14",
+          "text": "Спасибо за отличную продукцию!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzc3MzM2My9vcmlnaW5hbC8xLzIwMjUtMDItMjclMjAwOCUzQTU4JTNBMzIuNTE3NjgwJTJCMDAlM0EwMC83NzMzNjNfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Зелень, салаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19261958-myata-v-gorshochke-100-g-51b554e",
+      "external_id": "19261958",
+      "name": "Мята в горшочке 100 г",
+      "price_line": "104,99 ₽ за 100 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Зелень",
+        "Вид": "Мята",
+        "Вес": "100.0 г",
+        "Вид упаковки": "Горшок",
+        "Условия хранения": "При температуре 0°С до +6°С",
+        "Срок хранения": "10 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Салаты: МятаЗелень, травы: МятаБренд: Без брендаВид упаковки: ГоршокВес, гр: 51 - 100Тип продукта: Зелень",
+      "reviews_summary": {
+        "rating_value": 2.8,
+        "review_count": 4,
+        "best_rating": 3,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Оксана",
+          "date": "2023-12-28",
+          "text": "То, что на изображении картинки и тот куцый кустик что привезли совсем не совпадают",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2023-09-08",
+          "text": "По факту вместо 100 гр привезли, 66 гр и это вместе землёй и горшочком. Одну длинную веточку",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Галина",
+          "date": "2023-07-18",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5MjYxOTU4L29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDIwJTNBNDAlM0E0Ny42ODkyNTklMkIwMCUzQTAwLzE5MjYxOTU4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Зелень, салаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/40115716-salat-vyborzhets-salanova-kudryavyy-v-gorshochke-90-g",
+      "external_id": "40115716",
+      "name": "Салат Выборжец Саланова кудрявый в горшочке 90 г",
+      "price_line": "229,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Зелень",
+        "Вид": "Салат Саланова",
+        "Вес": "90.0 г",
+        "Категория продукта": "Фермерский продукт",
+        "Вид упаковки": "Полиэтиленовый пакет",
+        "Условия хранения": "при температуре от 2°С до +6°С",
+        "Срок хранения": "14 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: ПакетБренд: ВыборжецВес, гр: 51 - 100Тип продукта: ЗеленьСалаты: Саланова",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQwMTE1NzE2L29yaWdpbmFsLzEvMjAyNS0wMS0xNiUyMDE2JTNBMjAlM0EwNy45OTU4NzYlMkIwMCUzQTAwLzQwMTE1NzE2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Зелень, салаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/45441-salat-romano-100-g-09bad5f",
+      "external_id": "45441",
+      "name": "Салат Романо 100 г",
+      "price_line": "199,00 ₽ за 100 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Салат",
+        "Вид": "Салат Романо",
+        "Вес": "100.0 г",
+        "Условия хранения": "При температуре 0°С до +1°С",
+        "Срок хранения": "6 сут"
+      },
+      "description": "Романо смело можно приправлять острыми уксусными или йогуртными соусами с добавлением чеснока и пряных трав. Прекрасно сочетаются хрустящие листья романо как с мягкими сырами, так и со сложными мясными закусками. Любое блюдо смогут заметно освежить сочность и нежный ореховый вкус листьев романо. Если салат немного отварить и добавить в суп-пюре, то его невозможно будет отличить от спаржи. В химическом составе салата содержатся витамины: Е, А, К, В1, В2, В5, В6, Н, РР, фолиевая и аскорбиновая кислоты, бета-каротин и холин, а также такие минеральные вещества как: селен, магний, железо, натрий, марганец,калий, цинк, фосфор и кальций. Недаром раньше романо использовался лишь в лечебных целях, его полезные свойства обусловлены богатым химическим составом. Польза романо заключается в его способности нормализовать работу сердечно-сосудистой системы организма человека, уровень гемоглобина крови, артериальное давление, уменьшать отложение вредных солей. Употребление салата романо способствует нормализации водно-солевого баланса человеческого организма, благодаря минимальной калорийности незаменим при диетах.",
+      "collections_line": "В подборках Вес, гр: 51 - 100Тип продукта: СалатСалаты: РоманоБренд: Без бренда",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Андрей",
+          "date": "2026-02-10",
+          "text": "Хороший салат",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-07-03",
+          "text": "Не 100гр, а 300гр, хороший",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ1NDQxL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTM0JTNBMDkuNTI3MTU4JTJCMDAlM0EwMC80NTQ0MV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Зелень, салаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/727771-salat-rukola-metro-chef-125-g-a70f036",
+      "external_id": "727771",
+      "name": "Салат Рукола Metro Chef 125 г",
+      "price_line": "139,00 ₽ за 125 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Салат",
+        "Вид": "Салат Рукола",
+        "Вес": "125.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +1°С до +6°С",
+        "Срок хранения": "5 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefСалаты: РуколаВид упаковки: ПакетВес, гр: 101 - 200Тип продукта: Салат",
+      "reviews_summary": {
+        "rating_value": 3.6,
+        "review_count": 67,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2026-04-05",
+          "text": "Привозят постоянно Руколу и шпинат от Меtro Chef. Качество хорошее. Рекомендую однозначно.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2025-09-06",
+          "text": "Ужасная в какую то черную точку все",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Евгений",
+          "date": "2025-06-29",
+          "text": "Чистая зелень без сорной травы, вкус приятный, конденсата ни разу не было.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzcyNzc3MS9vcmlnaW5hbC8xLzIwMjUtMDItMjclMjAwOCUzQTU1JTNBNDUuMjMxMzU2JTJCMDAlM0EwMC83Mjc3NzFfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Зелень, салаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/130080-chesnok-ranniy-05fbebc",
+      "external_id": "130080",
+      "name": "Чеснок ранний",
+      "price_line": "229,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Способ обработки": "Без обработки",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид овощей": "Чеснок",
+        "Сорт": "Без сорта",
+        "Вес": "100.0 г",
+        "Особенности": "Молодой",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "При температуре от +2°С до +16°С",
+        "Срок хранения": "30 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Тип продукта: Свежие овощиСпособ обработки: Без обработкиОсобенности: МолодыеБренд: Без брендаВид упаковки: Без упаковкиВес, гр: 51 - 100",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 31,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Светлана",
+          "date": "2025-08-26",
+          "text": "Хороший чеснок!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Аминат",
+          "date": "2025-08-14",
+          "text": "Классный чеснок. Очень резкий. Какой и должен быть настоящий чеснок,,🔥",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Софья",
+          "date": "2025-07-19",
+          "text": "Качество отвратительное",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzMDA4MC9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E0MSUzQTEyLjM4NzIyNCUyQjAwJTNBMDAvMTMwMDgwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Зелень, салаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/134905-redis-ranniy-500-g-e133e48",
+      "external_id": "134905",
+      "name": "Редис ранний 500 г",
+      "price_line": "99,90 ₽ за 500 г",
+      "composition": null,
+      "general_info": {
+        "Способ обработки": "Без обработки",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид овощей": "Редис",
+        "Разновидность": "Красный",
+        "Сорт": "Без сорта",
+        "Вес": "500.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +3°С до +8°С",
+        "Срок хранения": "10 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: ПакетВес, гр: 401 - 500Тип продукта: Свежие овощиСпособ обработки: Без обработкиБренд: Без бренда",
+      "reviews_summary": {
+        "rating_value": 1.7,
+        "review_count": 3,
+        "best_rating": 3,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Мария",
+          "date": "2022-12-04",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елизавета",
+          "date": "2022-10-16",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNDkwNS9vcmlnaW5hbC8xLzIwMjItMDgtMjNUMDklM0EyMiUzQTQ3Ljk5NDAwMCUyQjAwJTNBMDAvMTM0OTA1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Зелень, салаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1125765-luk-zelenyy-metro-chef-70-g-97af82e",
+      "external_id": "1125765",
+      "name": "Лук зеленый Metro Chef 70 г",
+      "price_line": "229,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Зелень",
+        "Вид": "Лук зелёный",
+        "Вес": "70.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +2°С до +4°С",
+        "Срок хранения": "7 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefВид упаковки: ПакетВес, гр: 51 - 100Зелень, травы: Лук зеленыйТип продукта: ЗеленьСалаты: Лук зелёный",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 18,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2024-06-05",
+          "text": "Свежий цвет и запах",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Любовь",
+          "date": "2024-05-12",
+          "text": "Весь лук хороший, ничего не выкинула",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2023-12-29",
+          "text": "Ужасный лук! Весь желтый, поломаный, на выброс!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMjU3NjUvb3JpZ2luYWwvMS8yMDI1LTAyLTI1JTIwMTMlM0EwMyUzQTQyLjg3MzM2NyUyQjAwJTNBMDAvMTEyNTc2NV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Зелень, салаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

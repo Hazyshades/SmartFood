@@ -1,0 +1,11 @@
+2026/04/27-13:29:42.468 2464 Reusing MANIFEST C:\github\0. Main\SmartFood\.kuper_browser_profile_edge\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/04/27-13:29:42.469 2464 Recovering log #3
+2026/04/27-13:29:42.470 2464 Level-0 table #3: started
+2026/04/27-13:29:42.474 2464 Level-0 table #3: 682121 bytes OK
+2026/04/27-13:29:42.474 2464 Recovering log #4
+2026/04/27-13:29:42.474 2464 Reusing old log C:\github\0. Main\SmartFood\.kuper_browser_profile_edge\Default\EdgeCoupons/coupons_data.db/000004.log 
+2026/04/27-13:29:42.476 2464 Delete type=0 #3
+2026/04/27-13:29:42.476 2464 Delete type=2 #5
+2026/04/27-13:29:42.630 5b54 Level-0 table #6: started
+2026/04/27-13:29:42.632 5b54 Level-0 table #6: 682224 bytes OK
+2026/04/27-13:29:42.634 5b54 Delete type=0 #4

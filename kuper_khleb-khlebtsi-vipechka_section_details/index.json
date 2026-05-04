@@ -1,0 +1,54 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "section": "Хлеб, хлебцы, выпечка",
+    "fetched_at": "2026-05-02T09:55:16.556792+00:00"
+  },
+  "summary": {
+    "categories": 5,
+    "items_by_category_sum": 0,
+    "unique_product_urls": 0
+  },
+  "categories": [
+    {
+      "name": "Собственное производство",
+      "slug": "proizvodstvo-sobstvennoe",
+      "url": "https://kuper.ru/categories/proizvodstvo-sobstvennoe",
+      "file": "C:/github/0. Main/SmartFood/kuper_khleb-khlebtsi-vipechka_section_details/proizvodstvo-sobstvennoe.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Хлеб, лаваш, лепешки",
+      "slug": "khleb-lavash-lepeshki",
+      "url": "https://kuper.ru/categories/khleb-lavash-lepeshki",
+      "file": "C:/github/0. Main/SmartFood/kuper_khleb-khlebtsi-vipechka_section_details/khleb-lavash-lepeshki.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Хлебцы, тарталетки",
+      "slug": "khlebtsi-tartaletki",
+      "url": "https://kuper.ru/categories/khlebtsi-tartaletki",
+      "file": "C:/github/0. Main/SmartFood/kuper_khleb-khlebtsi-vipechka_section_details/khlebtsi-tartaletki.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Круассаны, пироги, выпечка",
+      "slug": "kruassani-pirogi-vipechka",
+      "url": "https://kuper.ru/categories/kruassani-pirogi-vipechka",
+      "file": "C:/github/0. Main/SmartFood/kuper_khleb-khlebtsi-vipechka_section_details/kruassani-pirogi-vipechka.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Сушки, сухари, соломка",
+      "slug": "sushki-sukhari-solomka",
+      "url": "https://kuper.ru/categories/sushki-sukhari-solomka",
+      "file": "C:/github/0. Main/SmartFood/kuper_khleb-khlebtsi-vipechka_section_details/sushki-sukhari-solomka.json",
+      "items": 0,
+      "done": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Овощные консервы, грибы",
+    "slug": "ovoshchnie-konservi-gribi"
+  },
+  {
+    "name": "Кукуруза, горошек, фасоль",
+    "slug": "kukuruza-goroshek-fasol"
+  },
+  {
+    "name": "Оливки, маслины, каперсы",
+    "slug": "olivki-maslini-kapersi"
+  },
+  {
+    "name": "Рыбные консервы",
+    "slug": "ribnie-konservi"
+  },
+  {
+    "name": "Консервированные фрукты, компоты",
+    "slug": "konservirovannie-frukti-kompoti"
+  },
+  {
+    "name": "Варенья, джемы, конфитюры",
+    "slug": "varene-dzhem-konfityury"
+  }
+]

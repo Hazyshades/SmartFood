@@ -1,0 +1,1398 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/myaso",
+    "fetched_at": "2026-05-04T02:56:04.251249+00:00"
+  },
+  "section": {
+    "slug": "myaso-ptitsa",
+    "name": "Мясо, птица"
+  },
+  "category": {
+    "slug": "myaso",
+    "name": "Мясо",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Мясо, птица",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Мясо"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/25874332-sheya-svinaya-bez-kosti-agroeko-ohlazhdennaya-3-kg",
+      "external_id": "25874332",
+      "name": "Шея свиная без кости Агроэко охлажденная ~3 кг",
+      "price_text": "Цена за 1 шт.1 587,00 ₽",
+      "old_price_text": "Цена за 1 шт.1 587,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1ODc0MzMyL29yaWdpbmFsLzEvMjAyNS0xMC0xMyUyMDE1JTNBNDIlM0E0OS40MjU3NzElMkIwMCUzQTAwLzI1ODc0MzMyXzEuanBn.avif",
+      "card_text": "4,4\n40\nШея свиная без кости Агроэко охлажденная ~3 кг\n3 кг\nЦена за 1 шт.\n1 587,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15075-rebra-svinye-miratorg-delikatesnye-ohlazhdennye-650-g-d0aa74a",
+      "external_id": "15075",
+      "name": "Ребра свиные Мираторг Деликатесные охлажденные ~650 г",
+      "price_text": "Цена за 1 шт.389,36 ₽",
+      "old_price_text": "Цена за 1 шт.389,36 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDc1L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQyJTNBMjAuNzY2Mzc3JTJCMDAlM0EwMC8xNTA3NV8xLmpwZw==.avif",
+      "card_text": "4,4\n49\nРебра свиные Мираторг Деликатесные охлажденные ~650 г\n650 г\nЦена за 1 шт.\n389,36 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15097-vyrezka-svinaya-bez-kosti-miratorg-ohlazhdennaya-3-kg-461e0f9",
+      "external_id": "15097",
+      "name": "Вырезка свиная без кости Мираторг охлажденная ~3 кг",
+      "price_text": "Цена за 1 шт.1 647,00 ₽",
+      "old_price_text": "Цена за 1 шт.1 647,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDk3L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQyJTNBMjIuNjQ0NDExJTJCMDAlM0EwMC8xNTA5N18xLmpwZw==.avif",
+      "card_text": "4,7\n142\nВырезка свиная без кости Мираторг охлажденная ~3 кг\n3 кг\nЦена за 1 шт.\n1 647,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1424159-sheyka-svinaya-ostankino-narezannaya-ohlazhdennaya-1-3-kg",
+      "external_id": "1424159",
+      "name": "Шейка свиная Останкино нарезанная охлажденная ~1,3 кг",
+      "price_text": "Цена без скидки за 1 шт.1 116,70 ₽Цена со скидкой за 1 шт.830,70 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.830,70 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0MjQxNTkvb3JpZ2luYWwvMS8yMDI0LTA0LTAyVDA4JTNBNDElM0E0Mi40OTA4MDQlMkIwMCUzQTAwLzE0MjQxNTlfMS5qcGc=.avif",
+      "card_text": "4,5\n28\nСкидка\n-26%\nШейка свиная Останкино нарезанная охлажденная ~1,3 кг\n1,22 кг\nЦена без скидки за 1 шт.\n1 116,70 ₽\nЦена со скидкой за 1 шт.\n830,70 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/921159-golyashka-govyazh-ya-beskostnaya-zarechnoe-ohlazhdennaya-2-35-kg-3580a5b",
+      "external_id": "921159",
+      "name": "Голяшка говяжья бескостная Заречное охлажденная ~2,35 кг",
+      "price_text": "Цена за 1 шт.1 898,10 ₽",
+      "old_price_text": "Цена за 1 шт.1 898,10 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzkyMTE1OS9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E1MSUzQTUyLjk3ODUzNyUyQjAwJTNBMDAvOTIxMTU5XzEuanBn.avif",
+      "card_text": "4,5\n54\nГоляшка говяжья бескостная Заречное охлажденная ~2,35 кг\n2,35 кг\nЦена за 1 шт.\n1 898,10 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19517485-rebryshki-iz-koreyki-svinye-cherkizovo-ohlazhdennye-600-g-5c321f6",
+      "external_id": "19517485",
+      "name": "Ребрышки из корейки свиные Черкизово охлажденные ~600 г",
+      "price_text": "Цена за 1 шт.358,20 ₽",
+      "old_price_text": "Цена за 1 шт.358,20 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NTE3NDg1L29yaWdpbmFsLzEvMjAyNi0wMi0yOCUyMDIwJTNBNDYlM0ExMS44ODI2NDclMkIwMCUzQTAwLzE5NTE3NDg1XzEuanBn.avif",
+      "card_text": "5\n6\nРебрышки из корейки свиные Черкизово охлажденные ~600 г\n600 г\nЦена за 1 шт.\n358,20 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19858592-telyatina-dlya-bul-ona-metro-chef-fermerskaya-ohlazhdennaya-600-g",
+      "external_id": "19858592",
+      "name": "Телятина для бульона METRO Chef фермерская охлажденная ~600...",
+      "price_text": "Цена за 1 шт.831,71 ₽",
+      "old_price_text": "Цена за 1 шт.831,71 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5ODU4NTkyL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0E1MC43ODU4NDYlMkIwMCUzQTAwLzE5ODU4NTkyXzEuanBn.avif",
+      "card_text": "4,6\n13\nТелятина для бульона METRO Chef фермерская охлажденная ~600...\n600 г\nЦена за 1 шт.\n831,71 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22440325-rebryshki-svinye-miratorg-ohlazhdennye-1-3-kg",
+      "external_id": "22440325",
+      "name": "Ребрышки свиные Мираторг охлажденные ~1,3 кг",
+      "price_text": "Цена за 1 шт.765,71 ₽",
+      "old_price_text": "Цена за 1 шт.765,71 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyNDQwMzI1L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQ1JTNBMjkuNDIwODQ2JTJCMDAlM0EwMC8yMjQ0MDMyNV8xLmpwZw==.avif",
+      "card_text": "4,6\n12\nРебрышки свиные Мираторг охлажденные ~1,3 кг\n1,3 кг\nЦена за 1 шт.\n765,71 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/46304028-grudinka-telyach-ya-na-kosti-metro-chef-ohlazhdyonnaya-800-g-0c9aa78",
+      "external_id": "46304028",
+      "name": "Грудинка телячья на кости METRO Chef охлаждённая ~800 г",
+      "price_text": "Цена за 1 шт.896,80 ₽",
+      "old_price_text": "Цена за 1 шт.896,80 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2MzA0MDI4L29yaWdpbmFsLzEvMjAyNS0wNC0yNSUyMDEzJTNBMTIlM0E0MS4xNDcwMjclMkIwMCUzQTAwLzQ2MzA0MDI4XzEuanBn.avif",
+      "card_text": "мало оценок\nГрудинка телячья на кости METRO Chef охлаждённая ~800 г\n800 г\nЦена за 1 шт.\n896,80 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15571485-bekon-svinoy-bez-shkury-blizhnie-gorki-dlya-zharki-ohlazhdennyy-260-g-c69bb4a",
+      "external_id": "15571485",
+      "name": "Бекон свиной без шкуры Ближние Горки для жарки охлажденный...",
+      "price_text": "Цена без скидки за 1 шт.239,00 ₽Цена со скидкой за 1 шт.159,01 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.159,01 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NTcxNDg1L29yaWdpbmFsLzEvMjAyNi0wNC0wNyUyMDE1JTNBMjclM0EzOC44MTk2OTMlMkIwMCUzQTAwLzE1NTcxNDg1XzEuanBn.avif",
+      "card_text": "4,2\n4\nСкидка\n-33%\nБекон свиной без шкуры Ближние Горки для жарки охлажденный...\n260 г\nЦена без скидки за 1 шт.\n239,00 ₽\nЦена со скидкой за 1 шт.\n159,01 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/17036794-karbonad-svinoy-bez-kosti-miratorg-ohlazhdennyy-2-5-kg-b9378fb",
+      "external_id": "17036794",
+      "name": "Карбонад свиной без кости Мираторг охлажденный ~2,5 кг",
+      "price_text": "Цена за 1 шт.1 122,50 ₽",
+      "old_price_text": "Цена за 1 шт.1 122,50 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3MDM2Nzk0L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQzJTNBMjcuMDUzMjY3JTJCMDAlM0EwMC8xNzAzNjc5NF8xLmpwZw==.avif",
+      "card_text": "4,4\n54\nКарбонад свиной без кости Мираторг охлажденный ~2,5 кг\n2,5 кг\nЦена за 1 шт.\n1 122,50 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/28161623-eskalop-svinoy-metro-chef-beskostnyy-ohlazhdennyy-600-g-f57435c",
+      "external_id": "28161623",
+      "name": "Эскалоп свиной METRO Chef бескостный охлажденный 600 г",
+      "price_text": "Цена за 1 шт.429,00 ₽",
+      "old_price_text": "Цена за 1 шт.429,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4MTYxNjIzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0E0My42OTM4NzElMkIwMCUzQTAwLzI4MTYxNjIzXzEuanBn.avif",
+      "card_text": "4,9\n5\nЭскалоп свиной METRO Chef бескостный охлажденный 600 г\n600 г\nЦена за 1 шт.\n429,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/184164-lopatka-svinaya-bez-kosti-miratorg-ohlazhdennaya-7-kg-3c40a77",
+      "external_id": "184164",
+      "name": "Лопатка свиная без кости Мираторг охлажденная ~7 кг",
+      "price_text": "Цена за 1 шт.2 299,99 ₽",
+      "old_price_text": "Цена за 1 шт.2 299,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4NDE2NC9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E0MyUzQTQ4LjczNjQwNCUyQjAwJTNBMDAvMTg0MTY0XzEuanBn.jpg",
+      "card_text": "4\n89\nЛопатка свиная без кости Мираторг охлажденная ~7 кг\n7 кг\nЦена за 1 шт.\n2 299,99 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/43451-okorok-svinoy-bez-kosti-miratorg-ohlazhdennyy-9-kg-cee39df",
+      "external_id": "43451",
+      "name": "Окорок свиной без кости Мираторг охлажденный ~9 кг",
+      "price_text": "Цена за 1 шт.3 049,83 ₽",
+      "old_price_text": "Цена за 1 шт.3 049,83 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQzNDUxL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUwJTNBMjUuNjIwODQ0JTJCMDAlM0EwMC80MzQ1MV8xLmpwZw==.jpg",
+      "card_text": "4,8\n91\nОкорок свиной без кости Мираторг охлажденный ~9 кг\n9 кг\nЦена за 1 шт.\n3 049,83 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/28158189-sheya-svinaya-beskostnaya-steyki-metro-chef-ohlazhdennaya-600-g-1130d17",
+      "external_id": "28158189",
+      "name": "Шея свиная бескостная стейки METRO Chef охлажденная 600 г",
+      "price_text": "Цена за 1 шт.437,00 ₽",
+      "old_price_text": "Цена за 1 шт.437,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4MTU4MTg5L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0EwMC41OTQ2MzMlMkIwMCUzQTAwLzI4MTU4MTg5XzEuanBn.jpg",
+      "card_text": "4,7\n10\nШея свиная бескостная стейки METRO Chef охлажденная 600 г\n600 г\nЦена за 1 шт.\n437,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/75530-ragu-govyazhie-miratorg-zamorozhennoe-1-kg-4dd536c",
+      "external_id": "75530",
+      "name": "Рагу говяжье Мираторг замороженное 1 кгЗаморозка",
+      "price_text": "Цена за 1 шт.122,00 ₽",
+      "old_price_text": "Цена за 1 шт.122,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzc1NTMwL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTM1JTNBNDcuMjg5NTgxJTJCMDAlM0EwMC83NTUzMF8xLmpwZw==.jpg",
+      "card_text": "2,4\n68\nРагу говяжье Мираторг замороженное 1 кг\nЗаморозка\n1 кг\nЦена за 1 шт.\n122,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/25874332-sheya-svinaya-bez-kosti-agroeko-ohlazhdennaya-3-kg",
+      "external_id": "25874332",
+      "name": "Шея свиная без кости Агроэко охлажденная ~3 кг",
+      "price_line": "1 587,00 ₽ за 3 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид мяса": "Свинина",
+        "Часть туши": "Шея",
+        "Структура": "Без кости",
+        "Вес": "3.0 кг",
+        "Режим хранения": "Охлажденные",
+        "Вид упаковки": "Вакуумная упаковка",
+        "Условия хранения": "При температуре от -1,5°С до +4°С",
+        "Срок хранения": "5 сут"
+      },
+      "description": "Шейка свиная — это прекрасное сочетание нежного деликатесного мяса и незначительного количества жира. Шейка АГРОЭКО аккуратно оформлена, зачищена от излишков шпика, имеет насыщенный мясной вкус и плотную структуру. Хорошая комбинация мышечной и жировой ткани делает эту часть туши мягкой и вкусной в процессе приготовления. Шейку жарят и запекают, а также из этого отруба получается идеально сочный шашлык.",
+      "collections_line": "В подборках Вид упаковки: ВакуумнаяВес, гр: 2001 - 3000Вид мяса: СвининаРежим хранения: В холодильникеТип разделки: КрупнокусковоеБренд: АгроэкоКалорийность на 100 гр, ккал: 301 - 400Структура: Без костиЧасть туши: Шея",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 40,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2026-04-22",
+          "text": "Это не шея. Мясо сухое",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2026-04-18",
+          "text": "Очень хорошее мясо! Заказываю в третий раз.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алексей",
+          "date": "2026-04-07",
+          "text": "Привезли, хороший кусок, не сильно жирный, повненький . запах нормальных",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1ODc0MzMyL29yaWdpbmFsLzEvMjAyNS0xMC0xMyUyMDE1JTNBNDIlM0E0OS40MjU3NzElMkIwMCUzQTAwLzI1ODc0MzMyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Мясо"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15075-rebra-svinye-miratorg-delikatesnye-ohlazhdennye-650-g-d0aa74a",
+      "external_id": "15075",
+      "name": "Ребра свиные Мираторг Деликатесные охлажденные ~650 г",
+      "price_line": "389,36 ₽ за 650 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид мяса": "Свинина",
+        "Часть туши": "Рёбра",
+        "Структура": "На кости",
+        "Вес": "650.0 г",
+        "Режим хранения": "Охлажденные",
+        "Категория мясного продукта": "Категория А",
+        "Особенности": "Без гормонов",
+        "Вид упаковки": "Вакуумная упаковка",
+        "Условия хранения": "При температуре от -1°С до +4°С",
+        "Срок хранения": "17 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +1°С до +6°С",
+        "Срок хранения 2": "24 ч"
+      },
+      "description": "Ребрышки Мираторг Деликатесные свиные охлажденные с насыщенной мясной прослойкой — невероятно аппетитный продукт. Их можно подавать как самостоятельное блюдо, так и делать на их основе наваристые соусы, невероятно вкусный плов, добавлять их в солянки, борщи и другие первые блюда. С ребрышками отлично сочетаются самые различные гарниры, будь то гречка, картофельное пюре, рис или пшеничная, перловая каши. А свежие или тушеные овощи станут идеальным компаньоном этого продукта. Способ приготовления также зависит только от вкуса и выбора кулинара. Мясо можно зажарить на сковороде или запечь на гриле. Продукт высшего сорта отличается качеством и прекрасными вкусовыми характеристиками. Подают блюда из ребрышек к столу с зеленью, соусом и другими приправами.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 301 - 400Вес, гр: 501 - 700Вид мяса: СвининаЧасть туши: РебраКатегория мясного продукта: Категория АВид упаковки: ВакуумнаяРежим хранения: В холодильникеСтруктура: На костиТип разделки: КрупнокусковоеБренд: Мираторг",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 49,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2025-04-01",
+          "text": "Покупала раньше-были нормальные. Этот раз привезли очень-очень жирные, срезала жир , остались только кости. Очень жаль.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Людмила",
+          "date": "2025-01-17",
+          "text": "Всё супер",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2024-10-31",
+          "text": "Очень вкусные ребра.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDc1L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQyJTNBMjAuNzY2Mzc3JTJCMDAlM0EwMC8xNTA3NV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Мясо"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15097-vyrezka-svinaya-bez-kosti-miratorg-ohlazhdennaya-3-kg-461e0f9",
+      "external_id": "15097",
+      "name": "Вырезка свиная без кости Мираторг охлажденная ~3 кг",
+      "price_line": "1 647,00 ₽ за 3 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид мяса": "Свинина",
+        "Часть туши": "Вырезка",
+        "Структура": "Без кости",
+        "Вес": "3.0 кг",
+        "Режим хранения": "Охлажденные",
+        "Категория мясного продукта": "Категория А",
+        "Особенности": "Без гормонов",
+        "Вид упаковки": "Вакуумная упаковка",
+        "Условия хранения": "При температуре от -1°С до +4°С",
+        "Срок хранения": "23 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +1°С до +6°С",
+        "Срок хранения 2": "2 сут"
+      },
+      "description": "Вырезка свиная Мираторг охлажденная. Полуфабрикат мясной из свинины крупнокусковой бескостный категории А.",
+      "collections_line": "В подборках Вид упаковки: ВакуумнаяВес, гр: 2001 - 3000Вид мяса: СвининаТип разделки: КрупнокусковоеКатегория мясного продукта: Категория АКалорийность на 100 гр, ккал: 100 - 200Режим хранения: В холодильникеСтруктура: Без костиЧасть туши: ВырезкаБренд: Мираторг",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 142,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Анастасия",
+          "date": "2026-04-02",
+          "text": "Очень любим эту вырезку, вкусная нежная и удобно резать",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Никитченко",
+          "date": "2026-03-27",
+          "text": "У меня попались крупные вырезки, но, к сожалению, они пахнут уксусом",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2026-03-12",
+          "text": "Хорошее мясо купила со скидкой.Порезано удобно,пополам и в холодильник.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDk3L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQyJTNBMjIuNjQ0NDExJTJCMDAlM0EwMC8xNTA5N18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Мясо"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1424159-sheyka-svinaya-ostankino-narezannaya-ohlazhdennaya-1-3-kg",
+      "external_id": "1424159",
+      "name": "Шейка свиная Останкино нарезанная охлажденная ~1,3 кг",
+      "price_line": "830,70 ₽ за 1,22 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид мяса": "Свинина",
+        "Часть туши": "Шея",
+        "Структура": "Без кости",
+        "Вес": "1.22 кг",
+        "Режим хранения": "Охлажденные",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "при температуре от 0°С до +4°С",
+        "Срок хранения": "7 сут"
+      },
+      "description": "Акционерное общество «Останкинский мясоперерабатывающий комбинат» (АО «ОМПК») — ведущий производитель продуктов мясопереработки и полуфабрикатов в центральной России. Предприятие основано в 1954 году. На сегодняшний день «Останкинский мясоперерабатывающий комбинат» — это процветающее предприятие, которое входит в ТОП самых успешных компаний России. «Останкино» принадлежат 16 торговых домов, фирменные магазины в Москве и один из самых современных свинокомплексов в стране. На комбинате (выпускающем 680 тонн продукции в сутки!) работает более 9000 сотрудников, каждый из которых является профессионалом своего дела. Все производственные мощности снабжены новейшим немецким и австрийским оборудованием. Совокупность этих факторов позволяет «Останкино» придерживаться международных стандартов в производстве продукции, которая благодаря своему качеству, натуральности и вкусу пользуется признанием среди покупателей.",
+      "collections_line": "В подборках Вес, гр: 1001 - 1500Вид мяса: СвининаРежим хранения: В холодильникеСтруктура: Без костиЧасть туши: ШеяТип разделки: КрупнокусковоеБренд: ОстанкиноВид упаковки: ЛотокКалорийность на 100 гр, ккал: 301 - 400",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 28,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Марина",
+          "date": "2025-08-27",
+          "text": "Брала На мясо по французки , вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2025-01-10",
+          "text": "Много раз брала такие стейки! Очень свежее, сочное мясо и главное не жирное",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Сергей",
+          "date": "2024-11-18",
+          "text": "Мне понравились стейки , не резина , свежие , кайф , буду брать ещё",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0MjQxNTkvb3JpZ2luYWwvMS8yMDI0LTA0LTAyVDA4JTNBNDElM0E0Mi40OTA4MDQlMkIwMCUzQTAwLzE0MjQxNTlfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Мясо"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/921159-golyashka-govyazh-ya-beskostnaya-zarechnoe-ohlazhdennaya-2-35-kg-3580a5b",
+      "external_id": "921159",
+      "name": "Голяшка говяжья бескостная Заречное охлажденная ~2,35 кг",
+      "price_line": "1 898,10 ₽ за 2,35 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид мяса": "Говядина",
+        "Часть туши": "Голяшка",
+        "Структура": "Без кости",
+        "Вес": "2.35 кг",
+        "Режим хранения": "Охлажденные",
+        "Вид упаковки": "Вакуумная упаковка",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "15 сут",
+        "Условия хранения 2": "При температуре не выше -18°С",
+        "Срок хранения 2": "6 мес"
+      },
+      "description": "Ценный отруб с насыщенным говяжьим ароматом. Идеален для тушения или приготовления бульонов.",
+      "collections_line": "В подборках Вид упаковки: ВакуумнаяВес, гр: 2001 - 3000Часть туши: ГоляшкаБренд: ЗаречноеКалорийность на 100 гр, ккал: 100 - 200Вид мяса: ГовядинаРежим хранения: В холодильникеСтруктура: Без костиТип разделки: Крупнокусковое",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 54,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Павел",
+          "date": "2026-03-13",
+          "text": "Я просто понимаю немного в мясе , это жилы сплошные . не советую брать .",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2025-11-25",
+          "text": "Свежее мясо, беру не первый раз. Еще не готовили, но кот уже оценил",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2025-11-07",
+          "text": "Вкусно, нежно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzkyMTE1OS9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E1MSUzQTUyLjk3ODUzNyUyQjAwJTNBMDAvOTIxMTU5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Мясо"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19517485-rebryshki-iz-koreyki-svinye-cherkizovo-ohlazhdennye-600-g-5c321f6",
+      "external_id": "19517485",
+      "name": "Ребрышки из корейки свиные Черкизово охлажденные ~600 г",
+      "price_line": "358,20 ₽ за 600 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид мяса": "Свинина",
+        "Часть туши": "Рёбра",
+        "Структура": "На кости",
+        "Вес": "600.0 г",
+        "Режим хранения": "Охлажденные",
+        "Вид упаковки": "Вакуумная упаковка",
+        "Примечание к составу": "Может содержать следы сельдерея, кунжута, горчицы, глютена, молока, орехов, сои, яиц.",
+        "Условия хранения": "При температуре от 0°С до +4°С",
+        "Срок хранения": "17 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от 0°С до +4°С",
+        "Срок хранения 2": "12 ч"
+      },
+      "description": "Чтобы приготовить сытный ужин и насладиться прекрасным вкусом, предлагаем самую нежную часть свинины на ребрышках смешать с ароматными специями и луком, выложить на сковороду гриль. Жарьте их до появления румяной корочки.",
+      "collections_line": "В подборках Тип разделки: КрупнокусковоеБренд: ЧеркизовоВид упаковки: ВакуумнаяКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 501 - 700Вид мяса: СвининаРежим хранения: В холодильникеСтруктура: На костиЧасть туши: Ребра",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Александра",
+          "date": "2026-02-24",
+          "text": "Очень нежные. Вкусно получилось.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2024-07-19",
+          "text": "Вкусные ребрышки !!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2024-07-18",
+          "text": "Очень вкусные ребрышки",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NTE3NDg1L29yaWdpbmFsLzEvMjAyNi0wMi0yOCUyMDIwJTNBNDYlM0ExMS44ODI2NDclMkIwMCUzQTAwLzE5NTE3NDg1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Мясо"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19858592-telyatina-dlya-bul-ona-metro-chef-fermerskaya-ohlazhdennaya-600-g",
+      "external_id": "19858592",
+      "name": "Телятина для бульона METRO Chef фермерская охлажденная ~600 г",
+      "price_line": "831,71 ₽ за 600 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид мяса": "Телятина",
+        "Часть туши": "Вырезка",
+        "Структура": "На кости",
+        "Вес": "600.0 г",
+        "Режим хранения": "Охлажденные",
+        "Особенности": "Без гормонов",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "5 сут"
+      },
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5ODU4NTkyL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0E1MC43ODU4NDYlMkIwMCUzQTAwLzE5ODU4NTkyXzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22440325-rebryshki-svinye-miratorg-ohlazhdennye-1-3-kg",
+      "external_id": "22440325",
+      "name": "Ребрышки свиные Мираторг охлажденные ~1,3 кг",
+      "price_line": "765,71 ₽ за 1,3 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид мяса": "Свинина",
+        "Часть туши": "Рёбра",
+        "Структура": "На кости",
+        "Вес": "1.3 кг",
+        "Режим хранения": "Охлажденные",
+        "Вид упаковки": "Вакуумная упаковка",
+        "Условия хранения": "При температуре от -1,5°C до +4°C",
+        "Срок хранения": "25 сут"
+      },
+      "description": "Это кусок с реберными косточками и равномерным слоем мяса вокруг них, вырезанный из грудной части свиной туши. Ребрышки замаринованы в пряной смеси из черного перца, острого перчика чили, паприки, кориандра и тмина. Лучше всего готовить их на открытом огне, но не менее вкусными, ароматными и сочными они получатся при запекании в духовке. Это вкусное и сытное блюдо для семейного обеда или дружеской вечеринки, приготовить которое не составит никакого труда. Не содержит ГМО. Продукт упакован с использованием защитной атмосферы, что позволяет сохранить все питательные и вкусовые качества в течение всего срока годности.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyNDQwMzI1L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQ1JTNBMjkuNDIwODQ2JTJCMDAlM0EwMC8yMjQ0MDMyNV8xLmpwZw=="
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/46304028-grudinka-telyach-ya-na-kosti-metro-chef-ohlazhdyonnaya-800-g-0c9aa78",
+      "external_id": "46304028",
+      "name": "Грудинка телячья на кости METRO Chef охлаждённая ~800 г",
+      "price_line": "896,80 ₽ за 800 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид мяса": "Телятина",
+        "Часть туши": "Грудинка",
+        "Структура": "На кости",
+        "Вес": "800.0 г",
+        "Режим хранения": "Охлажденные",
+        "Вид упаковки": "Вакуумная упаковка",
+        "Условия хранения": "при температуре от +2°C до +6°C",
+        "Срок хранения": "5 сут"
+      },
+      "description": "Грудинка на кости METRO Chef это куски массой до 200г, полученные при распиливании грудинно-реберного отруба с хрящами без грудной кости, упакованные в лоток с газовой атмосферой. Идеально подойдёт для запекания в духовке со специями.",
+      "collections_line": "В подборках Бренд: METRO ChefВид упаковки: ВакуумнаяВес, гр: 701 - 1000Калорийность на 100 гр, ккал: 100 - 200Вид мяса: Телятина",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2MzA0MDI4L29yaWdpbmFsLzEvMjAyNS0wNC0yNSUyMDEzJTNBMTIlM0E0MS4xNDcwMjclMkIwMCUzQTAwLzQ2MzA0MDI4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Шашлык, купаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15571485-bekon-svinoy-bez-shkury-blizhnie-gorki-dlya-zharki-ohlazhdennyy-260-g-c69bb4a",
+      "external_id": "15571485",
+      "name": "Бекон свиной без шкуры Ближние Горки для жарки охлажденный 260 г",
+      "price_line": "159,01 ₽ за 260 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид мяса": "Свинина",
+        "Структура": "Без кости",
+        "Вес": "260.0 г",
+        "Режим хранения": "Охлажденные",
+        "Категория мясного продукта": "Категория В",
+        "Особенности": "Без гормонов",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "при температуре от -3°С до +4°С",
+        "Срок хранения": "7 сут"
+      },
+      "description": "Тонко нарезанный свежий мясной бекон из отборной грудинки идеально подходит для жарки и запекания в духовке.",
+      "collections_line": "В подборках Тип разделки: Порционная нарезкаКатегория мясного продукта: Категория ВВид упаковки: ЛотокВес, гр: 201 - 300Режим хранения: В холодильникеСтруктура: Без костиБренд: Ближние ГоркиКалорийность на 100 гр, ккал: 401 - 500Вид мяса: Свинина",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2026-03-10",
+          "text": "Делали на завтрак яичницу с беконом, очень вкусно, бекон получился хрустящим, ароматным.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Илья",
+          "date": "2026-02-17",
+          "text": "Хороший, жирный, мяса хороший пласт",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2025-11-18",
+          "text": "Бекон очень неприятно пахнет, пришлось выбросить.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NTcxNDg1L29yaWdpbmFsLzEvMjAyNi0wNC0wNyUyMDE1JTNBMjclM0EzOC44MTk2OTMlMkIwMCUzQTAwLzE1NTcxNDg1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Мясо"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/17036794-karbonad-svinoy-bez-kosti-miratorg-ohlazhdennyy-2-5-kg-b9378fb",
+      "external_id": "17036794",
+      "name": "Карбонад свиной без кости Мираторг охлажденный ~2,5 кг",
+      "price_line": "1 122,50 ₽ за 2,5 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид мяса": "Свинина",
+        "Часть туши": "Карбонад",
+        "Структура": "Без кости",
+        "Вес": "2.5 кг",
+        "Режим хранения": "Охлажденные",
+        "Категория мясного продукта": "Категория А",
+        "Особенности": "Без гормонов",
+        "Вид упаковки": "Вакуумная упаковка",
+        "Условия хранения": "При температуре от -1°С до +4°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "21 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +1°С до +6°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Агропромышленный холдинг Мираторг — ведущий производитель и поставщик мяса на российском рынке. Крупнейший вертикально-интегрированный агрохолдинг в России, производственная цепочка включает полный цикл — от производства кормов и выращивания животных до мясопереработки и реализации готовой продукции в торговые сети. Мираторг предлагает россиянам широкий ассортимент безопасного и доступного мяса благодаря современной системе управления качеством. Компания активно развивается в сфере современных технологий: автоматическое поддержание микроклимата, уровня освещенности, автоматизированная подача корма и воды, применение роботов и автоматизированных линий позволяют гарантировать стабильно высокое качество продукции. Сочный карбонад из свинины богат витаминами, легкоусвояемыми белками и микроэлементами. После приготовления продукт становится нежным, приобретает насыщенный вкус и аромат. Карбонад — идеальная основа для мясных блюд.",
+      "collections_line": "В подборках Категория мясного продукта: Категория АБренд: МираторгВид упаковки: ВакуумнаяКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 2001 - 3000Режим хранения: В холодильникеСтруктура: Без костиВид мяса: СвининаЧасть туши: КарбонадТип разделки: Крупнокусковое",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 54,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2026-04-30",
+          "text": "Прекрасное мясо! Свежайшее, жира чуть чуть. Готовила отбивные, мясо вкусное, сочное не резиновое. Жду акцию еще буду брать.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ростислав",
+          "date": "2026-04-30",
+          "text": "Хорошее качество, хорошая упаковка, жирные участки срезаем на котлеты, мякоть тушим со специями , луком и прочими овощами.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2026-04-19",
+          "text": "Стало дороже и довольно много жира на куске",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3MDM2Nzk0L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQzJTNBMjcuMDUzMjY3JTJCMDAlM0EwMC8xNzAzNjc5NF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Мясо"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/28161623-eskalop-svinoy-metro-chef-beskostnyy-ohlazhdennyy-600-g-f57435c",
+      "external_id": "28161623",
+      "name": "Эскалоп свиной METRO Chef бескостный охлажденный 600 г",
+      "price_line": "429,00 ₽ за 600 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид мяса": "Свинина",
+        "Структура": "Без кости",
+        "Вес": "600.0 г",
+        "Режим хранения": "Охлажденные",
+        "Категория мясного продукта": "Категория А",
+        "Особенности": "Без гормонов",
+        "Вид упаковки": "Газонаполненная упаковка",
+        "Условия хранения": "При температуре от 0°С до +4°С",
+        "Срок хранения": "15 сут",
+        "Условия хранения 2": "После вскрытия упаковки при температуре от 0°С до +4°С",
+        "Срок хранения 2": "72 ч"
+      },
+      "description": "Это постный карбонад с тонким слоем жира по краю, нарезанный на ровные пласты одинакового размера. Лучше всего эскалоп подходит для жарки на сковороде или на открытом огне (гриль или барбекю). Перед приготовлением каждый кусочек необходимо отбить, посолить и приправить специями. Панировкой такое мясо не покрывается. Не содержит ГМО. Продукт упакован с использованием защитной атмосферы, что позволяет сохранить все питательные и вкусовые качества в течение всего срока годности.",
+      "collections_line": "В подборках Бренд: METRO ChefКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 501 - 700Режим хранения: В холодильникеТип разделки: Мелкокусковая нарезкаВид упаковки: ГазонаполненнаяВид мяса: СвининаСтруктура: Без костиКатегория мясного продукта: Категория А",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Мария",
+          "date": "2024-11-15",
+          "text": "Очень хорошее вкусное мясо.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Денис",
+          "date": "2024-10-20",
+          "text": "Хорошее",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-22",
+          "text": "Хорошее",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4MTYxNjIzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0E0My42OTM4NzElMkIwMCUzQTAwLzI4MTYxNjIzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Мясо"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/184164-lopatka-svinaya-bez-kosti-miratorg-ohlazhdennaya-7-kg-3c40a77",
+      "external_id": "184164",
+      "name": "Лопатка свиная без кости Мираторг охлажденная ~7 кг",
+      "price_line": "2 299,99 ₽ за 7 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид мяса": "Свинина",
+        "Часть туши": "Лопатка",
+        "Структура": "Без кости",
+        "Вес": "7.0 кг",
+        "Режим хранения": "Охлажденные",
+        "Вид упаковки": "Вакуумная упаковка",
+        "Условия хранения": "При температуре от 0°С до +4°С",
+        "Срок хранения": "7,0 сут",
+        "Условия хранения 2": "При условной влажности воздуха не более 75%"
+      },
+      "description": "Компания более чем в два раза опережаем ближайшего конкурента в производстве свинины с показателем выше 420 тыс. тонн и вышли на первое место в России по производству говядины — свыше 100 тыс. тонн в 2018 году. В основе этих достижений — передовые технологии, высококвалифицированные сотрудники и правильно выстроенные бизнес-процессы.",
+      "collections_line": "В подборках Вид упаковки: ВакуумнаяКалорийность на 100 гр, ккал: 201 - 300Вид мяса: СвининаРежим хранения: В холодильникеВес, гр: Более 5000Структура: Без костиЧасть туши: ЛопаткаТип разделки: КрупнокусковоеБренд: Мираторг",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 89,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Виктория",
+          "date": "2026-04-25",
+          "text": "Заказывала родителям,привезли кусочек 6,5 кг. Сказали,мясо хорошее,не жирное, срок годности больше месяца.Спасибо!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2026-03-22",
+          "text": "Котлетное мясо, больше кг срезала какой-то внутренний жир(желтый шариками) и жилы, целый кусок получился 1 чуть больше 1 кг(и то, так себе, в магазине бы на запекание не купила), остальное кусочками на фарш. В итоге, купила котлетное мясо, которое пришлось самой разделовать. Не советую к покупке.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александр",
+          "date": "2026-02-27",
+          "text": "Шмат жил и сала с вкраплениями мяса",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4NDE2NC9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E0MyUzQTQ4LjczNjQwNCUyQjAwJTNBMDAvMTg0MTY0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Мясо"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/43451-okorok-svinoy-bez-kosti-miratorg-ohlazhdennyy-9-kg-cee39df",
+      "external_id": "43451",
+      "name": "Окорок свиной без кости Мираторг охлажденный ~9 кг",
+      "price_line": "3 235,23 ₽ за 9 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид мяса": "Свинина",
+        "Часть туши": "Окорок",
+        "Структура": "Без кости",
+        "Вес": "9.0 кг",
+        "Режим хранения": "Охлажденные",
+        "Категория мясного продукта": "Категория А",
+        "Особенности": "Без гормонов",
+        "Вид упаковки": "Вакуумная упаковка",
+        "Условия хранения": "при температуре от 0°С до +6°С",
+        "Срок хранения": "23 сут",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Окорок свиной без кости Мираторг станет настоящей находкой для ценителей мяса. Нежное мясо категории А имеет прекрасные вкусовые характеристики. Окорок изготовлен из отборной части свиной туши, имеет однородный цвет, что говорит о его высоком качестве. Компания Мираторг давно существует на рынке. Ее продукция успела завоевать доверие покупателей. Этому способствует высокое качество и низкая цена. Окорок свиной без кости Мираторг — полезный питательный продукт, который прекрасно сочетается с любыми гарнирами и подходит для торжественных случаев или повседневных застолий.",
+      "collections_line": "В подборках Бренд: МираторгВид упаковки: ВакуумнаяКалорийность на 100 гр, ккал: 201 - 300Вес, гр: Более 5000Вид мяса: СвининаРежим хранения: В холодильникеСтруктура: Без костиЧасть туши: ОкорокТип разделки: КрупнокусковоеКатегория мясного продукта: Категория А",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 91,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Сергей",
+          "date": "2026-04-18",
+          "text": "Мясо на вид вроде и не плохое но с упаковки 12 кг при размораживании воды получилось 1.5 килограмма, конечно это уже слишком... Слов нет..",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2026-04-16",
+          "text": "Очень много жира!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Владимир",
+          "date": "2026-04-16",
+          "text": "Мясо с хорошим сроком годности не жирное,плотное.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQzNDUxL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUwJTNBMjUuNjIwODQ0JTJCMDAlM0EwMC80MzQ1MV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Мясо"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/28158189-sheya-svinaya-beskostnaya-steyki-metro-chef-ohlazhdennaya-600-g-1130d17",
+      "external_id": "28158189",
+      "name": "Шея свиная бескостная стейки METRO Chef охлажденная 600 г",
+      "price_line": "437,00 ₽ за 600 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид мяса": "Свинина",
+        "Часть туши": "Шея",
+        "Структура": "Без кости",
+        "Вес": "600.0 г",
+        "Режим хранения": "Охлажденные",
+        "Категория мясного продукта": "Категория Б",
+        "Вид упаковки": "Газонаполненная упаковка",
+        "Условия хранения": "При температуре от 0°С до +4°С",
+        "Срок хранения": "15 сут"
+      },
+      "description": "Свиная шея — мягкое и упругое мясо с тонкими прожилками сала. Жировые прослойки и отсутствие грубых мышц обеспечивают ему сочность и изумительный вкус при приготовлении. Идеальный шашлык для мангала или гриля получается именно из шеи. Также мясо подходит для запекания, жарки, тушения.",
+      "collections_line": "В подборках Режим хранения: В холодильникеСтруктура: Без костиЧасть туши: ШеяВид мяса: СвининаТип разделки: Порционная нарезкаКатегория мясного продукта: Категория ББренд: METRO ChefВид упаковки: ГазонаполненнаяКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 501 - 700",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 10,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2026-04-15",
+          "text": "В упаковке 4 средних кусочка, жира в меру, хорошее качество, спасибо.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Денис",
+          "date": "2024-11-13",
+          "text": "Отличное",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2024-10-17",
+          "text": "Хорошие, не жирные стейки.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4MTU4MTg5L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0EwMC41OTQ2MzMlMkIwMCUzQTAwLzI4MTU4MTg5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Мясо"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/75530-ragu-govyazhie-miratorg-zamorozhennoe-1-kg-4dd536c",
+      "external_id": "75530",
+      "name": "Рагу говяжье Мираторг замороженное 1 кг",
+      "price_line": "122,00 ₽ за 1 кг · Заморозка",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид мяса": "Говядина",
+        "Часть туши": "Грудинка",
+        "Структура": "На кости",
+        "Вес": "1.0 кг",
+        "Режим хранения": "Замороженные",
+        "Особенности": "Без гормонов",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре не выше -18°C",
+        "Срок хранения": "12 мес",
+        "Условия хранения 2": "после разморозки хранить при температуре от +2°C до +6°C",
+        "Срок хранения 2": "24 ч"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: ПакетКалорийность на 100 гр, ккал: 501 - 600Вес, гр: 701 - 1000Режим хранения: В морозилкеТип разделки: Мелкокусковая нарезкаВид мяса: ГовядинаСтруктура: На костиЧасть туши: ГрудинкаБренд: Мираторг",
+      "reviews_summary": {
+        "rating_value": 2.4,
+        "review_count": 68,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2025-05-16",
+          "text": "Килограмм костей",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-03-15",
+          "text": "Одно сало.не рекомендую",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-01-13",
+          "text": "Одни кости!!!!!!!!!!!!!!!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzc1NTMwL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTM1JTNBNDcuMjg5NTgxJTJCMDAlM0EwMC83NTUzMF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Мясо"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

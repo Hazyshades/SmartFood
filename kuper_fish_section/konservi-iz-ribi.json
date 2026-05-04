@@ -1,0 +1,276 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "category_url": "https://kuper.ru/categories/konservi-iz-ribi",
+    "fetched_at": "2026-04-27T10:47:54.531446+00:00",
+    "mode": "listing"
+  },
+  "category": {
+    "name": "Консервы из рыбы",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Рыба, икра, дары моря",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Консервы из рыбы"
+    ],
+    "visited_categories": [
+      "https://kuper.ru/categories/konservi-iz-ribi"
+    ],
+    "discovered_categories": [],
+    "categories": [
+      {
+        "url": "https://kuper.ru/categories/konservi-iz-ribi",
+        "name": "Консервы из рыбы",
+        "title": "Консервы из рыбы купить по низкой цене с доставкой на дом в Купер",
+        "breadcrumbs": [
+          "Главная",
+          "Каталог",
+          "Продукты",
+          "Рыба, икра, дары моря",
+          "Овощи, фрукты",
+          "Орехи, сухофрукты, семечки",
+          "Сладости",
+          "Молоко, сыр, яйца, растительные продукты",
+          "Мясо, птица",
+          "Колбасы, сосиски, деликатесы",
+          "Заморозка",
+          "Макароны, крупы, мука",
+          "Хлеб, хлебцы, выпечка",
+          "Готовая еда",
+          "Вода, соки, напитки",
+          "Чай, кофе",
+          "Соусы, специи, масла",
+          "Чипсы, снеки, сухофрукты",
+          "Консервы, соленья, варенье",
+          "Подарочные корзины",
+          "Консервы из рыбы"
+        ],
+        "collected_items": 22
+      }
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/20849223-tunets-fortuna-kusochki-v-sobstvennom-soku-185-g-035b5ce",
+      "external_id": "20849223",
+      "name": "Тунец Fortuna кусочки в собственном соку 185 г",
+      "price_text": "Цена за 1 шт.329,00 ₽",
+      "old_price_text": "Цена за 1 шт.329,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwODQ5MjIzL29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTU3JTNBMjYuMjIxNTk0JTJCMDAlM0EwMC8yMDg0OTIyM18xLmpwZw==.avif",
+      "card_text": "5\n1\nТунец Fortuna кусочки в собственном соку 185 г\n185 г\nЦена за 1 шт.\n329,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/36034890-tunets-fortuna-polosatyy-rublenyy-v-sobstvennom-soku-185-g-1ea9040",
+      "external_id": "36034890",
+      "name": "Тунец Fortuna полосатый рубленый в собственном соку 185 г",
+      "price_text": "Цена без скидки за 1 шт.293,00 ₽Цена со скидкой за 1 шт.229,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.229,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2MDM0ODkwL29yaWdpbmFsLzEvMjAyNC0wOC0xOVQwNCUzQTE3JTNBMzkuNjc4OTkxJTJCMDAlM0EwMC8zNjAzNDg5MF8xLmpwZw==.avif",
+      "card_text": "Скидка\n-22%\nТунец Fortuna полосатый рубленый в собственном соку 185 г\n185 г\nЦена без скидки за 1 шт.\n293,00 ₽\nЦена со скидкой за 1 шт.\n229,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/246337-tunets-fortuna-kusochki-v-sobstvennom-soku-185-g-4c5a392",
+      "external_id": "246337",
+      "name": "Тунец Fortuna кусочки в собственном соку 185 г",
+      "price_text": "Цена без скидки за 1 шт.293,00 ₽Цена со скидкой за 1 шт.239,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.239,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NjMzNy9vcmlnaW5hbC8xLzIwMjUtMTAtMzElMjAwOCUzQTU0JTNBMjUuNzIyOTgyJTJCMDAlM0EwMC8yNDYzMzdfMS5qcGc=.avif",
+      "card_text": "4,5\n17\nСкидка\n-18%\nТунец Fortuna кусочки в собственном соку 185 г\n185 г\nЦена без скидки за 1 шт.\n293,00 ₽\nЦена со скидкой за 1 шт.\n239,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/282721-tunets-pelikan-natural-nyy-dlya-salatov-185-g-ade3bac",
+      "external_id": "282721",
+      "name": "Тунец Пеликан натуральный для салатов 185 г",
+      "price_text": "Цена без скидки за 1 шт.183,00 ₽Цена со скидкой за 1 шт.139,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.139,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4MjcyMS9vcmlnaW5hbC8xLzIwMjUtMDctMTUlMjAxMCUzQTQ1JTNBMDUuMzA2NTg5JTJCMDAlM0EwMC8yODI3MjFfMS5qcGc=.avif",
+      "card_text": "3,2\n16\nСкидка\n-24%\nТунец Пеликан натуральный для салатов 185 г\n185 г\nЦена без скидки за 1 шт.\n183,00 ₽\nЦена со скидкой за 1 шт.\n139,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15293382-gorbusha-5-morey-kusochki-v-sobstvennom-soku-250-g-e216066",
+      "external_id": "15293382",
+      "name": "Горбуша 5 Морей кусочки в собственном соку 250 г",
+      "price_text": "Цена за 1 шт.259,00 ₽",
+      "old_price_text": "Цена за 1 шт.259,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjkzMzgyL29yaWdpbmFsLzEvMjAyMy0xMS0zMFQxOCUzQTQzJTNBMzAuMjUzOTg2JTJCMDAlM0EwMC8xNTI5MzM4Ml8xLmpwZw==.avif",
+      "card_text": "4,4\n8\nГорбуша 5 Морей кусочки в собственном соку 250 г\n250 г\nЦена за 1 шт.\n259,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/21262276-sardiny-connetable-genereuse-v-katalonskom-souse-140-g-c193d6c",
+      "external_id": "21262276",
+      "name": "Сардины Connetable Genereuse в каталонском соусе 140 г",
+      "price_text": "Цена за 1 шт.419,00 ₽",
+      "old_price_text": "Цена за 1 шт.419,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxMjYyMjc2L29yaWdpbmFsLzEvMjAyMi0xMS0wMVQwNCUzQTU0JTNBMTIuNDUwNjQ1JTJCMDAlM0EwMC8yMTI2MjI3Nl8xLmpwZw==.avif",
+      "card_text": "мало оценок\n1\nBMPL 12% от 3 шт\nСардины Connetable Genereuse в каталонском соусе 140 г\n140 г\nЦена за 1 шт.\n419,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/61780-file-polosatogo-tuntsa-maguro-natural-noe-200-g",
+      "external_id": "61780",
+      "name": "Филе полосатого тунца Магуро натуральное 200 г",
+      "price_text": "Цена без скидки за 1 шт.409,00 ₽Цена со скидкой за 1 шт.289,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.289,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzYxNzgwL29yaWdpbmFsLzEvMjAyNS0wNi0zMCUyMDA5JTNBNTIlM0EwOC40NTAyNjAlMkIwMCUzQTAwLzYxNzgwXzEuanBn.avif",
+      "card_text": "4,8\n16\nСкидка\n-29%\nФиле полосатого тунца Магуро натуральное 200 г\n200 г\nЦена без скидки за 1 шт.\n409,00 ₽\nЦена со скидкой за 1 шт.\n289,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15171032-sayra-tihookeanskaya-5-morey-natural-naya-250-g-7c17233",
+      "external_id": "15171032",
+      "name": "Сайра тихоокеанская 5 Морей натуральная 250 г",
+      "price_text": "Цена без скидки за 1 шт.282,00 ₽Цена со скидкой за 1 шт.226,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.226,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MTcxMDMyL29yaWdpbmFsLzEvMjAyMi0wOC0yMlQxNSUzQTE0JTNBMDQuNjY2MDAwJTJCMDAlM0EwMC8xNTE3MTAzMl8xLmpwZw==.avif",
+      "card_text": "мало оценок\n1\nСкидка\n-20%\nСайра тихоокеанская 5 Морей натуральная 250 г\n250 г\nЦена без скидки за 1 шт.\n282,00 ₽\nЦена со скидкой за 1 шт.\n226,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/60343-shproty-vkusnye-konservy-krupnye-v-masle-240-g-776fbfa",
+      "external_id": "60343",
+      "name": "Шпроты Вкусные Консервы крупные в масле 240 г",
+      "price_text": "Цена без скидки за 1 шт.218,00 ₽Цена со скидкой за 1 шт.212,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.212,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzYwMzQzL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA4JTNBNTYlM0E0NS4wMzAwMjIlMkIwMCUzQTAwLzYwMzQzXzEuanBn.avif",
+      "card_text": "4,3\n8\nСкидка\n-3%\nШпроты Вкусные Консервы крупные в масле 240 г\n240 г\nЦена без скидки за 1 шт.\n218,00 ₽\nЦена со скидкой за 1 шт.\n212,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19584411-file-kusochki-zheltoperogo-tuntsa-maguro-natural-noe-170-g-1908137",
+      "external_id": "19584411",
+      "name": "Филе-кусочки желтоперого тунца Магуро натуральное 170 г",
+      "price_text": "Цена за 1 шт.259,00 ₽",
+      "old_price_text": "Цена за 1 шт.259,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NTg0NDExL29yaWdpbmFsLzEvMjAyNi0wMy0yNSUyMDE0JTNBMTUlM0E0OC40MTkyOTAlMkIwMCUzQTAwLzE5NTg0NDExXzEuanBn.avif",
+      "card_text": "4,6\n15\nBMPL 10% от 3 шт\nФиле-кусочки желтоперого тунца Магуро натуральное 170 г\n170 г\nЦена за 1 шт.\n259,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/60345-kil-ka-vkusnye-konservy-obzharennaya-v-tomatnom-souse-240-g-23deb3e",
+      "external_id": "60345",
+      "name": "Килька Вкусные Консервы обжаренная в томатном соусе 240 г",
+      "price_text": "Цена за 1 шт.139,00 ₽",
+      "old_price_text": "Цена за 1 шт.139,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzYwMzQ1L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA4JTNBNTQlM0EyNS4wMDkwMzElMkIwMCUzQTAwLzYwMzQ1XzEuanBn.avif",
+      "card_text": "4,1\n19\nКилька Вкусные Консервы обжаренная в томатном соусе 240 г\n240 г\nЦена за 1 шт.\n139,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/444594-kil-ka-chernomorskaya-obzharennaya-v-tomatnom-souse-240-g-192a474",
+      "external_id": "444594",
+      "name": "Килька Черноморская обжаренная в томатном соусе 240 г",
+      "price_text": "Цена без скидки за 1 шт.99,90 ₽Цена со скидкой за 1 шт.90,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.90,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ0NDU5NC9vcmlnaW5hbC8xLzIwMjMtMDQtMTdUMDclM0EzMiUzQTA5Ljk4MjAwMCUyQjAwJTNBMDAvNDQ0NTk0XzEuanBn.avif",
+      "card_text": "мало оценок\n1\nСкидка\n-9%\nКилька Черноморская обжаренная в томатном соусе 240 г\n240 г\nЦена без скидки за 1 шт.\n99,90 ₽\nЦена со скидкой за 1 шт.\n90,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16348107-sardiny-connetable-genereuse-v-olivkovom-masle-140-g-dc41433",
+      "external_id": "16348107",
+      "name": "Сардины Connetable Genereuse в оливковом масле 140 г",
+      "price_text": "Цена за 1 шт.449,00 ₽",
+      "old_price_text": "Цена за 1 шт.449,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MzQ4MTA3L29yaWdpbmFsLzEvMjAyMi0wOC0yM1QxOSUzQTU0JTNBMTAuMjUzMDAwJTJCMDAlM0EwMC8xNjM0ODEwN18xLmpwZw==.avif",
+      "card_text": "4,5\n2\nBMPL 9% от 3 шт\nСардины Connetable Genereuse в оливковом масле 140 г\n140 г\nЦена за 1 шт.\n449,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1287475-gorbusha-vkusnye-konservy-natural-naya-245-g",
+      "external_id": "1287475",
+      "name": "Горбуша Вкусные Консервы натуральная 245 г",
+      "price_text": "Цена без скидки за 1 шт.281,00 ₽Цена со скидкой за 1 шт.259,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.259,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyODc0NzUvb3JpZ2luYWwvMS8yMDI1LTA5LTA5JTIwMTYlM0EwNSUzQTUwLjU3NjI5OSUyQjAwJTNBMDAvMTI4NzQ3NV8xLmpwZw==.avif",
+      "card_text": "4,6\n16\nСкидка\n-8%\nГорбуша Вкусные Консервы натуральная 245 г\n245 г\nЦена без скидки за 1 шт.\n281,00 ₽\nЦена со скидкой за 1 шт.\n259,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/81804-shproty-krupnye-vkusnye-konservy-v-masle-160-g-8d1dc29",
+      "external_id": "81804",
+      "name": "Шпроты крупные Вкусные консервы в масле 160 г",
+      "price_text": "Цена за 1 шт.141,00 ₽",
+      "old_price_text": "Цена за 1 шт.141,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzgxODA0L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTM4JTNBNTguNjU5MjQyJTJCMDAlM0EwMC84MTgwNF8xLmpwZw==.avif",
+      "card_text": "3,8\n17\nШпроты крупные Вкусные консервы в масле 160 г\n160 г\nЦена за 1 шт.\n141,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/45734136-skumbriya-aro-dal-nevostochnaya-natural-naya-kusochki-s-dobavleniem-masla-250-g-a8ffa9a",
+      "external_id": "45734136",
+      "name": "Скумбрия ARO Дальневосточная натуральная кусочки с...",
+      "price_text": "Цена за 1 шт.103,00 ₽",
+      "old_price_text": "Цена за 1 шт.103,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ1NzM0MTM2L29yaWdpbmFsLzEvMjAyNS0wNC0yNSUyMDE0JTNBMzAlM0EzMi4xMDg0NjQlMkIwMCUzQTAwLzQ1NzM0MTM2XzEuanBn.avif",
+      "card_text": "мало оценок\nСкумбрия ARO Дальневосточная натуральная кусочки с...\n250 г\nЦена за 1 шт.\n103,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/45914342-myaso-krilya-santa-bremor-antarkticheskogo-105-g",
+      "external_id": "45914342",
+      "name": "Мясо криля Санта Бремор антарктического 105 г",
+      "price_text": "Цена без скидки за 1 шт.216,00 ₽Цена со скидкой за 1 шт.149,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.149,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ1OTE0MzQyL29yaWdpbmFsLzEvMjAyNS0wMy0zMSUyMDEyJTNBMzglM0E1My45ODk5MzUlMkIwMCUzQTAwLzQ1OTE0MzQyXzEuanBn.jpg",
+      "card_text": "3\n3\nСкидка\n-31%\nМясо криля Санта Бремор антарктического 105 г\n105 г\nЦена без скидки за 1 шт.\n216,00 ₽\nЦена со скидкой за 1 шт.\n149,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/242820-shproty-vkusnye-konservy-ekstra-v-masle-270-g-86bf0b2",
+      "external_id": "242820",
+      "name": "Шпроты Вкусные консервы Экстра в масле 270 г",
+      "price_text": "Цена без скидки за 1 шт.286,00 ₽Цена со скидкой за 1 шт.256,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.256,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MjgyMC9vcmlnaW5hbC8xLzIwMjUtMTEtMDElMjAxMiUzQTU5JTNBMDMuOTk4MjYyJTJCMDAlM0EwMC8yNDI4MjBfMS5qcGc=.jpg",
+      "card_text": "3,9\n17\nСкидка\n-10%\nШпроты Вкусные консервы Экстра в масле 270 г\n270 г\nЦена без скидки за 1 шт.\n286,00 ₽\nЦена со скидкой за 1 шт.\n256,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15292887-bychki-vkusnye-konservy-obzharennye-v-tomatnom-souse-240-g-15292887",
+      "external_id": "15292887",
+      "name": "Бычки Вкусные Консервы обжаренные в томатном соусе 240 г",
+      "price_text": "Цена без скидки за 1 шт.193,00 ₽Цена со скидкой за 1 шт.159,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.159,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjkyODg3L29yaWdpbmFsLzEvMjAyMi0wOC0yMlQxOCUzQTIyJTNBNTAuNjY5MDAwJTJCMDAlM0EwMC8xNTI5Mjg4N18xLmpwZw==.jpg",
+      "card_text": "Скидка\n-18%\nБычки Вкусные Консервы обжаренные в томатном соусе 240 г\n240 г\nЦена без скидки за 1 шт.\n193,00 ₽\nЦена со скидкой за 1 шт.\n159,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/110959-shproty-vkusnye-konservy-v-masle-175-g-ae5d636",
+      "external_id": "110959",
+      "name": "Шпроты Вкусные консервы в масле 175 г",
+      "price_text": "Цена без скидки за 1 шт.217,00 ₽Цена со скидкой за 1 шт.159,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.159,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMDk1OS9vcmlnaW5hbC8xLzIwMjYtMDItMjMlMjAxNSUzQTMxJTNBMzIuMjEwOTY1JTJCMDAlM0EwMC8xMTA5NTlfMS5wbmc=.jpg",
+      "card_text": "4,6\n18\nСкидка\n-27%\nШпроты Вкусные консервы в масле 175 г\n175 г\nЦена без скидки за 1 шт.\n217,00 ₽\nЦена со скидкой за 1 шт.\n159,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/70142-sayra-dobroflot-tihookeanskaya-natural-naya-245-g-4c950bb",
+      "external_id": "70142",
+      "name": "Сайра Доброфлот тихоокеанская натуральная 245 г",
+      "price_text": "Цена за 1 шт.319,00 ₽",
+      "old_price_text": "Цена за 1 шт.319,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzcwMTQyL29yaWdpbmFsLzEvMjAyNi0wNC0wMyUyMDA3JTNBNTglM0E0OC45NzUzMzIlMkIwMCUzQTAwLzcwMTQyXzEuanBn.jpg",
+      "card_text": "4,2\n5\nСайра Доброфлот тихоокеанская натуральная 245 г\n245 г\nЦена за 1 шт.\n319,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15292877-kil-ka-5-morey-obzharennaya-v-tomatnom-souse-240-g-8e01632",
+      "external_id": "15292877",
+      "name": "Килька 5 Морей обжаренная в томатном соусе 240 г",
+      "price_text": "Цена без скидки за 1 шт.121,00 ₽Цена со скидкой за 1 шт.93,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.93,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjkyODc3L29yaWdpbmFsLzEvMjAyMi0wOC0yM1QwOCUzQTEzJTNBNDIuNTQzMDAwJTJCMDAlM0EwMC8xNTI5Mjg3N18xLmpwZw==.jpg",
+      "card_text": "мало оценок\nСкидка\n-22%\nКилька 5 Морей обжаренная в томатном соусе 240 г\n240 г\nЦена без скидки за 1 шт.\n121,00 ₽\nЦена со скидкой за 1 шт.\n93,90 ₽\nВ корзину"
+    }
+  ],
+  "details": [],
+  "raw": {
+    "dry_run": true,
+    "fetch_details": false,
+    "max_products": 500,
+    "max_scrolls": 120
+  }
+}

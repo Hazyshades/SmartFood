@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Завтраки",
+    "slug": "zavtraki"
+  },
+  {
+    "name": "Салаты, закуски",
+    "slug": "salati-zakuski"
+  },
+  {
+    "name": "Супы",
+    "slug": "supi"
+  },
+  {
+    "name": "Вторые блюда",
+    "slug": "vtorie-blyuda"
+  },
+  {
+    "name": "Замороженные блюда, пицца",
+    "slug": "zamorozhennie-blyuda-pitstsa"
+  },
+  {
+    "name": "Консервированные блюда",
+    "slug": "konservirovannie-blyuda"
+  },
+  {
+    "name": "Залить кипятком",
+    "slug": "zalit-kipyatkom"
+  },
+  {
+    "name": "Сэндвичи, пицца, пирожки",
+    "slug": "sendvichi-pitstsa-pirozhki"
+  },
+  {
+    "name": "Суши, роллы, онигири",
+    "slug": "sushi-rolli-onigiri"
+  },
+  {
+    "name": "Десерты, выпечка, фрукты",
+    "slug": "deserti-vipechka-frukti"
+  },
+  {
+    "name": "Чай, кофе",
+    "slug": "chaj-kofe-2e0b973"
+  },
+  {
+    "name": "Соки, лимонады",
+    "slug": "soki-limonadi-e7c9400"
+  }
+]

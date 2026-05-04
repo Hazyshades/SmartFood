@@ -1,0 +1,46 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "section": "Чай, кофе",
+    "fetched_at": "2026-05-02T09:55:30.076798+00:00"
+  },
+  "summary": {
+    "categories": 4,
+    "items_by_category_sum": 0,
+    "unique_product_urls": 0
+  },
+  "categories": [
+    {
+      "name": "Чай",
+      "slug": "chaj",
+      "url": "https://kuper.ru/categories/chaj",
+      "file": "C:/github/0. Main/SmartFood/kuper_chaj-kofe_section_details/chaj.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Растворимый кофе",
+      "slug": "rastvorimij-kofe",
+      "url": "https://kuper.ru/categories/rastvorimij-kofe",
+      "file": "C:/github/0. Main/SmartFood/kuper_chaj-kofe_section_details/rastvorimij-kofe.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Молотый, зерновой кофе",
+      "slug": "molotij-zernovoj-kofe",
+      "url": "https://kuper.ru/categories/molotij-zernovoj-kofe",
+      "file": "C:/github/0. Main/SmartFood/kuper_chaj-kofe_section_details/molotij-zernovoj-kofe.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Какао, цикорий",
+      "slug": "kakao-tsikorij",
+      "url": "https://kuper.ru/categories/kakao-tsikorij",
+      "file": "C:/github/0. Main/SmartFood/kuper_chaj-kofe_section_details/kakao-tsikorij.json",
+      "items": 0,
+      "done": false
+    }
+  ]
+}

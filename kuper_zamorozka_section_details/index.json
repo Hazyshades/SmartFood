@@ -1,0 +1,94 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "section": "Заморозка",
+    "fetched_at": "2026-05-02T09:55:08.868219+00:00"
+  },
+  "summary": {
+    "categories": 10,
+    "items_by_category_sum": 64,
+    "unique_product_urls": 64
+  },
+  "categories": [
+    {
+      "name": "Мороженое, сладости",
+      "slug": "morozhenoe-sladosti",
+      "url": "https://kuper.ru/categories/morozhenoe-sladosti",
+      "file": "C:/github/0. Main/SmartFood/kuper_zamorozka_section_details/morozhenoe-sladosti.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Пельмени, вареники",
+      "slug": "pelmeni-vareniki",
+      "url": "https://kuper.ru/categories/pelmeni-vareniki",
+      "file": "C:/github/0. Main/SmartFood/kuper_zamorozka_section_details/pelmeni-vareniki.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Наггетсы, котлеты, мясо",
+      "slug": "naggetsi-kotleti-myaso",
+      "url": "https://kuper.ru/categories/naggetsi-kotleti-myaso",
+      "file": "C:/github/0. Main/SmartFood/kuper_zamorozka_section_details/naggetsi-kotleti-myaso.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Рыба, креветки, палочки",
+      "slug": "riba-krevetki-palochki",
+      "url": "https://kuper.ru/categories/riba-krevetki-palochki",
+      "file": "C:/github/0. Main/SmartFood/kuper_zamorozka_section_details/riba-krevetki-palochki.json",
+      "items": 64,
+      "done": true
+    },
+    {
+      "name": "Блины, оладьи, сырники",
+      "slug": "blini-oladi-sirniki",
+      "url": "https://kuper.ru/categories/blini-oladi-sirniki",
+      "file": "C:/github/0. Main/SmartFood/kuper_zamorozka_section_details/blini-oladi-sirniki.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Пицца, основа",
+      "slug": "pitstsa-osnova",
+      "url": "https://kuper.ru/categories/pitstsa-osnova",
+      "file": "C:/github/0. Main/SmartFood/kuper_zamorozka_section_details/pitstsa-osnova.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Супы, вторые блюда",
+      "slug": "supi-vtorie-blyuda",
+      "url": "https://kuper.ru/categories/supi-vtorie-blyuda",
+      "file": "C:/github/0. Main/SmartFood/kuper_zamorozka_section_details/supi-vtorie-blyuda.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Хлеб, выпечка, тесто",
+      "slug": "khleb-vipechka-testo",
+      "url": "https://kuper.ru/categories/khleb-vipechka-testo",
+      "file": "C:/github/0. Main/SmartFood/kuper_zamorozka_section_details/khleb-vipechka-testo.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Овощи, смеси, грибы",
+      "slug": "ovoshchi-smesi-gribi",
+      "url": "https://kuper.ru/categories/ovoshchi-smesi-gribi",
+      "file": "C:/github/0. Main/SmartFood/kuper_zamorozka_section_details/ovoshchi-smesi-gribi.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Фрукты, ягоды",
+      "slug": "frukti-yagodi",
+      "url": "https://kuper.ru/categories/frukti-yagodi",
+      "file": "C:/github/0. Main/SmartFood/kuper_zamorozka_section_details/frukti-yagodi.json",
+      "items": 0,
+      "done": false
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Мороженое, сладости",
+    "slug": "morozhenoe-sladosti"
+  },
+  {
+    "name": "Пельмени, вареники",
+    "slug": "pelmeni-vareniki"
+  },
+  {
+    "name": "Наггетсы, котлеты, мясо",
+    "slug": "naggetsi-kotleti-myaso"
+  },
+  {
+    "name": "Рыба, креветки, палочки",
+    "slug": "riba-krevetki-palochki"
+  },
+  {
+    "name": "Блины, оладьи, сырники",
+    "slug": "blini-oladi-sirniki"
+  },
+  {
+    "name": "Пицца, основа",
+    "slug": "pitstsa-osnova"
+  },
+  {
+    "name": "Супы, вторые блюда",
+    "slug": "supi-vtorie-blyuda"
+  },
+  {
+    "name": "Хлеб, выпечка, тесто",
+    "slug": "khleb-vipechka-testo"
+  },
+  {
+    "name": "Овощи, смеси, грибы",
+    "slug": "ovoshchi-smesi-gribi"
+  },
+  {
+    "name": "Фрукты, ягоды",
+    "slug": "frukti-yagodi"
+  }
+]

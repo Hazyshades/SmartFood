@@ -1,0 +1,157 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "built_at": "2026-04-27T13:47:45.624439+00:00",
+    "catalog": "C:/github/0. Main/SmartFood/kuper_catalog_tree.json"
+  },
+  "summary": {
+    "sections": 17,
+    "categories_total": 130
+  },
+  "jobs": [
+    {
+      "section_name": "Овощи, фрукты",
+      "section_slug": "ovoshchi-frukti",
+      "categories_count": 8,
+      "categories_file": "kuper_section_jobs/ovoshchi-frukti/categories.json",
+      "output_dir": "kuper_ovoshchi-frukti_section_details",
+      "progress_md": "kuper_ovoshchi-frukti_section_details_progress.md"
+    },
+    {
+      "section_name": "Орехи, сухофрукты, семечки",
+      "section_slug": "orekhi-sukhofrukti-semechki",
+      "categories_count": 4,
+      "categories_file": "kuper_section_jobs/orekhi-sukhofrukti-semechki/categories.json",
+      "output_dir": "kuper_orekhi-sukhofrukti-semechki_section_details",
+      "progress_md": "kuper_orekhi-sukhofrukti-semechki_section_details_progress.md"
+    },
+    {
+      "section_name": "Сладости",
+      "section_slug": "sladosti",
+      "categories_count": 9,
+      "categories_file": "kuper_section_jobs/sladosti/categories.json",
+      "output_dir": "kuper_sladosti_section_details",
+      "progress_md": "kuper_sladosti_section_details_progress.md"
+    },
+    {
+      "section_name": "Молоко, сыр, яйца, растительные продукты",
+      "section_slug": "moloko-sir-yajtsa-rastitelnie-produkti",
+      "categories_count": 15,
+      "categories_file": "kuper_section_jobs/moloko-sir-yajtsa-rastitelnie-produkti/categories.json",
+      "output_dir": "kuper_moloko-sir-yajtsa-rastitelnie-produkti_section_details",
+      "progress_md": "kuper_moloko-sir-yajtsa-rastitelnie-produkti_section_details_progress.md"
+    },
+    {
+      "section_name": "Мясо, птица",
+      "section_slug": "myaso-ptitsa",
+      "categories_count": 9,
+      "categories_file": "kuper_section_jobs/myaso-ptitsa/categories.json",
+      "output_dir": "kuper_myaso-ptitsa_section_details",
+      "progress_md": "kuper_myaso-ptitsa_section_details_progress.md"
+    },
+    {
+      "section_name": "Колбасы, сосиски, деликатесы",
+      "section_slug": "kolbasi-sosiski-delikatesi",
+      "categories_count": 6,
+      "categories_file": "kuper_section_jobs/kolbasi-sosiski-delikatesi/categories.json",
+      "output_dir": "kuper_kolbasi-sosiski-delikatesi_section_details",
+      "progress_md": "kuper_kolbasi-sosiski-delikatesi_section_details_progress.md"
+    },
+    {
+      "section_name": "Рыба, икра, дары моря",
+      "section_slug": "riba-ikra-dari-morya",
+      "categories_count": 8,
+      "categories_file": "kuper_section_jobs/riba-ikra-dari-morya/categories.json",
+      "output_dir": "kuper_riba-ikra-dari-morya_section_details",
+      "progress_md": "kuper_riba-ikra-dari-morya_section_details_progress.md",
+      "aliases": {
+        "output_dir": [
+          "kuper_fish_section_details"
+        ],
+        "progress_md": [
+          "kuper_fish_section_details_progress.md"
+        ]
+      }
+    },
+    {
+      "section_name": "Заморозка",
+      "section_slug": "zamorozka",
+      "categories_count": 10,
+      "categories_file": "kuper_section_jobs/zamorozka/categories.json",
+      "output_dir": "kuper_zamorozka_section_details",
+      "progress_md": "kuper_zamorozka_section_details_progress.md"
+    },
+    {
+      "section_name": "Макароны, крупы, мука",
+      "section_slug": "bakaleya",
+      "categories_count": 8,
+      "categories_file": "kuper_section_jobs/bakaleya/categories.json",
+      "output_dir": "kuper_bakaleya_section_details",
+      "progress_md": "kuper_bakaleya_section_details_progress.md"
+    },
+    {
+      "section_name": "Хлеб, хлебцы, выпечка",
+      "section_slug": "khleb-khlebtsi-vipechka",
+      "categories_count": 5,
+      "categories_file": "kuper_section_jobs/khleb-khlebtsi-vipechka/categories.json",
+      "output_dir": "kuper_khleb-khlebtsi-vipechka_section_details",
+      "progress_md": "kuper_khleb-khlebtsi-vipechka_section_details_progress.md"
+    },
+    {
+      "section_name": "Готовая еда",
+      "section_slug": "gotovaya-eda",
+      "categories_count": 12,
+      "categories_file": "kuper_section_jobs/gotovaya-eda/categories.json",
+      "output_dir": "kuper_gotovaya-eda_section_details",
+      "progress_md": "kuper_gotovaya-eda_section_details_progress.md"
+    },
+    {
+      "section_name": "Вода, соки, напитки",
+      "section_slug": "voda-soki-napitki",
+      "categories_count": 9,
+      "categories_file": "kuper_section_jobs/voda-soki-napitki/categories.json",
+      "output_dir": "kuper_voda-soki-napitki_section_details",
+      "progress_md": "kuper_voda-soki-napitki_section_details_progress.md"
+    },
+    {
+      "section_name": "Чай, кофе",
+      "section_slug": "chaj-kofe",
+      "categories_count": 4,
+      "categories_file": "kuper_section_jobs/chaj-kofe/categories.json",
+      "output_dir": "kuper_chaj-kofe_section_details",
+      "progress_md": "kuper_chaj-kofe_section_details_progress.md"
+    },
+    {
+      "section_name": "Соусы, специи, масла",
+      "section_slug": "sousi-spetsii-masla",
+      "categories_count": 8,
+      "categories_file": "kuper_section_jobs/sousi-spetsii-masla/categories.json",
+      "output_dir": "kuper_sousi-spetsii-masla_section_details",
+      "progress_md": "kuper_sousi-spetsii-masla_section_details_progress.md"
+    },
+    {
+      "section_name": "Чипсы, снеки, сухофрукты",
+      "section_slug": "chipsi-sneki-sukhofrukti",
+      "categories_count": 8,
+      "categories_file": "kuper_section_jobs/chipsi-sneki-sukhofrukti/categories.json",
+      "output_dir": "kuper_chipsi-sneki-sukhofrukti_section_details",
+      "progress_md": "kuper_chipsi-sneki-sukhofrukti_section_details_progress.md"
+    },
+    {
+      "section_name": "Консервы, соленья, варенье",
+      "section_slug": "konservi-solenya",
+      "categories_count": 6,
+      "categories_file": "kuper_section_jobs/konservi-solenya/categories.json",
+      "output_dir": "kuper_konservi-solenya_section_details",
+      "progress_md": "kuper_konservi-solenya_section_details_progress.md"
+    },
+    {
+      "section_name": "Подарочные корзины",
+      "section_slug": "podarochnie-korzini",
+      "categories_count": 1,
+      "categories_file": "kuper_section_jobs/podarochnie-korzini/categories.json",
+      "output_dir": "kuper_podarochnie-korzini_section_details",
+      "progress_md": "kuper_podarochnie-korzini_section_details_progress.md"
+    }
+  ]
+}

@@ -1,0 +1,1487 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/ovoshchnie-konservi",
+    "fetched_at": "2026-05-02T21:01:30.135248+00:00"
+  },
+  "section": {
+    "slug": "ovoshchi-frukti",
+    "name": "Овощи, фрукты"
+  },
+  "category": {
+    "slug": "ovoshchnie-konservi",
+    "name": "Овощные консервы",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Овощные консервы"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/24617834-masliny-federici-bez-kostochki-300-g-c1101ca",
+      "external_id": "24617834",
+      "name": "Маслины Federici без косточки 300 г",
+      "price_text": "Цена без скидки за 1 шт.209,00 ₽Цена со скидкой за 1 шт.179,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.179,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NjE3ODM0L29yaWdpbmFsLzEvMjAyNi0wNC0wNiUyMDExJTNBMTclM0E1Ny45MTI5OTAlMkIwMCUzQTAwLzI0NjE3ODM0XzEuanBn.avif",
+      "card_text": "4,9\n3\nСкидка\n-14%\nМаслины Federici без косточки 300 г\n300 г\nЦена без скидки за 1 шт.\n209,00 ₽\nЦена со скидкой за 1 шт.\n179,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/17062287-kukuruza-globus-sladkaya-v-zernah-425-g-605ef5c",
+      "external_id": "17062287",
+      "name": "Кукуруза Globus сладкая в зернах 425 г",
+      "price_text": "Цена без скидки за 1 шт.146,00 ₽Цена со скидкой за 1 шт.109,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.109,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3MDYyMjg3L29yaWdpbmFsLzEvMjAyNS0wOS0zMCUyMDA5JTNBMTElM0E0OS4xMzcxNTclMkIwMCUzQTAwLzE3MDYyMjg3XzEuanBn.avif",
+      "card_text": "4,7\n4\nСкидка\n-25%\nКукуруза Globus сладкая в зернах 425 г\n425 г\nЦена без скидки за 1 шт.\n146,00 ₽\nЦена со скидкой за 1 шт.\n109,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/28459723-kukuruza-aro-sterilizovannaya-400-g-4bb1907",
+      "external_id": "28459723",
+      "name": "Кукуруза Aro стерилизованная 400 г",
+      "price_text": "Цена за 1 шт.85,90 ₽",
+      "old_price_text": "Цена за 1 шт.85,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4NDU5NzIzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTMlM0ExOC4yOTgwOTQlMkIwMCUzQTAwLzI4NDU5NzIzXzEuanBn.avif",
+      "card_text": "Кукуруза Aro стерилизованная 400 г\n400 г\nЦена за 1 шт.\n85,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/59275-pomidory-mutti-pasterizovannye-400-g",
+      "external_id": "59275",
+      "name": "Помидоры Mutti пастеризованные 400 г",
+      "price_text": "Цена за 1 шт.239,00 ₽",
+      "old_price_text": "Цена за 1 шт.239,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU5Mjc1L29yaWdpbmFsLzEvMjAyNi0wMy0yNSUyMDE2JTNBMjElM0E1NC4yMzYyNDMlMkIwMCUzQTAwLzU5Mjc1XzEuanBn.avif",
+      "card_text": "4,5\n7\nBMPL 5% от 3 шт\nПомидоры Mutti пастеризованные 400 г\n400 г\nЦена за 1 шт.\n239,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/38731343-kapusta-kvashenaya-belaya-dacha-klassicheskaya-450-g-3c24199",
+      "external_id": "38731343",
+      "name": "Капуста квашеная Белая Дача классическая 450 г",
+      "price_text": "Цена за 1 шт.128,00 ₽",
+      "old_price_text": "Цена за 1 шт.128,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM4NzMxMzQzL29yaWdpbmFsLzEvMjAyNS0xMC0xNyUyMDEyJTNBMTclM0ExNi4wOTM1MDklMkIwMCUzQTAwLzM4NzMxMzQzXzEuanBn.avif",
+      "card_text": "4,4\n10\nКапуста квашеная Белая Дача классическая 450 г\n450 г\nЦена за 1 шт.\n128,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/31572737-masliny-botanica-bez-kostochki-280-g-45992fa",
+      "external_id": "31572737",
+      "name": "Маслины Botanica без косточки 280 г",
+      "price_text": "Цена за 1 шт.153,00 ₽",
+      "old_price_text": "Цена за 1 шт.153,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxNTcyNzM3L29yaWdpbmFsLzEvMjAyNC0wMi0yMVQxMCUzQTE1JTNBNTMuMjcxNTY2JTJCMDAlM0EwMC8zMTU3MjczN18xLmpwZw==.avif",
+      "card_text": "4,6\n3\nBMPL 10% от 2 шт\nМаслины Botanica без косточки 280 г\n280 г\nЦена за 1 шт.\n153,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19638433-perets-halapen-o-metro-chef-rezanyy-marinovannyy-360-g-d7676d0",
+      "external_id": "19638433",
+      "name": "Перец Халапеньо Metro Chef резаный маринованный 360 г",
+      "price_text": "Цена за 1 шт.167,00 ₽",
+      "old_price_text": "Цена за 1 шт.167,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NjM4NDMzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0E1Mi4wNTcwODAlMkIwMCUzQTAwLzE5NjM4NDMzXzEuanBn.avif",
+      "card_text": "4,6\n26\nBMPL 10% от 3 шт\nПерец Халапеньо Metro Chef резаный маринованный 360 г\n360 г\nЦена за 1 шт.\n167,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/11749-kukuruza-bondyuel-340-g",
+      "external_id": "11749",
+      "name": "Кукуруза Бондюэль 340 г",
+      "price_text": "Цена без скидки за 1 шт.193,00 ₽Цена со скидкой за 1 шт.159,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.159,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExNzQ5L29yaWdpbmFsLzEvMjAyNS0xMi0yNiUyMDA3JTNBMjklM0EzNy4zMzI1ODclMkIwMCUzQTAwLzExNzQ5XzEuanBn.avif",
+      "card_text": "4,7\n3\nСкидка\n-18%\nКукуруза Бондюэль 340 г\n340 г\nЦена без скидки за 1 шт.\n193,00 ₽\nЦена со скидкой за 1 шт.\n159,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/28393109-ogurtsy-skatert-samobranka-solenye-bochkovye-720-ml-5dd86f0",
+      "external_id": "28393109",
+      "name": "Огурцы Скатерть-Самобранка соленые бочковые 720 мл",
+      "price_text": "Цена без скидки за 1 шт.248,00 ₽Цена со скидкой за 1 шт.209,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.209,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4MzkzMTA5L29yaWdpbmFsLzEvMjAyNi0wMi0xMSUyMDExJTNBMDElM0EzMC42NTE2MzIlMkIwMCUzQTAwLzI4MzkzMTA5XzEuanBn.avif",
+      "card_text": "5\n5\nСкидка\n-16%\nОгурцы Скатерть-Самобранка соленые бочковые 720 мл\n680 г\nЦена без скидки за 1 шт.\n248,00 ₽\nЦена со скидкой за 1 шт.\n209,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/846056-goroshek-globus-zelenyy-konservirovannyy-400-g-a91ae1d",
+      "external_id": "846056",
+      "name": "Горошек Globus зеленый консервированный 400 г",
+      "price_text": "Цена без скидки за 1 шт.146,00 ₽Цена со скидкой за 1 шт.109,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.109,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg0NjA1Ni9vcmlnaW5hbC8xLzIwMjItMDgtMjJUMTglM0EwMiUzQTM2LjcxNTAwMCUyQjAwJTNBMDAvODQ2MDU2XzEuanBn.avif",
+      "card_text": "мало оценок\n1\nСкидка\n-25%\nГорошек Globus зеленый консервированный 400 г\n400 г\nЦена без скидки за 1 шт.\n146,00 ₽\nЦена со скидкой за 1 шт.\n109,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/11834-ogurchiki-skatert-samobranka-marinovannye-hrustyaschie-720-ml-2f65d8d",
+      "external_id": "11834",
+      "name": "Огурчики Скатерть-Самобранка маринованные хрустящие 720 мл",
+      "price_text": "Цена без скидки за 1 шт.249,00 ₽Цена со скидкой за 1 шт.209,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.209,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExODM0L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA4JTNBNTMlM0E1OC4yMTM4NTclMkIwMCUzQTAwLzExODM0XzEuanBn.avif",
+      "card_text": "5\n8\nСкидка\n-16%\nОгурчики Скатерть-Самобранка маринованные хрустящие 720 мл\n688 г\nЦена без скидки за 1 шт.\n249,00 ₽\nЦена со скидкой за 1 шт.\n209,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/33411038-goroshek-bondyuel-zelyonyy-400-g",
+      "external_id": "33411038",
+      "name": "Горошек Бондюэль зелёный 400 г",
+      "price_text": "Цена без скидки за 1 шт.204,00 ₽Цена со скидкой за 1 шт.159,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.159,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzNDExMDM4L29yaWdpbmFsLzEvMjAyNS0xMi0yNiUyMDA3JTNBMjklM0EyNy41NzM1OTYlMkIwMCUzQTAwLzMzNDExMDM4XzEuanBn.avif",
+      "card_text": "мало оценок\nСкидка\n-22%\nГорошек Бондюэль зелёный 400 г\n400 г\nЦена без скидки за 1 шт.\n204,00 ₽\nЦена со скидкой за 1 шт.\n159,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/28904946-masliny-monini-chernye-krupnye-bez-kostochki-385-g-e9aadf8",
+      "external_id": "28904946",
+      "name": "Маслины Monini черные крупные без косточки 385 г",
+      "price_text": "Цена без скидки за 1 шт.369,00 ₽Цена со скидкой за 1 шт.234,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.234,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4OTA0OTQ2L29yaWdpbmFsLzEvMjAyNC0wMS0xNlQxMSUzQTI5JTNBMDYuNTEzNDA2JTJCMDAlM0EwMC8yODkwNDk0Nl8xLmpwZw==.avif",
+      "card_text": "мало оценок\n1\nСкидка\n-37%\nМаслины Monini черные крупные без косточки 385 г\n385 г\nЦена без скидки за 1 шт.\n369,00 ₽\nЦена со скидкой за 1 шт.\n234,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/52384-kornishony-dyadya-vanya-po-frantsuzski-marinovannye-680-g-a78b108",
+      "external_id": "52384",
+      "name": "Корнишоны Дядя Ваня по-французски маринованные 680 г",
+      "price_text": "Цена без скидки за 1 шт.369,00 ₽Цена со скидкой за 1 шт.329,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.329,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUyMzg0L29yaWdpbmFsLzEvMjAyNi0wMi0wNCUyMDA5JTNBMjAlM0EyNC4yMjA4MDYlMkIwMCUzQTAwLzUyMzg0XzEuanBn.avif",
+      "card_text": "4,8\n5\nСкидка\n-11%\nКорнишоны Дядя Ваня по-французски маринованные 680 г\n680 г\nЦена без скидки за 1 шт.\n369,00 ₽\nЦена со скидкой за 1 шт.\n329,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/38425805-kapusta-kvashenaya-fine-life-po-derevenski-800-g-6a74892",
+      "external_id": "38425805",
+      "name": "Капуста квашеная Fine Life по-деревенски 800 г",
+      "price_text": "Цена за 1 шт.118,00 ₽",
+      "old_price_text": "Цена за 1 шт.118,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM4NDI1ODA1L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDE0JTNBMjMlM0EyNy4zMjEwMjklMkIwMCUzQTAwLzM4NDI1ODA1XzEuanBn.avif",
+      "card_text": "3,4\n8\nКапуста квашеная Fine Life по-деревенски 800 г\n800 г\nЦена за 1 шт.\n118,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15239839-kapusta-kvashenaya-metro-chef-2-kg",
+      "external_id": "15239839",
+      "name": "Капуста квашеная METRO Chef 2 кг",
+      "price_text": "Цена за 1 шт.279,00 ₽",
+      "old_price_text": "Цена за 1 шт.279,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjM5ODM5L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0EzMS44MDg1OTUlMkIwMCUzQTAwLzE1MjM5ODM5XzEuanBn.avif",
+      "card_text": "3,9\n42\nКапуста квашеная METRO Chef 2 кг\n2 кг\nЦена за 1 шт.\n279,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24321-kornishony-bondyuel-marinovannye-540-g",
+      "external_id": "24321",
+      "name": "Корнишоны Бондюэль маринованные 540 г",
+      "price_text": "Цена без скидки за 1 шт.309,00 ₽Цена со скидкой за 1 шт.249,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.249,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MzIxL29yaWdpbmFsLzEvMjAyNS0xMi0yNiUyMDA3JTNBMjklM0E1MC41MjQ4MTglMkIwMCUzQTAwLzI0MzIxXzEuanBn.jpg",
+      "card_text": "4,8\n9\nСкидка\n-19%\nКорнишоны Бондюэль маринованные 540 г\n540 г\nЦена без скидки за 1 шт.\n309,00 ₽\nЦена со скидкой за 1 шт.\n249,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/24617834-masliny-federici-bez-kostochki-300-g-c1101ca",
+      "external_id": "24617834",
+      "name": "Маслины Federici без косточки 300 г",
+      "price_line": "184,00 ₽ за 300 г",
+      "composition": "Вода питьевая, маслины без косточки, соль пищевая, фиксатор окраски: глюконат железа.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Маслины",
+        "Структура": "Без косточки",
+        "Вес": "300.0 г",
+        "Заливка": "Рассол",
+        "Способ обработки": "Консервированные",
+        "Способ консервации": "Солёные",
+        "Размер": "Средние",
+        "Страна происхождения": "Испания",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре не выше +25°C",
+        "Срок хранения": "3,0 г"
+      },
+      "description": "Маслины без косточки торговой марки Federici — это вкусный и полезный продукт, который украсит любое блюдо от салатов до супов. В основном маслины используются как холодная закуска и подаются к мясу, рыбе, овощам, сырам, мартини.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 100 - 200Способ обработки: КонсервированныеСтруктура: Без косточкиТип продукта: МаслиныБренд: FedericiВид упаковки: Металлическая банкаВес, гр: 201 - 300",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2024-06-20",
+          "text": "Замечательные маслины, маленькие, но вкусные.Брали для пиццы.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Кира",
+          "date": "2024-01-31",
+          "text": "Хорошие маслины и вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2023-12-30",
+          "text": "Вполне неплохие",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NjE3ODM0L29yaWdpbmFsLzEvMjAyNi0wNC0wNiUyMDExJTNBMTclM0E1Ny45MTI5OTAlMkIwMCUzQTAwLzI0NjE3ODM0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Оливки, маслины, каперсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/17062287-kukuruza-globus-sladkaya-v-zernah-425-g-605ef5c",
+      "external_id": "17062287",
+      "name": "Кукуруза Globus сладкая в зернах 425 г",
+      "price_line": "146,00 ₽ за 425 г",
+      "composition": "Сладкая кукуруза в зернах, вода питьевая, соль поваренная пищевая, сахар-песок.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Разновидность": "Жёлтый",
+        "Вид овощей": "Кукуруза",
+        "Вес": "425.0 г",
+        "Заливка": "Вода",
+        "Форма выпуска": "Целые",
+        "Способ обработки": "Вареные",
+        "Способ консервации": "Стерилизованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре 0°C до +20°C",
+        "Срок хранения": "4 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: GlobusВес, гр: 401 - 500Вид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: До 99Заливка: ВодаВид овощей: Кукуруза",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3MDYyMjg3L29yaWdpbmFsLzEvMjAyNS0wOS0zMCUyMDA5JTNBMTElM0E0OS4xMzcxNTclMkIwMCUzQTAwLzE3MDYyMjg3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог-SEO",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Кукуруза, горошек, фасоль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/28459723-kukuruza-aro-sterilizovannaya-400-g-4bb1907",
+      "external_id": "28459723",
+      "name": "Кукуруза Aro стерилизованная 400 г",
+      "price_line": "85,90 ₽ за 400 г",
+      "composition": "Кукуруза, вода, сахар,соль.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Вид овощей": "Кукуруза",
+        "Разновидность": "Сахарная",
+        "Вес": "400.0 г",
+        "Заливка": "Вода",
+        "Форма выпуска": "Целые",
+        "Способ обработки": "Без обработки",
+        "Способ консервации": "Стерилизованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от +5℃ до +25℃",
+        "Срок хранения": "2 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: AROВид упаковки: Металлическая банкаВид овощей: КукурузаКалорийность на 100 гр, ккал: До 99Вес, гр: 301 - 400Заливка: Вода",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4NDU5NzIzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTMlM0ExOC4yOTgwOTQlMkIwMCUzQTAwLzI4NDU5NzIzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Кукуруза, горошек, фасоль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/59275-pomidory-mutti-pasterizovannye-400-g",
+      "external_id": "59275",
+      "name": "Помидоры Mutti пастеризованные 400 г",
+      "price_line": "239,00 ₽ за 400 г",
+      "composition": "томаты резаные (99,8%), соль",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Вид овощей": "Помидоры",
+        "Вес": "400.0 г",
+        "Заливка": "Томат",
+        "Форма выпуска": "Резаные",
+        "Способ обработки": "Очищенные",
+        "Способ консервации": "Пастеризованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "при температуре не выше +20°C",
+        "Срок хранения": "2,0 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить в холодильнике",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Томаты в собственном соку порезаны кубиками и удобны в приготовлении овощных гарниров, супов и различных соусов. Придают блюду благородную кислинку.",
+      "collections_line": "В подборках Вид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: До 99Заливка: ТоматСпособ консервации: ПастеризованныеБренд: MuttiВес, гр: 301 - 400Способ обработки: ОчищенныеФорма выпуска: РезаныеТип продукта: Овощные консервыВид овощей: ПомидорыВид овощных консервов: Овощные консервы однокомпонентные",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Александр",
+          "date": "2026-02-04",
+          "text": "Неоднородный жидкий томатный фарш, с семенами и кусочками шкурки помидоров. Ничего целого, никаких кубиков или четвертинок. Но вкусно.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дмитрий",
+          "date": "2025-12-14",
+          "text": "Хорошие томаты. Вкусные.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алёна",
+          "date": "2024-11-03",
+          "text": "Очень хорошие Томаты без добавок. Идеальны для приготовления соусов",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU5Mjc1L29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDEyJTNBMDQlM0E0MS4yMTk4ODklMkIwMCUzQTAwLzU5Mjc1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Овощные консервы, грибы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/38731343-kapusta-kvashenaya-belaya-dacha-klassicheskaya-450-g-3c24199",
+      "external_id": "38731343",
+      "name": "Капуста квашеная Белая Дача классическая 450 г",
+      "price_line": "128,99 ₽ за 450 г",
+      "composition": "капуста белокочанная, вода, морковь, соль, стартовая культура молочнокислых микроорганизмов (lactobacillus plantarum)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Вид овощей": "Капуста",
+        "Вес": "450.0 г",
+        "Заливка": "В собственном соку",
+        "Форма выпуска": "Резаные",
+        "Способ обработки": "Без обработки",
+        "Способ консервации": "Квашеные",
+        "Вид упаковки": "Пластиковая банка",
+        "Условия хранения": "при температуре от +1°C до +4°C",
+        "Срок хранения": "2 мес"
+      },
+      "description": "Квашенная капуста «Классическая» Белая Дача приготовлена по традиционному рецепту. Сами растим — сами квасим, используя 100% естественную ферментацию с живыми пробиотиками и витаминами.",
+      "collections_line": "В подборках Способ обработки: Без обработкиФорма выпуска: РезаныеСпособ консервации: КвашеныеВид овощных консервов: Овощные консервы однокомпонентныеВид упаковки: Пластиковая банкаКалорийность на 100 гр, ккал: До 99Вес, гр: 401 - 500Вид овощей: КапустаТип продукта: Овощные консервыБренд: Белая ДачаЗаливка: В собственном соку",
+      "reviews_summary": {
+        "rating_value": 4.3,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2025-10-08",
+          "text": "Вообще не квашеная.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2025-03-15",
+          "text": "Она просто супер! Как домашняя",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Владимир",
+          "date": "2025-02-22",
+          "text": "Вкусная, качественная, классический вариант нравится больше других.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM4NzMxMzQzL29yaWdpbmFsLzEvMjAyNi0wNC0yOCUyMDE4JTNBMTclM0E1Ni42OTg0MDglMkIwMCUzQTAwLzM4NzMxMzQzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Овощные консервы, грибы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/31572737-masliny-botanica-bez-kostochki-280-g-45992fa",
+      "external_id": "31572737",
+      "name": "Маслины Botanica без косточки 280 г",
+      "price_line": "115,00 ₽ за 280 г",
+      "composition": "Вода, маслины, соль пищевая, фиксатор окраски",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Маслины",
+        "Вес": "280.0 г",
+        "Заливка": "Рассол",
+        "Способ обработки": "Консервированные",
+        "Способ консервации": "Пастеризованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "12 мес"
+      },
+      "description": "Крупные, цельные маслины с плотной мякотью без косточки Отличаются нежным, в меру соленым вкусом Идеально подойдут как в качестве ингредиента для сложных блюд, так и самостоятельной закуски",
+      "collections_line": "В подборках Вид упаковки: Металлическая банкаВес, гр: 201 - 300Способ обработки: КонсервированныеТип продукта: МаслиныБренд: BotanicaКалорийность на 100 гр, ккал: 100 - 200",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Аминат",
+          "date": "2026-04-13",
+          "text": "Вкусные, но очень много воды.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ростислав",
+          "date": "2025-08-15",
+          "text": "Вкус норм. Банка, не совсем заполнена.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2025-03-12",
+          "text": "Вкусные маслины!Рекомендую к покупке!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxNTcyNzM3L29yaWdpbmFsLzEvMjAyNC0wMi0yMVQxMCUzQTE1JTNBNTMuMjcxNTY2JTJCMDAlM0EwMC8zMTU3MjczN18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Оливки, маслины, каперсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19638433-perets-halapen-o-metro-chef-rezanyy-marinovannyy-360-g-d7676d0",
+      "external_id": "19638433",
+      "name": "Перец Халапеньо Metro Chef резаный маринованный 360 г",
+      "price_line": "157,00 ₽ за 360 г",
+      "composition": "Перец острый Халапеньо, вода, соль (содержит антислеживающий агент Е536), регулятор кислотности уксусная кислота.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Разновидность": "Халапеньо",
+        "Вид овощей": "Перец",
+        "Вес": "360.0 г",
+        "Заливка": "Маринад",
+        "Форма выпуска": "Резаные",
+        "Способ обработки": "Без обработки",
+        "Способ консервации": "Маринованные",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "3 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Вес, гр: 301 - 400Способ обработки: Без обработкиФорма выпуска: РезаныеБренд: METRO ChefКалорийность на 100 гр, ккал: До 99Заливка: МаринадТип продукта: Овощные консервыВид овощных консервов: Овощные консервы однокомпонентныеВид овощей: ПерецСпособ консервации: МаринованныеВид упаковки: Стеклянная банка",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 26,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Сергей",
+          "date": "2025-11-05",
+          "text": "Огонь!!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Владимир",
+          "date": "2025-07-07",
+          "text": "Один из лучших халапеньо",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Валерия",
+          "date": "2025-06-21",
+          "text": "Очень вкусный )",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NjM4NDMzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0E1Mi4wNTcwODAlMkIwMCUzQTAwLzE5NjM4NDMzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Овощные консервы, грибы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/11749-kukuruza-bondyuel-340-g",
+      "external_id": "11749",
+      "name": "Кукуруза Бондюэль 340 г",
+      "price_line": "159,00 ₽ за 340 г",
+      "composition": "Кукуруза в зернах, вода питьевая, сахар, соль.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Разновидность": "Сладкая",
+        "Вид овощей": "Кукуруза",
+        "Вес": "340.0 г",
+        "Заливка": "Вода",
+        "Форма выпуска": "Целые",
+        "Способ обработки": "Без обработки",
+        "Способ консервации": "Стерилизованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от 0°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "4 г"
+      },
+      "description": "Тот самый чудесный вкус, которые многие помнят с детства! Сладкая кукуруза тщательно отбирается, прежде чем попасть в банку, процесс от сбора с грядки до упаковки проходит всего за 4 часа, поэтому на вашем столе всегда самые отборные, сочные и золотистые зерна. Создавайте классические, традиционные блюда с сочной и универсальной кукурузой от Бондюэль.",
+      "collections_line": "В подборках Вес, гр: 301 - 400Вид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: До 99Заливка: ВодаВид овощей: КукурузаБренд: Бондюэль",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Евгения",
+          "date": "2023-03-21",
+          "text": "Раньше была вкуснейшая кукуруза! Испортилась. Ужасная.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2022-12-25",
+          "text": "Какие бы фирмы другие не брала, эта кукуруза на много вкуснее, цена конечно оставляет желать лучшего.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2022-11-14",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExNzQ5L29yaWdpbmFsLzEvMjAyNS0xMi0yNiUyMDA3JTNBMjklM0EzNy4zMzI1ODclMkIwMCUzQTAwLzExNzQ5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Кукуруза, горошек, фасоль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/28393109-ogurtsy-skatert-samobranka-solenye-bochkovye-720-ml-5dd86f0",
+      "external_id": "28393109",
+      "name": "Огурцы Скатерть-Самобранка соленые бочковые 720 мл",
+      "price_line": "209,00 ₽ за 680 г",
+      "composition": "огурцы, вода питьевая, соль пищевая, зелень укропа, регулятор кислотности: кислота молочная, кислота лимонная; семена укропа, корень хрена, чеснок, куркума молотая",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные соленья",
+        "Вид овощей": "Огурцы",
+        "Вес": "680.0 г",
+        "Заливка": "Рассол",
+        "Форма выпуска": "Целые",
+        "Способ обработки": "Засол",
+        "Способ консервации": "Солёные",
+        "Вид упаковки": "Вакуумная упаковка",
+        "Условия хранения": "при температуре от 0°C до +25°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "3 г",
+        "Условия хранения 2": "после вскрытия упаковки при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Соленые огурцы имеют характерный для классических бочковых солений натуральный солоноватый вкус, в котором вкус огурцов подчеркнут выразительными нотами укропа и чеснока. Они изготавливаются из свежих огурцов методом натурального брожения и ферментации. Поэтому в составе продукта не уксусная, а молочная кислота, полученная путем ферментации. Огурцы соленые прекрасны в рассольнике, азу по-татарски, а так же это закуска для тех, кто любит насыщенный вкус бочковых солений.",
+      "collections_line": "В подборках Тип продукта: Овощные соленьяВес, гр: 501 - 700Способ консервации: СолёныеВид овощных консервов: Овощные консервы однокомпонентныеВид упаковки: ВакуумнаяСпособ обработки: ЗасолФорма выпуска: ЦелыеКалорийность на 100 гр, ккал: До 99Заливка: РассолВид овощей: ОгурцыБренд: Скатерть-Самобранка",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Марина",
+          "date": "2026-03-08",
+          "text": "К моему удивлению, огурчики оказались очень вкусные, хрустящие, засол-то, что доктор прописал! Для салата, венигрета, да и так с картошечкой-очень хороши! Рекомендую попробовать!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Даниил",
+          "date": "2025-11-12",
+          "text": "Огурчики плотные и вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Вадим",
+          "date": "2025-04-27",
+          "text": "Хорошие",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4MzkzMTA5L29yaWdpbmFsLzEvMjAyNi0wMi0xMSUyMDExJTNBMDElM0EzMC42NTE2MzIlMkIwMCUzQTAwLzI4MzkzMTA5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Овощные консервы, грибы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/846056-goroshek-globus-zelenyy-konservirovannyy-400-g-a91ae1d",
+      "external_id": "846056",
+      "name": "Горошек Globus зеленый консервированный 400 г",
+      "price_line": "146,00 ₽ за 400 г",
+      "composition": "Зеленый горошек, соль, сахар, вода питьевая.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Вид овощей": "Горох",
+        "Разновидность": "Зелёный",
+        "Вес": "400.0 г",
+        "Заливка": "Вода",
+        "Форма выпуска": "Целые",
+        "Способ обработки": "Без обработки",
+        "Способ консервации": "Стерилизованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: До 99Бренд: GlobusВид упаковки: Металлическая банкаВес, гр: 301 - 400Заливка: ВодаВид овощей: Горох",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2025-12-10",
+          "text": "Натуральный состав, отличное качество, замечательный вкус, удобная упаковка, приемлемая цена,",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg0NjA1Ni9vcmlnaW5hbC8xLzIwMjItMDgtMjJUMTglM0EwMiUzQTM2LjcxNTAwMCUyQjAwJTNBMDAvODQ2MDU2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Кукуруза, горошек, фасоль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/11834-ogurchiki-skatert-samobranka-marinovannye-hrustyaschie-720-ml-2f65d8d",
+      "external_id": "11834",
+      "name": "Огурчики Скатерть-Самобранка маринованные хрустящие 720 мл",
+      "price_line": "209,00 ₽ за 688 г",
+      "composition": "огурцы, вода питьевая, сахар, зелень укропа, соль пищевая, перец сладкий красный, регулятор кислотности: кислота уксусная, семена горчицы, чеснок",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Вид овощей": "Огурцы",
+        "Вес": "688.0 г",
+        "Заливка": "Маринад",
+        "Форма выпуска": "Целые",
+        "Способ обработки": "Без обработки",
+        "Способ консервации": "Маринованные",
+        "Вид упаковки": "Вакуумная упаковка",
+        "Условия хранения": "при температуре от 0°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "3 г",
+        "Условия хранения 2": "после вскрытия упаковки при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Огурчики маринованные в банке — это натуральный продукт, изготовленный из свежего сырья, вкус детства, знакомый каждому. Хрустящие огурчики залиты кисло-сладким маринадом, обогащенным укропом, чесноком и другими специями, которые очень деликатно подчеркивают все достоинства основного продукта. Продукт идеально сочетается с мясом, рыбой и овощами.",
+      "collections_line": "В подборках Вид упаковки: ВакуумнаяВес, гр: 501 - 700Форма выпуска: ЦелыеБренд: Скатерть-СамобранкаЗаливка: МаринадВид овощей: ОгурцыТип продукта: Овощные консервыКалорийность на 100 гр, ккал: До 99Способ обработки: Без обработкиСпособ консервации: МаринованныеВид овощных консервов: Овощные консервы однокомпонентные",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 8,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Георгий",
+          "date": "2026-01-18",
+          "text": "вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-01-25",
+          "text": "Вкусные огурчики. Вкус сбалансирован. Все в меру. Соль, сахар , уксус, специи. Рекомендую.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2024-08-02",
+          "text": "Хорошие огурцы.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExODM0L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA4JTNBNTMlM0E1OC4yMTM4NTclMkIwMCUzQTAwLzExODM0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Овощные консервы, грибы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/33411038-goroshek-bondyuel-zelyonyy-400-g",
+      "external_id": "33411038",
+      "name": "Горошек Бондюэль зелёный 400 г",
+      "price_line": "159,00 ₽ за 400 г",
+      "composition": "зеленый горошек, вода питьевая, сахар, соль",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Вид овощей": "Горошек",
+        "Вес": "400.0 г",
+        "Заливка": "Вода",
+        "Форма выпуска": "Целые",
+        "Способ обработки": "Без обработки",
+        "Способ консервации": "Стерилизованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "при температуре от 0°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "4 г"
+      },
+      "description": "Тот самый чудесный вкус, которые многие помнят с детства! Нежный и сладкий зеленый горошек непревзойденного качества тщательно отбирается, прежде чем попасть в банку. У Бондюэль процесс от сбора с грядки до упаковки проходит всего за 4 часа, поэтому на вашем столе всегда самый лучший горошек мозговых сортов, в котором содержится меньше крахмала, больше витаминов и яркого вкуса. Создавайте классические, традиционные блюда с нежнейшим и универсальным горошком.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: До 99Заливка: ВодаВид овощей: ГорошекВес, гр: 301 - 400Бренд: БондюэльВид упаковки: Металлическая банка",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzNDExMDM4L29yaWdpbmFsLzEvMjAyNS0xMi0yNiUyMDA3JTNBMjklM0EyNy41NzM1OTYlMkIwMCUzQTAwLzMzNDExMDM4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Кукуруза, горошек, фасоль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/28904946-masliny-monini-chernye-krupnye-bez-kostochki-385-g-e9aadf8",
+      "external_id": "28904946",
+      "name": "Маслины Monini черные крупные без косточки 385 г",
+      "price_line": "369,00 ₽ за 385 г",
+      "composition": "Вода питьевая, маслины, соль, фиксатор окраски: глюконат железа",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Маслины",
+        "Структура": "Без косточки",
+        "Вес": "385.0 г",
+        "Заливка": "Маринад",
+        "Способ обработки": "Консервированные",
+        "Способ консервации": "Маринованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Вес, гр: 301 - 400Тип продукта: МаслиныБренд: MoniniВид упаковки: Металлическая банкаСпособ обработки: КонсервированныеСтруктура: Без косточкиКалорийность на 100 гр, ккал: 100 - 200",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4OTA0OTQ2L29yaWdpbmFsLzEvMjAyNC0wMS0xNlQxMSUzQTI5JTNBMDYuNTEzNDA2JTJCMDAlM0EwMC8yODkwNDk0Nl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Оливки, маслины, каперсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/52384-kornishony-dyadya-vanya-po-frantsuzski-marinovannye-680-g-a78b108",
+      "external_id": "52384",
+      "name": "Корнишоны Дядя Ваня по-французски маринованные 680 г",
+      "price_line": "469,99 ₽ за 680 г",
+      "composition": "Огурцы, очищенная вода, сахар, соль, регулятор кислотности - уксусная кислота, зелень укропа, семена горчицы, специи, пряности.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Вид овощей": "Огурцы",
+        "Разновидность": "Корнишоны",
+        "Вес": "680.0 г",
+        "Заливка": "Маринад",
+        "Форма выпуска": "Целые",
+        "Способ обработки": "Без обработки",
+        "Способ консервации": "Маринованные",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "При температуре от 0°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "3 г"
+      },
+      "description": "Настоящие французские корнишоны. Приправлены свежим альпийским маринадом. Идеально на каждый день и для праздничного стола.",
+      "collections_line": "В подборках Форма выпуска: ЦелыеВид овощных консервов: Овощные консервы однокомпонентныеСпособ обработки: Без обработкиВид овощей: ОгурцыСпособ консервации: МаринованныеТип продукта: Овощные консервыВес, гр: 501 - 700Заливка: МаринадБренд: Дядя ВаняВид упаковки: Стеклянная банкаКалорийность на 100 гр, ккал: До 99",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Сергей",
+          "date": "2025-01-26",
+          "text": "Сладкие. Хрустящие. Вкусные.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Зарина",
+          "date": "2023-03-08",
+          "text": "Комментарий для себя: не покупай их больше. Не достаточно сладкие, не достаточно соленые..",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Светлана",
+          "date": "2023-01-31",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUyMzg0L29yaWdpbmFsLzEvMjAyNi0wMi0wNCUyMDA5JTNBMjAlM0EyNC4yMjA4MDYlMkIwMCUzQTAwLzUyMzg0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Овощные консервы, грибы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/38425805-kapusta-kvashenaya-fine-life-po-derevenski-800-g-6a74892",
+      "external_id": "38425805",
+      "name": "Капуста квашеная Fine Life по-деревенски 800 г",
+      "price_line": "119,00 ₽ за 800 г",
+      "composition": "капуста белокочанная, морковь столовая, соль пищевая",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные соленья",
+        "Вид овощей": "Капуста",
+        "Вес": "800.0 г",
+        "Заливка": "Рассол",
+        "Форма выпуска": "Резаные",
+        "Способ обработки": "Без обработки",
+        "Способ консервации": "Квашеные",
+        "Вид упаковки": "Пластиковая банка",
+        "Условия хранения": "при температуре от +2°С до +10°С",
+        "Срок хранения": "45 сут"
+      },
+      "description": "Капуста квашеная по-домашнему удивительно хрустящая и сочная. Можно использовать как самостоятельную закуску либо использовать для приготовления супа или салата. Изготовлена из отборных нашинкованных овощей и полностью готова к подаче на стол. Блюдо с выразительным ярким вкусом можно предлагать в качестве отдельной закуски, тушить и подавать как гарнир к мясу или птице, использовать для приготовления аппетитных кислых щей.",
+      "collections_line": "В подборках Бренд: Fine LifeСпособ обработки: Без обработкиФорма выпуска: РезаныеТип продукта: Овощные соленьяВид овощных консервов: Овощные закускиВид упаковки: Пластиковая банкаСпособ консервации: КвашеныеВид овощей: КапустаКалорийность на 100 гр, ккал: До 99Вес, гр: 701 - 1000Заливка: Рассол",
+      "reviews_summary": {
+        "rating_value": 3.4,
+        "review_count": 8,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2026-03-06",
+          "text": "Кисловатая и мягкая ....если бы знал что будет такой не купил",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Евгений",
+          "date": "2026-03-04",
+          "text": "Хорошая, хрустящая. Но хотелось бы покислее, поядрёнее.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Максим",
+          "date": "2026-01-09",
+          "text": "Очень кислая.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM4NDI1ODA1L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDE0JTNBMjMlM0EyNy4zMjEwMjklMkIwMCUzQTAwLzM4NDI1ODA1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Овощные консервы, грибы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15239839-kapusta-kvashenaya-metro-chef-2-kg",
+      "external_id": "15239839",
+      "name": "Капуста квашеная METRO Chef 2 кг",
+      "price_line": "279,00 ₽ за 2 кг",
+      "composition": "Капуста белокочанная, морковь столовая, соль пищевая.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные соленья",
+        "Вид овощей": "Капуста",
+        "Разновидность": "Белокочанная",
+        "Вес": "2.0 кг",
+        "Заливка": "В собственном соку",
+        "Форма выпуска": "Резаные",
+        "Способ обработки": "Засол",
+        "Способ консервации": "Квашеные",
+        "Вид упаковки": "Пластиковое ведро",
+        "Примечание к составу": "Без ГМО.",
+        "Условия хранения": "При температуре от +1°C до +4°C",
+        "Срок хранения": "25,0 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefФорма выпуска: РезаныеТип продукта: Овощные соленьяКалорийность на 100 гр, ккал: До 99Вид овощных консервов: Овощные консервы однокомпонентныеВид овощей: КапустаВид упаковки: Пластиковое ведроВес, гр: 1501 - 2000Заливка: В собственном сокуСпособ обработки: ЗасолСпособ консервации: Квашеные",
+      "reviews_summary": {
+        "rating_value": 3.9,
+        "review_count": 42,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юлия",
+          "date": "2026-03-15",
+          "text": "Откровенно недоквашеная капуста. Мало кислоты, много соли, бактерии недоработали. Буду доводить до ума.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Михаил",
+          "date": "2026-02-21",
+          "text": "Капуста шикарная, хрустит, соли в меру, цена приятная за 2 кг вообще копейки.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алексей",
+          "date": "2026-02-12",
+          "text": "Возможно ещё не усолилась усолится в холодильнике",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjM5ODM5L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0EzMS44MDg1OTUlMkIwMCUzQTAwLzE1MjM5ODM5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Овощные консервы, грибы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24321-kornishony-bondyuel-marinovannye-540-g",
+      "external_id": "24321",
+      "name": "Корнишоны Бондюэль маринованные 540 г",
+      "price_line": "329,00 ₽ за 540 г",
+      "composition": "корнишоны свежие, вода питьевая, сахар, зелень укропа, соль, регулятор кислотности - уксусная кислота, лук репчатый, красный перец сладкий, пряности (в т.ч. семена горчицы)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Вид овощей": "Огурцы",
+        "Разновидность": "Корнишоны",
+        "Вес": "540.0 г",
+        "Заливка": "Маринад",
+        "Форма выпуска": "Целые",
+        "Способ обработки": "Неочищенные",
+        "Способ консервации": "Маринованные",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "при температуре от 0°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "3 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить в холодильнике",
+        "Срок хранения 2": "7 сут"
+      },
+      "description": "Маринованные корнишоны — это отличное решение, чтобы получить наслаждение от яркого вкуса и не тратить на готовку много времени. Bonduelle уделяет особое внимание качеству — только натуральные, выращенные и произведенные без усилителей вкуса овощи. Корнишоны, пропитанные пикантным маринадом, станут ярким дополнением к праздничному столу. Угостите себя и близких универсальной закуской: минимум усилий и максимум вкусового удовольствия.",
+      "collections_line": "В подборках Вес, гр: 501 - 700Вид овощей: ОгурцыФорма выпуска: ЦелыеЗаливка: МаринадСпособ обработки: НеочищенныеТип продукта: Овощные консервыБренд: БондюэльКалорийность на 100 гр, ккал: До 99Способ консервации: МаринованныеВид овощных консервов: Овощные консервы однокомпонентныеВид упаковки: Стеклянная банка",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 9,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2023-09-20",
+          "text": "В этих корнишонах все в меру. Вкусные, хрустящие. И вам на салатик хороши , и так с картошечкой.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2023-09-18",
+          "text": "наивкуснейшие",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2023-06-15",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MzIxL29yaWdpbmFsLzEvMjAyNS0xMi0yNiUyMDA3JTNBMjklM0E1MC41MjQ4MTglMkIwMCUzQTAwLzI0MzIxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Овощные консервы, грибы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

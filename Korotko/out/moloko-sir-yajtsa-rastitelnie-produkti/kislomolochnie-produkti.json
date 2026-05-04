@@ -1,0 +1,1532 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/kislomolochnie-produkti",
+    "fetched_at": "2026-05-04T00:29:50.230436+00:00"
+  },
+  "section": {
+    "slug": "moloko-sir-yajtsa-rastitelnie-produkti",
+    "name": "Молоко, сыр, яйца, растительные продукты"
+  },
+  "category": {
+    "slug": "kislomolochnie-produkti",
+    "name": "Кисломолочные продукты",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Кисломолочные продукты"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/50100713-ryazhenka-prostokvashino-3-2-bzmzh-900-ml",
+      "external_id": "50100713",
+      "name": "Ряженка Простоквашино 3,2% БЗМЖ 900 мл",
+      "price_text": "Цена за 1 шт.129,00 ₽",
+      "old_price_text": "Цена за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUwMTAwNzEzL29yaWdpbmFsLzEvMjAyNi0wNC0wOCUyMDA5JTNBMDglM0E0MS4wODQyMzglMkIwMCUzQTAwLzUwMTAwNzEzXzEuanBn.avif",
+      "card_text": "Ряженка Простоквашино 3,2% БЗМЖ 900 мл\n900 г\nЦена за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/10061-kefir-prostokvashino-2-5-bzmzh-930-ml",
+      "external_id": "10061",
+      "name": "Кефир Простоквашино 2,5% БЗМЖ 930 мл",
+      "price_text": "Цена за 1 шт.97,90 ₽",
+      "old_price_text": "Цена за 1 шт.97,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwMDYxL29yaWdpbmFsLzEvMjAyNi0wNC0xNSUyMDA4JTNBMDglM0EyOC4xNTIwNDYlMkIwMCUzQTAwLzEwMDYxXzEuanBn.avif",
+      "card_text": "4,8\n12\nКефир Простоквашино 2,5% БЗМЖ 930 мл\n930 мл\nЦена за 1 шт.\n97,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22307202-kefir-moloko-nashey-doyki-3-2-4-bzmzh-900-ml",
+      "external_id": "22307202",
+      "name": "Кефир Молоко нашей дойки 3,2 - 4% БЗМЖ 900 мл",
+      "price_text": "Цена за 1 шт.106,00 ₽",
+      "old_price_text": "Цена за 1 шт.106,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyMzA3MjAyL29yaWdpbmFsLzEvMjAyNC0xMS0xOCUyMDE2JTNBMjYlM0EyMS4xMzUyMTMlMkIwMCUzQTAwLzIyMzA3MjAyXzEuanBn.avif",
+      "card_text": "мало оценок\nКефир Молоко нашей дойки 3,2 - 4% БЗМЖ 900 мл\n900 мл\nЦена за 1 шт.\n106,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/210235-napitok-kislomolochnyy-ayran-dolgoletie-turetskiy-bzmzh-ohlazhdennyy-500-g",
+      "external_id": "210235",
+      "name": "Напиток кисломолочный Айран «Долголетие» турецкий БЗМЖ...",
+      "price_text": "Цена за 1 шт.113,00 ₽",
+      "old_price_text": "Цена за 1 шт.113,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxMDIzNS9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E0OSUzQTAxLjE3NTA1MSUyQjAwJTNBMDAvMjEwMjM1XzEuanBn.avif",
+      "card_text": "4,4\n19\nBMPL 5% от 3 шт\nНапиток кисломолочный Айран «Долголетие» турецкий БЗМЖ...\n500 мл\nЦена за 1 шт.\n113,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/34923910-produkt-kislomolochnyy-exponenta-vishnya-plombir-bez-dobavleniya-sahara-0-bzmzh-belarus-ohlazhdennyy-160-g",
+      "external_id": "34923910",
+      "name": "Продукт кисломолочный Exponenta вишня-пломбир без...",
+      "price_text": "Цена за 1 шт.138,00 ₽",
+      "old_price_text": "Цена за 1 шт.138,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0OTIzOTEwL29yaWdpbmFsLzEvMjAyNS0xMC0zMCUyMDE0JTNBNDUlM0E0MS41MzMwODglMkIwMCUzQTAwLzM0OTIzOTEwXzEuanBn.avif",
+      "card_text": "мало оценок\nПродукт кисломолочный Exponenta вишня-пломбир без...\n160 г\nЦена за 1 шт.\n138,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15107574-kefir-ekoniva-3-2-bzmzh-1-l-03dca4b",
+      "external_id": "15107574",
+      "name": "Кефир ЭкоНива 3,2% БЗМЖ 1 л",
+      "price_text": "Цена без скидки за 1 шт.131,00 ₽Цена со скидкой за 1 шт.124,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.124,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MTA3NTc0L29yaWdpbmFsLzEvMjAyNi0wNC0yNyUyMDE5JTNBMjUlM0EyOC4zMzcxOTIlMkIwMCUzQTAwLzE1MTA3NTc0XzEuanBn.avif",
+      "card_text": "5\n4\nСкидка\n-5%\nКефир ЭкоНива 3,2% БЗМЖ 1 л\n1 л\nЦена без скидки за 1 шт.\n131,00 ₽\nЦена со скидкой за 1 шт.\n124,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15211811-ryazhenka-nashey-doyki-4-bzmzh-930-ml",
+      "external_id": "15211811",
+      "name": "Ряженка Нашей дойки 4% БЗМЖ 930 мл",
+      "price_text": "Цена за 1 шт.145,00 ₽",
+      "old_price_text": "Цена за 1 шт.145,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjExODExL29yaWdpbmFsLzEvMjAyMy0xMS0zMFQxOCUzQTQxJTNBMTQuMTQ5MzA2JTJCMDAlM0EwMC8xNTIxMTgxMV8xLmpwZw==.avif",
+      "card_text": "3,7\n2\nРяженка Нашей дойки 4% БЗМЖ 930 мл\n930 мл\nЦена за 1 шт.\n145,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15292998-kefirnyy-produkt-bio-balans-1-bzmzh-930-ml-b9ad076",
+      "external_id": "15292998",
+      "name": "Кефирный продукт Bio Баланс 1% БЗМЖ 930 мл",
+      "price_text": "Цена без скидки за 1 шт.125,00 ₽Цена со скидкой за 1 шт.119,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.119,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjkyOTk4L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDElM0E0MC4zNTY0ODAlMkIwMCUzQTAwLzE1MjkyOTk4XzEuanBn.avif",
+      "card_text": "4,9\n4\nСкидка\n-5%\nКефирный продукт Bio Баланс 1% БЗМЖ 930 мл\n930 мл\nЦена без скидки за 1 шт.\n125,00 ₽\nЦена со скидкой за 1 шт.\n119,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/28424017-ryazhenka-moloko-nashey-doyki-4-bzmzh-430-ml",
+      "external_id": "28424017",
+      "name": "Ряженка Молоко нашей дойки 4% БЗМЖ 430 мл",
+      "price_text": "Цена за 1 шт.87,90 ₽",
+      "old_price_text": "Цена за 1 шт.87,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4NDI0MDE3L29yaWdpbmFsLzEvMjAyNi0wNC0wMyUyMDExJTNBMDAlM0EyNS40MjQ2NTMlMkIwMCUzQTAwLzI4NDI0MDE3XzEuanBn.avif",
+      "card_text": "Ряженка Молоко нашей дойки 4% БЗМЖ 430 мл\n430 мл\nЦена за 1 шт.\n87,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/23082712-ayran-dolgoletie-turetskiy-1-8-bzmzh-180-g",
+      "external_id": "23082712",
+      "name": "Айран Долголетие Турецкий 1,8% БЗМЖ 180 г",
+      "price_text": "Цена за 1 шт.45,90 ₽",
+      "old_price_text": "Цена за 1 шт.45,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzMDgyNzEyL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNSUzQTMyJTNBMDcuODE5MTk1JTJCMDAlM0EwMC8yMzA4MjcxMl8xLmpwZw==.avif",
+      "card_text": "4,6\n8\nАйран Долголетие Турецкий 1,8% БЗМЖ 180 г\n180 мл\nЦена за 1 шт.\n45,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/25814224-napitok-kislomolochnyy-exponenta-high-pro-malina-banan-bez-dobavleniya-sahara-0-bzmzh-belarus-ohlazhdennyy-250-ml",
+      "external_id": "25814224",
+      "name": "Напиток кисломолочный Exponenta High-Pro малина-банан без...",
+      "price_text": "Цена за 1 шт.175,00 ₽",
+      "old_price_text": "Цена за 1 шт.175,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1ODE0MjI0L29yaWdpbmFsLzEvMjAyNi0wMy0wMiUyMDEyJTNBNTIlM0EwMy4xMTY2MDclMkIwMCUzQTAwLzI1ODE0MjI0XzEuanBn.avif",
+      "card_text": "мало оценок\n1\nНапиток кисломолочный Exponenta High-Pro малина-банан без...\n250 мл\nЦена за 1 шт.\n175,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/28424014-kefir-moloko-nashey-doyki-3-2-4-bzmzh-430-ml",
+      "external_id": "28424014",
+      "name": "Кефир Молоко нашей дойки 3,2 - 4% БЗМЖ 430 мл",
+      "price_text": "Цена за 1 шт.67,90 ₽",
+      "old_price_text": "Цена за 1 шт.67,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4NDI0MDE0L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxMCUzQTEwJTNBNTYuNTYwMjgzJTJCMDAlM0EwMC8yODQyNDAxNF8xLmpwZw==.avif",
+      "card_text": "мало оценок\nКефир Молоко нашей дойки 3,2 - 4% БЗМЖ 430 мл\n430 мл\nЦена за 1 шт.\n67,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/64670-matsoni-rostagroeksport-3-2-bzmzh-300-ml",
+      "external_id": "64670",
+      "name": "Мацони Ростагроэкспорт 3,2% БЗМЖ 300 мл",
+      "price_text": "Цена за 1 шт.106,00 ₽",
+      "old_price_text": "Цена за 1 шт.106,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY0NjcwL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTMzJTNBMTMuOTYyNTI1JTJCMDAlM0EwMC82NDY3MF8xLmpwZw==.jpg",
+      "card_text": "4,8\n3\nМацони Ростагроэкспорт 3,2% БЗМЖ 300 мл\n300 мл\nЦена за 1 шт.\n106,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/951324-kislomolochnyy-napitok-exponenta-high-pro-klubnika-arbuz-obezzhirennyy-bzmzh-250-ml-50fc7f0",
+      "external_id": "951324",
+      "name": "Кисломолочный напиток Exponenta High-pro клубника-арбуз...",
+      "price_text": "Цена за 1 шт.175,00 ₽",
+      "old_price_text": "Цена за 1 шт.175,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzk1MTMyNC9vcmlnaW5hbC8xLzIwMjItMDgtMjNUMDQlM0ExOSUzQTMwLjMwMzAwMCUyQjAwJTNBMDAvOTUxMzI0XzEucG5n.jpg",
+      "card_text": "5\n2\nКисломолочный напиток Exponenta High-pro клубника-арбуз...\n250 мл\nЦена за 1 шт.\n175,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19834-kefir-detskiy-agusha-s-8-mes-3-2-ohlazhdennyy-204-g-760e21e",
+      "external_id": "19834",
+      "name": "Кефир детский «Агуша» с 8 мес 3,2% охлажденный 204 гС 8 месяцев",
+      "price_text": "Цена за 1 шт.46,90 ₽",
+      "old_price_text": "Цена за 1 шт.46,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5ODM0L29yaWdpbmFsLzEvMjAyNi0wNC0yMyUyMDA4JTNBMDclM0E0OS43ODczMTYlMkIwMCUzQTAwLzE5ODM0XzEuanBn.jpg",
+      "card_text": "5\n3\nКефир детский «Агуша» с 8 мес 3,2% охлажденный 204 г\nС 8 месяцев\n200 мл\nЦена за 1 шт.\n46,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/10051-ryazhenka-domik-v-derevne-3-2-900-g",
+      "external_id": "10051",
+      "name": "Ряженка Домик в Деревне 3,2% 900 г",
+      "price_text": "Цена за 1 шт.125,00 ₽",
+      "old_price_text": "Цена за 1 шт.125,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwMDUxL29yaWdpbmFsLzEvMjAyNS0wNi0yNCUyMDA4JTNBNDAlM0E1OS4yMDU1MjclMkIwMCUzQTAwLzEwMDUxXzEuanBn.jpg",
+      "card_text": "3,8\n4\nРяженка Домик в Деревне 3,2% 900 г\n900 мл\nЦена за 1 шт.\n125,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/46354247-kefir-ekomilk-1-bzmzh-900-ml-6ec9c32",
+      "external_id": "46354247",
+      "name": "Кефир Экомилк 1% БЗМЖ 900 мл",
+      "price_text": "Цена за 1 шт.85,90 ₽",
+      "old_price_text": "Цена за 1 шт.85,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2MzU0MjQ3L29yaWdpbmFsLzEvMjAyNS0wNC0yOSUyMDEzJTNBNTMlM0EzMi41NTc4NzclMkIwMCUzQTAwLzQ2MzU0MjQ3XzEuanBn.jpg",
+      "card_text": "мало оценок\nКефир Экомилк 1% БЗМЖ 900 мл\n900 мл\nЦена за 1 шт.\n85,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/28161577-napitok-kislomolochnyy-exponenta-high-pro-klubnika-zemlyanika-bez-laktozy-bez-dobavleniya-sahara-0-bzmzh-belarus-ohlazhdennyy-250-ml",
+      "external_id": "28161577",
+      "name": "Напиток кисломолочный Exponenta High-pro клубника земляника...Без лактозы",
+      "price_text": "Цена за 1 шт.199,00 ₽",
+      "old_price_text": "Цена за 1 шт.199,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4MTYxNTc3L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA4JTNBNDQlM0E0MC4xNjM3OTQlMkIwMCUzQTAwLzI4MTYxNTc3XzEuanBn.jpg",
+      "card_text": "Напиток кисломолочный Exponenta High-pro клубника земляника...\nБез лактозы\n250 мл\nЦена за 1 шт.\n199,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/47821628-napitok-kislomolochnyy-exponenta-bio-skyr-klubnika-kivi-bez-dobavleniya-sahara-0-bzmzh-belarus-ohlazhdennyy-500-g",
+      "external_id": "47821628",
+      "name": "Напиток кисломолочный Exponenta BIO-SKYR Клубника-киви без...",
+      "price_text": "Цена за 1 шт.179,00 ₽",
+      "old_price_text": "Цена за 1 шт.179,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3ODIxNjI4L29yaWdpbmFsLzEvMjAyNS0wOS0yNCUyMDEwJTNBMjUlM0E0Mi40OTYxNzElMkIwMCUzQTAwLzQ3ODIxNjI4XzEuanBn.jpg",
+      "card_text": "Напиток кисломолочный Exponenta BIO-SKYR Клубника-киви без...\n500 г\nЦена за 1 шт.\n179,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/33326-kefir-prostokvashino-1-bzmzh-930-ml-4aa2946",
+      "external_id": "33326",
+      "name": "Кефир Простоквашино 1% БЗМЖ 930 мл",
+      "price_text": "Цена за 1 шт.97,90 ₽",
+      "old_price_text": "Цена за 1 шт.97,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzMzI2L29yaWdpbmFsLzEvMjAyNi0wNC0xNSUyMDA4JTNBMDglM0EyMC4xMjMzOTAlMkIwMCUzQTAwLzMzMzI2XzEuanBn.jpg",
+      "card_text": "4,7\n7\nКефир Простоквашино 1% БЗМЖ 930 мл\n930 мл\nЦена за 1 шт.\n97,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/446380-napitok-kislomolochnyy-exponenta-high-pro-chernika-zemlyanika-bez-dobavleniya-sahara-0-bzmzh-belarus-ohlazhdennyy-250-ml",
+      "external_id": "446380",
+      "name": "Напиток кисломолочный Exponenta High-pro черника-земляника...",
+      "price_text": "Цена за 1 шт.175,00 ₽",
+      "old_price_text": "Цена за 1 шт.175,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ0NjM4MC9vcmlnaW5hbC8xLzIwMjUtMTAtMzAlMjAxMCUzQTUyJTNBMzMuMDI2MTQ5JTJCMDAlM0EwMC80NDYzODBfMS5qcGc=.jpg",
+      "card_text": "3,7\n1\nНапиток кисломолочный Exponenta High-pro черника-земляника...\n250 мл\nЦена за 1 шт.\n175,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/26104479-kislomolochnyy-napitok-exponenta-high-pro-solenaya-karamel-obezzhirennyy-bzmzh-250-ml-c799c2c",
+      "external_id": "26104479",
+      "name": "Кисломолочный напиток Exponenta high-pro соленая карамель...",
+      "price_text": "Цена за 1 шт.175,00 ₽",
+      "old_price_text": "Цена за 1 шт.175,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2MTA0NDc5L29yaWdpbmFsLzEvMjAyMy0wOS0yMlQxMiUzQTQyJTNBMDkuOTE2MDY3JTJCMDAlM0EwMC8yNjEwNDQ3OV8xLmpwZw==.jpg",
+      "card_text": "4,2\n2\nКисломолочный напиток Exponenta high-pro соленая карамель...\n250 мл\nЦена за 1 шт.\n175,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/951353-napitok-kislomolochnyy-exponenta-high-pro-kokos-mindal-bzmzh-250-g",
+      "external_id": "951353",
+      "name": "Напиток кисломолочный Exponenta High-Pro кокос, миндаль...",
+      "price_text": "Цена за 1 шт.175,00 ₽",
+      "old_price_text": "Цена за 1 шт.175,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzk1MTM1My9vcmlnaW5hbC8xLzIwMjUtMTAtMzElMjAwOSUzQTM3JTNBMDYuODA0MTc2JTJCMDAlM0EwMC85NTEzNTNfMS5qcGc=.jpg",
+      "card_text": "Напиток кисломолочный Exponenta High-Pro кокос, миндаль...\n250 мл\nЦена за 1 шт.\n175,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/50100713-ryazhenka-prostokvashino-3-2-bzmzh-900-ml",
+      "external_id": "50100713",
+      "name": "Ряженка Простоквашино 3,2% БЗМЖ 900 мл",
+      "price_line": "148,99 ₽ за 900 г",
+      "composition": "топлёное молоко, закваска молочнокислых культур",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Ряженка",
+        "Жирность": "3,2 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Без добавок",
+        "Вес": "900.0 г",
+        "Способ обработки": "Пастеризованный",
+        "Объем": "900.0 мл",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "при температуре от +2°C до +6°C",
+        "Срок хранения": "14 сут"
+      },
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUwMTAwNzEzL29yaWdpbmFsLzEvMjAyNi0wNC0wOCUyMDA5JTNBMDglM0E0MS4wODQyMzglMkIwMCUzQTAwLzUwMTAwNzEzXzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/10061-kefir-prostokvashino-2-5-bzmzh-930-ml",
+      "external_id": "10061",
+      "name": "Кефир Простоквашино 2,5% БЗМЖ 930 мл",
+      "price_line": "97,90 ₽ за 930 мл",
+      "composition": "Нормализованное молоко, закваска на кефирных грибках. Нормализованное молоко, восстановленное молоко из сухого молока, закваска на кефирных грибках.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Кефир",
+        "Жирность": "2,5 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Без добавок",
+        "Способ обработки": "Пастеризованный",
+        "Объем": "930.0 мл",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Примечание к составу": "Может содержать следы глютена.",
+        "Условия хранения": "При температуре не выше +5°С",
+        "Срок хранения": "16 сут"
+      },
+      "description": "Количество молочнокислых микроорганизмов – не менее 1х107 КОЕ/г. Количество дрожжей – не менее 1х104 КОЕ/г. 5 гарантий качества: 1. 100 % натуральные ингредиенты. 2. неизменно отличный вкус. 3. строгий контроль на антибиотики. 4. без консервантов и растительных жиров. 5. традиционная кефирная закваска.",
+      "collections_line": "В подборках Тип сырья: Коровье молокоКалорийность на 100 гр, ккал: До 99Способ обработки: ПастеризованныйОсобенности: БЗМЖДобавки: Без добавокБренд: ПростоквашиноВид упаковки: Пластиковая бутылкаОбъём, л: 0,51 - 1Тип продукта: КефирЖирность, %: 1,6 - 2,5",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwMDYxL29yaWdpbmFsLzEvMjAyNi0wNC0xNSUyMDA4JTNBMDglM0EyOC4xNTIwNDYlMkIwMCUzQTAwLzEwMDYxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кисломолочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22307202-kefir-moloko-nashey-doyki-3-2-4-bzmzh-900-ml",
+      "external_id": "22307202",
+      "name": "Кефир Молоко нашей дойки 3,2 - 4% БЗМЖ 900 мл",
+      "price_line": "106,00 ₽ за 900 мл",
+      "composition": "Молоко цельное, закваска на кефирных грибках.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Кефир",
+        "Жирность": "3,2-4 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Без добавок",
+        "Способ обработки": "Резервуарный",
+        "Объем": "900.0 мл",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Примечание к составу": "Возможно наличие молока, яиц и продуктов их переработки.",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "14,0 сут",
+        "Условия хранения 2": "После вскрытия хранить при температуре от +2°C до +6°C",
+        "Срок хранения 2": "12 ч"
+      },
+      "description": "Кефир торговой марки Молоко нашей дойки производится традиционным методом — сквашиванием коровьего молока на кефирных грибках. Благодаря такому способу изготовления продукт обладает приятным вкусом и оптимально подходит для самостоятельного употребления в качестве напитка. Также на основе кефира можно готовить различную выпечку, в том числе пироги, печенья, блины.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: До 99Способ обработки: РезервуарныйТип продукта: КефирТип сырья: Коровье молокоДобавки: Без добавокБренд: Молоко нашей дойкиВид упаковки: Пластиковая бутылкаОбъём, л: 0,51 - 1Жирность, %: 2,6 - 3,5Особенности: БЗМЖ",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyMzA3MjAyL29yaWdpbmFsLzEvMjAyNC0xMS0xOCUyMDE2JTNBMjYlM0EyMS4xMzUyMTMlMkIwMCUzQTAwLzIyMzA3MjAyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кисломолочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/210235-napitok-kislomolochnyy-ayran-dolgoletie-turetskiy-bzmzh-ohlazhdennyy-500-g",
+      "external_id": "210235",
+      "name": "Напиток кисломолочный Айран «Долголетие» турецкий БЗМЖ охлажденный 500 г",
+      "price_line": "114,00 ₽ за 500 мл",
+      "composition": "Мацони (молоко цельное пастеризованное, термофильная молочнокислая закваска, болгарская молочнокислая палочка, лактозосбраживающие дрожжи), вода артезианская питьевая, соль морская пищевая.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Айран",
+        "Жирность": "1,8 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Без добавок",
+        "Способ обработки": "Пастеризованный",
+        "Объем": "500.0 мл",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "60 сут"
+      },
+      "description": "Настоящий турецкий айран мы готовим из свежего цельного молока и специальной закваски, привезенной из Турции. Айран получается густым с нежным сливочным вкусом. Каждый, кто бывал в Турции и пробовал турецкий айран, может приобретать теперь любимый напиток в России.",
+      "collections_line": "В подборках Бренд: ДолголетиеВид упаковки: Пластиковая бутылкаСпособ обработки: ПастеризованныйТип продукта: АйранОсобенности: БЗМЖДобавки: Без добавокКалорийность на 100 гр, ккал: До 99Объём, л: 0,331 - 0,5Жирность, %: 1,6 - 2,5Тип сырья: Коровье молоко",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 19,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Инна",
+          "date": "2025-06-07",
+          "text": "Постоянная покупка! Покупаем давно и практически постоянно! Очень вкусный солоноватый в нашей семье его очень любят именно айран «турецкий», в нем все как надо! Нужно попробовать чтобы понять ваш это продукт или нет! Как говорится о вкусах не спорят! А качество продукта отличное! Пробуйте!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-05-06",
+          "text": "Если кому то и не похож, то хотя бы вкусный из всего что в других марктах продают. Конечно не 5* отель турции, но вкусный же",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2025-01-25",
+          "text": "Для любителей. Мама сказала, что вкусно, и очень даже.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxMDIzNS9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E0OSUzQTAxLjE3NTA1MSUyQjAwJTNBMDAvMjEwMjM1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кисломолочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/34923910-produkt-kislomolochnyy-exponenta-vishnya-plombir-bez-dobavleniya-sahara-0-bzmzh-belarus-ohlazhdennyy-160-g",
+      "external_id": "34923910",
+      "name": "Продукт кисломолочный Exponenta вишня-пломбир без добавления сахара 0% БЗМЖ Беларусь охлажденный 160 г",
+      "price_line": "136,00 ₽ за 160 г",
+      "composition": "концентрат сывороточных белков, обезжиренное молоко пастеризованное, натуральные ароматизаторы вишня, пломбир, подсластитель - сукралоза, закваска на основе молочнокислых термофильных микроорганизмов",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Жирность": "0 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Пломбир, Вишня",
+        "Вес": "160.0 г",
+        "Способ обработки": "Пастеризованный",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "при температуре от +2°С до +6°С",
+        "Срок хранения": "50 сут",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "12 ч",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Exponenta High-Pro - обезжиренный кисломолочный продукт с высоким содержанием белка, который помогает эффективно восполнить норму белка, быстро насыщает и надолго избавляет от чувства голода. Рекомендуется всем, кто заботится о себе!",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0OTIzOTEwL29yaWdpbmFsLzEvMjAyNS0xMC0zMCUyMDE0JTNBNDUlM0E0MS41MzMwODglMkIwMCUzQTAwLzM0OTIzOTEwXzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15107574-kefir-ekoniva-3-2-bzmzh-1-l-03dca4b",
+      "external_id": "15107574",
+      "name": "Кефир ЭкоНива 3,2% БЗМЖ 1 л",
+      "price_line": "145,00 ₽ за 1 л",
+      "composition": "молоко нормализованное, закваска на кефирных грибках",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Кефир",
+        "Жирность": "3,2 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Без добавок",
+        "Способ обработки": "Пастеризованный",
+        "Объем": "1.0 л",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "При температуре от +2°C до +6°C",
+        "Срок хранения": "15 сут",
+        "Условия хранения 2": "После вскрытия хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Традиционный кисломолочный продукт — кефир «ЭкоНива» 3,2 % — мы производим из молока высшего сорта с использованием живой закваски. Продукт получается в результате сквашивания молока специальным грибком из группы молочнокислых бактерий. Кефир содержит легкоусвояемый белок, а также насыщен полезными микроэлементами, хорошей усвояемости которых способствуют входящие в состав витамины. Кефир «ЭкоНива» 3,2 % отлично сочетается с ягодами, будь они сушеными, вялеными или замороженными. Также напиток удачно дополняет блюда из цельных зерен, каши, мюсли и хлебобулочные изделия.",
+      "collections_line": "В подборках Добавки: Без добавокВид упаковки: Пластиковая бутылкаКалорийность на 100 гр, ккал: До 99Жирность, %: 2,6 - 3,5Особенности: БЗМЖБренд: ЭкоНиваОбъём, л: 0,51 - 1Способ обработки: ПастеризованныйТип продукта: КефирТип сырья: Коровье молоко",
+      "reviews_summary": {
+        "rating_value": null,
+        "review_count": null,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2024-06-27",
+          "text": "Всё",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Лариса",
+          "date": "2023-12-16",
+          "text": "Веусный кефир, не кислый👍🏻",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александр",
+          "date": "2023-08-11",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MTA3NTc0L29yaWdpbmFsLzEvMjAyNi0wNC0yNyUyMDE5JTNBMjUlM0EyOC4zMzcxOTIlMkIwMCUzQTAwLzE1MTA3NTc0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кисломолочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15211811-ryazhenka-nashey-doyki-4-bzmzh-930-ml",
+      "external_id": "15211811",
+      "name": "Продукты",
+      "price_line": null,
+      "composition": null,
+      "general_info": {},
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2885,
+        "best_rating": null,
+        "worst_rating": null
+      },
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/width-auto/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMTY0Ny9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E0MCUzQTUyLjc5NDUzNCUyQjAwJTNBMDAvMTIxNjQ3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO",
+        "Магнит",
+        "АШАН",
+        "ЕАПТЕКА",
+        "ЕАПТЕКА EXPRESS",
+        "GLOBUS",
+        "Здравсити",
+        "Лента",
+        "О'КЕЙ",
+        "М.Косметик",
+        "КОМУС express",
+        "Аптека Эконом"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15292998-kefirnyy-produkt-bio-balans-1-bzmzh-930-ml-b9ad076",
+      "external_id": "15292998",
+      "name": "Кефирный продукт Bio Баланс 1% БЗМЖ 930 мл",
+      "price_line": "118,00 ₽ за 930 мл",
+      "composition": "Р – нормализованное молоко, закваска молочнокислых культур, молочных дрожжей, пробиотических культур (бифидобактерий); У – нормализованное молоко, восстановленное молоко из сухого молока, закваска молочнокислых культур, молочных дрожжей, пробиотических культур (бифидобактерий).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Кефирный продукт",
+        "Жирность": "1 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Без добавок",
+        "Способ обработки": "Пастеризованный",
+        "Объем": "930.0 мл",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Примечание к составу": "Может содержать следы глютена.",
+        "Условия хранения": "При температуре не выше +5°С",
+        "Срок хранения": "24 сут"
+      },
+      "description": "Новый Био Баланс Био Кефирный - кисломолочный кефирный биопродукт, обогащенный пробиотиками (бифидобактериями), а также содержащий натуральный пребиотик - пищевые волокна инулин, который способствует росту благоприятной микрофлоры, помогает нормализовать моторику кишечника, способствует естественному очищению кишечника.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjkyOTk4L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDElM0E0MC4zNTY0ODAlMkIwMCUzQTAwLzE1MjkyOTk4XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/28424017-ryazhenka-moloko-nashey-doyki-4-bzmzh-430-ml",
+      "external_id": "28424017",
+      "name": "Ряженка Молоко нашей дойки 4% БЗМЖ 430 мл",
+      "price_line": "87,90 ₽ за 430 мл",
+      "composition": "Молоко цельное, сливки, закваска.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Ряженка",
+        "Жирность": "4 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Без добавок",
+        "Способ обработки": "Резервуарный",
+        "Объем": "430.0 мл",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "При температуре от +2°С до +4°С",
+        "Срок хранения": "12 сут"
+      },
+      "description": "Ряженка из молока Нашей дойки производится из топленого молока с сохранением его нежного естественного вкуса. Для изготовления используется безрезервуарный способ и итальянские заквасочные культуры, именно такое сочетание обеспечивает готовому продукту густую консистенцию, напоминающую термостатную ряженку.",
+      "collections_line": "В подборках Бренд: Молоко нашей дойкиВид упаковки: Пластиковая бутылкаКалорийность на 100 гр, ккал: До 99Тип сырья: Коровье молокоОсобенности: БЗМЖДобавки: Без добавокОбъём, л: 0,331 - 0,5Способ обработки: РезервуарныйТип продукта: РяженкаЖирность, %: 3,6 - 4,9",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4NDI0MDE3L29yaWdpbmFsLzEvMjAyNi0wNC0wMyUyMDExJTNBMDAlM0EyNS40MjQ2NTMlMkIwMCUzQTAwLzI4NDI0MDE3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кисломолочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/23082712-ayran-dolgoletie-turetskiy-1-8-bzmzh-180-g",
+      "external_id": "23082712",
+      "name": "Айран Долголетие Турецкий 1,8% БЗМЖ 180 г",
+      "price_line": "46,90 ₽ за 180 мл",
+      "composition": "Продукт кисломолочный мацони (молоко цельное пастеризованное, термофильная молочнокислая закваска, болгарская молочнокислая палочка, лактозосбраживающие дрожжи), вода питьевая, соль пищевая.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Айран",
+        "Жирность": "1,8 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Без добавок",
+        "Способ обработки": "Пастеризованный",
+        "Объем": "180.0 мл",
+        "Вид упаковки": "Пластиковый стакан",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "1 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: ДолголетиеВид упаковки: Пластиковый стаканКалорийность на 100 гр, ккал: До 99Объём, л: До 0,33Способ обработки: ПастеризованныйТип продукта: АйранЖирность, %: 1,6 - 2,5Тип сырья: Коровье молокоОсобенности: БЗМЖДобавки: Без добавок",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 8,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Евгений",
+          "date": "2026-03-13",
+          "text": "Очень на любителя. Солёная водичка с привкусом кефира. Упаковка не надёжная. Производителю сложно что ли пластиковой крышкой фольгу сверху прикрыть?",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2025-06-05",
+          "text": "Вкусно.рекомендую.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2025-05-20",
+          "text": "Самый лучший айран. Сын готов его пить каждый день. Что очень радует. Но он только в метро продаётся. Беру сразу штук 10.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzMDgyNzEyL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNSUzQTMyJTNBMDcuODE5MTk1JTJCMDAlM0EwMC8yMzA4MjcxMl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кисломолочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/25814224-napitok-kislomolochnyy-exponenta-high-pro-malina-banan-bez-dobavleniya-sahara-0-bzmzh-belarus-ohlazhdennyy-250-ml",
+      "external_id": "25814224",
+      "name": "Напиток кисломолочный Exponenta High-Pro малина-банан без добавления сахара 0% БЗМЖ Беларусь охлажденный 250 мл",
+      "price_line": "174,00 ₽ за 250 мл",
+      "composition": "Концентрат сывороточных белков; ароматизаторы – малина, банан; подсластители – экстракт стевии, сукралоза; закваска молочнокислых микроорганизмов.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сывороточный напиток",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Малина, Банан",
+        "Жирность": "0 %",
+        "Объем": "250.0 мл",
+        "Способ обработки": "Пастеризованный",
+        "Вид упаковки": "Пластиковый стакан",
+        "Количество в упаковке": "1 шт",
+        "Примечание к составу": "Содержит сахара природного естественного происхождения.",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "47,0 сут"
+      },
+      "description": "Обезжиренный кисломолочный напиток с высоким содержанием белка, который помогает эффективно восполнить норму белка, быстро насыщает и надолго избавляет от чувства голода. Рекомендуется всем, кто заботится о себе! Сбалансированное питание предполагает соотношение белков, жиров и углеводов в пропорции 1:1:4. Но в реальности люди обычно на 4,1 углевода получают от 0,1 до 0,5 белка. Напиток содержит все незаменимые аминокислоты и в основе - сывороточные белки. Белок - основной строительный материал для организма. Из белка состоят мышцы, внутренние органы, кровеносная, иммунная система, кожа, волосы, ногти. К тому же, он нужен для обновления клеток. Мало белка - мало жизненных сил, необходимых для полноценной работы.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1ODE0MjI0L29yaWdpbmFsLzEvMjAyNi0wMy0wMiUyMDEyJTNBNTIlM0EwMy4xMTY2MDclMkIwMCUzQTAwLzI1ODE0MjI0XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/28424014-kefir-moloko-nashey-doyki-3-2-4-bzmzh-430-ml",
+      "external_id": "28424014",
+      "name": "Кефир Молоко нашей дойки 3,2 - 4% БЗМЖ 430 мл",
+      "price_line": "67,90 ₽ за 430 мл",
+      "composition": "Молоко цельное, закваска на кефирных грибках.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Кефир",
+        "Жирность": "3,2-4 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Без добавок",
+        "Способ обработки": "Резервуарный",
+        "Объем": "430.0 мл",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "При температуре от +2°С до +4°С",
+        "Срок хранения": "12 сут"
+      },
+      "description": "Кефир из молока Нашей дойки — это уникальный продукт, полученный путем сквашивания пастеризованного коровьего молока закваской на кефирных грибках. Он обладает приятным вкусом, а на его основе готовят тесто для различной выпечки — хлеба, пирогов, блинов, печенья.",
+      "collections_line": "В подборках Объём, л: 0,331 - 0,5Способ обработки: РезервуарныйТип продукта: КефирТип сырья: Коровье молокоБренд: Молоко нашей дойкиКалорийность на 100 гр, ккал: До 99Жирность, %: 2,6 - 3,5Особенности: БЗМЖДобавки: Без добавокВид упаковки: Пластиковая бутылка",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4NDI0MDE0L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxMCUzQTEwJTNBNTYuNTYwMjgzJTJCMDAlM0EwMC8yODQyNDAxNF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кисломолочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/64670-matsoni-rostagroeksport-3-2-bzmzh-300-ml",
+      "external_id": "64670",
+      "name": "Мацони Ростагроэкспорт 3,2% БЗМЖ 300 мл",
+      "price_line": "89,99 ₽ за 300 мл",
+      "composition": "Молоко нормализованное, закваска термофильных молочнокислых стрептококков и болгарской молочнокислой палочки.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мацони",
+        "Жирность": "3,2 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Без добавок",
+        "Способ обработки": "Пастеризованный",
+        "Объем": "300.0 мл",
+        "Вид упаковки": "Пластиковый стакан",
+        "Условия хранения": "При температуре +4(±2)°С",
+        "Срок хранения": "14 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°C до +6°C",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Сегодня Группа Компаний РостАгроЭкспорт - один из наиболее значимых игроков на рынке молочной продукции как в РФ, так и на международном уровне. На протяжении многих лет ГК уверенно входит в топ-5 крупнейших национальных производителей, стабильно наращивая свой ассортимент и объемы производства.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY0NjcwL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTMzJTNBMTMuOTYyNTI1JTJCMDAlM0EwMC82NDY3MF8xLmpwZw=="
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/951324-kislomolochnyy-napitok-exponenta-high-pro-klubnika-arbuz-obezzhirennyy-bzmzh-250-ml-50fc7f0",
+      "external_id": "951324",
+      "name": "Кисломолочный напиток Exponenta High-pro клубника-арбуз обезжиренный БЗМЖ 250 мл",
+      "price_line": "174,00 ₽ за 250 мл",
+      "composition": "Концентрат сывороточных белков; натуральные ароматизаторы – клубника, арбуз; подсластители – экстракт стевии, сукралоза; закваска молочнокислых микроорганизмов.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Кисломолочный напиток",
+        "Жирность": "0 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Арбуз, Клубника",
+        "Способ обработки": "Пастеризованный",
+        "Объем": "250.0 мл",
+        "Вид упаковки": "Пластиковый стакан",
+        "Примечание к составу": "Содержатся сахара природного (естественного) происхождения.",
+        "Условия хранения": "при температуре от +2°С до +6°С",
+        "Срок хранения": "1,0 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре +4(±2)°С",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Exponenta High-pro – обезжиренный кисломолочный напиток с высоким содержанием белка, который помогает эффективно восполнить норму белка, быстро насыщает и надолго избавляет от чувства голода. Рекомендуется всем, кто заботится о себе!",
+      "collections_line": "В подборках Добавки: КлубникаКалорийность на 100 гр, ккал: 100 - 200Способ обработки: ПастеризованныйОсобенности: БЗМЖБренд: ExponentaВид упаковки: Пластиковый стаканОбъём, л: До 0,33Тип продукта: Кисломолочный напитокТип сырья: Коровье молоко",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Эмир",
+          "date": "2026-04-27",
+          "text": "Раньше мешал протеин из банок, но это не всегда удобно. Решил попробовать экспаненту и пока не пожалел, заказываю до сих пор. Мало того что это полноценный сывороточный белок, так еще и весь набор незаменимых аминокислот на месте, все 8 штук. Я сейчас мясо не ем, но позволяю себе молочку, так что для меня это считай спасение, так как сложно набрать все аминки из растительной пищи. Белорусы сделали крутой продукт",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2026-03-27",
+          "text": "Когда пошла в зал, начала искать способы добавить белок без лишних заморочек. Мясо варить некогда, да и приедается, я его особо не люблю. Творог во всех видах надоел. Увидела у девочке в зале Экспоненту, решила взять клубнику-арбуз на пробу. Удобно: упаковка маленькая, в сумочку помещается, пью, когда бегу по делам. Вкус понравился сразу: освежающий, арбузный, без тяжести. Вечером после работы тоже хорошо заходит, когда сил готовить нет, а организм просит еды. Белка 30 грамм - для меня это практически треть нормы, очень помогает добрать.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzk1MTMyNC9vcmlnaW5hbC8xLzIwMjItMDgtMjNUMDQlM0ExOSUzQTMwLjMwMzAwMCUyQjAwJTNBMDAvOTUxMzI0XzEucG5n"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кисломолочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19834-kefir-detskiy-agusha-s-8-mes-3-2-ohlazhdennyy-204-g-760e21e",
+      "external_id": "19834",
+      "name": "Кефир детский «Агуша» с 8 мес 3,2% охлажденный 204 г",
+      "price_line": "46,90 ₽ за 200 мл · С 8 месяцев",
+      "composition": "молоко нормализованное, закваска на кефирных грибках",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Кефир",
+        "Жирность": "3,2 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Без добавок",
+        "Способ обработки": "Пастеризованный",
+        "Возраст ребенка": "С 8 мес",
+        "Объем": "200.0 мл",
+        "Вид упаковки": "Картонная упаковка",
+        "Условия хранения": "при температуре от +2°C до +6°C",
+        "Срок хранения": "10 сут",
+        "Условия хранения 2": "после вскрытия хранению не подлежит",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Кефир детский Агуша для малышей с 8 месяцев содержит только отборное молоко и закваску на кефирных грибках, полноценный белок для гармоничного развития, а также кальций для здорового роста и укрепления костей. Кефир классический без сахара имеет пониженную кислотность, ведь пищеварительная система малыша остается еще незрелой и чувствительной. Этот детский кефир объемом 200мл с 3,2% жирности - 100% натуральный без сухого молока и консервантов.",
+      "collections_line": "В подборках Особенности: БЗМЖДобавки: Без добавокВозраст ребёнка: С 8 месКалорийность на 100 гр, ккал: До 99Объём, л: До 0,33Тип продукта: КефирТип сырья: Коровье молокоБренд: АгушаВид упаковки: Картонная",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2026-02-14",
+          "text": "Соответствует заявленому",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-01-08",
+          "text": "да понравился",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2023-03-02",
+          "text": "Покупаю на блины",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5ODM0L29yaWdpbmFsLzEvMjAyNi0wNC0yMyUyMDA4JTNBMDclM0E0OS43ODczMTYlMkIwMCUzQTAwLzE5ODM0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Детские молочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/10051-ryazhenka-domik-v-derevne-3-2-900-g",
+      "external_id": "10051",
+      "name": "Ряженка Домик в Деревне 3,2% 900 г",
+      "price_line": "135,00 ₽ за 900 мл",
+      "composition": "молоко нормализованное топленое, закваска",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Ряженка",
+        "Жирность": "3,2 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Без добавок",
+        "Способ обработки": "Пастеризованный",
+        "Объем": "900.0 мл",
+        "Вид упаковки": "Картонная упаковка",
+        "Условия хранения": "при температуре от +2°С до +6°С",
+        "Срок хранения": "18 сут",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Ряженка Домик в деревне 3,2% жирности – 100% натуральный продукт из топленого молока с кремовым оттенком. Кисломолочный продукт подходит как для готовки, так и для употребления в качестве самостоятельного напитка. На основе ряженки можно приготовить оладьи, кексы, панкейки, овсянку и другие блюда.Подходит для перекуса в течение дня.",
+      "collections_line": "В подборках Тип сырья: Коровье молокоОсобенности: БЗМЖВид упаковки: КартоннаяКалорийность на 100 гр, ккал: 201 - 300Объём, л: 0,51 - 1Способ обработки: ПастеризованныйТип продукта: РяженкаЖирность, %: 2,6 - 3,5Добавки: Без добавокБренд: Домик в Деревне",
+      "reviews_summary": {
+        "rating_value": 3.8,
+        "review_count": 4,
+        "best_rating": 4,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2025-09-28",
+          "text": "Это просто молоко с намеком на вкус ряженки.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Инна",
+          "date": "2025-05-06",
+          "text": "понравилась, но я люблю погуще",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2025-04-04",
+          "text": "не понравилась жидковата",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwMDUxL29yaWdpbmFsLzEvMjAyNS0wNi0yNCUyMDA4JTNBNDAlM0E1OS4yMDU1MjclMkIwMCUzQTAwLzEwMDUxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кисломолочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/46354247-kefir-ekomilk-1-bzmzh-900-ml-6ec9c32",
+      "external_id": "46354247",
+      "name": "Кефир Экомилк 1% БЗМЖ 900 мл",
+      "price_line": "85,90 ₽ за 900 мл",
+      "composition": "молоко обезжиренное, молоко цельное, закваска на кефирных грибках",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Кефир",
+        "Жирность": "1 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Без добавок",
+        "Способ обработки": "Пастеризованный",
+        "Объем": "900.0 мл",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "при температуре +4(±2)°С",
+        "Срок хранения": "21 сут"
+      },
+      "description": "Кефир Экомилк 1% без заменителей молочных жиров 900 мл продается в удобной пластиковой бутылке с завинчивающейся крышкой. Такая упаковка удобна для хранения и транспортировки. Продукт привлекает характерной кислинкой и мягким приятным вкусом. Натуральными ингредиентами для изготовления кефира являются цельное молоко (не сухое) и обезжиренное, а также закваска на основе кефирного грибка. В результате получается кисломолочный продукт без красителей и искусственных ароматизаторов. Он не содержит заменителей молочных жиров и полностью готов к употреблению. Кефир поможет быстро утолить голод, насытив организм полезными витаминами и микроэлементами. Он легко усваивается, нормализует работу желудочно-кишечного тракта, положительно воздействует на организм. Употреблять продукт можно в дополнение к приему пищи, это поможет внести разнообразие в повседневный рацион. Кефир хорош тем, что помогает утолить голод и одновременно не нагружать работу пищеварительной системы.",
+      "collections_line": "В подборках Бренд: ЭкомилкКалорийность на 100 гр, ккал: До 99Объём, л: 0,51 - 1Способ обработки: ПастеризованныйТип продукта: КефирТип сырья: Коровье молокоВид упаковки: Пластиковая бутылкаЖирность, %: 0,9 - 1,5Особенности: БЗМЖДобавки: Без добавок",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2MzU0MjQ3L29yaWdpbmFsLzEvMjAyNS0wNC0yOSUyMDEzJTNBNTMlM0EzMi41NTc4NzclMkIwMCUzQTAwLzQ2MzU0MjQ3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кисломолочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/28161577-napitok-kislomolochnyy-exponenta-high-pro-klubnika-zemlyanika-bez-laktozy-bez-dobavleniya-sahara-0-bzmzh-belarus-ohlazhdennyy-250-ml",
+      "external_id": "28161577",
+      "name": "Напиток кисломолочный Exponenta High-pro клубника земляника без лактозы без добавления сахара 0% БЗМЖ Беларусь охлажденный 250 мл",
+      "price_line": "224,00 ₽ за 250 мл · Без лактозы",
+      "composition": "Концентрат сывороточных белков; февремнтный препарат микробного происхождения лактаза (содержит носитель глицерин); натуральные ароматизаторы; подсластители - экстакт стевии, сукралоза; закваска молочнокислых микроорганизмов.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Кисломолочный напиток",
+        "Жирность": "0 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Земляника, Клубника",
+        "Способ обработки": "Резервуарный",
+        "Вид закваски": "Жидкая",
+        "Объем": "250.0 мл",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Аннотация к содержанию белков": "из них аминокислот 8 г",
+        "Условия хранения": "При температуре от +2°С до +4°С",
+        "Срок хранения": "47 сут"
+      },
+      "description": "Exponenta High Pro обезжиренный кисломолочный напиток с высоким содержанием белка, который помогает эффективно восполнить норму белка, быстро насыщает и надолго избавляет от чувства голода. Рекомендуется всем, кто заботится о себе!",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4MTYxNTc3L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA4JTNBNDQlM0E0MC4xNjM3OTQlMkIwMCUzQTAwLzI4MTYxNTc3XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/47821628-napitok-kislomolochnyy-exponenta-bio-skyr-klubnika-kivi-bez-dobavleniya-sahara-0-bzmzh-belarus-ohlazhdennyy-500-g",
+      "external_id": "47821628",
+      "name": "Напиток кисломолочный Exponenta BIO-SKYR Клубника-киви без добавления сахара 0% БЗМЖ Беларусь охлажденный 500 г",
+      "price_line": "179,00 ₽ за 500 г",
+      "composition": "обезжиренное пастеризованное молоко; концентрат сывороточных белков; натуральный ароматизатор — клубника, киви; подсластитель — сукралоза; закваска на основе молочнокислых термофильных микроорганизмов; лактобактерии LGG; бифидобактерии BB-12",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Кисломолочный напиток",
+        "Жирность": "0 %",
+        "Вкус/Добавки": "Клубника",
+        "Вес": "500.0 г",
+        "Объем": "500.0 мл",
+        "Условия хранения": "при температуре от +2 °C до +6 °C и при относительной влажности воздуха не более 85%",
+        "Срок хранения": "40 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Добавки: КлубникаБренд: ExponentaКалорийность на 100 гр, ккал: До 99Объём, л: 0,331 - 0,5Тип продукта: Кисломолочный напиток",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3ODIxNjI4L29yaWdpbmFsLzEvMjAyNS0wOS0yNCUyMDEwJTNBMjUlM0E0Mi40OTYxNzElMkIwMCUzQTAwLzQ3ODIxNjI4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кисломолочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/33326-kefir-prostokvashino-1-bzmzh-930-ml-4aa2946",
+      "external_id": "33326",
+      "name": "Кефир Простоквашино 1% БЗМЖ 930 мл",
+      "price_line": "89,99 ₽ за 930 мл",
+      "composition": "Нормализованное молоко, закваска на кефирных грибках. Может содержать следы глютена. Нормализованное молоко, восстановленное молоко из сухого молока, закваска на кефирных грибках.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Кефир",
+        "Жирность": "1 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Без добавок",
+        "Способ обработки": "Резервуарный",
+        "Объем": "930.0 мл",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Примечание к составу": "Может содержать следы глютена.",
+        "Условия хранения": "При температуре не выше +5°С",
+        "Срок хранения": "16 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от 0°С до +4°С"
+      },
+      "description": "Количество молочнокислых микроорганизмов – не менее 1х107 КОЕ/г. Количество дрожжей – не менее 1х104 КОЕ/г. 5 гарантий качества: 1. 100 % натуральные ингредиенты. 2. неизменно отличный вкус. 3. строгий контроль на антибиотики. 4. без консервантов и растительных жиров. 5. традиционная кефирная закваска.",
+      "collections_line": "В подборках Бренд: ПростоквашиноКалорийность на 100 гр, ккал: До 99Объём, л: 0,51 - 1Способ обработки: РезервуарныйОсобенности: БЗМЖДобавки: Без добавокВид упаковки: Пластиковая бутылкаТип продукта: КефирЖирность, %: 0,9 - 1,5Тип сырья: Коровье молоко",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzMzI2L29yaWdpbmFsLzEvMjAyNi0wNC0xNSUyMDA4JTNBMDglM0EyMC4xMjMzOTAlMkIwMCUzQTAwLzMzMzI2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кисломолочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/446380-napitok-kislomolochnyy-exponenta-high-pro-chernika-zemlyanika-bez-dobavleniya-sahara-0-bzmzh-belarus-ohlazhdennyy-250-ml",
+      "external_id": "446380",
+      "name": "Напиток кисломолочный Exponenta High-pro черника-земляника без добавления сахара 0% БЗМЖ Беларусь охлажденный 250 мл",
+      "price_line": "174,00 ₽ за 250 мл",
+      "composition": "Концентрат сывороточных белков; натуральные ароматизаторы – черника, земляника; подсластители – экстракт стевии, сукралоза; закваска молочнокислых микроорганизмов. Содержатся сахара природного (естественного) происхождения.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Кисломолочный напиток",
+        "Жирность": "0 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Земляника, Черника",
+        "Способ обработки": "Пастеризованный",
+        "Возраст ребенка": "С 5 лет",
+        "Объем": "250.0 мл",
+        "Вид упаковки": "Пластиковый стакан",
+        "Условия хранения": "При температуре от +15°С до +21°С",
+        "Срок хранения": "3,0 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "2 сут"
+      },
+      "description": "Кисломолочный напиток с высоким содержанием белка. У продукта однородная обволакивающая консистенция, а во вкусе чувствуется свежая черника и земляника. Напиток создан на основе натурального молока и не содержит сахара.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ0NjM4MC9vcmlnaW5hbC8xLzIwMjUtMTAtMzAlMjAxMCUzQTUyJTNBMzMuMDI2MTQ5JTJCMDAlM0EwMC80NDYzODBfMS5qcGc="
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/26104479-kislomolochnyy-napitok-exponenta-high-pro-solenaya-karamel-obezzhirennyy-bzmzh-250-ml-c799c2c",
+      "external_id": "26104479",
+      "name": "Кисломолочный напиток Exponenta high-pro соленая карамель обезжиренный БЗМЖ 250 мл",
+      "price_line": "174,00 ₽ за 250 мл",
+      "composition": "Концентрат сывороточных белков; соль выварочная йодированная (содержит агент антислеживающий ферроцианид калия); натуральный ароматизатор – соленая карамель; подсластители – экстракт стевии, сукралоза; закваска молочнокислых микроорганизмов.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Кисломолочный напиток",
+        "Жирность": "0 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Карамель",
+        "Способ обработки": "Резервуарный",
+        "Объем": "250.0 мл",
+        "Вид упаковки": "Пластиковый стакан",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "44,0 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Тип сырья: Коровье молокоДобавки: КарамельБренд: ExponentaВид упаковки: Пластиковый стаканОбъём, л: До 0,33Способ обработки: РезервуарныйТип продукта: Кисломолочный напиток",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Эмир",
+          "date": "2026-04-29",
+          "text": "Приятный на вкус, мне понравился. Понравилось, что нет лишней сладости. Отдельно хочется упомянуть состав и качество белка. Тут используется сывороточный белок, который быстро усваивается нашим организмом и не дает побочных в виде вздутия, как казеин. Напиток оказался сытным. Его даже можно на перекус после тренировки брать.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2026-03-26",
+          "text": "К белорусскому всегда доверие авансом) взяла первый раз и не пожалела. Состав - отличный, на вкус понравился, натуральный. Соленая карамель не яркая, нет чрезмерной насышенности во вкусе, мне такое нравится",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2MTA0NDc5L29yaWdpbmFsLzEvMjAyMy0wOS0yMlQxMiUzQTQyJTNBMDkuOTE2MDY3JTJCMDAlM0EwMC8yNjEwNDQ3OV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кисломолочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/951353-napitok-kislomolochnyy-exponenta-high-pro-kokos-mindal-bzmzh-250-g",
+      "external_id": "951353",
+      "name": "Напиток кисломолочный Exponenta High-Pro кокос, миндаль БЗМЖ 250 г",
+      "price_line": "174,00 ₽ за 250 мл",
+      "composition": "Концентрат сывороточных белков; натуральные ароматизаторы - кокос, миндаль, подсластители - экстракт стевии, сукралоза, закваска молочнокислых микроорганизмов. Количество молочнокислых микроорганизмов КОЕ в 1 г продукта, не менее 1Х10:7. Содержаться сахара природного (естественного) происхождения.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Кисломолочный напиток",
+        "Жирность": "0 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Кокос",
+        "Способ обработки": "Пастеризованный",
+        "Объем": "250.0 мл",
+        "Вид упаковки": "Пластиковый стакан",
+        "Условия хранения": "при температуре от +2°С до +6°С",
+        "Срок хранения": "1,0 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре +4(±2)°С",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Exponenta High-pro обезжиренный кисломолочный напиток с высоким содержанием белка, который помогает эффективно восполнить норму белка, быстро насыщает и надолго избавляет от чувства голода. Рекомендуется всем, кто заботится о себе!",
+      "collections_line": "В подборках Бренд: ExponentaКалорийность на 100 гр, ккал: До 99Тип продукта: Кисломолочный напитокТип сырья: Коровье молокоОсобенности: БЗМЖВид упаковки: Пластиковый стаканОбъём, л: До 0,33Способ обработки: ПастеризованныйДобавки: Кокос",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzk1MTM1My9vcmlnaW5hbC8xLzIwMjUtMTAtMzElMjAwOSUzQTM3JTNBMDYuODA0MTc2JTJCMDAlM0EwMC85NTEzNTNfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кисломолочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "section": "Вода, соки, напитки",
+    "fetched_at": "2026-05-02T09:55:27.407066+00:00"
+  },
+  "summary": {
+    "categories": 9,
+    "items_by_category_sum": 0,
+    "unique_product_urls": 0
+  },
+  "categories": [
+    {
+      "name": "Вода",
+      "slug": "voda",
+      "url": "https://kuper.ru/categories/voda",
+      "file": "C:/github/0. Main/SmartFood/kuper_voda-soki-napitki_section_details/voda.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Соки, нектары",
+      "slug": "soki-nektari-morsi",
+      "url": "https://kuper.ru/categories/soki-nektari-morsi",
+      "file": "C:/github/0. Main/SmartFood/kuper_voda-soki-napitki_section_details/soki-nektari-morsi.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Газированные напитки",
+      "slug": "gazirovannie-napitki",
+      "url": "https://kuper.ru/categories/gazirovannie-napitki",
+      "file": "C:/github/0. Main/SmartFood/kuper_voda-soki-napitki_section_details/gazirovannie-napitki.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Морсы, кисели, компоты",
+      "slug": "morsi-kiseli-kompoti",
+      "url": "https://kuper.ru/categories/morsi-kiseli-kompoti",
+      "file": "C:/github/0. Main/SmartFood/kuper_voda-soki-napitki_section_details/morsi-kiseli-kompoti.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Энергетические напитки",
+      "slug": "energeticheskie-napitki",
+      "url": "https://kuper.ru/categories/energeticheskie-napitki",
+      "file": "C:/github/0. Main/SmartFood/kuper_voda-soki-napitki_section_details/energeticheskie-napitki.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Холодный чай",
+      "slug": "kholodnij-chaj-kofe",
+      "url": "https://kuper.ru/categories/kholodnij-chaj-kofe",
+      "file": "C:/github/0. Main/SmartFood/kuper_voda-soki-napitki_section_details/kholodnij-chaj-kofe.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Квас",
+      "slug": "kvas",
+      "url": "https://kuper.ru/categories/kvas",
+      "file": "C:/github/0. Main/SmartFood/kuper_voda-soki-napitki_section_details/kvas.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Безалкогольное пиво, вино",
+      "slug": "bezalkogolnoe-pivo-vino",
+      "url": "https://kuper.ru/categories/bezalkogolnoe-pivo-vino",
+      "file": "C:/github/0. Main/SmartFood/kuper_voda-soki-napitki_section_details/bezalkogolnoe-pivo-vino.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Растительные напитки",
+      "slug": "rastitelnie-napitki",
+      "url": "https://kuper.ru/categories/rastitelnie-napitki",
+      "file": "C:/github/0. Main/SmartFood/kuper_voda-soki-napitki_section_details/rastitelnie-napitki.json",
+      "items": 0,
+      "done": false
+    }
+  ]
+}

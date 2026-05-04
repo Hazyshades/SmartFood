@@ -1,0 +1,1933 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/maionez",
+    "fetched_at": "2026-05-04T02:01:30.479083+00:00"
+  },
+  "section": {
+    "slug": "moloko-sir-yajtsa-rastitelnie-produkti",
+    "name": "Молоко, сыр, яйца, растительные продукты"
+  },
+  "category": {
+    "slug": "maionez",
+    "name": "Майонез",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Майонез"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/20447250-mayonez-ya-lyublyu-gotovit-moskovskiy-provansal-klassicheskiy-67-700-ml-f72ce14",
+      "external_id": "20447250",
+      "name": "Майонез Я люблю готовить Московский Провансаль классический...",
+      "price_text": "Цена без скидки за 1 шт.243,00 ₽Цена со скидкой за 1 шт.189,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.189,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNDQ3MjUwL29yaWdpbmFsLzEvMjAyNS0xMi0yMCUyMDEyJTNBMzglM0EwMC44NDI3MTglMkIwMCUzQTAwLzIwNDQ3MjUwXzEuanBn.avif",
+      "card_text": "мало оценок\nСкидка\n-22%\nМайонез Я люблю готовить Московский Провансаль классический...\n700 мл\nЦена без скидки за 1 шт.\n243,00 ₽\nЦена со скидкой за 1 шт.\n189,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/18265306-mayonez-sloboda-olivkovyy-67-200-ml",
+      "external_id": "18265306",
+      "name": "Майонез Слобода Оливковый 67% 200 мл",
+      "price_text": "Цена без скидки за 1 шт.75,90 ₽Цена со скидкой за 1 шт.65,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.65,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4MjY1MzA2L29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDE1JTNBNTElM0E0MS4wOTIyNDAlMkIwMCUzQTAwLzE4MjY1MzA2XzEuanBn.avif",
+      "card_text": "Скидка\n-13%\nМайонез Слобода Оливковый 67% 200 мл\n200 г\nЦена без скидки за 1 шт.\n75,90 ₽\nЦена со скидкой за 1 шт.\n65,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/43187-mayonez-sloboda-postnyy-56-200-ml",
+      "external_id": "43187",
+      "name": "Майонез Слобода Постный 56% 200 мл",
+      "price_text": "Цена без скидки за 1 шт.78,90 ₽Цена со скидкой за 1 шт.55,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.55,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQzMTg3L29yaWdpbmFsLzEvMjAyNi0wNC0wOSUyMDEwJTNBNTglM0EyMC40NDUxMjMlMkIwMCUzQTAwLzQzMTg3XzEuanBn.avif",
+      "card_text": "мало оценок\nСкидка\n-30%\nМайонез Слобода Постный 56% 200 мл\n200 мл\nЦена без скидки за 1 шт.\n78,90 ₽\nЦена со скидкой за 1 шт.\n55,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/37744942-mayonez-sloboda-na-perepelinyh-yaytsah-67-700-ml",
+      "external_id": "37744942",
+      "name": "Майонез Слобода на перепелиных яйцах 67% 700 мл",
+      "price_text": "Цена за 1 шт.218,00 ₽",
+      "old_price_text": "Цена за 1 шт.218,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM3NzQ0OTQyL29yaWdpbmFsLzEvMjAyNi0wMi0xMSUyMDE1JTNBMDYlM0EwMy45OTIxNDclMkIwMCUzQTAwLzM3NzQ0OTQyXzEuanBn.avif",
+      "card_text": "5\n2\nМайонез Слобода на перепелиных яйцах 67% 700 мл\n700 мл\nЦена за 1 шт.\n218,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15169978-mayonez-ya-lyublyu-gotovit-moskovskiy-provansal-klassicheskiy-67-390-ml-fe5117e",
+      "external_id": "15169978",
+      "name": "Майонез Я люблю готовить Московский провансаль Классический...",
+      "price_text": "Цена за 1 шт.149,00 ₽",
+      "old_price_text": "Цена за 1 шт.149,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MTY5OTc4L29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDE1JTNBNTIlM0E1Ny4yNjAyNDklMkIwMCUzQTAwLzE1MTY5OTc4XzEuanBn.avif",
+      "card_text": "4\n2\nМайонез Я люблю готовить Московский провансаль Классический...\n374 г\nЦена за 1 шт.\n149,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/30145-mayonez-hellmann-s-nastoyaschiy-78-944-g",
+      "external_id": "30145",
+      "name": "Майонез Hellmann's Настоящий 78% 944 гВыгодная упаковка",
+      "price_text": "Цена за 1 шт.669,00 ₽",
+      "old_price_text": "Цена за 1 шт.669,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwMTQ1L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTI5JTNBMTEuMzk1MTA0JTJCMDAlM0EwMC8zMDE0NV8xLmpwZw==.avif",
+      "card_text": "5\n10\nМайонез Hellmann's Настоящий 78% 944 г\nВыгодная упаковка\n944 г\nЦена за 1 шт.\n669,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/133920-mayonez-sloboda-olivkovyy-67-800-ml-0e7d9e1",
+      "external_id": "133920",
+      "name": "Майонез Слобода Оливковый 67% 800 мл",
+      "price_text": "Цена за 1 шт.239,00 ₽",
+      "old_price_text": "Цена за 1 шт.239,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzMzkyMC9vcmlnaW5hbC8xLzIwMjUtMTAtMzElMjAwOCUzQTUxJTNBMjQuMDg1NjI5JTJCMDAlM0EwMC8xMzM5MjBfMS5qcGc=.avif",
+      "card_text": "5\n6\nBMPL 5% от 3 шт\nМайонез Слобода Оливковый 67% 800 мл\n800 мл\nЦена за 1 шт.\n239,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/17246387-mayonez-metro-chef-provansal-78-1-kg-c922110",
+      "external_id": "17246387",
+      "name": "Майонез Metro Chef Провансаль 78% 1 кгВыгодная упаковка",
+      "price_text": "Цена за 1 шт.284,00 ₽",
+      "old_price_text": "Цена за 1 шт.284,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3MjQ2Mzg3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0E1Ny41OTA1OTIlMkIwMCUzQTAwLzE3MjQ2Mzg3XzEuanBn.avif",
+      "card_text": "4,9\n46\nМайонез Metro Chef Провансаль 78% 1 кг\nВыгодная упаковка\n1 кг\nЦена за 1 шт.\n284,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/25521769-mayonez-ya-lyublyu-gotovit-chistyy-mayonez-s-limonnym-sokom-67-350-ml",
+      "external_id": "25521769",
+      "name": "Майонез Я люблю готовить Чистый майонез с лимонным соком...",
+      "price_text": "Цена без скидки за 1 шт.143,00 ₽Цена со скидкой за 1 шт.129,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1NTIxNzY5L29yaWdpbmFsLzEvMjAyNi0wNC0yMyUyMDExJTNBMzglM0EzNC4yNTY3MjElMkIwMCUzQTAwLzI1NTIxNzY5XzEuanBn.avif",
+      "card_text": "5\n4\nСкидка\n-10%\nМайонез Я люблю готовить Чистый майонез с лимонным соком...\n350 г\nЦена без скидки за 1 шт.\n143,00 ₽\nЦена со скидкой за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24880134-mayonez-sloboda-olivkovyy-67-400-ml-456f91b",
+      "external_id": "24880134",
+      "name": "Майонез Слобода Оливковый 67% 400 мл",
+      "price_text": "Цена без скидки за 1 шт.134,00 ₽Цена со скидкой за 1 шт.129,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0ODgwMTM0L29yaWdpbmFsLzEvMjAyNS0wNC0wOCUyMDEwJTNBMTElM0EwNi40NDg5MTUlMkIwMCUzQTAwLzI0ODgwMTM0XzEuanBn.avif",
+      "card_text": "5\nСкидка\n-4%\nМайонез Слобода Оливковый 67% 400 мл\n400 мл\nЦена без скидки за 1 шт.\n134,00 ₽\nЦена со скидкой за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19922744-mayonez-sloboda-provansal-67-200-ml-579cd13",
+      "external_id": "19922744",
+      "name": "Майонез Слобода Провансаль 67% 200 мл",
+      "price_text": "Цена без скидки за 1 шт.75,90 ₽Цена со скидкой за 1 шт.65,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.65,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5OTIyNzQ0L29yaWdpbmFsLzEvMjAyNS0xMC0xMCUyMDE2JTNBMzAlM0E0MC4xMDE1NTYlMkIwMCUzQTAwLzE5OTIyNzQ0XzEuanBn.avif",
+      "card_text": "мало оценок\n1\nСкидка\n-13%\nМайонез Слобода Провансаль 67% 200 мл\n200 мл\nЦена без скидки за 1 шт.\n75,90 ₽\nЦена со скидкой за 1 шт.\n65,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1170850-mayonez-mr-ricco-na-perepelinom-yaytse-67-375-g",
+      "external_id": "1170850",
+      "name": "Майонез Mr.Ricco на перепелином яйце 67% 375 г",
+      "price_text": "Цена за 1 шт.129,00 ₽",
+      "old_price_text": "Цена за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExNzA4NTAvb3JpZ2luYWwvMS8yMDI1LTA1LTE1JTIwMTQlM0EyMiUzQTM1LjQ1MTY2OCUyQjAwJTNBMDAvMTE3MDg1MF8xLmpwZw==.avif",
+      "card_text": "мало оценок\nМайонез Mr.Ricco на перепелином яйце 67% 375 г\n375 г\nЦена за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/67303-mayonez-sloboda-na-perepelinyh-yaytsah-67-200-ml",
+      "external_id": "67303",
+      "name": "Майонез Слобода На перепелиных яйцах 67% 200 мл",
+      "price_text": "Цена без скидки за 1 шт.73,90 ₽Цена со скидкой за 1 шт.69,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.69,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY3MzAzL29yaWdpbmFsLzEvMjAyNi0wMi0xMSUyMDEyJTNBMzIlM0EyMC41NTIxODglMkIwMCUzQTAwLzY3MzAzXzEuanBn.avif",
+      "card_text": "5\nСкидка\n-7%\nМайонез Слобода На перепелиных яйцах 67% 200 мл\n200 мл\nЦена без скидки за 1 шт.\n73,90 ₽\nЦена со скидкой за 1 шт.\n69,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/31332-mayonez-sloboda-na-perepelinyh-yaytsah-67-400-ml",
+      "external_id": "31332",
+      "name": "Майонез Слобода На перепелиных яйцах 67% 400 мл",
+      "price_text": "Цена без скидки за 1 шт.132,00 ₽Цена со скидкой за 1 шт.119,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.119,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxMzMyL29yaWdpbmFsLzEvMjAyNS0wNC0wOCUyMDEwJTNBMTAlM0E1Ny4zMzMyMDYlMkIwMCUzQTAwLzMxMzMyXzEuanBn.avif",
+      "card_text": "4,8\n19\nСкидка\n-10%\nМайонез Слобода На перепелиных яйцах 67% 400 мл\n400 мл\nЦена без скидки за 1 шт.\n132,00 ₽\nЦена со скидкой за 1 шт.\n119,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/793244-mayonez-sloboda-olivkovyy-s-maslom-extra-virgin-67-400-ml",
+      "external_id": "793244",
+      "name": "Майонез Слобода Оливковый с маслом Extra Virgin 67% 400 мл",
+      "price_text": "Цена без скидки за 1 шт.139,00 ₽Цена со скидкой за 1 шт.129,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzc5MzI0NC9vcmlnaW5hbC8xLzIwMjUtMDQtMDglMjAxMCUzQTExJTNBMDIuNjQ2MzY2JTJCMDAlM0EwMC83OTMyNDRfMS5qcGc=.avif",
+      "card_text": "4,8\n5\nСкидка\n-7%\nМайонез Слобода Оливковый с маслом Extra Virgin 67% 400 мл\n400 мл\nЦена без скидки за 1 шт.\n139,00 ₽\nЦена со скидкой за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/23117352-mayonez-ryaba-provansal-67-630-g-2f228e5",
+      "external_id": "23117352",
+      "name": "Майонез Ряба Провансаль 67% 630 г",
+      "price_text": "Цена без скидки за 1 шт.209,00 ₽Цена со скидкой за 1 шт.179,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.179,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzMTE3MzUyL29yaWdpbmFsLzEvMjAyMy0xMC0zMFQxNCUzQTMyJTNBMjIuNzY2OTY3JTJCMDAlM0EwMC8yMzExNzM1Ml8xLmpwZw==.avif",
+      "card_text": "мало оценок\n1\nСкидка\n-14%\nМайонез Ряба Провансаль 67% 630 г\n630 г\nЦена без скидки за 1 шт.\n209,00 ₽\nЦена со скидкой за 1 шт.\n179,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/208444-mayonez-pechagin-professional-profi-56-5-l",
+      "external_id": "208444",
+      "name": "Майонез Pechagin Professional Profi 56% 5 лВыгодная упаковка",
+      "price_text": "Цена за 1 шт.899,00 ₽",
+      "old_price_text": "Цена за 1 шт.899,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwODQ0NC9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E0OCUzQTAxLjUxMDcyMiUyQjAwJTNBMDAvMjA4NDQ0XzEuanBn.jpg",
+      "card_text": "Майонез Pechagin Professional Profi 56% 5 л\nВыгодная упаковка\n5 кг\nЦена за 1 шт.\n899,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/114931-mayonez-sloboda-provansal-67-400-ml-c62fc64",
+      "external_id": "114931",
+      "name": "Майонез Слобода Провансаль 67% 400 мл",
+      "price_text": "Цена без скидки за 1 шт.143,00 ₽Цена со скидкой за 1 шт.129,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExNDkzMS9vcmlnaW5hbC8xLzIwMjYtMDQtMTclMjAxMyUzQTQ3JTNBNDMuMjk4OTY1JTJCMDAlM0EwMC8xMTQ5MzFfMS5qcGc=.jpg",
+      "card_text": "5\n5\nСкидка\n-10%\nМайонез Слобода Провансаль 67% 400 мл\n400 мл\nЦена без скидки за 1 шт.\n143,00 ₽\nЦена со скидкой за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/31323-mayonez-mr-ricco-na-perepelinyh-yaytsah-67-800-ml",
+      "external_id": "31323",
+      "name": "Майонез Mr.Ricco На перепелиных яйцах 67% 800 мл",
+      "price_text": "Цена за 1 шт.252,00 ₽",
+      "old_price_text": "Цена за 1 шт.252,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxMzIzL29yaWdpbmFsLzEvMjAyNS0xMi0xOSUyMDEyJTNBMzclM0EyNi45ODU4MDQlMkIwMCUzQTAwLzMxMzIzXzEuanBn.jpg",
+      "card_text": "5\n2\nМайонез Mr.Ricco На перепелиных яйцах 67% 800 мл\n750 г\nЦена за 1 шт.\n252,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/31327-mayonez-mr-ricco-olivkovyy-67-375-g",
+      "external_id": "31327",
+      "name": "Майонез Mr.Ricco Оливковый 67% 375 г",
+      "price_text": "Цена без скидки за 1 шт.135,00 ₽Цена со скидкой за 1 шт.119,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.119,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxMzI3L29yaWdpbmFsLzEvMjAyNi0wNC0yNyUyMDE4JTNBMTIlM0EwMS43NjY2MzElMkIwMCUzQTAwLzMxMzI3XzEuanBn.jpg",
+      "card_text": "мало оценок\nСкидка\n-12%\nМайонез Mr.Ricco Оливковый 67% 375 г\n375 г\nЦена без скидки за 1 шт.\n135,00 ₽\nЦена со скидкой за 1 шт.\n119,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/27799713-mayonez-heinz-klassicheskiy-67-300-g-54c20e4",
+      "external_id": "27799713",
+      "name": "Майонез Heinz Классический 67% 300 г",
+      "price_text": "Цена за 1 шт.167,00 ₽",
+      "old_price_text": "Цена за 1 шт.167,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3Nzk5NzEzL29yaWdpbmFsLzEvMjAyNi0wNC0wMSUyMDEyJTNBMDclM0E0MC4zNjY1OTglMkIwMCUzQTAwLzI3Nzk5NzEzXzEuanBn.jpg",
+      "card_text": "4,6\n5\nМайонез Heinz Классический 67% 300 г\n300 г\nЦена за 1 шт.\n167,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/17360520-mayonez-metro-chef-provansal-67-1-l",
+      "external_id": "17360520",
+      "name": "Майонез Metro Chef Провансаль 67% 1 лВыгодная упаковка",
+      "price_text": "Цена за 1 шт.235,00 ₽",
+      "old_price_text": "Цена за 1 шт.235,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3MzYwNTIwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0ExMC45NjM4NzAlMkIwMCUzQTAwLzE3MzYwNTIwXzEuanBn.jpg",
+      "card_text": "4,6\n40\nМайонез Metro Chef Провансаль 67% 1 л\nВыгодная упаковка\n1 кг\nЦена за 1 шт.\n235,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/23160108-mayonez-heinz-klassicheskiy-67-500-g",
+      "external_id": "23160108",
+      "name": "Майонез Heinz Классический 67% 500 г",
+      "price_text": "Цена за 1 шт.253,00 ₽",
+      "old_price_text": "Цена за 1 шт.253,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzMTYwMTA4L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBMzclM0EyNi4xODM3NTIlMkIwMCUzQTAwLzIzMTYwMTA4XzEuanBn.jpg",
+      "card_text": "5\n4\nМайонез Heinz Классический 67% 500 г\n500 г\nЦена за 1 шт.\n253,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/33972794-mayonez-ryaba-provansal-smetannyy-50-5-330-g",
+      "external_id": "33972794",
+      "name": "Майонез Ряба Провансаль Сметанный 50,5% 330 г",
+      "price_text": "Цена без скидки за 1 шт.119,00 ₽Цена со скидкой за 1 шт.108,99 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.108,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzOTcyNzk0L29yaWdpbmFsLzEvMjAyNC0wNi0yOFQwNiUzQTM2JTNBNTYuODIxNjg3JTJCMDAlM0EwMC8zMzk3Mjc5NF8xLmpwZw==.jpg",
+      "card_text": "4,8\n3\nСкидка\n-8%\nМайонез Ряба Провансаль Сметанный 50,5% 330 г\n330 г\nЦена без скидки за 1 шт.\n119,00 ₽\nЦена со скидкой за 1 шт.\n108,99 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/20447250-mayonez-ya-lyublyu-gotovit-moskovskiy-provansal-klassicheskiy-67-700-ml-f72ce14",
+      "external_id": "20447250",
+      "name": "Майонез Я люблю готовить Московский Провансаль классический 67% 700 мл",
+      "price_line": "189,00 ₽ за 700 мл",
+      "composition": "Масло подсолнечное рафинированное дезодорированное, вода питьевая, сахар, яичный желток, соль, уксус, стабилизатор ксантановая камедь, эфирное масло горчичное, натуральный краситель каротины.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Классический",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Объем": "700.0 мл",
+        "Вид упаковки": "Дой-пак",
+        "Примечание к составу": "Может содержать следы продуктов переработки молока.",
+        "Условия хранения": "При температуре от 0°С до +10°С",
+        "Срок хранения": "4,0 мес",
+        "Условия хранения 2": "При температуре от +10°С до +18°С",
+        "Срок хранения 2": "2 мес"
+      },
+      "description": "Только натуральные ингредиенты. Собственное чистое масло в составе. Обладает приятным запахом, густой консистенцией и идеально сбалансированной текстурой, благодаря строго продуманному количеству желтка, масла, уксуса и специй. Эталон вкуса настоящего Провансаля. Производится в соответствии с уникальной рецептурой и традициями известного производителя.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 601 - 700Вид майонеза: КлассическийБренд: Я люблю готовитьВид упаковки: Дой-пакТип продукта: МайонезЖирность, %: 60 - 69,99",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNDQ3MjUwL29yaWdpbmFsLzEvMjAyNS0xMi0yMCUyMDEyJTNBMzglM0EwMC44NDI3MTglMkIwMCUzQTAwLzIwNDQ3MjUwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/18265306-mayonez-sloboda-olivkovyy-67-200-ml",
+      "external_id": "18265306",
+      "name": "Майонез Слобода Оливковый 67% 200 мл",
+      "price_line": "65,90 ₽ за 200 г",
+      "composition": "Подсолнечное и оливковое масла, вода, сахар, яичный желток, соль поваренная, лимонный сок, уксус, горчичное масло.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Оливковый",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Вес": "200.0 г",
+        "Объем": "200.0 мл",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "При температуре от 0°С до +10°С",
+        "Срок хранения": "3 мес",
+        "Условия хранения 2": "При температуре +10°С до +18°С",
+        "Срок хранения 2": "45 сут",
+        "Условия хранения 3": "После вскрытия упаковки хранить при температуре +4(±2)°С"
+      },
+      "description": "Благородный вкус и изысканный аромат с тонким и изящным оттенком настоящего испанского оливкового масла.",
+      "collections_line": "В подборках Бренд: СлободаВид упаковки: Дой-пакВес, гр: 101 - 200Тип продукта: МайонезЖирность, %: 60 - 69,99Вид майонеза: ОливковыйКалорийность на 100 гр, ккал: 100 - 200",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4MjY1MzA2L29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDE1JTNBNTElM0E0MS4wOTIyNDAlMkIwMCUzQTAwLzE4MjY1MzA2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/43187-mayonez-sloboda-postnyy-56-200-ml",
+      "external_id": "43187",
+      "name": "Майонез Слобода Постный 56% 200 мл",
+      "price_line": "55,00 ₽ за 200 мл",
+      "composition": "подсолнечное масло, вода, сахар, соль поваренная, растительный белок, уксус, горчичное масло",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Постный",
+        "Добавки": "Без добавок",
+        "Жирность": "56 %",
+        "Объем": "200.0 мл",
+        "Вид упаковки": "Дой-пак",
+        "Примечание к составу": "Не содержит продуктов животного происхождения.",
+        "Условия хранения": "При температуре от 0°С до +10°С",
+        "Срок хранения": "90 сут",
+        "Условия хранения 2": "При температуре от +10°С до +18°С",
+        "Срок хранения 2": "45 сут",
+        "Условия хранения 3": "После вскрытия хранить при температуре +4(±2)°С"
+      },
+      "description": "Слобода Постный — это альтернативная версия традиционного соуса, который идеально подойдет для всех, кто придерживается постной или вегетарианской диеты. Слегка облегченный, но все с тем же привычным вкусом, майонез Постный приготовлен исключительно на основе растительных ингредиентов. Майонез Слобода Постный прекрасно подходит для заправки салатов, гармонирует с печеным картофелем и другими овощами, а также является идеальной основой домашних заправок и маринадов. У Слободы есть предложение для каждого! Слобода — бренд, который знают и любят многие россияне уже на протяжении 30 лет. Все продукты «Слобода» отличаются настоящим вкусом и неизменным высоким качеством. Они не просто соответствуют ГОСТу, а обладают настоящей силой природы и производятся с заботой о будущем!",
+      "collections_line": "В подборках Вид упаковки: Дой-пакКалорийность на 100 гр, ккал: 501 - 600Объём, л: До 0,33Тип продукта: Растительный аналог майонезаБренд: Слобода",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQzMTg3L29yaWdpbmFsLzEvMjAyNi0wNC0wOSUyMDEwJTNBNTglM0EyMC40NDUxMjMlMkIwMCUzQTAwLzQzMTg3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Растительные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/37744942-mayonez-sloboda-na-perepelinyh-yaytsah-67-700-ml",
+      "external_id": "37744942",
+      "name": "Майонез Слобода на перепелиных яйцах 67% 700 мл",
+      "price_line": "249,00 ₽ за 700 мл",
+      "composition": "подсолнечное и оливковое масла, вода, продукты яичные (яичный желток, меланж из перепелиных яиц), сахар, соль поваренная, уксус, экстракт паприки, горчичное масло",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "На перепелиных яйцах",
+        "Добавки": "Перепелиные яйца",
+        "Жирность": "67 %",
+        "Объем": "700.0 мл",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "при температуре от +5°С до +20°С",
+        "Срок хранения": "1 мес"
+      },
+      "description": "Слобода На Перепелиных Яйцах — классический майонез, дополненный пользой перепелиных яиц. В состав майонеза входят только натуральные ингредиенты, а свежие яичные желтки в рецептуре делают Слободу такой уникальной и неповторимой. Майонез на перепелиных яйцах обладает идеально сбалансированным вкусом и станет отличным дополнением к вашим любимым блюдам. Используйте его в качестве заправки для салата, маринада для рыбы и мяса, добавляйте в любимые бутерброды. Слобода объединяет вкус и пользу в одном продукте! Слобода — бренд, который знают и любят многие россияне уже на протяжении 30 лет. Все продукты «Слобода» отличаются настоящим вкусом и неизменным высоким качеством. Они не просто соответствуют ГОСТу, а обладают настоящей силой природы и производятся с заботой о будущем!",
+      "collections_line": "В подборках Тип продукта: МайонезЖирность, %: 60 - 69,99Калорийность на 100 гр, ккал: 601 - 700Вид майонеза: На перепелиных яйцахБренд: СлободаВид упаковки: Дой-пак",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2025-09-29",
+          "text": "Мой любимый майонез, беру всегда",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2025-07-29",
+          "text": "Регулярно беру для приготовления домашних соусов — вкус насыщенный и натуральный.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM3NzQ0OTQyL29yaWdpbmFsLzEvMjAyNi0wMi0xMSUyMDE1JTNBMDYlM0EwMy45OTIxNDclMkIwMCUzQTAwLzM3NzQ0OTQyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15169978-mayonez-ya-lyublyu-gotovit-moskovskiy-provansal-klassicheskiy-67-390-ml-fe5117e",
+      "external_id": "15169978",
+      "name": "Майонез Я люблю готовить Московский провансаль Классический 67% 390 мл",
+      "price_line": "103,99 ₽ за 374 г",
+      "composition": "Масло подсолнечное, вода, сахар, яичный желток, соль, уксус, эфирное масло горчичное, краситель каротины.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Провансаль",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Вес": "374.0 г",
+        "Объем": "390.0 мл",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Дой-пак",
+        "Примечание к составу": "Может содержать следы продуктов переработки молока.",
+        "Условия хранения": "При температуре от 0°C до +10°C и относительной влажности не более 75%",
+        "Срок хранения": "4 мес",
+        "Условия хранения 2": "При температуре от +10°C до +18°C и относительной влажности не более 75%",
+        "Срок хранения 2": "2 мес",
+        "Условия хранения 3": "После вскрытия хранить при температуре от +2°С до +6°С"
+      },
+      "description": "Майонез Классический 67% марки Московский провансаль должен быть на кухне у каждого. Ведь блюда, приготовленные с добавлением этого универсального соуса, становятся ярче и богаче. Он отлично подходит для заправки как супов, так и салатов. Кроме того, майонез станет прекрасной основой для маринадов. А вкусу вареников с картофелем и грибами придаст сбалансированность и полноту.",
+      "collections_line": "В подборках Тип продукта: МайонезВид майонеза: ПровансальБренд: Я люблю готовитьВид упаковки: Дой-пакВес, гр: 301 - 400Жирность, %: 60 - 69,99Калорийность на 100 гр, ккал: 601 - 700",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Альбина",
+          "date": "2025-01-17",
+          "text": "Раньше продавался в стеклянных баночках, вкусный и по сей день!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Зинфира",
+          "date": "2024-03-30",
+          "text": "Всегда этот майонез был лучший для салата идеально!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MTY5OTc4L29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDE1JTNBNTIlM0E1Ny4yNjAyNDklMkIwMCUzQTAwLzE1MTY5OTc4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/30145-mayonez-hellmann-s-nastoyaschiy-78-944-g",
+      "external_id": "30145",
+      "name": "Майонез Hellmann's Настоящий 78% 944 г",
+      "price_line": "659,00 ₽ за 944 г · Выгодная упаковка",
+      "composition": "Масло подсолнечное, вода, яичный желток, уксус столовый, сахар, соль, ароматизаторы: горчицы, паприки натуральный; сок лимонный, антиокислитель Е385, краситель каротин.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Классический",
+        "Добавки": "Без добавок",
+        "Жирность": "78 %",
+        "Вес": "944.0 г",
+        "Объем": "1.0 л",
+        "Вид упаковки": "Пластиковое ведро",
+        "Аннотация к содержанию углеводов": "в том числе сахарозы 1,5 г",
+        "Условия хранения": "При температуре 0°C до +10°C",
+        "Срок хранения": "5 мес",
+        "Условия хранения 2": "При температуре от +10°С до +18°С",
+        "Срок хранения 2": "3 мес"
+      },
+      "description": "Майонез премиум-класса для авторских блюд любой сложности; натуральные ингредиенты (масло подсолнечное, яичные желтки, уксус столовый, специи); густая консистенция (78%), идеально запекается, ровно обволакивает ингредиенты блюд, не отсекается, держит форму, хорошо смешивается с молочными продуктами, водой и другими жидкостями; универсальность применения: подходит для запекания, заправки салатов, как основа для соусов, для бургеров, сэндвичей.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 701 - 800Вес, гр: 701 - 1000Тип продукта: МайонезВид майонеза: КлассическийБренд: Hellmann'sВид упаковки: Пластиковое ведроЖирность, %: 70 - 79,99",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 10,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2025-03-14",
+          "text": "Самый классный в мире майо!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2025-03-01",
+          "text": "Майонез покупаем для салатов два раза в год - к новому году и к 8 марта. Остальное время ПП. Покупаем много лет только этот. Вкус, качество на высоте.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-19",
+          "text": "Насыщенный вкус с выраженным оттенком горчицы. Отличный майонез!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwMTQ1L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTI5JTNBMTEuMzk1MTA0JTJCMDAlM0EwMC8zMDE0NV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/133920-mayonez-sloboda-olivkovyy-67-800-ml-0e7d9e1",
+      "external_id": "133920",
+      "name": "Майонез Слобода Оливковый 67% 800 мл",
+      "price_line": "241,00 ₽ за 800 мл",
+      "composition": "подсолнечное и оливковое масла, вода, сахар, яичный желток, соль поваренная, лимонный сок, уксус, горчичное масло",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Оливковый",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Объем": "800.0 мл",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "При температуре от 0°С до +10°С",
+        "Срок хранения": "90 сут",
+        "Условия хранения 2": "При температуре от +10°С до +18°С",
+        "Срок хранения 2": "45 сут"
+      },
+      "description": "Слобода Оливковый — классический майонез с добавлением масла испанских оливок. В состав майонеза входят только натуральные ингредиенты: свежие яичные желтки, отборные масла, уксус и специи. Майонез Оливковый обладает нежной кремовой текстурой и насыщенным вкусом. Он прекрасно подходит для заправки салатов, гармонирует с мясом и рыбой, а также является идеальной основой для маринадов. Попробуйте натуральный майонез Слобода и сделайте любимые блюда еще вкуснее! Слобода — бренд, который знают и любят многие россияне уже на протяжении 30 лет. Все продукты «Слобода» отличаются настоящим вкусом и неизменным высоким качеством. Они не просто соответствуют ГОСТу, а обладают настоящей силой природы и производятся с заботой о будущем!",
+      "collections_line": "В подборках Вид майонеза: ОливковыйКалорийность на 100 гр, ккал: 601 - 700Жирность, %: 60 - 69,99Бренд: СлободаВид упаковки: Дой-пакТип продукта: Майонез",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2024-12-20",
+          "text": "Слобода - это просто лучший майонез всех времён. Много лет уже не могу больше покупать никакую другую марку",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алтынай",
+          "date": "2024-03-20",
+          "text": "Вкусный и нежный майонез без горечи и других непонятных вкусов.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Людмила",
+          "date": "2024-02-24",
+          "text": "Отличный майонез. Покупаю всегда его. Рекомендую.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzMzkyMC9vcmlnaW5hbC8xLzIwMjUtMTAtMzElMjAwOCUzQTUxJTNBMjQuMDg1NjI5JTJCMDAlM0EwMC8xMzM5MjBfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/17246387-mayonez-metro-chef-provansal-78-1-kg-c922110",
+      "external_id": "17246387",
+      "name": "Майонез Metro Chef Провансаль 78% 1 кг",
+      "price_line": "283,00 ₽ за 1 кг · Выгодная упаковка",
+      "composition": "Подсолнечное масло, вода, сахар, яичный желток, соль поваренная, горчичное масло, уксус.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Провансаль",
+        "Добавки": "Без добавок",
+        "Жирность": "78 %",
+        "Вес": "1.0 кг",
+        "Объем": "1.07 л",
+        "Вид упаковки": "Пластиковое ведро",
+        "Условия хранения": "При температуре 0°С до +6°С",
+        "Срок хранения": "4 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefВид упаковки: Пластиковое ведроВес, гр: 701 - 1000Тип продукта: МайонезЖирность, %: 70 - 79,99Калорийность на 100 гр, ккал: 701 - 800Вид майонеза: Провансаль",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 46,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2026-04-25",
+          "text": "Очень вкусный.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2026-04-18",
+          "text": "Вкусный майонез",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2026-01-13",
+          "text": "Такого вкуса и качества майонез был в далёкие восьмидесятые. Очень вкусный, очень!!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3MjQ2Mzg3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0E1Ny41OTA1OTIlMkIwMCUzQTAwLzE3MjQ2Mzg3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/25521769-mayonez-ya-lyublyu-gotovit-chistyy-mayonez-s-limonnym-sokom-67-350-ml",
+      "external_id": "25521769",
+      "name": "Майонез Я люблю готовить Чистый майонез с лимонным соком 67% 350 мл",
+      "price_line": "129,00 ₽ за 350 г",
+      "composition": "Масло подсолнечное, вода, яичный желток, сироп агавы, соль, молочный белок, яблочный и лимонный соки, экстракт специй, эфирное масло горчичное.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Классический",
+        "Добавки": "Сок лимона",
+        "Жирность": "67 %",
+        "Вес": "350.0 г",
+        "Объем": "350.0 мл",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "При температуре от 0°С до +10°С",
+        "Срок хранения": "4 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: Дой-пакТип продукта: МайонезВид майонеза: КлассическийБренд: Я люблю готовитьКалорийность на 100 гр, ккал: 601 - 700Вес, гр: 301 - 400Жирность, %: 60 - 69,99",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Валентина",
+          "date": "2025-10-06",
+          "text": "Отличный майонез без сахара! В меру густой, в меру кислый, в меру все, будто домашний. Советую!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2025-02-11",
+          "text": "Подсела на этот мазик) Жаль, что только в Метро пока купить можно 😅",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2024-12-17",
+          "text": "Конечно для любителей майонеза \"Новосибирский\", максимально приближен вкус, на мой взгляд очень вкусный.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1NTIxNzY5L29yaWdpbmFsLzEvMjAyNi0wNC0yMyUyMDExJTNBMzglM0EzNC4yNTY3MjElMkIwMCUzQTAwLzI1NTIxNzY5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24880134-mayonez-sloboda-olivkovyy-67-400-ml-456f91b",
+      "external_id": "24880134",
+      "name": "Майонез Слобода Оливковый 67% 400 мл",
+      "price_line": "129,00 ₽ за 400 мл",
+      "composition": "подсолнечное и оливковое масла, вода, сахар, яичный желток, соль поваренная, лимонный сок, уксус, горчичное масло",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Оливковый",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Объем": "400.0 мл",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "При температуре от 0°С до +10°С",
+        "Срок хранения": "90 сут",
+        "Условия хранения 2": "При температуре от +10°С до +18°С",
+        "Срок хранения 2": "45 сут",
+        "Условия хранения 3": "После вскрытия упаковки хранить при температуре от 0°С до +6°С",
+        "Срок хранения 3": "15 сут"
+      },
+      "description": "Слобода Оливковый — классический майонез с добавлением масла испанских оливок. В состав майонеза входят только натуральные ингредиенты: свежие яичные желтки, отборные масла, уксус и специи. Майонез Оливковый обладает нежной кремовой текстурой и насыщенным вкусом. Он прекрасно подходит для заправки салатов, гармонирует с мясом и рыбой, а также является идеальной основой для маринадов. Попробуйте натуральный майонез Слобода и сделайте любимые блюда еще вкуснее! Слобода — бренд, который знают и любят многие россияне уже на протяжении 30 лет. Все продукты «Слобода» отличаются настоящим вкусом и неизменным высоким качеством. Они не просто соответствуют ГОСТу, а обладают настоящей силой природы и производятся с заботой о будущем!",
+      "collections_line": "В подборках Вид упаковки: Дой-пакКалорийность на 100 гр, ккал: 601 - 700Бренд: СлободаТип продукта: МайонезЖирность, %: 60 - 69,99Вид майонеза: Оливковый",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0ODgwMTM0L29yaWdpbmFsLzEvMjAyNS0wNC0wOCUyMDEwJTNBMTElM0EwNi40NDg5MTUlMkIwMCUzQTAwLzI0ODgwMTM0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19922744-mayonez-sloboda-provansal-67-200-ml-579cd13",
+      "external_id": "19922744",
+      "name": "Майонез Слобода Провансаль 67% 200 мл",
+      "price_line": "65,90 ₽ за 200 мл",
+      "composition": "Подсолнечное масло, вода, сахар, яичный желток, соль поваренная, уксус, горчичное масло.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Провансаль",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Объем": "200.0 мл",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "При температуре от 0°С до +10°С",
+        "Срок хранения": "3 мес",
+        "Условия хранения 2": "При температуре от +10°С до +18°С",
+        "Срок хранения 2": "45 сут"
+      },
+      "description": "Традиционный подход к приготовлению майонеза Провансаль, использование исключительно натуральных ингредиентов, а также современный и изысканный дизайн делают майонез особенно аппетитным.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5OTIyNzQ0L29yaWdpbmFsLzEvMjAyNS0xMC0xMCUyMDE2JTNBMzAlM0E0MC4xMDE1NTYlMkIwMCUzQTAwLzE5OTIyNzQ0XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1170850-mayonez-mr-ricco-na-perepelinom-yaytse-67-375-g",
+      "external_id": "1170850",
+      "name": "Майонез Mr.Ricco на перепелином яйце 67% 375 г",
+      "price_line": "129,00 ₽ за 375 г",
+      "composition": "Масло подсолнечное рафинированное дезодорированное, вода, сахар, яичный желток, соль, яйца перепелиные, пищевые волокна цитрусовые, уксусная кислота, масло горчичное, каротин.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "На перепелиных яйцах",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Вес": "375.0 г",
+        "Объем": "400.0 мл",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от 0°С до +20°С",
+        "Срок хранения": "3 мес"
+      },
+      "description": "Mr.Ricco Organic — 100% натуральный продукт, из рецептуры которого полностью исключены ароматизаторы, искусственные консерванты и красители. В майонезе Mr.Ricco используется только свежее растительное масло, яйца и специи. Ингредиенты используемые в майонезе Mr.Ricco проходят многоуровневую внутреннюю систему контроля качества Био-контроль.",
+      "collections_line": "В подборках Бренд: Mr.RiccoВид упаковки: ПакетЖирность, %: 60 - 69,99Калорийность на 100 гр, ккал: 601 - 700Вес, гр: 301 - 400Тип продукта: МайонезВид майонеза: На перепелиных яйцах",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExNzA4NTAvb3JpZ2luYWwvMS8yMDI1LTA1LTE1JTIwMTQlM0EyMiUzQTM1LjQ1MTY2OCUyQjAwJTNBMDAvMTE3MDg1MF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/67303-mayonez-sloboda-na-perepelinyh-yaytsah-67-200-ml",
+      "external_id": "67303",
+      "name": "Майонез Слобода На перепелиных яйцах 67% 200 мл",
+      "price_line": "69,00 ₽ за 200 мл",
+      "composition": "подсолнечное и оливковое масла, вода, продукты яичные (яичный желток, меланж из перепелиных яиц), сахар, соль поваренная, уксус, экстракт паприки, горчичное масло",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "На перепелиных яйцах",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Объем": "200.0 мл",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "При температуре от 0°С до +10°С",
+        "Срок хранения": "3 мес"
+      },
+      "description": "Слобода На Перепелиных Яйцах — классический майонез, дополненный пользой перепелиных яиц. В состав майонеза входят только натуральные ингредиенты, а свежие яичные желтки в рецептуре делают Слободу такой уникальной и неповторимой. Майонез на перепелиных яйцах обладает идеально сбалансированным вкусом и станет отличным дополнением к вашим любимым блюдам. Используйте его в качестве заправки для салата, маринада для рыбы и мяса, добавляйте в любимые бутерброды. Слобода объединяет вкус и пользу в одном продукте! Слобода — бренд, который знают и любят многие россияне уже на протяжении 30 лет. Все продукты «Слобода» отличаются настоящим вкусом и неизменным высоким качеством. Они не просто соответствуют ГОСТу, а обладают настоящей силой природы и производятся с заботой о будущем!",
+      "collections_line": "В подборках Вид упаковки: Дой-пакКалорийность на 100 гр, ккал: 601 - 700Тип продукта: МайонезБренд: СлободаЖирность, %: 60 - 69,99Вид майонеза: На перепелиных яйцах",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY3MzAzL29yaWdpbmFsLzEvMjAyNi0wMi0xMSUyMDEyJTNBMzIlM0EyMC41NTIxODglMkIwMCUzQTAwLzY3MzAzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/31332-mayonez-sloboda-na-perepelinyh-yaytsah-67-400-ml",
+      "external_id": "31332",
+      "name": "Майонез Слобода На перепелиных яйцах 67% 400 мл",
+      "price_line": "99,99 ₽ за 400 мл",
+      "composition": "подсолнечное и оливковое масла, вода, продукты яичные (яичный желток, меланж из перепелиных яиц), сахар, соль поваренная, уксус, экстракт паприки, горчичное масло",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "На перепелиных яйцах",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Объем": "400.0 мл",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "При температуре от 0°С до +10°С",
+        "Срок хранения": "90 сут",
+        "Условия хранения 2": "При температуре от +10°С до +18°С",
+        "Срок хранения 2": "45 сут"
+      },
+      "description": "Слобода На Перепелиных Яйцах — классический майонез, дополненный пользой перепелиных яиц. В состав майонеза входят только натуральные ингредиенты, а свежие яичные желтки в рецептуре делают Слободу такой уникальной и неповторимой. Майонез на перепелиных яйцах обладает идеально сбалансированным вкусом и станет отличным дополнением к вашим любимым блюдам. Используйте его в качестве заправки для салата, маринада для рыбы и мяса, добавляйте в любимые бутерброды. Слобода объединяет вкус и пользу в одном продукте! Слобода — бренд, который знают и любят многие россияне уже на протяжении 30 лет. Все продукты «Слобода» отличаются настоящим вкусом и неизменным высоким качеством. Они не просто соответствуют ГОСТу, а обладают настоящей силой природы и производятся с заботой о будущем!",
+      "collections_line": "В подборках Вид упаковки: Дой-пакТип продукта: МайонезЖирность, %: 60 - 69,99Бренд: СлободаКалорийность на 100 гр, ккал: 601 - 700Вид майонеза: На перепелиных яйцах",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 26,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Фатима",
+          "date": "2024-11-13",
+          "text": "Отличный продукт для праздничных блюд, гости оценили.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Есения",
+          "date": "2024-11-06",
+          "text": "Добавляет пикантности блюдам, особенно нравится с рыбой.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ульяна",
+          "date": "2024-11-05",
+          "text": "Нежный вкус, я в восторге",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxMzMyL29yaWdpbmFsLzEvMjAyNS0wNC0wOCUyMDEwJTNBMTAlM0E1Ny4zMzMyMDYlMkIwMCUzQTAwLzMxMzMyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/793244-mayonez-sloboda-olivkovyy-s-maslom-extra-virgin-67-400-ml",
+      "external_id": "793244",
+      "name": "Майонез Слобода Оливковый с маслом Extra Virgin 67% 400 мл",
+      "price_line": "129,00 ₽ за 400 мл",
+      "composition": "подсолнечное масло, вода, оливковое масло extra virgin, сахар, яичный желток, соль поваренная, лимонный сок, уксус, горчичное масло",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Оливковый",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Объем": "400.0 мл",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "При температуре от 0°С до +10°С",
+        "Срок хранения": "90 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "14 сут",
+        "Условия хранения 3": "При температуре от +10°С до +18°С",
+        "Срок хранения 3": "45 сут"
+      },
+      "description": "Слобода Оливковый с маслом Extra Virgin — классический майонез с добавлением натурального оливкового масла высшего качества. Майонез Оливковый Extra Virgin обладает выраженной оливковой ноткой и богатым вкусом. Он прекрасно подходит для заправки салатов, гармонирует с мясом, рыбой и овощами, а также является идеальной основой домашних заправок и маринадов. Попробуйте натуральный майонез Слобода и сделайте любимые блюда еще вкуснее! Слобода — бренд, который знают и любят многие россияне уже на протяжении 30 лет. Все продукты «Слобода» отличаются настоящим вкусом и неизменным высоким качеством. Они не просто соответствуют ГОСТу, а обладают настоящей силой природы и производятся с заботой о будущем!",
+      "collections_line": "В подборках Вид упаковки: Дой-пакКалорийность на 100 гр, ккал: 601 - 700Жирность, %: 60 - 69,99Вид майонеза: ОливковыйБренд: СлободаТип продукта: Майонез",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Светлана",
+          "date": "2025-12-06",
+          "text": "Вкусный!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Сергей",
+          "date": "2025-08-05",
+          "text": "Нежный вкус с яркой ноткой настоящего оливкового масла, очень густой и кремовый.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-07-29",
+          "text": "Отлично подходит для заправки свежих овощей, вкус становится насыщеннее.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzc5MzI0NC9vcmlnaW5hbC8xLzIwMjUtMDQtMDglMjAxMCUzQTExJTNBMDIuNjQ2MzY2JTJCMDAlM0EwMC83OTMyNDRfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/23117352-mayonez-ryaba-provansal-67-630-g-2f228e5",
+      "external_id": "23117352",
+      "name": "Майонез Ряба Провансаль 67% 630 г",
+      "price_line": "179,00 ₽ за 630 г",
+      "composition": "Масло подсолнечное, вода, сахар, яичный желток, соль, уксус, эфирное горчичное масло, бета-каротин (провитамин А).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Провансаль",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Вес": "630.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "3 мес"
+      },
+      "description": "Высококалорийный майонез жирностью 67% представляет собой гармоничное сочетание желтков, горчицы и подсолнечного масла. Классический соус с нежной текстурой и приятным ароматом.",
+      "collections_line": "В подборках Вид майонеза: ПровансальБренд: РябаТип продукта: МайонезЖирность, %: 60 - 69,99Вид упаковки: Дой-пакКалорийность на 100 гр, ккал: 601 - 700Вес, гр: 501 - 700",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Оксана",
+          "date": "2024-10-31",
+          "text": "Очень вкусный 👍🏻",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzMTE3MzUyL29yaWdpbmFsLzEvMjAyMy0xMC0zMFQxNCUzQTMyJTNBMjIuNzY2OTY3JTJCMDAlM0EwMC8yMzExNzM1Ml8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/208444-mayonez-pechagin-professional-profi-56-5-l",
+      "external_id": "208444",
+      "name": "Майонез Pechagin Professional Profi 56% 5 л",
+      "price_line": "899,00 ₽ за 5 кг · Выгодная упаковка",
+      "composition": "Масло подсолнечное рафинированное дезодорированное, вода, загуститель крахмал картофельный (Е1414), яичный желток, соль поваренная пищевая, регуляторы кислотности (уксусная кислота, лимонная кислота), натуральные стабилизаторы (ксантановая камедь, гуаровая камедь), консерванты (сорбат калия, бензоат натрия), подсластитель Сладин (сахар, Е954, Е952), ароматизатор Горчица, натуральный краситель бета-каротин.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Классический",
+        "Добавки": "Без добавок",
+        "Жирность": "56 %",
+        "Вес": "5.0 кг",
+        "Объем": "5.0 л",
+        "Вид упаковки": "Пластиковое ведро",
+        "Условия хранения": "При температуре 0°С до +10°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "При температуре от +10°С до +14°С",
+        "Срок хранения 2": "4 мес",
+        "Условия хранения 3": "При температуре от +14°С до +18°С",
+        "Срок хранения 3": "1 мес"
+      },
+      "description": "Майонез Pechagin Professional Profi 56% предназначен для предприятий общественного питания и салатных производств. Имеет оптимальную консистенцию для использования в салатах всех видов. Идеально размешивается, обволакивает продукт и удерживает структуру салата. Благодаря сбалансированному рецептурному составу, позволяет длительное время сохраняться салату, не изменяя потребительских свойств. Майонез Profi 56% имеет традиционный вкус, который гармонично дополнит основные ингредиенты блюда.",
+      "collections_line": "В подборках Бренд: Pechagin ProfessionalТип продукта: МайонезВид упаковки: Пластиковое ведроКалорийность на 100 гр, ккал: 501 - 600Вес, гр: 3001 - 5000Жирность, %: 55 - 59,99Вид майонеза: Классический",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwODQ0NC9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E0OCUzQTAxLjUxMDcyMiUyQjAwJTNBMDAvMjA4NDQ0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/114931-mayonez-sloboda-provansal-67-400-ml-c62fc64",
+      "external_id": "114931",
+      "name": "Майонез Слобода Провансаль 67% 400 мл",
+      "price_line": "129,00 ₽ за 400 мл",
+      "composition": "подсолнечное масло, вода, сахар, яичный желток, соль поваренная, уксус, горчичное масло",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Провансаль",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Объем": "400.0 мл",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "При температуре от 0°С до +10°С",
+        "Срок хранения": "90 сут",
+        "Условия хранения 2": "При температуре от +10°С до +18°С",
+        "Срок хранения 2": "45 сут",
+        "Условия хранения 3": "После вскрытия хранить при температуре +4(±2)°С"
+      },
+      "description": "Слобода Провансаль — классический майонез, приготовленный по традиционному рецепту. В состав майонеза входят только натуральные ингредиенты: свежие яичные желтки, подсолнечное и горчичное масла, уксус и специи. Майонез Провансаль обладает насыщенным вкусом и станет отличным дополнением к вашим любимым блюдам. Его можно добавить в любимый суп, использовать как заправку для салата или в качестве маринада для рыбы и мяса. Дайте волю кулинарной фантазии и удивляйте близких оригинальными рецептами! Слобода — бренд, который знают и любят многие россияне уже на протяжении 30 лет. Все продукты «Слобода» отличаются настоящим вкусом и неизменным высоким качеством. Они не просто соответствуют ГОСТу, а обладают настоящей силой природы и производятся с заботой о будущем!",
+      "collections_line": "В подборках Вид упаковки: Дой-пакКалорийность на 100 гр, ккал: 601 - 700Тип продукта: МайонезЖирность, %: 60 - 69,99Вид майонеза: ПровансальБренд: Слобода",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2024-02-18",
+          "text": "Вкусный майонез, хороший состав, покупаем только его.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Зулфия",
+          "date": "2023-12-14",
+          "text": "Вкусный майонез",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2023-07-23",
+          "text": "Нежный, приятный, почти нетральный вкус принемает на себя вкусы и ароматы других продуктов и блюд. И не забивает их. Наоборот! Поддерживает и обогащает.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExNDkzMS9vcmlnaW5hbC8xLzIwMjYtMDQtMTclMjAxMyUzQTQ3JTNBNDMuMjk4OTY1JTJCMDAlM0EwMC8xMTQ5MzFfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/31323-mayonez-mr-ricco-na-perepelinyh-yaytsah-67-800-ml",
+      "external_id": "31323",
+      "name": "Майонез Mr.Ricco На перепелиных яйцах 67% 800 мл",
+      "price_line": "263,00 ₽ за 750 г",
+      "composition": "Масло подсолнечное рафинированное дезодорированное, вода, сахар, яичный желток, соль, яйца перепелиные, пищевые волокна цитрусовые, регулятор кислотности уксусная кислота, масло горчичное, масло оливковое рафинированное, краситель - каротин.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "На перепелиных яйцах",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Вес": "750.0 г",
+        "Объем": "800.0 мл",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "При температуре не выше +5°С",
+        "Срок хранения": "5.0 мес"
+      },
+      "description": "Главный ингредиент, определяющий уникальный и узнаваемый вкус майонеза Mr.Ricco На перепелином яйце — перепелиные яйца, благодаря которому майонез получается таким вкусным. Перепелиные яйца — уникальный по своей питательной ценности компонент, который способен восполнить и поддерживать в норме уровень необходимых питательных человеку веществ. Отсутствие в составе консервантов, крахмала и ароматизаторов и наличие такого полезного компонента как перепелиные яйца позволяет майонезу Mr.Ricco На перепелином яйце радовать Вас не только отличным вкусом, но и нести в себе массу веществ, полезных для Вашего здоровья.",
+      "collections_line": "В подборках Вид упаковки: Дой-пакТип продукта: МайонезЖирность, %: 60 - 69,99Вид майонеза: На перепелиных яйцахКалорийность на 100 гр, ккал: 601 - 700Вес, гр: 701 - 1000Бренд: Mr.Ricco",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2023-02-01",
+          "text": "Любимый майонез. Вкуснее слободы, берите :) Оливковый и провансаль этой марки тоже супер.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2022-11-04",
+          "text": "Лучший мазик!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxMzIzL29yaWdpbmFsLzEvMjAyNS0xMi0xOSUyMDEyJTNBMzclM0EyNi45ODU4MDQlMkIwMCUzQTAwLzMxMzIzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/31327-mayonez-mr-ricco-olivkovyy-67-375-g",
+      "external_id": "31327",
+      "name": "Майонез Mr.Ricco Оливковый 67% 375 г",
+      "price_line": "119,00 ₽ за 375 г",
+      "composition": "Масло подсолнечное рафинированное дезодорированное, вода, масло оливковое рафинированное, сахар, яичный желток, соль, пищевые волокна цитрусовые, регулятор кислотности уксусная кислота, масло горчичное, масло оливковое Extra Virgin, краситель - В-каротин.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Оливковый",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Вес": "375.0 г",
+        "Объем": "400.0 мл",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "При температуре 0°C до +14°C",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "При температуре от +14°C до +18°C",
+        "Срок хранения 2": "3 мес"
+      },
+      "description": "Традиционный нежный сбалансированный вкус с добавлением натурального оливкового масла.",
+      "collections_line": "В подборках Вид упаковки: Дой-пакТип продукта: МайонезЖирность, %: 60 - 69,99Бренд: Mr.RiccoКалорийность на 100 гр, ккал: 601 - 700Вес, гр: 301 - 400Вид майонеза: Оливковый",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxMzI3L29yaWdpbmFsLzEvMjAyNi0wNC0yNyUyMDE4JTNBMTIlM0EwMS43NjY2MzElMkIwMCUzQTAwLzMxMzI3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/27799713-mayonez-heinz-klassicheskiy-67-300-g-54c20e4",
+      "external_id": "27799713",
+      "name": "Майонез Heinz Классический 67% 300 г",
+      "price_line": "176,00 ₽ за 300 г",
+      "composition": "Масло подсолнечное рафинированное дезодорированное, вода, желток яичный, сахар, уксус натуральный, соль, горчица, загуститель камедь ксантановая.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Классический",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Вес": "300.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от 0°C до +10°C",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Классический майонез Heinz обладает густой консистенцией и особенно нежным и бархатистым вкусом. Знаменитый соус на основе подсолнечного масла, яичного желтка и горчицы в исполнении компании Heinz давно любим и широко распространен среди ценителей хорошей кухни. Майонез Heinz производится по уникальным рецептам с использованием только натуральных ингредиентов высочайшего качества. Многолетний опыт и любовь экспертов Heinz делает майонез таким, как он должен быть, чтобы сделать ваши блюда еще вкуснее. — Густой, нежный и бархатистый вкус; — 100% натуральные ингредиенты; — Без красителей и ароматизаторов; — Без консервантов и ГМО. Благодаря своему богатому вкусу классический майонез Heinz идеально подходит для салатов, супов, запеченного мяса и сэндвичей. Бархатистая текстура майонеза объединяет компоненты так, что отдельные вкусы раскрываются в общей гармонии блюда. Майонез Heinz представлен в упаковке дой-пак с завинчивающимися крышками весом 300 г, которые очень удобно хранить в холодильнике или брать с собой.",
+      "collections_line": "В подборках Вид упаковки: ПакетЖирность, %: 60 - 69,99Калорийность на 100 гр, ккал: 601 - 700Вес, гр: 201 - 300Тип продукта: МайонезВид майонеза: КлассическийБренд: Heinz",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2026-03-19",
+          "text": "Вкус уксуса, совсем не вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Оксана",
+          "date": "2025-02-18",
+          "text": "Самый вкусный майонез! Очень нежный вкус.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2024-07-09",
+          "text": "Отличный классический майонез.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3Nzk5NzEzL29yaWdpbmFsLzEvMjAyNi0wNC0wMSUyMDEyJTNBMDclM0E0MC4zNjY1OTglMkIwMCUzQTAwLzI3Nzk5NzEzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/17360520-mayonez-metro-chef-provansal-67-1-l",
+      "external_id": "17360520",
+      "name": "Майонез Metro Chef Провансаль 67% 1 л",
+      "price_line": "219,00 ₽ за 1 кг · Выгодная упаковка",
+      "composition": "Масло подсолнечное рафинированное дезодорированное, вода питьевая, яичный желток, соль, сахар, загуститель: E1422, E1450, регулятор кислотности уксусная кислота, стабилизаторы: ксантановая и гуаровая камеди, консерванты: сорбат калия, бензоат натрия, ароматизатор, смесь подсластителей: мальтодекстрин, сахаринат натрия, сукралоза, краситель каротины.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Провансаль",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Вес": "1.0 кг",
+        "Объем": "1.0 л",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковое ведро",
+        "Примечание к составу": "Не содержит ГМО. Может содержать следы продуктов переработки молока и горчицы.",
+        "Условия хранения": "При температуре +4(±2)°С",
+        "Срок хранения": "4 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 601 - 700Вес, гр: 701 - 1000Тип продукта: МайонезВид майонеза: ПровансальВид упаковки: Пластиковое ведроЖирность, %: 60 - 69,99Бренд: METRO Chef",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 40,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2026-02-02",
+          "text": "Вкусный!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Станислав",
+          "date": "2025-09-23",
+          "text": "очень густой, невозможно размазать, кусками",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Галина",
+          "date": "2025-01-31",
+          "text": "Понравился,вкус настоящего,свежего майонеза.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3MzYwNTIwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0ExMC45NjM4NzAlMkIwMCUzQTAwLzE3MzYwNTIwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/23160108-mayonez-heinz-klassicheskiy-67-500-g",
+      "external_id": "23160108",
+      "name": "Майонез Heinz Классический 67% 500 г",
+      "price_line": "271,00 ₽ за 500 г",
+      "composition": "Масло подсолнечное рафинированное, дезодорированное, вода, желток яичный, сахар, уксус натуральный, крахмал кукурузный, соль, горчица.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Классический",
+        "Добавки": "Без добавок",
+        "Жирность": "67 %",
+        "Вес": "500.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "При температуре от 0°С до +10°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "При температуре от 0°С до +10°С",
+        "Срок хранения 2": "6 мес"
+      },
+      "description": "Классический майонез Heinz обладает густой консистенцией и особенно нежным и бархатистым вкусом. Знаменитый соус на основе подсолнечного масла, яичного желтка и горчицы в исполнении компании Heinz давно любим и широко распространен среди ценителей хорошей кухни. Майонез Heinz производится по уникальным рецептам с использованием только натуральных ингредиентов высочайшего качества. Многолетний опыт и любовь экспертов Heinz делает майонез таким, как он должен быть, чтобы сделать ваши блюда еще вкуснее. — Густой, нежный и бархатистый вкус; — 100% натуральные ингредиенты; — Без красителей и ароматизаторов; — Без консервантов и ГМО. Благодаря своему богатому вкусу классический майонез Heinz идеально подходит для салатов, супов, запеченного мяса и сэндвичей. Бархатистая текстура майонеза объединяет компоненты так, что отдельные вкусы раскрываются в общей гармонии блюда. Майонез Heinz представлен в удобной упаковке дой-пак с завинчивающимися крышками весом 500 г. Такой формат упаковки классического майонеза отлично походит для большой любителей майонеза.",
+      "collections_line": "В подборках Бренд: HeinzВид упаковки: Дой-пакКалорийность на 100 гр, ккал: 601 - 700Тип продукта: МайонезВид майонеза: КлассическийВес, гр: 401 - 500Жирность, %: 60 - 69,99",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2026-02-19",
+          "text": "Классный майонез! Очень нежная консистенция и приятный вкус",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2025-09-13",
+          "text": "Густой, не острый, сливочный. Отличается от всех остальных. Для салатов, на хлеб, для всего.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александр",
+          "date": "2024-05-14",
+          "text": "Майонез огонь. Густой и очень насыщенный вкус",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzMTYwMTA4L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBMzclM0EyNi4xODM3NTIlMkIwMCUzQTAwLzIzMTYwMTA4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/33972794-mayonez-ryaba-provansal-smetannyy-50-5-330-g",
+      "external_id": "33972794",
+      "name": "Майонез Ряба Провансаль Сметанный 50,5% 330 г",
+      "price_line": "108,99 ₽ за 330 г",
+      "composition": "масло подсолнечное рафинированное дезодорированное, вода питьевая, яичный желток сухой, уксус столовый, загуститель крахмал кукурузный модифицированный, соль пищевая, регулятор кислотности молочная кислота, масло эфирное горчичное, консервант сорбиновая кислота, краситель каротины, подсластитель сахарин",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Сметанный",
+        "Добавки": "Без добавок",
+        "Жирность": "50,5 %",
+        "Вес": "330.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "при температуре от 0°С до +6°С и относительной влажности воздуха не более 85%",
+        "Срок хранения": "6 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Вес, гр: 301 - 400Жирность, %: 50 - 54,99Вид майонеза: СметанныйВид упаковки: Дой-пакКалорийность на 100 гр, ккал: 601 - 700Тип продукта: МайонезБренд: Ряба",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Марина",
+          "date": "2025-12-13",
+          "text": "Хороший майонез.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2025-05-17",
+          "text": "Люблю я этот майонез за его сметанную легкость",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Евгений",
+          "date": "2025-04-20",
+          "text": "Мне понравился, есть сливочный вкус сметаны",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzOTcyNzk0L29yaWdpbmFsLzEvMjAyNC0wNi0yOFQwNiUzQTM2JTNBNTYuODIxNjg3JTJCMDAlM0EwMC8zMzk3Mjc5NF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Майонез"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

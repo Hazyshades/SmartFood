@@ -1,0 +1,62 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "section": "Консервы, соленья, варенье",
+    "fetched_at": "2026-05-02T09:55:41.471120+00:00"
+  },
+  "summary": {
+    "categories": 6,
+    "items_by_category_sum": 0,
+    "unique_product_urls": 0
+  },
+  "categories": [
+    {
+      "name": "Овощные консервы, грибы",
+      "slug": "ovoshchnie-konservi-gribi",
+      "url": "https://kuper.ru/categories/ovoshchnie-konservi-gribi",
+      "file": "C:/github/0. Main/SmartFood/kuper_konservi-solenya_section_details/ovoshchnie-konservi-gribi.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Кукуруза, горошек, фасоль",
+      "slug": "kukuruza-goroshek-fasol",
+      "url": "https://kuper.ru/categories/kukuruza-goroshek-fasol",
+      "file": "C:/github/0. Main/SmartFood/kuper_konservi-solenya_section_details/kukuruza-goroshek-fasol.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Оливки, маслины, каперсы",
+      "slug": "olivki-maslini-kapersi",
+      "url": "https://kuper.ru/categories/olivki-maslini-kapersi",
+      "file": "C:/github/0. Main/SmartFood/kuper_konservi-solenya_section_details/olivki-maslini-kapersi.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Рыбные консервы",
+      "slug": "ribnie-konservi",
+      "url": "https://kuper.ru/categories/ribnie-konservi",
+      "file": "C:/github/0. Main/SmartFood/kuper_konservi-solenya_section_details/ribnie-konservi.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Консервированные фрукты, компоты",
+      "slug": "konservirovannie-frukti-kompoti",
+      "url": "https://kuper.ru/categories/konservirovannie-frukti-kompoti",
+      "file": "C:/github/0. Main/SmartFood/kuper_konservi-solenya_section_details/konservirovannie-frukti-kompoti.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Варенья, джемы, конфитюры",
+      "slug": "varene-dzhem-konfityury",
+      "url": "https://kuper.ru/categories/varene-dzhem-konfityury",
+      "file": "C:/github/0. Main/SmartFood/kuper_konservi-solenya_section_details/varene-dzhem-konfityury.json",
+      "items": 0,
+      "done": false
+    }
+  ]
+}

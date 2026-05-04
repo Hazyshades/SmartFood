@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Печенье, пряники, вафли",
+    "slug": "pechene-pryaniki-vafli"
+  },
+  {
+    "name": "Конфеты",
+    "slug": "konfeti"
+  },
+  {
+    "name": "Шоколад, батончики",
+    "slug": "shokolad-batonchiki"
+  },
+  {
+    "name": "Торты, пирожные",
+    "slug": "torti-pirozhnie"
+  },
+  {
+    "name": "Выпечка, пироги, кексы",
+    "slug": "vipechka-pirogi-keksi"
+  },
+  {
+    "name": "Мармелад, зефир, халва",
+    "slug": "marmelad-zefir-khalva"
+  },
+  {
+    "name": "Мед, варенье, сиропы",
+    "slug": "med-varene-siropi"
+  },
+  {
+    "name": "Жевательная резинка, освежающие конфеты",
+    "slug": "zhevatelnaya-rezinka"
+  },
+  {
+    "name": "Мороженое",
+    "slug": "morozhenoe"
+  }
+]

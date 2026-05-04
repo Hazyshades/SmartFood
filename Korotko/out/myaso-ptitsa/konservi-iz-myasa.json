@@ -1,0 +1,1448 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/konservi-iz-myasa",
+    "fetched_at": "2026-05-04T03:40:13.022678+00:00"
+  },
+  "section": {
+    "slug": "myaso-ptitsa",
+    "name": "Мясо, птица"
+  },
+  "category": {
+    "slug": "konservi-iz-myasa",
+    "name": "Консервы из мяса",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Мясо, птица",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Консервы из мяса"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/11928-govyadina-tushenaya-grodfud-v-sobstvennom-soku-338-g-d13db84",
+      "external_id": "11928",
+      "name": "Говядина тушеная Гродфуд в собственном соку 338 г",
+      "price_text": "Цена за 1 шт.389,00 ₽",
+      "old_price_text": "Цена за 1 шт.389,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExOTI4L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDIlM0E1NC4xNTkzMTMlMkIwMCUzQTAwLzExOTI4XzEuanBn.avif",
+      "card_text": "4,1\n20\nГовядина тушеная Гродфуд в собственном соку 338 г\n338 г\nЦена за 1 шт.\n389,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/11929-svinina-tushenaya-grodfud-v-sobstvennom-soku-338-g-898c3d9",
+      "external_id": "11929",
+      "name": "Свинина тушеная Гродфуд в собственном соку 338 г",
+      "price_text": "Цена за 1 шт.339,00 ₽",
+      "old_price_text": "Цена за 1 шт.339,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExOTI5L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTUzJTNBNDMuMzUzMzE2JTJCMDAlM0EwMC8xMTkyOV8xLmpwZw==.avif",
+      "card_text": "5\n22\nСвинина тушеная Гродфуд в собственном соку 338 г\n338 г\nЦена за 1 шт.\n339,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24345-govyadina-tushenaya-slonimskiy-mk-338-g",
+      "external_id": "24345",
+      "name": "Говядина тушеная Слонимский МК 338 г",
+      "price_text": "Цена за 1 шт.499,00 ₽",
+      "old_price_text": "Цена за 1 шт.499,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MzQ1L29yaWdpbmFsLzEvMjAyNS0wMS0xNiUyMDEyJTNBMjglM0ExOS4yMzkyMjUlMkIwMCUzQTAwLzI0MzQ1XzEuanBn.avif",
+      "card_text": "4,7\n26\nГовядина тушеная Слонимский МК 338 г\n338 г\nЦена за 1 шт.\n499,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/107251-svinina-tushenaya-yola-vysshiy-sort-325-g-a186f6b",
+      "external_id": "107251",
+      "name": "Свинина тушеная Йола высший сорт 325 г",
+      "price_text": "Цена за 1 шт.237,00 ₽",
+      "old_price_text": "Цена за 1 шт.237,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwNzI1MS9vcmlnaW5hbC8xLzIwMjYtMDQtMjglMjAxOCUzQTIzJTNBNTcuMTQ4NDk2JTJCMDAlM0EwMC8xMDcyNTFfMS5qcGc=.avif",
+      "card_text": "4,4\n6\nСвинина тушеная Йола высший сорт 325 г\n325 г\nЦена за 1 шт.\n237,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24349-govyadina-tushenaya-glavprodukt-ekstra-v-sobstvennom-soku-338-g-9915527",
+      "external_id": "24349",
+      "name": "Говядина тушеная Главпродукт экстра в собственном соку 338 г",
+      "price_text": "Цена за 1 шт.429,00 ₽",
+      "old_price_text": "Цена за 1 шт.429,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MzQ5L29yaWdpbmFsLzEvMjAyNC0wNC0xMFQxNiUzQTE1JTNBMjMuNzk3MzM1JTJCMDAlM0EwMC8yNDM0OV8xLmpwZw==.avif",
+      "card_text": "4,4\n6\nГовядина тушеная Главпродукт экстра в собственном соку 338 г\n338 г\nЦена за 1 шт.\n429,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/241280-govyadina-tushenaya-bat-kin-rezerv-338-g-a13e527",
+      "external_id": "241280",
+      "name": "Говядина тушеная Батькин Резерв 338 г",
+      "price_text": "Цена за 1 шт.539,00 ₽",
+      "old_price_text": "Цена за 1 шт.539,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MTI4MC9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E0NyUzQTE4LjM0NTYxNyUyQjAwJTNBMDAvMjQxMjgwXzEuanBn.avif",
+      "card_text": "4\n2\nГовядина тушеная Батькин Резерв 338 г\n338 г\nЦена за 1 шт.\n539,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/11926-govyadina-tushenaya-grodfud-500-g",
+      "external_id": "11926",
+      "name": "Говядина тушеная Гродфуд 500 г",
+      "price_text": "Цена за 1 шт.699,00 ₽",
+      "old_price_text": "Цена за 1 шт.699,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExOTI2L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTUzJTNBNDIuMDQ5OTAwJTJCMDAlM0EwMC8xMTkyNl8xLmpwZw==.avif",
+      "card_text": "3,8\n6\nBMPL 10% от 3 шт\nГовядина тушеная Гродфуд 500 г\n500 г\nЦена за 1 шт.\n699,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/11925-svinina-tushenaya-grodfud-500-g",
+      "external_id": "11925",
+      "name": "Свинина тушеная Гродфуд 500 г",
+      "price_text": "Цена за 1 шт.619,00 ₽",
+      "old_price_text": "Цена за 1 шт.619,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExOTI1L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTUzJTNBNDEuODYxMjY1JTJCMDAlM0EwMC8xMTkyNV8xLmpwZw==.avif",
+      "card_text": "4,3\n2\nBMPL 10% от 3 шт\nСвинина тушеная Гродфуд 500 г\n500 г\nЦена за 1 шт.\n619,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/193963-svinina-tushenaya-bat-kin-rezerv-525-g-3b1c25e",
+      "external_id": "193963",
+      "name": "Свинина тушеная Батькин Резерв 525 г",
+      "price_text": "Цена за 1 шт.619,00 ₽",
+      "old_price_text": "Цена за 1 шт.619,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5Mzk2My9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1MyUzQTM1LjI2OTc1OCUyQjAwJTNBMDAvMTkzOTYzXzEuanBn.avif",
+      "card_text": "5\n2\nСвинина тушеная Батькин Резерв 525 г\n525 г\nЦена за 1 шт.\n619,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/241281-svinina-tushenaya-bat-kin-rezerv-v-sobstvennom-soku-338-g-47c442e",
+      "external_id": "241281",
+      "name": "Свинина тушеная Батькин Резерв в собственном соку 338 г",
+      "price_text": "Цена за 1 шт.449,00 ₽",
+      "old_price_text": "Цена за 1 шт.449,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MTI4MS9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E0NyUzQTIwLjY1NzMxMiUyQjAwJTNBMDAvMjQxMjgxXzEuanBn.avif",
+      "card_text": "4,3\n5\nСвинина тушеная Батькин Резерв в собственном соку 338 г\n338 г\nЦена за 1 шт.\n449,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/110875-govyadina-tushenaya-bat-kin-rezerv-vysshiy-sort-525-g-6ead957",
+      "external_id": "110875",
+      "name": "Говядина тушеная Батькин Резерв высший сорт 525 г",
+      "price_text": "Цена за 1 шт.729,00 ₽",
+      "old_price_text": "Цена за 1 шт.729,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMDg3NS9vcmlnaW5hbC8xLzIwMjMtMTEtMjRUMTYlM0E1MSUzQTA0LjYwMzExNSUyQjAwJTNBMDAvMTEwODc1XzEuanBn.avif",
+      "card_text": "3,5\n1\nГовядина тушеная Батькин Резерв высший сорт 525 г\n525 г\nЦена за 1 шт.\n729,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/110873-myaso-tsyplenka-bat-kin-rezerv-v-sobstvennom-soku-350-g-cf35c63",
+      "external_id": "110873",
+      "name": "Мясо цыпленка Батькин Резерв в собственном соку 350 г",
+      "price_text": "Цена за 1 шт.329,00 ₽",
+      "old_price_text": "Цена за 1 шт.329,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMDg3My9vcmlnaW5hbC8xLzIwMjMtMDctMjZUMjElM0EzNiUzQTU3LjcxMDkxNyUyQjAwJTNBMDAvMTEwODczXzEuanBn.avif",
+      "card_text": "мало оценок\n2\nМясо цыпленка Батькин Резерв в собственном соку 350 г\n350 г\nЦена за 1 шт.\n329,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/11933-govyadina-tushenaya-semeynyy-byudzhet-v-sobstvennom-soku-500-g-beba25c",
+      "external_id": "11933",
+      "name": "Говядина тушеная Семейный бюджет в собственном соку 500 г",
+      "price_text": "Цена за 1 шт.297,00 ₽",
+      "old_price_text": "Цена за 1 шт.297,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExOTMzL29yaWdpbmFsLzEvMjAyNS0xMC0yMiUyMDE2JTNBMjYlM0ExNS43OTg1NDUlMkIwMCUzQTAwLzExOTMzXzEuanBn.avif",
+      "card_text": "2,7\n14\nГовядина тушеная Семейный бюджет в собственном соку 500 г\n500 г\nЦена за 1 шт.\n297,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15216540-govyadina-tushenaya-glavprodukt-lyuks-338-g-a4fa6a5",
+      "external_id": "15216540",
+      "name": "Говядина тушеная Главпродукт Люкс 338 г",
+      "price_text": "Цена за 1 шт.349,00 ₽",
+      "old_price_text": "Цена за 1 шт.349,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjE2NTQwL29yaWdpbmFsLzEvMjAyMy0xMS0zMFQxOCUzQTQxJTNBMTkuNzE3NjEyJTJCMDAlM0EwMC8xNTIxNjU0MF8xLmpwZw==.avif",
+      "card_text": "3,7\n1\nГовядина тушеная Главпродукт Люкс 338 г\n338 г\nЦена за 1 шт.\n349,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/11930-vetchina-glavprodukt-dlya-gurmanov-325-g-ea9e9cd",
+      "external_id": "11930",
+      "name": "Ветчина Главпродукт Для гурманов 325 г",
+      "price_text": "Цена за 1 шт.319,00 ₽",
+      "old_price_text": "Цена за 1 шт.319,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExOTMwL29yaWdpbmFsLzEvMjAyNC0wNC0xOFQwOSUzQTUzJTNBMzYuMDI3OTg4JTJCMDAlM0EwMC8xMTkzMF8xLmpwZw==.avif",
+      "card_text": "4\n8\nВетчина Главпродукт Для гурманов 325 г\n325 г\nЦена за 1 шт.\n319,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/11927-govyadina-tushenaya-berezovskiy-myasokonservnyy-kombinat-v-sobstvennom-soku-338-g",
+      "external_id": "11927",
+      "name": "Говядина тушеная Березовский мясоконсервный комбинат в...",
+      "price_text": "Цена за 1 шт.479,00 ₽",
+      "old_price_text": "Цена за 1 шт.479,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExOTI3L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTUzJTNBNDIuMjI5Njg0JTJCMDAlM0EwMC8xMTkyN18xLmpwZw==.avif",
+      "card_text": "4\n7\nГовядина тушеная Березовский мясоконсервный комбинат в...\n338 г\nЦена за 1 шт.\n479,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/21314397-sheyka-svinaya-tushenaya-bat-kin-rezerv-525-g",
+      "external_id": "21314397",
+      "name": "Шейка свиная тушеная Батькин Резерв 525 г",
+      "price_text": "Цена без скидки за 1 шт.539,00 ₽Цена со скидкой за 1 шт.479,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.479,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxMzE0Mzk3L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTU3JTNBNTMuMjI3MjIyJTJCMDAlM0EwMC8yMTMxNDM5N18xLmpwZw==.jpg",
+      "card_text": "мало оценок\n1\nСкидка\n-11%\nШейка свиная тушеная Батькин Резерв 525 г\n525 г\nЦена без скидки за 1 шт.\n539,00 ₽\nЦена со скидкой за 1 шт.\n479,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/11928-govyadina-tushenaya-grodfud-v-sobstvennom-soku-338-g-d13db84",
+      "external_id": "11928",
+      "name": "Говядина тушеная Гродфуд в собственном соку 338 г",
+      "price_line": "389,00 ₽ за 338 г",
+      "composition": "Говядина, лук репчатый сушеный, соль поваренная пищевая йодированная, перец черный молотый, лист лавровый",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мясные консервы",
+        "Вид мясных консервов": "Мясо тушёное",
+        "Вид мяса": "Говядина",
+        "Заливка": "В собственном соку",
+        "Вес": "338.0 г",
+        "Сорт": "Первый",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от 0℃ до +20℃ и относительной влажности не более 75%",
+        "Срок хранения": "3 г",
+        "Условия хранения 2": "После вскрытия хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Первосортная тушенка хороша и в суп, и с гарниром, и на хлеб. КвинФуд выпускает мясные консервы с рекордным содержанием мяса. Тушеная и консервированная говядина содержит 97% мяса. Она сочная и сытная, богата белками и жирами. Добавьте к обеду 200-300 граммов овощей и зелени — и сбалансированный прием пищи готов. Тушенку Гродфуд добавляют в макароны, рассыпчатые каши или едят из банки. Удобный ключ позволяет открыть баночку в любом месте. Тушенка пригодится вам в походах и на базах отдыха.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 201 - 300Вес, гр: 301 - 400Сорт: ПервыйВид консервов: Мясо тушёноеБренд: ГродфудВид упаковки: Металлическая банкаЗаливка: В собственном сокуВид мяса: Говядина",
+      "reviews_summary": {
+        "rating_value": 4.1,
+        "review_count": 20,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Николай",
+          "date": "2026-03-04",
+          "text": "Покупаю несколько лет -- не пожалел не разу! Рекомендую",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Яна",
+          "date": "2025-11-23",
+          "text": "Оооочень вкусная тушёнка, жира Нет одно мясо. Открываешь банку а там просто до полна мясо без жижи",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2025-02-04",
+          "text": "Очень вкусная тушенка.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExOTI4L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDIlM0E1NC4xNTkzMTMlMkIwMCUzQTAwLzExOTI4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Консервы из мяса"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/11929-svinina-tushenaya-grodfud-v-sobstvennom-soku-338-g-898c3d9",
+      "external_id": "11929",
+      "name": "Свинина тушеная Гродфуд в собственном соку 338 г",
+      "price_line": "309,99 ₽ за 338 г",
+      "composition": "Свинина, лук репчатый сушеный, соль поваренная пищевая йодированная, перец черный молотый, лист лавровый",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мясные консервы",
+        "Вид мясных консервов": "Мясо тушёное",
+        "Вид мяса": "Свинина",
+        "Заливка": "В собственном соку",
+        "Вес": "338.0 г",
+        "Сорт": "Первый",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от 0℃ до +20℃ и относительной влажности не более 75%",
+        "Срок хранения": "3 г",
+        "Условия хранения 2": "После вскрытия хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Гродфуд разрушает стереотип о жирной свинине. Особенностью консервов из свинины Гродфуд является использование мясного сырья с пониженным содержанием жирности, отсутствием добавок в виде жира-сырца, сои и любых других добавок, заменяющих мясное сырье.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExOTI5L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTUzJTNBNDMuMzUzMzE2JTJCMDAlM0EwMC8xMTkyOV8xLmpwZw=="
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24345-govyadina-tushenaya-slonimskiy-mk-338-g",
+      "external_id": "24345",
+      "name": "Говядина тушеная Слонимский МК 338 г",
+      "price_line": "439,00 ₽ за 338 г",
+      "composition": "Говядина, жир, лук, соль, специи",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мясные консервы",
+        "Вид мясных консервов": "Мясо тушёное",
+        "Вид мяса": "Говядина",
+        "Заливка": "Бульон",
+        "Вес": "338.0 г",
+        "Сорт": "Высший",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от 0℃ до +20℃ и относительной влажности не более 75%",
+        "Срок хранения": "3,0 г"
+      },
+      "description": "Слонимский МК — один из лидеров мясоперерабатывающей отрасли Республики Беларусь. Социальная декларация предприятия: «Безопасный продукт — здоровая нация» — это не просто рекламный слоган, а жизненная позиция: пропаганда традиционных семейных ценностей, здоровья, заботы о процветании настоящего и будущих поколений людей.",
+      "collections_line": "В подборках Сорт: ВысшийВид мяса: ГовядинаВид консервов: Мясо тушёноеБренд: Слонимский мясокомбинатВид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 301 - 400Заливка: Бульон",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 26,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Максим",
+          "date": "2025-06-22",
+          "text": "Банка банке рознь. В одной бывает много мяса и мало жира. В каких-то бывает много соединительной ткани. По соли точе от партии к партии различается значительно. В среднем одна из лучших тушёнок.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дарья",
+          "date": "2025-05-19",
+          "text": "Ужасная тушенка, одни кожа и жилы. Не рекомендую вообще никому.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Тимур",
+          "date": "2025-03-21",
+          "text": "- Невкусная, Дорогая + Хрящей, костей, кожи нет",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MzQ1L29yaWdpbmFsLzEvMjAyNS0wMS0xNiUyMDEyJTNBMjglM0ExOS4yMzkyMjUlMkIwMCUzQTAwLzI0MzQ1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Консервы из мяса"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/107251-svinina-tushenaya-yola-vysshiy-sort-325-g-a186f6b",
+      "external_id": "107251",
+      "name": "Свинина тушеная Йола высший сорт 325 г",
+      "price_line": "299,99 ₽ за 325 г",
+      "composition": "Свинина, лук репчатый сушеный, соль поваренная пищевая, лист лавровый, перец черный молотый.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мясные консервы",
+        "Вид мясных консервов": "Мясо тушёное",
+        "Вид мяса": "Свинина",
+        "Заливка": "В собственном соку",
+        "Вес": "325.0 г",
+        "Сорт": "Высший",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от 0°С до +20°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "5,0 лет"
+      },
+      "description": "ЗАО Йошкар-Олинский мясокомбинат, на сегодняшний день агрохолдинг Йола — крупнейшее мясоперерабатывающее предприятие Республики Марий Эл. Лидер по производству мясных консервов, колбасных изделий и мясных полуфабрикатов.",
+      "collections_line": "В подборках Бренд: ЙолаВес, гр: 301 - 400Заливка: В собственном сокуСорт: ВысшийВид консервов: Мясо тушёноеВид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: 301 - 400Вид мяса: Свинина",
+      "reviews_summary": {
+        "rating_value": 3.9,
+        "review_count": 11,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2025-01-03",
+          "text": "Удивительно, но тушенка Йола стала хорошнего качества, много мяса, мало жира. Похвально, что производитель хочет быть конкурентноспособным.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Михаил",
+          "date": "2023-12-22",
+          "text": "Перепробовал более десятка производителей. В этой ценовой категории (до 200 рупий) однозначно лучшая.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2023-10-02",
+          "text": "Нам нравится.Можно брать на дачу и в походы.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwNzI1MS9vcmlnaW5hbC8xLzIwMjYtMDQtMjglMjAxOCUzQTIzJTNBNTcuMTQ4NDk2JTJCMDAlM0EwMC8xMDcyNTFfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Консервы из мяса"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24349-govyadina-tushenaya-glavprodukt-ekstra-v-sobstvennom-soku-338-g-9915527",
+      "external_id": "24349",
+      "name": "Говядина тушеная Главпродукт экстра в собственном соку 338 г",
+      "price_line": "429,00 ₽ за 338 г",
+      "composition": "Говядина, жир говяжий, лук репчатый, соль поваренная пищевая, перец черный, лист лавровый",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мясные консервы",
+        "Вид мясных консервов": "Мясо тушёное",
+        "Вид мяса": "Говядина",
+        "Заливка": "Бульон",
+        "Вес": "338.0 г",
+        "Сорт": "Высший",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от 0℃ до +20℃ и относительной влажности не более 75%",
+        "Срок хранения": "3 г",
+        "Условия хранения 2": "После вскрытия упаковки хранить в холодильнике",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Говядина тушеная Главпродукт экстра производится только из натуральных ингредиентов. Основой для нее служит отборное охлажденное мясо, стерилизованное и обработанное на современном высокотехнологичном оборудовании. В этом секрет ее великолепного вкуса. Говядина Главпродукт изготовлена согласно всем стандартам качества, благодаря чему отмечена знаком ГОСТ. Она является одним из лидеров в своей категории на отечественном рынке. Эта тушенка отлично подойдет для походов или дальних поездок. Она не потеряет своих вкусовых качеств в сочетании с различными гарнирами, как в горячем, так и в холодном виде.",
+      "collections_line": "В подборках Бренд: ГлавпродуктВид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: 201 - 300Вид мяса: ГовядинаСорт: ВысшийВес, гр: 301 - 400Заливка: БульонВид консервов: Мясо тушёное",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Валерия",
+          "date": "2025-07-25",
+          "text": "Идеальная тушёнка, мясо кусками.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Владимир",
+          "date": "2025-06-24",
+          "text": "Тушёнка супер!! Одно мясо.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2024-07-15",
+          "text": "Мне понравилась. Вкусная, без запаха. Есть хуже и при том дороже. Удобная упаковка",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MzQ5L29yaWdpbmFsLzEvMjAyNC0wNC0xMFQxNiUzQTE1JTNBMjMuNzk3MzM1JTJCMDAlM0EwMC8yNDM0OV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Консервы из мяса"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/241280-govyadina-tushenaya-bat-kin-rezerv-338-g-a13e527",
+      "external_id": "241280",
+      "name": "Говядина тушеная Батькин Резерв 338 г",
+      "price_line": "539,00 ₽ за 338 г",
+      "composition": "Говядина, жир говяжий, лук, соль, лист лавровый, перец черный молотый.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мясные консервы",
+        "Вид мясных консервов": "Мясо тушёное",
+        "Вид мяса": "Говядина",
+        "Заливка": "В собственном соку",
+        "Вес": "338.0 г",
+        "Сорт": "Высший",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от 0°C до + 20°C",
+        "Срок хранения": "3,0 г"
+      },
+      "description": "ОАО Слонимский мясокомбинат — один из лидеров мясоперерабатывающей отрасли Республики Беларусь, специализирующийся на производстве мяса, колбас, мясных деликатесов, полуфабрикатов, консервации, консервов для кошек и собак. Основанный в 1923 году, комбинат прошел долгий и сложный путь преобразования в стабильное и современное предприятие. Важнейшим преимуществом предприятия является запоминающийся вкус выпускаемых изделий, стабильное качество, постоянное усовершенствование технологии при сохранении традиционных рецептур колбас и деликатесов, а также наличие собственной сырьевой базы, которая полностью обеспечивает производство белорусским экологически чистым сырьем.",
+      "collections_line": "В подборках Бренд: Батькин РезервВид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 301 - 400Заливка: В собственном сокуВид мяса: ГовядинаСорт: ВысшийВид консервов: Мясо тушёное",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Александра",
+          "date": "2026-03-11",
+          "text": "Тушёнка неплохая. Жил практически нет, жира примерно 1/4 банки всего. Остальное чистое мясо.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Валентина",
+          "date": "2024-05-14",
+          "text": "Отличный вкус и запах",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MTI4MC9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E0NyUzQTE4LjM0NTYxNyUyQjAwJTNBMDAvMjQxMjgwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Консервы из мяса"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/11926-govyadina-tushenaya-grodfud-500-g",
+      "external_id": "11926",
+      "name": "Говядина тушеная Гродфуд 500 г",
+      "price_line": "669,00 ₽ за 500 г",
+      "composition": "Говядина, лук репчатый сушеный, соль поваренная пищевая йодированная, перец черный молотый, лист лавровый",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мясные консервы",
+        "Вид мясных консервов": "Мясо тушёное",
+        "Вид мяса": "Говядина",
+        "Заливка": "В собственном соку",
+        "Вес": "500.0 г",
+        "Сорт": "Первый",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от 0℃ до +20℃ и относительной влажности не более 75%",
+        "Срок хранения": "3,0 г",
+        "Условия хранения 2": "После вскрытия хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Говядина производимая Гродфуд это традиционная говядина произведенная согласно самым высоким требованиям. Для производства говядины используется отборное сырье от лучших поставщиков",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExOTI2L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTUzJTNBNDIuMDQ5OTAwJTJCMDAlM0EwMC8xMTkyNl8xLmpwZw=="
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/11925-svinina-tushenaya-grodfud-500-g",
+      "external_id": "11925",
+      "name": "Свинина тушеная Гродфуд 500 г",
+      "price_line": "609,00 ₽ за 500 г",
+      "composition": "Свинина, лук репчатый сушеный, соль поваренная пищевая йодированная, перец черный молотый, лист лавровый",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мясные консервы",
+        "Вид мясных консервов": "Мясо тушёное",
+        "Вид мяса": "Свинина",
+        "Заливка": "В собственном соку",
+        "Вес": "500.0 г",
+        "Сорт": "Первый",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от 0℃ до +20℃ и относительной влажности не более 75%",
+        "Срок хранения": "3,0 г",
+        "Условия хранения 2": "После вскрытия хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Гродфуд разрушает стереотип о «жирной свинине». Особенностью консервов из свинины Гродфуд является использование мясного сырья с пониженным содержанием жирности, отсутсвием добавок в виде жира сырца, сои и любых других добавок заменяющих мясное сырье.",
+      "collections_line": "В подборках Вес, гр: 401 - 500Заливка: В собственном сокуВид мяса: СвининаСорт: ПервыйВид консервов: Мясо тушёноеБренд: ГродфудВид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: 301 - 400",
+      "reviews_summary": {
+        "rating_value": 4.3,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Марина",
+          "date": "2024-02-25",
+          "text": "Отличная тушёнка, отдельные крупные кусочки мяса.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Иван",
+          "date": "2023-09-09",
+          "text": "Очень мясная тушонка, жира мало, мясо вкусное.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExOTI1L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTUzJTNBNDEuODYxMjY1JTJCMDAlM0EwMC8xMTkyNV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Консервы из мяса"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/193963-svinina-tushenaya-bat-kin-rezerv-525-g-3b1c25e",
+      "external_id": "193963",
+      "name": "Свинина тушеная Батькин Резерв 525 г",
+      "price_line": "619,00 ₽ за 525 г",
+      "composition": "Свинина, лук репчатый сушеный, соль поваренная пищевая йодированная, перец черный молотый, лист лавровый.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мясные консервы",
+        "Вид мясных консервов": "Мясо тушёное",
+        "Вид мяса": "Свинина",
+        "Заливка": "В собственном соку",
+        "Вес": "525.0 г",
+        "Сорт": "Высший",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от 0°C до +25°C и относительной влажности 75%",
+        "Срок хранения": "3,0 г",
+        "Условия хранения 2": "После вскрытия хранить при температуре от +2°C до +6°C",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Мы хотим вернуть на российский рынок продукты, которые имеют натуральный вкус, безупречное качество и полезны для здоровья. Вся продукция, выпускаемая под брендом Батькин резерв, изготавливается по специальному заказу на предприятиях Республики Беларусь. Это значит, что белорусскую свиную тушенку делали лучшие из лучших. Сохраняя качество, мы постарались установить на продукцию цены, которые не помешают вам купить вкусный и полезный продукт.",
+      "collections_line": "В подборках Вид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 501 - 700Заливка: В собственном сокуВид мяса: СвининаСорт: ВысшийВид консервов: Мясо тушёноеБренд: Батькин Резерв",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Никита",
+          "date": "2025-08-08",
+          "text": "Тушёнка хорошая! Внутри был целый кусок мяса. Рекомендую.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Константин",
+          "date": "2024-02-17",
+          "text": "Норм :)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5Mzk2My9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1MyUzQTM1LjI2OTc1OCUyQjAwJTNBMDAvMTkzOTYzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Консервы из мяса"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/241281-svinina-tushenaya-bat-kin-rezerv-v-sobstvennom-soku-338-g-47c442e",
+      "external_id": "241281",
+      "name": "Свинина тушеная Батькин Резерв в собственном соку 338 г",
+      "price_line": "409,00 ₽ за 338 г",
+      "composition": "Свинина, лук, соль поваренная пищевая йодированная, лист лавровый, перец черный молотый.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мясные консервы",
+        "Вид мясных консервов": "Мясо тушёное",
+        "Вид мяса": "Свинина",
+        "Заливка": "В собственном соку",
+        "Вес": "338.0 г",
+        "Сорт": "Высший",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре 0°C до +20°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "3,0 г",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Свинина тушеная ГОСТ — это только натуральное мясо, черный перец, соль и лавровый лист. Не содержит консервантов и иных добавок. 100% тушеный продукт с прекрасным вкусом тушеного мяса. Прекрасно подходит, как самостоятельное мясное блюдо, так и для приготовления первых, так и вторых блюд. Отличный источник высокачественного белка.",
+      "collections_line": "В подборках Бренд: Батькин РезервВид упаковки: Металлическая банкаВес, гр: 301 - 400Заливка: В собственном сокуВид мяса: СвининаКалорийность на 100 гр, ккал: 201 - 300Сорт: ВысшийВид консервов: Мясо тушёное",
+      "reviews_summary": {
+        "rating_value": 4.3,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Анастасия",
+          "date": "2025-05-29",
+          "text": "Тушенка просто супер, отвечаю! Мало жира, много мяса Парень в восторге",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Виктория",
+          "date": "2025-05-24",
+          "text": "Этот продукт даже отдалённо не напоминает тушёнку в её классическом приготовлении",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2022-11-13",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MTI4MS9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E0NyUzQTIwLjY1NzMxMiUyQjAwJTNBMDAvMjQxMjgxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Консервы из мяса"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/110875-govyadina-tushenaya-bat-kin-rezerv-vysshiy-sort-525-g-6ead957",
+      "external_id": "110875",
+      "name": "Говядина тушеная Батькин Резерв высший сорт 525 г",
+      "price_line": "659,00 ₽ за 525 г",
+      "composition": "Мясо говядины,жир говяжий,лук,соль,лист лавровый,перец черный молотый.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мясные консервы",
+        "Вид мясных консервов": "Мясо тушёное",
+        "Вид мяса": "Говядина",
+        "Заливка": "В собственном соку",
+        "Вес": "525.0 г",
+        "Сорт": "Высший",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от 0°C до +25°C",
+        "Срок хранения": "3,0 г"
+      },
+      "description": "Если вы решите купить мясные консервы Батькин резерв, то в каждой банке тушенки найдете только натуральное мясо, приготовленное с солью, перцем и приправами. Уверены, что подобного продукта в Москве больше не встретить. Мы не добавляем костную муку, жилы, кожу, фарш или растительные белки и нам не нужно прикрываться ГОСТами, чтобы подтвердить качество продукции. Белорусские консервы по качеству гораздо выше принятых стандартов.",
+      "collections_line": "В подборках Сорт: ВысшийБренд: Батькин РезервВид мяса: ГовядинаВид консервов: Мясо тушёноеВид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 501 - 700Заливка: В собственном соку",
+      "reviews_summary": {
+        "rating_value": 3.5,
+        "review_count": 1,
+        "best_rating": 2,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Екатерина",
+          "date": "2024-04-23",
+          "text": "Ужасный продукт! Мясо комком, сырое. Много жира! Не рекомендую! Напрасная трата денег!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMDg3NS9vcmlnaW5hbC8xLzIwMjMtMTEtMjRUMTYlM0E1MSUzQTA0LjYwMzExNSUyQjAwJTNBMDAvMTEwODc1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Консервы из мяса"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/110873-myaso-tsyplenka-bat-kin-rezerv-v-sobstvennom-soku-350-g-cf35c63",
+      "external_id": "110873",
+      "name": "Мясо цыпленка Батькин Резерв в собственном соку 350 г",
+      "price_line": "299,00 ₽ за 350 г",
+      "composition": "Мясо цыпленка-бройлера, соль, перец черный молотый, лист лавровый.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мясные консервы",
+        "Вид мясных консервов": "Мясо тушёное",
+        "Вид мяса": "Цыпленок",
+        "Заливка": "В собственном соку",
+        "Вес": "350.0 г",
+        "Сорт": "Высший",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре 0°C до +20°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "29,0 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Мясо цыпленка является готовым мясным блюдом, может служить как самостоятельным перекусом, так и дополнением к любому гарниру, или для приготовления первых блюд. Цыпленок без сомнения является диетическим продуктом и подходит для людей следящих за своим питанием. Продукт изготавливается из охлажденной птицы, путем стерилизации поэтому не содержит консервантов.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 100 - 200Вес, гр: 301 - 400Заливка: В собственном сокуСорт: ВысшийБренд: Батькин РезервВид мяса: ЦыпленокВид консервов: Мясо тушёноеВид упаковки: Металлическая банка",
+      "reviews_summary": {
+        "rating_value": 2.5,
+        "review_count": 2,
+        "best_rating": 4,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Михаил",
+          "date": "2026-01-22",
+          "text": "Осторожно, мясо с костями! Вкус на тройку. И ещё минус 2 балла за кости.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-04-23",
+          "text": "Достойно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMDg3My9vcmlnaW5hbC8xLzIwMjMtMDctMjZUMjElM0EzNiUzQTU3LjcxMDkxNyUyQjAwJTNBMDAvMTEwODczXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Консервы из мяса"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/11933-govyadina-tushenaya-semeynyy-byudzhet-v-sobstvennom-soku-500-g-beba25c",
+      "external_id": "11933",
+      "name": "Говядина тушеная Семейный бюджет в собственном соку 500 г",
+      "price_line": "298,00 ₽ за 500 г",
+      "composition": "говядина, жир говяжий, лук репчатый, соль пищевая, лист лавровый, перец черный",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мясные консервы",
+        "Вид мясных консервов": "Мясо тушёное",
+        "Вид мяса": "Говядина",
+        "Заливка": "В собственном соку",
+        "Вес": "500.0 г",
+        "Сорт": "Высший",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "при температуре от 0°С до +20°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Высший сорт. Консервы предназначены для непосредственного употребления в пищу и приготовления различных блюд и закусок. Рекомендуется употреблять в разогретом виде. Массовая доля мяса и жира не менее 58,0%. Массовая доля жира не более 17,0%.",
+      "collections_line": "В подборках Бренд: Семейный бюджетКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 401 - 500Вид мяса: ГовядинаВид консервов: Мясо тушёноеВид упаковки: Металлическая банкаЗаливка: В собственном сокуСорт: Высший",
+      "reviews_summary": {
+        "rating_value": 2.7,
+        "review_count": 14,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Маргарита",
+          "date": "2025-09-07",
+          "text": "жир, жилы, желе... мясо не нашли",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Альбина",
+          "date": "2025-01-17",
+          "text": "Просто холодец, есть можно.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Сергей",
+          "date": "2024-10-23",
+          "text": "Мне понравилась",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExOTMzL29yaWdpbmFsLzEvMjAyNS0xMC0yMiUyMDE2JTNBMjYlM0ExNS43OTg1NDUlMkIwMCUzQTAwLzExOTMzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Консервы из мяса"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15216540-govyadina-tushenaya-glavprodukt-lyuks-338-g-a4fa6a5",
+      "external_id": "15216540",
+      "name": "Говядина тушеная Главпродукт Люкс 338 г",
+      "price_line": "349,00 ₽ за 338 г",
+      "composition": "Говядина, жир говяжий, лук, соль, перец черный, лист лавровый.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мясные консервы",
+        "Вид мясных консервов": "Мясо тушёное",
+        "Вид мяса": "Говядина",
+        "Заливка": "В собственном соку",
+        "Вес": "338.0 г",
+        "Сорт": "Высший",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от 0°С до +20°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "3,0 г",
+        "Условия хранения 2": "При температуре +4(±2)°С",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Яркий насыщенный вкус, большие куски мяса с минимальным содержанием жира.",
+      "collections_line": "В подборках Вид упаковки: Металлическая банкаВес, гр: 301 - 400Заливка: В собственном сокуСорт: ВысшийБренд: ГлавпродуктКалорийность на 100 гр, ккал: 201 - 300Вид мяса: ГовядинаВид консервов: Мясо тушёное",
+      "reviews_summary": {
+        "rating_value": 3.7,
+        "review_count": 1,
+        "best_rating": 2,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2024-11-07",
+          "text": "Выглядит ужасно и не эстетично - плёнки, жилы.. И довольно много жидкости по отношению к мясу. Эту тушенку больше не купим.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjE2NTQwL29yaWdpbmFsLzEvMjAyMy0xMS0zMFQxOCUzQTQxJTNBMTkuNzE3NjEyJTJCMDAlM0EwMC8xNTIxNjU0MF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Консервы из мяса"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/11930-vetchina-glavprodukt-dlya-gurmanov-325-g-ea9e9cd",
+      "external_id": "11930",
+      "name": "Ветчина Главпродукт Для гурманов 325 г",
+      "price_line": "319,00 ₽ за 325 г",
+      "composition": "Свинина, вода питьевая, желатин, соль поваренная, сахар-песок, фиксатор окраски (нитрит натрия)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мясные консервы",
+        "Вид мясных консервов": "Ветчина",
+        "Вид мяса": "Свинина",
+        "Заливка": "Желе",
+        "Вес": "325.0 г",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от 0℃ до +20℃ и относительной влажности не более 75%",
+        "Срок хранения": "3 г",
+        "Условия хранения 2": "После вскрытия упаковки хранить в холодильнике",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Если вам хочется консервированного мяса, но в то же время легкого и диетического, выбирайте ветчину для гурманов. Консервы от Главпродукта — выбор половины российских семей. Ветчина сделана из свинины — питательного и сытного мяса. Цельный кусок проваренной мякоти находится под слоем желе, защищающем вкус и запах продукта. Состав минималистичен: кроме мяса здесь еще сахар, соль и фиксатор окраски. Последний придает естественный нежно-розовый оттенок мясу. Консервированная ветчина от Главпродукта — отличный выбор для отдыха на природе. Она легко режется на кусочки, вынимается ложкой прямо из банки. Это основа для бутербродов, начинка для пирогов и сытное лакомство.",
+      "collections_line": "В подборках Вид мяса: СвининаБренд: ГлавпродуктКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 301 - 400Вид консервов: ВетчинаВид упаковки: Металлическая банкаЗаливка: Желе",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 8,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2025-12-12",
+          "text": "Если немного жира в банке, то очень вкусно.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Денис",
+          "date": "2024-12-20",
+          "text": "В целом хорошая и вкусная, но изредка бывает довольно много жира.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2024-02-15",
+          "text": "Один большой кусок жира внутри",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExOTMwL29yaWdpbmFsLzEvMjAyNC0wNC0xOFQwOSUzQTUzJTNBMzYuMDI3OTg4JTJCMDAlM0EwMC8xMTkzMF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Консервы из мяса"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/11927-govyadina-tushenaya-berezovskiy-myasokonservnyy-kombinat-v-sobstvennom-soku-338-g",
+      "external_id": "11927",
+      "name": "Говядина тушеная Березовский мясоконсервный комбинат в собственном соку 338 г",
+      "price_line": "479,00 ₽ за 338 г",
+      "composition": "говядина, жир говяжий, лук, соль пищевая, лист лавровый, перец черный молотый",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мясные консервы",
+        "Вид мясных консервов": "Мясо тушёное",
+        "Вид мяса": "Говядина",
+        "Заливка": "В собственном соку",
+        "Вес": "338.0 г",
+        "Сорт": "Высший",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "при температуре от 0°С до +20°С и относительной влажности воздуха 75%",
+        "Срок хранения": "3 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от 0°С до +6°С",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Говядина тушеная ГОСТ, это только мясо говядины, черный перец, соль и лавровый лист. Не содержит консервантов и иных добавок. 100% натуральный продукт с прекрасным вкусом тушеного мяса. Прекрасно как самостоятельное блюдо так и для приготовления как первых так и вторых блюд. Мясо поствляется из лучших хозяйств республики Беларусь. Отличный и безопасный источник высокачественного белка.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 201 - 300Вес, гр: 301 - 400Вид мяса: ГовядинаСорт: ВысшийВид упаковки: Металлическая банкаЗаливка: В собственном сокуВид консервов: Мясо тушёноеБренд: Березовский мясоконсервный комбинат",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Сергей",
+          "date": "2025-05-18",
+          "text": "Качество не супер, очень много жира , подогрел, какие-то куски съел , больше половины вылил в унитаз",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Паб",
+          "date": "2023-08-05",
+          "text": "Там внизу отметился клиент другого про заполнителя, поставив 1 балл. Интересно, откуда он знает, какие на вкус рога и копыта?₽",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александр",
+          "date": "2023-04-02",
+          "text": "супер!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExOTI3L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTUzJTNBNDIuMjI5Njg0JTJCMDAlM0EwMC8xMTkyN18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Консервы из мяса"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/21314397-sheyka-svinaya-tushenaya-bat-kin-rezerv-525-g",
+      "external_id": "21314397",
+      "name": "Шейка свиная тушеная Батькин Резерв 525 г",
+      "price_line": "479,00 ₽ за 525 г",
+      "composition": "Свинина, вода, соль, загустители (Е407, Е425), желирующий агент Е508, посолочно-нитритная смесь (соль, фиксатор окраски Е250), сахар.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мясные консервы",
+        "Вид мясных консервов": "Мясо тушёное",
+        "Вид мяса": "Свинина",
+        "Заливка": "В собственном соку",
+        "Вес": "525.0 г",
+        "Вид упаковки": "Жестяная банка",
+        "Примечание к составу": "Возможно наличие в незначительных количествах молока, горчицы, яйца, сои, сельдерея и продуктов их переработки; глютена. Массовая доля мясных ингредиентов (по закладке) не менее 70%.",
+        "Условия хранения": "При температуре 0°C до +20°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "2 г",
+        "Условия хранения 2": "После вскрытия хранить при температуре от +2°C до +6°C",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Шейка свиная Батькин резерв — это натуральный продукт премиального качества. Консервы Батькин резерв изготавливаются только из натуральных продуктов, без использования консервантов, красителей, искусственных добавок и ГМО. Свиная шейка Батькин резерв с ярким и насыщенным вкусом станет прекрасным дополнением к вашему столу в любое время дня на обед и ужин.",
+      "collections_line": "В подборках Вес, гр: 501 - 700Вид мяса: СвининаВид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: 201 - 300Заливка: В собственном сокуВид консервов: Мясо тушёноеБренд: Батькин Резерв",
+      "reviews_summary": {
+        "rating_value": 3.5,
+        "review_count": 1,
+        "best_rating": 2,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2025-05-18",
+          "text": "Раньте было хорошо теперь один жир стал. Очень очень жаль",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxMzE0Mzk3L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTU3JTNBNTMuMjI3MjIyJTJCMDAlM0EwMC8yMTMxNDM5N18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Консервы из мяса"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Колбасы",
+    "slug": "kolbasi"
+  },
+  {
+    "name": "Сосиски, сардельки",
+    "slug": "sosiski-sardelki"
+  },
+  {
+    "name": "Деликатесы, ветчина",
+    "slug": "vetchina-delikatesi"
+  },
+  {
+    "name": "Паштеты, холодцы",
+    "slug": "pashteti-kholodtsi"
+  },
+  {
+    "name": "Мясные снеки",
+    "slug": "sneki-myasnie"
+  },
+  {
+    "name": "Собственное производство",
+    "slug": "sobstvennoe-proizvodstvo"
+  }
+]

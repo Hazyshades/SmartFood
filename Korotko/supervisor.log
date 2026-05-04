@@ -1,0 +1,17 @@
+[2026-05-02T19:47:41.828162+00:00] run=1 restart=0 runner=C:\github\0. Main\SmartFood\Korotko\fetch_all.py
+[2026-05-02T19:47:44.116997+00:00] run=1 exit_code=2
+[2026-05-02T19:47:44.116997+00:00] restart 1/300 after 45s
+[2026-05-02T19:49:20.838918+00:00] run=1 restart=0 runner=C:\github\0. Main\SmartFood\Korotko\fetch_all.py
+[2026-05-02T19:54:45.405643+00:00] run=1 restart=0 runner=C:\github\0. Main\SmartFood\Korotko\fetch_all.py
+[2026-05-03T01:36:33.702483+00:00] run=1 exit_code=1
+[2026-05-03T01:36:33.702483+00:00] restart 1/300 after 45s
+[2026-05-03T01:37:18.704893+00:00] run=2 restart=1 runner=C:\github\0. Main\SmartFood\Korotko\fetch_all.py
+[2026-05-03T06:00:13.872824+00:00] run=2 exit_code=1
+[2026-05-03T06:00:13.873823+00:00] restart 2/300 after 45s
+[2026-05-03T06:00:58.875623+00:00] run=3 restart=2 runner=C:\github\0. Main\SmartFood\Korotko\fetch_all.py
+[2026-05-04T02:42:44.657486+00:00] run=3 exit_code=1
+[2026-05-04T02:42:44.659451+00:00] restart 3/300 after 45s
+[2026-05-04T02:43:29.661380+00:00] run=4 restart=3 runner=C:\github\0. Main\SmartFood\Korotko\fetch_all.py
+[2026-05-04T12:21:25.901901+00:00] run=4 exit_code=1
+[2026-05-04T12:21:25.907460+00:00] restart 4/300 after 45s
+[2026-05-04T12:22:10.908656+00:00] run=5 restart=4 runner=C:\github\0. Main\SmartFood\Korotko\fetch_all.py

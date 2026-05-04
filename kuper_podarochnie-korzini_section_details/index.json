@@ -1,0 +1,22 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "section": "Подарочные корзины",
+    "fetched_at": "2026-05-02T09:55:42.052913+00:00"
+  },
+  "summary": {
+    "categories": 1,
+    "items_by_category_sum": 0,
+    "unique_product_urls": 0
+  },
+  "categories": [
+    {
+      "name": "Подарочные корзины",
+      "slug": "podarochnie-korzini",
+      "url": "https://kuper.ru/categories/podarochnie-korzini",
+      "file": "C:/github/0. Main/SmartFood/kuper_podarochnie-korzini_section_details/podarochnie-korzini.json",
+      "items": 0,
+      "done": false
+    }
+  ]
+}

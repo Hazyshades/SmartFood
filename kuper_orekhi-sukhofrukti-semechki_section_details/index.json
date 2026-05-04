@@ -1,0 +1,46 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "section": "Орехи, сухофрукты, семечки",
+    "fetched_at": "2026-04-27T14:40:56.503000+00:00"
+  },
+  "summary": {
+    "categories": 4,
+    "items_by_category_sum": 73,
+    "unique_product_urls": 73
+  },
+  "categories": [
+    {
+      "name": "Орехи",
+      "slug": "orekhi",
+      "url": "https://kuper.ru/categories/orekhi",
+      "file": "C:/github/0. Main/SmartFood/kuper_orekhi-sukhofrukti-semechki_section_details/orekhi.json",
+      "items": 22,
+      "done": true
+    },
+    {
+      "name": "Сухофрукты",
+      "slug": "sukhofrukti",
+      "url": "https://kuper.ru/categories/sukhofrukti",
+      "file": "C:/github/0. Main/SmartFood/kuper_orekhi-sukhofrukti-semechki_section_details/sukhofrukti.json",
+      "items": 22,
+      "done": true
+    },
+    {
+      "name": "Семечки",
+      "slug": "semechki",
+      "url": "https://kuper.ru/categories/semechki",
+      "file": "C:/github/0. Main/SmartFood/kuper_orekhi-sukhofrukti-semechki_section_details/semechki.json",
+      "items": 19,
+      "done": true
+    },
+    {
+      "name": "Фруктово-ореховые смеси",
+      "slug": "fruktovo-orekhovie-smesi",
+      "url": "https://kuper.ru/categories/fruktovo-orekhovie-smesi",
+      "file": "C:/github/0. Main/SmartFood/kuper_orekhi-sukhofrukti-semechki_section_details/fruktovo-orekhovie-smesi.json",
+      "items": 10,
+      "done": true
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "section": "Чипсы, снеки, сухофрукты",
+    "fetched_at": "2026-05-02T09:55:38.632669+00:00"
+  },
+  "summary": {
+    "categories": 8,
+    "items_by_category_sum": 0,
+    "unique_product_urls": 0
+  },
+  "categories": [
+    {
+      "name": "Чипсы",
+      "slug": "chipsi",
+      "url": "https://kuper.ru/categories/chipsi",
+      "file": "C:/github/0. Main/SmartFood/kuper_chipsi-sneki-sukhofrukti_section_details/chipsi.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Сухарики, гренки",
+      "slug": "sukhariki-grenki",
+      "url": "https://kuper.ru/categories/sukhariki-grenki",
+      "file": "C:/github/0. Main/SmartFood/kuper_chipsi-sneki-sukhofrukti_section_details/sukhariki-grenki.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Кукурузные палочки, попкорн",
+      "slug": "kukuruznie-palochki-popkorn",
+      "url": "https://kuper.ru/categories/kukuruznie-palochki-popkorn",
+      "file": "C:/github/0. Main/SmartFood/kuper_chipsi-sneki-sukhofrukti_section_details/kukuruznie-palochki-popkorn.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Орехи, сухофрукты, семечки",
+      "slug": "semechki-orekhi-sukhofrukti",
+      "url": "https://kuper.ru/categories/semechki-orekhi-sukhofrukti",
+      "file": "C:/github/0. Main/SmartFood/kuper_chipsi-sneki-sukhofrukti_section_details/semechki-orekhi-sukhofrukti.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Хлебцы, крекер",
+      "slug": "khlebtsi-kreker",
+      "url": "https://kuper.ru/categories/khlebtsi-kreker",
+      "file": "C:/github/0. Main/SmartFood/kuper_chipsi-sneki-sukhofrukti_section_details/khlebtsi-kreker.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Батончики",
+      "slug": "batonchiki",
+      "url": "https://kuper.ru/categories/batonchiki",
+      "file": "C:/github/0. Main/SmartFood/kuper_chipsi-sneki-sukhofrukti_section_details/batonchiki.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Вяленая рыба, кальмары",
+      "slug": "vyalenaya-riba-kalmari",
+      "url": "https://kuper.ru/categories/vyalenaya-riba-kalmari",
+      "file": "C:/github/0. Main/SmartFood/kuper_chipsi-sneki-sukhofrukti_section_details/vyalenaya-riba-kalmari.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Мясные снеки",
+      "slug": "myasnie-sneki",
+      "url": "https://kuper.ru/categories/myasnie-sneki",
+      "file": "C:/github/0. Main/SmartFood/kuper_chipsi-sneki-sukhofrukti_section_details/myasnie-sneki.json",
+      "items": 0,
+      "done": false
+    }
+  ]
+}
