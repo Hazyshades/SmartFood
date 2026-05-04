@@ -1,0 +1,267 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "category_url": "https://kuper.ru/categories/sushenaya-riba-kalmari",
+    "fetched_at": "2026-04-27T10:48:31.728629+00:00",
+    "mode": "listing"
+  },
+  "category": {
+    "name": "Сушеная рыба, кальмары",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Рыба, икра, дары моря",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Сушеная рыба, кальмары"
+    ],
+    "visited_categories": [
+      "https://kuper.ru/categories/sushenaya-riba-kalmari"
+    ],
+    "discovered_categories": [],
+    "categories": [
+      {
+        "url": "https://kuper.ru/categories/sushenaya-riba-kalmari",
+        "name": "Сушеная рыба, кальмары",
+        "title": "Сушеная рыба, кальмары купить по низкой цене с доставкой на дом в Купер",
+        "breadcrumbs": [
+          "Главная",
+          "Каталог",
+          "Продукты",
+          "Рыба, икра, дары моря",
+          "Овощи, фрукты",
+          "Орехи, сухофрукты, семечки",
+          "Сладости",
+          "Молоко, сыр, яйца, растительные продукты",
+          "Мясо, птица",
+          "Колбасы, сосиски, деликатесы",
+          "Заморозка",
+          "Макароны, крупы, мука",
+          "Хлеб, хлебцы, выпечка",
+          "Готовая еда",
+          "Вода, соки, напитки",
+          "Чай, кофе",
+          "Соусы, специи, масла",
+          "Чипсы, снеки, сухофрукты",
+          "Консервы, соленья, варенье",
+          "Подарочные корзины",
+          "Сушеная рыба, кальмары"
+        ],
+        "collected_items": 21
+      }
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/29257814-morskaya-kapusta-midori-sushenaya-dlya-sushi-24-g-b5ab3d4",
+      "external_id": "29257814",
+      "name": "Морская капуста Midori сушеная для суши 24 г",
+      "price_text": "Цена за 1 шт.251,00 ₽",
+      "old_price_text": "Цена за 1 шт.251,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI5MjU3ODE0L29yaWdpbmFsLzEvMjAyNC0wMS0xNlQyMCUzQTM5JTNBMzYuMTc3MTYzJTJCMDAlM0EwMC8yOTI1NzgxNF8xLmpwZw==.avif",
+      "card_text": "4,5\n3\nBMPL 10% от 3 шт\nМорская капуста Midori сушеная для суши 24 г\n24 г\nЦена за 1 шт.\n251,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/26545669-chipsy-nori-rioba-s-olivkovym-maslom-4-5-g-513872f",
+      "external_id": "26545669",
+      "name": "Чипсы нори Rioba с оливковым маслом 4,5 г",
+      "price_text": "Цена за 1 шт.58,90 ₽",
+      "old_price_text": "Цена за 1 шт.58,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2NTQ1NjY5L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0E1NS43NjgyMzQlMkIwMCUzQTAwLzI2NTQ1NjY5XzEuanBn.avif",
+      "card_text": "4,9\n9\nЧипсы нори Rioba с оливковым маслом 4,5 г\n4,5 г\nЦена за 1 шт.\n58,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/39580266-vodorosli-nori-tidori-100-listov-230-g-395b6aa",
+      "external_id": "39580266",
+      "name": "Водоросли нори Tidori 100 листов 230 г",
+      "price_text": "Цена без скидки за 1 шт.1 559,00 ₽Цена со скидкой за 1 шт.1 329,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.1 329,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5NTgwMjY2L29yaWdpbmFsLzEvMjAyNC0xMC0zMSUyMDA5JTNBNTklM0E1Ny45NTk1MzAlMkIwMCUzQTAwLzM5NTgwMjY2XzEuanBn.avif",
+      "card_text": "5\n2\nСкидка\n-15%\nВодоросли нори Tidori 100 листов 230 г\n230 г\nЦена без скидки за 1 шт.\n1 559,00 ₽\nЦена со скидкой за 1 шт.\n1 329,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/26520610-morskaya-kapusta-rioba-s-olivkovym-maslom-4-5-g-h-4-sht",
+      "external_id": "26520610",
+      "name": "Морская капуста Rioba с оливковым маслом 4,5 г х 4 шт",
+      "price_text": "Цена за 1 шт.235,60 ₽",
+      "old_price_text": "Цена за 1 шт.235,60 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2NTIwNjEwL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNSUzQTQ0JTNBMjcuODc4ODY4JTJCMDAlM0EwMC8yNjUyMDYxMF8xLmpwZw==.avif",
+      "card_text": "5\n2\nМорская капуста Rioba с оливковым маслом 4,5 г х 4 шт\n4,5 г x 4\nЦена за 1 шт.\n235,60 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/26864539-morskaya-kapusta-rioba-obzharennaya-v-kunzhutnom-masle-listy-s-sousom-kimchi-4-5-g-h-4-sht-aa06060",
+      "external_id": "26864539",
+      "name": "Морская капуста Rioba обжаренная в кунжутном масле листы с...",
+      "price_text": "Цена за 1 шт.235,60 ₽",
+      "old_price_text": "Цена за 1 шт.235,60 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2ODY0NTM5L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNSUzQTQ5JTNBMDIuOTU0NDI5JTJCMDAlM0EwMC8yNjg2NDUzOV8xLmpwZw==.avif",
+      "card_text": "5\n3\nМорская капуста Rioba обжаренная в кунжутном масле листы с...\n4,5 г x 4\nЦена за 1 шт.\n235,60 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1119940-chipsy-krevetochnye-real-tang-227-g-0bc983f",
+      "external_id": "1119940",
+      "name": "Чипсы креветочные Real Tang 227 г",
+      "price_text": "Цена за 1 шт.155,00 ₽",
+      "old_price_text": "Цена за 1 шт.155,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMTk5NDAvb3JpZ2luYWwvMS8yMDI1LTA5LTAzJTIwMTElM0E0MyUzQTE3Ljc1NzgyNyUyQjAwJTNBMDAvMTExOTk0MF8xLmpwZw==.avif",
+      "card_text": "2\n7\nBMPL 10% от 3 шт\nЧипсы креветочные Real Tang 227 г\n227 г\nЦена за 1 шт.\n155,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/26864524-chipsy-nori-rioba-so-vkusom-vasabi-4-5-g-x-4-sht-34b7228",
+      "external_id": "26864524",
+      "name": "Чипсы нори Rioba со вкусом васаби 4,5 г x 4 шт",
+      "price_text": "Цена за 1 шт.235,60 ₽",
+      "old_price_text": "Цена за 1 шт.235,60 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2ODY0NTI0L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNSUzQTQ4JTNBNTguNDAyMjU3JTJCMDAlM0EwMC8yNjg2NDUyNF8xLmpwZw==.avif",
+      "card_text": "Чипсы нори Rioba со вкусом васаби 4,5 г x 4 шт\n4,5 г x 4\nЦена за 1 шт.\n235,60 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/27625-morskaya-kapusta-midori-sushenaya-listy-v-olivkovom-masle-5-g-25830e6",
+      "external_id": "27625",
+      "name": "Морская капуста Midori сушеная листы в оливковом масле 5 г",
+      "price_text": "Цена за 1 шт.77,90 ₽",
+      "old_price_text": "Цена за 1 шт.77,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3NjI1L29yaWdpbmFsLzEvMjAyNC0xMS0xMiUyMDExJTNBNTAlM0EyMS40ODA3MDclMkIwMCUzQTAwLzI3NjI1XzEuanBn.avif",
+      "card_text": "4,5\n11\nBMPL 9% от 4 шт\nМорская капуста Midori сушеная листы в оливковом масле 5 г\n5 г\nЦена за 1 шт.\n77,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/26545670-chipsy-nori-rioba-s-sousom-kimchi-4-5-g-59701f5",
+      "external_id": "26545670",
+      "name": "Чипсы нори Rioba с соусом кимчи 4,5 г",
+      "price_text": "Цена за 1 шт.58,90 ₽",
+      "old_price_text": "Цена за 1 шт.58,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2NTQ1NjcwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTMlM0E0My4xODA3MzYlMkIwMCUzQTAwLzI2NTQ1NjcwXzEuanBn.avif",
+      "card_text": "5\n9\nЧипсы нори Rioba с соусом кимчи 4,5 г\n4,5 г\nЦена за 1 шт.\n58,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/51087119-tunets-vyalenyy-palochki-iz-farsha",
+      "external_id": "51087119",
+      "name": "Тунец вяленый палочки из фарша",
+      "price_text": "Цена за 1 кг253,90 ₽",
+      "old_price_text": "Цена за 1 кг253,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUxMDg3MTE5L29yaWdpbmFsLzEvMjAyNi0wNC0wMSUyMDE2JTNBNTclM0EzNy4xMjQ2ODglMkIwMCUzQTAwLzUxMDg3MTE5XzEuanBn.avif",
+      "card_text": "Тунец вяленый палочки из фарша\n2 539,00 ₽ за 1 кг\nЦена за 1 кг\n253,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/51087120-gorbusha-vyalenaya-palochki-iz-file",
+      "external_id": "51087120",
+      "name": "Горбуша вяленая палочки из филе",
+      "price_text": "Цена за 1 кг284,90 ₽",
+      "old_price_text": "Цена за 1 кг284,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUxMDg3MTIwL29yaWdpbmFsLzEvMjAyNi0wNC0wMSUyMDE2JTNBNTclM0EzMC4yMDU0NDUlMkIwMCUzQTAwLzUxMDg3MTIwXzEuanBn.avif",
+      "card_text": "Горбуша вяленая палочки из филе\n2 849,00 ₽ за 1 кг\nЦена за 1 кг\n284,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/26545671-chipsy-nori-rioba-s-sousom-vasabi-4-5-g-6683cc1",
+      "external_id": "26545671",
+      "name": "Чипсы нори Rioba с соусом васаби 4,5 г",
+      "price_text": "Цена за 1 шт.58,90 ₽",
+      "old_price_text": "Цена за 1 шт.58,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2NTQ1NjcxL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0ExOC4yMDU1MTAlMkIwMCUzQTAwLzI2NTQ1NjcxXzEuanBn.avif",
+      "card_text": "4,8\n3\nЧипсы нори Rioba с соусом васаби 4,5 г\n4,5 г\nЦена за 1 шт.\n58,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/208135-vobla-astrahanskaya-lovim-vyalim-vyalenaya-solomka-80-g-316960d",
+      "external_id": "208135",
+      "name": "Вобла астраханская Ловим & Вялим вяленая соломка 80 г",
+      "price_text": "Цена за 1 шт.167,00 ₽",
+      "old_price_text": "Цена за 1 шт.167,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwODEzNS9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E0NyUzQTQ3LjkzNjMzNiUyQjAwJTNBMDAvMjA4MTM1XzEuanBn.avif",
+      "card_text": "1,3\n14\nBMPL 10% от 3 шт\nВобла астраханская Ловим & Вялим вяленая соломка 80 г\n80 г\nЦена за 1 шт.\n167,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16272884-vodorosli-naitori-nori-zharenye-so-vkusom-vasabi-plastinki-3-g",
+      "external_id": "16272884",
+      "name": "Водоросли Naitori Нори жареные со вкусом васаби пластинки 3...",
+      "price_text": "Цена за 1 шт.64,90 ₽",
+      "old_price_text": "Цена за 1 шт.64,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MjcyODg0L29yaWdpbmFsLzEvMjAyMy0xMS0zMFQxOCUzQTU0JTNBMjIuMjQwMDMxJTJCMDAlM0EwMC8xNjI3Mjg4NF8xLmpwZw==.avif",
+      "card_text": "4,8\n10\nВодоросли Naitori Нори жареные со вкусом васаби пластинки 3...\n3 г\nЦена за 1 шт.\n64,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/51087132-keta-vyalenaya-file-lomtiki",
+      "external_id": "51087132",
+      "name": "Кета вяленая филе-ломтики",
+      "price_text": "Цена за 1 кг3 699,00 ₽",
+      "old_price_text": "Цена за 1 кг3 699,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUxMDg3MTMyL29yaWdpbmFsLzEvMjAyNi0wNC0wMSUyMDE2JTNBNTclM0EzMi43MTEzNzYlMkIwMCUzQTAwLzUxMDg3MTMyXzEuanBn.avif",
+      "card_text": "Кета вяленая филе-ломтики\n3 699,00 ₽ за 1 кг\nЦена за 1 кг\n3 699,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/23841-morskie-vodorosli-vakame-sushenye-hlop-ya-500-g",
+      "external_id": "23841",
+      "name": "Морские водоросли Вакаме сушеные хлопья 500 г",
+      "price_text": "Цена за 1 шт.1 399,00 ₽",
+      "old_price_text": "Цена за 1 шт.1 399,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzODQxL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTMxJTNBMjIuNTc1MzMyJTJCMDAlM0EwMC8yMzg0MV8xLmpwZw==.avif",
+      "card_text": "мало оценок\n2\nМорские водоросли Вакаме сушеные хлопья 500 г\n500 г\nЦена за 1 шт.\n1 399,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16184071-morskaya-kapusta-midori-premium-obzharennaya-v-kunzhutnom-masle-plastinki-40-g",
+      "external_id": "16184071",
+      "name": "Морская капуста Midori Премиум обжаренная в кунжутном масле...",
+      "price_text": "Цена за 1 шт.275,00 ₽",
+      "old_price_text": "Цена за 1 шт.275,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MTg0MDcxL29yaWdpbmFsLzEvMjAyMy0xMS0zMFQxOCUzQTUzJTNBMzQuNTg2MjI3JTJCMDAlM0EwMC8xNjE4NDA3MV8xLmpwZw==.jpg",
+      "card_text": "4\n9\nBMPL 10% от 3 шт\nМорская капуста Midori Премиум обжаренная в кунжутном масле...\n40 г\nЦена за 1 шт.\n275,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20935684-vodorosli-midori-nori-gold-professional-120-g-a3e9813",
+      "external_id": "20935684",
+      "name": "Водоросли Midori Нори Gold Professional 120 г",
+      "price_text": "Цена за 1 шт.909,00 ₽",
+      "old_price_text": "Цена за 1 шт.909,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwOTM1Njg0L29yaWdpbmFsLzEvMjAyNS0wMi0wMlQxMiUzQTM5JTNBMTcuNTgyODI1JTJCMDAlM0EwMC8yMDkzNTY4NF8xLmpwZw==.jpg",
+      "card_text": "4,4\n5\nВодоросли Midori Нори Gold Professional 120 г\n120 г\nЦена за 1 шт.\n909,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/27593-zheltyy-polosatik-5-okean-soleno-sushenyy-tushka-70-g",
+      "external_id": "27593",
+      "name": "Желтый полосатик 5 Океан солено-сушеный тушка 70 г",
+      "price_text": "Цена за 1 шт.222,00 ₽",
+      "old_price_text": "Цена за 1 шт.222,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3NTkzL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTI3JTNBNDYuNDE4Njg5JTJCMDAlM0EwMC8yNzU5M18xLmpwZw==.jpg",
+      "card_text": "5\nЖелтый полосатик 5 Океан солено-сушеный тушка 70 г\n70 г\nЦена за 1 шт.\n222,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1135935-gorbusha-meridian-premium-kopcheno-vyalenaya-solomka-80-g-2c6f0c1",
+      "external_id": "1135935",
+      "name": "Горбуша Меридиан Премиум копчено-вяленая соломка 80 г",
+      "price_text": "Цена без скидки за 1 шт.369,00 ₽Цена со скидкой за 1 шт.339,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.339,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMzU5MzUvb3JpZ2luYWwvMS8yMDI0LTExLTEzJTIwMTUlM0E0NyUzQTAxLjczMDY3NSUyQjAwJTNBMDAvMTEzNTkzNV8xLmpwZw==.jpg",
+      "card_text": "мало оценок\n1\nСкидка\n-8%\nГорбуша Меридиан Премиум копчено-вяленая соломка 80 г\n80 г\nЦена без скидки за 1 шт.\n369,00 ₽\nЦена со скидкой за 1 шт.\n339,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/27589-kal-mar-5-okean-sushenyy-struzhka-150-g",
+      "external_id": "27589",
+      "name": "Кальмар 5 Океан сушеный стружка 150 г",
+      "price_text": "Цена за 1 шт.509,00 ₽",
+      "old_price_text": "Цена за 1 шт.509,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3NTg5L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTI3JTNBNDYuMjU5MzQ0JTJCMDAlM0EwMC8yNzU4OV8xLmpwZw==.jpg",
+      "card_text": "4,3\n1\nКальмар 5 Океан сушеный стружка 150 г\n150 г\nЦена за 1 шт.\n509,00 ₽\nВ корзину"
+    }
+  ],
+  "details": [],
+  "raw": {
+    "dry_run": true,
+    "fetch_details": false,
+    "max_products": 500,
+    "max_scrolls": 120
+  }
+}

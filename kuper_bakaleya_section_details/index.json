@@ -1,0 +1,78 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "section": "Макароны, крупы, мука",
+    "fetched_at": "2026-05-02T09:55:13.958045+00:00"
+  },
+  "summary": {
+    "categories": 8,
+    "items_by_category_sum": 22,
+    "unique_product_urls": 22
+  },
+  "categories": [
+    {
+      "name": "Макароны",
+      "slug": "makaroni",
+      "url": "https://kuper.ru/categories/makaroni",
+      "file": "C:/github/0. Main/SmartFood/kuper_bakaleya_section_details/makaroni.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Крупы, бобовые",
+      "slug": "krupi-gorokh",
+      "url": "https://kuper.ru/categories/krupi-gorokh",
+      "file": "C:/github/0. Main/SmartFood/kuper_bakaleya_section_details/krupi-gorokh.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Сахар, соль",
+      "slug": "sakhar-sol",
+      "url": "https://kuper.ru/categories/sakhar-sol",
+      "file": "C:/github/0. Main/SmartFood/kuper_bakaleya_section_details/sakhar-sol.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Хлопья, мюсли, каши",
+      "slug": "khlopya-myusli-kashi",
+      "url": "https://kuper.ru/categories/khlopya-myusli-kashi",
+      "file": "C:/github/0. Main/SmartFood/kuper_bakaleya_section_details/khlopya-myusli-kashi.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Продукты быстрого приготовления",
+      "slug": "produkti-bistrogo-prigotovleniya",
+      "url": "https://kuper.ru/categories/produkti-bistrogo-prigotovleniya",
+      "file": "C:/github/0. Main/SmartFood/kuper_bakaleya_section_details/produkti-bistrogo-prigotovleniya.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Мука, смеси для выпечки",
+      "slug": "muka-smesi-dlya-vipechki",
+      "url": "https://kuper.ru/categories/muka-smesi-dlya-vipechki",
+      "file": "C:/github/0. Main/SmartFood/kuper_bakaleya_section_details/muka-smesi-dlya-vipechki.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Ингредиенты для выпечки",
+      "slug": "ingredienti-dlya-vipechki",
+      "url": "https://kuper.ru/categories/ingredienti-dlya-vipechki",
+      "file": "C:/github/0. Main/SmartFood/kuper_bakaleya_section_details/ingredienti-dlya-vipechki.json",
+      "items": 22,
+      "done": true
+    },
+    {
+      "name": "Смеси для напитков, десертов",
+      "slug": "smesi-dlya-napitkov-desertov",
+      "url": "https://kuper.ru/categories/smesi-dlya-napitkov-desertov",
+      "file": "C:/github/0. Main/SmartFood/kuper_bakaleya_section_details/smesi-dlya-napitkov-desertov.json",
+      "items": 0,
+      "done": false
+    }
+  ]
+}

@@ -1,0 +1,1550 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/detskie-molochnie-produkti",
+    "fetched_at": "2026-05-04T02:28:49.846549+00:00"
+  },
+  "section": {
+    "slug": "moloko-sir-yajtsa-rastitelnie-produkti",
+    "name": "Молоко, сыр, яйца, растительные продукты"
+  },
+  "category": {
+    "slug": "detskie-molochnie-produkti",
+    "name": "Детские молочные продукты",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Детские молочные продукты"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/19834-kefir-detskiy-agusha-s-8-mes-3-2-ohlazhdennyy-204-g-760e21e",
+      "external_id": "19834",
+      "name": "Кефир детский «Агуша» с 8 мес 3,2% охлажденный 204 гС 8 месяцев",
+      "price_text": "Цена за 1 шт.46,90 ₽",
+      "old_price_text": "Цена за 1 шт.46,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5ODM0L29yaWdpbmFsLzEvMjAyNi0wNC0yMyUyMDA4JTNBMDclM0E0OS43ODczMTYlMkIwMCUzQTAwLzE5ODM0XzEuanBn.avif",
+      "card_text": "5\n3\nКефир детский «Агуша» с 8 мес 3,2% охлажденный 204 г\nС 8 месяцев\n200 мл\nЦена за 1 шт.\n46,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/297573-napitok-kislomolochnyy-ryazhenka-detskaya-agusha-3-2-s-12-mes-ohlazhdennyy-180-g-b136b58",
+      "external_id": "297573",
+      "name": "Напиток кисломолочный Ряженка детская «Агуша» 3,2% с 12 мес...С 1 года",
+      "price_text": "Цена за 1 шт.48,90 ₽",
+      "old_price_text": "Цена за 1 шт.48,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI5NzU3My9vcmlnaW5hbC8xLzIwMjYtMDQtMjElMjAxNyUzQTAzJTNBMDkuMTU1MTg2JTJCMDAlM0EwMC8yOTc1NzNfMS5qcGc=.avif",
+      "card_text": "3,7\n1\nНапиток кисломолочный Ряженка детская «Агуша» 3,2% с 12 мес...\nС 1 года\n180 мл\nЦена за 1 шт.\n48,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/50274588-bioyogurt-pitievoy-detskiy-tema-malina-s-8-mesyatsev-2-5-bzmzh-210-g-b3e7f24",
+      "external_id": "50274588",
+      "name": "Биойогурт питьевой детский Тема малина с 8 месяцев 2,5%...С 8 месяцев",
+      "price_text": "Цена за 1 шт.49,90 ₽",
+      "old_price_text": "Цена за 1 шт.49,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUwMjc0NTg4L29yaWdpbmFsLzEvMjAyNi0wMi0yNyUyMDE3JTNBNDUlM0EzOC41NDE3MDclMkIwMCUzQTAwLzUwMjc0NTg4XzEuanBn.avif",
+      "card_text": "мало оценок\n1\nБиойогурт питьевой детский Тема малина с 8 месяцев 2,5%...\nС 8 месяцев\n210 г\nЦена за 1 шт.\n49,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/23700399-tvorog-myagkiy-detskiy-tema-s-6-mesyatsev-5-bzmzh-95-g-105ab1f",
+      "external_id": "23700399",
+      "name": "Творог мягкий детский Тема с 6 месяцев 5% БЗМЖ 95 гС 6 месяцев",
+      "price_text": "Цена без скидки за 1 шт.37,90 ₽Цена со скидкой за 1 шт.36,91 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.36,91 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzNzAwMzk5L29yaWdpbmFsLzEvMjAyNi0wNC0yMSUyMDEzJTNBMzUlM0EyNy4xNjc0MTUlMkIwMCUzQTAwLzIzNzAwMzk5XzEuanBn.avif",
+      "card_text": "5\n8\nСкидка\n-3%\nТворог мягкий детский Тема с 6 месяцев 5% БЗМЖ 95 г\nС 6 месяцев\n95 г\nЦена без скидки за 1 шт.\n37,90 ₽\nЦена со скидкой за 1 шт.\n36,91 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/50021979-biotvorog-tyoma-zemlyanika-4-bzmzh-95-g-7bbd3d6",
+      "external_id": "50021979",
+      "name": "Биотворог Тёма земляника 4% БЗМЖ 95 г",
+      "price_text": "Цена без скидки за 1 шт.41,90 ₽Цена со скидкой за 1 шт.38,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.38,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUwMDIxOTc5L29yaWdpbmFsLzEvMjAyNi0wNC0yMSUyMDE1JTNBMjglM0EzMy41MzIyNjUlMkIwMCUzQTAwLzUwMDIxOTc5XzEuanBn.avif",
+      "card_text": "Скидка\n-7%\nБиотворог Тёма земляника 4% БЗМЖ 95 г\n95 г\nЦена без скидки за 1 шт.\n41,90 ₽\nЦена со скидкой за 1 шт.\n38,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/35134466-kefirnyy-produkt-detskiy-agusha-s-8-mesyatsev-3-1-bzmzh-180-ml-169e79a",
+      "external_id": "35134466",
+      "name": "Кефирный продукт детский Агуша с 8 месяцев 3,1% БЗМЖ 180 млС 8 месяцев",
+      "price_text": "Цена за 1 шт.42,90 ₽",
+      "old_price_text": "Цена за 1 шт.42,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM1MTM0NDY2L29yaWdpbmFsLzEvMjAyNS0wOC0wNiUyMDA4JTNBMDQlM0E1Ni41NTUxMzQlMkIwMCUzQTAwLzM1MTM0NDY2XzEuanBn.avif",
+      "card_text": "мало оценок\nКефирный продукт детский Агуша с 8 месяцев 3,1% БЗМЖ 180 мл\nС 8 месяцев\n180 мл\nЦена за 1 шт.\n42,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/21315867-yogurt-pitievoy-detskiy-agusha-klubnika-zemlyanika-s-3-let-2-7-bzmzh-180-ml",
+      "external_id": "21315867",
+      "name": "Йогурт питьевой детский Агуша клубника-земляника с 3 лет...С 3 лет",
+      "price_text": "Цена за 1 шт.48,90 ₽",
+      "old_price_text": "Цена за 1 шт.48,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxMzE1ODY3L29yaWdpbmFsLzEvMjAyNi0wNC0yOCUyMDA5JTNBMDIlM0E0MS4zNzAxMjIlMkIwMCUzQTAwLzIxMzE1ODY3XzEuanBn.avif",
+      "card_text": "Йогурт питьевой детский Агуша клубника-земляника с 3 лет...\nС 3 лет\n180 г\nЦена за 1 шт.\n48,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/86400-napitok-kislomolochnyy-ryazhenka-detskaya-agusha-klubnika-2-9-s-12-mes-ohlazhdennyy-180-g-1a82f1f",
+      "external_id": "86400",
+      "name": "Напиток кисломолочный Ряженка детская «Агуша» клубника 2,9%...С 1 года",
+      "price_text": "Цена за 1 шт.48,90 ₽",
+      "old_price_text": "Цена за 1 шт.48,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg2NDAwL29yaWdpbmFsLzEvMjAyNi0wNC0wNyUyMDE1JTNBMjclM0ExNy4xNDQwNzclMkIwMCUzQTAwLzg2NDAwXzEuanBn.avif",
+      "card_text": "5\n1\nНапиток кисломолочный Ряженка детская «Агуша» клубника 2,9%...\nС 1 года\n200 мл\nЦена за 1 шт.\n48,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15076960-napitok-kislomolochnyy-imunele-for-kids-klubnichnoe-morozhenoe-1-5-ohlazhdennyy-100-g-aa380ea",
+      "external_id": "15076960",
+      "name": "Напиток кисломолочный «Имунеле» For Kids Клубничное...С 3 лет",
+      "price_text": "Цена без скидки за 1 шт.38,90 ₽Цена со скидкой за 1 шт.35,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.35,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDc2OTYwL29yaWdpbmFsLzEvMjAyNi0wNC0yMSUyMDEzJTNBMzYlM0EyMC45NTI2ODUlMkIwMCUzQTAwLzE1MDc2OTYwXzEuanBn.avif",
+      "card_text": "мало оценок\n1\nСкидка\n-8%\nНапиток кисломолочный «Имунеле» For Kids Клубничное...\nС 3 лет\n100 мл\nЦена без скидки за 1 шт.\n38,90 ₽\nЦена со скидкой за 1 шт.\n35,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24913720-napitok-kislomolochnyy-imunele-for-kids-malinovyy-plombir-1-5-ohlazhdennyy-100-g-bb9ce0e",
+      "external_id": "24913720",
+      "name": "Напиток кисломолочный «Имунеле» for Kids малиновый пломбир...С 3 лет",
+      "price_text": "Цена без скидки за 1 шт.38,90 ₽Цена со скидкой за 1 шт.35,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.35,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0OTEzNzIwL29yaWdpbmFsLzEvMjAyNi0wNC0yMSUyMDE3JTNBMDElM0ExNi4yNDI4OTAlMkIwMCUzQTAwLzI0OTEzNzIwXzEuanBn.avif",
+      "card_text": "Скидка\n-8%\nНапиток кисломолочный «Имунеле» for Kids малиновый пломбир...\nС 3 лет\n100 мл\nЦена без скидки за 1 шт.\n38,90 ₽\nЦена со скидкой за 1 шт.\n35,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/46090095-kislomolochnyy-napitok-actimuno-kids-klubnika-1-5-bzmzh-95-ml-63d9331",
+      "external_id": "46090095",
+      "name": "Кисломолочный напиток Actimuno Kids клубника 1,5% БЗМЖ 95 мл",
+      "price_text": "Цена за 1 шт.32,90 ₽",
+      "old_price_text": "Цена за 1 шт.32,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2MDkwMDk1L29yaWdpbmFsLzEvMjAyNS0wNC0wOSUyMDEyJTNBMzMlM0EwMC43NjIwMTUlMkIwMCUzQTAwLzQ2MDkwMDk1XzEuanBn.avif",
+      "card_text": "Кисломолочный напиток Actimuno Kids клубника 1,5% БЗМЖ 95 мл\n95 мл\nЦена за 1 шт.\n32,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19812-moloko-detskoe-2-5-sterilizovannoe-s-vitaminami-i-yodom-200-ml-agusha-s-8-mesyatsev-bzmzh-13889dd",
+      "external_id": "19812",
+      "name": "Молоко детское 2,5% стерилизованное с витаминами и йодом...С 8 месяцев",
+      "price_text": "Цена за 1 шт.54,90 ₽",
+      "old_price_text": "Цена за 1 шт.54,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5ODEyL29yaWdpbmFsLzEvMjAyNi0wMi0wNCUyMDA5JTNBMjMlM0ExOC43MTcyMTclMkIwMCUzQTAwLzE5ODEyXzEuanBn.avif",
+      "card_text": "4,7\n1\nBMPL 5% от 3 шт\nМолоко детское 2,5% стерилизованное с витаминами и йодом...\nС 8 месяцев\n200 мл\nЦена за 1 шт.\n54,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/18550-tvorog-myagkiy-detskiy-agusha-pervaya-lozhka-klassicheskiy-s-6-mesyatsev-4-5-100-g-313bf5c",
+      "external_id": "18550",
+      "name": "Творог мягкий детский Агуша Первая ложка классический с 6...С 6 месяцев",
+      "price_text": "Цена за 1 шт.44,90 ₽",
+      "old_price_text": "Цена за 1 шт.44,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4NTUwL29yaWdpbmFsLzEvMjAyNS0xMS0xMCUyMDEyJTNBNTAlM0EwMS41NDMzNzclMkIwMCUzQTAwLzE4NTUwXzEuanBn.avif",
+      "card_text": "4,8\n12\nТворог мягкий детский Агуша Первая ложка классический с 6...\nС 6 месяцев\n100 г\nЦена за 1 шт.\n44,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/21707048-yogurt-pitievoy-detskiy-agusha-yabloko-grusha-s-8-mesyatsev-2-7-bzmzh-180-ml-6253a89",
+      "external_id": "21707048",
+      "name": "Йогурт питьевой детский Агуша яблоко-груша с 8 месяцев 2,7%...С 8 месяцев",
+      "price_text": "Цена за 1 шт.48,90 ₽",
+      "old_price_text": "Цена за 1 шт.48,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxNzA3MDQ4L29yaWdpbmFsLzEvMjAyNi0wNC0wNyUyMDE1JTNBMjglM0EyNy40NTU5OTAlMkIwMCUzQTAwLzIxNzA3MDQ4XzEuanBn.avif",
+      "card_text": "мало оценок\nЙогурт питьевой детский Агуша яблоко-груша с 8 месяцев 2,7%...\nС 8 месяцев\n180 г\nЦена за 1 шт.\n48,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/46090101-kislomolochnyy-napitok-actimuno-kids-persik-malina-1-5-bzmzh-95-ml-48ecc1c",
+      "external_id": "46090101",
+      "name": "Кисломолочный напиток Actimuno Kids персик-малина 1,5% БЗМЖ...",
+      "price_text": "Цена за 1 шт.32,90 ₽",
+      "old_price_text": "Цена за 1 шт.32,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2MDkwMTAxL29yaWdpbmFsLzEvMjAyNS0wNC0wOSUyMDEyJTNBMzIlM0E1MC45MTI4MzYlMkIwMCUzQTAwLzQ2MDkwMTAxXzEuanBn.avif",
+      "card_text": "Кисломолочный напиток Actimuno Kids персик-малина 1,5% БЗМЖ...\n95 мл\nЦена за 1 шт.\n32,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/23732930-yogurt-pitievoy-detskiy-agusha-klubnika-banan-2-7-s-8-mesyatsev-180-ml-4bcee54",
+      "external_id": "23732930",
+      "name": "Йогурт питьевой детский Агуша клубника-банан 2,7% с 8...С 8 месяцев",
+      "price_text": "Цена за 1 шт.48,90 ₽",
+      "old_price_text": "Цена за 1 шт.48,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzNzMyOTMwL29yaWdpbmFsLzEvMjAyNi0wNC0yOCUyMDA5JTNBMDIlM0E0OS40NDk4NTElMkIwMCUzQTAwLzIzNzMyOTMwXzEuanBn.avif",
+      "card_text": "мало оценок\n1\nЙогурт питьевой детский Агуша клубника-банан 2,7% с 8...\nС 8 месяцев\n180 г\nЦена за 1 шт.\n48,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19414067-biolakt-tema-s-yablokom-i-grushey-s-8-mes-bzmzh-ohlazhdennyy-206-g",
+      "external_id": "19414067",
+      "name": "Биолакт «Тема» с яблоком и грушей с 8 мес БЗМЖ охлажденный...С 8 месяцев",
+      "price_text": "Цена за 1 шт.46,90 ₽",
+      "old_price_text": "Цена за 1 шт.46,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NDE0MDY3L29yaWdpbmFsLzEvMjAyNS0xMi0xOSUyMDA4JTNBNDQlM0ExNi4yMDA4NDclMkIwMCUzQTAwLzE5NDE0MDY3XzEuanBn.jpg",
+      "card_text": "мало оценок\n1\nBMPL 4% от 3 шт\nБиолакт «Тема» с яблоком и грушей с 8 мес БЗМЖ охлажденный...\nС 8 месяцев\n206 г\nЦена за 1 шт.\n46,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/18948025-yogurt-detskiy-rastishka-klubnika-drazhe-s-3-let-3-bzmzh-115-g",
+      "external_id": "18948025",
+      "name": "Йогурт детский Растишка клубника-драже с 3 лет 3% БЗМЖ 115 гС 3 лет",
+      "price_text": "Цена за 1 шт.60,90 ₽",
+      "old_price_text": "Цена за 1 шт.60,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4OTQ4MDI1L29yaWdpbmFsLzEvMjAyNi0wNC0wOCUyMDA5JTNBMDclM0E0OS4xNDAzOTklMkIwMCUzQTAwLzE4OTQ4MDI1XzEuanBn.jpg",
+      "card_text": "Йогурт детский Растишка клубника-драже с 3 лет 3% БЗМЖ 115 г\nС 3 лет\n115 г\nЦена за 1 шт.\n60,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/18824678-tvorog-detskiy-agusha-klassicheskiy-s-6-mesyatsev-4-5-bzmzh-50-g-9fe274d",
+      "external_id": "18824678",
+      "name": "Творог детский Агуша Классический с 6 месяцев 4,5% БЗМЖ 50 гС 6 месяцев",
+      "price_text": "Цена за 1 шт.32,90 ₽",
+      "old_price_text": "Цена за 1 шт.32,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4ODI0Njc4L29yaWdpbmFsLzEvMjAyNi0wMy0wNCUyMDE0JTNBMjglM0EyMC45MTMwMTglMkIwMCUzQTAwLzE4ODI0Njc4XzEuanBn.jpg",
+      "card_text": "3,7\n2\nТворог детский Агуша Классический с 6 месяцев 4,5% БЗМЖ 50 г\nС 6 месяцев\n50 г\nЦена за 1 шт.\n32,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22804-yogurt-detskiy-rastishka-yabloko-grusha-pechenie-shokolad-s-3-let-3-bzmzh-118-g-06d26e9",
+      "external_id": "22804",
+      "name": "Йогурт детский Растишка яблоко-груша-печенье-шоколад с 3...С 3 лет",
+      "price_text": "Цена за 1 шт.60,90 ₽",
+      "old_price_text": "Цена за 1 шт.60,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyODA0L29yaWdpbmFsLzEvMjAyNi0wNC0wOCUyMDE0JTNBNTElM0E1OC41NDEwNTglMkIwMCUzQTAwLzIyODA0XzEuanBn.jpg",
+      "card_text": "мало оценок\n1\nЙогурт детский Растишка яблоко-груша-печенье-шоколад с 3...\nС 3 лет\n118 г\nЦена за 1 шт.\n60,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15250487-yogurt-pitievoy-frutonyanya-malina-s-8-mesyatsev-2-5-bzmzh-200-g-669aebe",
+      "external_id": "15250487",
+      "name": "Йогурт питьевой ФрутоНяня малина с 8 месяцев 2,5% БЗМЖ 200 гС 8 месяцев",
+      "price_text": "Цена за 1 шт.57,90 ₽",
+      "old_price_text": "Цена за 1 шт.57,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjUwNDg3L29yaWdpbmFsLzEvMjAyNS0wOS0yNSUyMDEyJTNBMzYlM0E1MC43ODAxNzUlMkIwMCUzQTAwLzE1MjUwNDg3XzEuanBn.jpg",
+      "card_text": "Йогурт питьевой ФрутоНяня малина с 8 месяцев 2,5% БЗМЖ 200 г\nС 8 месяцев\n200 г\nЦена за 1 шт.\n57,90 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/19834-kefir-detskiy-agusha-s-8-mes-3-2-ohlazhdennyy-204-g-760e21e",
+      "external_id": "19834",
+      "name": "Кефир детский «Агуша» с 8 мес 3,2% охлажденный 204 г",
+      "price_line": "46,90 ₽ за 200 мл · С 8 месяцев",
+      "composition": "молоко нормализованное, закваска на кефирных грибках",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Кефир",
+        "Жирность": "3,2 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Без добавок",
+        "Способ обработки": "Пастеризованный",
+        "Возраст ребенка": "С 8 мес",
+        "Объем": "200.0 мл",
+        "Вид упаковки": "Картонная упаковка",
+        "Условия хранения": "при температуре от +2°C до +6°C",
+        "Срок хранения": "10 сут",
+        "Условия хранения 2": "после вскрытия хранению не подлежит",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Кефир детский Агуша для малышей с 8 месяцев содержит только отборное молоко и закваску на кефирных грибках, полноценный белок для гармоничного развития, а также кальций для здорового роста и укрепления костей. Кефир классический без сахара имеет пониженную кислотность, ведь пищеварительная система малыша остается еще незрелой и чувствительной. Этот детский кефир объемом 200мл с 3,2% жирности - 100% натуральный без сухого молока и консервантов.",
+      "collections_line": "В подборках Тип продукта: КефирТип сырья: Коровье молокоОсобенности: БЗМЖДобавки: Без добавокБренд: АгушаВид упаковки: КартоннаяКалорийность на 100 гр, ккал: До 99Объём, л: До 0,33Возраст ребёнка: С 8 мес",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2026-02-14",
+          "text": "Соответствует заявленому",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-01-08",
+          "text": "да понравился",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2023-03-02",
+          "text": "Покупаю на блины",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5ODM0L29yaWdpbmFsLzEvMjAyNi0wNC0yMyUyMDA4JTNBMDclM0E0OS43ODczMTYlMkIwMCUzQTAwLzE5ODM0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Детские молочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/297573-napitok-kislomolochnyy-ryazhenka-detskaya-agusha-3-2-s-12-mes-ohlazhdennyy-180-g-b136b58",
+      "external_id": "297573",
+      "name": "Напиток кисломолочный Ряженка детская «Агуша» 3,2% с 12 мес охлажденный 180 г",
+      "price_line": "48,90 ₽ за 180 мл · С 1 года",
+      "composition": "молоко нормализованное топленое, сахар, концентрат сывороточных белков, закваска.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Ряженка",
+        "Жирность": "3,2 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Без добавок",
+        "Способ обработки": "Пастеризованный",
+        "Возраст ребенка": "С 12 мес",
+        "Объем": "180.0 мл",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "при температуре от +2°С до +6°С",
+        "Срок хранения": "21 сут"
+      },
+      "description": "Сладкая детская ряженка Агуша – кисломолочный напиток для питания детей старше 12 месяцев. Продукт производится на основе топленого молока и живой кисломолочной закваски, благодаря чему приобретает густую консистенцию. Детская ряженка может дополнить перекус в течение дня и разнообразит рацион малыша. Помимо ряженки Агуша предлагает творог, кефир, йогурт – это тоже важная часть рациона подрастающего малыша. - Разработана специально для детей - на отборном топленом молочке и живой закваске - 100% натуральная - Без сухого молока и заменителей молочного жира - Без добавления консервантов, ароматизаторов, красителей - Содержит кальций для здорового роста малыша.",
+      "collections_line": "В подборках Вид упаковки: Пластиковая бутылкаТип продукта: РяженкаТип сырья: Коровье молокоКалорийность на 100 гр, ккал: До 99Объём, л: До 0,33Особенности: БЗМЖДобавки: Без добавокВозраст ребёнка: С 12 месБренд: Агуша",
+      "reviews_summary": {
+        "rating_value": 3.7,
+        "review_count": 1,
+        "best_rating": 1,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Мария",
+          "date": "2025-07-26",
+          "text": "С сахаром.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI5NzU3My9vcmlnaW5hbC8xLzIwMjYtMDQtMjElMjAxNyUzQTAzJTNBMDkuMTU1MTg2JTJCMDAlM0EwMC8yOTc1NzNfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Детские молочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/50274588-bioyogurt-pitievoy-detskiy-tema-malina-s-8-mesyatsev-2-5-bzmzh-210-g-b3e7f24",
+      "external_id": "50274588",
+      "name": "Биойогурт питьевой детский Тема малина с 8 месяцев 2,5% БЗМЖ 210 г",
+      "price_line": "0,00 ₽ за 210 г · С 8 месяцев",
+      "composition": "Нормализованное молоко, наполнитель (сахар, вода, концентрированное пюре малины, концентрированный сок моркови, концентрированный сок черной моркови (содержит лимонную кислоту), загуститель- пектины, натуральный ароматизатор, концентрированный сок лимона), закваска йогуртовых культур и бифидобактерий",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Йогурт",
+        "Вид йогурта": "Питьевой",
+        "Вкус/Добавки": "Малина",
+        "Жирность": "2,5 %",
+        "Вес": "210.0 г",
+        "Тип сырья": "Коровье",
+        "Способ изготовления": "Резервуарный",
+        "Возраст ребенка": "С 8 мес",
+        "Вид упаковки": "Тетрапак",
+        "Условия хранения": "При температуре +4(±2)°С",
+        "Срок хранения": "1 мес"
+      },
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUwMjc0NTg4L29yaWdpbmFsLzEvMjAyNi0wMi0yNyUyMDE3JTNBNDUlM0EzOC41NDE3MDclMkIwMCUzQTAwLzUwMjc0NTg4XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/23700399-tvorog-myagkiy-detskiy-tema-s-6-mesyatsev-5-bzmzh-95-g-105ab1f",
+      "external_id": "23700399",
+      "name": "Творог мягкий детский Тема с 6 месяцев 5% БЗМЖ 95 г",
+      "price_line": "37,99 ₽ за 95 г · С 6 месяцев",
+      "composition": "Молоко нормализованное, закваска молочнокислых культур и бифидобактерий.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Творог",
+        "Вид творога": "Мягкий",
+        "Жирность": "5 %",
+        "Тип сырья": "Коровье",
+        "Вес": "95.0 г",
+        "Вкус/Добавки": "Без добавок",
+        "Сырье": "Нормализованное молоко",
+        "Содержание кальция на 100 г": "100.0 мг",
+        "Возраст ребенка": "С 6 мес",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый стакан",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "26 сут"
+      },
+      "description": "Детский творог Тема изготовлен из отборного молока от проверенных поставщиков. Натуральные ингредиенты. Содержит бифидобактерии. Производится из свежего молока, которое каждый день привозят с местных ферм. Проходит строгий контроль качества на всех этапах производства. Тема. Говорим как есть.",
+      "collections_line": "В подборках Вид упаковки: Пластиковый стаканТип продукта: ТворогОсобенности: БЗМЖДобавки: Без добавокВозраст ребёнка: С 6 месКалорийность на 100 гр, ккал: До 99Вес, гр: 51 - 100Тип сырья: Коровье молокоБренд: Тема",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "ШОГИЯ",
+          "date": "2026-04-26",
+          "text": "вкусный творог, беру детям и для всей семьи",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Инна",
+          "date": "2025-06-06",
+          "text": "Супер",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Надежда",
+          "date": "2024-08-29",
+          "text": "Мои старшие детки выросли на этом творожке, сейчас младшая растёт) Творог вкусный, дочь всю бы упаковку съела, но нельзя. Вот интересно, зачем нужен такой большой объём, если нельзя за раз столько есть, и на завтра тоже не оставишь - творог нельзя каждый день.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzNzAwMzk5L29yaWdpbmFsLzEvMjAyNi0wNC0yMSUyMDEzJTNBMzUlM0EyNy4xNjc0MTUlMkIwMCUzQTAwLzIzNzAwMzk5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Детские молочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/50021979-biotvorog-tyoma-zemlyanika-4-bzmzh-95-g-7bbd3d6",
+      "external_id": "50021979",
+      "name": "Биотворог Тёма земляника 4% БЗМЖ 95 г",
+      "price_line": "38,90 ₽ за 95 г",
+      "composition": "нормализованное молоко, наполнитель (сахар, вода, сок моркови (содержит лимонную кислоту), сок красной свеклы (содержит лимонную кислоту), кукурузный крахмал, сок лимона, пюре земляничное, натуральный ароматизатор, стабилизатор: пектины), закваска молочнокислых культур и бифидобактерий",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Творог",
+        "Вид творога": "Мягкий",
+        "Жирность": "4 %",
+        "Тип сырья": "Коровье",
+        "Вес": "95.0 г",
+        "Вкус/Добавки": "Земляника",
+        "Сырье": "Нормализованное молоко",
+        "Вид упаковки": "Пластиковый стакан",
+        "Условия хранения": "при температуре +4(±2)°С",
+        "Срок хранения": "1 мес"
+      },
+      "description": "&#34;Встречайте новинку - детский биотворог Тёма Земляника. Наш биотворог создан с любовью и вниманием к потребностям самых маленьких (с шести месяцев). Сочетание нежной текстуры творога и яркого вкуса спелой земляники точно понравится вашему малышу! o Пробиотики для комфортного пищеварения o 100% натуральный состав o Нежная текстура Тёма - чувствуй заботу животиком!",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUwMDIxOTc5L29yaWdpbmFsLzEvMjAyNi0wNC0yMSUyMDE1JTNBMjglM0EzMy41MzIyNjUlMkIwMCUzQTAwLzUwMDIxOTc5XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/35134466-kefirnyy-produkt-detskiy-agusha-s-8-mesyatsev-3-1-bzmzh-180-ml-169e79a",
+      "external_id": "35134466",
+      "name": "Кефирный продукт детский Агуша с 8 месяцев 3,1% БЗМЖ 180 мл",
+      "price_line": "42,90 ₽ за 180 мл · С 8 месяцев",
+      "composition": "молоко нормализованное, закваска с добавлением дрожжей, пробиотические микроорганизмы - бифидобактерии ВВ12",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Кефирный продукт",
+        "Жирность": "3,1 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Без добавок",
+        "Способ обработки": "Пастеризованный",
+        "Возраст ребенка": "С 8 мес",
+        "Объем": "180.0 мл",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Примечание к составу": "возможно наличие следов яиц, молока и продуктов их переработки",
+        "Условия хранения": "при температуре от +2°С до +6°С",
+        "Срок хранения": "1 мес",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "1 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Для питания детей старше 8 месяцев. Идеален для самостоятельного перекуса. Кисломолочный продукт избавляет от тяжести в животе и ускоряет метаболизм. Продукт помогает справиться с чувством голода.",
+      "collections_line": "В подборках Тип продукта: Кефирный продуктТип сырья: Коровье молокоДобавки: Без добавокВозраст ребёнка: С 8 месБренд: АгушаВид упаковки: Пластиковая бутылкаОсобенности: БЗМЖКалорийность на 100 гр, ккал: До 99Объём, л: До 0,33",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM1MTM0NDY2L29yaWdpbmFsLzEvMjAyNS0wOC0wNiUyMDA4JTNBMDQlM0E1Ni41NTUxMzQlMkIwMCUzQTAwLzM1MTM0NDY2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Детские молочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/21315867-yogurt-pitievoy-detskiy-agusha-klubnika-zemlyanika-s-3-let-2-7-bzmzh-180-ml",
+      "external_id": "21315867",
+      "name": "Йогурт питьевой детский Агуша клубника-земляника с 3 лет 2,7% БЗМЖ 180 мл",
+      "price_line": "48,90 ₽ за 180 г · С 3 лет",
+      "composition": "молоко нормализованное, сахар, вода, пюре клубничное концентрированное, крахмал кукурузный (А*), загуститель – пектины (В*), сок земляничный концентрированный, сок из черной моркови концентрированный, сок из черноплодной рябины концентрированный, ароматизатор натуральный, сок лимонный концентрированный, закваска, пробиотические микроорганизмы – бифидобактерии.* - при использовании соответствующего компонента в маркировке указываются буквы А или В, или АВ",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Йогурт",
+        "Вид йогурта": "Питьевой",
+        "Вкус/Добавки": "Земляника, Клубника",
+        "Жирность": "2,7 %",
+        "Вес": "180.0 г",
+        "Тип сырья": "Коровье",
+        "Способ изготовления": "Резервуарный",
+        "Возраст ребенка": "С 3 лет",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "при температуре от +2°С до +6°С",
+        "Срок хранения": "27 сут",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "12 ч"
+      },
+      "description": "100% натуральный питьевой йогурт для детей с 3 лет Агуша Клубника-Земляника сочетает вкус ягод с пользой кисломолочного продукта. Питьевой йогурт содержит пюре из клубники и земляничный сок, пробиотические микроорганизмы для пищеварения и произведен из отборного молока без добавления консервантов и сухого молока. Детский йогурт Агуша в бутылочке 180г удобен для перекуса.",
+      "collections_line": "В подборках Вид упаковки: Пластиковая бутылкаКалорийность на 100 гр, ккал: До 99Тип продукта: ЙогуртДобавки: ЗемляникаБренд: АгушаВес, гр: 101 - 200Тип сырья: Коровье молокоОсобенности: БЗМЖВид йогурта: ПитьевойВозраст ребёнка: С 3 лет",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxMzE1ODY3L29yaWdpbmFsLzEvMjAyNi0wNC0yOCUyMDA5JTNBMDIlM0E0MS4zNzAxMjIlMkIwMCUzQTAwLzIxMzE1ODY3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Детские молочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/86400-napitok-kislomolochnyy-ryazhenka-detskaya-agusha-klubnika-2-9-s-12-mes-ohlazhdennyy-180-g-1a82f1f",
+      "external_id": "86400",
+      "name": "Напиток кисломолочный Ряженка детская «Агуша» клубника 2,9% с 12 мес охлажденный 180 г",
+      "price_line": "48,90 ₽ за 200 мл · С 1 года",
+      "composition": "молоко нормализованное топленое, сахар, вода, соки концентрированные (клубничный, из черной моркови, лимонный), крахмал кукурузный (а), загуститель - пектины (в), концентрат сывороточных белков, ароматизаторы натуральные, закваска",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Ряженка",
+        "Жирность": "2,9 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Клубника",
+        "Способ обработки": "Пастеризованный",
+        "Возраст ребенка": "С 12 мес",
+        "Объем": "200.0 мл",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "при температуре от 0°C до +4°C",
+        "Срок хранения": "21 сут"
+      },
+      "description": "Детская ряженка Агуша Клубника для детей от 12 месяцев поможет сделать рацион малыша разнообразным и познакомит с новым вкусом: она производится из нормализованного топленого молока, живой кисломолочной закваски и фруктового клубничного наполнителя. Помимо ряженки Агуша предлагает творог, кефир, йогурт – это тоже важная часть рациона подрастающего малыша.",
+      "collections_line": "В подборках Бренд: АгушаКалорийность на 100 гр, ккал: До 99Тип сырья: Коровье молокоОсобенности: БЗМЖДобавки: КлубникаВозраст ребёнка: С 12 месВид упаковки: Пластиковая бутылкаОбъём, л: До 0,33Тип продукта: Ряженка",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Екатерина",
+          "date": "2024-08-31",
+          "text": "Ряженка по вкусу огонь, но маленькая",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg2NDAwL29yaWdpbmFsLzEvMjAyNi0wNC0wNyUyMDE1JTNBMjclM0ExNy4xNDQwNzclMkIwMCUzQTAwLzg2NDAwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Детские молочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15076960-napitok-kislomolochnyy-imunele-for-kids-klubnichnoe-morozhenoe-1-5-ohlazhdennyy-100-g-aa380ea",
+      "external_id": "15076960",
+      "name": "Напиток кисломолочный «Имунеле» For Kids Клубничное мороженое 1,5% охлажденный 100 г",
+      "price_line": "35,90 ₽ за 100 мл · С 3 лет",
+      "composition": "молоко нормализованное; (а)- вода, сахар, глюкозно-фруктозный сироп или (в)- сахар, вода; сок яблочный концентрированный; ароматизаторы натуральные; пюре из земляники садовой концентрированное; сок клубничный концентрированный; загуститель – пектины; краситель – кармины; регуляторы кислотности (лимонная кислота, цитрат натрия 3-замещенный); витамины (а, d3, е, в6, фолиевая кислота, в12); закваска; пробиотические микроорганизмы (лактобактерии ). - при использовании данных компонентов в маркировке указывается соответствующая буква",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Кисломолочный напиток",
+        "Жирность": "1,5 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Пломбир, Клубника",
+        "Способ обработки": "Пастеризованный",
+        "Возраст ребенка": "С 3 лет",
+        "Объем": "100.0 мл",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "при температуре от +2°C до +6°C",
+        "Срок хранения": "35 сут",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "12 ч"
+      },
+      "description": "Имунеле For Kids со вкусом Клубничное мороженое- полезный кисломолочный напиток с соком и пюре на основе натурального молока со вкусом ягод для питания детей с 3 лет. Напиток обогащен пробиотическими микроорганизмами и витаминами D3, B6, B9, B12, A, E, а также способствует укреплению иммунитета. В Имунеле для детей содержится более 100 миллионов лактобактерий, которые благотворно влияют на пищеварение. Каждый день под защитой Имунеле.",
+      "collections_line": "В подборках Бренд: ИмунелеВид упаковки: Пластиковая бутылкаТип продукта: Кисломолочный напитокОсобенности: БЗМЖКалорийность на 100 гр, ккал: До 99Объём, л: До 0,33Тип сырья: Коровье молокоДобавки: КлубникаВозраст ребёнка: С 3 лет",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Нелли",
+          "date": "2024-03-23",
+          "text": "Отличный напиток 🧃. Очень рекомендую. Ребенок обожает и всегда берет с собой в колледж. Всем советую !))",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDc2OTYwL29yaWdpbmFsLzEvMjAyNi0wNC0yMSUyMDEzJTNBMzYlM0EyMC45NTI2ODUlMkIwMCUzQTAwLzE1MDc2OTYwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Детские молочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24913720-napitok-kislomolochnyy-imunele-for-kids-malinovyy-plombir-1-5-ohlazhdennyy-100-g-bb9ce0e",
+      "external_id": "24913720",
+      "name": "Напиток кисломолочный «Имунеле» for Kids малиновый пломбир 1,5% охлажденный 100 г",
+      "price_line": "35,90 ₽ за 100 мл · С 3 лет",
+      "composition": "молоко нормализованное; (а) - вода, сахар, глюкозно-фруктозный сироп или (в) - сахар, вода; сок яблочный концентрированный; ароматизаторы натуральные; сок из малины концентрированный; загуститель – пектины; краситель – кармины; регуляторы кислотности (лимонная кислота, цитрат натрия 3-замещенный); витамины (а, d3, е, в6, фолиевая кислота, в12); закваска; пробиотические микроорганизмы (лактобактерии )",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Кисломолочный напиток",
+        "Жирность": "1,5 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Пломбир, Малина",
+        "Способ обработки": "Пастеризованный",
+        "Возраст ребенка": "С 3 лет",
+        "Объем": "100.0 мл",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "при температуре от +2°С до +6°С",
+        "Срок хранения": "35,0 сут"
+      },
+      "description": "Имунеле For Kids со вкусом Малиновый пломбир - полезный кисломолочный напиток с соком на основе натурального молока со вкусом ягод для питания детей с 3 лет. Напиток обогащен пробиотическими микроорганизмами и витаминами D3, B6, B9, B12, A, E, а также способствует укреплению иммунитета. В Имунеле для детей содержится более 100 миллионов лактобактерий, которые благотворно влияют на пищеварение. Каждый день под защитой Имунеле.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0OTEzNzIwL29yaWdpbmFsLzEvMjAyNi0wNC0yMSUyMDE3JTNBMDElM0ExNi4yNDI4OTAlMkIwMCUzQTAwLzI0OTEzNzIwXzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/46090095-kislomolochnyy-napitok-actimuno-kids-klubnika-1-5-bzmzh-95-ml-63d9331",
+      "external_id": "46090095",
+      "name": "Кисломолочный напиток Actimuno Kids клубника 1,5% БЗМЖ 95 мл",
+      "price_line": "32,90 ₽ за 95 мл",
+      "composition": "молоко нормализованное, сахарный сироп (сахар, вода), наполнитель (вода, концентрированное фруктовое пюре, сахар, стабилизатор – Е1442, ароматизатор, концентрированный сок черной моркови, регулятор кислотности – Е331(iii), глюконат цинка (источник цинка)), глюкоза, витамин B6, витамин D3, йогуртовая закваска, лактобактерии L. casei Actimunis*. Содержание молочнокислых микроорганизмов – не менее 1х107 КОЕ/г. Содержание лактобактерий L. Сasei Actimunis * – не менее 2,2х108 КОЕ/г",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Кисломолочный напиток",
+        "Жирность": "1,5 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Клубника",
+        "Способ обработки": "Резервуарный",
+        "Объем": "95.0 мл",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "при температуре от +2°C до +6°C",
+        "Срок хранения": "40 сут"
+      },
+      "description": "Укрепите иммунитет ребёнка с новыми вкусами Actimuno для детей. В каждой бутылочке 20 миллиардов пробиотиков L. casei Actimunis, витамины D3 и B6. Это один из самых доступных способов ежедневного укрепления иммунитета с ярким фруктово-ягодным вкусом. В этой маленькой бутылочке так много пользы: 20 миллиардов пробиотиков L.Casei Actimunis, витамины D3 и B6. Укрепите иммунитет ребенка с детским Actimuno. Рекомендуется пить охлажденным на десерт и на перекус.",
+      "collections_line": "В подборках Вид упаковки: Пластиковая бутылкаКалорийность на 100 гр, ккал: До 99Тип продукта: Кисломолочный напитокОсобенности: БЗМЖДобавки: КлубникаБренд: ActimunoОбъём, л: До 0,33Тип сырья: Коровье молоко",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2MDkwMDk1L29yaWdpbmFsLzEvMjAyNS0wNC0wOSUyMDEyJTNBMzMlM0EwMC43NjIwMTUlMkIwMCUzQTAwLzQ2MDkwMDk1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Детские молочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19812-moloko-detskoe-2-5-sterilizovannoe-s-vitaminami-i-yodom-200-ml-agusha-s-8-mesyatsev-bzmzh-13889dd",
+      "external_id": "19812",
+      "name": "Молоко детское 2,5% стерилизованное с витаминами и йодом 200 мл Агуша с 8 месяцев БЗМЖ",
+      "price_line": "54,90 ₽ за 200 мл · С 8 месяцев",
+      "composition": "молоко нормализованное, витамин а (ретинола ацетат), витамин с (l-аскорбат натрия), витамин в1 (тиамина мононитрат), витамин в2 (рибофлавин), йод (йодид калия)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Пастеризованное",
+        "Тип продукта": "Молоко",
+        "Тип сырья": "Коровье",
+        "Жирность": "2,5 %",
+        "Объем": "200.0 мл",
+        "Возраст ребенка": "С 8 мес",
+        "Вид упаковки": "Картонная упаковка",
+        "Условия хранения": "при температуре от 0°С до +25°С",
+        "Срок хранения": "3 мес",
+        "Условия хранения 2": "Продукт во вскрытой упаковке хранению не подлежит"
+      },
+      "description": "100% натуральное молоко Агуша 2,5% 200 мл с 8 месяцев - это молоко высшего качества с лучших местных ферм, которые проходят 250 критериев отбора. Оно проходит многоступенчатую очистку и тепловую обработку, качество и безопасность оцениваются по более чем по 30 критериям. В 200г содержатся следующие % суточных норм: кальция - 22%, йода - 48,6%; витаминов: А - 37,6%, С - 42,6%, В1 - 50%, В2 - 58,4%.",
+      "collections_line": "В подборках Вид упаковки: КартоннаяОбъём, л: До 0,33Возраст ребёнка: С 8 месБренд: АгушаКалорийность на 100 гр, ккал: До 99Тип продукта: МолокоТип сырья: Коровье молокоОсобенности: БЗМЖ",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2024-12-15",
+          "text": "Для нашей семьи - это лучшее молоко!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5ODEyL29yaWdpbmFsLzEvMjAyNi0wMi0wNCUyMDA5JTNBMjMlM0ExOC43MTcyMTclMkIwMCUzQTAwLzE5ODEyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Детские молочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/18550-tvorog-myagkiy-detskiy-agusha-pervaya-lozhka-klassicheskiy-s-6-mesyatsev-4-5-100-g-313bf5c",
+      "external_id": "18550",
+      "name": "Творог мягкий детский Агуша Первая ложка классический с 6 месяцев 4,5% 100 г",
+      "price_line": "44,99 ₽ за 100 г · С 6 месяцев",
+      "composition": "молоко нормализованное, закваска",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Творог",
+        "Вид творога": "Мягкий",
+        "Жирность": "4,5 %",
+        "Тип сырья": "Коровье",
+        "Вес": "100.0 г",
+        "Вкус/Добавки": "Без добавок",
+        "Сырье": "Нормализованное молоко",
+        "Возраст ребенка": "С 6 мес",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый стакан",
+        "Примечание к составу": "Продолжайте грудное вскармливание как можно дольше, в том числе и после введения прикорма, в соответствии с рекомендациями ВОЗ.",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "21 сут",
+        "Условия хранения 2": "Продукт во вскрытой упаковке хранению не подлежит",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Натуральный классический детский творог Агуша без добавления консервантов и сухого молока разработан в качестве кисломолочного детского питания с 6 месяцев. В 100г мягкого творожка Агуша содержится 20% суточной нормы кальция и 8.3% - витамина К2, которые так нужны, чтобы у малыша формировались крепкие зубы и косточки. Используем отборное молоко с проверенных ферм, контролируем качество на всех этапах производства.",
+      "collections_line": "В подборках Вид упаковки: Пластиковый стаканТип продукта: ТворогТип сырья: Коровье молокоБренд: АгушаКалорийность на 100 гр, ккал: До 99Вес, гр: 51 - 100Особенности: БЗМЖДобавки: Без добавокВозраст ребёнка: С 6 мес",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Анастасия",
+          "date": "2024-03-24",
+          "text": "ребёнок ест с удовольствием",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Раиса",
+          "date": "2024-02-14",
+          "text": "Мы хоть и взрослые, покупаем именно этот творог: удобная, на 1 порцию утром, упаковка, можно взять с собой как перекус. Вкус нежный, приятный. Нравится, что без добавок - без наполнителя, в смысле",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2024-02-10",
+          "text": "Нежный, легкий, детям понравился",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4NTUwL29yaWdpbmFsLzEvMjAyNS0xMS0xMCUyMDEyJTNBNTAlM0EwMS41NDMzNzclMkIwMCUzQTAwLzE4NTUwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Детские молочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/21707048-yogurt-pitievoy-detskiy-agusha-yabloko-grusha-s-8-mesyatsev-2-7-bzmzh-180-ml-6253a89",
+      "external_id": "21707048",
+      "name": "Йогурт питьевой детский Агуша яблоко-груша с 8 месяцев 2,7% БЗМЖ 180 мл",
+      "price_line": "48,90 ₽ за 180 г · С 8 месяцев",
+      "composition": "молоко нормализованное, сахар, вода, пюре грушевое концентрированное, пюре яблочное концентрированное, сок яблочный концентрированный, крахмал кукурузный (а), загуститель – пектины (в), сок из моркови концентрированный, ароматизаторы натуральные, сок лимонный концентрированный, закваска, пробиотические микроорганизмы – бифидобактерии",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Йогурт",
+        "Вид йогурта": "Питьевой",
+        "Вкус/Добавки": "Яблоко, Груша",
+        "Жирность": "2,7 %",
+        "Вес": "180.0 г",
+        "Тип сырья": "Коровье",
+        "Способ изготовления": "Резервуарный",
+        "Возраст ребенка": "С 8 мес",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "при температуре от +2°С до +6°С",
+        "Срок хранения": "21 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "12 ч"
+      },
+      "description": "Питьевой йогурт Агуша Яблоко-Груша расширит рацион малыша с 8 месяцев: он сочетает вкус фруктов с пользой кисломолочного продукта. Этот детский йогурт произведен с использованием живой закваски из кисломолочных бактерий (Streptococcus thermophilus и Lactobacillus bulgaricus) и обогащен пробиотическими бифидобактериями, которые важны для комфортного пищеварения. Помимо йогурта Агуша предлагает творог, кефир, ряженку – это тоже важная часть рациона подрастающего малыша. - 100% натуральные ингредиенты - Cделано из отборного молока - С пробиотиком для комфортного пищеварения - Источник белка и кальция для крепких косточек и здорового роста малыша - Без сухого молока и заменителей молочного жира - Без добавления консервантов, искусственных ароматизаторов, красителей.",
+      "collections_line": "В подборках Тип сырья: Коровье молокоДобавки: ГрушаБренд: АгушаВид упаковки: Пластиковая бутылкаВес, гр: 101 - 200Особенности: БЗМЖВид йогурта: ПитьевойВозраст ребёнка: С 8 месКалорийность на 100 гр, ккал: До 99Тип продукта: Йогурт",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxNzA3MDQ4L29yaWdpbmFsLzEvMjAyNi0wNC0wNyUyMDE1JTNBMjglM0EyNy40NTU5OTAlMkIwMCUzQTAwLzIxNzA3MDQ4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Детские молочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/46090101-kislomolochnyy-napitok-actimuno-kids-persik-malina-1-5-bzmzh-95-ml-48ecc1c",
+      "external_id": "46090101",
+      "name": "Кисломолочный напиток Actimuno Kids персик-малина 1,5% БЗМЖ 95 мл",
+      "price_line": "32,90 ₽ за 95 мл",
+      "composition": "молоко нормализованное, сахарный сироп (сахар, вода), наполнитель (вода, концентрированное фруктовое пюре, сахар, стабилизатор – Е1442, ароматизатор, концентрированный сок черной моркови, регулятор кислотности – Е331(iii), глюконат цинка (источник цинка)), глюкоза, витамин B6, витамин D3, йогуртовая закваска, лактобактерии L. casei Actimunis*. Содержание молочнокислых микроорганизмов – не менее 1х107 КОЕ/г. Содержание лактобактерий L. Сasei Actimunis * – не менее 2,2х108 КОЕ/г",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Кисломолочный напиток",
+        "Жирность": "1,5 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Малина, Персик",
+        "Способ обработки": "Резервуарный",
+        "Объем": "95.0 мл",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "при температуре от +2°C до +6°C",
+        "Срок хранения": "40 сут"
+      },
+      "description": "Укрепите иммунитет ребёнка с новыми вкусами Actimuno для детей. В каждой бутылочке 20 миллиардов пробиотиков L. casei Actimunis, витамины D3 и B6. Это один из самых доступных способов ежедневного укрепления иммунитета с ярким фруктово-ягодным вкусом. В этой маленькой бутылочке так много пользы: 20 миллиардов пробиотиков L.Casei Actimunis, витамины D3 и B6. Укрепите иммунитет ребенка с детским Actimuno. Рекомендуется пить охлажденным на десерт и на перекус.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: До 99Объём, л: До 0,33Тип продукта: Кисломолочный напитокТип сырья: Коровье молокоОсобенности: БЗМЖДобавки: МалинаБренд: ActimunoВид упаковки: Пластиковая бутылка",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2MDkwMTAxL29yaWdpbmFsLzEvMjAyNS0wNC0wOSUyMDEyJTNBMzIlM0E1MC45MTI4MzYlMkIwMCUzQTAwLzQ2MDkwMTAxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Детские молочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/23732930-yogurt-pitievoy-detskiy-agusha-klubnika-banan-2-7-s-8-mesyatsev-180-ml-4bcee54",
+      "external_id": "23732930",
+      "name": "Йогурт питьевой детский Агуша клубника-банан 2,7% с 8 месяцев 180 мл",
+      "price_line": "53,32 ₽ за 180 г · С 8 месяцев",
+      "composition": "молоко нормализованное, сахар, вода, пюре клубничное концентрированное, пюре банановое, ароматизаторы натуральные, крахмал кукурузный (а), загуститель – пектины (в), сок из красной свеклы концентрированный, сок лимонный концентрированный, закваска, пробиотические микроорганизмы – бифидобактерии. - при использовании соответствующего компонента в маркировке указываются буквы а или в, или ав",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Йогурт",
+        "Вид йогурта": "Питьевой",
+        "Вкус/Добавки": "Клубника, Банан",
+        "Жирность": "2,7 %",
+        "Вес": "180.0 г",
+        "Тип сырья": "Коровье",
+        "Способ изготовления": "Резервуарный",
+        "Возраст ребенка": "С 8 мес",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "21 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "12 ч"
+      },
+      "description": "Питьевой йогурт Агуша Клубника-Банан дополнит и расширит рацион малыша с 8 месяцев: он сочетает вкус фруктов и ягод с пользой кисломолочного продукта. Этот детский йогурт произведен с использованием живой закваски из кисломолочных бактерий (Streptococcus thermophilus и Lactobacillus bulgaricus) и обогащен пробиотическими бифидобактериями, которые важны для комфортного пищеварения. Помимо йогурта Агуша предлагает творог, кефир, ряженку – это тоже важная часть рациона подрастающего малыша. - 100% натуральные ингредиенты - Cделано из отборного молока - С пробиотиком для комфортного пищеварения - Источник белка и кальция для крепких косточек и здорового роста малыша - Без сухого молока и заменителей молочного жира - Без добавления консервантов, искусственных ароматизаторов, красителей.",
+      "collections_line": "В подборках Вес, гр: 101 - 200Особенности: БЗМЖВид йогурта: ПитьевойВозраст ребёнка: С 8 месБренд: АгушаКалорийность на 100 гр, ккал: До 99Тип продукта: ЙогуртТип сырья: Коровье молокоДобавки: БананВид упаковки: Пластиковая бутылка",
+      "reviews_summary": {
+        "rating_value": null,
+        "review_count": null,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2024-04-03",
+          "text": "Стабильное качество, ребенок пьет каждый день",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzNzMyOTMwL29yaWdpbmFsLzEvMjAyNi0wNC0yOCUyMDA5JTNBMDIlM0E0OS40NDk4NTElMkIwMCUzQTAwLzIzNzMyOTMwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Детские молочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19414067-biolakt-tema-s-yablokom-i-grushey-s-8-mes-bzmzh-ohlazhdennyy-206-g",
+      "external_id": "19414067",
+      "name": "Биолакт «Тема» с яблоком и грушей с 8 мес БЗМЖ охлажденный 206 г",
+      "price_line": "49,90 ₽ за 206 г · С 8 месяцев",
+      "composition": "Нормализованное молоко, наполнитель (вода, сахар, пюре яблока концентрированное, пюре груши концентрированное, загуститель - пектины, натуральные ароматизаторы, лимонный сок концентрированный), закваска из термофильных молочнокислых стрептококков (Streptococcus thermophilus) и молочнокислых ацидофильных палочек (Lactobacillus acidophilus).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Биолакт",
+        "Жирность": "3 %",
+        "Тип сырья": "Коровье",
+        "Вкус/Добавки": "Яблоко, Груша",
+        "Вес": "206.0 г",
+        "Способ обработки": "Резервуарный",
+        "Возраст ребенка": "С 8 мес",
+        "Объем": "206.0 мл",
+        "Вид упаковки": "Картонная коробка",
+        "Примечание к составу": "Может содержать следы глютена, соевого лецитина, орехов, яйца куриного.",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "1 мес",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Детский биолакт «Тёма» с яблоком и грушей - вкусный кисломолочный продукт для питания детей старше 8 месяцев. Содержит лактобактерии L.ACIDOPHILUS, полезные для пищеварения. * Натуральные ингредиенты * Яблоки для этого биолакта привозят из солнечной Кубани, а груши - из ЮАР, где они растут круглый год * Производится из свежего молока, которое каждый день привозят с местных ферм. * Проходит строгий контроль качества на всех этапах производства.",
+      "collections_line": "В подборках Возраст ребёнка: С 8 месБренд: ТемаВид упаковки: КартоннаяВес, гр: 201 - 300Тип продукта: БиолактКалорийность на 100 гр, ккал: До 99Объём, л: До 0,33Тип сырья: Коровье молокоОсобенности: БЗМЖДобавки: Груша",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Андрей",
+          "date": "2023-12-27",
+          "text": "Отлично спасибо ребёнок доволен покупкой рекомендую всегда покупаю 👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NDE0MDY3L29yaWdpbmFsLzEvMjAyNS0xMi0xOSUyMDA4JTNBNDQlM0ExNi4yMDA4NDclMkIwMCUzQTAwLzE5NDE0MDY3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Детские молочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/18948025-yogurt-detskiy-rastishka-klubnika-drazhe-s-3-let-3-bzmzh-115-g",
+      "external_id": "18948025",
+      "name": "Йогурт детский Растишка клубника-драже с 3 лет 3% БЗМЖ 115 г",
+      "price_line": "62,99 ₽ за 115 г · С 3 лет",
+      "composition": "Состав йогурта: молоко нормализованное, наполнитель (вода, концентрированное клубничное пюре, крахмал кукурузный, кальций (кальция цитрат), концентрированный сок красной свеклы, концентрированный сок лимона, натуральные ароматизаторы, краситель – экстракт паприки, витамин Д3), сахар, йогуртовая закваска. Может содержать следы глютена и орехов. Состав драже: шоколад молочный (сахар; масло какао; какао тертое; молоко сухое цельное; сухая молочная сыворотка; жир молочный обезвоженный; эмульгатор – лецитины (из сои); натуральный ароматизатор), экструзионный продукт (мука рисовая, мука пшеничная, сахар, соль), шоколад белый (сахар; масло какао; молоко сухое цельное; сыворотка сухая молочная; эмульгатор – лецитины (из сои), натуральный ароматизатор), комплексная пищевая добавка (содержит стабилизатор – гуммиарабик).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Йогурт",
+        "Вид йогурта": "Ложковый",
+        "Вкус/Добавки": "Драже, Клубника",
+        "Жирность": "3 %",
+        "Вес": "115.0 г",
+        "Тип сырья": "Коровье",
+        "Способ изготовления": "Резервуарный",
+        "Возраст ребенка": "С 3 лет",
+        "Вид упаковки": "Пластиковый стакан",
+        "Примечание к составу": "Может содержать следы глютена и орехов.",
+        "Условия хранения": "При температуре не выше +5°С",
+        "Срок хранения": "35 сут"
+      },
+      "description": "Йогурт, обогащенный кальцием и витамином Д3, с клубникой, для питания детей дошкольного и школьного возраста , с массовой долей жира 3,0 % и со злаковым драже в белом и молочном шоколаде.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: До 99Тип продукта: ЙогуртВид йогурта: ЛожковыйВозраст ребёнка: С 3 летВид упаковки: Пластиковый стаканВес, гр: 101 - 200Тип сырья: Коровье молокоОсобенности: БЗМЖДобавки: ДражеБренд: Растишка",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4OTQ4MDI1L29yaWdpbmFsLzEvMjAyNi0wNC0wOCUyMDA5JTNBMDclM0E0OS4xNDAzOTklMkIwMCUzQTAwLzE4OTQ4MDI1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Детские молочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/18824678-tvorog-detskiy-agusha-klassicheskiy-s-6-mesyatsev-4-5-bzmzh-50-g-9fe274d",
+      "external_id": "18824678",
+      "name": "Творог детский Агуша Классический с 6 месяцев 4,5% БЗМЖ 50 г",
+      "price_line": "32,90 ₽ за 50 г · С 6 месяцев",
+      "composition": "Молоко нормализованное, закваска",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Творог",
+        "Вид творога": "Мягкий",
+        "Жирность": "4,5 %",
+        "Тип сырья": "Коровье",
+        "Вес": "50.0 г",
+        "Вкус/Добавки": "Без добавок",
+        "Сырье": "Нормализованное молоко",
+        "Возраст ребенка": "С 6 мес",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "при температуре от +2 °С до +6 °С. Продукт во вскрытой упаковке хранению не подлежит.",
+        "Срок хранения": "27 сут"
+      },
+      "description": "Натуральный классический детский творог «Агуша» без добавления консервантов и сухого молока разработан в качестве кисломолочного детского питания с 6 месяцев. В 50г мягкого творожка «Агуша» содержится 10% суточной нормы кальция и 4.1% - витамина К2, которые так нужны, чтобы у малыша формировались крепкие зубы и косточки. Используем отборное молоко с проверенных ферм, контролируем качество на всех этапах производства.",
+      "collections_line": "В подборках Особенности: БЗМЖДобавки: Без добавокВид упаковки: КонтейнерВес, гр: До 50Возраст ребёнка: С 6 месБренд: АгушаКалорийность на 100 гр, ккал: До 99Тип продукта: ТворогТип сырья: Коровье молоко",
+      "reviews_summary": {
+        "rating_value": 3.7,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2024-12-25",
+          "text": "Прекрасный творог, без добавок. Лучший на рынке. Всегда детям такой беру.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-03-04",
+          "text": "Заказывала сладкий привезли этот,можно было бы и с другим вкусом положить,но сладкий.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4ODI0Njc4L29yaWdpbmFsLzEvMjAyNi0wMy0wNCUyMDE0JTNBMjglM0EyMC45MTMwMTglMkIwMCUzQTAwLzE4ODI0Njc4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Детские молочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22804-yogurt-detskiy-rastishka-yabloko-grusha-pechenie-shokolad-s-3-let-3-bzmzh-118-g-06d26e9",
+      "external_id": "22804",
+      "name": "Йогурт детский Растишка яблоко-груша-печенье-шоколад с 3 лет 3% БЗМЖ 118 г",
+      "price_line": "61,90 ₽ за 118 г · С 3 лет",
+      "composition": "Состав йогурта: молоко нормализованное, наполнитель (вода, концентрированное пюре яблока, кукурузный крахмал, концентрированное пюре груши, кальций (кальция цитрат), концентрированный сок лимона, натуральные ароматизаторы, краситель – экстракт паприки, витамин Д3), сахар, йогуртовая закваска. Может содержать следы глютена и орехов. Состав печенья: печенье (мука пшеничная; сахар; масло сливочное; инвертный сироп; молоко сухое обезжиренное; разрыхлители – гидрокарбонат аммония, гидрокарбонат натрия; эмульгатор – лецитины (из сои); соль; натуральный ароматизатор), белый шоколад (сахар, какао-масло, молоко сухое обезжиренное, обезвоженный молочный жир, молоко цельное сухое, эмульгатор – лецитины (из сои)), розовый шоколад (белый шоколад, натуральный ароматизатор, краситель – кармины), комплексная пищевая добавка (содержит стабилизатор – гуммиарабик, регулятор кислотности – лимонная кислота).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Йогурт",
+        "Вид йогурта": "Ложковый",
+        "Вкус/Добавки": "Печенье, Яблоко, Груша",
+        "Жирность": "3 %",
+        "Вес": "118.0 г",
+        "Тип сырья": "Коровье",
+        "Способ изготовления": "Резервуарный",
+        "Возраст ребенка": "С 3 лет",
+        "Вид упаковки": "Пластиковый стакан",
+        "Примечание к составу": "Может содержать следы глютена и орехов.",
+        "Условия хранения": "При температуре не выше +5°С",
+        "Срок хранения": "35 сут",
+        "Условия хранения 2": "После вскрытия упаковки продукт не хранить"
+      },
+      "description": "Йогурт Растишка яблоко-груша с печеньем в шоколаде рекомендуется для детей старше 3х лет. В продукте только натуральные ингредиенты плюс кальций и витамин D3, необходимые для здорового роста и развития малыша. Печенье сделано из пшеничной муки и покрыто сверху белым и розовым шоколадом (топпер под крышечкой). Необычный формат позволяет детям самим решать, смешивать йогурт с печеньем или есть отдельно.",
+      "collections_line": "В подборках Добавки: ГрушаВид упаковки: Пластиковый стаканКалорийность на 100 гр, ккал: До 99Вид йогурта: ЛожковыйВозраст ребёнка: С 3 летБренд: РастишкаВес, гр: 101 - 200Тип продукта: ЙогуртТип сырья: Коровье молокоОсобенности: БЗМЖ",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Алена",
+          "date": "2023-06-26",
+          "text": "Ребенок обожает этот йогурт. Вкусный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyODA0L29yaWdpbmFsLzEvMjAyNi0wNC0wOCUyMDE0JTNBNTElM0E1OC41NDEwNTglMkIwMCUzQTAwLzIyODA0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Детские молочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15250487-yogurt-pitievoy-frutonyanya-malina-s-8-mesyatsev-2-5-bzmzh-200-g-669aebe",
+      "external_id": "15250487",
+      "name": "Йогурт питьевой ФрутоНяня малина с 8 месяцев 2,5% БЗМЖ 200 г",
+      "price_line": "74,99 ₽ за 200 г · С 8 месяцев",
+      "composition": "Молоко нормализованное, фруктовый наполнитель Малина (сахар, вода, пюре малиновое концентрированное, загустители: крахмал кукурузный, пектин, сок лимонный концентрированный, сок черной моркови концентрированный, натуральный ароматизатор Малина), пребиотики - инулин (пищевые волокна), молоко сухое обезжиренное, закваска молочнокислых микроорганизмов, пробиотическая культура - бифидобактерии.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Йогурт",
+        "Вид йогурта": "Питьевой",
+        "Вкус/Добавки": "Малина",
+        "Жирность": "2,5 %",
+        "Вес": "200.0 г",
+        "Тип сырья": "Коровье",
+        "Способ изготовления": "Резервуарный",
+        "Возраст ребенка": "С 8 мес",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Аннотация к содержанию углеводов": "в том числе сахарозы 5,5 г",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "19 сут"
+      },
+      "description": "Содержит пробиотик и пребиотик: для правильного пищеварения и поддержки иммунитета. Добавлено натуральное ягодное пюре для правильного формирования вкусовых привычек. Источник белка для роста и развития малыша. Содержит кальций для крепких костей.",
+      "collections_line": "В подборках Возраст ребёнка: С 8 месБренд: ФрутоНяняВид упаковки: Пластиковая бутылкаТип продукта: ЙогуртОсобенности: БЗМЖДобавки: МалинаКалорийность на 100 гр, ккал: До 99Вес, гр: 101 - 200Тип сырья: Коровье молокоВид йогурта: Питьевой",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjUwNDg3L29yaWdpbmFsLzEvMjAyNS0wOS0yNSUyMDEyJTNBMzYlM0E1MC43ODAxNzUlMkIwMCUzQTAwLzE1MjUwNDg3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Детские молочные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

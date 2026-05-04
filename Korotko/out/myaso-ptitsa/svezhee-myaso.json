@@ -1,0 +1,1419 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/svezhee-myaso",
+    "fetched_at": "2026-05-04T03:50:04.534685+00:00"
+  },
+  "section": {
+    "slug": "myaso-ptitsa",
+    "name": "Мясо, птица"
+  },
+  "category": {
+    "slug": "svezhee-myaso",
+    "name": "Собственное производство",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Мясо, птица",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Собственное производство"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/15008844-lopatka-svinaya-bez-kosti-ohlazhdennaya-fd97cc8",
+      "external_id": "15008844",
+      "name": "Лопатка свиная без кости охлажденная",
+      "price_text": "Цена без скидки за 1 кг463,19 ₽Цена со скидкой за 1 кг259,99 ₽",
+      "old_price_text": "Цена со скидкой за 1 кг259,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDA4ODQ0L29yaWdpbmFsLzEvMjAyNC0wMS0xMlQwNyUzQTMxJTNBMTMuNDczMzAzJTJCMDAlM0EwMC8xNTAwODg0NF8xLmpwZw==.avif",
+      "card_text": "3,4\n262\nСкидка\n-44%\nЛопатка свиная без кости охлажденная\n259,99 ₽ за 1 кг\nЦена без скидки за 1 кг\n463,19 ₽\nЦена со скидкой за 1 кг\n259,99 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/70365-golen-kurinaya-ohlazhdennaya-1-kg-00bf732",
+      "external_id": "70365",
+      "name": "Голень куриная охлажденная ~1 кг",
+      "price_text": "Цена без скидки за 1 шт.368,49 ₽Цена со скидкой за 1 шт.239,99 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.239,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzcwMzY1L29yaWdpbmFsLzEvMjAyMi0wOC0yMlQyMiUzQTEyJTNBMzYuNjA2MDAwJTJCMDAlM0EwMC83MDM2NV8xLmpwZw==.avif",
+      "card_text": "4,6\n16\nСкидка\n-35%\nГолень куриная охлажденная ~1 кг\n1 кг\nЦена без скидки за 1 шт.\n368,49 ₽\nЦена со скидкой за 1 шт.\n239,99 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/70367-bedro-kurinoe-na-kosti-s-kozhey-ohlazhdennoe-1-kg-29ffe63",
+      "external_id": "70367",
+      "name": "Бедро куриное на кости с кожей охлажденное ~1 кг",
+      "price_text": "Цена без скидки за 1 шт.305,29 ₽Цена со скидкой за 1 шт.209,99 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.209,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzcwMzY3L29yaWdpbmFsLzEvMjAyMi0wOC0yMlQyMiUzQTU2JTNBMzguODk3MDAwJTJCMDAlM0EwMC83MDM2N18xLmpwZw==.avif",
+      "card_text": "3,7\n16\nСкидка\n-31%\nБедро куриное на кости с кожей охлажденное ~1 кг\n1 кг\nЦена без скидки за 1 шт.\n305,29 ₽\nЦена со скидкой за 1 шт.\n209,99 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/93165-vyrezka-svinaya-bez-kosti-kategorii-a-ohlazhdennaya-700-g-871700c",
+      "external_id": "93165",
+      "name": "Вырезка свиная без кости категории А охлажденная ~700 г",
+      "price_text": "Цена без скидки за 1 шт.460,52 ₽Цена со скидкой за 1 шт.384,99 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.384,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzkzMTY1L29yaWdpbmFsLzEvMjAyMi0wOC0yM1QyMyUzQTI2JTNBNTQuODc4MDAwJTJCMDAlM0EwMC85MzE2NV8xLmpwZw==.avif",
+      "card_text": "4,7\n59\nСкидка\n-16%\nВырезка свиная без кости категории А охлажденная ~700 г\n700 г\nЦена без скидки за 1 шт.\n460,52 ₽\nЦена со скидкой за 1 шт.\n384,99 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/21336404-file-bedra-indeyki-ohlazhdennoe-ec5d233",
+      "external_id": "21336404",
+      "name": "Филе бедра индейки охлажденное",
+      "price_text": "Цена без скидки за 1 кг736,84 ₽Цена со скидкой за 1 кг589,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 кг589,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxMzM2NDA0L29yaWdpbmFsLzEvMjAyMi0xMi0xM1QxMiUzQTQ3JTNBMjIuMzEwMjcyJTJCMDAlM0EwMC8yMTMzNjQwNF8xLmpwZw==.avif",
+      "card_text": "4,6\n65\nСкидка\n-20%\nФиле бедра индейки охлажденное\n589,00 ₽ за 1 кг\nЦена без скидки за 1 кг\n736,84 ₽\nЦена со скидкой за 1 кг\n589,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1486324-pechen-govyazh-ya-ohlazhdennaya-iz-zamorozhennogo-syr-ya-1-kg-ca20ec4",
+      "external_id": "1486324",
+      "name": "Печень говяжья охлажденная из замороженного сырья ~1 кг",
+      "price_text": "Цена за 1 кг252,65 ₽",
+      "old_price_text": "Цена за 1 кг252,65 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0ODYzMjQvb3JpZ2luYWwvMS8yMDIzLTA4LTMxVDEyJTNBMTclM0EyOS42NTMwMTIlMkIwMCUzQTAwLzE0ODYzMjRfMS5qcGc=.avif",
+      "card_text": "4\n18\nПечень говяжья охлажденная из замороженного сырья ~1 кг\n505,29 ₽ за 1 кг\nЦена за 1 кг\n252,65 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/927988-sheya-svinaya-bez-kosti-lenta-ohlazhdennaya-43febb1",
+      "external_id": "927988",
+      "name": "Шея свиная без кости Лента охлажденная",
+      "price_text": "Цена без скидки за 1 кг705,26 ₽Цена со скидкой за 1 кг499,99 ₽",
+      "old_price_text": "Цена со скидкой за 1 кг499,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzkyNzk4OC9vcmlnaW5hbC8xLzIwMjUtMDMtMzElMjAxMCUzQTAxJTNBMjMuNTA1MTQ5JTJCMDAlM0EwMC85Mjc5ODhfMS5qcGc=.avif",
+      "card_text": "4,3\n106\nСкидка\n-29%\nШея свиная без кости Лента охлажденная\n499,99 ₽ за 1 кг\nЦена без скидки за 1 кг\n705,26 ₽\nЦена со скидкой за 1 кг\n499,99 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1107188-shashlyk-svinoy-iz-okoroka-delikatesnyy-beskostnyy-v-mayoneze-ohlazhdennyy-512ee3c",
+      "external_id": "1107188",
+      "name": "Шашлык свиной из окорока Деликатесный бескостный в майонезе...",
+      "price_text": "Цена без скидки за 1 кг515,79 ₽Цена со скидкой за 1 кг289,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 кг289,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMDcxODgvb3JpZ2luYWwvMS8yMDIzLTEwLTA0VDA3JTNBMTklM0E0OS45MTMxODglMkIwMCUzQTAwLzExMDcxODhfMS5qcGc=.avif",
+      "card_text": "3,9\n30\nСкидка\n-44%\nШашлык свиной из окорока Деликатесный бескостный в майонезе...\n289,00 ₽ за 1 кг\nЦена без скидки за 1 кг\n515,79 ₽\nЦена со скидкой за 1 кг\n289,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1316213-karbonad-svinoy-bez-kosti-ohlazhdennyy-2-5-kg-dbdbecd",
+      "external_id": "1316213",
+      "name": "Карбонад свиной без кости охлажденный ~2,5 кг",
+      "price_text": "Цена без скидки за 1 шт.1 315,98 ₽Цена со скидкой за 1 шт.924,98 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.924,98 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzMTYyMTMvb3JpZ2luYWwvMS8yMDI1LTA0LTIwVDA2JTNBMzYlM0EzOS44MzIyODAlMkIwMCUzQTAwLzEzMTYyMTNfMS5wbmc=.avif",
+      "card_text": "4,2\n69\nСкидка\n-30%\nКарбонад свиной без кости охлажденный ~2,5 кг\n2,5 кг\nЦена без скидки за 1 шт.\n1 315,98 ₽\nЦена со скидкой за 1 шт.\n924,98 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1558902-kotleta-iz-svinogo-okoroka-bez-kosti-portsionnyy-ohlazhdennyy-41230a3",
+      "external_id": "1558902",
+      "name": "Котлета из свиного окорока без кости порционный охлажденный",
+      "price_text": "Цена без скидки за 1 кг515,79 ₽Цена со скидкой за 1 кг329,99 ₽",
+      "old_price_text": "Цена со скидкой за 1 кг329,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NTg5MDIvb3JpZ2luYWwvMS8yMDI1LTA2LTMwJTIwMDklM0EzNiUzQTM0LjUyMzc5MCUyQjAwJTNBMDAvMTU1ODkwMl8xLmpwZw==.avif",
+      "card_text": "4,2\n17\nСкидка\n-36%\nКотлета из свиного окорока без кости порционный охлажденный\n329,99 ₽ за 1 кг\nЦена без скидки за 1 кг\n515,79 ₽\nЦена со скидкой за 1 кг\n329,99 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/83860-tushka-kuritsy-ohlazhdennaya-2-4-kg-80b8566",
+      "external_id": "83860",
+      "name": "Тушка курицы охлажденная ~2,4 кг",
+      "price_text": "Цена без скидки за 1 шт.682,30 ₽Цена со скидкой за 1 шт.515,98 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.515,98 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzgzODYwL29yaWdpbmFsLzEvMjAyMi0wOC0yMlQxMyUzQTUyJTNBNTUuMTUyMDAwJTJCMDAlM0EwMC84Mzg2MF8xLmpwZw==.avif",
+      "card_text": "4,4\n25\nСкидка\n-24%\nТушка курицы охлажденная ~2,4 кг\n2,4 кг\nЦена без скидки за 1 шт.\n682,30 ₽\nЦена со скидкой за 1 шт.\n515,98 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/17501133-govyadina-dlya-bul-ona-bez-kosti-ohlazhdennaya",
+      "external_id": "17501133",
+      "name": "Говядина для бульона без кости охлажденная",
+      "price_text": "Цена без скидки за 1 кг526,35 ₽Цена со скидкой за 1 кг430,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 кг430,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3NTAxMTMzL29yaWdpbmFsLzEvMjAyMy0xMS0yMFQxNSUzQTM2JTNBMzguMTIxNDQ0JTJCMDAlM0EwMC8xNzUwMTEzM18xLmpwZw==.avif",
+      "card_text": "3,6\n22\nСкидка\n-18%\nГовядина для бульона без кости охлажденная\n859,99 ₽ за 1 кг\nЦена без скидки за 1 кг\n526,35 ₽\nЦена со скидкой за 1 кг\n430,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/93026-farsh-svino-govyazhiy-lenta-domashniy-ohlazhdennyy-1-kg",
+      "external_id": "93026",
+      "name": "Фарш свино-говяжий Лента Домашний охлажденный ~1 кг",
+      "price_text": "Цена без скидки за 1 шт.705,29 ₽Цена со скидкой за 1 шт.599,99 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.599,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzkzMDI2L29yaWdpbmFsLzEvMjAyMy0xMC0wNVQwNyUzQTM5JTNBNDIuOTU3MDE1JTJCMDAlM0EwMC85MzAyNl8xLmpwZw==.avif",
+      "card_text": "3,4\n33\nСкидка\n-15%\nФарш свино-говяжий Лента Домашний охлажденный ~1 кг\n1 000 г\nЦена без скидки за 1 шт.\n705,29 ₽\nЦена со скидкой за 1 шт.\n599,99 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/70030-sheya-govyazh-ya-bez-kosti-ohlazhdennaya-1-kg-915d92c",
+      "external_id": "70030",
+      "name": "Шея говяжья без кости охлажденная ~1 кг",
+      "price_text": "Цена без скидки за 1 шт.1 157,89 ₽Цена со скидкой за 1 шт.939,99 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.939,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzcwMDMwL29yaWdpbmFsLzEvMjAyMi0wOC0yMlQxNCUzQTAyJTNBMTEuODAzMDAwJTJCMDAlM0EwMC83MDAzMF8xLmpwZw==.avif",
+      "card_text": "2,5\n44\nСкидка\n-19%\nШея говяжья без кости охлажденная ~1 кг\n1 кг\nЦена без скидки за 1 шт.\n1 157,89 ₽\nЦена со скидкой за 1 шт.\n939,99 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1378189-kryl-ya-kurinye-v-marinade-barbekyu-ohlazhdennye-2ef79a4",
+      "external_id": "1378189",
+      "name": "Крылья куриные в маринаде Барбекю охлажденные",
+      "price_text": "Цена без скидки за 1 кг505,29 ₽Цена со скидкой за 1 кг359,99 ₽",
+      "old_price_text": "Цена со скидкой за 1 кг359,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNzgxODkvb3JpZ2luYWwvMS8yMDIyLTA4LTIzVDIxJTNBNDIlM0ExOC4yMTIwMDAlMkIwMCUzQTAwLzEzNzgxODlfMS5qcGc=.avif",
+      "card_text": "4,1\n11\nСкидка\n-29%\nКрылья куриные в маринаде Барбекю охлажденные\n359,99 ₽ за 1 кг\nЦена без скидки за 1 кг\n505,29 ₽\nЦена со скидкой за 1 кг\n359,99 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19950283-kupaty-kurinye-ohlazhdennye-1-kg",
+      "external_id": "19950283",
+      "name": "Купаты куриные охлажденные ~1 кг",
+      "price_text": "Цена без скидки за 1 шт.547,39 ₽Цена со скидкой за 1 шт.399,99 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.399,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5OTUwMjgzL29yaWdpbmFsLzEvMjAyMi0wOC0yM1QwOSUzQTU3JTNBMjEuMzQwMDAwJTJCMDAlM0EwMC8xOTk1MDI4M18xLmpwZw==.avif",
+      "card_text": "3,6\n9\nСкидка\n-27%\nКупаты куриные охлажденные ~1 кг\n1 кг\nЦена без скидки за 1 шт.\n547,39 ₽\nЦена со скидкой за 1 шт.\n399,99 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/93031-farsh-svinoy-lenta-ohlazhdennyy-1-kg",
+      "external_id": "93031",
+      "name": "Фарш свиной Лента охлажденный ~1 кг",
+      "price_text": "Цена без скидки за 1 шт.494,79 ₽Цена со скидкой за 1 шт.349,99 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.349,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzkzMDMxL29yaWdpbmFsLzEvMjAyMi0wOC0yM1QwMSUzQTM3JTNBMTUuNTk1MDAwJTJCMDAlM0EwMC85MzAzMV8xLnBuZw==.jpg",
+      "card_text": "3,7\n20\nСкидка\n-29%\nФарш свиной Лента охлажденный ~1 кг\n1 000 г\nЦена без скидки за 1 шт.\n494,79 ₽\nЦена со скидкой за 1 шт.\n349,99 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/15008844-lopatka-svinaya-bez-kosti-ohlazhdennaya-fd97cc8",
+      "external_id": "15008844",
+      "name": "Лопатка свиная без кости охлажденная",
+      "price_line": "259,99 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид мяса": "Свинина",
+        "Часть туши": "Лопатка",
+        "Структура": "Без кости",
+        "Режим хранения": "Охлажденные",
+        "Категория мясного продукта": "Категория А",
+        "Условия хранения": "при температуре +4(±2)°С",
+        "Срок хранения": "2 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Часть туши: ЛопаткаТип разделки: КрупнокусковоеБренд: Без брендаКалорийность на 100 гр, ккал: 301 - 400Тип продукта: МясоВид мяса: СвининаРежим хранения: В холодильнике",
+      "reviews_summary": {
+        "rating_value": 3.4,
+        "review_count": 262,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2026-04-05",
+          "text": "Всегда покупаю. Почему то сейчас не могу найти ..",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Маргарита",
+          "date": "2026-03-16",
+          "text": "Очень хорошее свежее мясо",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2026-02-19",
+          "text": "Жирновато, но настоящая лопатка не может быть без жира, самое главное, что она свежая, а при желании жиру можно найти применение.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDA4ODQ0L29yaWdpbmFsLzEvMjAyNC0wMS0xMlQwNyUzQTMxJTNBMTMuNDczMzAzJTJCMDAlM0EwMC8xNTAwODg0NF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Собственное производство"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/70365-golen-kurinaya-ohlazhdennaya-1-kg-00bf732",
+      "external_id": "70365",
+      "name": "Голень куриная охлажденная ~1 кг",
+      "price_line": "259,99 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид птицы": "Курица",
+        "Режим хранения": "Охлажденные",
+        "Часть туши": "Голень",
+        "Вес": "1.0 кг",
+        "Структура": "На кости, С кожей",
+        "Особенности": "Без ГМО, Без сои",
+        "Категория продукта": "Без категории",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "При температуре +4(±2)°C",
+        "Срок хранения": "8 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре +4(±2)°С",
+        "Срок хранения 2": "2 сут",
+        "Условия хранения 3": "При температуре не выше -18°C",
+        "Срок хранения 3": "6 мес"
+      },
+      "description": "В мясе курицы меньше соединительной ткани — коллагена, чем, например, в говяжьем. Именно мясо курицы является важным компонентом диетического питания при заболеваниях желудочно-кишечного тракта, сахарном диабете, ожирении, а также для профилактики и лечения сердечно-сосудистых недугов.",
+      "collections_line": "В подборках Вес, гр: 701 - 1000Вид мяса: КурицаТип разделки птицы: ГоленьВид упаковки: Без упаковкиТип продукта: Мясо птицыРежим хранения: В холодильникеЧасть туши: ГоленьБренд: Без бренда",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 16,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2024-07-02",
+          "text": "Всё отлично 👌",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-16",
+          "text": "Хорошие мясные ножки,без постороннего запаха",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2024-05-11",
+          "text": "Привезли крупные , хорошие голени",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzcwMzY1L29yaWdpbmFsLzEvMjAyMi0wOC0yMlQyMiUzQTEyJTNBMzYuNjA2MDAwJTJCMDAlM0EwMC83MDM2NV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Собственное производство"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/70367-bedro-kurinoe-na-kosti-s-kozhey-ohlazhdennoe-1-kg-29ffe63",
+      "external_id": "70367",
+      "name": "Бедро куриное на кости с кожей охлажденное ~1 кг",
+      "price_line": "259,99 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид птицы": "Курица",
+        "Режим хранения": "Охлажденные",
+        "Часть туши": "Бедро",
+        "Вес": "1.0 кг",
+        "Структура": "На кости, С кожей",
+        "Особенности": "Без ГМО, Без сои",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "При температуре +4(±2)°С",
+        "Срок хранения": "8 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре +4(±2)°С",
+        "Срок хранения 2": "2 сут",
+        "Условия хранения 3": "При температуре не выше -18°С",
+        "Срок хранения 3": "6 мес"
+      },
+      "description": "В мясе курицы меньше соединительной ткани — коллагена, чем, например, в говяжьем. Именно мясо курицы является важным компонентом диетического питания при заболеваниях желудочно-кишечного тракта, сахарном диабете, ожирении, а также для профилактики и лечения сердечно-сосудистых недугов.",
+      "collections_line": "В подборках Бренд: Без брендаВид упаковки: Без упаковкиТип продукта: Мясо птицыВес, гр: 701 - 1000Вид мяса: КурицаРежим хранения: В холодильникеЧасть туши: БедроКалорийность на 100 гр, ккал: 201 - 300Тип разделки птицы: Бедро",
+      "reviews_summary": {
+        "rating_value": 3.7,
+        "review_count": 16,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Анастасия",
+          "date": "2024-07-28",
+          "text": "Это не бедро, это спинка. Мясо почти нет, кусок хребта.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2024-07-24",
+          "text": "Не вкусные! Мясо после жарки розового цвета!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-28",
+          "text": "Мелкие,одна кожа да кости,перьев многовато",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzcwMzY3L29yaWdpbmFsLzEvMjAyMi0wOC0yMlQyMiUzQTU2JTNBMzguODk3MDAwJTJCMDAlM0EwMC83MDM2N18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Собственное производство"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/93165-vyrezka-svinaya-bez-kosti-kategorii-a-ohlazhdennaya-700-g-871700c",
+      "external_id": "93165",
+      "name": "Вырезка свиная без кости категории А охлажденная ~700 г",
+      "price_line": "259,99 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид мяса": "Свинина",
+        "Часть туши": "Вырезка",
+        "Структура": "Без кости",
+        "Вес": "700.0 г",
+        "Режим хранения": "Охлажденные",
+        "Категория мясного продукта": "Категория А",
+        "Особенности": "Без гормонов",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре от +2°С до +6°С",
+        "Срок хранения": "5 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид мяса: СвининаТип разделки: КрупнокусковоеВид упаковки: ПакетТип продукта: МясоКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 501 - 700Режим хранения: В холодильникеЧасть туши: ВырезкаБренд: Без бренда",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 59,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2023-11-05",
+          "text": "Всё супер",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2023-10-31",
+          "text": "Хорошее на вид, нужного цвета и размера, с минимальным количеством жирка, но почему-то совсем не пахнет мясом.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Екатерина",
+          "date": "2023-10-16",
+          "text": "Мясо свежее , мякое после жарки .",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzkzMTY1L29yaWdpbmFsLzEvMjAyMi0wOC0yM1QyMyUzQTI2JTNBNTQuODc4MDAwJTJCMDAlM0EwMC85MzE2NV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Собственное производство"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/21336404-file-bedra-indeyki-ohlazhdennoe-ec5d233",
+      "external_id": "21336404",
+      "name": "Филе бедра индейки охлажденное",
+      "price_line": "589,00 ₽ за 1 кг",
+      "composition": "Филе бедра индейки.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид птицы": "Индейка",
+        "Режим хранения": "Охлажденные",
+        "Часть туши": "Бедро",
+        "Структура": "Без кости, Без кожи",
+        "Особенности": "Без ГМО",
+        "Категория продукта": "Без категории",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "5 сут"
+      },
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxMzM2NDA0L29yaWdpbmFsLzEvMjAyMi0xMi0xM1QxMiUzQTQ3JTNBMjIuMzEwMjcyJTJCMDAlM0EwMC8yMTMzNjQwNF8xLmpwZw=="
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1486324-pechen-govyazh-ya-ohlazhdennaya-iz-zamorozhennogo-syr-ya-1-kg-ca20ec4",
+      "external_id": "1486324",
+      "name": "Печень говяжья охлажденная из замороженного сырья ~1 кг",
+      "price_line": "259,99 ₽ за 1 кг",
+      "composition": "Печень говяжья.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид субпродукта": "Печень",
+        "Вид мяса": "Говядина",
+        "Режим хранения": "Охлажденные",
+        "Вес": "1.0 кг",
+        "Вид упаковки": "Пакет",
+        "Примечание к составу": "Без ГМО",
+        "Условия хранения": "При температуре +4(±2)°С",
+        "Срок хранения": "3,0 сут",
+        "Условия хранения 2": "При температуре не выше -18°С",
+        "Срок хранения 2": "15 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: Без брендаТип продукта: СубпродуктыВес, гр: 701 - 1000Вид субпродукта: ПеченьВид упаковки: ПакетКалорийность на 100 гр, ккал: 100 - 200Вид мяса: ГовядинаРежим хранения: В холодильнике",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0ODYzMjQvb3JpZ2luYWwvMS8yMDIzLTA4LTMxVDEyJTNBMTclM0EyOS42NTMwMTIlMkIwMCUzQTAwLzE0ODYzMjRfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Собственное производство"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/927988-sheya-svinaya-bez-kosti-lenta-ohlazhdennaya-43febb1",
+      "external_id": "927988",
+      "name": "Шея свиная без кости Лента охлажденная",
+      "price_line": "259,99 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид мяса": "Свинина",
+        "Часть туши": "Шея",
+        "Структура": "Без кости",
+        "Режим хранения": "Охлажденные",
+        "Категория мясного продукта": "Категория Б",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "при температуре от 0°С до +4°С",
+        "Срок хранения": "15 сут",
+        "Условия хранения 2": "при температуре не выше -18°С",
+        "Срок хранения 2": "6 мес"
+      },
+      "description": "В ассортименте торговой сети Лента сотни наименований продовольственных товаров: хлебобулочные и кондитерские изделия, замороженные полуфабрикаты, печенье, кофе, подсолнечное масло, молочные продукты, колбасные изделия и многие другие товары.",
+      "collections_line": "В подборках Тип продукта: МясоКалорийность на 100 гр, ккал: 100 - 200Вид мяса: СвининаРежим хранения: В холодильникеТип разделки: КрупнокусковоеБренд: ЛентаВид упаковки: Без упаковкиТип разделки птицы: ШеяЧасть туши: Шея",
+      "reviews_summary": {
+        "rating_value": 4.3,
+        "review_count": 106,
+        "best_rating": 4,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2026-05-03",
+          "text": "жир с боков 1,5 см",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Екатерина",
+          "date": "2026-01-08",
+          "text": "Время от времени бывает не очень... А в основном хорошее мясо",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2025-12-14",
+          "text": "Много жира. Дополнительно положили какой-то обрезок с жиром и плёнками",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzkyNzk4OC9vcmlnaW5hbC8xLzIwMjUtMDMtMzElMjAxMCUzQTAxJTNBMjMuNTA1MTQ5JTJCMDAlM0EwMC85Mjc5ODhfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Собственное производство"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1107188-shashlyk-svinoy-iz-okoroka-delikatesnyy-beskostnyy-v-mayoneze-ohlazhdennyy-512ee3c",
+      "external_id": "1107188",
+      "name": "Шашлык свиной из окорока Деликатесный бескостный в майонезе охлажденный",
+      "price_line": "279,00 ₽ за 1 кг",
+      "composition": "Свинина, майонез, лук репчатый, петрушка, соль, соевый соус, перец черный молотый, вода, регулятор кислотности (Е262, Е331), антиокислитель Е301.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Шашлык",
+        "Вид мяса": "Свинина",
+        "Режим хранения": "Охлажденные",
+        "Обработка": "В маринаде",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "При температуре от -1,5°C до +6°C",
+        "Срок хранения": "1 сут"
+      },
+      "description": "В ассортименте торговой сети Лента сотни наименований продовольственных товаров: хлебобулочные и кондитерские изделия, замороженные полуфабрикаты, печенье, кофе, подсолнечное масло, молочные продукты, колбасные изделия и многие другие товары. Также в ассортименте представлено множество непродовольственных товаров, изготовленных по специальному заказу сети: одежда и обувь, автотовары, бытовая химия, товары для садоводства, канцелярия, бытовая техника. Все продовольственные товары, выпускаемые под собственными торговыми марками, производятся на предприятиях, проходящих технический аудит производства на соответствие мировым стандартам. Качество продуктов ежемесячно контролируется независимыми аккредитованными экспертными лабораториями.",
+      "collections_line": "В подборках Вид упаковки: Без упаковкиКалорийность на 100 гр, ккал: 301 - 400Вид мяса: СвининаВид полуфабриката: ШашлыкБренд: Без брендаРежим хранения: В холодильнике",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMDcxODgvb3JpZ2luYWwvMS8yMDIzLTEwLTA0VDA3JTNBMTklM0E0OS45MTMxODglMkIwMCUzQTAwLzExMDcxODhfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1316213-karbonad-svinoy-bez-kosti-ohlazhdennyy-2-5-kg-dbdbecd",
+      "external_id": "1316213",
+      "name": "Карбонад свиной без кости охлажденный ~2,5 кг",
+      "price_line": "949,98 ₽ за 2,5 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид мяса": "Свинина",
+        "Часть туши": "Карбонад",
+        "Структура": "Без кости",
+        "Вес": "2.5 кг",
+        "Режим хранения": "Охлажденные",
+        "Условия хранения": "при температуре +4(±2)°С",
+        "Срок хранения": "1 сут"
+      },
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzMTYyMTMvb3JpZ2luYWwvMS8yMDI1LTA0LTIwVDA2JTNBMzYlM0EzOS44MzIyODAlMkIwMCUzQTAwLzEzMTYyMTNfMS5wbmc="
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1558902-kotleta-iz-svinogo-okoroka-bez-kosti-portsionnyy-ohlazhdennyy-41230a3",
+      "external_id": "1558902",
+      "name": "Котлета из свиного окорока без кости порционный охлажденный",
+      "price_line": "259,99 ₽ за 1 кг",
+      "composition": "свинина.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид мяса": "Свинина",
+        "Часть туши": "Окорок",
+        "Структура": "Без кости",
+        "Режим хранения": "Охлажденные",
+        "Категория мясного продукта": "Категория Б",
+        "Вид упаковки": "Подложка",
+        "Примечание к составу": "ПОЛУФАБРИКАТ ИЗ СВИНИНЫ МЕЛКОКУСКОВОЙ (ПОРЦИОННЫЙ) БЕСКОСТНЫЙ КАТЕГОРИИ А. Дату и время изготовления смотри надополнительной этикетке. Перед употреблением довести до готовности.",
+        "Условия хранения": "при температуре +4(±2)°С",
+        "Срок хранения": "5 сут"
+      },
+      "description": "Котлета из свиного окорока станет полноценной основой для вкусного ужина или обеда. Подходит для обжаривания на сковороде, мангале, а также запекания в духовке. Котлеты быстро готовятся, но при этом сохраняют сочность и насыщенный аромат.",
+      "collections_line": "В подборках Режим хранения: В холодильникеЧасть туши: ОкорокБренд: Без брендаВид упаковки: ПодложкаТип продукта: МясоКалорийность на 100 гр, ккал: 201 - 300Вид мяса: Свинина",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 17,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юлия",
+          "date": "2024-03-13",
+          "text": "Мясо с \"душком\". Такой запашок не свежести.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2024-02-07",
+          "text": "Мясо серо -красного цвета, большая састь серая ,а края красные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Жозефина",
+          "date": "2024-01-24",
+          "text": "Хорошая свинина, если попасть по акции, так еще и дешево. Куски очень и очень приличные, сала мало, рекомендую.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NTg5MDIvb3JpZ2luYWwvMS8yMDI1LTA2LTMwJTIwMDklM0EzNiUzQTM0LjUyMzc5MCUyQjAwJTNBMDAvMTU1ODkwMl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Собственное производство"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/83860-tushka-kuritsy-ohlazhdennaya-2-4-kg-80b8566",
+      "external_id": "83860",
+      "name": "Тушка курицы охлажденная ~2,4 кг",
+      "price_line": "259,99 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид птицы": "Курица",
+        "Режим хранения": "Охлажденные",
+        "Часть туши": "Тушка",
+        "Вес": "2.4 кг",
+        "Структура": "На кости, С кожей",
+        "Особенности": "Без ГМО, Без сои",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "При температуре +4(±2)°С",
+        "Срок хранения": "8 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре +4(±2)°С",
+        "Срок хранения 2": "2 сут",
+        "Условия хранения 3": "При температуре не выше -18°С",
+        "Срок хранения 3": "6 мес"
+      },
+      "description": "В мясе курицы меньше соединительной ткани — коллагена, чем, например, в говяжьем. Именно мясо курицы является важным компонентом диетического питания при заболеваниях желудочно-кишечного тракта, сахарном диабете, ожирении, а также для профилактики и лечения сердечно-сосудистых недугов.",
+      "collections_line": "В подборках Тип продукта: Мясо птицыКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 2001 - 3000Вид мяса: КурицаРежим хранения: В холодильникеВид упаковки: Без упаковкиТип разделки птицы: ТушкаЧасть туши: ТушкаБренд: Без бренда",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 25,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2024-06-06",
+          "text": "Брала уже несколько раз и привозят хорошую курицу Димитровград Хотелось бы подешевле, очень дорогая",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2024-05-11",
+          "text": "Крупные, но плохо почистяны и много шкуры",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александр",
+          "date": "2024-03-26",
+          "text": "Воняла , склизкая и непонятно чем под кожей напичкана",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzgzODYwL29yaWdpbmFsLzEvMjAyMi0wOC0yMlQxMyUzQTUyJTNBNTUuMTUyMDAwJTJCMDAlM0EwMC84Mzg2MF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Собственное производство"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/17501133-govyadina-dlya-bul-ona-bez-kosti-ohlazhdennaya",
+      "external_id": "17501133",
+      "name": "Говядина для бульона без кости охлажденная",
+      "price_line": "259,99 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид субпродукта": "Суповой набор",
+        "Вид мяса": "Говядина",
+        "Режим хранения": "Охлажденные",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "при температуре +4(±2)°С",
+        "Срок хранения": "2 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: Без упаковкиТип продукта: СубпродуктыКалорийность на 100 гр, ккал: 100 - 200Вид мяса: ГовядинаРежим хранения: В холодильникеБренд: Без брендаВид субпродукта: Суповой набор",
+      "reviews_summary": {
+        "rating_value": 3,
+        "review_count": 62,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2024-07-04",
+          "text": "Много жилок",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-14",
+          "text": "Мясо очень хорошее 👍 без жира что конечно же порадовало. Беру не только для супа, но и для консервов. 🥫",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-13",
+          "text": "Ужасное мясо , все в жилах . Не брать",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3NTAxMTMzL29yaWdpbmFsLzEvMjAyMy0xMS0yMFQxNSUzQTM2JTNBMzguMTIxNDQ0JTJCMDAlM0EwMC8xNzUwMTEzM18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Собственное производство"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/93026-farsh-svino-govyazhiy-lenta-domashniy-ohlazhdennyy-1-kg",
+      "external_id": "93026",
+      "name": "Фарш свино-говяжий Лента Домашний охлажденный ~1 кг",
+      "price_line": "589,99 ₽ за 1 000 г",
+      "composition": "Свинина, говядина.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Фарш",
+        "Вид мяса": "Говядина, Свинина",
+        "Режим хранения": "Охлажденные",
+        "Вес": "1000.0 г",
+        "Обработка": "Рубленые",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "При температуре от -1°С до +4°С",
+        "Срок хранения": "1 сут"
+      },
+      "description": "Лента — ведущий многоформатный продуктовый ритейлер в России. Компания развивает форматы гипермаркетов, супермаркетов, а также недавно запустила новый формат магазинов у дома под брендом Мини Лента.",
+      "collections_line": "В подборках Вид упаковки: Без упаковкиВид мяса: СвининаКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 701 - 1000Режим хранения: В холодильникеВид полуфабриката: ФаршБренд: Лента",
+      "reviews_summary": {
+        "rating_value": 3.4,
+        "review_count": 33,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "борисова",
+          "date": "2026-04-08",
+          "text": "В фарше много мелких крупинок костей Новосибирск",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2026-04-06",
+          "text": "Один жир и запах неприятный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Валерия",
+          "date": "2026-03-15",
+          "text": "Во время жарки фарш начал очень сильно пенится. Не рекомендую к покупке",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzkzMDI2L29yaWdpbmFsLzEvMjAyMy0xMC0wNVQwNyUzQTM5JTNBNDIuOTU3MDE1JTJCMDAlM0EwMC85MzAyNl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/70030-sheya-govyazh-ya-bez-kosti-ohlazhdennaya-1-kg-915d92c",
+      "external_id": "70030",
+      "name": "Шея говяжья без кости охлажденная ~1 кг",
+      "price_line": "259,99 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид мяса": "Говядина",
+        "Часть туши": "Шея",
+        "Структура": "Без кости",
+        "Вес": "1.0 кг",
+        "Режим хранения": "Охлажденные",
+        "Категория мясного продукта": "Категория Б",
+        "Особенности": "Без гормонов",
+        "Вид упаковки": "Вакуумная упаковка",
+        "Условия хранения": "при температуре от 0°C до +4°С",
+        "Срок хранения": "3 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид мяса: ГовядинаВид упаковки: ВакуумнаяТип продукта: МясоКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 701 - 1000Режим хранения: В холодильникеТип разделки птицы: ШеяЧасть туши: ШеяТип разделки: КрупнокусковоеБренд: Без бренда",
+      "reviews_summary": {
+        "rating_value": 1.8,
+        "review_count": 111,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2024-07-06",
+          "text": "Вместо мяса привезли комок пленок.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ярослава",
+          "date": "2024-06-27",
+          "text": "Непонятный обрезок мяса с жилами и сосудами, это ужас. Мясо до кучи не первой свежести. Больше в этом магазине ничего не заказываю.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-15",
+          "text": "Жаль нельзя выбрать минус в оценке! Отвратительное качество! Измените название! Это не шея!!!! Привезли пленки(как сопли) в которых немножечко мяса! Все сразу в помойку!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzcwMDMwL29yaWdpbmFsLzEvMjAyMi0wOC0yMlQxNCUzQTAyJTNBMTEuODAzMDAwJTJCMDAlM0EwMC83MDAzMF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Собственное производство"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1378189-kryl-ya-kurinye-v-marinade-barbekyu-ohlazhdennye-2ef79a4",
+      "external_id": "1378189",
+      "name": "Крылья куриные в маринаде Барбекю охлажденные",
+      "price_line": "494,79 ₽ за 1 кг",
+      "composition": "Цыпленок бройлера крылья 90%, маринад (вода, овощи, пряности, ароматизатор, копч., усилитель вкуса, Е621, регулятор кислотности Е331, Е500, Е262, антиокислитель, Е330, Е301, загуститель Е412, Е415 декстроза, соль).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Крыло",
+        "Вид мяса": "Курица",
+        "Режим хранения": "Охлажденные",
+        "Обработка": "В маринаде",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "2 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид полуфабриката: КрылоБренд: Без брендаВид упаковки: Без упаковкиКалорийность на 100 гр, ккал: 201 - 300Вид мяса: КурицаРежим хранения: В холодильнике",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNzgxODkvb3JpZ2luYWwvMS8yMDIyLTA4LTIzVDIxJTNBNDIlM0ExOC4yMTIwMDAlMkIwMCUzQTAwLzEzNzgxODlfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19950283-kupaty-kurinye-ohlazhdennye-1-kg",
+      "external_id": "19950283",
+      "name": "Купаты куриные охлажденные ~1 кг",
+      "price_line": "459,99 ₽ за 1 кг",
+      "composition": "Цыпленок, свинина, кожа куриная, лук, чеснок, укроп, соль, масло подсолнечное, перец красный, ароматизатор, красители, глюкоза, пажитник, кориандр, лук репчатый, сумах, семена кумина, майоран, экстракт сельдерея, мальтодекстрин, усилитель вкуса Е621, регулятор кислотности Е262, Е331, Е500, антиокислитель Е301, черева свиная.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Купаты",
+        "Вид мяса": "Курица, Свинина",
+        "Режим хранения": "Охлажденные",
+        "Вес": "1.0 кг",
+        "Обработка": "Рубленые",
+        "Вид упаковки": "Модифицированная",
+        "Примечание к составу": "Может содержать следы горчицы, злаков, соевого белка, орехов, молока и продуктов их переработки.",
+        "Условия хранения": "При температуре 0°С до +2°С",
+        "Срок хранения": "2 сут"
+      },
+      "description": "В ассортименте торговой сети Лента сотни наименований продовольственных товаров: хлебобулочные и кондитерские изделия, замороженные полуфабрикаты, печенье, кофе, подсолнечное масло, молочные продукты, колбасные изделия и многие другие товары. Также в ассортименте представлено множество непродовольственных товаров, изготовленных по специальному заказу сети: одежда и обувь, автотовары, бытовая химия, товары для садоводства, канцелярия, бытовая техника. Все продовольственные товары, выпускаемые под собственными торговыми марками, производятся на предприятиях, проходящих технический аудит производства на соответствие мировым стандартам. Качество продуктов ежемесячно контролируется независимыми аккредитованными экспертными лабораториями.",
+      "collections_line": "В подборках Режим хранения: В холодильникеБренд: Без брендаКалорийность на 100 гр, ккал: 201 - 300Вид полуфабриката: КупатыВид упаковки: МодифицированнаяВес, гр: 701 - 1000Вид мяса: Свинина",
+      "reviews_summary": {
+        "rating_value": 3.6,
+        "review_count": 9,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Алина",
+          "date": "2024-05-26",
+          "text": "Оболочка лопнула сразу. Содердимое оказалось пресной, разваливающейся жижой с костями.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2024-02-28",
+          "text": "Не вкусно!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Диляра",
+          "date": "2024-02-20",
+          "text": "Совсем не вкусные.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5OTUwMjgzL29yaWdpbmFsLzEvMjAyMi0wOC0yM1QwOSUzQTU3JTNBMjEuMzQwMDAwJTJCMDAlM0EwMC8xOTk1MDI4M18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/93031-farsh-svinoy-lenta-ohlazhdennyy-1-kg",
+      "external_id": "93031",
+      "name": "Фарш свиной Лента охлажденный ~1 кг",
+      "price_line": "494,73 ₽ за 1 000 г",
+      "composition": "Свинина.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Фарш",
+        "Вид мяса": "Свинина",
+        "Режим хранения": "Охлажденные",
+        "Вес": "1000.0 г",
+        "Обработка": "Рубленые",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "При температуре от -1°С до +4°С",
+        "Срок хранения": "1 сут"
+      },
+      "description": "Лента — ведущий многоформатный продуктовый ритейлер в России. Компания развивает форматы гипермаркетов, супермаркетов, а также недавно запустила новый формат магазинов у дома под брендом Мини Лента.",
+      "collections_line": "В подборках Вид упаковки: Без упаковкиВид мяса: СвининаРежим хранения: В холодильникеВид полуфабриката: ФаршБренд: ЛентаКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 701 - 1000",
+      "reviews_summary": {
+        "rating_value": 3.7,
+        "review_count": 20,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2026-04-25",
+          "text": "Рекомендую,фарш без воды,сухой и свежий.Курск",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Лариса",
+          "date": "2026-01-31",
+          "text": "Раньше был хороший фарш, а теперь стал очень жирный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ксения",
+          "date": "2025-10-04",
+          "text": "Очень жирный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzkzMDMxL29yaWdpbmFsLzEvMjAyMi0wOC0yM1QwMSUzQTM3JTNBMTUuNTk1MDAwJTJCMDAlM0EwMC85MzAzMV8xLnBuZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

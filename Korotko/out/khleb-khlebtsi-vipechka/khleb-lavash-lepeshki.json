@@ -1,0 +1,1492 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/khleb-lavash-lepeshki",
+    "fetched_at": "2026-05-04T11:26:36.430230+00:00"
+  },
+  "section": {
+    "slug": "khleb-khlebtsi-vipechka",
+    "name": "Хлеб, хлебцы, выпечка"
+  },
+  "category": {
+    "slug": "khleb-lavash-lepeshki",
+    "name": "Хлеб, лаваш, лепешки",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Хлеб, хлебцы, выпечка",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Хлеб, лаваш, лепешки"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/48452-baton-kolomenskiy-pshenichnyy-v-narezke-400-g-70d8238",
+      "external_id": "48452",
+      "name": "Батон Коломенский пшеничный в нарезке 400 г",
+      "price_text": "Цена без скидки за 1 шт.90,90 ₽Цена со скидкой за 1 шт.75,50 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.75,50 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4NDUyL29yaWdpbmFsLzEvMjAyNi0wNC0wMyUyMDA3JTNBNTklM0EwNi45NTYwMzUlMkIwMCUzQTAwLzQ4NDUyXzEuanBn.avif",
+      "card_text": "4,7\n16\nСкидка\n-17%\nБатон Коломенский пшеничный в нарезке 400 г\n400 г\nЦена без скидки за 1 шт.\n90,90 ₽\nЦена со скидкой за 1 шт.\n75,50 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19998-baton-cheremushki-nareznoy-pshenichnyy-v-narezke-400-g",
+      "external_id": "19998",
+      "name": "Батон Черемушки Нарезной пшеничный в нарезке 400 г",
+      "price_text": "Цена за 1 шт.72,90 ₽",
+      "old_price_text": "Цена за 1 шт.72,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5OTk4L29yaWdpbmFsLzEvMjAyNi0wNC0wMyUyMDA1JTNBNTglM0EzNi4wMjkzMjglMkIwMCUzQTAwLzE5OTk4XzEuanBn.avif",
+      "card_text": "5\n12\nБатон Черемушки Нарезной пшеничный в нарезке 400 г\n400 г\nЦена за 1 шт.\n72,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24108-hleb-rzhanoy-kray-rzhano-pshenichnyy-v-narezke-300-g",
+      "external_id": "24108",
+      "name": "Хлеб Ржаной край ржано-пшеничный в нарезке 300 г",
+      "price_text": "Цена без скидки за 1 шт.119,00 ₽Цена со скидкой за 1 шт.93,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.93,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MTA4L29yaWdpbmFsLzEvMjAyNi0wNC0yMyUyMDExJTNBMzglM0EwMi4wMjY3NTIlMkIwMCUzQTAwLzI0MTA4XzEuanBn.avif",
+      "card_text": "5\n6\nСкидка\n-21%\nХлеб Ржаной край ржано-пшеничный в нарезке 300 г\n300 г\nЦена без скидки за 1 шт.\n119,00 ₽\nЦена со скидкой за 1 шт.\n93,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19309012-chiabatta-rustik-pshenichnaya-290-g-2f46a27",
+      "external_id": "19309012",
+      "name": "Чиабатта Рустик пшеничная 290 г",
+      "price_text": "Цена за 1 шт.139,00 ₽",
+      "old_price_text": "Цена за 1 шт.139,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5MzA5MDEyL29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTQ5JTNBMzMuMDk3OTc4JTJCMDAlM0EwMC8xOTMwOTAxMl8xLmpwZw==.avif",
+      "card_text": "4,7\n28\nЧиабатта Рустик пшеничная 290 г\n290 г\nЦена за 1 шт.\n139,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/36977710-chiabatta-hlebnyy-dom-pshenichnaya-210-g-bd4e1fa",
+      "external_id": "36977710",
+      "name": "Чиабатта Хлебный Дом пшеничная 210 г",
+      "price_text": "Цена за 1 шт.76,90 ₽",
+      "old_price_text": "Цена за 1 шт.76,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2OTc3NzEwL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDE1JTNBMzklM0EyNC44NDU1MDIlMkIwMCUzQTAwLzM2OTc3NzEwXzEuanBn.avif",
+      "card_text": "мало оценок\n1\nЧиабатта Хлебный Дом пшеничная 210 г\n210 г\nЦена за 1 шт.\n76,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19309006-baget-izyskannyy-pshenichnyy-250-g-199770a",
+      "external_id": "19309006",
+      "name": "Багет Изысканный пшеничный 250 г",
+      "price_text": "Цена за 1 шт.98,90 ₽",
+      "old_price_text": "Цена за 1 шт.98,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5MzA5MDA2L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTQ5JTNBMzIuMDI5ODExJTJCMDAlM0EwMC8xOTMwOTAwNl8xLmpwZw==.avif",
+      "card_text": "4,6\n29\nБагет Изысканный пшеничный 250 г\n250 г\nЦена за 1 шт.\n98,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/36968532-baget-hlebnyy-dom-mini-110-g-05a2aa6",
+      "external_id": "36968532",
+      "name": "Багет Хлебный Дом мини 110 г",
+      "price_text": "Цена за 1 шт.28,90 ₽",
+      "old_price_text": "Цена за 1 шт.28,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2OTY4NTMyL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDE1JTNBMzklM0EyMC4yOTEwODQlMkIwMCUzQTAwLzM2OTY4NTMyXzEuanBn.avif",
+      "card_text": "мало оценок\nБагет Хлебный Дом мини 110 г\n110 г\nЦена за 1 шт.\n28,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/126082-hleb-vkusno-i-prosto-tostovyy-pshenichnyy-v-narezke-320-g-ccab3c2",
+      "external_id": "126082",
+      "name": "Хлеб Вкусно и Просто! Тостовый пшеничный в нарезке 320 г",
+      "price_text": "Цена за 1 шт.82,90 ₽",
+      "old_price_text": "Цена за 1 шт.82,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNjA4Mi9vcmlnaW5hbC8xLzIwMjYtMDQtMjglMjAxOCUzQTE4JTNBMjUuMzE4MTkyJTJCMDAlM0EwMC8xMjYwODJfMS5qcGc=.avif",
+      "card_text": "5\n4\nХлеб Вкусно и Просто! Тостовый пшеничный в нарезке 320 г\n320 г\nЦена за 1 шт.\n82,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/30515-lavash-vkusno-i-prosto-armyanskiy-tonkiy-pshenichnyy-bezdrozhzhevoy-90-g-h-4-sht-0a7fbe0",
+      "external_id": "30515",
+      "name": "Лаваш Вкусно и Просто! Армянский тонкий пшеничный...",
+      "price_text": "Цена без скидки за 1 шт.98,90 ₽Цена со скидкой за 1 шт.84,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.84,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwNTE1L29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDA4JTNBNDQlM0ExMy4xMDg0MDklMkIwMCUzQTAwLzMwNTE1XzEuanBn.avif",
+      "card_text": "4\n14\nСкидка\n-14%\nЛаваш Вкусно и Просто! Армянский тонкий пшеничный...\n360 г\nЦена без скидки за 1 шт.\n98,90 ₽\nЦена со скидкой за 1 шт.\n84,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/30018-hleb-kolomenskoe-rzhanoy-kray-zernovoy-rzhano-pshenichnyy-v-narezke-300-g",
+      "external_id": "30018",
+      "name": "Хлеб Коломенское Ржаной Край Зерновой ржано-пшеничный в...",
+      "price_text": "Цена без скидки за 1 шт.129,00 ₽Цена со скидкой за 1 шт.104,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.104,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwMDE4L29yaWdpbmFsLzEvMjAyNi0wNC0yOCUyMDE4JTNBMjAlM0EwMS43NTMwMTMlMkIwMCUzQTAwLzMwMDE4XzEuanBn.avif",
+      "card_text": "4,8\n12\nСкидка\n-19%\nХлеб Коломенское Ржаной Край Зерновой ржано-пшеничный в...\n300 г\nЦена без скидки за 1 шт.\n129,00 ₽\nЦена со скидкой за 1 шт.\n104,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24021-hleb-darnitskiy-formovoy-rzhano-pshenichnyy-narezka-700-g",
+      "external_id": "24021",
+      "name": "Хлеб Дарницкий формовой ржано-пшеничный нарезка 700 г",
+      "price_text": "Цена за 1 шт.63,90 ₽",
+      "old_price_text": "Цена за 1 шт.63,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MDIxL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTMxJTNBMzMuMzMxNTUzJTJCMDAlM0EwMC8yNDAyMV8xLmpwZw==.avif",
+      "card_text": "4,8\n12\nBMPL 5% от 3 шт\nХлеб Дарницкий формовой ржано-пшеничный нарезка 700 г\n700 г\nЦена за 1 шт.\n63,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22006218-hleb-kolomenskiy-pshenichnyy-v-narezke-200-g-3c50249",
+      "external_id": "22006218",
+      "name": "Хлеб Коломенский пшеничный в нарезке 200 г",
+      "price_text": "Цена за 1 шт.52,90 ₽",
+      "old_price_text": "Цена за 1 шт.52,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyMDA2MjE4L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTU3JTNBNTUuNzc5MTg2JTJCMDAlM0EwMC8yMjAwNjIxOF8xLmpwZw==.avif",
+      "card_text": "мало оценок\nХлеб Коломенский пшеничный в нарезке 200 г\n200 г\nЦена за 1 шт.\n52,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/110316-hleb-cheremushki-stolichnyy-rzhano-pshenichnyy-v-narezke-330-g-b85ef8b",
+      "external_id": "110316",
+      "name": "Хлеб Черемушки Столичный ржано-пшеничный в нарезке 330 г",
+      "price_text": "Цена за 1 шт.53,90 ₽",
+      "old_price_text": "Цена за 1 шт.53,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMDMxNi9vcmlnaW5hbC8xLzIwMjYtMDQtMjglMjAxOCUzQTE5JTNBNTEuMTY3Mjk4JTJCMDAlM0EwMC8xMTAzMTZfMS5qcGc=.avif",
+      "card_text": "5\n1\nBMPL 6% от 2 шт\nХлеб Черемушки Столичный ржано-пшеничный в нарезке 330 г\n330 г\nЦена за 1 шт.\n53,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/21037761-hleb-hlebnyy-dom-tostovyy-pshenichnyy-v-narezke-350-g-76160ba",
+      "external_id": "21037761",
+      "name": "Хлеб Хлебный Дом Тостовый пшеничный в нарезке 350 г",
+      "price_text": "Цена без скидки за 1 шт.77,90 ₽Цена со скидкой за 1 шт.64,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.64,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxMDM3NzYxL29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTU0JTNBMzkuODYxMzg4JTJCMDAlM0EwMC8yMTAzNzc2MV8xLmpwZw==.avif",
+      "card_text": "4,8\n3\nСкидка\n-17%\nХлеб Хлебный Дом Тостовый пшеничный в нарезке 350 г\n350 г\nЦена без скидки за 1 шт.\n77,90 ₽\nЦена со скидкой за 1 шт.\n64,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/88707-hlebtsy-kolomenskoe-rzhano-pshenichnye-zernovye-260-g",
+      "external_id": "88707",
+      "name": "Хлебцы Коломенское ржано-пшеничные зерновые 260 г",
+      "price_text": "Цена без скидки за 1 шт.125,00 ₽Цена со скидкой за 1 шт.110,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.110,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg4NzA3L29yaWdpbmFsLzEvMjAyNi0wNC0xNyUyMDE4JTNBMTMlM0E1Ni45Mjk3MTIlMkIwMCUzQTAwLzg4NzA3XzEuanBn.avif",
+      "card_text": "4,7\n10\nСкидка\n-12%\nХлебцы Коломенское ржано-пшеничные зерновые 260 г\n260 г\nЦена без скидки за 1 шт.\n125,00 ₽\nЦена со скидкой за 1 шт.\n110,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/258787-bulochki-bimbo-pshenichnye-s-kunzhutom-dlya-gamburgera-60-g-h-4-sht",
+      "external_id": "258787",
+      "name": "Булочки Bimbo пшеничные с кунжутом для гамбургера 60 г х 4...",
+      "price_text": "Цена за 1 шт.141,00 ₽",
+      "old_price_text": "Цена за 1 шт.141,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1ODc4Ny9vcmlnaW5hbC8xLzIwMjQtMTAtMDdUMTUlM0EwMSUzQTA0LjQwNzgxMiUyQjAwJTNBMDAvMjU4Nzg3XzEucG5n.avif",
+      "card_text": "4,3\n12\nБулочки Bimbo пшеничные с кунжутом для гамбургера 60 г х 4...\n240 г\nЦена за 1 шт.\n141,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1422170-lepeshki-mission-pshenichnye-so-zlakami-40-g-h-6-sht-5d84d50",
+      "external_id": "1422170",
+      "name": "Лепешки Mission пшеничные со злаками 40 г х 6 шт",
+      "price_text": "Цена без скидки за 1 шт.143,00 ₽Цена со скидкой за 1 шт.107,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.107,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0MjIxNzAvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBMzclM0ExNS45MDc1NjElMkIwMCUzQTAwLzE0MjIxNzBfMS5qcGc=.jpg",
+      "card_text": "4,6\n6\nСкидка\n-25%\nЛепешки Mission пшеничные со злаками 40 г х 6 шт\n250 г\nЦена без скидки за 1 шт.\n143,00 ₽\nЦена со скидкой за 1 шт.\n107,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20358194-hleb-kolomenskoe-rzhanoy-kray-rzhano-pshenichnyy-tsel-nozernovoy-v-narezke-300-g-9b4bdc1",
+      "external_id": "20358194",
+      "name": "Хлеб Коломенское Ржаной край ржано-пшеничный цельнозерновой...",
+      "price_text": "Цена без скидки за 1 шт.117,00 ₽Цена со скидкой за 1 шт.98,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.98,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMzU4MTk0L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTU1JTNBNDguNjU0MDU1JTJCMDAlM0EwMC8yMDM1ODE5NF8xLmpwZw==.jpg",
+      "card_text": "5\n1\nСкидка\n-15%\nХлеб Коломенское Ржаной край ржано-пшеничный цельнозерновой...\n300 г\nЦена без скидки за 1 шт.\n117,00 ₽\nЦена со скидкой за 1 шт.\n98,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15645-hleb-harry-s-american-sandwich-sandvichnyy-pshenichnyy-v-narezke-470-g-01508d6",
+      "external_id": "15645",
+      "name": "Хлеб Harry's American Sandwich Сандвичный пшеничный в...",
+      "price_text": "Цена за 1 шт.139,00 ₽",
+      "old_price_text": "Цена за 1 шт.139,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NjQ1L29yaWdpbmFsLzEvMjAyNS0xMi0yOSUyMDEzJTNBMDQlM0EzMi4yNzE2NzYlMkIwMCUzQTAwLzE1NjQ1XzEuanBn.jpg",
+      "card_text": "4,7\n31\nХлеб Harry's American Sandwich Сандвичный пшеничный в...\n470 г\nЦена за 1 шт.\n139,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16888215-hleb-aro-darnitskiy-formovoy-pshenichno-rzhanoy-700-g-7e042f2",
+      "external_id": "16888215",
+      "name": "Хлеб Aro Дарницкий формовой пшенично-ржаной 700 г",
+      "price_text": "Цена за 1 шт.51,90 ₽",
+      "old_price_text": "Цена за 1 шт.51,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2ODg4MjE1L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDYlM0E1NS41MjA2MDglMkIwMCUzQTAwLzE2ODg4MjE1XzEuanBn.jpg",
+      "card_text": "4,3\n3\nХлеб Aro Дарницкий формовой пшенично-ржаной 700 г\n700 г\nЦена за 1 шт.\n51,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1125831-baton-aro-novyy-pshenichnyy-400-g",
+      "external_id": "1125831",
+      "name": "Батон ARO Новый пшеничный 400 г",
+      "price_text": "Цена за 1 шт.28,90 ₽",
+      "old_price_text": "Цена за 1 шт.28,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMjU4MzEvb3JpZ2luYWwvMS8yMDI1LTAyLTI1JTIwMTMlM0EwMyUzQTQ3LjYyMzQ0NyUyQjAwJTNBMDAvMTEyNTgzMV8xLmpwZw==.jpg",
+      "card_text": "4,8\n6\nБатон ARO Новый пшеничный 400 г\n400 г\nЦена за 1 шт.\n28,90 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/48452-baton-kolomenskiy-pshenichnyy-v-narezke-400-g-70d8238",
+      "external_id": "48452",
+      "name": "Батон Коломенский пшеничный в нарезке 400 г",
+      "price_line": "0,00 ₽ за 400 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, вода, сахар белый, масло подсолнечное, соль, дрожжи хлебопекарные прессованные.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Форма выпуска": "Нарезка",
+        "Способ выпечки": "Подовый",
+        "Вес": "400.0 г",
+        "Добавки": "Без добавок",
+        "Форма хлеба": "Батон",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +6°C до +25°C",
+        "Срок хранения": "3 сут"
+      },
+      "description": "Классический пшеничный батон на густой опаре по рецептуре ГОСТ.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4NDUyL29yaWdpbmFsLzEvMjAyNi0wNC0wMyUyMDA3JTNBNTklM0EwNi45NTYwMzUlMkIwMCUzQTAwLzQ4NDUyXzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19998-baton-cheremushki-nareznoy-pshenichnyy-v-narezke-400-g",
+      "external_id": "19998",
+      "name": "Батон Черемушки Нарезной пшеничный в нарезке 400 г",
+      "price_line": "61,00 ₽ за 400 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, вода питьевая, сахар, масло подсолнечное, соль, дрожжи хлебопекарные.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Форма выпуска": "Нарезка",
+        "Способ выпечки": "Формовой",
+        "Вес": "400.0 г",
+        "Добавки": "Без добавок",
+        "Форма хлеба": "Батон",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не ниже +6°C изолированно от источников сильного нагрева или охлаждения",
+        "Срок хранения": "3 сут"
+      },
+      "description": "Традиционный батон из пшеничной муки высшего сорта, вырабатывается по ГОСТ. Аппетитная, золотистая корочка и знакомый всем вкус. Идеальная основа для любимых бутербродов. 100% натуральный продукт – без улучшителей и консервантов.",
+      "collections_line": "В подборках Вид муки: ПшеничнаяСемечки/хлопья: НетВид упаковки: ПакетВес, гр: 301 - 400Тип продукта: Хлеб белыйКалорийность на 100 гр, ккал: 201 - 300Вид теста: ДрожжевоеФорма хлеба: БатонБренд: ЧеремушкиДобавки: Без добавокФорма выпуска: Нарезка",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 13,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Кантемир",
+          "date": "2026-02-21",
+          "text": "Для такого искусственного хлеба, как и все искусственные хлеба за облачные расценки 100 р почти.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Диляра",
+          "date": "2025-08-02",
+          "text": "Батон какой-то странный, а точнее не понравился его запах. Больше брать не буду",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2025-07-14",
+          "text": "Очень мягкий",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5OTk4L29yaWdpbmFsLzEvMjAyNi0wNC0wMyUyMDA1JTNBNTglM0EzNi4wMjkzMjglMkIwMCUzQTAwLzE5OTk4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлеб, лаваш, лепешки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24108-hleb-rzhanoy-kray-rzhano-pshenichnyy-v-narezke-300-g",
+      "external_id": "24108",
+      "name": "Хлеб Ржаной край ржано-пшеничный в нарезке 300 г",
+      "price_line": "0,00 ₽ за 300 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, вода, мука ржаная хлебопекарная обдирная, закваска ржаная (мука ржаная хлебопекарная обдирная, вода), сироп сахарный, патока, солод ржаной ферментированный, экстракт солодовый жидкий (солод ячменный, вода), сахар белый, дрожжи хлебопекарные прессованные,соль, солод ячменный молотый, кориандр молотый.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Ржано-пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Форма выпуска": "Нарезка",
+        "Способ выпечки": "Формовой",
+        "Вес": "300.0 г",
+        "Добавки": "Кориандр, Ржаной солод",
+        "Форма хлеба": "Кирпич",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Продукт может содержать следы молочных продуктов.",
+        "Условия хранения": "При температуре от +6°C до +25°C",
+        "Срок хранения": "5 сут"
+      },
+      "description": "Ароматный заварной хлеб с солодом и ржаной закваской. Хлеб богат натуральными витаминами группы В. Изготовлен из 100% натуральных ингредиентов. Выпускается в бумажно-ламинированной упаковке.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MTA4L29yaWdpbmFsLzEvMjAyNi0wNC0yMyUyMDExJTNBMzglM0EwMi4wMjY3NTIlMkIwMCUzQTAwLzI0MTA4XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19309012-chiabatta-rustik-pshenichnaya-290-g-2f46a27",
+      "external_id": "19309012",
+      "name": "Чиабатта Рустик пшеничная 290 г",
+      "price_line": "139,00 ₽ за 290 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, вода питьевая, соль пищевая молотая, продукт на основе молочнокислой закваски (вода питьевая, мука ржаная сброженная, мука пшеничная омоложенная заваренная, сахар белый, дрожжи инактивированные), дрожжи прессованные хлебопекарные, мука ржаная обдирная.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Форма выпуска": "Целый",
+        "Вес": "290.0 г",
+        "Рецепт": "Рустик",
+        "Добавки": "Без добавок",
+        "Форма хлеба": "Чиабатта",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "2 сут"
+      },
+      "description": "Чиабатта - это изысканное традиционное изделие, крайне популярное благодаря своей хрустящей корочке и пористому мякиши. В переводе с итальянского языка чиабатта – ковровые тапочки. Такое название дано из-за плоской прямоугольной формы. Хлеб идеально подходит для сэндвичей, бутербродов и других закусок. Его часто подают к первым горячим блюдам, также он прекрасно сочетается с сыром, вином, ветчиной. Продукт полностью натурален: в нем отсутствуют красители, консерванты и другие искусственные добавки.",
+      "collections_line": "В подборках Бренд: Без брендаТип продукта: ХлебВид теста: ДрожжевоеВес, гр: 201 - 300Семечки/хлопья: НетВид упаковки: ПакетКалорийность на 100 гр, ккал: 301 - 400Вид муки: ПшеничнаяФорма хлеба: Чиабатта",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 28,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2026-05-02",
+          "text": "Свежая, хрустящая, вкусная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2025-01-10",
+          "text": "Не чиабатта! Плотная, серая, без хрустящей корочки. Не вкусно!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Кирилл",
+          "date": "2024-09-14",
+          "text": "Хорошего качества",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5MzA5MDEyL29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTQ5JTNBMzMuMDk3OTc4JTJCMDAlM0EwMC8xOTMwOTAxMl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Собственное производство"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/36977710-chiabatta-hlebnyy-dom-pshenichnaya-210-g-bd4e1fa",
+      "external_id": "36977710",
+      "name": "Чиабатта Хлебный Дом пшеничная 210 г",
+      "price_line": "77,90 ₽ за 210 г",
+      "composition": "вода питьевая, мука пшеничная хлебопекарная высшего сорта, глютен пшеничный, дрожжи хлебопекарные, соль, агент антислеживающий Е536, масло подсолнечное рафинированное дезодорированное, сахар, солод ржаной белый",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Форма выпуска": "Целый",
+        "Вес": "210.0 г",
+        "Добавки": "Ржаной солод",
+        "Форма хлеба": "Чиабатта",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре от +6°С до +25°С",
+        "Срок хранения": "3 сут"
+      },
+      "description": "Невероятно мягкий итальянский пшеничный хлеб Чиабатта с крупной пористостью и по-настоящему деревенской внешностью: продольный надрез раскрывающий пористый мякиш и присыпанная мукой хрустящая корочка. Без консервантов, улучшителей и ароматизаторов, оригинальная рецептура с добавлением белого ржаного солода. Очень мягкий, воздушный мякиш с крупными порами, изящный продольный надрез, хрустящая рваная корочка, присыпанная мукой и длительная свежесть.",
+      "collections_line": "В подборках Вес, гр: 201 - 300Форма хлеба: ЧиабаттаСемечки/хлопья: НетБренд: Хлебный ДомВид упаковки: ПакетТип продукта: ХлебКалорийность на 100 гр, ккал: 201 - 300Вид муки: ПшеничнаяВид теста: Дрожжевое",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Галина",
+          "date": "2025-01-11",
+          "text": "Хлеб 🍞 был свежий, вкусный, съели втроём за пять минут, советую",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2OTc3NzEwL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDE1JTNBMzklM0EyNC44NDU1MDIlMkIwMCUzQTAwLzM2OTc3NzEwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Собственное производство"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19309006-baget-izyskannyy-pshenichnyy-250-g-199770a",
+      "external_id": "19309006",
+      "name": "Багет Изысканный пшеничный 250 г",
+      "price_line": "98,90 ₽ за 250 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, вода питьевая, масло сливочное, соль пищевая молотая, дрожжи прессованные хлебопекарные, чеснок сушеный, петрушка сушеная.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Форма выпуска": "Целый",
+        "Вес": "250.0 г",
+        "Добавки": "Без добавок",
+        "Форма хлеба": "Багет",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Содержит злаковые компоненты содержащие клейковину (глютен), продукты переработки молока. Может содержать следы кунжута, семян тыквы, семян подсолнечника, семян льна.",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "2 сут"
+      },
+      "description": "Вкусное хлебобулочное изделие, которое сохраняет все свои свойства благодаря современной процедуре заморозки. Станет хорошим дополнением к завтраку, обеду или ужину. Можно смазывать сливочным маслом, использовать для создания различных бутербродов, подавать к супам и вторым блюдам. Традиционно этот французский хлеб отличается очень нежным мякишем и поджаренной корочкой. Сегодня достоверно неизвестно, из какой страны родом этот продукт. Однако особую популярность он приобрел во Франции, а затем распространился по всему миру.",
+      "collections_line": "В подборках Вид упаковки: ПакетКалорийность на 100 гр, ккал: 301 - 400Вид теста: ДрожжевоеВес, гр: 201 - 300Тип продукта: ХлебВид муки: ПшеничнаяФорма хлеба: БагетСемечки/хлопья: НетБренд: Без бренда",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 29,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Вера",
+          "date": "2024-09-10",
+          "text": "Свежий",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2024-04-30",
+          "text": "Свежий ,ароматный и хрустящий",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2024-04-26",
+          "text": "Очень жаль, что нет теперь вкусного хлеба из вашей пекарни, это все конечно не то. И мякиш внутри заминается и в целом вкус не тот.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5MzA5MDA2L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTQ5JTNBMzIuMDI5ODExJTJCMDAlM0EwMC8xOTMwOTAwNl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Собственное производство"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/36968532-baget-hlebnyy-dom-mini-110-g-05a2aa6",
+      "external_id": "36968532",
+      "name": "Багет Хлебный Дом мини 110 г",
+      "price_line": "30,90 ₽ за 110 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, вода питьевая, дрожжи хлебопекарные, соль, агент антислеживающий Е536, добавка комплексная пищевая мука пшеничная, технологическое вспомогательное средство - ферменты микробного происхождения, антиокислитель - кислота аскорбиновая.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Форма выпуска": "Целый",
+        "Вес": "110.0 г",
+        "Добавки": "Без добавок",
+        "Форма хлеба": "Багет мини",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "При температуре воздуха от +18°C до +28°С и относительной влажности воздуха не более 75%.",
+        "Срок хранения": "3 сут"
+      },
+      "description": "Небольшая форма классического багета с тонкой хрустящей корочкой и мягким ароматным мякишем.",
+      "collections_line": "В подборках Вес, гр: 101 - 200Форма хлеба: БагетКалорийность на 100 гр, ккал: 201 - 300Вид муки: ПшеничнаяСемечки/хлопья: НетБренд: Хлебный ДомВид упаковки: Без упаковкиТип продукта: ХлебВид теста: Дрожжевое",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2OTY4NTMyL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDE1JTNBMzklM0EyMC4yOTEwODQlMkIwMCUzQTAwLzM2OTY4NTMyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Собственное производство"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/126082-hleb-vkusno-i-prosto-tostovyy-pshenichnyy-v-narezke-320-g-ccab3c2",
+      "external_id": "126082",
+      "name": "Хлеб Вкусно и Просто! Тостовый пшеничный в нарезке 320 г",
+      "price_line": "0,00 ₽ за 320 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, вода, сахар белый, масло подсолнечное, дрожжи хлебопекарные прессованные, соль, глютен пшеничный.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Форма выпуска": "Нарезка",
+        "Вес": "320.0 г",
+        "Рецепт": "Тостовый",
+        "Добавки": "Без добавок",
+        "Форма хлеба": "Для тостов",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +6°С до +25°С",
+        "Срок хранения": "3 сут"
+      },
+      "description": "Формовой хлеб, выпеченный из муки высшего сорта на густой опаре, с пористым упругим мякишем, плотной корочкой и вкусным ароматом настоящего пшеничного хлеба. Произведен из 100% натуральных ингредиентов.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNjA4Mi9vcmlnaW5hbC8xLzIwMjYtMDQtMjglMjAxOCUzQTE4JTNBMjUuMzE4MTkyJTJCMDAlM0EwMC8xMjYwODJfMS5qcGc="
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/30515-lavash-vkusno-i-prosto-armyanskiy-tonkiy-pshenichnyy-bezdrozhzhevoy-90-g-h-4-sht-0a7fbe0",
+      "external_id": "30515",
+      "name": "Лаваш Вкусно и Просто! Армянский тонкий пшеничный бездрожжевой 90 г х 4 шт",
+      "price_line": "0,00 ₽ за 360 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, вода, масло растительное, соль.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Бездрожжевое",
+        "Форма выпуска": "Целый",
+        "Способ выпечки": "Тандырный",
+        "Вес": "360.0 г",
+        "Рецепт": "Армянский",
+        "Добавки": "Без добавок",
+        "Форма лаваша": "Тонкий, Прямоугольная",
+        "Количество в упаковке": "4 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +6°C до +25°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "3 сут"
+      },
+      "description": "Тонкий пшеничный лаваш промышленного производства. Изготовлен без использования дрожжей.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwNTE1L29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDA4JTNBNDQlM0ExMy4xMDg0MDklMkIwMCUzQTAwLzMwNTE1XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/30018-hleb-kolomenskoe-rzhanoy-kray-zernovoy-rzhano-pshenichnyy-v-narezke-300-g",
+      "external_id": "30018",
+      "name": "Хлеб Коломенское Ржаной Край Зерновой ржано-пшеничный в нарезке 300 г",
+      "price_line": "0,00 ₽ за 300 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, вода, ядро подсолнечника, мука ржаная хлебопекарная обдирная, закваска ржаная (мука ржаная хлебопекарная обдирная, вода), семена льна, сироп сахарный, патока, солод ржаной ферментированный, экстракт солодовый жидкий (солод ячменный, вода), сахар белый, семена тыквы, дрожжи хлебопекарные прессованные, соль, отруби пшеничные, семена кунжута, солод ячменный молотый, кориандр молотый.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Ржано-пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Форма выпуска": "Нарезка",
+        "Способ выпечки": "Формовой",
+        "Вес": "300.0 г",
+        "Рецепт": "Зерновой",
+        "Добавки": "Кориандр, Семена льна, Кунжут, Отруби, Семена тыквы, Солод ячменный",
+        "Форма хлеба": "Кирпич",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Продукт может содержать следы молочных продуктов, кунжута.",
+        "Условия хранения": "При температуре от +6°C до +25°C",
+        "Срок хранения": "5 сут"
+      },
+      "description": "Ароматный заварной хлеб с солодом и ржаной закваской. Выпечен с добавлением большого количества семян подсолнечника, тыквы и льна. Богат витаминами и минералами. Изготовлен из 100% натуральных ингредиентов. Выпускается в бумажно-ламинированной упаковке.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwMDE4L29yaWdpbmFsLzEvMjAyNi0wNC0yOCUyMDE4JTNBMjAlM0EwMS43NTMwMTMlMkIwMCUzQTAwLzMwMDE4XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24021-hleb-darnitskiy-formovoy-rzhano-pshenichnyy-narezka-700-g",
+      "external_id": "24021",
+      "name": "Хлеб Дарницкий формовой ржано-пшеничный нарезка 700 г",
+      "price_line": "63,90 ₽ за 700 г",
+      "composition": "Мука ржаная хлебопекарная обдирная, вода, мука пшеничная хлебопекарная, соль, дрожжи хлебопекарные прессованные.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Ржано-пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Форма выпуска": "Нарезка",
+        "Способ выпечки": "Формовой",
+        "Вес": "700.0 г",
+        "Рецепт": "Дарницкий",
+        "Добавки": "Без добавок",
+        "Форма хлеба": "Кирпич",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше +25°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "3 сут"
+      },
+      "description": "Хлеб дарницкий пшенично-ржаной формовой, нарезанный, упакованный в полиэтиленовую упаковку.",
+      "collections_line": "В подборках Вид упаковки: ПакетВид муки: Ржано-пшеничнаяФорма хлеба: КирпичСемечки/хлопья: НетВид теста: ДрожжевоеВес, гр: 501 - 700Добавки: Без добавокФорма выпуска: НарезкаТип продукта: Хлеб черный, серыйБренд: Без брендаКалорийность на 100 гр, ккал: 201 - 300",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 12,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Александр",
+          "date": "2026-01-30",
+          "text": "Отличный Дарницкий хлеб! Свежий, мягкий, вкусный. Полный батон, порезан на кусочки. 22 комбинат в оранжевом пакете. После Коломенского небо и земля.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Альбина",
+          "date": "2025-08-12",
+          "text": "Всегда вкусный, свежий",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2025-05-24",
+          "text": "Вкусный свежий хлеб!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MDIxL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTMxJTNBMzMuMzMxNTUzJTJCMDAlM0EwMC8yNDAyMV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлеб, лаваш, лепешки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22006218-hleb-kolomenskiy-pshenichnyy-v-narezke-200-g-3c50249",
+      "external_id": "22006218",
+      "name": "Хлеб Коломенский пшеничный в нарезке 200 г",
+      "price_line": "52,90 ₽ за 200 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, вода, сахар белый, масло подсолнечное, соль, дрожжи хлебопекарные прессованные.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Форма выпуска": "Нарезка",
+        "Вес": "200.0 г",
+        "Добавки": "Без добавок",
+        "Форма хлеба": "Батон",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре +20(±5)°С",
+        "Срок хранения": "3 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вес, гр: 101 - 200Бренд: КоломенскийВид теста: ДрожжевоеДобавки: Без добавокФорма выпуска: НарезкаФорма хлеба: БатонТип продукта: Хлеб белыйСемечки/хлопья: НетВид упаковки: ПакетКалорийность на 100 гр, ккал: 201 - 300Вид муки: Пшеничная",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyMDA2MjE4L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTU3JTNBNTUuNzc5MTg2JTJCMDAlM0EwMC8yMjAwNjIxOF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлеб, лаваш, лепешки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/110316-hleb-cheremushki-stolichnyy-rzhano-pshenichnyy-v-narezke-330-g-b85ef8b",
+      "external_id": "110316",
+      "name": "Хлеб Черемушки Столичный ржано-пшеничный в нарезке 330 г",
+      "price_line": "53,90 ₽ за 330 г",
+      "composition": "Мука ржаная хлебопекарная обдирная, мука пшеничная хлебопекарная 1 сорт, вода питьевая, сахар, соль поваренная пищевая, дрожжи хлебопекарные.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Ржано-пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Форма выпуска": "Нарезка",
+        "Способ выпечки": "Подовый",
+        "Вес": "330.0 г",
+        "Рецепт": "Столичный",
+        "Добавки": "Без добавок",
+        "Форма хлеба": "Круглая",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +2°C до +6°C",
+        "Срок хранения": "4 сут"
+      },
+      "description": "Развитие современных технологий, применение роботов и высоко автоматизированных процессов гарантируют стабильно высокое качество продукции. Сегодня КБК Черемушки — это 12 тысяч квадратных метров производственных площадей, где ежедневно изготавливается до 50 тонн продукции.",
+      "collections_line": "В подборках Вид теста: ДрожжевоеТип продукта: Хлеб черный, серыйСемечки/хлопья: НетВес, гр: 301 - 400Бренд: ЧеремушкиКалорийность на 100 гр, ккал: 201 - 300Вид муки: Ржано-пшеничнаяДобавки: Без добавокФорма выпуска: НарезкаФорма хлеба: КруглыйВид упаковки: Пакет",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2026-02-12",
+          "text": "Да, хороший хлеб!)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMDMxNi9vcmlnaW5hbC8xLzIwMjYtMDQtMjglMjAxOCUzQTE5JTNBNTEuMTY3Mjk4JTJCMDAlM0EwMC8xMTAzMTZfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлеб, лаваш, лепешки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/21037761-hleb-hlebnyy-dom-tostovyy-pshenichnyy-v-narezke-350-g-76160ba",
+      "external_id": "21037761",
+      "name": "Хлеб Хлебный Дом Тостовый пшеничный в нарезке 350 г",
+      "price_line": "64,90 ₽ за 350 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, вода питьевая, дрожжи хлебопекарные, сахар, маргарин (рафинированные дезодорированные растительные масла в натуральном и модифицированном виде (пальмовое масло и его фракции, подсолнечное масло), вода), глютен пшеничный, молоко цельное сухое, соль, добавка комплексная пищевая (мука пшеничная, эмульгатор – стеароил -2- лактилат кальция, антиокислитель – кислота аскорбиновая, вещество для обработки муки Е920, фермент микробного происхождения), стабилизатор – ацетат кальция.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Форма выпуска": "Нарезка",
+        "Способ выпечки": "Формовой",
+        "Вес": "350.0 г",
+        "Рецепт": "Тостовый",
+        "Добавки": "Без добавок",
+        "Форма хлеба": "Кирпич",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +5°С до +20°С",
+        "Срок хранения": "5 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: ПакетКалорийность на 100 гр, ккал: 201 - 300Вид муки: ПшеничнаяВес, гр: 301 - 400Форма выпуска: НарезкаФорма хлеба: КирпичДобавки: Без добавокСемечки/хлопья: НетВид теста: ДрожжевоеТип продукта: Хлеб белыйБренд: Хлебный Дом",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Валерий",
+          "date": "2024-12-26",
+          "text": "Хороший хлеб на тосты и сухарики для Цезаря",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2024-09-12",
+          "text": "Хлеб был свежий, что порадовало он не рассыпался на крошки.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2023-03-29",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxMDM3NzYxL29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTU0JTNBMzkuODYxMzg4JTJCMDAlM0EwMC8yMTAzNzc2MV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлеб, лаваш, лепешки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/88707-hlebtsy-kolomenskoe-rzhano-pshenichnye-zernovye-260-g",
+      "external_id": "88707",
+      "name": "Хлебцы Коломенское ржано-пшеничные зерновые 260 г",
+      "price_line": "0,00 ₽ за 260 г",
+      "composition": "мука пшеничная хлебопекарная высшего сорта, вода, семена тыквы, ядро подсолнечника, мука ржаная хлебопекарная обдирная, семена льна, меланж, сахар белый, сироп сахарный, дрожжи хлебопекарные прессованные, экстракт солодовый жидкий (солод ячменный, вода), соль, масло подсолнечное рафинированное дезодорированное, сухая ржаная закваска",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Ржано-пшеничная",
+        "Вид теста": "Бездрожжевое",
+        "Форма выпуска": "Целый",
+        "Вес": "260.0 г",
+        "Добавки": "Семена льна, Семена тыквы, Семена подсолнечника",
+        "Форма хлеба": "Круглая",
+        "Форма булочки": "Для бургера",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре от +5°С до +25°С",
+        "Срок хранения": "4 сут"
+      },
+      "description": "Мягкие и пышные хлебцы, удобные для приготовления бутербродов. Содержат большое количество семян тыквы, подсолнечника и льна. Богаты витаминами и минералами, пищевыми волокнами. Произведен из 100% натуральных ингредиентов. Выпускаются в бумажно-ламинированной упаковке.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg4NzA3L29yaWdpbmFsLzEvMjAyNi0wNC0xNyUyMDE4JTNBMTMlM0E1Ni45Mjk3MTIlMkIwMCUzQTAwLzg4NzA3XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/258787-bulochki-bimbo-pshenichnye-s-kunzhutom-dlya-gamburgera-60-g-h-4-sht",
+      "external_id": "258787",
+      "name": "Булочки Bimbo пшеничные с кунжутом для гамбургера 60 г х 4 шт",
+      "price_line": "138,00 ₽ за 240 г",
+      "composition": "Мука пшеничная хлебопекарная высший сорт, вода питьевая, сахар, дрожжи хлебопекарные, семена кунжута очищенные, масло подсолнечное, соль поваренная пищевая, смесь сухая для приготовления хлебобулочных изделий Профи-Пан 110 (мука пшеничная, технологические вспомогательные средства, антиокислитель аскорбиновая кислота Е300, регулятор кислотности гидрокарбонат натрия Е500ii), консервант кальция пропионат Е282.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Форма выпуска": "Целый",
+        "Способ выпечки": "Формовой",
+        "Вес": "240.0 г",
+        "Добавки": "Кунжут",
+        "Форма булочки": "Для бургера",
+        "Количество в упаковке": "4 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Содержит глютен.",
+        "Условия хранения": "При температуре не ниже +6°C",
+        "Срок хранения": "3,0 мес"
+      },
+      "description": "Идеально подойдут для приготовления шедевров традиционной американской кухни в домашних условиях.",
+      "collections_line": "В подборках Бренд: BimboВид теста: ДрожжевоеВес, гр: 201 - 300Форма выпуска: ЦелыйВид булочки: Для бургераВид упаковки: ПакетТип продукта: БулочкаСемечки/хлопья: НетКалорийность на 100 гр, ккал: 201 - 300Вид муки: ПшеничнаяДобавки: Кунжут",
+      "reviews_summary": {
+        "rating_value": 4.3,
+        "review_count": 12,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2026-04-15",
+          "text": "Плохие, крошатся есть не удобно. Плюс размер маленький",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Валентина",
+          "date": "2026-02-20",
+          "text": "Кислятина-сплошные дрожжи! (((",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Виктория",
+          "date": "2026-02-09",
+          "text": "Отлично",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1ODc4Ny9vcmlnaW5hbC8xLzIwMjQtMTAtMDdUMTUlM0EwMSUzQTA0LjQwNzgxMiUyQjAwJTNBMDAvMjU4Nzg3XzEucG5n"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлеб, лаваш, лепешки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1422170-lepeshki-mission-pshenichnye-so-zlakami-40-g-h-6-sht-5d84d50",
+      "external_id": "1422170",
+      "name": "Лепешки Mission пшеничные со злаками 40 г х 6 шт",
+      "price_line": "107,00 ₽ за 250 г",
+      "composition": "Мука пшеничная высшего сорта, вода, жир специального назначения (рафинированные дезодорированные фракционированные масла: пальмовое, кокосовое, пальмоядровое, эмульгатор моно- и диглицериды жирных кислот, комплексная пищевая добавка антиокислитель (Е319, лимонная кислота)), масло подсолнечное рафинированное дезодорированное высшего сорта, пищевое пшеничное волокно, агент влагоудерживающий глицерин, сахар, разрыхлители (гидрокарбонат натрия, дигидропирофосфат натрия), регуляторы кислотности (лимонная кислота, яблочная кислота), отруби пшеничные, соль, глютен пшеничный, консерванты (сорбат калия, пропионат кальция, Е223), стабилизатор Е466, ароматизатор, агенты антислеживающие (фосфат кальция, Е536).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Бездрожжевое",
+        "Форма выпуска": "Целый",
+        "Вес": "250.0 г",
+        "Рецепт": "Мексиканский",
+        "Добавки": "Без добавок",
+        "Форма лепешки": "Тортилья",
+        "Количество в упаковке": "6 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "В сухом прохладном месте.",
+        "Срок хранения": "3 мес"
+      },
+      "description": "Пшеничные лепешки приготовленные из пшеничной муки высшего сорта с добавлением пшеничных отрубей! Поэтому они - и вкусные, и полезные! К тому же, в одной лепешке содержится на 40% меньше калорий, чем в двух кусках хлеба! Лепешки станут эластичнее, если перед приготовлением сбрызнуть их водой и разогреть в микроволновой печи, на гриле или сковороде.",
+      "collections_line": "В подборках Вид теста: БездрожжевоеВес, гр: 201 - 300Семечки/хлопья: НетВид лепешки: ТортильяДобавки: Без добавокБренд: MissionВид упаковки: ПакетТип продукта: ЛепешкаКалорийность на 100 гр, ккал: 201 - 300Вид муки: ПшеничнаяФорма выпуска: Целый",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Людмила",
+          "date": "2026-03-31",
+          "text": "Не большие",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2026-01-07",
+          "text": "Отлично",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Кирилл",
+          "date": "2024-03-02",
+          "text": "Вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0MjIxNzAvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBMzclM0ExNS45MDc1NjElMkIwMCUzQTAwLzE0MjIxNzBfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлеб, лаваш, лепешки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20358194-hleb-kolomenskoe-rzhanoy-kray-rzhano-pshenichnyy-tsel-nozernovoy-v-narezke-300-g-9b4bdc1",
+      "external_id": "20358194",
+      "name": "Хлеб Коломенское Ржаной край ржано-пшеничный цельнозерновой в нарезке 300 г",
+      "price_line": "0,00 ₽ за 300 г",
+      "composition": "Вода питьевая, мука ржаная хлебопекарная обдирная, зерно ржаное резаное, ядро подсолнечника, мука пшеничная хлебопекарная высшего сорта, солод ржаной ферментированный, соль, патока мальтозная, масло растительное.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Ржано-пшеничная",
+        "Вид теста": "Бездрожжевое",
+        "Форма выпуска": "Нарезка",
+        "Способ выпечки": "Формовой",
+        "Вес": "300.0 г",
+        "Добавки": "Семена подсолнечника",
+        "Форма хлеба": "Кирпич",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Продукт может содержать следы молочных продуктов, кунжута, арахиса",
+        "Условия хранения": "При температуре от +6°С до +25°С",
+        "Срок хранения": "5 сут"
+      },
+      "description": "Цельнозерновой хлеб изготовлен из разных видов ячменного и ржаного солода на ржаной закваске, поэтому у него насыщенный вкус и мягкий, ароматный мякиш. Добавление семян подсолнечника, льна и тыквы делают продукт ещё более полезным.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMzU4MTk0L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTU1JTNBNDguNjU0MDU1JTJCMDAlM0EwMC8yMDM1ODE5NF8xLmpwZw=="
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15645-hleb-harry-s-american-sandwich-sandvichnyy-pshenichnyy-v-narezke-470-g-01508d6",
+      "external_id": "15645",
+      "name": "Хлеб Harry's American Sandwich Сандвичный пшеничный в нарезке 470 г",
+      "price_line": "139,00 ₽ за 470 г",
+      "composition": "мука пшеничная хлебопекарная высшего сорта, вода, сахар, масло рапсовое рафинированное дезодорированное (R), масло подсолнечное рафинированное дезодорированное (S), улучшитель хлебопекарный (эмульгатор (моно- и диглицериды жирных кислот), мука пшеничная хлебопекарная, консервант – пропионат кальция, мука соевая полножирная, антиокислитель – кислота аскорбиновая, ферменты) соль, спирт пищевой, дрожжи хлебопекарные, клейковина пшеничная сухая. Тип масла указан латинскими буквами R или S на стикере. Может содержать следы яичных и молочных продуктов",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Форма выпуска": "Нарезка",
+        "Способ выпечки": "Формовой",
+        "Вес": "470.0 г",
+        "Рецепт": "Тостовый",
+        "Добавки": "Без добавок",
+        "Форма хлеба": "Для тостов",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +3°С до +24°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "3 мес"
+      },
+      "description": "Хлеб Сандвичный от Harry&#39;s American Sandwich - идеальная основа для вкуснейших сэндвичей и тостов. Простое решение для завтрака, ланча или перекуса. Квадратные ломтики хлеба, подрумяненные в тостере, станут прекрасной основой для классического тоста, сэндвича или канапе с разнообразными начинками и сделают каждый день вкуснее.",
+      "collections_line": "В подборках Семечки/хлопья: НетБренд: Harry'sФорма выпуска: НарезкаТип продукта: Хлеб белыйКалорийность на 100 гр, ккал: 201 - 300Форма хлеба: ТостовыйВид упаковки: ПакетДобавки: Без добавокВид муки: ПшеничнаяВид теста: ДрожжевоеВес, гр: 401 - 500",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NjQ1L29yaWdpbmFsLzEvMjAyNS0xMi0yOSUyMDEzJTNBMDQlM0EzMi4yNzE2NzYlMkIwMCUzQTAwLzE1NjQ1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлеб, лаваш, лепешки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16888215-hleb-aro-darnitskiy-formovoy-pshenichno-rzhanoy-700-g-7e042f2",
+      "external_id": "16888215",
+      "name": "Хлеб Aro Дарницкий формовой пшенично-ржаной 700 г",
+      "price_line": "51,90 ₽ за 700 г",
+      "composition": "Мука ржаная хлебопекарная обдирная, вода, мука пшеничная хлебопекарная 1 сорта, соль, дрожжи хлебопекарные прессованные.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Ржано-пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Форма выпуска": "Целый",
+        "Способ выпечки": "Формовой",
+        "Вес": "700.0 г",
+        "Рецепт": "Дарницкий",
+        "Добавки": "Без добавок",
+        "Форма хлеба": "Кирпич",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не ниже +6°С и относительной влажности воздуха не более 85%",
+        "Срок хранения": "3 сут"
+      },
+      "description": "Традиционный ржано-пшеничный хлеб, изготовлен по рецептуре ГОСТ. Подойдет к любому столу — на завтрак, обед и ужин.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 100 - 200Вид теста: ДрожжевоеФорма выпуска: ЦелыйТип продукта: Хлеб черный, серыйВид упаковки: ПакетВес, гр: 501 - 700Добавки: Без добавокСемечки/хлопья: НетБренд: AROВид муки: Ржано-пшеничнаяФорма хлеба: Кирпич",
+      "reviews_summary": {
+        "rating_value": 4.3,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Анна",
+          "date": "2024-05-01",
+          "text": "Отличный хлеб! Пористый и упругий. Обожаю такой!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александра",
+          "date": "2023-05-27",
+          "text": "Привезли свежий",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2022-12-25",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2ODg4MjE1L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDYlM0E1NS41MjA2MDglMkIwMCUzQTAwLzE2ODg4MjE1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлеб, лаваш, лепешки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1125831-baton-aro-novyy-pshenichnyy-400-g",
+      "external_id": "1125831",
+      "name": "Батон ARO Новый пшеничный 400 г",
+      "price_line": "0,00 ₽ за 400 г",
+      "composition": "Мука пшеничная хлебопекарная высший сорт, вода, соль, дрожжи хлебопекарные, улучшитель хлебопекарный (клейковина пшеничная, мука пшеничная, загуститель Е412, антиокислитель, ферменты).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Форма выпуска": "Целый",
+        "Способ выпечки": "Подовый",
+        "Вес": "400.0 г",
+        "Добавки": "Без добавок",
+        "Форма хлеба": "Батон",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Содержит глютен.",
+        "Условия хранения": "При температуре не ниже +6ºC",
+        "Срок хранения": "3,0 сут"
+      },
+      "description": "Батон из пшеничной муки высшего сорта удлиненной формы.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMjU4MzEvb3JpZ2luYWwvMS8yMDI1LTAyLTI1JTIwMTMlM0EwMyUzQTQ3LjYyMzQ0NyUyQjAwJTNBMDAvMTEyNTgzMV8xLmpwZw=="
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

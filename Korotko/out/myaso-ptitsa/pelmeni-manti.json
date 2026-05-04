@@ -1,0 +1,1899 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/pelmeni-manti",
+    "fetched_at": "2026-05-04T03:30:21.537757+00:00"
+  },
+  "section": {
+    "slug": "myaso-ptitsa",
+    "name": "Мясо, птица"
+  },
+  "category": {
+    "slug": "pelmeni-manti",
+    "name": "Пельмени, манты",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Мясо, птица",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Пельмени, манты"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/128702-pel-meni-metro-chef-kategorii-v-s-govyadinoy-i-svininoy-2-kg",
+      "external_id": "128702",
+      "name": "Пельмени Metro Chef категории В с говядиной и свининой 2 кгНужно готовить",
+      "price_text": "Цена за 1 шт.759,00 ₽",
+      "old_price_text": "Цена за 1 шт.759,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyODcwMi9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTA2JTNBMzcuMjkyNDgzJTJCMDAlM0EwMC8xMjg3MDJfMS5qcGc=.avif",
+      "card_text": "4,7\n167\nBMPL 11% от 2 шт\nПельмени Metro Chef категории В с говядиной и свининой 2 кг\nНужно готовить\n2 кг\nЦена за 1 шт.\n759,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/46574746-pel-meni-miratorg-domashnie-iz-govyadiny-i-svininy-700-g-4df9cc5",
+      "external_id": "46574746",
+      "name": "Пельмени Мираторг Домашние из говядины и свинины 700 гНужно готовить",
+      "price_text": "Цена без скидки за 1 шт.509,00 ₽Цена со скидкой за 1 шт.299,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.299,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2NTc0NzQ2L29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDE1JTNBNTIlM0EyNS4wMDgyNzQlMkIwMCUzQTAwLzQ2NTc0NzQ2XzEuanBn.avif",
+      "card_text": "мало оценок\nСкидка\n-41%\nПельмени Мираторг Домашние из говядины и свинины 700 г\nНужно готовить\n700 г\nЦена без скидки за 1 шт.\n509,00 ₽\nЦена со скидкой за 1 шт.\n299,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/30658039-pel-meni-miratorg-mini-kategorii-b-700-g",
+      "external_id": "30658039",
+      "name": "Пельмени Мираторг Мини категории Б 700 гНужно готовить",
+      "price_text": "Цена без скидки за 1 шт.609,00 ₽Цена со скидкой за 1 шт.319,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.319,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwNjU4MDM5L29yaWdpbmFsLzEvMjAyNi0wNC0yOCUyMDE4JTNBMTglM0EwMC4zNzY5NjglMkIwMCUzQTAwLzMwNjU4MDM5XzEuanBn.avif",
+      "card_text": "5\n11\nСкидка\n-48%\nПельмени Мираторг Мини категории Б 700 г\nНужно готовить\n700 г\nЦена без скидки за 1 шт.\n609,00 ₽\nЦена со скидкой за 1 шт.\n319,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/50729079-pel-meni-metro-chef-domashnie-iz-svininy-i-govyadiny-2-kg-06782cc",
+      "external_id": "50729079",
+      "name": "Пельмени METRO Chef Домашние из свинины и говядины 2 кгНужно готовить",
+      "price_text": "Цена за 1 шт.789,00 ₽",
+      "old_price_text": "Цена за 1 шт.789,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUwNzI5MDc5L29yaWdpbmFsLzIvMjAyNi0wNC0yMiUyMDE1JTNBNDUlM0E1Ni43ODExODElMkIwMCUzQTAwLzUwNzI5MDc5XzIuanBn.avif",
+      "card_text": "Пельмени METRO Chef Домашние из свинины и говядины 2 кг\nНужно готовить\n2 кг\nЦена за 1 шт.\n789,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/48408755-gedza-metro-chef-so-svininoy-zamorozhennye-600-g-37aa4ed",
+      "external_id": "48408755",
+      "name": "Гедза METRO Chef со свининой замороженные 600 гНужно готовить",
+      "price_text": "Цена за 1 шт.369,00 ₽",
+      "old_price_text": "Цена за 1 шт.369,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4NDA4NzU1L29yaWdpbmFsLzEvMjAyNi0wMi0xOCUyMDE2JTNBMjAlM0E1Ni4wMjc3NzElMkIwMCUzQTAwLzQ4NDA4NzU1XzEuanBn.avif",
+      "card_text": "3,8\n4\nBMPL 11% от 2 шт\nГедза METRO Chef со свининой замороженные 600 г\nНужно готовить\n600 г\nЦена за 1 шт.\n369,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/46793762-hinkali-avilla-s-govyadinoy-550-g-f5a2b1c",
+      "external_id": "46793762",
+      "name": "Хинкали Avilla с говядиной 550 гНужно готовить",
+      "price_text": "Цена за 1 шт.499,00 ₽",
+      "old_price_text": "Цена за 1 шт.499,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2NzkzNzYyL29yaWdpbmFsLzEvMjAyNS0wNi0wMiUyMDE1JTNBMDclM0EyMy4zODUzOTElMkIwMCUzQTAwLzQ2NzkzNzYyXzEuanBn.avif",
+      "card_text": "4\n4\nBMPL 10% от 2 шт\nХинкали Avilla с говядиной 550 г\nНужно готовить\n550 г\nЦена за 1 шт.\n499,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/48624591-damplingi-sibirskaya-kollektsiya-s-kuritsey-i-ovoschami-vok-270-g-5562e95",
+      "external_id": "48624591",
+      "name": "Дамплинги Sибирская коллекция с курицей и овощами вок 270 гНужно готовить",
+      "price_text": "Цена за 1 шт.349,00 ₽",
+      "old_price_text": "Цена за 1 шт.349,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4NjI0NTkxL29yaWdpbmFsLzEvMjAyNi0wNC0yMCUyMDE4JTNBMzUlM0EwMi4wNjAxNDclMkIwMCUzQTAwLzQ4NjI0NTkxXzEuanBn.avif",
+      "card_text": "мало оценок\n2\nДамплинги Sибирская коллекция с курицей и овощами вок 270 г\nНужно готовить\n270 г\nЦена за 1 шт.\n349,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/59631-pel-meni-sibirskaya-kollektsiya-russkie-700-g-7e4905c",
+      "external_id": "59631",
+      "name": "Пельмени Сибирская Коллекция Русские 700 гНужно готовить",
+      "price_text": "Цена за 1 шт.739,00 ₽",
+      "old_price_text": "Цена за 1 шт.739,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU5NjMxL29yaWdpbmFsLzEvMjAyNC0xMi0wNiUyMDExJTNBMzklM0EyOC4xODgxNzglMkIwMCUzQTAwLzU5NjMxXzEuanBn.avif",
+      "card_text": "5\n3\nBMPL 9% от 2 шт\nПельмени Сибирская Коллекция Русские 700 г\nНужно готовить\n700 г\nЦена за 1 шт.\n739,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/46212705-damplingi-bibigo-dlya-zharki-s-chapche-250-g-02ca064",
+      "external_id": "46212705",
+      "name": "Дамплинги Bibigo для жарки с чапче 250 гНужно готовить",
+      "price_text": "Цена за 1 шт.549,00 ₽",
+      "old_price_text": "Цена за 1 шт.549,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2MjEyNzA1L29yaWdpbmFsLzEvMjAyNi0wMy0wNiUyMDEwJTNBNDklM0ExMS40NTAzODQlMkIwMCUzQTAwLzQ2MjEyNzA1XzEuanBn.avif",
+      "card_text": "4,8\n3\nДамплинги Bibigo для жарки с чапче 250 г\nНужно готовить\n250 г\nЦена за 1 шт.\n549,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/17883215-hinkali-avilla-s-govyadinoy-i-svininoy-550-g",
+      "external_id": "17883215",
+      "name": "Хинкали Avilla с говядиной и свининой 550 гНужно готовить",
+      "price_text": "Цена за 1 шт.499,00 ₽",
+      "old_price_text": "Цена за 1 шт.499,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3ODgzMjE1L29yaWdpbmFsLzEvMjAyMi0wOC0yM1QyMSUzQTU0JTNBNTMuNDU2MDAwJTJCMDAlM0EwMC8xNzg4MzIxNV8xLmpwZw==.avif",
+      "card_text": "мало оценок\n2\nBMPL 10% от 2 шт\nХинкали Avilla с говядиной и свининой 550 г\nНужно готовить\n550 г\nЦена за 1 шт.\n499,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/42496-pel-meni-sibirskaya-kollektsiya-mini-s-telyatinoy-kategorii-b-700-g",
+      "external_id": "42496",
+      "name": "Пельмени Сибирская Коллекция мини с телятиной категории Б...Нужно готовить",
+      "price_text": "Цена за 1 шт.739,00 ₽",
+      "old_price_text": "Цена за 1 шт.739,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyNDk2L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDExJTNBMTIlM0EyOS42OTg5NTAlMkIwMCUzQTAwLzQyNDk2XzEuanBn.avif",
+      "card_text": "4,4\n39\nBMPL 9% от 2 шт\nПельмени Сибирская Коллекция мини с телятиной категории Б...\nНужно готовить\n700 г\nЦена за 1 шт.\n739,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/46702404-pel-meni-sibirskaya-kollektsiya-irkutskie-traditsii-s-govyadinoy-700-g-32e4c6b",
+      "external_id": "46702404",
+      "name": "Пельмени Sибирская коллекция Иркутские традиции с говядиной...Нужно готовить",
+      "price_text": "Цена за 1 шт.739,00 ₽",
+      "old_price_text": "Цена за 1 шт.739,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2NzAyNDA0L29yaWdpbmFsLzEvMjAyNS0wNS0yNyUyMDE1JTNBMjAlM0EyOC4yMjAxODAlMkIwMCUzQTAwLzQ2NzAyNDA0XzEuanBn.avif",
+      "card_text": "мало оценок\nBMPL 9% от 2 шт\nПельмени Sибирская коллекция Иркутские традиции с говядиной...\nНужно готовить\n700 г\nЦена за 1 шт.\n739,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1447799-pel-meni-caesar-elite-s-otbornoy-govyadinoy-700-g-bb34267",
+      "external_id": "1447799",
+      "name": "Пельмени Caesar Elite с отборной говядиной 700 гНужно готовить",
+      "price_text": "Цена без скидки за 1 шт.439,00 ₽Цена со скидкой за 1 шт.179,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.179,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0NDc3OTkvb3JpZ2luYWwvMS8yMDI2LTA0LTIxJTIwMTUlM0EyOSUzQTQ5LjczMjUzMSUyQjAwJTNBMDAvMTQ0Nzc5OV8xLmpwZw==.avif",
+      "card_text": "2,8\n22\nСкидка\n-59%\nПельмени Caesar Elite с отборной говядиной 700 г\nНужно готовить\n700 г\nЦена без скидки за 1 шт.\n439,00 ₽\nЦена со скидкой за 1 шт.\n179,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/17020-pel-meni-ostankino-ostankinskie-traditsionnye-iz-svininy-i-govyadiny-500-g-4da0416",
+      "external_id": "17020",
+      "name": "Пельмени Останкино Останкинские традиционные из свинины и...Нужно готовить",
+      "price_text": "Цена за 1 шт.178,00 ₽",
+      "old_price_text": "Цена за 1 шт.178,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3MDIwL29yaWdpbmFsLzEvMjAyNi0wMy0yNSUyMDEzJTNBNTElM0EzNy4yNTIyOTglMkIwMCUzQTAwLzE3MDIwXzEuanBn.avif",
+      "card_text": "4,2\n56\nПельмени Останкино Останкинские традиционные из свинины и...\nНужно готовить\n500 г\nЦена за 1 шт.\n178,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/48624590-damplingi-sibirskaya-kollektsiya-s-rozovymi-krevetkami-270-g-c82e8e6",
+      "external_id": "48624590",
+      "name": "Дамплинги Sибирская коллекция с розовыми креветками 270 гНужно готовить",
+      "price_text": "Цена за 1 шт.419,00 ₽",
+      "old_price_text": "Цена за 1 шт.419,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4NjI0NTkwL29yaWdpbmFsLzEvMjAyNi0wNC0yMCUyMDE4JTNBMzUlM0EyNi4wOTEzOTclMkIwMCUzQTAwLzQ4NjI0NTkwXzEuanBn.avif",
+      "card_text": "3,3\n4\nДамплинги Sибирская коллекция с розовыми креветками 270 г\nНужно готовить\n270 г\nЦена за 1 шт.\n419,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19462389-pel-meni-caesar-superior-700-g-f053568",
+      "external_id": "19462389",
+      "name": "Пельмени Caesar Superior 700 гНужно готовить",
+      "price_text": "Цена без скидки за 1 шт.439,00 ₽Цена со скидкой за 1 шт.179,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.179,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NDYyMzg5L29yaWdpbmFsLzEvMjAyMi0wOC0yM1QwMiUzQTA5JTNBMzcuMzQ1MDAwJTJCMDAlM0EwMC8xOTQ2MjM4OV8xLmpwZw==.avif",
+      "card_text": "3\n4\nСкидка\n-59%\nПельмени Caesar Superior 700 г\nНужно готовить\n700 г\nЦена без скидки за 1 шт.\n439,00 ₽\nЦена со скидкой за 1 шт.\n179,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/21784410-damplingi-bibigo-korolevskie-s-kuritsey-385-g-15034a0",
+      "external_id": "21784410",
+      "name": "Дамплинги Bibigo Королевские с курицей 385 гНужно готовить",
+      "price_text": "Цена за 1 шт.459,00 ₽",
+      "old_price_text": "Цена за 1 шт.459,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxNzg0NDEwL29yaWdpbmFsLzEvMjAyNi0wNC0yNyUyMDE4JTNBMTElM0E1OS42NDUxMzklMkIwMCUzQTAwLzIxNzg0NDEwXzEuanBn.jpg",
+      "card_text": "4,6\n7\nДамплинги Bibigo Королевские с курицей 385 г\nНужно готовить\n385 г\nЦена за 1 шт.\n459,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/35612382-pel-meni-goryachaya-shtuchka-bul-meni-so-slivochnym-maslom-400-g",
+      "external_id": "35612382",
+      "name": "Пельмени Горячая Штучка Бульмени со сливочным маслом 400 гНужно готовить",
+      "price_text": "Цена за 1 шт.255,00 ₽",
+      "old_price_text": "Цена за 1 шт.255,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM1NjEyMzgyL29yaWdpbmFsLzEvMjAyNi0wMi0yMCUyMDA5JTNBMjMlM0EwMS4xNzk5NDclMkIwMCUzQTAwLzM1NjEyMzgyXzEuanBn.jpg",
+      "card_text": "4,4\n11\nПельмени Горячая Штучка Бульмени со сливочным маслом 400 г\nНужно готовить\n400 г\nЦена за 1 шт.\n255,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/35612377-pel-meni-goryachaya-shtuchka-bul-meni-iz-svininy-i-govyadiny-700-g-894ae76",
+      "external_id": "35612377",
+      "name": "Пельмени Горячая Штучка Бульмени из свинины и говядины 700 гНужно готовить",
+      "price_text": "Цена за 1 шт.389,00 ₽",
+      "old_price_text": "Цена за 1 шт.389,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM1NjEyMzc3L29yaWdpbmFsLzEvMjAyNi0wMi0yMCUyMDA5JTNBMjIlM0ExMi45MzYzMjclMkIwMCUzQTAwLzM1NjEyMzc3XzEuanBn.jpg",
+      "card_text": "4,7\n16\nПельмени Горячая Штучка Бульмени из свинины и говядины 700 г\nНужно готовить\n700 г\nЦена за 1 шт.\n389,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15717025-pel-meni-sibirskaya-kollektsiya-selective-kategorii-a-s-govyadinoy-i-svininoy-500-g-b366596",
+      "external_id": "15717025",
+      "name": "Пельмени Sибирская коллекция Selective Категории А с...Нужно готовить",
+      "price_text": "Цена за 1 шт.759,00 ₽",
+      "old_price_text": "Цена за 1 шт.759,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NzE3MDI1L29yaWdpbmFsLzEvMjAyNi0wMy0xMCUyMDA2JTNBMTAlM0EyNS4yMzE3NTElMkIwMCUzQTAwLzE1NzE3MDI1XzEuanBn.jpg",
+      "card_text": "4,6\n40\nПельмени Sибирская коллекция Selective Категории А с...\nНужно готовить\n500 г\nЦена за 1 шт.\n759,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/139638-damplingi-bibigo-korolevskie-385-g-bd6116d",
+      "external_id": "139638",
+      "name": "Дамплинги Bibigo Королевские 385 гНужно готовить",
+      "price_text": "Цена за 1 шт.469,00 ₽",
+      "old_price_text": "Цена за 1 шт.469,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzOTYzOC9vcmlnaW5hbC8xLzIwMjYtMDQtMjElMjAxMyUzQTM1JTNBMjIuMTg1NTg4JTJCMDAlM0EwMC8xMzk2MzhfMS5qcGc=.jpg",
+      "card_text": "4,3\n20\nДамплинги Bibigo Королевские 385 г\nНужно готовить\n385 г\nЦена за 1 шт.\n469,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15717026-pel-meni-sibirskaya-kollektsiya-selective-kategorii-a-s-telyatinoy-500-g-4fbb6d1",
+      "external_id": "15717026",
+      "name": "Пельмени Sибирская коллекция Selective Категории А с...Нужно готовить",
+      "price_text": "Цена за 1 шт.759,00 ₽",
+      "old_price_text": "Цена за 1 шт.759,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NzE3MDI2L29yaWdpbmFsLzEvMjAyNi0wNC0xNyUyMDE4JTNBMTIlM0EwNy4zOTcwODUlMkIwMCUzQTAwLzE1NzE3MDI2XzEuanBn.jpg",
+      "card_text": "4,1\n11\nПельмени Sибирская коллекция Selective Категории А с...\nНужно готовить\n500 г\nЦена за 1 шт.\n759,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/128702-pel-meni-metro-chef-kategorii-v-s-govyadinoy-i-svininoy-2-kg",
+      "external_id": "128702",
+      "name": "Пельмени Metro Chef категории В с говядиной и свининой 2 кг",
+      "price_line": "759,00 ₽ за 2 кг · Нужно готовить",
+      "composition": "Фарш: свинина, говядина, лук репчатый, вода питьевая, молоко сухое цельное, соль, пряности (черный перец, лук). Тесто: мука пшеничная высшего сорта (содержит глютен), вода питьевая, яйцо куриное, сухая молочная сыворотка, масло растительное, соль.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ приготовления": "Требуют приготовления",
+        "Начинка и добавки": "Мясо",
+        "Вид мяса": "Говядина, Свинина",
+        "Вес": "2.0 кг",
+        "Вид теста": "Сдобное пресное",
+        "Режим хранения": "Замороженные",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "Повторно не замораживать"
+      },
+      "description": null,
+      "collections_line": "В подборках Режим хранения: В морозилкеТип продукта: ПельмениВид теста: Сдобное пресноеОснова: ЖивотнаяБренд: METRO ChefВид упаковки: ПакетКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 1501 - 2000Вид мяса: Свинина",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 167,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2026-04-17",
+          "text": "Понравились ,есть вкус пельменей.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2026-04-15",
+          "text": "отличные пельмени!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Мария",
+          "date": "2026-03-24",
+          "text": "Боялась, что риск брать такую большую пачку, не оправдается!!!! Пельмени оказались очень даже вкусными)))) Бульон получается насыщенный и вкусный)) Спасибо большое))))))",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyODcwMi9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTA2JTNBMzcuMjkyNDgzJTJCMDAlM0EwMC8xMjg3MDJfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Пельмени, манты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/46574746-pel-meni-miratorg-domashnie-iz-govyadiny-i-svininy-700-g-4df9cc5",
+      "external_id": "46574746",
+      "name": "Пельмени Мираторг Домашние из говядины и свинины 700 г",
+      "price_line": "299,00 ₽ за 700 г · Нужно готовить",
+      "composition": "мука пшеничная в/с, вода питьевая, яичный меланж, соль, масло подсолнечное. фарш: говядина, свинина, вода питьевая, лук репчатый, соль, сахар, перец черный",
+      "general_info": {
+        "Способ приготовления": "Требуют приготовления",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Мясо",
+        "Вид мяса": "Говядина, Свинина",
+        "Вес": "700.0 г",
+        "Вид теста": "Бездрожжевое",
+        "Режим хранения": "Замороженные",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Сочные пельмени из говядины и свинины, которые мы приготовили по традиционным рецептам в соответствии с высшим стандартом качества ГОСТ. Насыщенный вкус отборного мяса, пряный перец и нежное тесто из твердых сортов пшеницы — попробуйте! Страна производитель-Россия.",
+      "collections_line": "В подборках Основа: ЖивотнаяБренд: МираторгВид упаковки: ПакетТип продукта: ПельмениВид теста: БездрожжевоеВес, гр: 501 - 700Вид мяса: СвининаКалорийность на 100 гр, ккал: 201 - 300Режим хранения: В морозилке",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2NTc0NzQ2L29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDE1JTNBNTIlM0EyNS4wMDgyNzQlMkIwMCUzQTAwLzQ2NTc0NzQ2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Пельмени, манты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/30658039-pel-meni-miratorg-mini-kategorii-b-700-g",
+      "external_id": "30658039",
+      "name": "Пельмени Мираторг Мини категории Б 700 г",
+      "price_line": "319,00 ₽ за 700 г · Нужно готовить",
+      "composition": "Фарш: свинина, говядина, вода питьевая, лук репчатый, соль, сахар, перец черный молотый, чеснок, перец белый молотый. тесто: мука пшеничная высший сорт, вода питьевая, яичный меланж, соль, масло подсолнечное.",
+      "general_info": {
+        "Способ приготовления": "Требуют приготовления",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Мясо",
+        "Вид мяса": "Говядина, Свинина",
+        "Вес": "700.0 г",
+        "Вид теста": "Бездрожжевое",
+        "Режим хранения": "Замороженные",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "На предприятии используются: молоко и продукты его переработки, а также мясо цыпленка-бройлера, в связи с чем продукт может содержать их следы.",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: МираторгВид упаковки: ПакетТип продукта: ПельмениВид мяса: СвининаКалорийность на 100 гр, ккал: 301 - 400Вид теста: БездрожжевоеВес, гр: 501 - 700Режим хранения: В морозилкеОснова: Животная",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 11,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Екатерина",
+          "date": "2026-01-30",
+          "text": "Мне понравились, конечно понимаю. что они покупные, т.е для таких, они приемлемые.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Галина",
+          "date": "2025-12-12",
+          "text": "Вкусные пельмешки",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Любовь",
+          "date": "2025-06-29",
+          "text": "Маленькие, но вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwNjU4MDM5L29yaWdpbmFsLzEvMjAyNi0wNC0yOCUyMDE4JTNBMTglM0EwMC4zNzY5NjglMkIwMCUzQTAwLzMwNjU4MDM5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Пельмени, манты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/50729079-pel-meni-metro-chef-domashnie-iz-svininy-i-govyadiny-2-kg-06782cc",
+      "external_id": "50729079",
+      "name": "Пельмени METRO Chef Домашние из свинины и говядины 2 кг",
+      "price_line": "0,00 ₽ за 2 кг · Нужно готовить",
+      "composition": "фарш говядина, свинина, вода питьевая, молоко сухое цельное, лук репчатый, соль, сахар, перец чёрный, антиокислители: аскорбат натрия, экстракты розмарина, тесто мука пшеничная хлебопекарная высшего сорта, вода питьевая, меланж яичный, соль, масло растительное",
+      "general_info": {
+        "Способ приготовления": "Требуют приготовления",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Мясо",
+        "Вид мяса": "Говядина, Свинина",
+        "Вес": "2.0 кг",
+        "Вид теста": "Бездрожжевое",
+        "Режим хранения": "Замороженные",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Пельмени домашние METRO Chef на 80% состоят из мяса, изготовлены по ГОСТ и не содержат мяса межанической обвалки. Рекомендации по приготовлению: пельмени варят в кипящей подсоленной воде (10 г соли на 1 л воды), при соотношении пельменей и воды 1:4, в течение 5-6 минут после всплытия. Категория В.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUwNzI5MDc5L29yaWdpbmFsLzIvMjAyNi0wNC0yMiUyMDE1JTNBNDUlM0E1Ni43ODExODElMkIwMCUzQTAwLzUwNzI5MDc5XzIuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/48408755-gedza-metro-chef-so-svininoy-zamorozhennye-600-g-37aa4ed",
+      "external_id": "48408755",
+      "name": "Гедза METRO Chef со свининой замороженные 600 г",
+      "price_line": "329,00 ₽ за 600 г · Нужно готовить",
+      "composition": "фарш мясо свинины, капуста белокочанная, лук зеленый свежий, крахмал картофельный, корень имбиря, вода питьевая, масло кунжутное нерафинированное, сахар, соус соевый вода питьевая, соевые бобы, пшеница, соль пищевая, сахар, чеснок свежий, соль пищевая, перец белый молотый, тесто мука пшеничная хлебопекарная высшего сорта, вода питьевая, крахмал картофельный, соль пищевая, масло подсолнечное рафинированное дезодорированное",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ приготовления": "Требуют приготовления",
+        "Начинка и добавки": "Мясо",
+        "Вид мяса": "Свинина",
+        "Вес": "600.0 г",
+        "Вид теста": "Бездрожжевое",
+        "Режим хранения": "Замороженные",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Гёдза, известные также под названием цзяоцзы, широко распространены в китайской, корейской и японской кухнях и похожи на наши пельмени. Гёдза METRO Chef со свининой - это тонкое пресное пшеничное тесто с фаршем из свинины. Традиционный способ приготовления: На сковороде разогреть 2-3 столовые ложки растительного масла, выложить замороженные гёдза плоской стороной вниз и обжарить до появления золотистой корочки. Затем добавить 50-70 мл воды и сразу закрыть крышкой. Будьте осторожны, вливая воду в горячее масло, сразу подготовьте крышку для того, чтобы закрыть сковороду. Готовить 4-5 минут на среднем огне. Открыть крышку, если осталась вода, готовить еще 1-2 минуты с открытой крышкой. Можно также приготовить в кипящей воде: в кипящую воду добавить гёдза и варить 4 минуты. Достать из воды.",
+      "collections_line": "В подборках Бренд: METRO ChefВид упаковки: ПакетВид мяса: СвининаРежим хранения: В морозилкеТип продукта: ГедзаКалорийность на 100 гр, ккал: 201 - 300Вид теста: БездрожжевоеВес, гр: 501 - 700Основа: Животная",
+      "reviews_summary": {
+        "rating_value": 3.8,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2026-04-09",
+          "text": "Столько чеснока, что невозможно есть-я не преувеличиваю... Начинка так и не поняла из чего. Тесто -тоненькое, эластичное, на пару вело себя хорошо.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2026-02-05",
+          "text": "Очень вкусные гедза. Советую попробовать. Готовлю и на сковороде и в пароварке, и так, и так вкусно. С соевым соусом ещё вкуснее)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2025-12-09",
+          "text": "Не понравилась начинка , больше не закажу",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4NDA4NzU1L29yaWdpbmFsLzEvMjAyNi0wMi0xOCUyMDE2JTNBMjAlM0E1Ni4wMjc3NzElMkIwMCUzQTAwLzQ4NDA4NzU1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Пельмени, манты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/46793762-hinkali-avilla-s-govyadinoy-550-g-f5a2b1c",
+      "external_id": "46793762",
+      "name": "Хинкали Avilla с говядиной 550 г",
+      "price_line": "509,00 ₽ за 550 г · Нужно готовить",
+      "composition": "говядина, мука пшеничная высший сорт, вода питьевая, лук репчатый, кинза свежая, соль, перец красный молотый.",
+      "general_info": {
+        "Способ приготовления": "Требуют приготовления",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Мясо",
+        "Вид мяса": "Говядина",
+        "Вес": "550.0 г",
+        "Вид теста": "Бездрожжевое",
+        "Режим хранения": "Замороженные",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "при температуре -18°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Хинкали с говядиной щедро приправлены свежей зеленью кинзы. У них идеально натуральный состав и красивая складчатая ручная лепка. Бонус: в упаковку вложено замечательное устройство хоп-хоп - пластиковый зажим, позволяющий держать хинкали за хвостик.",
+      "collections_line": "В подборках Вид теста: БездрожжевоеВид мяса: ГовядинаРежим хранения: В морозилкеОснова: ЖивотнаяБренд: AvillaТип продукта: ХинкалиКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 501 - 700Вид упаковки: Лоток",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2026-01-21",
+          "text": "Нам понравились . Делаем заказ .",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталия",
+          "date": "2025-11-29",
+          "text": "Очень не вкусные хинкали. Единственное достоинство, они не разваливаются при варке.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2025-10-29",
+          "text": "Хинкали небольшого размера, неплохие",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2NzkzNzYyL29yaWdpbmFsLzEvMjAyNS0wNi0wMiUyMDE1JTNBMDclM0EyMy4zODUzOTElMkIwMCUzQTAwLzQ2NzkzNzYyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Пельмени, манты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/48624591-damplingi-sibirskaya-kollektsiya-s-kuritsey-i-ovoschami-vok-270-g-5562e95",
+      "external_id": "48624591",
+      "name": "Дамплинги Sибирская коллекция с курицей и овощами вок 270 г",
+      "price_line": "299,99 ₽ за 270 г · Нужно готовить",
+      "composition": "фарш (мясо куриное, капуста белокочанная, вода, лук репчатый, белок яичный, капуста пекинская, белок соевый, лук душистый, соус устричный (экстракт устричный, краситель сахарный колер i простой), чеснок, масло кунжутное, соль (антислеживающий агент е536), сахар, перец чёрный, имбирь молотый, вкусоароматическая добавка дрожжевой экстракт); тесто: (мука пшеничная, вода, глютен пшеничный, соль (антислеживающий агент е536), загустители (е1414, е1422), масло подсолнечное)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ приготовления": "Требуют приготовления",
+        "Начинка и добавки": "Овощи",
+        "Вид мяса": "Курица",
+        "Вес": "270.0 г",
+        "Вид теста": "Дрожжевое",
+        "Режим хранения": "Замороженные",
+        "Вид упаковки": "Бумажный пакет",
+        "Условия хранения": "при температуре не выше -18°C",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: Sибирская коллекцияВид теста: ДрожжевоеВес, гр: 201 - 300Вид мяса: КурицаРежим хранения: В морозилкеВид упаковки: Бумажный пакетТип продукта: ДамплингиКалорийность на 100 гр, ккал: 100 - 200Основа: Животная",
+      "reviews_summary": {
+        "rating_value": null,
+        "review_count": null,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Александр",
+          "date": "2026-04-10",
+          "text": "Вкусные дамплинги, хороши как в вареном, так и в жареном виде",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алина",
+          "date": "2026-04-09",
+          "text": "Не понравились, готовила 12 мин в пароварке. Начинка не вкусная, это просто фарш для пельменей, с частичками овощей, тесто в целом неплохое, но тоже скорее пельменное х) С голодухи наверное можно съесть, но я повторно брать точно не буду )",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4NjI0NTkxL29yaWdpbmFsLzEvMjAyNi0wNC0yMCUyMDE4JTNBMzUlM0EwMi4wNjAxNDclMkIwMCUzQTAwLzQ4NjI0NTkxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Пельмени, манты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/59631-pel-meni-sibirskaya-kollektsiya-russkie-700-g-7e4905c",
+      "external_id": "59631",
+      "name": "Пельмени Сибирская Коллекция Русские 700 г",
+      "price_line": "749,00 ₽ за 700 г · Нужно готовить",
+      "composition": "Фарш – свинина, говядина, молоко питьевое обезжиренное, лук репчатый свежий, соль, перец черный молотый, сахар; тесто - мука пшеничная высший сорт, вода питьевая, меланж яичный, масло подсолнечное.",
+      "general_info": {
+        "Способ приготовления": "Требуют приготовления",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Мясо",
+        "Вид мяса": "Говядина, Свинина",
+        "Вес": "700.0 г",
+        "Вид теста": "Бездрожжевое",
+        "Режим хранения": "Замороженные",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "4 мес"
+      },
+      "description": "Эти пельмени являются классическим русским блюдом, которое пользуется большой популярностью во всем мире. Они имеют насыщенный вкус, мягкую начинку и являются отличным выбором для любой ситуации, будь то обед или ужин. Они особенно хорошо сочетаются с сметаной и зеленью, что делает их еще более аппетитными.",
+      "collections_line": "В подборках Тип продукта: ПельмениРежим хранения: В морозилкеОснова: ЖивотнаяБренд: Sибирская коллекцияКалорийность на 100 гр, ккал: 201 - 300Вид теста: БездрожжевоеВес, гр: 501 - 700Вид мяса: СвининаВид упаковки: Пакет",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юлия",
+          "date": "2026-03-25",
+          "text": "Очень вкусные пельмени",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2023-12-25",
+          "text": "Я не люблю мелкие пельмени. А эти не мелкие. И при этом вкусные. Не домашние, конечно, но оч хороши.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2022-08-27",
+          "text": "Вкусно!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU5NjMxL29yaWdpbmFsLzEvMjAyNC0xMi0wNiUyMDExJTNBMzklM0EyOC4xODgxNzglMkIwMCUzQTAwLzU5NjMxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Пельмени, манты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/46212705-damplingi-bibigo-dlya-zharki-s-chapche-250-g-02ca064",
+      "external_id": "46212705",
+      "name": "Дамплинги Bibigo для жарки с чапче 250 г",
+      "price_line": "589,00 ₽ за 250 г · Нужно готовить",
+      "composition": "мука, вода, свинина, вермишель (крахмал из батата, вода), лук репчатый, морковь, капуста белокочанная, лук-порей, белок соевый, соус барбекю (сахар, вода, сироп грушевый, белок растительный гидролизованный, ароматизатор, лук репчатый, соус соевый, чеснок, соль, загуститель Е415, антиокислитель Е330, саке, перец черный, кунжут), соус соевый, лук зеленый, масло кунжутное, грибы шиитаке, чеснок, мясо куриное, усилители вкуса и аромата (Е621, Е635), сахар, крахмал кукурузный, соль, вкусоароматическая приправа (ароматизатор), масло соевое, перец черный молотый",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ приготовления": "Требуют приготовления",
+        "Начинка и добавки": "Овощи, Мясо",
+        "Вид мяса": "Свинина",
+        "Вес": "250.0 г",
+        "Вид теста": "Бездрожжевое",
+        "Режим хранения": "Замороженные",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Тип продукта: ДамплингиКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 201 - 300Режим хранения: В морозилкеВид теста: БездрожжевоеВид мяса: СвининаОснова: ЖивотнаяБренд: BibigoВид упаковки: Пакет",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2MjEyNzA1L29yaWdpbmFsLzEvMjAyNi0wMy0wNiUyMDEwJTNBNDklM0ExMS40NTAzODQlMkIwMCUzQTAwLzQ2MjEyNzA1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Пельмени, манты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/17883215-hinkali-avilla-s-govyadinoy-i-svininoy-550-g",
+      "external_id": "17883215",
+      "name": "Хинкали Avilla с говядиной и свининой 550 г",
+      "price_line": "509,00 ₽ за 550 г · Нужно готовить",
+      "composition": "Свинина, говядина, мука пшеничная высшего сорта, вода, лук репчатый, кинза свежая, соль, перец.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ приготовления": "Требуют приготовления",
+        "Начинка и добавки": "Мясо",
+        "Вид мяса": "Говядина, Свинина",
+        "Вес": "550.0 г",
+        "Вид теста": "Пресное",
+        "Режим хранения": "Замороженные",
+        "Количество в упаковке": "8 шт",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Хинкали со свининой и говядиной щедро приправлены свежей зеленью кинзы. У них идеально натуральный состав и красивая складчатая ручная лепка. Бонус: в упаковку вложено замечательное устройство хоп-хоп — пластиковый зажим, позволяющий держать хинкали за хвостик.",
+      "collections_line": "В подборках Вид мяса: СвининаБренд: AvillaВид упаковки: ЛотокТип продукта: ХинкалиВес, гр: 501 - 700Режим хранения: В морозилкеОснова: ЖивотнаяКалорийность на 100 гр, ккал: 201 - 300Вид теста: Пресное",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3ODgzMjE1L29yaWdpbmFsLzEvMjAyMi0wOC0yM1QyMSUzQTU0JTNBNTMuNDU2MDAwJTJCMDAlM0EwMC8xNzg4MzIxNV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Пельмени, манты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/42496-pel-meni-sibirskaya-kollektsiya-mini-s-telyatinoy-kategorii-b-700-g",
+      "external_id": "42496",
+      "name": "Пельмени Сибирская Коллекция мини с телятиной категории Б 700 г",
+      "price_line": "399,99 ₽ за 700 г · Нужно готовить",
+      "composition": "Фарш – говядина, свинина, телятина, сливки питьевые, лук репчатый свежий, вода питьевая, соль, перец черный молотый, сахар; тесто – мука пшеничная высший сорт, вода питьевая, меланж яичный, масло подсолнечное высший сорт, соль.",
+      "general_info": {
+        "Способ приготовления": "Требуют приготовления",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Мясо",
+        "Вид мяса": "Телятина",
+        "Вес": "700.0 г",
+        "Вид теста": "Бездрожжевое",
+        "Режим хранения": "Замороженные",
+        "Особенности": "Мини",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Пельмени Сибирская Коллекция Мини изготовлены по традиционному рецепту. Под нежным мягким тестом скрывается сочная начинка из отборной говядины, телятины и свинины с добавлением репчатого лука и натуральных сливок, пониженное содержание соли и полное отсутствие ГМО и соевых белков.",
+      "collections_line": "В подборках Вид теста: БездрожжевоеВес, гр: 501 - 700Вид мяса: ТелятинаОснова: ЖивотнаяБренд: Sибирская коллекцияВид упаковки: ПакетТип продукта: ПельмениКалорийность на 100 гр, ккал: 201 - 300Режим хранения: В морозилке",
+      "reviews_summary": {
+        "rating_value": 4.1,
+        "review_count": 13,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2026-02-19",
+          "text": "Качество хуже стало",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2025-06-06",
+          "text": "Пельмени очень вкусные, но стоимость слишком большая, при том, что мяса в них мало",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Мария",
+          "date": "2024-12-16",
+          "text": "Вкусные пельмешки,очень маленьки,быстро закончились))",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyNDk2L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDExJTNBMTIlM0EyOS42OTg5NTAlMkIwMCUzQTAwLzQyNDk2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Пельмени, манты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/46702404-pel-meni-sibirskaya-kollektsiya-irkutskie-traditsii-s-govyadinoy-700-g-32e4c6b",
+      "external_id": "46702404",
+      "name": "Пельмени Sибирская коллекция Иркутские традиции с говядиной 700 г",
+      "price_line": "899,00 ₽ за 700 г · Нужно готовить",
+      "composition": "фарш: говядина, свинина, лук репчатый свежий, сливки питьевые, вода питьевая, соль, перец черный молотый, сахар; тесто: мука пшеничная высший сорт, вода питьевая, меланж яичный, масло подсолнечное, соль",
+      "general_info": {
+        "Способ приготовления": "Требуют приготовления",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Мясо",
+        "Вид мяса": "Говядина",
+        "Вес": "700.0 г",
+        "Вид теста": "Пресное",
+        "Режим хранения": "Замороженные",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "4 мес"
+      },
+      "description": "Пельмени Иркутские традиции от бренда Sибирская коллекция. Для начинки используется премиальная говядина породы Limousine - мясо с низким содержанием холестерина, плотной текстурой и чистым, насыщенным вкусом. В составе только натуральные ингредиенты: сочная говядина и свинина, свежий репчатый лук, сливки и натуральные специи. Без искусственных добавок и консервантов. Продукт категории Б - отличный выбор для ценителей качественных домашних пельменей. Созданы по традиционной рецептуре. Блюдо состоит из нежного теста, наполненного сочной мягкой начинкой из говядины и свинины с добавлением репчатого лука. Приготовить его можно всего за несколько минут.",
+      "collections_line": "В подборках Бренд: Sибирская коллекцияВес, гр: 501 - 700Основа: ЖивотнаяВид упаковки: ПакетТип продукта: ПельмениКалорийность на 100 гр, ккал: 201 - 300Вид теста: ПресноеВид мяса: ГовядинаРежим хранения: В морозилке",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2NzAyNDA0L29yaWdpbmFsLzEvMjAyNS0wNS0yNyUyMDE1JTNBMjAlM0EyOC4yMjAxODAlMkIwMCUzQTAwLzQ2NzAyNDA0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Пельмени, манты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1447799-pel-meni-caesar-elite-s-otbornoy-govyadinoy-700-g-bb34267",
+      "external_id": "1447799",
+      "name": "Пельмени Caesar Elite с отборной говядиной 700 г",
+      "price_line": "179,00 ₽ за 700 г · Нужно готовить",
+      "composition": "фарш: говядина, лук репчатый, свинина, мясо птицы механической обвалки (куриное), вода питьевая, соль, пищевые волокна, желатин пищевой, регуляторы кислотности (E450, E451), декстроза, регулятор кислотности — лимонная кислота, антиокислитель — аскорбиновая кислота, усилитель вкуса и аромата — глутамат натрия, ароматизатор, перец молотый. Тесто: мука пшеничная хлебопекарная в/с, вода питьевая, меланж яичный пастеризованный, масло подсолнечное рафинированное дезодорированное, соль, комплексная пищевая добавка (загуститель — E1422, мука соевая, фермент микробного происхождения — амилаза), краситель — каротины, комплексная пищевая добавка (загуститель — E1422, E223)",
+      "general_info": {
+        "Способ приготовления": "Требуют приготовления",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Мясо",
+        "Вид мяса": "Говядина, Свинина",
+        "Вес": "700.0 г",
+        "Вид теста": "Пресное",
+        "Режим хранения": "Замороженные",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Пельмени для гурманов из отборного свежего мяса, обрамленного в тонкое тесто. Обладают нежным вкусом и деликатным ароматом. Настоящее гастрономическое удовольствие от всеми любимого блюда.",
+      "collections_line": "В подборках Вид упаковки: ПакетВид теста: ПресноеВид мяса: ГовядинаБренд: CaesarТип продукта: ПельмениКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 501 - 700Режим хранения: В морозилкеОснова: Животная",
+      "reviews_summary": {
+        "rating_value": 2.8,
+        "review_count": 22,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Екатерина",
+          "date": "2025-02-20",
+          "text": "Одни из самых отвратительных пельмений которые приходилось есть",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Илья",
+          "date": "2025-01-10",
+          "text": "Там нет мяса",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Оксана",
+          "date": "2024-11-07",
+          "text": "Теста много,начинки с горошинку,про говядину прямо шутка удалась,посмеялись бы ,если цена была рублей 150. Не советую эти пельмени!!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0NDc3OTkvb3JpZ2luYWwvMS8yMDI2LTA0LTIxJTIwMTUlM0EyOSUzQTQ5LjczMjUzMSUyQjAwJTNBMDAvMTQ0Nzc5OV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Пельмени, манты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/17020-pel-meni-ostankino-ostankinskie-traditsionnye-iz-svininy-i-govyadiny-500-g-4da0416",
+      "external_id": "17020",
+      "name": "Пельмени Останкино Останкинские традиционные из свинины и говядины 500 г",
+      "price_line": "178,00 ₽ за 500 г · Нужно готовить",
+      "composition": "фарш: свинина, вода, лук свежий, соевый белок, говядина, соль, комплексные пищевые добавки (специи, глюкоза, ароматизаторы, усилитель вкуса и аромата Е621, антиокислители: аскорбат натрия, Е 300, экстракт розмарина). Тесто: мука пшеничная высший сорт, вода, сухой яичный меланж, соль, комплексная пищевая добавка: улучшитель муки (эмульгаторы: пирофосфаты, полифосфаты, фосфаты натрия; антиокислители: Е300, лимонная кислота)",
+      "general_info": {
+        "Способ приготовления": "Требуют приготовления",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Мясо",
+        "Вид мяса": "Говядина, Свинина",
+        "Вес": "500.0 г",
+        "Вид теста": "Бездрожжевое",
+        "Режим хранения": "Замороженные",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "При температуре не выше -18°C",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Пельмени сделаны из смеси свиного и говяжьего фарша. Полуфабрикаты подходят для семейного ужина на скорую руку. При варке пельмени сохраняют аппетитную форму, не слипаются. Выпускаются полуфабрикаты в картонных коробках. Внутри лежит 500 г сытного мясного продукта. Хранят пельмени в морозильной камере. На приготовление полуфабрикатов уходит не больше 10 минут. На стол пельмени подают со сметаной, майонезом или кетчупом, украшая блюдо зелеными веточками петрушки или укропа.",
+      "collections_line": "В подборках Бренд: ОстанкиноВид упаковки: КартоннаяВес, гр: 401 - 500Тип продукта: ПельмениКалорийность на 100 гр, ккал: 201 - 300Вид теста: БездрожжевоеВид мяса: СвининаРежим хранения: В морозилкеОснова: Животная",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 56,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Михаил",
+          "date": "2026-04-19",
+          "text": "По форме напоминают пельмени. Вкус никакой. Но если сварить в бульоне и со сметаной, то съедобно.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2026-01-19",
+          "text": "Очень вкусно...",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2026-01-09",
+          "text": "Очень вкусные пельмени 👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3MDIwL29yaWdpbmFsLzEvMjAyNi0wMy0yNSUyMDEzJTNBNTElM0EzNy4yNTIyOTglMkIwMCUzQTAwLzE3MDIwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Пельмени, манты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/48624590-damplingi-sibirskaya-kollektsiya-s-rozovymi-krevetkami-270-g-c82e8e6",
+      "external_id": "48624590",
+      "name": "Дамплинги Sибирская коллекция с розовыми креветками 270 г",
+      "price_line": "451,99 ₽ за 270 г · Нужно готовить",
+      "composition": "свинина, мука пшеничная, креветки соленые (креветки, вода, влагоудерживающий агент Е340, регулятор кислотности Е451, соль), вода. капуста белокочанная, лук репчатый, белок соевый, загуститель е1442, масло кунжутное, усилители вкуса и аромата (e621, e635), сахар, соль (антислеживающий агент Е536), глютен пшеничный, водоросли морские нори, соус соевый, имбирь, приправа вкусоароматическая (сыворотка молочная сухая, ароматизатор), масло соевое, перец черный молотый",
+      "general_info": {
+        "Способ приготовления": "Требуют приготовления",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Креветки",
+        "Вид мяса": "Свинина",
+        "Вес": "270.0 г",
+        "Вид теста": "Дрожжевое",
+        "Режим хранения": "Замороженные",
+        "Вид упаковки": "Бумажный пакет",
+        "Условия хранения": "при температуре не выше -18°C",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: Бумажный пакетТип продукта: ДамплингиКалорийность на 100 гр, ккал: 100 - 200Вид теста: ДрожжевоеВид мяса: СвининаОснова: ЖивотнаяБренд: Sибирская коллекцияВес, гр: 201 - 300Режим хранения: В морозилке",
+      "reviews_summary": {
+        "rating_value": null,
+        "review_count": null,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Марина",
+          "date": "2026-04-24",
+          "text": "Лично мне совсем не понравились, ужасный вкус",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Надежда",
+          "date": "2026-04-20",
+          "text": "Из всех эти самые вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2026-04-19",
+          "text": "Это несъедобно. Тесто хорошее, но начинка ужасна. Как будто рыбьи потроха с мукой перемешали. По текстуре, тоже что-то невнятное. Есть не стали, выкинули.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4NjI0NTkwL29yaWdpbmFsLzEvMjAyNi0wNC0yMCUyMDE4JTNBMzUlM0EyNi4wOTEzOTclMkIwMCUzQTAwLzQ4NjI0NTkwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Пельмени, манты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19462389-pel-meni-caesar-superior-700-g-f053568",
+      "external_id": "19462389",
+      "name": "Пельмени Caesar Superior 700 г",
+      "price_line": "179,00 ₽ за 700 г · Нужно готовить",
+      "composition": "Фарш (говядина, лук репчатый, свинина, фарш куриный, жир говяжий, вода питьевая, соль, натуральное пищевое волокно, перец черный молотый, регуляторы кислотности (Е450, Е451), декстроза, дрожжевой экстракт, чеснок кусочки, ароматизатор пищевой Перец, порошок горчичный, ароматизатор пищевой Говядина, регулятор кислотности лимонная кислота, антиокислитель аскорбиновая кислота, усилитель вкуса и аромата глутамат натрия), тесто (мука пшеничная хлебопекарная высшего сорта, вода питьевая, меланж яичный. пастеризованный, масло подсолнечное рафинированное дезодорированное, соль, сухой яичный белок, улучшитель хлебопекарный (крахмал кукурузный, мука соевая, фермент (α-амилаза)), краситель каротины).",
+      "general_info": {
+        "Способ приготовления": "Требуют приготовления",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Мясо",
+        "Вид мяса": "Говядина",
+        "Вес": "700.0 г",
+        "Вид теста": "Бездрожжевое",
+        "Режим хранения": "Замороженные",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Крупные пельмени с большим количеством сочной начинки из смешанного фарша на основе отборной говядины. В числе преимуществ — наваристый, ароматный бульон и яркий мясной вкус.",
+      "collections_line": "В подборках Бренд: CaesarВид упаковки: ПакетТип продукта: ПельмениКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 501 - 700Вид теста: БездрожжевоеВид мяса: ГовядинаРежим хранения: В морозилкеОснова: Животная",
+      "reviews_summary": {
+        "rating_value": 3,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Жанна",
+          "date": "2023-10-25",
+          "text": "За такую очень цену очень даже вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марат",
+          "date": "2023-10-13",
+          "text": "Непонятная мубстанция внутри, не мясо. Сварил один раз , пропробвал , остальное выкинул",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Виктория",
+          "date": "2023-08-09",
+          "text": "Вкусный бульон внутри, не разваливаются и не трескаются при Варке",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NDYyMzg5L29yaWdpbmFsLzEvMjAyMi0wOC0yM1QwMiUzQTA5JTNBMzcuMzQ1MDAwJTJCMDAlM0EwMC8xOTQ2MjM4OV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Пельмени, манты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/21784410-damplingi-bibigo-korolevskie-s-kuritsey-385-g-15034a0",
+      "external_id": "21784410",
+      "name": "Дамплинги Bibigo Королевские с курицей 385 г",
+      "price_line": "459,00 ₽ за 385 г · Нужно готовить",
+      "composition": "Фарш (мясо куриное, капуста белокочанная, вода, лук репчатый, белок яичный, капуста пекинская, белок соевый, лук душистый, соус устричный (экстракт устричный, краситель – сахарный колер i простой), чеснок, масло кунжутное, соль (антислеживающий агент – Е536), сахар, перец черный, имбирь молотый, вкусоароматическая добавка – дрожжевой экстракт), тесто (мука пшеничная, вода, глютен пшеничный, соль (антислеживающий агент – Е536), загустители (Е1414, Е1422), масло подсолнечное).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ приготовления": "Требуют приготовления",
+        "Начинка и добавки": "Овощи, Птица",
+        "Вид мяса": "Курица",
+        "Вес": "385.0 г",
+        "Вид теста": "Дрожжевое",
+        "Режим хранения": "Замороженные",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Мягкое и сочное куриное мясо, нежно хрустящая белокочанная и пекинская капуста, ароматные азиатские приправы — начинка в дамплингах по-восточному экзотична. Тесто — тонкое и нежное. Вкуснее всего обжарить дамплинги в сковороде с маслом, плеснув в неё под конец немного воды и накрыв крышкой.",
+      "collections_line": "В подборках Основа: ЖивотнаяТип продукта: ДамплингиКалорийность на 100 гр, ккал: 100 - 200Вид теста: ДрожжевоеВес, гр: 301 - 400Вид мяса: КурицаРежим хранения: В морозилкеБренд: BibigoВид упаковки: Пакет",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2025-06-26",
+          "text": "Тесто тонкое, хорошо прожевывается, плотно набит начинкой, быстро готовится. Но на мой вкус, соленые. Со сметаной можно съесть.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-09-21",
+          "text": "Очень вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2024-04-03",
+          "text": "Я люблю дамплинги этой фирмы со всеми вкусами.Поэтому всегда ставлю 5)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxNzg0NDEwL29yaWdpbmFsLzEvMjAyNi0wNC0yNyUyMDE4JTNBMTElM0E1OS42NDUxMzklMkIwMCUzQTAwLzIxNzg0NDEwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Пельмени, манты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/35612382-pel-meni-goryachaya-shtuchka-bul-meni-so-slivochnym-maslom-400-g",
+      "external_id": "35612382",
+      "name": "Пельмени Горячая Штучка Бульмени со сливочным маслом 400 г",
+      "price_line": "229,00 ₽ за 400 г · Нужно готовить",
+      "composition": "мука пшеничная хлебопекарная высший сорт, вода питьевая, говядина, мясо цыпленка-бройлера механической обвалки, лук репчатый свежий, масло сливочное (пастеризованные сливки), соевый белок, свинина, масло растительное, соль, перец черный молотый, улучшитель теста (разрыхлитель: пирофосфаты, антиокислитель: аскорбиновая кислота, лимонная кислота), загустители (каррагинан из водорослей euchema, гуаровая камедь), пшеничная клетчатка, смесь специй и пряностей",
+      "general_info": {
+        "Способ приготовления": "Требуют приготовления",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Сливочное масло",
+        "Вид мяса": "Говядина, Свинина",
+        "Вес": "400.0 г",
+        "Вид теста": "Бездрожжевое",
+        "Режим хранения": "Замороженные",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Бульмени со сливочным маслом – это пельмени в нежном тонком тесте с натуральной мясной начинкой, со сливочным маслом и наваристым ароматным бульоном внутри каждой пельмешки. Бульмени от Горячей штучки - бульон внутри!",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 201 - 300Вид теста: БездрожжевоеВес, гр: 301 - 400Режим хранения: В морозилкеБренд: Горячая ШтучкаВид упаковки: ПакетТип продукта: ПельмениВид мяса: СвининаОснова: Животная",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 11,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Марьям",
+          "date": "2026-04-07",
+          "text": "Пельмени вкусные, мясная начинка, тесто тонкое, бульон прозрачный.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дмитрий",
+          "date": "2026-03-02",
+          "text": "Откуда такая накрученная оценка? На оценку и повёлся. Редкостное мясо категории Г. Пельмени - пластилин со странным вкусом.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Вероника",
+          "date": "2025-07-02",
+          "text": "Ароматный бульон, насыщенный, мясной вкус пельменей, тесто тонкое, эластичное. Отличная замена для первых и вторых блюд.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM1NjEyMzgyL29yaWdpbmFsLzEvMjAyNi0wMi0yMCUyMDA5JTNBMjMlM0EwMS4xNzk5NDclMkIwMCUzQTAwLzM1NjEyMzgyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Пельмени, манты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/35612377-pel-meni-goryachaya-shtuchka-bul-meni-iz-svininy-i-govyadiny-700-g-894ae76",
+      "external_id": "35612377",
+      "name": "Пельмени Горячая Штучка Бульмени из свинины и говядины 700 г",
+      "price_line": "369,00 ₽ за 700 г · Нужно готовить",
+      "composition": "мука пшеничная хлебопекарная высший сорт, вода питьевая, говядина, свинина, мясо цыпленка-бройлера механической обвалки, лук репчатый свежий, соевый белок, масло растительное, соль, перец черный молотый, улучшитель теста (разрыхлитель: пирофосфаты, антиокислители: аскорбиновая кислота, лимонная кислота), загустители (каррагинан из водорослей euchema, гуаровая камедь), пшеничная клетчатка, смесь специй и пряностей",
+      "general_info": {
+        "Способ приготовления": "Требуют приготовления",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Мясо",
+        "Вид мяса": "Говядина, Свинина",
+        "Вес": "700.0 г",
+        "Вид теста": "Бездрожжевое",
+        "Режим хранения": "Замороженные",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Бульмени – это пельмени с натуральной мясной начинкой со свининой и говядиной в нежном тонком тесте с наваристым ароматным бульоном внутри каждой пельмешки. Бульмени от Горячей штучки - бульон внутри!",
+      "collections_line": "В подборках Вид мяса: СвининаРежим хранения: В морозилкеОснова: ЖивотнаяБренд: Горячая ШтучкаТип продукта: ПельмениВид теста: БездрожжевоеВид упаковки: ПакетКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 501 - 700",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 16,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юра",
+          "date": "2025-02-04",
+          "text": "хорошие мясо понежнее надо",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2025-01-06",
+          "text": "не вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Макар",
+          "date": "2024-11-09",
+          "text": "Очень вкусные и сытные, мясо сочное и ароматное.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM1NjEyMzc3L29yaWdpbmFsLzEvMjAyNi0wMi0yMCUyMDA5JTNBMjIlM0ExMi45MzYzMjclMkIwMCUzQTAwLzM1NjEyMzc3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Пельмени, манты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15717025-pel-meni-sibirskaya-kollektsiya-selective-kategorii-a-s-govyadinoy-i-svininoy-500-g-b366596",
+      "external_id": "15717025",
+      "name": "Пельмени Sибирская коллекция Selective Категории А с говядиной и свининой 500 г",
+      "price_line": "829,00 ₽ за 500 г · Нужно готовить",
+      "composition": "Фарш — говядина, свинина, сливки питьевые, лук репчатый свежий, вода питьевая, соль, перец черный молотый, сахар; тесто — мука пшеничная высший сорт, вода питьевая, яйцо куриное, масло подсолнечное, соль.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ приготовления": "Требуют приготовления",
+        "Начинка и добавки": "Мясо",
+        "Вид мяса": "Говядина, Свинина",
+        "Вес": "500.0 г",
+        "Вид теста": "Бездрожжевое",
+        "Режим хранения": "Замороженные",
+        "Вид упаковки": "Картонная коробка",
+        "Примечание к составу": "Без консервантов, без красителей.",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "4 мес",
+        "Условия хранения 2": "Повторно не замораживать"
+      },
+      "description": "Производственная база Щелковского МПК располагается в экологически чистом районе Подмосковья в окружении реки и леса. Менее чем за сутки продукты Sибирской коллекции попадают из цеха на прилавки розничных магазинов, гарантируя потребителям непревзойденную свежесть. В составе продуктов только натуральные и традиционные компоненты: высококачественная говядина и свинина, свежие яйца, а также настоящие сливки и творог для блинов и вареников. Чтобы обеспечить стабильно высокое качество, свежий лук и перец горошком для продуктов компания чистит и измельчает сама. Безопасность – прежде всего. Все поступающее сырье проходит многоступенчатый контроль качества по сертифицированной международной системе FSSC 2200. Сертификация предусматривает проведение ежегодного аудита системы менеджмента безопасности пищевой продукции. Вся продукция Sибирской коллекции производится и упаковывается на новейшем европейском оборудовании. Компания уделяет особое внимание обучению персонала: сотрудники компании и производственного комплекса регулярно проходят профильное повышение квалификации. В последние годы ассортиментная линейка ТМ Sибирская коллекция значительно расширилась. Сегодня она насчитывает более 80 единиц продукции в 6 категориях: пельмени, вареники, блины, манты, хинкали и зразы. Разнообразие фасовки по размеру, весу и номинальному количеству позволяет каждому потребителю найти для себя идеальный во всех отношениях продукт.",
+      "collections_line": "В подборках Вес, гр: 401 - 500Вид мяса: СвининаБренд: Sибирская коллекцияТип продукта: ПельмениВид теста: БездрожжевоеРежим хранения: В морозилкеОснова: ЖивотнаяВид упаковки: Картонная",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 40,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Людмила",
+          "date": "2026-01-27",
+          "text": "Вкусные пельмени",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2025-09-10",
+          "text": "одни из лучших",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-07-01",
+          "text": "Лучшие пельмени в доступном ценовом диапазоне. Тесто очень тонкое, не разваривается и после варки бульон прозрачный. Те, кто пишет про жесткое мясо и т.д., прошу писать аналог с \"мягким\" мясом... вместе почитаем состав и сравним. А так, голословно, попахивает заказухой.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NzE3MDI1L29yaWdpbmFsLzEvMjAyNi0wMy0xMCUyMDA2JTNBMTAlM0EyNS4yMzE3NTElMkIwMCUzQTAwLzE1NzE3MDI1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Пельмени, манты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/139638-damplingi-bibigo-korolevskie-385-g-bd6116d",
+      "external_id": "139638",
+      "name": "Дамплинги Bibigo Королевские 385 г",
+      "price_line": "469,00 ₽ за 385 г · Нужно готовить",
+      "composition": "тесто: мука пшеничная, вода, загустители E1414, E1422, глютен пшеничный, соль, масло подсолнечное. фарш: свинина, шпик, вода, капуста белокочанная, лук репчатый, лук душистый, лук зеленый, вермишель (крахмал картофельный), белок соевый, чеснок, лук-порей, продукт соевый тофу (бобы соевые, вода, соль, уплотнитель хлорид кальция), соус устричный (экстракт устричный, краситель сахарный колер i простой), масло кунжутное, соль, сахар, перец черный, имбирь молотый, вкусовая приправа (усилители вкуса и аромата: E631, E627, E621), вкусоароматическая добавка дрожжевой экстракт",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ приготовления": "Требуют приготовления",
+        "Начинка и добавки": "Овощи, Мясо",
+        "Вид мяса": "Свинина",
+        "Вес": "385.0 г",
+        "Вид теста": "Бездрожжевое",
+        "Режим хранения": "Замороженные",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре не выше -18°C",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "Повторно не замораживать"
+      },
+      "description": "Свинина и ненавязчивый вкус тофу, душистый лук, и другие мелко нарезанные ингредиенты входят в состав фарша, что придает ему особый вкус. Тесто для дамплингов вымешивается более 3 тысяч раз, что делает его еще тоньше и вкуснее. Уже готовый продукт, произведенный на чистом, безопасном заводе CJ. Удобство быстрого приготовления в микроволновке, а также разнообразие способов приготовления не оставят Вас равнодушным!",
+      "collections_line": "В подборках Вес, гр: 301 - 400Вид мяса: СвининаРежим хранения: В морозилкеБренд: BibigoВид упаковки: ПакетТип продукта: ДамплингиКалорийность на 100 гр, ккал: 201 - 300Основа: ЖивотнаяВид теста: Бездрожжевое",
+      "reviews_summary": {
+        "rating_value": 4.3,
+        "review_count": 20,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Лидия",
+          "date": "2025-03-17",
+          "text": "Вкусно, сытно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Роман",
+          "date": "2025-03-12",
+          "text": "Вкуснее любых пельменей за эти деньги!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Валентина",
+          "date": "2024-11-06",
+          "text": "Вкусные, понравились, я их пожарила до хрустящей корочки, мммм :))",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzOTYzOC9vcmlnaW5hbC8xLzIwMjYtMDQtMjElMjAxMyUzQTM1JTNBMjIuMTg1NTg4JTJCMDAlM0EwMC8xMzk2MzhfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Пельмени, манты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15717026-pel-meni-sibirskaya-kollektsiya-selective-kategorii-a-s-telyatinoy-500-g-4fbb6d1",
+      "external_id": "15717026",
+      "name": "Пельмени Sибирская коллекция Selective Категории А с телятиной 500 г",
+      "price_line": "829,00 ₽ за 500 г · Нужно готовить",
+      "composition": "Фарш — телятина, свинина, сливки питьевые, лук репчатый свежий, вода питьевая, соль, перец черный молотый, сахар; тесто — мука пшеничная высший сорт, вода питьевая, яйцо куриное, масло подсолнечное, соль.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ приготовления": "Требуют приготовления",
+        "Начинка и добавки": "Мясо",
+        "Вид мяса": "Телятина, Свинина",
+        "Вес": "500.0 г",
+        "Вид теста": "Бездрожжевое",
+        "Режим хранения": "Замороженные",
+        "Вид упаковки": "Картонная коробка",
+        "Примечание к составу": "Без консервантов, без красителей.",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "4 мес",
+        "Условия хранения 2": "Повторно не замораживать"
+      },
+      "description": "Производственная база Щелковского МПК располагается в экологически чистом районе Подмосковья в окружении реки и леса. Менее чем за сутки продукты Sибирской коллекции попадают из цеха на прилавки розничных магазинов, гарантируя потребителям непревзойденную свежесть. В составе продуктов только натуральные и традиционные компоненты: высококачественная говядина и свинина, свежие яйца, а также настоящие сливки и творог для блинов и вареников. Чтобы обеспечить стабильно высокое качество, свежий лук и перец горошком для продуктов компания чистит и измельчает сама. Безопасность – прежде всего. Все поступающее сырье проходит многоступенчатый контроль качества по сертифицированной международной системе FSSC 2200. Сертификация предусматривает проведение ежегодного аудита системы менеджмента безопасности пищевой продукции. Вся продукция Sибирской коллекции производится и упаковывается на новейшем европейском оборудовании. Компания уделяет особое внимание обучению персонала: сотрудники компании и производственного комплекса регулярно проходят профильное повышение квалификации. В последние годы ассортиментная линейка ТМ Sибирская коллекция значительно расширилась. Сегодня она насчитывает более 80 единиц продукции в 6 категориях: пельмени, вареники, блины, манты, хинкали и зразы. Разнообразие фасовки по размеру, весу и номинальному количеству позволяет каждому потребителю найти для себя идеальный во всех отношениях продукт.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 201 - 300Вид мяса: СвининаОснова: ЖивотнаяВид упаковки: КартоннаяТип продукта: ПельмениВид теста: БездрожжевоеВес, гр: 401 - 500Режим хранения: В морозилкеБренд: Sибирская коллекция",
+      "reviews_summary": {
+        "rating_value": 4.1,
+        "review_count": 11,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юлия",
+          "date": "2025-05-08",
+          "text": "Самые вкусные пельмени из всех, что мы покупали.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александр",
+          "date": "2024-06-26",
+          "text": "Вкусные пельмени",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Светлана",
+          "date": "2024-05-12",
+          "text": "Обожаю их. Со скидкой просто бомба!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NzE3MDI2L29yaWdpbmFsLzEvMjAyNi0wNC0xNyUyMDE4JTNBMTIlM0EwNy4zOTcwODUlMkIwMCUzQTAwLzE1NzE3MDI2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Пельмени, манты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

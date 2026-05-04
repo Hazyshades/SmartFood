@@ -1,0 +1,1819 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/tvorog-tvorozhki",
+    "fetched_at": "2026-05-04T00:42:06.984021+00:00"
+  },
+  "section": {
+    "slug": "moloko-sir-yajtsa-rastitelnie-produkti",
+    "name": "Молоко, сыр, яйца, растительные продукты"
+  },
+  "category": {
+    "slug": "tvorog-tvorozhki",
+    "name": "Творог, творожки",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Творог, творожки"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/16111354-tvorog-metro-chef-5-bzmzh-200-g-4dfdca3",
+      "external_id": "16111354",
+      "name": "Творог Metro Chef 5% БЗМЖ 200 г",
+      "price_text": "Цена без скидки за 1 шт.99,90 ₽Цена со скидкой за 1 шт.89,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.89,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MTExMzU0L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDglM0EwOS40NDYzMTMlMkIwMCUzQTAwLzE2MTExMzU0XzEuanBn.avif",
+      "card_text": "4,8\n48\nСкидка\n-10%\nТворог Metro Chef 5% БЗМЖ 200 г\n200 г\nЦена без скидки за 1 шт.\n99,90 ₽\nЦена со скидкой за 1 шт.\n89,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1504522-tvorog-rassypchatyy-metro-chef-5-bzmzh-1-kg-ac7c843",
+      "external_id": "1504522",
+      "name": "Творог рассыпчатый Metro Chef 5% БЗМЖ 1 кг",
+      "price_text": "Цена без скидки за 1 шт.449,00 ₽Цена со скидкой за 1 шт.409,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.409,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDQ1MjIvb3JpZ2luYWwvMS8yMDI1LTAyLTI1JTIwMTMlM0EwNSUzQTE1LjQwNDkyOSUyQjAwJTNBMDAvMTUwNDUyMl8xLmpwZw==.avif",
+      "card_text": "4,9\n85\nСкидка\n-9%\nТворог рассыпчатый Metro Chef 5% БЗМЖ 1 кг\n1 кг\nЦена без скидки за 1 шт.\n449,00 ₽\nЦена со скидкой за 1 шт.\n409,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/125950-tvorog-rassypchatyy-metro-chef-9-1-kg-949bf84",
+      "external_id": "125950",
+      "name": "Творог рассыпчатый Metro Chef 9% 1 кг",
+      "price_text": "Цена за 1 шт.469,00 ₽",
+      "old_price_text": "Цена за 1 шт.469,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNTk1MC9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTA2JTNBMjcuNTE1MDkxJTJCMDAlM0EwMC8xMjU5NTBfMS5qcGc=.avif",
+      "card_text": "4,8\n52\nТворог рассыпчатый Metro Chef 9% 1 кг\n1 кг\nЦена за 1 шт.\n469,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16107597-tvorog-rassypchatyy-iskrenne-vash-9-bzmzh-500-g-a98a460",
+      "external_id": "16107597",
+      "name": "Творог рассыпчатый Искренне Ваш 9% БЗМЖ 500 г",
+      "price_text": "Цена за 1 шт.241,00 ₽",
+      "old_price_text": "Цена за 1 шт.241,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MTA3NTk3L29yaWdpbmFsLzEvMjAyNC0wNy0xOVQxMSUzQTI4JTNBNTkuNjY1Nzk4JTJCMDAlM0EwMC8xNjEwNzU5N18xLmpwZw==.avif",
+      "card_text": "5\n2\nТворог рассыпчатый Искренне Ваш 9% БЗМЖ 500 г\n500 г\nЦена за 1 шт.\n241,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16111353-tvorog-metro-chef-9-bzmzh-200-g-ea172dd",
+      "external_id": "16111353",
+      "name": "Творог Metro Chef 9% БЗМЖ 200 г",
+      "price_text": "Цена без скидки за 1 шт.109,00 ₽Цена со скидкой за 1 шт.96,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.96,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MTExMzUzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDglM0E1Ni4wMTMyOTQlMkIwMCUzQTAwLzE2MTExMzUzXzEuanBn.avif",
+      "card_text": "4,8\n44\nСкидка\n-11%\nТворог Metro Chef 9% БЗМЖ 200 г\n200 г\nЦена без скидки за 1 шт.\n109,00 ₽\nЦена со скидкой за 1 шт.\n96,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1151915-tvorog-rassypchatyy-vkusnoteevo-9-bzmzh-350-g-24c3775",
+      "external_id": "1151915",
+      "name": "Творог рассыпчатый Вкуснотеево 9% БЗМЖ 350 г",
+      "price_text": "Цена за 1 шт.189,00 ₽",
+      "old_price_text": "Цена за 1 шт.189,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExNTE5MTUvb3JpZ2luYWwvMS8yMDI2LTA0LTE3JTIwMTElM0EyOCUzQTEzLjI3Mzc5OSUyQjAwJTNBMDAvMTE1MTkxNV8xLmpwZw==.avif",
+      "card_text": "4,5\n31\nТворог рассыпчатый Вкуснотеево 9% БЗМЖ 350 г\n350 г\nЦена за 1 шт.\n189,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20143182-tvorog-rassypchatyy-vkusnoteevo-9-bzmzh-750-g-e70cbe0",
+      "external_id": "20143182",
+      "name": "Творог рассыпчатый Вкуснотеево 9% БЗМЖ 750 г",
+      "price_text": "Цена без скидки за 1 шт.409,00 ₽Цена со скидкой за 1 шт.369,01 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.369,01 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMTQzMTgyL29yaWdpbmFsLzEvMjAyNi0wNC0xNyUyMDExJTNBMjglM0EzMy44MjgzODIlMkIwMCUzQTAwLzIwMTQzMTgyXzEuanBn.avif",
+      "card_text": "4,6\n15\nСкидка\n-10%\nТворог рассыпчатый Вкуснотеево 9% БЗМЖ 750 г\n750 г\nЦена без скидки за 1 шт.\n409,00 ₽\nЦена со скидкой за 1 шт.\n369,01 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15293732-tvorog-zernenyy-karat-4-bzmzh-200-g-3a25e3c",
+      "external_id": "15293732",
+      "name": "Творог зерненый Карат 4% БЗМЖ 200 г",
+      "price_text": "Цена за 1 шт.92,91 ₽",
+      "old_price_text": "Цена за 1 шт.92,91 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjkzNzMyL29yaWdpbmFsLzEvMjAyMy0xMS0zMFQxOCUzQTQzJTNBMzMuMTg1NzkyJTJCMDAlM0EwMC8xNTI5MzczMl8xLmpwZw==.avif",
+      "card_text": "5\n2\nТворог зерненый Карат 4% БЗМЖ 200 г\n200 г\nЦена за 1 шт.\n92,91 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1520411-tvorog-myagkiy-baltkom-obezzhirennyy-180-g-3575b32",
+      "external_id": "1520411",
+      "name": "Творог мягкий Балтком обезжиренный 180 г",
+      "price_text": "Цена без скидки за 1 шт.93,90 ₽Цена со скидкой за 1 шт.86,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.86,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjA0MTEvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBNDAlM0E1MS41MjIzODQlMkIwMCUzQTAwLzE1MjA0MTFfMS5qcGc=.avif",
+      "card_text": "мало оценок\n1\nСкидка\n-7%\nТворог мягкий Балтком обезжиренный 180 г\n180 г\nЦена без скидки за 1 шт.\n93,90 ₽\nЦена со скидкой за 1 шт.\n86,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16363580-tvorog-rassypchatyy-iskrenne-vash-5-bzmzh-500-g-138aab0",
+      "external_id": "16363580",
+      "name": "Творог рассыпчатый Искренне Ваш 5% БЗМЖ 500 г",
+      "price_text": "Цена за 1 шт.239,00 ₽",
+      "old_price_text": "Цена за 1 шт.239,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MzYzNTgwL29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDE1JTNBNTMlM0ExMC40NjgzMDElMkIwMCUzQTAwLzE2MzYzNTgwXzEuanBn.avif",
+      "card_text": "5\n3\nТворог рассыпчатый Искренне Ваш 5% БЗМЖ 500 г\n500 г\nЦена за 1 шт.\n239,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/31319261-tvorog-zernenyy-savushkin-5-bzmzh-300-g-15ac5ea",
+      "external_id": "31319261",
+      "name": "Творог зерненый Савушкин 5% БЗМЖ 300 г",
+      "price_text": "Цена за 1 шт.114,00 ₽",
+      "old_price_text": "Цена за 1 шт.114,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxMzE5MjYxL29yaWdpbmFsLzEvMjAyNS0wMi0wM1QxNSUzQTIwJTNBMDQuODU0MzE4JTJCMDAlM0EwMC8zMTMxOTI2MV8xLnBuZw==.avif",
+      "card_text": "мало оценок\n2\nТворог зерненый Савушкин 5% БЗМЖ 300 г\n300 г\nЦена за 1 шт.\n114,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1505163-tvorog-rassypchatyy-dmitrovskiy-molochnyy-zavod-9-bzmzh-180-g-eeb59d9",
+      "external_id": "1505163",
+      "name": "Творог рассыпчатый Дмитровский Молочный Завод 9% БЗМЖ 180 г",
+      "price_text": "Цена без скидки за 1 шт.141,00 ₽Цена со скидкой за 1 шт.99,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.99,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDUxNjMvb3JpZ2luYWwvMS8yMDI0LTExLTEzJTIwMTUlM0E1MyUzQTEzLjA5OTI3NSUyQjAwJTNBMDAvMTUwNTE2M18xLmpwZw==.avif",
+      "card_text": "5\n2\nСкидка\n-29%\nТворог рассыпчатый Дмитровский Молочный Завод 9% БЗМЖ 180 г\n180 г\nЦена без скидки за 1 шт.\n141,00 ₽\nЦена со скидкой за 1 шт.\n99,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22463-syrok-tvorozhnyy-rostagroeksport-s-saharom-izyumom-16-5-bzmzh-90-g",
+      "external_id": "22463",
+      "name": "Сырок творожный Ростагроэкспорт с сахаром-изюмом 16,5% БЗМЖ...",
+      "price_text": "Цена без скидки за 1 шт.66,90 ₽Цена со скидкой за 1 шт.49,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.49,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyNDYzL29yaWdpbmFsLzEvMjAyNC0xMS0xMyUyMDE1JTNBNDklM0EwOS42NDk5MzUlMkIwMCUzQTAwLzIyNDYzXzEuanBn.jpg",
+      "card_text": "5\n5\nСкидка\n-25%\nСырок творожный Ростагроэкспорт с сахаром-изюмом 16,5% БЗМЖ...\n90 г\nЦена без скидки за 1 шт.\n66,90 ₽\nЦена со скидкой за 1 шт.\n49,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/32733896-tvorog-myagkiy-domik-v-derevne-5-bzmzh-150-g-4cec9aa",
+      "external_id": "32733896",
+      "name": "Творог мягкий Домик в Деревне 5% БЗМЖ 150 г",
+      "price_text": "Цена без скидки за 1 шт.56,90 ₽Цена со скидкой за 1 шт.52,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.52,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMyNzMzODk2L29yaWdpbmFsLzEvMjAyNS0wNi0wNSUyMDA5JTNBMzclM0EwOS4xNDc5NjYlMkIwMCUzQTAwLzMyNzMzODk2XzEuanBn.jpg",
+      "card_text": "мало оценок\nСкидка\n-7%\nТворог мягкий Домик в Деревне 5% БЗМЖ 150 г\n150 г\nЦена без скидки за 1 шт.\n56,90 ₽\nЦена со скидкой за 1 шт.\n52,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20052772-tvorozhnaya-massa-a-rostagrokompleks-s-kuragoy-20-180-g-064a11f",
+      "external_id": "20052772",
+      "name": "Творожная масса А.Ростагрокомплекс с курагой 20% 180 г",
+      "price_text": "Цена без скидки за 1 шт.172,00 ₽Цена со скидкой за 1 шт.124,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.124,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMDUyNzcyL29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTUyJTNBMDQuODQ1ODY5JTJCMDAlM0EwMC8yMDA1Mjc3Ml8xLmpwZw==.jpg",
+      "card_text": "5\n3\nСкидка\n-28%\nТворожная масса А.Ростагрокомплекс с курагой 20% 180 г\n180 г\nЦена без скидки за 1 шт.\n172,00 ₽\nЦена со скидкой за 1 шт.\n124,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22462-syrok-tvorozhnyy-rostagroeksport-s-saharom-vanil-yu-16-5-bzmzh-90-g",
+      "external_id": "22462",
+      "name": "Сырок творожный Ростагроэкспорт с сахаром-ванилью 16,5%...",
+      "price_text": "Цена без скидки за 1 шт.66,90 ₽Цена со скидкой за 1 шт.49,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.49,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyNDYyL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTMwJTNBMjkuNzYzOTgyJTJCMDAlM0EwMC8yMjQ2Ml8xLmpwZw==.jpg",
+      "card_text": "4,9\n2\nСкидка\n-25%\nСырок творожный Ростагроэкспорт с сахаром-ванилью 16,5%...\n90 г\nЦена без скидки за 1 шт.\n66,90 ₽\nЦена со скидкой за 1 шт.\n49,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/272298-tvorog-dmitrovskiy-molochnyy-zavod-5-bzmzh-180-g-f2446cf",
+      "external_id": "272298",
+      "name": "Творог Дмитровский молочный завод 5% БЗМЖ 180 г",
+      "price_text": "Цена без скидки за 1 шт.129,00 ₽Цена со скидкой за 1 шт.92,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.92,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MjI5OC9vcmlnaW5hbC8xLzIwMjUtMDQtMTUlMjAxMSUzQTM1JTNBNTguMjY2MDczJTJCMDAlM0EwMC8yNzIyOThfMS5qcGc=.jpg",
+      "card_text": "5\n1\nСкидка\n-28%\nТворог Дмитровский молочный завод 5% БЗМЖ 180 г\n180 г\nЦена без скидки за 1 шт.\n129,00 ₽\nЦена со скидкой за 1 шт.\n92,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/28359104-tvorog-rassypchatyy-parmalat-comfort-bezlaktoznyy-5-bzmzh-260-g-b468357",
+      "external_id": "28359104",
+      "name": "Творог рассыпчатый Parmalat Comfort безлактозный 5% БЗМЖ...Без лактозы",
+      "price_text": "Цена за 1 шт.169,00 ₽",
+      "old_price_text": "Цена за 1 шт.169,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4MzU5MTA0L29yaWdpbmFsLzEvMjAyNS0xMC0zMCUyMDEwJTNBNTAlM0EzOS42MzgzNTglMkIwMCUzQTAwLzI4MzU5MTA0XzEuanBn.jpg",
+      "card_text": "5\n5\nТворог рассыпчатый Parmalat Comfort безлактозный 5% БЗМЖ...\nБез лактозы\n260 г\nЦена за 1 шт.\n169,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19937655-tvorozhnaya-massa-a-rostagrokompleks-s-izyumom-20-bzmzh-180-g-8972ff9",
+      "external_id": "19937655",
+      "name": "Творожная масса А.Ростагрокомплекс с изюмом 20% БЗМЖ 180 г",
+      "price_text": "Цена без скидки за 1 шт.158,00 ₽Цена со скидкой за 1 шт.124,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.124,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5OTM3NjU1L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBMzMlM0EyNi4zMDI5OTIlMkIwMCUzQTAwLzE5OTM3NjU1XzEuanBn.jpg",
+      "card_text": "4,5\n9\nСкидка\n-22%\nТворожная масса А.Ростагрокомплекс с изюмом 20% БЗМЖ 180 г\n180 г\nЦена без скидки за 1 шт.\n158,00 ₽\nЦена со скидкой за 1 шт.\n124,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20029091-tvorozhnaya-massa-rostagroeksport-osobaya-s-izyumom-23-bzmzh-180-g-19d2796",
+      "external_id": "20029091",
+      "name": "Творожная масса Ростагроэкспорт Особая с изюмом 23% БЗМЖ...",
+      "price_text": "Цена за 1 шт.134,00 ₽",
+      "old_price_text": "Цена за 1 шт.134,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMDI5MDkxL29yaWdpbmFsLzEvMjAyNi0wNC0yMSUyMDE1JTNBMjYlM0EwNS4wMzYyMzIlMkIwMCUzQTAwLzIwMDI5MDkxXzEuanBn.jpg",
+      "card_text": "4,5\n4\nТворожная масса Ростагроэкспорт Особая с изюмом 23% БЗМЖ...\n180 г\nЦена за 1 шт.\n134,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15241769-tvorog-rassypchatyy-prostokvashino-2-bzmzh-200-g-1930de0",
+      "external_id": "15241769",
+      "name": "Творог рассыпчатый Простоквашино 2% БЗМЖ 200 г",
+      "price_text": "Цена за 1 шт.103,00 ₽",
+      "old_price_text": "Цена за 1 шт.103,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjQxNzY5L29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDIwJTNBNDElM0E1MC4zODk4MDQlMkIwMCUzQTAwLzE1MjQxNzY5XzEuanBn.jpg",
+      "card_text": "4,9\n12\nТворог рассыпчатый Простоквашино 2% БЗМЖ 200 г\n200 г\nЦена за 1 шт.\n103,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/108630-tvorog-myagkiy-baltkom-5-180-g-bdd597b",
+      "external_id": "108630",
+      "name": "Творог мягкий Балтком 5% 180 г",
+      "price_text": "Цена за 1 шт.67,90 ₽",
+      "old_price_text": "Цена за 1 шт.67,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwODYzMC9vcmlnaW5hbC8xLzIwMjMtMTEtMjRUMTYlM0E1MCUzQTAxLjgyMjU1MiUyQjAwJTNBMDAvMTA4NjMwXzEuanBn.jpg",
+      "card_text": "4,8\n6\nТворог мягкий Балтком 5% 180 г\n180 г\nЦена за 1 шт.\n67,90 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/16111354-tvorog-metro-chef-5-bzmzh-200-g-4dfdca3",
+      "external_id": "16111354",
+      "name": "Творог Metro Chef 5% БЗМЖ 200 г",
+      "price_line": "89,90 ₽ за 200 г",
+      "composition": "Нормализованное молоко, закваска.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Творог",
+        "Вид творога": "Пластовой",
+        "Жирность": "5 %",
+        "Тип сырья": "Коровье",
+        "Вес": "200.0 г",
+        "Вкус/Добавки": "Без добавок",
+        "Сырье": "Нормализованное молоко",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "25 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 100 - 200Вес, гр: 101 - 200Тип сырья: Коровье молокоДля детей: ДаОсобенности: БЗМЖБренд: METRO ChefТип продукта: ТворогДобавки: Без добавокВид творога: ПластовыйВид упаковки: ПакетЖирность, %: 5 - 6,99",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 48,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Алина",
+          "date": "2026-04-21",
+          "text": "Тврог хороший, вкусный! Хоть и 5%, но жирный. Для сырников слишком влажный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Илья",
+          "date": "2025-12-29",
+          "text": "Очень люблю этот творог. Когда первый раз заказывала, даже не надеялась, что такой хороший! Спокойно могу съесть пачку вперемешку с греческим йогуртом и каплей подсластителя. Очень приятная консистенция и нет лишних привкусов. Сырники из него тоже отличные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2025-08-27",
+          "text": "Нормуль",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MTExMzU0L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDglM0EwOS40NDYzMTMlMkIwMCUzQTAwLzE2MTExMzU0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Творог, творожки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1504522-tvorog-rassypchatyy-metro-chef-5-bzmzh-1-kg-ac7c843",
+      "external_id": "1504522",
+      "name": "Творог рассыпчатый Metro Chef 5% БЗМЖ 1 кг",
+      "price_line": "409,00 ₽ за 1 кг",
+      "composition": "Нормализованное молоко, закваска.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Творог",
+        "Вид творога": "Рассыпчатый",
+        "Жирность": "5 %",
+        "Тип сырья": "Коровье",
+        "Вес": "1.0 кг",
+        "Вкус/Добавки": "Без добавок",
+        "Сырье": "Натуральное молоко",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковое ведро",
+        "Условия хранения": "При температуре 0°С до +4°С",
+        "Срок хранения": "25 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: Пластиковое ведроТип продукта: ТворогТип сырья: Коровье молокоОсобенности: БЗМЖДобавки: Без добавокВид творога: РассыпчатыйКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 701 - 1000Жирность, %: 5 - 6,99Бренд: METRO Chef",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 85,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Евгения",
+          "date": "2026-04-15",
+          "text": "Отличный!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2026-03-10",
+          "text": "Да, хороший творог! И вес подходит.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Маргарита",
+          "date": "2026-02-22",
+          "text": "Сырники из этого творога отличные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDQ1MjIvb3JpZ2luYWwvMS8yMDI1LTAyLTI1JTIwMTMlM0EwNSUzQTE1LjQwNDkyOSUyQjAwJTNBMDAvMTUwNDUyMl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Творог, творожки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/125950-tvorog-rassypchatyy-metro-chef-9-1-kg-949bf84",
+      "external_id": "125950",
+      "name": "Творог рассыпчатый Metro Chef 9% 1 кг",
+      "price_line": "469,00 ₽ за 1 кг",
+      "composition": "Нормализованное молоко, закваска.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Творог",
+        "Вид творога": "Мягкий",
+        "Жирность": "9 %",
+        "Тип сырья": "Коровье",
+        "Вес": "1.0 кг",
+        "Сырье": "Цельное молоко, Обезжиренное молоко",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый стакан",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "14 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре +4(±2)°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: Пластиковый стаканТип продукта: ТворогБренд: METRO ChefКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 701 - 1000Жирность, %: 7 - 9,99Тип сырья: Коровье молокоОсобенности: БЗМЖВид творога: Мягкий",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 52,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Александр",
+          "date": "2026-05-01",
+          "text": "Делала сырники из него, во время жарки выходила пена, так до конца и не прожарились, растеклись. Готовлю не первый раз естественно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2026-04-19",
+          "text": "Очень нравится творог и сметана, всегда беру в паре! Не пожалеете, что сырники, что просто поесть...",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2026-02-21",
+          "text": "отличный творог, сухой, вкусный, со сметаной или йогуртом...и цена хорошая, только его буду покупать",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNTk1MC9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTA2JTNBMjcuNTE1MDkxJTJCMDAlM0EwMC8xMjU5NTBfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Творог, творожки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16107597-tvorog-rassypchatyy-iskrenne-vash-9-bzmzh-500-g-a98a460",
+      "external_id": "16107597",
+      "name": "Творог рассыпчатый Искренне Ваш 9% БЗМЖ 500 г",
+      "price_line": "241,00 ₽ за 500 г",
+      "composition": "Молоко цельное, молоко обезжиренное, закваска молочнокислых культур.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Творог",
+        "Вид творога": "Рассыпчатый",
+        "Жирность": "9 %",
+        "Тип сырья": "Коровье",
+        "Вес": "500.0 г",
+        "Вкус/Добавки": "Без добавок",
+        "Сырье": "Цельное молоко",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +2°C до +6°C",
+        "Срок хранения": "28 сут"
+      },
+      "description": "Творог приготовлен из натурального коровьего молока и закваски на основе молочнокислых бактерий. Консистенция — рассыпчатая, однородная, без крупных комков.",
+      "collections_line": "В подборках Бренд: Искренне ВашЖирность, %: 7 - 9,99Тип сырья: Коровье молокоДобавки: Без добавокВид творога: РассыпчатыйВид упаковки: ПакетКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 401 - 500Тип продукта: ТворогОсобенности: БЗМЖ",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2024-07-25",
+          "text": "Вкусный, свежий. Спасибо!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Мария",
+          "date": "2023-07-15",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MTA3NTk3L29yaWdpbmFsLzEvMjAyNC0wNy0xOVQxMSUzQTI4JTNBNTkuNjY1Nzk4JTJCMDAlM0EwMC8xNjEwNzU5N18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Творог, творожки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16111353-tvorog-metro-chef-9-bzmzh-200-g-ea172dd",
+      "external_id": "16111353",
+      "name": "Творог Metro Chef 9% БЗМЖ 200 г",
+      "price_line": "96,90 ₽ за 200 г",
+      "composition": "Нормализованное молоко, закваска.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Творог",
+        "Вид творога": "Мягкий",
+        "Жирность": "9 %",
+        "Тип сырья": "Коровье",
+        "Вес": "200.0 г",
+        "Вкус/Добавки": "Без добавок",
+        "Сырье": "Нормализованное молоко",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "25 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Тип сырья: Коровье молокоКалорийность на 100 гр, ккал: 100 - 200Жирность, %: 7 - 9,99Для детей: ДаОсобенности: БЗМЖБренд: METRO ChefТип продукта: ТворогДобавки: Без добавокВид упаковки: ПакетВес, гр: 101 - 200Вид творога: Мягкий",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 44,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Марина",
+          "date": "2026-04-08",
+          "text": "Вкусный, хороший творог.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2025-09-06",
+          "text": "Хорошего качества",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-06-05",
+          "text": "очень вкусный, густой, натуральный! Не ожидала.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MTExMzUzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDglM0E1Ni4wMTMyOTQlMkIwMCUzQTAwLzE2MTExMzUzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Творог, творожки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1151915-tvorog-rassypchatyy-vkusnoteevo-9-bzmzh-350-g-24c3775",
+      "external_id": "1151915",
+      "name": "Творог рассыпчатый Вкуснотеево 9% БЗМЖ 350 г",
+      "price_line": "159,99 ₽ за 350 г",
+      "composition": "Молоко коровье цельное, молоко коровье обезжиренное, закваска.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Творог",
+        "Вид творога": "Мягкий",
+        "Жирность": "9 %",
+        "Тип сырья": "Коровье",
+        "Вес": "350.0 г",
+        "Вкус/Добавки": "Без добавок",
+        "Сырье": "Натуральное молоко",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре 0°C до +8°C",
+        "Срок хранения": "20 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре 0°С до +8°С",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Творог «Вкуснотеево» сделан из отборного молока с наших ферм по специально разработанной рецептуре. В его составе нет ничего кроме молока и закваски. Поэтому он такой вкусный.",
+      "collections_line": "В подборках Тип продукта: ТворогЖирность, %: 7 - 9,99Особенности: БЗМЖВид творога: МягкийВид упаковки: ПакетТип сырья: Коровье молокоДобавки: Без добавокБренд: ВкуснотеевоКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 301 - 400",
+      "reviews_summary": {
+        "rating_value": null,
+        "review_count": null,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Олег",
+          "date": "2025-12-26",
+          "text": "Лучший !",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2025-06-26",
+          "text": "Идеальный для сырников!!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-23",
+          "text": "Творог крупинками, для еды не подойдет. Но вот сырники из него получились божественные. При жарке все крупинки растворились. Получилось очень вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExNTE5MTUvb3JpZ2luYWwvMS8yMDI2LTA0LTE3JTIwMTElM0EyOCUzQTEzLjI3Mzc5OSUyQjAwJTNBMDAvMTE1MTkxNV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Творог, творожки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20143182-tvorog-rassypchatyy-vkusnoteevo-9-bzmzh-750-g-e70cbe0",
+      "external_id": "20143182",
+      "name": "Творог рассыпчатый Вкуснотеево 9% БЗМЖ 750 г",
+      "price_line": "369,01 ₽ за 750 г",
+      "composition": "Молоко обезжиренное, молоко цельное, закваска молочнокислых микроорганизмов.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Творог",
+        "Вид творога": "Рассыпчатый",
+        "Жирность": "9 %",
+        "Тип сырья": "Коровье",
+        "Вес": "750.0 г",
+        "Вкус/Добавки": "Без добавок",
+        "Сырье": "Обезжиренное молоко",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "20 сут"
+      },
+      "description": "Творог Вкуснотеево - неизменная составляющая здоровой счастливой жизни для всей семьи. Творог производится из натурального молока с наших собственных ферм, сквашенного натуральными сычужными заквасками, поэтому он необыкновенно вкусный и полезный. Ответственный подход к формированию сбалансированного рациона коров позволяет получать высококачественные молочные продукты с повышенным содержанием витаминов, жира и белка. Продукт идентичен деревенскому творогу по вкусу и консистенции и имеет великолепный сливочный вкус. Творог для правильного питания из натурального свежего молока обладает чистым, нежным, кисломолочным вкусом, привлекательным ароматом и мягкой рассыпчатой текстурой. Вкуснотеево – это 100% натуральные молочные продукты, приготовленные по традиционным рецептам. ● изготовлено по ГОСТ ● без растительных жиров ● без консервантов и красителей ● без искусственных добавок ● без сухого молока ● без ГМО Вкуснотеево - эталон качества и привычного вкуса для всех возрастов, для детей и взрослых. Творог – один из самых ценных и любимых продуктов на наших столах. Классическая жирность делает его идеальным для употребления самостоятельно или использования в готовке. Рассыпчатая консистенция творога позволяет использовать его как для творожных блюд - сырники, ватрушки, вареники, блинчики, так и употреблять его в чистом виде или с добавлением сметаны, варенья, джема. Он может быть использован в качестве основы для приготовления различных блюд - творожная запеканка, чизкейк, творожный салат, мусс и других десертов. В домашней кулинарии творог станет вкусной и нежной начинкой для булочек и пирогов, а также полезным ингредиентом для молочных коктейлей и смузи. Добавьте к творогу йогурт, фрукты, ягоды, мед или орехи, и вкусный завтрак с кофе, питательный перекус или полезный ужин ПП для ЗОЖ готов. Кроме того, творог является отличной добавкой в рацион питания людей, поддерживающих здоровый образ жизни и соблюдающих диету, а также спортсменам. Творог — один из главных пищевых источников молочного белка, легкоусвояемого молочного жира и витаминов А, С, D, E, Н, РР. Продукт богат витаминами группы B и кальцием. Белок в твороге содержит почти все необходимые аминокислоты, макро – и микроэлементы: кальций, магний, сера, фосфор, селен, кобальт, молибден. Он легко усваивается организмом, укрепляет костную и хрящевую ткань, способствует образованию гемоглобина в крови и улучшает регенеративную способность нервной системы. Для женщин: оказывает положительное влияние на кожу, волосы и ногти, помогает поддерживать уровень железа, который необходим для женской красоты и здоровья. Для мужчин: содержит селен и цинк, способствующие выработке тестостерона. Ассортимент молочной продукции Вкуснотеево включает в себя молоко 1,5%, 2,5%, 3,2%, сливки 10% и 20%, сливки для взбивания 33%, сметану, творог обезжиренный, сливочное масло, творог классической жирности, йогурты, ряженку, молоко Barista для кофе, безлактозное молоко, сырки глазированные и многое другое! Наслаждайтесь вкусной и полезной продукцией! Давайте жить Вкусно!",
+      "collections_line": "В подборках Особенности: БЗМЖКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 701 - 1000Добавки: Без добавокВид творога: РассыпчатыйБренд: ВкуснотеевоВид упаковки: ПакетТип продукта: ТворогЖирность, %: 7 - 9,99Тип сырья: Коровье молоко",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 15,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Владимир",
+          "date": "2024-05-12",
+          "text": "Сухой по консистенции, кислый вкус",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Нина",
+          "date": "2024-01-12",
+          "text": "Отличный творог, не кислый, крупнозернистый. Беру постоянно, Вкуснотеево - это действительно вкусно.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Сергей",
+          "date": "2023-12-07",
+          "text": "На вкус вроде творог, но ткстура смущает.. блендером пробивала 5+мин, с яйцами и сахором, крем не вышел",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMTQzMTgyL29yaWdpbmFsLzEvMjAyNi0wNC0xNyUyMDExJTNBMjglM0EzMy44MjgzODIlMkIwMCUzQTAwLzIwMTQzMTgyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Творог, творожки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15293732-tvorog-zernenyy-karat-4-bzmzh-200-g-3a25e3c",
+      "external_id": "15293732",
+      "name": "Творог зерненый Карат 4% БЗМЖ 200 г",
+      "price_line": "92,91 ₽ за 200 г",
+      "composition": "Обезжиренное творожное зерно, сливки нормализованные, соль поваренная пищевая.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Творог",
+        "Вид творога": "Зерненый",
+        "Жирность": "4 %",
+        "Тип сырья": "Коровье",
+        "Вес": "200.0 г",
+        "Вкус/Добавки": "Без добавок",
+        "Сырье": "Обезжиренное молоко",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый стакан",
+        "Условия хранения": "При температуре +4(±2)°С",
+        "Срок хранения": "14 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "2 сут"
+      },
+      "description": "Зерненый творог Домашний производится из натурального молока, закваски и сливок. В своей рецептуре мы увеличили содержание сливок, чтобы сохранить естественную и мягкую форму творожного зерна. Здесь нет консервантов и вкусовых добавок — наш продукт хранится всего 17 дней. Добавляйте варенье, мед, фрукты прямо в стакан с творогом и наслаждайтесь полезным завтраком.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 100 - 200Вес, гр: 101 - 200Жирность, %: 3,6 - 4,9Тип сырья: Коровье молокоОсобенности: БЗМЖТип продукта: ТворогДобавки: Без добавокВид творога: ЗерненыйБренд: КаратВид упаковки: Пластиковый стакан",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2023-10-06",
+          "text": "Всегда покупаю его",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2023-04-25",
+          "text": "Даже детям понравился, всей семьей едим. Сливок не много, т.е. зерна творога там не плавают как у некоторых аналогов",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjkzNzMyL29yaWdpbmFsLzEvMjAyMy0xMS0zMFQxOCUzQTQzJTNBMzMuMTg1NzkyJTJCMDAlM0EwMC8xNTI5MzczMl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Творог, творожки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1520411-tvorog-myagkiy-baltkom-obezzhirennyy-180-g-3575b32",
+      "external_id": "1520411",
+      "name": "Творог мягкий Балтком обезжиренный 180 г",
+      "price_line": "86,90 ₽ за 180 г",
+      "composition": "Обезжиренное молоко, закваска.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Творог",
+        "Вид творога": "Мягкий",
+        "Жирность": "1,8 %",
+        "Тип сырья": "Коровье",
+        "Вес": "180.0 г",
+        "Вкус/Добавки": "Без добавок",
+        "Сырье": "Обезжиренное молоко",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре 0°С до +5°С",
+        "Срок хранения": "17 сут"
+      },
+      "description": "Творог – очень полезный продукт в системе питания современного человека. «Нужно есть творог, зубы и кости будут суперкрепкими» – говорили детям мамы и бабушки во все времена. При изготовлении творога выходит на свет секрет замечательных составляющих этого продукта.",
+      "collections_line": "В подборках Жирность, %: 1,6 - 2,5Тип сырья: Коровье молокоКалорийность на 100 гр, ккал: 100 - 200Тип продукта: ТворогОсобенности: БЗМЖБренд: БалткомВес, гр: 101 - 200Для детей: ДаДобавки: Без добавокВид творога: МягкийВид упаковки: Пакет",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2023-07-10",
+          "text": "ем на завтрак каждый день, вкусно, питательно, много белков",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjA0MTEvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBNDAlM0E1MS41MjIzODQlMkIwMCUzQTAwLzE1MjA0MTFfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Творог, творожки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16363580-tvorog-rassypchatyy-iskrenne-vash-5-bzmzh-500-g-138aab0",
+      "external_id": "16363580",
+      "name": "Творог рассыпчатый Искренне Ваш 5% БЗМЖ 500 г",
+      "price_line": "239,00 ₽ за 500 г",
+      "composition": "А: молоко цельное, молоко обезжиренное, закваска молочнокислых культур. В: молоко цельное, молоко восстановленное, закваска молочнокислых культур.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Творог",
+        "Вид творога": "Рассыпчатый",
+        "Жирность": "5 %",
+        "Тип сырья": "Коровье",
+        "Вес": "500.0 г",
+        "Вкус/Добавки": "Без добавок",
+        "Сырье": "Цельное молоко",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +2°С до +4°С",
+        "Срок хранения": "10 сут"
+      },
+      "description": "Творог рассыпчатый Искренне Ваш производится на мощных и современных производственных линиях, поэтому обладает высоким качеством. Это 5% творог, который отличается нежной текстурой и богатым вкусом. Такой творог можно использовать как самостоятельное блюдо, добавлять в смузи, коктейли или выпечку. Благодаря рассыпчатой текстуре, он легко дробится и насыщает тесто или массу мягкостью и вкусом. Творог Искренне Ваш 5% идеально подойдет для любителей полезного и вкусного питания. Он является вкусным и здоровым источником белков и кальция.",
+      "collections_line": "В подборках Особенности: БЗМЖДобавки: Без добавокВид творога: РассыпчатыйБренд: Искренне ВашВид упаковки: ПакетВес, гр: 401 - 500Тип продукта: ТворогЖирность, %: 5 - 6,99Тип сырья: Коровье молокоКалорийность на 100 гр, ккал: 100 - 200",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Анна",
+          "date": "2025-10-14",
+          "text": "Вкусный, свежий творог",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2024-11-10",
+          "text": "Творог свежий, рассыпчатый, без кислинки. Рекомендую",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-04-01",
+          "text": "Отличный творог: свежий, вкусный, не кислый, весьма выгодный по цене. Готовлю из него запеканку и добавляю во фруктовый салат — что там, что там подходит идеально.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MzYzNTgwL29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDE1JTNBNTMlM0ExMC40NjgzMDElMkIwMCUzQTAwLzE2MzYzNTgwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Творог, творожки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/31319261-tvorog-zernenyy-savushkin-5-bzmzh-300-g-15ac5ea",
+      "external_id": "31319261",
+      "name": "Творог зерненый Савушкин 5% БЗМЖ 300 г",
+      "price_line": "109,99 ₽ за 300 г",
+      "composition": "Творожное зерно (обезжиренное молоко, закваска; уплотнитель-хлорид кальция; ферментный препарат животного происхождения), сливки, соль йодированная (йодат калия; агент антислеживающий - ферроцианид калия).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Творог",
+        "Вид творога": "Зерненый",
+        "Жирность": "5 %",
+        "Тип сырья": "Коровье",
+        "Вес": "300.0 г",
+        "Вкус/Добавки": "Без добавок",
+        "Сырье": "Обезжиренное молоко",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый стакан",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "25 сут"
+      },
+      "description": "Творог зерненый прекрасно сочетается с медом, свежими фруктами, ягодами или орехами, что позволяет создавать разнообразные и вкусные завтраки, десерты или полезные перекусы.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 401 - 500Вес, гр: 201 - 300Тип продукта: ТворогЖирность, %: 5 - 6,99Добавки: Без добавокВид творога: ЗерненыйВид упаковки: Пластиковый стаканТип сырья: Коровье молокоОсобенности: БЗМЖБренд: Савушкин",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 4,
+        "best_rating": 4,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Надежда",
+          "date": "2026-04-04",
+          "text": "Это не понятно что ни творог ни сливки рядом не стояли кское то. Ме,иво залитое может и молочным продуктом но не сливками",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-05-10",
+          "text": "Вкусный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxMzE5MjYxL29yaWdpbmFsLzEvMjAyNS0wMi0wM1QxNSUzQTIwJTNBMDQuODU0MzE4JTJCMDAlM0EwMC8zMTMxOTI2MV8xLnBuZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Творог, творожки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1505163-tvorog-rassypchatyy-dmitrovskiy-molochnyy-zavod-9-bzmzh-180-g-eeb59d9",
+      "external_id": "1505163",
+      "name": "Творог рассыпчатый Дмитровский Молочный Завод 9% БЗМЖ 180 г",
+      "price_line": "99,90 ₽ за 180 г",
+      "composition": "Молоко нормализованное, закваска.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Творог",
+        "Вид творога": "Рассыпчатый",
+        "Жирность": "9 %",
+        "Тип сырья": "Коровье",
+        "Вес": "180.0 г",
+        "Вкус/Добавки": "Без добавок",
+        "Сырье": "Нормализованное молоко",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +2°C до +6°C, в холодильнике",
+        "Срок хранения": "21 сут"
+      },
+      "description": "Творог ДМЗ 9% 180г - кисломолочный продукт традиционной жирности, приготовленный из нормализованного молока и закваски. Регулярное употребление творога благоприятно воздействует на здоровье человека в любом возрасте: кальций, входящий в его состав, укрепляет зубы и кости, белок подпитывает мышцы. Благодаря минимальному содержанию углеводов является основой диетического и спортивного питания. Подходит для приготовления сырников, ленивых вареников, запеканок, начинок для пирогов и ватрушек. Упакован в пергамент и прозрачный, герметично запаянный пакет.",
+      "collections_line": "В подборках Вес, гр: 101 - 200Жирность, %: 7 - 9,99Добавки: Без добавокБренд: Дмитровский Молочный ЗаводВид упаковки: ПакетТип продукта: ТворогТип сырья: Коровье молокоОсобенности: БЗМЖВид творога: РассыпчатыйКалорийность на 100 гр, ккал: 100 - 200",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2024-02-01",
+          "text": "Очень хороший творог никогда нет лишней жидкости, рекомендуем.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Мария",
+          "date": "2021-12-28",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDUxNjMvb3JpZ2luYWwvMS8yMDI0LTExLTEzJTIwMTUlM0E1MyUzQTEzLjA5OTI3NSUyQjAwJTNBMDAvMTUwNTE2M18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Творог, творожки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22463-syrok-tvorozhnyy-rostagroeksport-s-saharom-izyumom-16-5-bzmzh-90-g",
+      "external_id": "22463",
+      "name": "Сырок творожный Ростагроэкспорт с сахаром-изюмом 16,5% БЗМЖ 90 г",
+      "price_line": "49,99 ₽ за 90 г",
+      "composition": "Творог, сахар, масло сливочное, изюм, ароматизатор Ванилин.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сырок творожный",
+        "Вкус/Добавки": "Изюм",
+        "Жирность": "16,5 %",
+        "Вес": "90.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Количество в упаковке": "1 шт",
+        "Аннотация к содержанию углеводов": "в том числе сахароза 23 г",
+        "Условия хранения": "При температуре не выше +5°C",
+        "Срок хранения": "24,0 сут"
+      },
+      "description": "Великолепные сладкие творожные продукты, приготовленные по классической технологии. Эти продукты по прежнему остаются любимым творожным десертом к завтраку и вечернему чаепитию.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyNDYzL29yaWdpbmFsLzEvMjAyNC0xMS0xMyUyMDE1JTNBNDklM0EwOS42NDk5MzUlMkIwMCUzQTAwLzIyNDYzXzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/32733896-tvorog-myagkiy-domik-v-derevne-5-bzmzh-150-g-4cec9aa",
+      "external_id": "32733896",
+      "name": "Творог мягкий Домик в Деревне 5% БЗМЖ 150 г",
+      "price_line": "56,90 ₽ за 150 г",
+      "composition": "Молоко нормализованное, закваска.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Творог",
+        "Вид творога": "Мягкий",
+        "Жирность": "5 %",
+        "Тип сырья": "Коровье",
+        "Вес": "150.0 г",
+        "Вкус/Добавки": "Без добавок",
+        "Сырье": "Нормализованное молоко",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковая банка",
+        "Условия хранения": "При температуре +4(±2)°С",
+        "Срок хранения": "1 мес"
+      },
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMyNzMzODk2L29yaWdpbmFsLzEvMjAyNS0wNi0wNSUyMDA5JTNBMzclM0EwOS4xNDc5NjYlMkIwMCUzQTAwLzMyNzMzODk2XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20052772-tvorozhnaya-massa-a-rostagrokompleks-s-kuragoy-20-180-g-064a11f",
+      "external_id": "20052772",
+      "name": "Творожная масса А.Ростагрокомплекс с курагой 20% 180 г",
+      "price_line": "168,99 ₽ за 180 г",
+      "composition": "Творог, сахар, абрикос сушеный без косточек (курага), масло сливочное, экстракт ванили.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Творожная масса",
+        "Вид творога": "Мягкий",
+        "Жирность": "20 %",
+        "Тип сырья": "Коровье",
+        "Вес": "180.0 г",
+        "Вкус/Добавки": "Курага",
+        "Сырье": "Творог",
+        "Возраст ребенка": "С 3 лет",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Содержит молоко и продукты его переработки.",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "21,0 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Тип сырья: Коровье молокоВид упаковки: ПакетБренд: А.РостагрокомплексВес, гр: 101 - 200Для детей: ДаДобавки: КурагаВид творога: МягкийКалорийность на 100 гр, ккал: 301 - 400Тип продукта: Творожная массаЖирность, %: 20 - 24,99Особенности: БЗМЖ",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2023-10-14",
+          "text": "Вкусняшка",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2023-04-26",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2023-01-08",
+          "text": "Сплошное удовольствие вкуса",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMDUyNzcyL29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTUyJTNBMDQuODQ1ODY5JTJCMDAlM0EwMC8yMDA1Mjc3Ml8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Творог, творожки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22462-syrok-tvorozhnyy-rostagroeksport-s-saharom-vanil-yu-16-5-bzmzh-90-g",
+      "external_id": "22462",
+      "name": "Сырок творожный Ростагроэкспорт с сахаром-ванилью 16,5% БЗМЖ 90 г",
+      "price_line": "60,99 ₽ за 90 г",
+      "composition": "Творог, сахар, масло сливочное, ароматизатор Ванилин.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сырок творожный",
+        "Вкус/Добавки": "Ваниль",
+        "Жирность": "16,5 %",
+        "Вес": "90.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Количество в упаковке": "1 шт",
+        "Аннотация к содержанию углеводов": "в том числе сахароза 26 г",
+        "Условия хранения": "При температуре не выше +5°C",
+        "Срок хранения": "24,0 сут"
+      },
+      "description": "Великолепные сладкие творожные продукты, приготовленные по классической технологии. Эти продукты по прежнему остаются любимым творожным десертом к завтраку и вечернему чаепитию.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyNDYyL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTMwJTNBMjkuNzYzOTgyJTJCMDAlM0EwMC8yMjQ2Ml8xLmpwZw=="
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/272298-tvorog-dmitrovskiy-molochnyy-zavod-5-bzmzh-180-g-f2446cf",
+      "external_id": "272298",
+      "name": "Творог Дмитровский молочный завод 5% БЗМЖ 180 г",
+      "price_line": "92,90 ₽ за 180 г",
+      "composition": "Молоко цельное, молоко обезжиренное, закваска.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Творог",
+        "Вид творога": "Мягкий",
+        "Жирность": "5 %",
+        "Тип сырья": "Коровье",
+        "Вес": "180.0 г",
+        "Вкус/Добавки": "Без добавок",
+        "Сырье": "Цельное молоко, Обезжиренное молоко",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "14 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: ПакетВес, гр: 101 - 200Тип продукта: ТворогТип сырья: Коровье молокоДобавки: Без добавокБренд: Дмитровский Молочный ЗаводЖирность, %: 5 - 6,99Для детей: ДаОсобенности: БЗМЖКалорийность на 100 гр, ккал: 201 - 300Вид творога: Мягкий",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2024-04-29",
+          "text": "Отличный творог, заказыааем не первый раз, брикет хорошей конститенции. Масса ровная, не расползается, рекомендую.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MjI5OC9vcmlnaW5hbC8xLzIwMjUtMDQtMTUlMjAxMSUzQTM1JTNBNTguMjY2MDczJTJCMDAlM0EwMC8yNzIyOThfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Творог, творожки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/28359104-tvorog-rassypchatyy-parmalat-comfort-bezlaktoznyy-5-bzmzh-260-g-b468357",
+      "external_id": "28359104",
+      "name": "Творог рассыпчатый Parmalat Comfort безлактозный 5% БЗМЖ 260 г",
+      "price_line": "169,00 ₽ за 260 г · Без лактозы",
+      "composition": "Нормализованное молоко, сухое обезжиренное, закваска, молокосвертывающий ферментный препарат микробного происхождения.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Творог",
+        "Вид творога": "Рассыпчатый",
+        "Жирность": "5 %",
+        "Тип сырья": "Коровье",
+        "Вес": "260.0 г",
+        "Вкус/Добавки": "Без добавок",
+        "Сырье": "Нормализованное молоко",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "40 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: ParmalatКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 201 - 300Тип продукта: ТворогТип сырья: Коровье молокоОсобенности: БЗМЖВид творога: РассыпчатыйВид упаковки: Дой-пакЖирность, %: 5 - 6,99Без лактозы: ДаДобавки: Без добавок",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4MzU5MTA0L29yaWdpbmFsLzEvMjAyNS0xMC0zMCUyMDEwJTNBNTAlM0EzOS42MzgzNTglMkIwMCUzQTAwLzI4MzU5MTA0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Творог, творожки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19937655-tvorozhnaya-massa-a-rostagrokompleks-s-izyumom-20-bzmzh-180-g-8972ff9",
+      "external_id": "19937655",
+      "name": "Творожная масса А.Ростагрокомплекс с изюмом 20% БЗМЖ 180 г",
+      "price_line": "0,00 ₽ за 180 г",
+      "composition": "Творог, сахар, виноград сушеный без семян (изюм), масло сливочное, экстракт ванили.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Творожная масса",
+        "Жирность": "20 %",
+        "Тип сырья": "Коровье",
+        "Вес": "180.0 г",
+        "Вкус/Добавки": "Изюм",
+        "Сырье": "Творог",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от 0°C до +6°C",
+        "Срок хранения": "21,0 сут"
+      },
+      "description": "&gt;Творожная масса А.Ростагрокомплекс изготовлена из отборного творога с добавлением крупных кусочков натуральных сухофруктов. Высококачественный изюм содержит уникальный комплекс веществ-антиоксидантов, микроэлементов и витаминов. Кроме того, мы используем только натуральную ваниль, а не ароматизатор идентичный натуральному.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5OTM3NjU1L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBMzMlM0EyNi4zMDI5OTIlMkIwMCUzQTAwLzE5OTM3NjU1XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20029091-tvorozhnaya-massa-rostagroeksport-osobaya-s-izyumom-23-bzmzh-180-g-19d2796",
+      "external_id": "20029091",
+      "name": "Творожная масса Ростагроэкспорт Особая с изюмом 23% БЗМЖ 180 г",
+      "price_line": "176,00 ₽ за 180 г",
+      "composition": "Творог, сахар, масло сливочное, изюм, ароматизатор ванилин.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Творожная масса",
+        "Вид творога": "Рассыпчатый",
+        "Жирность": "23 %",
+        "Тип сырья": "Коровье",
+        "Вес": "180.0 г",
+        "Вкус/Добавки": "Изюм",
+        "Сырье": "Творог",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Фольга",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "21,0 сут"
+      },
+      "description": "Масса творожная Особая для приготовления традиционного блюда Пасха с сахаром и изюмом - это молочный продукт, который готовится без добавления консервантов и красителей. В его состав входят исключительно натуральные ингредиенты: творог, сахар, сливочное масло, изюм, ванилин. Цвет творожной массы приятный, нежно-бежевый, консистенция - рассыпчатая и однородная, с цельными изюминками.",
+      "collections_line": "В подборках Особенности: БЗМЖВид творога: РассыпчатыйБренд: РостагроэкспортВид упаковки: ФольгаКалорийность на 100 гр, ккал: 301 - 400Тип продукта: Творожная массаДобавки: ИзюмВес, гр: 101 - 200Жирность, %: 20 - 24,99Тип сырья: Коровье молоко",
+      "reviews_summary": {
+        "rating_value": null,
+        "review_count": null,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Лариса",
+          "date": "2025-09-26",
+          "text": "Очень вкусная и свежая",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Иван",
+          "date": "2025-02-07",
+          "text": "Супер вкусный 👍👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Нелля",
+          "date": "2023-06-07",
+          "text": "Творожная масса, любовь с первой ложки.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMDI5MDkxL29yaWdpbmFsLzEvMjAyNi0wNC0yMSUyMDE1JTNBMjYlM0EwNS4wMzYyMzIlMkIwMCUzQTAwLzIwMDI5MDkxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Творог, творожки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15241769-tvorog-rassypchatyy-prostokvashino-2-bzmzh-200-g-1930de0",
+      "external_id": "15241769",
+      "name": "Творог рассыпчатый Простоквашино 2% БЗМЖ 200 г",
+      "price_line": "109,99 ₽ за 200 г",
+      "composition": "A – нормализованное молоко, закваска молочнокислых культур; B – нормализованное молоко, восстановленное молоко из сухого молока, закваска молочнокислых культур.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Творог",
+        "Вид творога": "Рассыпчатый",
+        "Жирность": "2 %",
+        "Тип сырья": "Коровье",
+        "Вес": "200.0 г",
+        "Вкус/Добавки": "Без добавок",
+        "Сырье": "Нормализованное молоко",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "При температуре не выше +5°С",
+        "Срок хранения": "1 мес"
+      },
+      "description": "Нежирный творог - низкокалорийный диетический продукт, который производится из обезжиренного коровьего молока и закваски. Он идеально подойдет для тех, кто следит за фигурой и занимается фитнесом. Творог имеет полноценный состав и низкий процент жирности - отличный выбор для здорового и правильного питания. Из него получатся аппетитные сырники. Добавьте в творожок ягодная и сухофруктовая - полезный завтрак готов!",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: До 99Тип продукта: ТворогОсобенности: БЗМЖДобавки: Без добавокВид творога: РассыпчатыйБренд: ПростоквашиноВид упаковки: КонтейнерВес, гр: 101 - 200Жирность, %: 1,6 - 2,5Тип сырья: Коровье молоко",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 8,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Мария",
+          "date": "2026-01-22",
+          "text": "Вкусные творог",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Зинаида",
+          "date": "2025-12-15",
+          "text": "Творог мягкий, не кислый, понравился!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Екатерина",
+          "date": "2025-02-28",
+          "text": "Очень вкусный творог, по акции вообще идеально. Пачка 200г",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjQxNzY5L29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDIwJTNBNDElM0E1MC4zODk4MDQlMkIwMCUzQTAwLzE1MjQxNzY5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Творог, творожки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/108630-tvorog-myagkiy-baltkom-5-180-g-bdd597b",
+      "external_id": "108630",
+      "name": "Творог мягкий Балтком 5% 180 г",
+      "price_line": "67,90 ₽ за 180 г",
+      "composition": "Нормализованное молоко , закваска",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Творог",
+        "Вид творога": "Мягкий",
+        "Жирность": "5 %",
+        "Тип сырья": "Коровье",
+        "Вес": "180.0 г",
+        "Вкус/Добавки": "Без добавок",
+        "Сырье": "Цельное молоко, Обезжиренное молоко",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пакет с фальцами",
+        "Примечание к составу": "Без ГМО.",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "21 сут",
+        "Условия хранения 2": "После вскрытия упаковки не хранить"
+      },
+      "description": "Для изготовления творога используется исключительно свежее молоко, а современная технология производства позволяет сохранять все полезные микроэлементы.",
+      "collections_line": "В подборках Вид творога: МягкийБренд: БалткомВид упаковки: Пакет с фальцамиВес, гр: 101 - 200Особенности: БЗМЖКалорийность на 100 гр, ккал: 100 - 200Тип продукта: ТворогЖирность, %: 5 - 6,99Тип сырья: Коровье молокоДобавки: Без добавок",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2024-07-26",
+          "text": "Вкусный свежий творог. Спасибо!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Полина",
+          "date": "2024-03-01",
+          "text": "Стабильно хороший, по крайней мере, для сырников и запеканки подходит.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Альбина",
+          "date": "2024-02-12",
+          "text": "Вкусный, свежий, нежный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwODYzMC9vcmlnaW5hbC8xLzIwMjMtMTEtMjRUMTYlM0E1MCUzQTAxLjgyMjU1MiUyQjAwJTNBMDAvMTA4NjMwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Творог, творожки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

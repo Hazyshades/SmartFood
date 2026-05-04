@@ -1,0 +1,1950 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/frukti-yagodi",
+    "fetched_at": "2026-05-04T09:10:56.791460+00:00"
+  },
+  "section": {
+    "slug": "zamorozka",
+    "name": "Заморозка"
+  },
+  "category": {
+    "slug": "frukti-yagodi",
+    "name": "Фрукты, ягоды",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Заморозка",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Фрукты, ягоды"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/44587431-klubnika-metro-chef-zamorozhennaya-1-kg",
+      "external_id": "44587431",
+      "name": "Клубника Metro Chef замороженная 1 кг",
+      "price_text": "Цена за 1 шт.459,00 ₽",
+      "old_price_text": "Цена за 1 шт.459,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ0NTg3NDMxL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0E0NS4zNDM2NjclMkIwMCUzQTAwLzQ0NTg3NDMxXzEuanBn.avif",
+      "card_text": "4,6\n9\nКлубника Metro Chef замороженная 1 кг\n1 кг\nЦена за 1 шт.\n459,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15933133-smorodina-chernaya-metro-chef-zamorozhennaya-300-g",
+      "external_id": "15933133",
+      "name": "Смородина черная Metro Chef замороженная 300 г",
+      "price_text": "Цена за 1 шт.359,00 ₽",
+      "old_price_text": "Цена за 1 шт.359,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1OTMzMTMzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0E1NS44NTQ0NjclMkIwMCUzQTAwLzE1OTMzMTMzXzEuanBn.avif",
+      "card_text": "4,8\n15\nBMPL 6% от 3 шт\nСмородина черная Metro Chef замороженная 300 г\n300 г\nЦена за 1 шт.\n359,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16518861-klubnika-metro-chef-bystrozamorozhennaya-300-g",
+      "external_id": "16518861",
+      "name": "Клубника Metro Chef быстрозамороженная 300 г",
+      "price_text": "Цена за 1 шт.161,00 ₽",
+      "old_price_text": "Цена за 1 шт.161,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTE4ODYxL29yaWdpbmFsLzEvMjAyNS0wNC0yOCUyMDA4JTNBNTYlM0ExOC43MjE2MDAlMkIwMCUzQTAwLzE2NTE4ODYxXzEuanBn.avif",
+      "card_text": "4,5\n37\nBMPL 10% от 3 шт\nКлубника Metro Chef быстрозамороженная 300 г\n300 г\nЦена за 1 шт.\n161,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15221175-vishnya-metro-chef-bez-kostochek-bystrozamorozhennaya-300-g",
+      "external_id": "15221175",
+      "name": "Вишня Metro Chef без косточек быстрозамороженная 300 г",
+      "price_text": "Цена за 1 шт.319,00 ₽",
+      "old_price_text": "Цена за 1 шт.319,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjIxMTc1L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDYlM0E0OC41OTYxODclMkIwMCUzQTAwLzE1MjIxMTc1XzEuanBn.avif",
+      "card_text": "4,4\n69\nBMPL 10% от 3 шт\nВишня Metro Chef без косточек быстрозамороженная 300 г\n300 г\nЦена за 1 шт.\n319,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16518896-ezhevika-metro-chef-bystrozamorozhennaya-300-g",
+      "external_id": "16518896",
+      "name": "Ежевика Metro Chef быстрозамороженная 300 г",
+      "price_text": "Цена за 1 шт.229,00 ₽",
+      "old_price_text": "Цена за 1 шт.229,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTE4ODk2L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0E0NS4xNDAwMzklMkIwMCUzQTAwLzE2NTE4ODk2XzEuanBn.avif",
+      "card_text": "4\n17\nBMPL 10% от 3 шт\nЕжевика Metro Chef быстрозамороженная 300 г\n300 г\nЦена за 1 шт.\n229,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/39812527-vishnya-agama-bez-kostochki-zamorozhennaya-300-g-5a0aad5",
+      "external_id": "39812527",
+      "name": "Вишня Agama без косточки замороженная 300 г",
+      "price_text": "Цена за 1 шт.329,00 ₽",
+      "old_price_text": "Цена за 1 шт.329,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5ODEyNTI3L29yaWdpbmFsLzEvMjAyNC0xMS0wOFQwOCUzQTA3JTNBMDUuODUyMjA3JTJCMDAlM0EwMC8zOTgxMjUyN18xLmpwZWc=.avif",
+      "card_text": "мало оценок\n1\nBMPL 10% от 3 шт\nВишня Agama без косточки замороженная 300 г\n300 г\nЦена за 1 шт.\n329,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/44587435-vishnya-metro-chef-zamorozhennaya-bez-kostochek-1-kg",
+      "external_id": "44587435",
+      "name": "Вишня Metro Chef замороженная без косточек 1 кг",
+      "price_text": "Цена за 1 шт.1 049,00 ₽",
+      "old_price_text": "Цена за 1 шт.1 049,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ0NTg3NDM1L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDUlM0EwOC44NzAyMjclMkIwMCUzQTAwLzQ0NTg3NDM1XzEuanBn.avif",
+      "card_text": "мало оценок\n1\nВишня Metro Chef замороженная без косточек 1 кг\n1 кг\nЦена за 1 шт.\n1 049,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16518860-smes-yagod-metro-chef-bystrozamorozhennaya-300-g",
+      "external_id": "16518860",
+      "name": "Смесь ягод Metro Chef быстрозамороженная 300 г",
+      "price_text": "Цена за 1 шт.245,00 ₽",
+      "old_price_text": "Цена за 1 шт.245,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTE4ODYwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0EzNS4wNjUxMTklMkIwMCUzQTAwLzE2NTE4ODYwXzEuanBn.avif",
+      "card_text": "3,9\n16\nBMPL 10% от 3 шт\nСмесь ягод Metro Chef быстрозамороженная 300 г\n300 г\nЦена за 1 шт.\n245,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16518877-klyukva-metro-chef-sadovaya-bystrozamorozhennaya-300-g",
+      "external_id": "16518877",
+      "name": "Клюква Metro Chef Садовая быстрозамороженная 300 г",
+      "price_text": "Цена за 1 шт.239,00 ₽",
+      "old_price_text": "Цена за 1 шт.239,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTE4ODc3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0E0NS4zODY1MDYlMkIwMCUzQTAwLzE2NTE4ODc3XzEuanBn.avif",
+      "card_text": "4,6\n14\nBMPL 10% от 3 шт\nКлюква Metro Chef Садовая быстрозамороженная 300 г\n300 г\nЦена за 1 шт.\n239,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/42233-klubnika-metro-chef-bystrozamorozhennaya-2-5-kg",
+      "external_id": "42233",
+      "name": "Клубника Metro Chef быстрозамороженная 2,5 кг",
+      "price_text": "Цена за 1 шт.1 099,00 ₽",
+      "old_price_text": "Цена за 1 шт.1 099,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyMjMzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTIlM0E0NS42OTc5OTglMkIwMCUzQTAwLzQyMjMzXzEuanBn.avif",
+      "card_text": "5\n12\nКлубника Metro Chef быстрозамороженная 2,5 кг\n2,5 кг\nЦена за 1 шт.\n1 099,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1521926-ezhevika-metro-chef-bystrozamorozhennaya-1-kg",
+      "external_id": "1521926",
+      "name": "Ежевика Metro Chef быстрозамороженная 1 кг",
+      "price_text": "Цена за 1 шт.789,00 ₽",
+      "old_price_text": "Цена за 1 шт.789,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjE5MjYvb3JpZ2luYWwvMS8yMDI1LTAyLTI1JTIwMTMlM0EwNiUzQTMwLjgyMjIwNyUyQjAwJTNBMDAvMTUyMTkyNl8xLmpwZw==.avif",
+      "card_text": "4,8\n10\nBMPL 9% от 2 шт\nЕжевика Metro Chef быстрозамороженная 1 кг\n1 кг\nЦена за 1 шт.\n789,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16518880-brusnika-metro-chef-dikorastuschaya-bystrozamorozhennaya-300-g",
+      "external_id": "16518880",
+      "name": "Брусника Metro Chef Дикорастущая быстрозамороженная 300 г",
+      "price_text": "Цена за 1 шт.319,00 ₽",
+      "old_price_text": "Цена за 1 шт.319,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTE4ODgwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDQlM0E1NS41NzU5NTglMkIwMCUzQTAwLzE2NTE4ODgwXzEuanBn.avif",
+      "card_text": "4,7\n17\nBMPL 10% от 3 шт\nБрусника Metro Chef Дикорастущая быстрозамороженная 300 г\n300 г\nЦена за 1 шт.\n319,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16518897-sliva-metro-chef-polovinki-bez-kostochek-bystrozamorozhennaya-300-g",
+      "external_id": "16518897",
+      "name": "Слива Metro Chef половинки без косточек быстрозамороженная...",
+      "price_text": "Цена за 1 шт.142,00 ₽",
+      "old_price_text": "Цена за 1 шт.142,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTE4ODk3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0EwNC44MzM1NDYlMkIwMCUzQTAwLzE2NTE4ODk3XzEuanBn.avif",
+      "card_text": "4,5\n12\nBMPL 10% от 3 шт\nСлива Metro Chef половинки без косточек быстрозамороженная...\n300 г\nЦена за 1 шт.\n142,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16361632-malina-metro-chef-12-22-mm-zamorozhennaya-300-g",
+      "external_id": "16361632",
+      "name": "Малина Metro Chef 12-22 мм замороженная 300 г",
+      "price_text": "Цена за 1 шт.479,00 ₽",
+      "old_price_text": "Цена за 1 шт.479,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MzYxNjMyL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0ExMS4wODIwMzIlMkIwMCUzQTAwLzE2MzYxNjMyXzEuanBn.avif",
+      "card_text": "3,8\n17\nBMPL 4% от 3 шт\nМалина Metro Chef 12-22 мм замороженная 300 г\n300 г\nЦена за 1 шт.\n479,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/21537631-malina-agrobar-protertaya-zamorozhennaya-1-kg",
+      "external_id": "21537631",
+      "name": "Малина Agrobar протертая замороженная 1 кг",
+      "price_text": "Цена за 1 шт.1 159,00 ₽",
+      "old_price_text": "Цена за 1 шт.1 159,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxNTM3NjMxL29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTU5JTNBNDkuNTU2NDY1JTJCMDAlM0EwMC8yMTUzNzYzMV8xLmpwZw==.avif",
+      "card_text": "4,5\n5\nМалина Agrobar протертая замороженная 1 кг\n1 кг\nЦена за 1 шт.\n1 159,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/48131413-smes-kompotnaya-metro-chef-fruktovo-yagodnaya-zamorozhenaya-300-g",
+      "external_id": "48131413",
+      "name": "Смесь компотная METRO Chef фруктово-ягодная замороженая 300...",
+      "price_text": "Цена за 1 шт.136,00 ₽",
+      "old_price_text": "Цена за 1 шт.136,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4MTMxNDEzL29yaWdpbmFsLzEvMjAyNS0wOS0wOSUyMDEyJTNBMDIlM0EyMC44ODM2MDclMkIwMCUzQTAwLzQ4MTMxNDEzXzEuanBn.avif",
+      "card_text": "мало оценок\nСмесь компотная METRO Chef фруктово-ягодная замороженая 300...\n300 г\nЦена за 1 шт.\n136,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/49634309-marakuyya-metro-chef-pyure-bez-kostochek-zamorozhennoe-1-kg",
+      "external_id": "49634309",
+      "name": "Маракуйя METRO Chef пюре без косточек замороженное 1 кг",
+      "price_text": "Цена за 1 шт.1 089,00 ₽",
+      "old_price_text": "Цена за 1 шт.1 089,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ5NjM0MzA5L29yaWdpbmFsLzEvMjAyNS0xMi0zMCUyMDEwJTNBNTklM0EzNy44NTczMDQlMkIwMCUzQTAwLzQ5NjM0MzA5XzEuanBn.jpg",
+      "card_text": "3,7\n2\nМаракуйя METRO Chef пюре без косточек замороженное 1 кг\n1 кг\nЦена за 1 шт.\n1 089,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16518881-oblepiha-metro-chef-bystrozamorozhennaya-300-g",
+      "external_id": "16518881",
+      "name": "Облепиха Metro Chef быстрозамороженная 300 г",
+      "price_text": "Цена за 1 шт.213,00 ₽",
+      "old_price_text": "Цена за 1 шт.213,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTE4ODgxL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0EwMy41MzY2OTUlMkIwMCUzQTAwLzE2NTE4ODgxXzEuanBn.jpg",
+      "card_text": "3\n17\nBMPL 10% от 3 шт\nОблепиха Metro Chef быстрозамороженная 300 г\n300 г\nЦена за 1 шт.\n213,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/40769259-malina-frambini-v-belom-i-temnom-shokolade-zamorozhennaya-130-g-38e5c02",
+      "external_id": "40769259",
+      "name": "Малина Frambini в белом и темном шоколаде замороженная 130 г",
+      "price_text": "Цена за 1 шт.799,00 ₽",
+      "old_price_text": "Цена за 1 шт.799,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQwNzY5MjU5L29yaWdpbmFsLzEvMjAyNS0xMC0yOCUyMDEyJTNBMDYlM0E0NS42OTMwNjElMkIwMCUzQTAwLzQwNzY5MjU5XzEuanBn.jpg",
+      "card_text": "Малина Frambini в белом и темном шоколаде замороженная 130 г\n130 г\nЦена за 1 шт.\n799,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16518899-smorodina-krasnaya-metro-chef-bystrozamorozhennaya-300-g",
+      "external_id": "16518899",
+      "name": "Смородина красная Metro Chef быстрозамороженная 300 г",
+      "price_text": "Цена за 1 шт.152,00 ₽",
+      "old_price_text": "Цена за 1 шт.152,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTE4ODk5L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDYlM0EzNi44MDQ1OTAlMkIwMCUzQTAwLzE2NTE4ODk5XzEuanBn.jpg",
+      "card_text": "5\n3\nBMPL 11% от 3 шт\nСмородина красная Metro Chef быстрозамороженная 300 г\n300 г\nЦена за 1 шт.\n152,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/21537632-mango-agrobar-protertoe-zamorozhennoe-1-kg",
+      "external_id": "21537632",
+      "name": "Манго Agrobar протертое замороженное 1 кг",
+      "price_text": "Цена за 1 шт.949,00 ₽",
+      "old_price_text": "Цена за 1 шт.949,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxNTM3NjMyL29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTU5JTNBNDkuNzkyNDA0JTJCMDAlM0EwMC8yMTUzNzYzMl8xLmpwZw==.jpg",
+      "card_text": "3,9\n11\nМанго Agrobar протертое замороженное 1 кг\n1 кг\nЦена за 1 шт.\n949,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1172534-smes-fruktov-i-yagod-ayskro-nechaynyy-chay-oblepiha-limon-imbir-zamorozhennaya-150-g",
+      "external_id": "1172534",
+      "name": "Смесь фруктов и ягод Айскро Нечайный чай...",
+      "price_text": "Цена без скидки за 1 шт.221,00 ₽Цена со скидкой за 1 шт.169,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.169,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExNzI1MzQvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBNDAlM0ExNC4yNDg5NjglMkIwMCUzQTAwLzExNzI1MzRfMS5qcGc=.jpg",
+      "card_text": "4,4\n26\nСкидка\n-24%\nСмесь фруктов и ягод Айскро Нечайный чай...\n150 г\nЦена без скидки за 1 шт.\n221,00 ₽\nЦена со скидкой за 1 шт.\n169,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1172533-smes-yagodnaya-ayskro-nechaynyy-chay-brusnika-ezhevika-shipovnik-zamorozhennaya-150-g",
+      "external_id": "1172533",
+      "name": "Смесь ягодная Айскро Нечайный чай брусника-ежевика-шиповник...",
+      "price_text": "Цена без скидки за 1 шт.221,00 ₽Цена со скидкой за 1 шт.169,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.169,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExNzI1MzMvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBNDAlM0ExNC4wNzU3MTIlMkIwMCUzQTAwLzExNzI1MzNfMS5qcGc=.jpg",
+      "card_text": "4,7\n13\nСкидка\n-24%\nСмесь ягодная Айскро Нечайный чай брусника-ежевика-шиповник...\n150 г\nЦена без скидки за 1 шт.\n221,00 ₽\nЦена со скидкой за 1 шт.\n169,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/50543405-chernika-aro-sadovaya-zamorozhennaya-1-kg-2787e09",
+      "external_id": "50543405",
+      "name": "Черника ARO садовая замороженная 1 кг",
+      "price_text": "Цена за 1 шт.869,00 ₽",
+      "old_price_text": "Цена за 1 шт.869,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUwNTQzNDA1L29yaWdpbmFsLzEvMjAyNi0wNC0wMiUyMDEzJTNBMDUlM0E0Mi4xMTIzNDAlMkIwMCUzQTAwLzUwNTQzNDA1XzEuanBn.jpg",
+      "card_text": "Черника ARO садовая замороженная 1 кг\n1 кг\nЦена за 1 шт.\n869,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/44587431-klubnika-metro-chef-zamorozhennaya-1-kg",
+      "external_id": "44587431",
+      "name": "Клубника Metro Chef замороженная 1 кг",
+      "price_line": "479,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид фруктов/ягод": "Клубника",
+        "Способ обработки": "Целые",
+        "Вес": "1.0 кг",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид фруктов, ягод: КлубникаБренд: METRO ChefКалорийность на 100 гр, ккал: До 99Вес, гр: 701 - 1000Способ обработки: Целые",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 9,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Лариса",
+          "date": "2026-03-08",
+          "text": "Клубника шикарная ягодка к ягодке",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2026-02-15",
+          "text": "Отличная ароматная ягода",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2026-01-09",
+          "text": "Отличная клубника! Ароматная! Сладкая!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ0NTg3NDMxL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0E0NS4zNDM2NjclMkIwMCUzQTAwLzQ0NTg3NDMxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15933133-smorodina-chernaya-metro-chef-zamorozhennaya-300-g",
+      "external_id": "15933133",
+      "name": "Смородина черная Metro Chef замороженная 300 г",
+      "price_line": "369,00 ₽ за 300 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид фруктов/ягод": "Смородина чёрная",
+        "Способ обработки": "Целые",
+        "Вес": "300.0 г",
+        "Способ заморозки": "Быстрая",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "2 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: ПакетВес, гр: 201 - 300Способ обработки: ЦелыеБренд: METRO ChefКалорийность на 100 гр, ккал: До 99Вид фруктов, ягод: Смородина чёрная",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 15,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2025-07-04",
+          "text": "Рекомендуем. Качество отличное и целостность ягод, и вкус.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2025-03-12",
+          "text": "Обычная, ягода вообщем целая, но с огорода не сравнить. Нужно обязательно мыть. Вот не помыла, сварила пятиминутку, попробовала …и с каждой ложкой скрежет мелкодисперсного песка на зубах",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2024-11-19",
+          "text": "Хорошая ягода",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1OTMzMTMzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0E1NS44NTQ0NjclMkIwMCUzQTAwLzE1OTMzMTMzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16518861-klubnika-metro-chef-bystrozamorozhennaya-300-g",
+      "external_id": "16518861",
+      "name": "Клубника Metro Chef быстрозамороженная 300 г",
+      "price_line": "161,00 ₽ за 300 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид фруктов/ягод": "Клубника",
+        "Способ обработки": "Целые",
+        "Вес": "300.0 г",
+        "Способ заморозки": "Быстрая",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "2 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefВид упаковки: ПакетКалорийность на 100 гр, ккал: До 99Вес, гр: 201 - 300Способ обработки: ЦелыеВид фруктов, ягод: Клубника",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 37,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Михаил",
+          "date": "2026-04-27",
+          "text": "Вкусная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2026-04-16",
+          "text": "Отличная ягода 🍓",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2026-03-28",
+          "text": "Клубника вкусная, со вкусом настоящей клубники, не перемороженная.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTE4ODYxL29yaWdpbmFsLzEvMjAyNS0wNC0yOCUyMDA4JTNBNTYlM0ExOC43MjE2MDAlMkIwMCUzQTAwLzE2NTE4ODYxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15221175-vishnya-metro-chef-bez-kostochek-bystrozamorozhennaya-300-g",
+      "external_id": "15221175",
+      "name": "Вишня Metro Chef без косточек быстрозамороженная 300 г",
+      "price_line": "319,00 ₽ за 300 г",
+      "composition": null,
+      "general_info": {
+        "Вид фруктов/ягод": "Вишня",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Структура": "Без косточки",
+        "Способ обработки": "Целые",
+        "Вес": "300.0 г",
+        "Способ заморозки": "Быстрая",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид фруктов, ягод: ВишняВид упаковки: ПакетКалорийность на 100 гр, ккал: До 99Бренд: METRO ChefВес, гр: 201 - 300Способ обработки: Целые",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 69,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2026-04-02",
+          "text": "Крупная, вкусная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Валентина",
+          "date": "2025-12-22",
+          "text": "Мне понравилось",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2025-08-14",
+          "text": "Хорошего качества продукция. Рекомендую однозначно и утвердительно.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjIxMTc1L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDYlM0E0OC41OTYxODclMkIwMCUzQTAwLzE1MjIxMTc1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16518896-ezhevika-metro-chef-bystrozamorozhennaya-300-g",
+      "external_id": "16518896",
+      "name": "Ежевика Metro Chef быстрозамороженная 300 г",
+      "price_line": "229,00 ₽ за 300 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид фруктов/ягод": "Ежевика",
+        "Структура": "Без косточки",
+        "Способ обработки": "Целые",
+        "Вес": "300.0 г",
+        "Способ заморозки": "Быстрая",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "2 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefКалорийность на 100 гр, ккал: До 99Вес, гр: 201 - 300Вид фруктов, ягод: ЕжевикаВид упаковки: ПакетСпособ обработки: Целые",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 17,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юлия",
+          "date": "2024-08-28",
+          "text": "Вкусная, достойный замороженный продукт ✅",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-07",
+          "text": "Ужасная ягода, отдает прям какой то рыбной чешуей",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-01",
+          "text": "Неспелая, а соответственно, не вкусная.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTE4ODk2L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0E0NS4xNDAwMzklMkIwMCUzQTAwLzE2NTE4ODk2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/39812527-vishnya-agama-bez-kostochki-zamorozhennaya-300-g-5a0aad5",
+      "external_id": "39812527",
+      "name": "Вишня Agama без косточки замороженная 300 г",
+      "price_line": "339,00 ₽ за 300 г",
+      "composition": null,
+      "general_info": {
+        "Вид фруктов/ягод": "Вишня",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Целые",
+        "Вес": "300.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "2 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: До 99Бренд: AgamaВид упаковки: ПакетВес, гр: 201 - 300Способ обработки: ЦелыеВид фруктов, ягод: Вишня",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5ODEyNTI3L29yaWdpbmFsLzEvMjAyNC0xMS0wOFQwOCUzQTA3JTNBMDUuODUyMjA3JTJCMDAlM0EwMC8zOTgxMjUyN18xLmpwZWc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/44587435-vishnya-metro-chef-zamorozhennaya-bez-kostochek-1-kg",
+      "external_id": "44587435",
+      "name": "Вишня Metro Chef замороженная без косточек 1 кг",
+      "price_line": "1 019,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид фруктов/ягод": "Вишня",
+        "Способ обработки": "Целые",
+        "Вес": "1.0 кг",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefВес, гр: 701 - 1000Вид фруктов, ягод: ВишняКалорийность на 100 гр, ккал: До 99Способ обработки: Целые",
+      "reviews_summary": {
+        "rating_value": 1,
+        "review_count": 1,
+        "best_rating": 1,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юлия",
+          "date": "2026-01-04",
+          "text": "Очень много попадается косточек, в том числе раздробленных. Использовать в выпечке такую вишню опасно для зубов.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ0NTg3NDM1L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDUlM0EwOC44NzAyMjclMkIwMCUzQTAwLzQ0NTg3NDM1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16518860-smes-yagod-metro-chef-bystrozamorozhennaya-300-g",
+      "external_id": "16518860",
+      "name": "Смесь ягод Metro Chef быстрозамороженная 300 г",
+      "price_line": "241,00 ₽ за 300 г",
+      "composition": "Клубника, черника, ежевика, малина, красная смородина, черная смородина в равных пропорциях.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид фруктов/ягод": "Голубика, Ежевика, Клубника, Малина, Смородина красная, Смородина чёрная",
+        "Способ обработки": "Целые",
+        "Вес": "300.0 г",
+        "Способ заморозки": "Быстрая",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "2 г"
+      },
+      "description": "Помидоры METRO CHEF - сочные вкусные итальянские помидоры, выращенные под неаполитанским солнцем на вулканических почвах у подножия Везувия. Только отборные помидоры, бережно упакованные в течение нескольких часов после сбора.",
+      "collections_line": "В подборках Вид фруктов, ягод: МалинаВид упаковки: ПакетВес, гр: 201 - 300Способ обработки: ЦелыеБренд: METRO ChefКалорийность на 100 гр, ккал: 100 - 200",
+      "reviews_summary": {
+        "rating_value": 3.9,
+        "review_count": 16,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2026-03-06",
+          "text": "Всё-таки у Метро заморозка ягоды и качество сырья на высоком уровне. Много раз убеждались. И скидки не бывают лишними)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Мария",
+          "date": "2024-04-20",
+          "text": "Ягода вся в снегу, для декора не подойдет, видимо хранили неправильно. На компот отлично.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Орешкина",
+          "date": "2024-04-14",
+          "text": "Много смородины, 3 огромные клубники, 4 ежевики, малина вся ломаная неизвестно где и бонусом раковина от улитки!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTE4ODYwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0EzNS4wNjUxMTklMkIwMCUzQTAwLzE2NTE4ODYwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16518877-klyukva-metro-chef-sadovaya-bystrozamorozhennaya-300-g",
+      "external_id": "16518877",
+      "name": "Клюква Metro Chef Садовая быстрозамороженная 300 г",
+      "price_line": "252,00 ₽ за 300 г",
+      "composition": null,
+      "general_info": {
+        "Вид фруктов/ягод": "Клюква",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Целые",
+        "Вес": "300.0 г",
+        "Способ заморозки": "Быстрая",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "2 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefВес, гр: 201 - 300Способ обработки: ЦелыеВид фруктов, ягод: КлюкваВид упаковки: ПакетКалорийность на 100 гр, ккал: До 99",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 14,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2026-02-09",
+          "text": "Ароматная, мясистая.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дмитрий",
+          "date": "2025-10-15",
+          "text": "Настойка получилась хорошая, вкусная.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Римма",
+          "date": "2025-06-03",
+          "text": "Чудесная! Крупная, спелая, кисло-сладкая. Наелась от души))",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTE4ODc3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0E0NS4zODY1MDYlMkIwMCUzQTAwLzE2NTE4ODc3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/42233-klubnika-metro-chef-bystrozamorozhennaya-2-5-kg",
+      "external_id": "42233",
+      "name": "Клубника Metro Chef быстрозамороженная 2,5 кг",
+      "price_line": "1 099,00 ₽ за 2,5 кг",
+      "composition": "100% Клубника.",
+      "general_info": {
+        "Вид фруктов/ягод": "Клубника",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Целые",
+        "Вес": "2.5 кг",
+        "Способ заморозки": "Быстрая",
+        "Вид упаковки": "Флоу-пак",
+        "Примечание к составу": "Без ГМО.",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "2 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefВид упаковки: Флоу-пакКалорийность на 100 гр, ккал: До 99Вид фруктов, ягод: КлубникаВес, гр: 2001 - 3000Способ обработки: Целые",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 12,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Надежда",
+          "date": "2026-01-05",
+          "text": "Клубника крупная ,ароматная, спасибо.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2025-12-01",
+          "text": "Ягоды ароматные , все целые и спелые .Заказ повторила .",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Лариса",
+          "date": "2025-08-10",
+          "text": "Ягода отличная, крупная, ароматная. Льда в пакете нет.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyMjMzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTIlM0E0NS42OTc5OTglMkIwMCUzQTAwLzQyMjMzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1521926-ezhevika-metro-chef-bystrozamorozhennaya-1-kg",
+      "external_id": "1521926",
+      "name": "Ежевика Metro Chef быстрозамороженная 1 кг",
+      "price_line": "789,00 ₽ за 1 кг",
+      "composition": "Ягоды ежевики.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид фруктов/ягод": "Ежевика",
+        "Структура": "Без косточки",
+        "Способ обработки": "Целые",
+        "Вес": "1.0 кг",
+        "Способ заморозки": "Быстрая",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "2 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: ПакетСпособ обработки: ЦелыеВид фруктов, ягод: ЕжевикаКалорийность на 100 гр, ккал: До 99Вес, гр: 701 - 1000Бренд: METRO Chef",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 10,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Элеонора",
+          "date": "2025-01-08",
+          "text": "Отличное качество и вкус",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2024-08-18",
+          "text": "Покупаю второй раз , ягоды крупные целые",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Мария",
+          "date": "2023-09-14",
+          "text": "Вкусные.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjE5MjYvb3JpZ2luYWwvMS8yMDI1LTAyLTI1JTIwMTMlM0EwNiUzQTMwLjgyMjIwNyUyQjAwJTNBMDAvMTUyMTkyNl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16518880-brusnika-metro-chef-dikorastuschaya-bystrozamorozhennaya-300-g",
+      "external_id": "16518880",
+      "name": "Брусника Metro Chef Дикорастущая быстрозамороженная 300 г",
+      "price_line": "299,00 ₽ за 300 г",
+      "composition": null,
+      "general_info": {
+        "Вид фруктов/ягод": "Брусника",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Целые",
+        "Вес": "300.0 г",
+        "Способ заморозки": "Быстрая",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "2 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Способ обработки: ЦелыеВид фруктов, ягод: БрусникаВес, гр: 201 - 300Бренд: METRO ChefВид упаковки: ПакетКалорийность на 100 гр, ккал: До 99",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 17,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2026-02-09",
+          "text": "Ароматная, чистая.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2026-02-02",
+          "text": "Хорошая, чистая и ароматная брусника. Ягодка к ягодке. Испекла пирог, вкууусно! Обязательно закажу ещё. Доставка была из магазина в Ростове-на-Дону на 40 лет Победы",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Оксана",
+          "date": "2025-11-20",
+          "text": "Бруснику беру регулярно. Хорошая, попадвются ягодки, которые лучше удалить, их немного. Использую в смузи с клубникой, делаю варенье пятиминутку для блинов и оладьев.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTE4ODgwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDQlM0E1NS41NzU5NTglMkIwMCUzQTAwLzE2NTE4ODgwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16518897-sliva-metro-chef-polovinki-bez-kostochek-bystrozamorozhennaya-300-g",
+      "external_id": "16518897",
+      "name": "Слива Metro Chef половинки без косточек быстрозамороженная 300 г",
+      "price_line": "136,00 ₽ за 300 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид фруктов/ягод": "Слива",
+        "Структура": "Без косточки",
+        "Способ обработки": "Резаные",
+        "Вес": "300.0 г",
+        "Способ заморозки": "Быстрая",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "2 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Способ обработки: РезаныеВид фруктов, ягод: СливаКалорийность на 100 гр, ккал: До 99Вес, гр: 201 - 300Бренд: METRO ChefВид упаковки: Пакет",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 12,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2024-01-28",
+          "text": "Прекрасная слива, очень вкусная. После разморозки остается упругой.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Гайянэ",
+          "date": "2023-11-10",
+          "text": "Шикарная слива, никогда в заморозке с такой не сталкивалась!!!!! Разморозилась, воды практически нет, на вкус как свежая!!! Брала для пирога, получилось супер! Буду покупать ещё, советую не безразличным к сливам)))",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2023-06-24",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTE4ODk3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0EwNC44MzM1NDYlMkIwMCUzQTAwLzE2NTE4ODk3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16361632-malina-metro-chef-12-22-mm-zamorozhennaya-300-g",
+      "external_id": "16361632",
+      "name": "Малина Metro Chef 12-22 мм замороженная 300 г",
+      "price_line": "479,00 ₽ за 300 г",
+      "composition": null,
+      "general_info": {
+        "Вид фруктов/ягод": "Малина",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Структура": "Без косточки",
+        "Способ обработки": "Целые",
+        "Вес": "300.0 г",
+        "Способ заморозки": "Быстрая",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "2 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: До 99Вес, гр: 201 - 300Способ обработки: ЦелыеВид упаковки: ПакетВид фруктов, ягод: МалинаБренд: METRO Chef",
+      "reviews_summary": {
+        "rating_value": 3.8,
+        "review_count": 17,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2025-06-24",
+          "text": "кислая",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Лейла",
+          "date": "2025-03-03",
+          "text": "Малина очень хорошая👍🏻, крупная.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2024-11-09",
+          "text": "Ягода крупная, не мятая, вкус близкий к свежей ягоде.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MzYxNjMyL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0ExMS4wODIwMzIlMkIwMCUzQTAwLzE2MzYxNjMyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/21537631-malina-agrobar-protertaya-zamorozhennaya-1-kg",
+      "external_id": "21537631",
+      "name": "Ничего не нашлось",
+      "price_line": null,
+      "composition": null,
+      "general_info": {},
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://kuper.ru/_next/static/media/logo_share_kuper.48436a09.png"
+      ],
+      "categories": [],
+      "store_name": null,
+      "store_names": []
+    },
+    {
+      "product_url": "https://kuper.ru/products/48131413-smes-kompotnaya-metro-chef-fruktovo-yagodnaya-zamorozhenaya-300-g",
+      "external_id": "48131413",
+      "name": "Смесь компотная METRO Chef фруктово-ягодная замороженая 300 г",
+      "price_line": "117,00 ₽ за 300 г",
+      "composition": "яблоко резаное, крыжовник, слива половинки, черноплодная рябина",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид фруктов/ягод": "Крыжовник, Рябина черноплодная, Яблоко, Слива",
+        "Структура": "Без косточки",
+        "Способ обработки": "Резаные, Целые",
+        "Вес": "300.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "18 мес"
+      },
+      "description": "Смесь фруктов и ягод уже готова к употреблению после разморозки. Можно сварить компот, украсить десерты, добавить в выпечку.",
+      "collections_line": "В подборках Вес, гр: 201 - 300Бренд: METRO ChefСпособ обработки: РезаныеВид фруктов, ягод: Рябина черноплоднаяВид упаковки: ПакетКалорийность на 100 гр, ккал: До 99",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4MTMxNDEzL29yaWdpbmFsLzEvMjAyNS0wOS0wOSUyMDEyJTNBMDIlM0EyMC44ODM2MDclMkIwMCUzQTAwLzQ4MTMxNDEzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/49634309-marakuyya-metro-chef-pyure-bez-kostochek-zamorozhennoe-1-kg",
+      "external_id": "49634309",
+      "name": "Маракуйя METRO Chef пюре без косточек замороженное 1 кг",
+      "price_line": "1 089,00 ₽ за 1 кг",
+      "composition": "мякоть маракуйи, сахар",
+      "general_info": {
+        "Вид фруктов/ягод": "Маракуйя",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Структура": "Без косточки",
+        "Способ обработки": "Пюре",
+        "Вес": "1.0 кг",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "2 г"
+      },
+      "description": "Фруктовое пюре маракуйя METRO Chef содержит только спелую вьетнамскую маракуйю и сахар. Косточки предварительно удалены. Используется для приготовления коктейлей, лимонадов, десертов.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ5NjM0MzA5L29yaWdpbmFsLzEvMjAyNS0xMi0zMCUyMDEwJTNBNTklM0EzNy44NTczMDQlMkIwMCUzQTAwLzQ5NjM0MzA5XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16518881-oblepiha-metro-chef-bystrozamorozhennaya-300-g",
+      "external_id": "16518881",
+      "name": "Облепиха Metro Chef быстрозамороженная 300 г",
+      "price_line": "199,00 ₽ за 300 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид фруктов/ягод": "Облепиха",
+        "Способ обработки": "Целые",
+        "Вес": "300.0 г",
+        "Способ заморозки": "Быстрая",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "2 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefВид упаковки: ПакетСпособ обработки: ЦелыеКалорийность на 100 гр, ккал: До 99Вес, гр: 201 - 300Вид фруктов, ягод: Облепиха",
+      "reviews_summary": {
+        "rating_value": 3,
+        "review_count": 17,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2026-01-12",
+          "text": "Вкус, размер и чистота ягод на пятёрку. Спасибо производителю!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-26",
+          "text": "Такая только для чая подойдёт, и то выход из неё меньше, чем от других марок. Много мусора.. А цена не ниже.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александра",
+          "date": "2024-02-18",
+          "text": "Ягоды облепихи и правда ооочень грязные((",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTE4ODgxL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0EwMy41MzY2OTUlMkIwMCUzQTAwLzE2NTE4ODgxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/40769259-malina-frambini-v-belom-i-temnom-shokolade-zamorozhennaya-130-g-38e5c02",
+      "external_id": "40769259",
+      "name": "Малина Frambini в белом и темном шоколаде замороженная 130 г",
+      "price_line": "699,99 ₽ за 130 г",
+      "composition": "малина быстрозамороженная, белый шоколад (сахар, масло какао, сухое цельное молоко, молочный жир, эмульгатор: лецитин соевый, натуральный ароматизатор ваниль), темный шоколад (какао тертое, сахар, масло какао, эмульгатор: лецитин соевый, ароматизатор ванилин)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид фруктов/ягод": "Малина",
+        "Способ обработки": "Целые",
+        "Вес": "130.0 г",
+        "Вид упаковки": "Пластиковый стакан",
+        "Условия хранения": "при температуре -18°С",
+        "Срок хранения": "3 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: FrambiniКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 101 - 200Вид фруктов, ягод: МалинаВид упаковки: Пластиковый стаканСпособ обработки: Целые",
+      "reviews_summary": {
+        "rating_value": null,
+        "review_count": null,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Павел",
+          "date": "2025-08-23",
+          "text": "Безумно вкусная вещь",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQwNzY5MjU5L29yaWdpbmFsLzEvMjAyNS0xMC0yOCUyMDEyJTNBMDYlM0E0NS42OTMwNjElMkIwMCUzQTAwLzQwNzY5MjU5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16518899-smorodina-krasnaya-metro-chef-bystrozamorozhennaya-300-g",
+      "external_id": "16518899",
+      "name": "Смородина красная Metro Chef быстрозамороженная 300 г",
+      "price_line": "166,00 ₽ за 300 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид фруктов/ягод": "Смородина красная",
+        "Структура": "Без косточки",
+        "Способ обработки": "Целые",
+        "Вес": "300.0 г",
+        "Способ заморозки": "Быстрая",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "2 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: До 99Вес, гр: 201 - 300Вид фруктов, ягод: Смородина краснаяБренд: METRO ChefСпособ обработки: ЦелыеВид упаковки: Пакет",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Маргарита",
+          "date": "2025-12-25",
+          "text": "Очень вкусно добавлять в каши! Все ягоды целые, красивые",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Viktor",
+          "date": "2025-03-05",
+          "text": "вкусная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2023-09-26",
+          "text": "Хорошие ягодки, беру ребенку на компот, все супер",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTE4ODk5L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDYlM0EzNi44MDQ1OTAlMkIwMCUzQTAwLzE2NTE4ODk5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/21537632-mango-agrobar-protertoe-zamorozhennoe-1-kg",
+      "external_id": "21537632",
+      "name": "Манго Agrobar протертое замороженное 1 кг",
+      "price_line": "949,00 ₽ за 1 кг",
+      "composition": "Манго, сахар.",
+      "general_info": {
+        "Вид фруктов/ягод": "Манго",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Пюре",
+        "Вес": "1.0 кг",
+        "Способ заморозки": "Обычная",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "В производстве пюре манго Agrobar используется исключительно сорт манго Альфонсо. Плоды культивируются в регионе Конкан (Ратнагири) штата Махараштра, Южный Гуджарат (Валсад) и некоторых частях Южной Индии (Майсур и Дхарвад). Альфонсо Манго известен своим уникальным вкусом, ароматом и цветом. Его плотная, но безволокнистая мякоть обеспечивает мягкую кремовую консистенцию пюре. Плоды собираются исключительно в Мае - самом удачном для этого периоде года, что позволяет получить продукт максимально насыщенного вкуса и аромата, с максимальным содержанием природных сахаров.",
+      "collections_line": "В подборках Вид упаковки: КонтейнерКалорийность на 100 гр, ккал: До 99Вес, гр: 701 - 1000Способ обработки: ПюреБренд: AgrobarВид фруктов, ягод: Манго",
+      "reviews_summary": {
+        "rating_value": 3.9,
+        "review_count": 11,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юлия",
+          "date": "2025-05-07",
+          "text": "Это очень жидкое пюре, практически сок с мякотью. Вкус неоднозначный, может и есть сок моркови для удешевления себестоимости, горчинка присутствует. Брала апельсиновое пюре этого же производителя, так вообще вода. В общем, рекомендовать не могу, но кто хочет-рискните",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Светлана",
+          "date": "2025-01-02",
+          "text": "На вкус тыква , а не манго",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Зинаида",
+          "date": "2024-01-02",
+          "text": "Хорошее качество товара 👍👍 рекомендую",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxNTM3NjMyL29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTU5JTNBNDkuNzkyNDA0JTJCMDAlM0EwMC8yMTUzNzYzMl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1172534-smes-fruktov-i-yagod-ayskro-nechaynyy-chay-oblepiha-limon-imbir-zamorozhennaya-150-g",
+      "external_id": "1172534",
+      "name": "Смесь фруктов и ягод Айскро Нечайный чай облепиха-лимон-имбирь замороженная 150 г",
+      "price_line": "169,00 ₽ за 150 г",
+      "composition": "Облепиха, лимон, имбирь, бадьян, лемонграсс, мед.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид фруктов/ягод": "Лимон",
+        "Способ обработки": "Резаные",
+        "Вес": "150.0 г",
+        "Способ заморозки": "Быстрая",
+        "Вид упаковки": "Флоу-пак",
+        "Примечание к составу": "Без ГМО.",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид фруктов, ягод: ЛимонВид упаковки: Флоу-пакБренд: АйскроКалорийность на 100 гр, ккал: До 99Вес, гр: 101 - 200Способ обработки: Резаные",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 26,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2025-12-18",
+          "text": "Понравился очень, обязательно посоветую к покупке.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Мишель",
+          "date": "2025-09-15",
+          "text": "В сезон простуд настоящее спасение",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2025-09-07",
+          "text": "Вкусный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExNzI1MzQvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBNDAlM0ExNC4yNDg5NjglMkIwMCUzQTAwLzExNzI1MzRfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1172533-smes-yagodnaya-ayskro-nechaynyy-chay-brusnika-ezhevika-shipovnik-zamorozhennaya-150-g",
+      "external_id": "1172533",
+      "name": "Смесь ягодная Айскро Нечайный чай брусника-ежевика-шиповник замороженная 150 г",
+      "price_line": "169,00 ₽ за 150 г",
+      "composition": "Брусника, ежевика, шиповник, шалфей, бадьян, мед, мускатный цвет.",
+      "general_info": {
+        "Вид фруктов/ягод": "Брусника, Ежевика, Шиповник",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Резаные",
+        "Вес": "150.0 г",
+        "Способ заморозки": "Быстрая",
+        "Вид упаковки": "Флоу-пак",
+        "Примечание к составу": "Без ГМО.",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "2 г",
+        "Условия хранения 2": "повторно не замораживать"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: АйскроКалорийность на 100 гр, ккал: До 99Вес, гр: 101 - 200Вид упаковки: Флоу-пакСпособ обработки: РезаныеВид фруктов, ягод: Ежевика",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 13,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталия",
+          "date": "2024-07-28",
+          "text": "Очень нравится вкус",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Аллочка",
+          "date": "2024-03-29",
+          "text": "Очень вкусный чай!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алсу",
+          "date": "2024-01-12",
+          "text": "Очень вкусный, но! Заказала из Мэтро, привезли вовремя, на улице было примерно -20, пачка была мягенькая, явно не замороженная. Хотя привезен был чай в термопакете.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExNzI1MzMvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBNDAlM0ExNC4wNzU3MTIlMkIwMCUzQTAwLzExNzI1MzNfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/50543405-chernika-aro-sadovaya-zamorozhennaya-1-kg-2787e09",
+      "external_id": "50543405",
+      "name": "Черника ARO садовая замороженная 1 кг",
+      "price_line": "869,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид фруктов/ягод": "Черника",
+        "Способ обработки": "Целые",
+        "Вес": "1.0 кг",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Замороженная черника используется для приготовления десертов, компотов, варенья, основы для коктейлей, смузи, начинки для пирогов и так дaлее.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUwNTQzNDA1L29yaWdpbmFsLzEvMjAyNi0wNC0wMiUyMDEzJTNBMDUlM0E0Mi4xMTIzNDAlMkIwMCUzQTAwLzUwNTQzNDA1XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

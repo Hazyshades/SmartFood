@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Вода",
+    "slug": "voda"
+  },
+  {
+    "name": "Соки, нектары",
+    "slug": "soki-nektari-morsi"
+  },
+  {
+    "name": "Газированные напитки",
+    "slug": "gazirovannie-napitki"
+  },
+  {
+    "name": "Морсы, кисели, компоты",
+    "slug": "morsi-kiseli-kompoti"
+  },
+  {
+    "name": "Энергетические напитки",
+    "slug": "energeticheskie-napitki"
+  },
+  {
+    "name": "Холодный чай",
+    "slug": "kholodnij-chaj-kofe"
+  },
+  {
+    "name": "Квас",
+    "slug": "kvas"
+  },
+  {
+    "name": "Безалкогольное пиво, вино",
+    "slug": "bezalkogolnoe-pivo-vino"
+  },
+  {
+    "name": "Растительные напитки",
+    "slug": "rastitelnie-napitki"
+  }
+]

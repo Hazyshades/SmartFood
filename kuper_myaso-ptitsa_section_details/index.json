@@ -1,0 +1,86 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "section": "Мясо, птица",
+    "fetched_at": "2026-05-02T09:54:54.796277+00:00"
+  },
+  "summary": {
+    "categories": 9,
+    "items_by_category_sum": 0,
+    "unique_product_urls": 0
+  },
+  "categories": [
+    {
+      "name": "Птица",
+      "slug": "ptitsa",
+      "url": "https://kuper.ru/categories/ptitsa",
+      "file": "C:/github/0. Main/SmartFood/kuper_myaso-ptitsa_section_details/ptitsa.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Мясо",
+      "slug": "myaso",
+      "url": "https://kuper.ru/categories/myaso",
+      "file": "C:/github/0. Main/SmartFood/kuper_myaso-ptitsa_section_details/myaso.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Фарш, полуфабрикаты",
+      "slug": "polufabrikati-iz-myasa-ptitsi",
+      "url": "https://kuper.ru/categories/polufabrikati-iz-myasa-ptitsi",
+      "file": "C:/github/0. Main/SmartFood/kuper_myaso-ptitsa_section_details/polufabrikati-iz-myasa-ptitsi.json",
+      "items": 0,
+      "done": true
+    },
+    {
+      "name": "Субпродукты",
+      "slug": "subprodukti",
+      "url": "https://kuper.ru/categories/subprodukti",
+      "file": "C:/github/0. Main/SmartFood/kuper_myaso-ptitsa_section_details/subprodukti.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Пельмени, манты",
+      "slug": "pelmeni-manti",
+      "url": "https://kuper.ru/categories/pelmeni-manti",
+      "file": "C:/github/0. Main/SmartFood/kuper_myaso-ptitsa_section_details/pelmeni-manti.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Консервы из мяса",
+      "slug": "konservi-iz-myasa",
+      "url": "https://kuper.ru/categories/konservi-iz-myasa",
+      "file": "C:/github/0. Main/SmartFood/kuper_myaso-ptitsa_section_details/konservi-iz-myasa.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Собственное производство",
+      "slug": "svezhee-myaso",
+      "url": "https://kuper.ru/categories/svezhee-myaso",
+      "file": "C:/github/0. Main/SmartFood/kuper_myaso-ptitsa_section_details/svezhee-myaso.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Растительное мясо",
+      "slug": "rastitelnoe-myaso",
+      "url": "https://kuper.ru/categories/rastitelnoe-myaso",
+      "file": "C:/github/0. Main/SmartFood/kuper_myaso-ptitsa_section_details/rastitelnoe-myaso.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Шашлык, купаты",
+      "slug": "shashlik-kupati",
+      "url": "https://kuper.ru/categories/shashlik-kupati",
+      "file": "C:/github/0. Main/SmartFood/kuper_myaso-ptitsa_section_details/shashlik-kupati.json",
+      "items": 0,
+      "done": false
+    }
+  ]
+}

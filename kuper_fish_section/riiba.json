@@ -1,0 +1,258 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "category_url": "https://kuper.ru/categories/riiba",
+    "fetched_at": "2026-04-27T10:44:00.690679+00:00",
+    "mode": "listing"
+  },
+  "category": {
+    "name": "Рыба",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Рыба, икра, дары моря",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Рыба"
+    ],
+    "visited_categories": [
+      "https://kuper.ru/categories/riiba"
+    ],
+    "discovered_categories": [],
+    "categories": [
+      {
+        "url": "https://kuper.ru/categories/riiba",
+        "name": "Рыба",
+        "title": "Рыба купить по низкой цене с доставкой на дом в Купер",
+        "breadcrumbs": [
+          "Главная",
+          "Каталог",
+          "Продукты",
+          "Рыба, икра, дары моря",
+          "Овощи, фрукты",
+          "Орехи, сухофрукты, семечки",
+          "Сладости",
+          "Молоко, сыр, яйца, растительные продукты",
+          "Мясо, птица",
+          "Колбасы, сосиски, деликатесы",
+          "Заморозка",
+          "Макароны, крупы, мука",
+          "Хлеб, хлебцы, выпечка",
+          "Готовая еда",
+          "Вода, соки, напитки",
+          "Чай, кофе",
+          "Соусы, специи, масла",
+          "Чипсы, снеки, сухофрукты",
+          "Консервы, соленья, варенье",
+          "Подарочные корзины",
+          "Рыба"
+        ],
+        "collected_items": 20
+      }
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/20581798-forel-ohlazhdennaya-file-s-kozhey-f924039",
+      "external_id": "20581798",
+      "name": "Форель охлажденная филе с кожей",
+      "price_text": "Цена за 1 шт.1 449,00 ₽",
+      "old_price_text": "Цена за 1 шт.1 449,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNTgxNzk4L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTU0JTNBNTUuNjA1OTMxJTJCMDAlM0EwMC8yMDU4MTc5OF8xLmpwZw==.avif",
+      "card_text": "3,7\nФорель охлажденная филе с кожей\n1 кг\nЦена за 1 шт.\n1 449,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20581797-forel-ohlazhdennaya-steyk-1-kg-96a0041",
+      "external_id": "20581797",
+      "name": "Форель охлажденная стейк ~1 кг",
+      "price_text": "Цена за 1 шт.1 449,00 ₽",
+      "old_price_text": "Цена за 1 шт.1 449,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNTgxNzk3L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTU0JTNBNTUuNDIwMTEwJTJCMDAlM0EwMC8yMDU4MTc5N18xLmpwZw==.avif",
+      "card_text": "Форель охлажденная стейк ~1 кг\n1 кг\nЦена за 1 шт.\n1 449,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/35528861-file-karpa-ohlazhdennoe",
+      "external_id": "35528861",
+      "name": "Филе карпа охлажденное",
+      "price_text": "Цена за 1 кг278,71 ₽",
+      "old_price_text": "Цена за 1 кг278,71 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM1NTI4ODYxL29yaWdpbmFsLzEvMjAyNC0wNy0wOFQxMyUzQTAxJTNBMTMuNDY2MzY0JTJCMDAlM0EwMC8zNTUyODg2MV8xLmpwZw==.avif",
+      "card_text": "4,9\n20\nФиле карпа охлажденное\n929,02 ₽ за 1 кг\nЦена за 1 кг\n278,71 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/266331-mintay-borealis-tihookeanskiy-file-blochnoe-bez-kozhi-bez-kosti-750-g-4981fb7",
+      "external_id": "266331",
+      "name": "Минтай Borealis Тихоокеанский филе блочное без кожи без...Заморозка",
+      "price_text": "Цена без скидки за 1 шт.719,00 ₽Цена со скидкой за 1 шт.659,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.659,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2NjMzMS9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1MSUzQTQxLjY0ODIyNiUyQjAwJTNBMDAvMjY2MzMxXzEuanBn.avif",
+      "card_text": "4,9\n59\nСкидка\n-8%\nМинтай Borealis Тихоокеанский филе блочное без кожи без...\nЗаморозка\n750 г\nЦена без скидки за 1 шт.\n719,00 ₽\nЦена со скидкой за 1 шт.\n659,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/122174-treska-borealis-zamorozhennaya-file-750-g-bf45530",
+      "external_id": "122174",
+      "name": "Треска Borealis замороженная филе 750 гЗаморозка",
+      "price_text": "Цена без скидки за 1 шт.1 299,00 ₽Цена со скидкой за 1 шт.1 019,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.1 019,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMjE3NC9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E0NCUzQTM5LjY4MzI2OSUyQjAwJTNBMDAvMTIyMTc0XzEuanBn.avif",
+      "card_text": "4,7\n18\nСкидка\n-22%\nТреска Borealis замороженная филе 750 г\nЗаморозка\n750 г\nЦена без скидки за 1 шт.\n1 299,00 ₽\nЦена со скидкой за 1 шт.\n1 019,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/41891-tilapiya-agama-zamorozhennaya-file-400-g-d9c529f",
+      "external_id": "41891",
+      "name": "Тилапия Agama замороженная филе 400 гЗаморозка",
+      "price_text": "Цена без скидки за 1 шт.579,00 ₽Цена со скидкой за 1 шт.466,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.466,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQxODkxL29yaWdpbmFsLzEvMjAyNi0wMi0wMSUyMDA4JTNBMzIlM0EzNS42MTYzMjQlMkIwMCUzQTAwLzQxODkxXzEuanBn.avif",
+      "card_text": "4,6\n34\nСкидка\n-20%\nТилапия Agama замороженная филе 400 г\nЗаморозка\n400 г\nЦена без скидки за 1 шт.\n579,00 ₽\nЦена со скидкой за 1 шт.\n466,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24008671-karp-ohlazhdennyy-prihvostovaya-chast-200-g-5b49be8",
+      "external_id": "24008671",
+      "name": "Карп охлажденный прихвостовая часть ~200 г",
+      "price_text": "Цена за 1 шт.39,80 ₽",
+      "old_price_text": "Цена за 1 шт.39,80 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MDA4NjcxL29yaWdpbmFsLzEvMjAyNi0wMS0xMSUyMDA2JTNBNDElM0E1OS41MzI5NDUlMkIwMCUzQTAwLzI0MDA4NjcxXzEuanBn.avif",
+      "card_text": "4,6\n5\nКарп охлажденный прихвостовая часть ~200 г\n200 г\nЦена за 1 шт.\n39,80 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1395216-mintay-okeanrybflot-zamorozhennyy-file-bez-kozhi-600-g-178fde3",
+      "external_id": "1395216",
+      "name": "Минтай Океанрыбфлот замороженный филе без кожи 600 гЗаморозка",
+      "price_text": "Цена за 1 шт.419,00 ₽",
+      "old_price_text": "Цена за 1 шт.419,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzOTUyMTYvb3JpZ2luYWwvMS8yMDI1LTEyLTIzJTIwMTIlM0EyOCUzQTAyLjg1MjkwNSUyQjAwJTNBMDAvMTM5NTIxNl8xLmpwZw==.avif",
+      "card_text": "4,9\n49\nBMPL 5% от 3 шт\nМинтай Океанрыбфлот замороженный филе без кожи 600 г\nЗаморозка\n600 г\nЦена за 1 шт.\n419,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1477894-mintay-aro-zamorozhennyy-bez-golovy-1-1-kg-6c5bc8f",
+      "external_id": "1477894",
+      "name": "Минтай Aro замороженный без головы ~1,1 кгЗаморозка",
+      "price_text": "Цена за 1 шт.321,20 ₽",
+      "old_price_text": "Цена за 1 шт.321,20 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0Nzc4OTQvb3JpZ2luYWwvMS8yMDI1LTAyLTI1JTIwMTMlM0EwOCUzQTUxLjkyOTU5OSUyQjAwJTNBMDAvMTQ3Nzg5NF8xLmpwZw==.avif",
+      "card_text": "4,5\n26\nМинтай Aro замороженный без головы ~1,1 кг\nЗаморозка\n1,1 кг\nЦена за 1 шт.\n321,20 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15474-forel-inarctica-murmanskaya-morskaya-ohlazhdennaya-3-5-kg-15aba40",
+      "external_id": "15474",
+      "name": "Форель Inarctica Мурманская морская охлажденная ~3,5 кг",
+      "price_text": "Цена за 1 шт.5 596,50 ₽",
+      "old_price_text": "Цена за 1 шт.5 596,50 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NDc0L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTI0JTNBMTAuNjg3NzE4JTJCMDAlM0EwMC8xNTQ3NF8xLmpwZw==.avif",
+      "card_text": "4,7\n45\nФорель Inarctica Мурманская морская охлажденная ~3,5 кг\n3,5 кг\nЦена за 1 шт.\n5 596,50 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/17562343-rybnye-palochki-metro-chef-iz-mintaya-v-panirovke-zamorozhennye-1-kg-372aa99",
+      "external_id": "17562343",
+      "name": "Рыбные палочки Metro Chef из минтая в панировке...Заморозка",
+      "price_text": "Цена за 1 шт.799,00 ₽",
+      "old_price_text": "Цена за 1 шт.799,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3NTYyMzQzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0EwMS4zMzgwNjYlMkIwMCUzQTAwLzE3NTYyMzQzXzEuanBn.avif",
+      "card_text": "4,8\n109\nBMPL 5% от 2 шт\nРыбные палочки Metro Chef из минтая в панировке...\nЗаморозка\n1 кг\nЦена за 1 шт.\n799,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20825478-forel-gornaya-ostrov-ohlazhdennaya-potroshenaya-s-golovoy-1-5-kg-8ebd078",
+      "external_id": "20825478",
+      "name": "Форель горная Остров охлажденная потрошеная с головой ~1,5...",
+      "price_text": "Цена за 1 шт.1 768,50 ₽",
+      "old_price_text": "Цена за 1 шт.1 768,50 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwODI1NDc4L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQ0JTNBNDUuOTQ1MjE3JTJCMDAlM0EwMC8yMDgyNTQ3OF8xLmpwZw==.avif",
+      "card_text": "4,9\n80\nФорель горная Остров охлажденная потрошеная с головой ~1,5...\n1,5 кг\nЦена за 1 шт.\n1 768,50 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/326715-nabor-dlya-uhi-iz-lososya-murmanskogo-ohlazhdennyy-1-1-kg",
+      "external_id": "326715",
+      "name": "Набор для ухи из лосося мурманского охлажденный ~1,1 кг",
+      "price_text": "Цена за 1 шт.317,91 ₽",
+      "old_price_text": "Цена за 1 шт.317,91 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMyNjcxNS9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1OSUzQTQ3Ljk4NzY3MSUyQjAwJTNBMDAvMzI2NzE1XzEuanBn.jpg",
+      "card_text": "4,1\n12\nНабор для ухи из лосося мурманского охлажденный ~1,1 кг\n1 кг\nЦена за 1 шт.\n317,91 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/28963478-losos-ohlazhdennyy-na-kozhe-file-kusok-1-55-kg",
+      "external_id": "28963478",
+      "name": "Лосось охлажденный на коже филе кусок ~1,55 кг",
+      "price_text": "Цена за 1 шт.3 222,45 ₽",
+      "old_price_text": "Цена за 1 шт.3 222,45 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4OTYzNDc4L29yaWdpbmFsLzEvMjAyNC0wNi0wM1QxMCUzQTQ3JTNBMTYuMTk3OTc0JTJCMDAlM0EwMC8yODk2MzQ3OF8xLnBuZw==.jpg",
+      "card_text": "мало оценок\nЛосось охлажденный на коже филе кусок ~1,55 кг\n1,55 кг\nЦена за 1 шт.\n3 222,45 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24575740-forel-gornaya-ohlazhdennaya-steyk-200-g",
+      "external_id": "24575740",
+      "name": "Форель горная охлажденная стейк ~200 г",
+      "price_text": "Цена без скидки за 1 шт.399,80 ₽Цена со скидкой за 1 шт.379,80 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.379,80 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NTc1NzQwL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNSUzQTM3JTNBNDMuMzAyNDEzJTJCMDAlM0EwMC8yNDU3NTc0MF8xLmpwZw==.jpg",
+      "card_text": "4,9\n23\nСкидка\n-5%\nФорель горная охлажденная стейк ~200 г\n200 г\nЦена без скидки за 1 шт.\n399,80 ₽\nЦена со скидкой за 1 шт.\n379,80 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15000235-losos-murmanskiy-steyk-ohlazhdennyy-8a08f95",
+      "external_id": "15000235",
+      "name": "Лосось Мурманский стейк охлажденный",
+      "price_text": "Цена за 1 кг1 179,50 ₽",
+      "old_price_text": "Цена за 1 кг1 179,50 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDAwMjM1L29yaWdpbmFsLzEvMjAyMi0wOC0yM1QwMiUzQTU4JTNBNDguNjQyMDAwJTJCMDAlM0EwMC8xNTAwMDIzNV8xLmpwZw==.jpg",
+      "card_text": "4,5\n6\nЛосось Мурманский стейк охлажденный\n2 359,00 ₽ за 1 кг\nЦена за 1 кг\n1 179,50 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/29094786-forel-karel-skaya-ohlazhdennaya-steyk-b889abb",
+      "external_id": "29094786",
+      "name": "Форель Карельская охлажденная стейк",
+      "price_text": "Цена за 1 кг1 659,00 ₽",
+      "old_price_text": "Цена за 1 кг1 659,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI5MDk0Nzg2L29yaWdpbmFsLzEvMjAyNC0xMC0yNCUyMDEwJTNBMjElM0EzNS4wODU0NzklMkIwMCUzQTAwLzI5MDk0Nzg2XzEuanBn.jpg",
+      "card_text": "4,9\n6\nФорель Карельская охлажденная стейк\n1 659,00 ₽ за 1 кг\nЦена за 1 кг\n1 659,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15480-karp-karmanovskiy-rybhoz-ohlazhdennyy-potroshenyy-1-kg",
+      "external_id": "15480",
+      "name": "Карп Кармановский Рыбхоз охлажденный потрошеный ~1 кг",
+      "price_text": "Цена за 1 шт.580,00 ₽",
+      "old_price_text": "Цена за 1 шт.580,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NDgwL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTI0JTNBMTEuMjI5NjkxJTJCMDAlM0EwMC8xNTQ4MF8xLmpwZw==.jpg",
+      "card_text": "5\n9\nКарп Кармановский Рыбхоз охлажденный потрошеный ~1 кг\n1 кг\nЦена за 1 шт.\n580,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/326570-forel-raduzhnaya-ohlazhdennaya-1-2-kg-1f7edba",
+      "external_id": "326570",
+      "name": "Форель радужная охлажденная ~1,2 кг",
+      "price_text": "Цена за 1 шт.1 186,80 ₽",
+      "old_price_text": "Цена за 1 шт.1 186,80 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMyNjU3MC9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1OSUzQTQwLjE0MjQzNCUyQjAwJTNBMDAvMzI2NTcwXzEuanBn.jpg",
+      "card_text": "4,5\n11\nФорель радужная охлажденная ~1,2 кг\n1,2 кг\nЦена за 1 шт.\n1 186,80 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/326722-forel-raduzhnaya-ohlazhdennaya-potroshenaya-2-5-kg",
+      "external_id": "326722",
+      "name": "Форель радужная охлажденная потрошеная ~2,5 кг",
+      "price_text": "Цена за 1 шт.2 672,50 ₽",
+      "old_price_text": "Цена за 1 шт.2 672,50 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMyNjcyMi9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E1MCUzQTAxLjQ0OTA4NSUyQjAwJTNBMDAvMzI2NzIyXzEuanBn.jpg",
+      "card_text": "4,7\n24\nФорель радужная охлажденная потрошеная ~2,5 кг\n2,5 кг\nЦена за 1 шт.\n2 672,50 ₽\nВ корзину"
+    }
+  ],
+  "details": [],
+  "raw": {
+    "dry_run": true,
+    "fetch_details": false,
+    "max_products": 500,
+    "max_scrolls": 120
+  }
+}

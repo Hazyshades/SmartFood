@@ -1,0 +1,1701 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/ingredienti-dlya-vipechki",
+    "fetched_at": "2026-05-04T10:50:48.838240+00:00"
+  },
+  "section": {
+    "slug": "bakaleya",
+    "name": "Макароны, крупы, мука"
+  },
+  "category": {
+    "slug": "ingredienti-dlya-vipechki",
+    "name": "Ингредиенты для выпечки",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Макароны, крупы, мука",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Ингредиенты для выпечки"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/1465907-drozhzhi-saf-neva-hlebopekarnye-pressovannye-ohlazhdennye-100-g",
+      "external_id": "1465907",
+      "name": "Дрожжи Саф-Нева хлебопекарные прессованные охлажденные 100 г",
+      "price_text": "Цена за 1 шт.22,90 ₽",
+      "old_price_text": "Цена за 1 шт.22,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0NjU5MDcvb3JpZ2luYWwvMS8yMDI1LTExLTI2JTIwMTIlM0ExOSUzQTE0LjA2Nzk2NyUyQjAwJTNBMDAvMTQ2NTkwN18xLmpwZw==.avif",
+      "card_text": "4,8\n3\nДрожжи Саф-Нева хлебопекарные прессованные охлажденные 100 г\n100 г\nЦена за 1 шт.\n22,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/21133539-krahmal-metro-chef-kukuruznyy-500-g",
+      "external_id": "21133539",
+      "name": "Крахмал METRO Chef кукурузный 500 гБез глютена",
+      "price_text": "Цена за 1 шт.125,00 ₽",
+      "old_price_text": "Цена за 1 шт.125,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxMTMzNTM5L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0E0Ni4zMjEwNDUlMkIwMCUzQTAwLzIxMTMzNTM5XzEuanBn.avif",
+      "card_text": "4,9\n5\nBMPL 5% от 3 шт\nКрахмал METRO Chef кукурузный 500 г\nБез глютена\n500 г\nЦена за 1 шт.\n125,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/94396-razryhlitel-testa-dr-bakers-10-g",
+      "external_id": "94396",
+      "name": "Разрыхлитель теста Dr.Bakers 10 г",
+      "price_text": "Цена за 1 шт.16,69 ₽",
+      "old_price_text": "Цена за 1 шт.16,69 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzk0Mzk2L29yaWdpbmFsLzEvMjAyNS0wNC0xNiUyMDEyJTNBMjklM0EyOC4xNjA3MjElMkIwMCUzQTAwLzk0Mzk2XzEuanBn.avif",
+      "card_text": "5\n4\nBMPL 10% от 3 шт\nРазрыхлитель теста Dr.Bakers 10 г\n10 г\nЦена за 1 шт.\n16,69 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/247181-vanil-nyy-sahar-dr-bakers-15-g-f2e932a",
+      "external_id": "247181",
+      "name": "Ванильный сахар Dr.Bakers 15 г",
+      "price_text": "Цена за 1 шт.52,90 ₽",
+      "old_price_text": "Цена за 1 шт.52,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NzE4MS9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E0OCUzQTQ3LjIwNDg2MyUyQjAwJTNBMDAvMjQ3MTgxXzEuanBn.avif",
+      "card_text": "5\n3\nBMPL 9% от 3 шт\nВанильный сахар Dr.Bakers 15 г\n15 г\nЦена за 1 шт.\n52,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/11071-vanil-nyy-sahar-dr-bakers-8-g-8b72d53",
+      "external_id": "11071",
+      "name": "Ванильный сахар Dr.Bakers 8 г",
+      "price_text": "Цена за 1 шт.11,69 ₽",
+      "old_price_text": "Цена за 1 шт.11,69 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMDcxL29yaWdpbmFsLzEvMjAyNS0xMC0yMiUyMDEwJTNBMDYlM0E1Ny4yMDc3ODQlMkIwMCUzQTAwLzExMDcxXzEuanBn.avif",
+      "card_text": "5\n4\nBMPL 10% от 3 шт\nВанильный сахар Dr.Bakers 8 г\n8 г\nЦена за 1 шт.\n11,69 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15206356-drozhzhi-saf-moment-suhie-bystrodeystvuyuschie-11-g-9d9f451",
+      "external_id": "15206356",
+      "name": "Дрожжи Саф-Момент сухие быстродействующие 11 г",
+      "price_text": "Цена за 1 шт.28,90 ₽",
+      "old_price_text": "Цена за 1 шт.28,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjA2MzU2L29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDE1JTNBNTElM0ExMi44MzMzMTAlMkIwMCUzQTAwLzE1MjA2MzU2XzEuanBn.avif",
+      "card_text": "5\n7\nДрожжи Саф-Момент сухие быстродействующие 11 г\n11 г\nЦена за 1 шт.\n28,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22152175-saharnaya-pudra-metro-chef-300-g-1deaba6",
+      "external_id": "22152175",
+      "name": "Сахарная пудра METRO Chef 300 г",
+      "price_text": "Цена за 1 шт.77,90 ₽",
+      "old_price_text": "Цена за 1 шт.77,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyMTUyMTc1L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDQlM0E0NC42MzcyMTAlMkIwMCUzQTAwLzIyMTUyMTc1XzEuanBn.avif",
+      "card_text": "4,6\n2\nBMPL 9% от 3 шт\nСахарная пудра METRO Chef 300 г\n300 г\nЦена за 1 шт.\n77,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1637019-saharnaya-pudra-haas-250-g-9a27de1",
+      "external_id": "1637019",
+      "name": "Сахарная пудра Haas 250 г",
+      "price_text": "Цена за 1 шт.81,90 ₽",
+      "old_price_text": "Цена за 1 шт.81,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MzcwMTkvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBNTUlM0EzOS42NDAwNzYlMkIwMCUzQTAwLzE2MzcwMTlfMS5qcGc=.avif",
+      "card_text": "5\n4\nBMPL 5% от 3 шт\nСахарная пудра Haas 250 г\n250 г\nЦена за 1 шт.\n81,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22571436-limonnaya-kislota-metro-chef-250-g",
+      "external_id": "22571436",
+      "name": "Лимонная кислота Metro Chef 250 г",
+      "price_text": "Цена за 1 шт.211,00 ₽",
+      "old_price_text": "Цена за 1 шт.211,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyNTcxNDM2L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDglM0EzMC4zMTEwMDYlMkIwMCUzQTAwLzIyNTcxNDM2XzEuanBn.avif",
+      "card_text": "4,2\n1\nЛимонная кислота Metro Chef 250 г\n250 г\nЦена за 1 шт.\n211,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16405867-risovaya-bumaga-sen-soy-premium-100-g",
+      "external_id": "16405867",
+      "name": "Рисовая бумага Sen Soy Premium 100 г",
+      "price_text": "Цена за 1 шт.177,00 ₽",
+      "old_price_text": "Цена за 1 шт.177,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NDA1ODY3L29yaWdpbmFsLzEvMjAyNS0xMS0wMSUyMDA4JTNBMTYlM0EwMi42MTM4MzAlMkIwMCUzQTAwLzE2NDA1ODY3XzEuanBn.avif",
+      "card_text": "4,1\n7\nРисовая бумага Sen Soy Premium 100 г\n100 г\nЦена за 1 шт.\n177,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24575625-suhoe-moloko-metro-chef-26-150-g-6d05976",
+      "external_id": "24575625",
+      "name": "Сухое молоко Metro Chef 26% 150 г",
+      "price_text": "Цена за 1 шт.211,00 ₽",
+      "old_price_text": "Цена за 1 шт.211,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NTc1NjI1L29yaWdpbmFsLzEvMjAyNS0wMi0yNyUyMDA4JTNBNTklM0EwNS43NzY1NTElMkIwMCUzQTAwLzI0NTc1NjI1XzEuanBn.avif",
+      "card_text": "3,7\n3\nBMPL 10% от 3 шт\nСухое молоко Metro Chef 26% 150 г\n150 г\nЦена за 1 шт.\n211,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/11090-vanil-nyy-sahar-raspak-1-kg",
+      "external_id": "11090",
+      "name": "Ванильный сахар Распак 1 кг",
+      "price_text": "Цена за 1 шт.309,00 ₽",
+      "old_price_text": "Цена за 1 шт.309,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMDkwL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTUxJTNBMDYuMTcwMDI2JTJCMDAlM0EwMC8xMTA5MF8xLmpwZw==.avif",
+      "card_text": "мало оценок\n1\nВанильный сахар Распак 1 кг\n1 кг\nЦена за 1 шт.\n309,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22152177-krahmal-kartofel-nyy-metro-chef-500-g",
+      "external_id": "22152177",
+      "name": "Крахмал картофельный Metro Chef 500 г",
+      "price_text": "Цена за 1 шт.171,00 ₽",
+      "old_price_text": "Цена за 1 шт.171,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyMTUyMTc3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0ExNy44MDUwNzklMkIwMCUzQTAwLzIyMTUyMTc3XzEuanBn.avif",
+      "card_text": "BMPL 10% от 3 шт\nКрахмал картофельный Metro Chef 500 г\n500 г\nЦена за 1 шт.\n171,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/27100322-vanilin-dr-bakers-karamel-nyy-2-g-67e524f",
+      "external_id": "27100322",
+      "name": "Ванилин Dr.Bakers карамельный 2 г",
+      "price_text": "Цена за 1 шт.32,90 ₽",
+      "old_price_text": "Цена за 1 шт.32,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MTAwMzIyL29yaWdpbmFsLzEvMjAyNC0wMS0wOVQwOCUzQTE5JTNBMzguNDExMzMzJTJCMDAlM0EwMC8yNzEwMDMyMl8xLmpwZw==.avif",
+      "card_text": "5\n6\nВанилин Dr.Bakers карамельный 2 г\n2 г\nЦена за 1 шт.\n32,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/104484-limonnaya-kislota-dr-bakers-pischevaya-50-g-20ea8fc",
+      "external_id": "104484",
+      "name": "Лимонная кислота Dr.Bakers пищевая 50 г",
+      "price_text": "Цена за 1 шт.82,90 ₽",
+      "old_price_text": "Цена за 1 шт.82,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwNDQ4NC9vcmlnaW5hbC8xLzIwMjQtMDktMTBUMTglM0EzNCUzQTM4LjgwNTE0NyUyQjAwJTNBMDAvMTA0NDg0XzEucG5n.avif",
+      "card_text": "5\n1\nBMPL 10% от 3 шт\nЛимонная кислота Dr.Bakers пищевая 50 г\n50 г\nЦена за 1 шт.\n82,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22571437-vanil-nyy-sahar-metro-chef-1-kg",
+      "external_id": "22571437",
+      "name": "Ванильный сахар Metro Chef 1 кг",
+      "price_text": "Цена за 1 шт.309,00 ₽",
+      "old_price_text": "Цена за 1 шт.309,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyNTcxNDM3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0EyMS4zMTE1MTIlMkIwMCUzQTAwLzIyNTcxNDM3XzEuanBn.avif",
+      "card_text": "3,7\n5\nВанильный сахар Metro Chef 1 кг\n1 кг\nЦена за 1 шт.\n309,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/17946620-drozhzhi-saf-moment-suhie-bystrodeystvuyuschie-dlya-sdoby-12-g-1eb1ff6",
+      "external_id": "17946620",
+      "name": "Дрожжи Саф-Момент сухие быстродействующие для сдобы 12 г",
+      "price_text": "Цена без скидки за 1 шт.28,90 ₽Цена со скидкой за 1 шт.19,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.19,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3OTQ2NjIwL29yaWdpbmFsLzEvMjAyNi0wNC0wNyUyMDE4JTNBMDklM0EyNi40ODU2MDQlMkIwMCUzQTAwLzE3OTQ2NjIwXzEuanBn.jpg",
+      "card_text": "4,9\n4\nСкидка\n-31%\nДрожжи Саф-Момент сухие быстродействующие для сдобы 12 г\n12 г\nЦена без скидки за 1 шт.\n28,90 ₽\nЦена со скидкой за 1 шт.\n19,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22571438-saharnaya-pudra-metro-chef-1-kg-ca54387",
+      "external_id": "22571438",
+      "name": "Сахарная пудра METRO Chef 1 кг",
+      "price_text": "Цена за 1 шт.211,00 ₽",
+      "old_price_text": "Цена за 1 шт.211,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyNTcxNDM4L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDYlM0EzMy45MjA2NDglMkIwMCUzQTAwLzIyNTcxNDM4XzEuanBn.jpg",
+      "card_text": "4,6\n14\nСахарная пудра METRO Chef 1 кг\n1 кг\nЦена за 1 шт.\n211,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/49483-suhoe-moloko-raspak-26-150-g",
+      "external_id": "49483",
+      "name": "Сухое молоко Распак 26% 150 г",
+      "price_text": "Цена за 1 шт.204,00 ₽",
+      "old_price_text": "Цена за 1 шт.204,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ5NDgzL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTM1JTNBMjEuODg0NzA5JTJCMDAlM0EwMC80OTQ4M18xLmpwZw==.jpg",
+      "card_text": "5\n2\nBMPL 10% от 3 шт\nСухое молоко Распак 26% 150 г\n150 г\nЦена за 1 шт.\n204,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/86567-zhelatin-dr-bakers-poroshkovyy-30-g",
+      "external_id": "86567",
+      "name": "Желатин Dr.Bakers порошковый 30 г",
+      "price_text": "Цена за 1 шт.122,00 ₽",
+      "old_price_text": "Цена за 1 шт.122,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg2NTY3L29yaWdpbmFsLzEvMjAyNC0xMC0xMlQxNyUzQTMyJTNBMTUuMzY0MTkzJTJCMDAlM0EwMC84NjU2N18xLnBuZw==.jpg",
+      "card_text": "4,7\n5\nBMPL 11% от 3 шт\nЖелатин Dr.Bakers порошковый 30 г\n30 г\nЦена за 1 шт.\n122,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/272532-soda-bsk-pischevaya-500-g-4cc8038",
+      "external_id": "272532",
+      "name": "Сода БСК пищевая 500 г",
+      "price_text": "Цена за 1 шт.59,90 ₽",
+      "old_price_text": "Цена за 1 шт.59,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MjUzMi9vcmlnaW5hbC8xLzIwMjYtMDQtMjklMjAxNSUzQTUyJTNBNDEuMjU4MTIwJTJCMDAlM0EwMC8yNzI1MzJfMS5qcGc=.jpg",
+      "card_text": "5\n3\nСода БСК пищевая 500 г\n500 г\nЦена за 1 шт.\n59,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/158781-drozhzhi-saf-neva-spirtovye-pressovannye-hlebopekarnye-1-kg",
+      "external_id": "158781",
+      "name": "Дрожжи Саф-Нева Спиртовые прессованные хлебопекарные 1 кг",
+      "price_text": "Цена без скидки за 1 шт.196,00 ₽Цена со скидкой за 1 шт.149,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.149,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1ODc4MS9vcmlnaW5hbC8xLzIwMjYtMDQtMDclMjAxOCUzQTEzJTNBMDIuNDMxNTQyJTJCMDAlM0EwMC8xNTg3ODFfMS5qcGc=.jpg",
+      "card_text": "5\n2\nСкидка\n-24%\nДрожжи Саф-Нева Спиртовые прессованные хлебопекарные 1 кг\n1 кг\nЦена без скидки за 1 шт.\n196,00 ₽\nЦена со скидкой за 1 шт.\n149,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/1465907-drozhzhi-saf-neva-hlebopekarnye-pressovannye-ohlazhdennye-100-g",
+      "external_id": "1465907",
+      "name": "Дрожжи Саф-Нева хлебопекарные прессованные охлажденные 100 г",
+      "price_line": "24,90 ₽ за 100 г",
+      "composition": "Дрожжи хлебопекарные прессованные.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вес": "100.0 г",
+        "Вид дрожжей": "Прессованные",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Бумажный пакет",
+        "Условия хранения": "При температуре 0°С до +4°С",
+        "Срок хранения": "45,0 сут"
+      },
+      "description": "Натуральный продукт с привлекательным дизайном в стиле традиционной русской народной росписи. Стабильное качество.",
+      "collections_line": "В подборках Вид упаковки: Бумажный пакетТип продукта: ДрожжиВид дрожжей: ПрессованныеБренд: Люкс",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0NjU5MDcvb3JpZ2luYWwvMS8yMDI1LTExLTI2JTIwMTIlM0ExOSUzQTE0LjA2Nzk2NyUyQjAwJTNBMDAvMTQ2NTkwN18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ингредиенты для выпечки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/21133539-krahmal-metro-chef-kukuruznyy-500-g",
+      "external_id": "21133539",
+      "name": "Крахмал METRO Chef кукурузный 500 г",
+      "price_line": "125,00 ₽ за 500 г · Без глютена",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вес": "500.0 г",
+        "Вид крахмала": "Кукурузный",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Тип продукта: КрахмалВид крахмала: КукурузныйБренд: METRO ChefВид упаковки: Пакет",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Андрей",
+          "date": "2025-05-31",
+          "text": "Ну для сырников просто лучше любой муки",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2024-03-14",
+          "text": "Присутствует запах",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Константин",
+          "date": "2024-02-10",
+          "text": "Хороший крахмал, хватает надолго",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxMTMzNTM5L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0E0Ni4zMjEwNDUlMkIwMCUzQTAwLzIxMTMzNTM5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ингредиенты для выпечки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/94396-razryhlitel-testa-dr-bakers-10-g",
+      "external_id": "94396",
+      "name": "Разрыхлитель теста Dr.Bakers 10 г",
+      "price_line": "15,29 ₽ за 10 г",
+      "composition": "Дигидропирофосфат натрия регулятор кислотности, гидрокарбонат натрия разрыхлитель, кукурузный крахмал.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вес": "10.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Саше",
+        "Примечание к составу": "Может содержать следы молока, глютена, сои, яиц и орехов.",
+        "Условия хранения": "При температуре не выше +23°С",
+        "Срок хранения": "18,0 мес"
+      },
+      "description": "Разрыхлитель теста Dr.Oetker помогает хозяйкам придавать тесту объем, пышность и равномерную пористую структуру. Разрыхлитель теста в отличие от соды не оставляет запаха или привкуса. 1 упаковка 10 г рассчитана на 500 г муки.",
+      "collections_line": "В подборках Вид упаковки: СашеТип продукта: Разрыхлитель тестаБренд: Dr.Bakers",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzk0Mzk2L29yaWdpbmFsLzEvMjAyNS0wNC0xNiUyMDEyJTNBMjklM0EyOC4xNjA3MjElMkIwMCUzQTAwLzk0Mzk2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ингредиенты для выпечки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/247181-vanil-nyy-sahar-dr-bakers-15-g-f2e932a",
+      "external_id": "247181",
+      "name": "Ванильный сахар Dr.Bakers 15 г",
+      "price_line": "56,90 ₽ за 15 г",
+      "composition": "Сахар, ванильные стручки молотые, экстракт ванили.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Ароматизированный сахар",
+        "Вкус": "Ваниль",
+        "Вес": "15.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Саше",
+        "Условия хранения": "При температуре не выше +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "2,0 г"
+      },
+      "description": "Сахар с натуральной ванилью Dr.Oetker — это абсолютно натуральный продукт (сахар и молотые стручки ванили). Сахар с натуральной ванилью придаст вашей выпечке и десертам нежнейший аромат ванили, который никого не оставит равнодушным!",
+      "collections_line": "В подборках Вид упаковки: СашеТип продукта: Ароматизированный сахарБренд: Dr. Oetker",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Лилия",
+          "date": "2024-05-08",
+          "text": "Самый вкусный сахар с натуральной ванилью!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алексей",
+          "date": "2023-11-04",
+          "text": "Сырники ем только с этим сахаром",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2023-01-25",
+          "text": "Хотела бы реабилитировать данный сахар. Минусует человек, который привык к резкому и сильному запаху химозного ванилина. Этот сахар идет с добавлением пудры из стручков ванили. Икру ( зерна ) ванили используют для производства других продуктов. А стручки сушат, перемалывают и смешивают с сахаром. И да, запах очень слабый. Но кто использует экстракт ванили, ванильную пасту ( натуральные ) знают, что ждать от этих продуктов сильного аромата не стоит. Натуральный аромат очень нежный, ненавязчивый. Поэтому не ждите от этого сахара такого же аромата, как от ванилина или ванильного сахара, изготовленного из химического сырья. И почитайте из переработки какого продукта производится ванилин. В бисквитах этот сахар идеален. Для крема лучше использовать экстракт ванили. Всем удачных покупок!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NzE4MS9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E0OCUzQTQ3LjIwNDg2MyUyQjAwJTNBMDAvMjQ3MTgxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ингредиенты для выпечки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/11071-vanil-nyy-sahar-dr-bakers-8-g-8b72d53",
+      "external_id": "11071",
+      "name": "Ванильный сахар Dr.Bakers 8 г",
+      "price_line": "11,29 ₽ за 8 г",
+      "composition": "Сахар,ароматизатор.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Ароматизированный сахар",
+        "Вкус": "Ваниль",
+        "Вес": "8.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Саше",
+        "Примечание к составу": "Может содержать следы молока, глютена, сои, яиц, кунжута и орехов.",
+        "Условия хранения": "При температуре не выше +23°С",
+        "Срок хранения": "3,0 г"
+      },
+      "description": "Ваниль — самый волнующий из кондитерских ароматов. Ванильный сахар Dr. Bakers придаст выпечке легкий и нежный аромат. Неизменное качество с 1894 года. Пакетик рассчитан ровно на 500 г муки или 0,5 л молока.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMDcxL29yaWdpbmFsLzEvMjAyNS0xMC0yMiUyMDEwJTNBMDYlM0E1Ny4yMDc3ODQlMkIwMCUzQTAwLzExMDcxXzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15206356-drozhzhi-saf-moment-suhie-bystrodeystvuyuschie-11-g-9d9f451",
+      "external_id": "15206356",
+      "name": "Дрожжи Саф-Момент сухие быстродействующие 11 г",
+      "price_line": "28,90 ₽ за 11 г",
+      "composition": "Дрожжи (Saccharomyces cerevisiae), эмульгатор (сорбитан моностеарат).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вес": "11.0 г",
+        "Вид дрожжей": "Сухие быстродействующие",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Саше",
+        "Условия хранения": "В сухом прохладном месте",
+        "Срок хранения": "2,0 г",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре 0°С до +6°С",
+        "Срок хранения 2": "7 сут"
+      },
+      "description": "Самая узнаваемая марка среди домохозяек: спонтанное знание марки более 90%! Всегда первоклассное тесто. Удобство в использовании. 1 кг муки 1 пакетик дрожжей",
+      "collections_line": "В подборках Вид упаковки: СашеТип продукта: ДрожжиВид дрожжей: Сухие быстродействующиеБренд: Саф-Момент",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjA2MzU2L29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDE1JTNBNTElM0ExMi44MzMzMTAlMkIwMCUzQTAwLzE1MjA2MzU2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ингредиенты для выпечки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22152175-saharnaya-pudra-metro-chef-300-g-1deaba6",
+      "external_id": "22152175",
+      "name": "Сахарная пудра METRO Chef 300 г",
+      "price_line": "77,90 ₽ за 300 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вес": "300.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "возможно наличие следов яичного порошка, горчичного порошка, глютена и сухого молока",
+        "Условия хранения": "при температуре от 0°С до +25°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Пудра сахарная одинаково часто выступает и в роли ингредиента, и в роли украшения. Мелкий, перетертый в пыль сахар выгодно отличается от своей крупнокристаллической формы лучшей растворимостью, пудра не делает кремы тяжелыми, в отличие от обычного сахара, но при этом не дает белкам насытиться кислородом, как в меренгах. Для некоторых рецептов используют как сахар, так и сахарную пудру (например, в сиропах). Не стоит забывать и про декоративную значимость сахарной пудры: ей посыпают кексы, сдобу и десерты для украшения.",
+      "collections_line": "В подборках Бренд: METRO ChefВид упаковки: ПакетТип продукта: Сахарная пудра",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "алла",
+          "date": "2025-08-28",
+          "text": "Отвратительная пудра. Вся в комках.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2023-01-26",
+          "text": "Отличная пудра,для айсинга отлично!!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyMTUyMTc1L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDQlM0E0NC42MzcyMTAlMkIwMCUzQTAwLzIyMTUyMTc1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ингредиенты для выпечки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1637019-saharnaya-pudra-haas-250-g-9a27de1",
+      "external_id": "1637019",
+      "name": "Сахарная пудра Haas 250 г",
+      "price_line": "71,99 ₽ за 250 г",
+      "composition": "Сахар, антислеживающий агент: кукурузный крахмал(3%).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вес": "250.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +5°С до +25°С и относительной влажности воздуха не более 70%",
+        "Срок хранения": "2 г",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +5°С до +25°С",
+        "Срок хранения 2": "1 мес"
+      },
+      "description": "Сахарная пудра Хаас идеально подходит для: украшения десертов и выпечки, создания глазури для пасхальных куличей, пряников и кексов, приготовления белкового или сливочного крема для тортов.",
+      "collections_line": "В подборках Бренд: HaasВид упаковки: ПакетТип продукта: Сахарная пудра",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Эмма",
+          "date": "2025-05-17",
+          "text": "Проверенное годами качество",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дарья",
+          "date": "2024-02-11",
+          "text": "Для меренги и крем чиза отлично подходит. Граммовка соответствует",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2024-02-10",
+          "text": "Самая лучшая сахарная пудра, особенно для кондитеров и бюджетная цена.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MzcwMTkvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBNTUlM0EzOS42NDAwNzYlMkIwMCUzQTAwLzE2MzcwMTlfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ингредиенты для выпечки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22571436-limonnaya-kislota-metro-chef-250-g",
+      "external_id": "22571436",
+      "name": "Лимонная кислота Metro Chef 250 г",
+      "price_line": "209,00 ₽ за 250 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вес": "250.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше +20°С и относительной влажности воздуха не более 70%",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: ПакетТип продукта: Лимонная кислотаБренд: METRO Chef",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 1,
+        "best_rating": 1,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Надежда",
+          "date": "2023-09-09",
+          "text": "Это какой то порошок. Использовала в чайнике и ничего не отошло, но сразу стал налет из белого порошка, причем большим толстым слоем. От настоящей лимонки сразу все отходит, здесь же все вспенилось и толстый слой белого порошка на накипи появился. Порошок по ощущениям при отмывании напоминает силикагель, мягкий и его надо счищать и он как мыло размазываться по всем стенкам. А при настоящей лимонной кислоте, можно просто вылить и промыть чайник и он чистый. Это не настоящая лимонная кислота!!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyNTcxNDM2L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDglM0EzMC4zMTEwMDYlMkIwMCUzQTAwLzIyNTcxNDM2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ингредиенты для выпечки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16405867-risovaya-bumaga-sen-soy-premium-100-g",
+      "external_id": "16405867",
+      "name": "Рисовая бумага Sen Soy Premium 100 г",
+      "price_line": "162,00 ₽ за 100 г",
+      "composition": "Рисовая мука, соль, вода.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вес": "100.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +1°С до +25°С",
+        "Срок хранения": "2 г"
+      },
+      "description": "Рисовая бумага — это продукт, который обязательно полюбится ценителям восточной кухни. Рисовая бумага напоминает русский блинчик, в который заворачивают начинку. Но вместе с тем это тонкое полупрозрачное тесто, состоящее всего лишь из риса и воды. Этот уникальный диетический продукт не содержит жиров и сахара.",
+      "collections_line": "В подборках Бренд: Sen SoyВид упаковки: ПакетТип продукта: Рисовая бумага",
+      "reviews_summary": {
+        "rating_value": 4.1,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Олеся",
+          "date": "2026-02-26",
+          "text": "Бумага вся сломана",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Диана",
+          "date": "2025-12-28",
+          "text": "Спринг роллы вышли замечательные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александра",
+          "date": "2024-08-14",
+          "text": "Нормальная бумага,только попадаются поломаные листы",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NDA1ODY3L29yaWdpbmFsLzEvMjAyNS0xMS0wMSUyMDA4JTNBMTYlM0EwMi42MTM4MzAlMkIwMCUzQTAwLzE2NDA1ODY3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ингредиенты для выпечки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24575625-suhoe-moloko-metro-chef-26-150-g-6d05976",
+      "external_id": "24575625",
+      "name": "Сухое молоко Metro Chef 26% 150 г",
+      "price_line": "196,00 ₽ за 150 г",
+      "composition": "Молоко сухое цельное.",
+      "general_info": {
+        "Особенности состава": "Из цельного молока",
+        "Вкус": "Без вкусовых добавок",
+        "Тип сырья": "Коровье",
+        "Вид упаковки": "Пластиковый пакет",
+        "Тип продукта": "Сухое молоко",
+        "Жирность": "26 %",
+        "Количество в упаковке": "1 шт",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вес": "150.0 г",
+        "Примечание к составу": "Возможно наличие следов яичного порошка, горчичного порошка, глютена.",
+        "Условия хранения": "При температуре от 0°С до +20°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Молоко сухое цельное, 150г — это удобный продукт, который приятно иметь под рукой. Сухое молоко выполняет такие же функции, как обыкновенное, но оно дольше хранится во вскрытом виде, и концентрацию и густоту можно регулировать, просто изменяя пропорции ингредиента и воды. Сухое молоко широко применяется в приготовлении смесей кофе, в приготовлении супов, каш, соусов и кремов. Хорошо себя проявляет продукт в выпечке и кондитерском деле.",
+      "collections_line": "В подборках Вид упаковки: ПакетТип продукта: Сухое молокоБренд: METRO Chef",
+      "reviews_summary": {
+        "rating_value": 3.7,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2025-05-17",
+          "text": "Невкусное, горчит",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-03",
+          "text": "Вкусное! Добавила в кашу, никто из семьи не догадался, что из сухого. Нету привкуса сухого молока и детской смеси (как у других производителей)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2024-04-27",
+          "text": "Молоко не растворяется, плавает комками. Безвкусное. Остальные продукты данной марки всегда на высоте, неприятно удивиласть",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NTc1NjI1L29yaWdpbmFsLzEvMjAyNS0wMi0yNyUyMDA4JTNBNTklM0EwNS43NzY1NTElMkIwMCUzQTAwLzI0NTc1NjI1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ингредиенты для выпечки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/11090-vanil-nyy-sahar-raspak-1-kg",
+      "external_id": "11090",
+      "name": "Ванильный сахар Распак 1 кг",
+      "price_line": "309,00 ₽ за 1 кг",
+      "composition": "Сахар-песок, ароматизатор ванилин идентичный натуральному.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Ароматизированный сахар",
+        "Вкус": "Ваниль",
+        "Вес": "1.0 кг",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше +25°С",
+        "Срок хранения": "2 г"
+      },
+      "description": "Предприятие Распак, основанное в 1994 году, является московским производителем товаров бакалейной и соусной группы. ООО Распак был одним из первых производителей в России, применивших полноцветную полимерную упаковку, для фасовки продуктов бакалейной группы. На сегодняшний день ассортиментный перечень продукции собственного производства, выпускаемой под торговыми марками компании, не ограничен бакалейной группой и насчитывает более 250 наименований.",
+      "collections_line": "В подборках Бренд: РаспакВид упаковки: ПакетТип продукта: Ароматизированный сахар",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ангелина",
+          "date": "2023-10-16",
+          "text": "Используем этот сахар в кофейне для какао и рафа, заметила что недавно изменился цвет, но на вкус вроде всё так же вкусно, но соглашусь с плохим отзывом не особо пахнет ванилью",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMDkwL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTUxJTNBMDYuMTcwMDI2JTJCMDAlM0EwMC8xMTA5MF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ингредиенты для выпечки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22152177-krahmal-kartofel-nyy-metro-chef-500-g",
+      "external_id": "22152177",
+      "name": "Крахмал картофельный Metro Chef 500 г",
+      "price_line": "171,00 ₽ за 500 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вес": "500.0 г",
+        "Вид крахмала": "Картофельный",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Возможно наличие следов яичного порошка, горчичного порошка, глютена и сухого молока.",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "2 г"
+      },
+      "description": "Картофельный крахмал высший сорт предназначен для напитков и соусов, которым необходимо придать плотности и густоты. Картофельный крахмал — ингредиент, который, в отличие от крахмала кукурузного, дает большое количество клейстера, а также немного изменяет вкус и аромат блюда. Благодаря своей структуре и соотношению полисахаридов картофельный крахмал хорош для придания блюдам густой плотной текстуры. Он делает блюда более обволакивающими и менее текучими. Такой крахмал идеально подходит для приготовления соусов, глазури и песочного теста.",
+      "collections_line": "В подборках Вид упаковки: ПакетТип продукта: КрахмалВид крахмала: КартофельныйБренд: METRO Chef",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyMTUyMTc3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0ExNy44MDUwNzklMkIwMCUzQTAwLzIyMTUyMTc3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ингредиенты для выпечки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/27100322-vanilin-dr-bakers-karamel-nyy-2-g-67e524f",
+      "external_id": "27100322",
+      "name": "Ванилин Dr.Bakers карамельный 2 г",
+      "price_line": "34,90 ₽ за 2 г",
+      "composition": "Вещества вкусоароматические, вещества вкусоароматические натуральные, ванилин, карамельный сироп, этилванилин.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Ванилин",
+        "Вкус": "Ваниль",
+        "Вес": "2.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Саше",
+        "Условия хранения": "При температуре от +5℃ до +25℃",
+        "Срок хранения": "1 г"
+      },
+      "description": "Абсолютная инновация в мире ароматизаторов! «Карамельный ванилин» от Dr.Bakers поможет привычной выпечке заиграть по-новому, добавив ей приятный и такой любимый аромат карамели! Новинка идеально подходит для десертов, выпечки, кремов и напитков. Удобное и быстрое применение — просто добавьте ванилин на этапе смешивания ингредиентов и получите настоящее удовольствие от результата. Страна производитель: Россия.",
+      "collections_line": "В подборках Вид упаковки: СашеТип продукта: ВанилинБренд: Dr.Bakers",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Роман",
+          "date": "2025-10-06",
+          "text": "Приятный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Виктория",
+          "date": "2024-07-08",
+          "text": "Очень понравился, добавляю в бисквиты вкус и аромат просто супер",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Лилиана",
+          "date": "2024-05-06",
+          "text": "Очень ароматный! Особенно приятен в кексах и в яблочном пироге :)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MTAwMzIyL29yaWdpbmFsLzEvMjAyNC0wMS0wOVQwOCUzQTE5JTNBMzguNDExMzMzJTJCMDAlM0EwMC8yNzEwMDMyMl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ингредиенты для выпечки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/104484-limonnaya-kislota-dr-bakers-pischevaya-50-g-20ea8fc",
+      "external_id": "104484",
+      "name": "Лимонная кислота Dr.Bakers пищевая 50 г",
+      "price_line": "79,90 ₽ за 50 г",
+      "composition": "Лимонная кислота.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вес": "50.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Саше",
+        "Условия хранения": "При температуре не выше +25°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "1,0 г"
+      },
+      "description": "Используется при приготовлении кондитерских изделий, компотов, безалкогольных напитков, некоторых супов и соусов, а также при консервировании. Обладает резким и острым вкусом, а также отсутствием запаха.",
+      "collections_line": "В подборках Тип продукта: Лимонная кислотаБренд: Dr.BakersВид упаковки: Саше",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2024-06-20",
+          "text": "Кислота огонь!Здорово чайник очистила!)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwNDQ4NC9vcmlnaW5hbC8xLzIwMjQtMDktMTBUMTglM0EzNCUzQTM4LjgwNTE0NyUyQjAwJTNBMDAvMTA0NDg0XzEucG5n"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ингредиенты для выпечки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22571437-vanil-nyy-sahar-metro-chef-1-kg",
+      "external_id": "22571437",
+      "name": "Ванильный сахар Metro Chef 1 кг",
+      "price_line": "309,00 ₽ за 1 кг",
+      "composition": "Сахар, ароматизаторы, измельченная ваниль (сорт Бурбон).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Ароматизированный сахар",
+        "Вкус": "Ваниль",
+        "Вес": "1.0 кг",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от 0°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "18 мес"
+      },
+      "description": "Ванильный сахар стал уже традиционным ингредиентом кондитеров и кулинаров. Помимо сладости он придает выпечке, сладостям и десертам нежный аромат цветущей ванили. Этот ингредиент добавляют в кремовые десерты (например, тирамису), в торты, блинчики, панкейки, печенье, безе, кексы, пироги и напитки. Добавьте немного ванильного сахара в чай, кофе или какао, и привычный напиток раскроется совершенно по-новому. Ванильный сахар METRO Chef в большой упаковке 1 кг подарит широкое поле для экспериментов с этим невероятно ароматным ингредиентом.",
+      "collections_line": "В подборках Бренд: METRO ChefВид упаковки: ПакетТип продукта: Ароматизированный сахар",
+      "reviews_summary": {
+        "rating_value": 3.7,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2025-07-04",
+          "text": "Покупаем. Нравится.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Роман",
+          "date": "2025-06-12",
+          "text": "Покупаем уже не первый год, ни разу не горчил",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2024-10-24",
+          "text": "Сахар испоьзую и в выпечке и с чаем. Приятный вкус.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyNTcxNDM3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0EyMS4zMTE1MTIlMkIwMCUzQTAwLzIyNTcxNDM3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ингредиенты для выпечки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/17946620-drozhzhi-saf-moment-suhie-bystrodeystvuyuschie-dlya-sdoby-12-g-1eb1ff6",
+      "external_id": "17946620",
+      "name": "Дрожжи Саф-Момент сухие быстродействующие для сдобы 12 г",
+      "price_line": "19,90 ₽ за 12 г",
+      "composition": "Дрожжи (saccharomyces cerevisiae), комплексная пищевая добавка улучшитель хлебопекарный сдоба (дезактивированные дрожжи, антиокислитель (аскорбиновая кислота), ферменты (амилазы и гемицеллюлазы)), ароматизатор (ванилин), краситель (бета-каротин), эмульгатор (сорбитан моностеарат).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вес": "12.0 г",
+        "Вид дрожжей": "Сухие быстродействующие",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Саше",
+        "Примечание к составу": "Продукт может содержать следы сои и глютена.",
+        "Условия хранения": "В сухом месте",
+        "Срок хранения": "18,0 мес"
+      },
+      "description": "Мечтаете о выпечке, как из пекарни? Саф-Момент для сдобы приблизят вас к этой мечте! Они гарантируют ароматное, пышное тесто с красивой и равномерной золотистой корочкой благодаря особому штамму дрожжей. Кроме того, в состав добавлены бета-каротин и кондитерский ванилин, которые придают сдобе неповторимый аромат, потрясающий вкус и аппетитный внешний вид. Еще одним плюсом этих уникальных дрожжей является удобство и простота в использовании. Тесто с ними подходит гораздо быстрей. Это идеальный вариант для пирогов, куличей, кексов, сдобных булочек и другой домашней выпечки.",
+      "collections_line": "В подборках Вид упаковки: СашеТип продукта: ДрожжиВид дрожжей: Сухие быстродействующиеБренд: Саф-Момент",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2024-08-18",
+          "text": "Хорошие дрожжи",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2024-08-14",
+          "text": "Дрожжи хороши. Но они с ванилином…. Не заметила сразу",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Настя",
+          "date": "2023-12-28",
+          "text": "Самые лучшие дрожжи 🫶🏼",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3OTQ2NjIwL29yaWdpbmFsLzEvMjAyNi0wNC0wNyUyMDE4JTNBMDklM0EyNi40ODU2MDQlMkIwMCUzQTAwLzE3OTQ2NjIwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ингредиенты для выпечки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22571438-saharnaya-pudra-metro-chef-1-kg-ca54387",
+      "external_id": "22571438",
+      "name": "Сахарная пудра METRO Chef 1 кг",
+      "price_line": "209,00 ₽ за 1 кг",
+      "composition": "Сахар белый. кукурузный крахмал (3%).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вес": "1.0 кг",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от 0°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "2 г"
+      },
+      "description": "Сахарная пудра одинаково часто выступает и в роли ингредиента, и в роли украшения. Мелкий, перетертый в пыль сахар выгодно отличается от своей крупнокристаллической формы. Пудра не делает кремы тяжелыми, в отличие от обычного сахара, но при этом не дает белкам насытиться кислородом, как в меренгах. Не стоит забывать и про декоративную значимость сахарной пудры: ей посыпают кексы, сдобу и десерты для украшения. Особенно красиво выходит пудра, насыпанная через трафареты и формы. Сахарная пудра METRO Chef в большой упаковке 1 кг позволит раскрыть весь кондитерский и декоративный потенциал этого продукта.",
+      "collections_line": "В подборках Бренд: METRO ChefВид упаковки: ПакетТип продукта: Сахарная пудра",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 14,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2025-05-27",
+          "text": "Для меренгового рулета не подходит из-за имеющегося крахмала. Рулет не получился. С другой пудрой делала, все ок.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Жанна",
+          "date": "2024-07-05",
+          "text": "Очень хорошая пудра, помол мелкий.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Нелли",
+          "date": "2024-03-23",
+          "text": "Большой объём и низкая цена",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyNTcxNDM4L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDYlM0EzMy45MjA2NDglMkIwMCUzQTAwLzIyNTcxNDM4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ингредиенты для выпечки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/49483-suhoe-moloko-raspak-26-150-g",
+      "external_id": "49483",
+      "name": "Сухое молоко Распак 26% 150 г",
+      "price_line": "204,00 ₽ за 150 г",
+      "composition": "Коровье молоко.",
+      "general_info": {
+        "Количество в упаковке": "1 шт",
+        "Тип сырья": "Коровье",
+        "Категория продукта": "Постный продукт",
+        "Жирность": "26 %",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Особенности состава": "Из цельного молока, БЗМЖ",
+        "Вид упаковки": "Пластиковый пакет",
+        "Тип продукта": "Сухое молоко",
+        "Вкус": "Без вкусовых добавок",
+        "Вес": "150.0 г",
+        "Условия хранения": "При температуре от +0°C до +10°С и относительной влажности воздуха не более 85%.",
+        "Срок хранения": "1,0 г"
+      },
+      "description": "Молоко сухое цельное с массовой долей жирности 26% очень удобно в приготовлении таких блюд, как молочные каши, омлет, соусы, выпечка. Рекомендуется использовать сухое молоко также для разведения детской смеси: оно наименее аллергенно и его не нужно кипятить, ведь оно прошло обработку высокой температурой.",
+      "collections_line": "В подборках Тип продукта: Сухое молокоБренд: РаспакВид упаковки: Пакет",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2024-11-02",
+          "text": "Вкус тот самый. Разводится хорошо",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2022-06-06",
+          "text": "Рекомендую. Особенно у кого дети. Всегда под рукой свежее для каш и для выпечки",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ5NDgzL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTM1JTNBMjEuODg0NzA5JTJCMDAlM0EwMC80OTQ4M18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ингредиенты для выпечки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/86567-zhelatin-dr-bakers-poroshkovyy-30-g",
+      "external_id": "86567",
+      "name": "Желатин Dr.Bakers порошковый 30 г",
+      "price_line": "119,00 ₽ за 30 г",
+      "composition": "Желатин пищевой быстрорастворимый.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вес": "30.0 г",
+        "Вид желатина": "Порошковый",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Саше",
+        "Примечание к составу": "Может содержать следы молока, глютена, сои, яиц, кунжута и орехов.",
+        "Условия хранения": "При температуре не выше +23°С",
+        "Срок хранения": "1080 сут"
+      },
+      "description": "Желатин Dr.Bakers отлично подходит для приготовления не только мясных и рыбных блюд, но и десертов. Он не меняет аромата и вкуса блюд. Обладает отличными желирующими свойствами: желе получается плотным и прозрачным. Студни и десерты быстро застывают и долго сохраняют форму.",
+      "collections_line": "В подборках Вид упаковки: СашеТип продукта: ЖелатинВид желатина: ПорошковыйБренд: Dr.Bakers",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Анна",
+          "date": "2025-12-02",
+          "text": "Отличный, всегда беру его на муссы в торты",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Екатерина",
+          "date": "2024-01-20",
+          "text": "Очень хороший желатин",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дмитрий",
+          "date": "2023-09-14",
+          "text": "Вместо 2х пакетиков по 30г положили 2 пакетика по 10г",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg2NTY3L29yaWdpbmFsLzEvMjAyNC0xMC0xMlQxNyUzQTMyJTNBMTUuMzY0MTkzJTJCMDAlM0EwMC84NjU2N18xLnBuZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ингредиенты для выпечки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/272532-soda-bsk-pischevaya-500-g-4cc8038",
+      "external_id": "272532",
+      "name": "Сода БСК пищевая 500 г",
+      "price_line": "46,99 ₽ за 500 г",
+      "composition": "Сода пищевая.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вес": "500.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "При температуре не выше +25°С",
+        "Срок хранения": "3 г"
+      },
+      "description": "Пищевая сода — мелкокристаллический порошок белого цвета, имеющий кисловато-мыльный вкус, вступающий в реакцию с кислотами.",
+      "collections_line": "В подборках Бренд: БСКВид упаковки: КартоннаяТип продукта: Сода",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MjUzMi9vcmlnaW5hbC8xLzIwMjYtMDQtMjklMjAxNSUzQTUyJTNBNDEuMjU4MTIwJTJCMDAlM0EwMC8yNzI1MzJfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ингредиенты для выпечки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/158781-drozhzhi-saf-neva-spirtovye-pressovannye-hlebopekarnye-1-kg",
+      "external_id": "158781",
+      "name": "Дрожжи Саф-Нева Спиртовые прессованные хлебопекарные 1 кг",
+      "price_line": "149,00 ₽ за 1 кг",
+      "composition": "Дрожжи (Saccharomyces cerevisiae).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вес": "1.0 кг",
+        "Вид дрожжей": "Спиртовые",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Бумажный пакет",
+        "Условия хранения": "При температуре 0°С до +4°С",
+        "Срок хранения": "3 мес"
+      },
+      "description": "Дрожжи Спиртовые хорошо подходят для изготовления традиционных домашних напитков, таких как пиво и квас. Также они могут использоваться для любых видов выпечки. Благодаря удобству хранения и применения, экономичной упаковке и доступной цене Спиртовые очень популярны. В дизайне этикетки отражено главное назначение продукта.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1ODc4MS9vcmlnaW5hbC8xLzIwMjYtMDQtMDclMjAxOCUzQTEzJTNBMDIuNDMxNTQyJTJCMDAlM0EwMC8xNTg3ODFfMS5qcGc="
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

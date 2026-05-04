@@ -1,0 +1,237 @@
+[2026-04-30T19:55:09.407870+00:00] run=1 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-04-30T19:55:11.800137+00:00] run=1 restart=0 runner_exit_code=2
+[2026-04-30T19:55:11.800137+00:00] all sections done by index: C:\github\0. Main\SmartFood\kuper_all_details_index.json
+[2026-04-30T19:55:57.364348+00:00] run=1 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-04-30T19:57:21.973058+00:00] run=1 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-04-30T20:17:40.774768+00:00] run=1 restart=0 runner_exit_code=0
+[2026-04-30T20:18:25.784349+00:00] run=2 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-04-30T20:19:26.973550+00:00] run=2 restart=0 runner_exit_code=0
+[2026-04-30T20:20:11.996743+00:00] run=3 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-04-30T20:21:09.903354+00:00] run=3 restart=0 runner_exit_code=0
+[2026-04-30T20:21:54.920736+00:00] run=4 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-04-30T20:22:53.376602+00:00] run=4 restart=0 runner_exit_code=0
+[2026-04-30T20:23:38.395966+00:00] run=5 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-04-30T20:24:40.251662+00:00] run=5 restart=0 runner_exit_code=0
+[2026-04-30T20:25:25.261381+00:00] run=6 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-04-30T20:26:28.402869+00:00] run=6 restart=0 runner_exit_code=0
+[2026-04-30T20:27:13.414219+00:00] run=7 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-04-30T20:28:14.538336+00:00] run=7 restart=0 runner_exit_code=0
+[2026-04-30T20:28:59.551888+00:00] run=8 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-04-30T20:30:02.094995+00:00] run=8 restart=0 runner_exit_code=0
+[2026-04-30T20:30:47.114851+00:00] run=9 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-04-30T20:31:45.723079+00:00] run=9 restart=0 runner_exit_code=0
+[2026-04-30T20:32:30.740843+00:00] run=10 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-04-30T20:33:28.476643+00:00] run=10 restart=0 runner_exit_code=0
+[2026-04-30T20:34:13.491509+00:00] run=11 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-04-30T20:35:11.897493+00:00] run=11 restart=0 runner_exit_code=0
+[2026-04-30T20:35:56.922101+00:00] run=12 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-04-30T20:36:54.830883+00:00] run=12 restart=0 runner_exit_code=0
+[2026-04-30T20:37:39.840835+00:00] run=13 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-04-30T20:38:38.408958+00:00] run=13 restart=0 runner_exit_code=0
+[2026-04-30T20:39:23.423476+00:00] run=14 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-04-30T20:40:20.789086+00:00] run=14 restart=0 runner_exit_code=0
+[2026-04-30T20:41:05.810097+00:00] run=15 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-04-30T20:42:03.778922+00:00] run=15 restart=0 runner_exit_code=0
+[2026-04-30T20:42:48.793532+00:00] run=16 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-04-30T20:43:46.835526+00:00] run=16 restart=0 runner_exit_code=0
+[2026-04-30T20:44:31.849528+00:00] run=17 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-04-30T20:45:29.755052+00:00] run=17 restart=0 runner_exit_code=0
+[2026-04-30T20:46:14.778316+00:00] run=18 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-04-30T20:47:12.641317+00:00] run=18 restart=0 runner_exit_code=0
+[2026-04-30T20:47:57.659739+00:00] run=19 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-04-30T20:48:55.570429+00:00] run=19 restart=0 runner_exit_code=0
+[2026-04-30T20:49:40.589940+00:00] run=20 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-04-30T20:50:40.244887+00:00] run=20 restart=0 runner_exit_code=0
+[2026-04-30T20:51:25.255908+00:00] run=21 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-04-30T20:54:08.711243+00:00] run=1 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-01T09:49:47.413095+00:00] run=1 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-01T10:22:46.718775+00:00] run=1 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-01T19:58:46.817011+00:00] run=1 restart=0 runner_exit_code=0
+[2026-05-01T19:59:31.831625+00:00] run=2 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-01T20:02:15.932868+00:00] run=2 restart=0 runner_exit_code=0
+[2026-05-01T20:03:00.945306+00:00] run=3 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-01T20:05:42.144179+00:00] run=3 restart=0 runner_exit_code=0
+[2026-05-01T20:06:27.156459+00:00] run=4 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-01T20:09:02.094280+00:00] run=4 restart=0 runner_exit_code=0
+[2026-05-01T20:09:47.108570+00:00] run=5 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-01T20:12:22.207893+00:00] run=5 restart=0 runner_exit_code=0
+[2026-05-01T20:13:07.220168+00:00] run=6 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-01T20:15:45.140428+00:00] run=6 restart=0 runner_exit_code=0
+[2026-05-01T20:16:30.151731+00:00] run=7 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-01T20:19:06.324155+00:00] run=7 restart=0 runner_exit_code=0
+[2026-05-01T20:19:51.341285+00:00] run=8 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-01T20:22:37.642672+00:00] run=8 restart=0 runner_exit_code=0
+[2026-05-01T20:23:22.652038+00:00] run=9 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-01T20:25:57.613041+00:00] run=9 restart=0 runner_exit_code=0
+[2026-05-01T20:26:42.636765+00:00] run=10 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-01T20:29:25.535185+00:00] run=10 restart=0 runner_exit_code=0
+[2026-05-01T20:30:10.549360+00:00] run=11 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-01T20:32:53.154988+00:00] run=11 restart=0 runner_exit_code=0
+[2026-05-01T20:33:38.174047+00:00] run=12 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-01T20:36:25.716780+00:00] run=12 restart=0 runner_exit_code=0
+[2026-05-01T20:37:10.729262+00:00] run=13 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-01T20:39:54.943750+00:00] run=13 restart=0 runner_exit_code=0
+[2026-05-01T20:40:39.964713+00:00] run=14 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-01T20:43:22.798450+00:00] run=14 restart=0 runner_exit_code=0
+[2026-05-01T20:44:07.810318+00:00] run=15 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-01T20:46:51.402284+00:00] run=15 restart=0 runner_exit_code=0
+[2026-05-01T20:47:36.416978+00:00] run=16 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-01T20:50:21.571299+00:00] run=16 restart=0 runner_exit_code=0
+[2026-05-01T20:51:06.582420+00:00] run=17 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-01T20:54:02.937500+00:00] run=17 restart=0 runner_exit_code=0
+[2026-05-01T20:54:47.950449+00:00] run=18 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-01T20:57:28.771985+00:00] run=18 restart=0 runner_exit_code=0
+[2026-05-01T20:58:13.795706+00:00] run=19 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-01T21:00:54.561174+00:00] run=19 restart=0 runner_exit_code=0
+[2026-05-01T21:01:39.572589+00:00] run=20 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-01T21:04:19.931682+00:00] run=20 restart=0 runner_exit_code=0
+[2026-05-01T21:05:04.943912+00:00] run=21 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-01T21:08:00.269999+00:00] run=21 restart=0 runner_exit_code=0
+[2026-05-01T21:08:45.283122+00:00] run=22 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-01T21:11:46.867872+00:00] run=22 restart=0 runner_exit_code=0
+[2026-05-01T21:12:31.879236+00:00] run=23 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-01T21:15:23.057614+00:00] run=23 restart=0 runner_exit_code=0
+[2026-05-01T21:16:08.077162+00:00] run=24 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-01T21:18:58.285079+00:00] run=24 restart=0 runner_exit_code=0
+[2026-05-01T21:19:43.308592+00:00] run=25 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-01T21:22:29.134657+00:00] run=25 restart=0 runner_exit_code=0
+[2026-05-01T21:23:14.147556+00:00] run=26 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T05:51:22.313828+00:00] run=26 restart=0 runner_exit_code=0
+[2026-05-02T05:52:07.337600+00:00] run=27 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T05:54:52.617968+00:00] run=27 restart=0 runner_exit_code=0
+[2026-05-02T05:55:37.637701+00:00] run=28 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T05:58:22.026822+00:00] run=28 restart=0 runner_exit_code=0
+[2026-05-02T05:59:07.038639+00:00] run=29 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T06:01:50.980867+00:00] run=29 restart=0 runner_exit_code=0
+[2026-05-02T06:02:35.992060+00:00] run=30 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T06:05:16.568407+00:00] run=30 restart=0 runner_exit_code=0
+[2026-05-02T06:06:01.580060+00:00] run=31 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T06:08:45.228970+00:00] run=31 restart=0 runner_exit_code=0
+[2026-05-02T06:09:30.243729+00:00] run=32 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T06:12:11.776752+00:00] run=32 restart=0 runner_exit_code=0
+[2026-05-02T06:12:56.790360+00:00] run=33 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T06:15:37.285713+00:00] run=33 restart=0 runner_exit_code=0
+[2026-05-02T06:16:22.293717+00:00] run=34 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T06:19:03.407148+00:00] run=34 restart=0 runner_exit_code=0
+[2026-05-02T06:19:48.418641+00:00] run=35 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T06:22:28.749403+00:00] run=35 restart=0 runner_exit_code=0
+[2026-05-02T06:23:13.757193+00:00] run=36 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T06:25:53.835022+00:00] run=36 restart=0 runner_exit_code=0
+[2026-05-02T06:26:38.845093+00:00] run=37 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T06:29:20.297750+00:00] run=37 restart=0 runner_exit_code=0
+[2026-05-02T06:30:05.310052+00:00] run=38 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T06:32:47.447738+00:00] run=38 restart=0 runner_exit_code=0
+[2026-05-02T06:33:32.460263+00:00] run=39 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T06:36:09.906204+00:00] run=39 restart=0 runner_exit_code=0
+[2026-05-02T06:36:54.931102+00:00] run=40 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T06:39:35.277315+00:00] run=40 restart=0 runner_exit_code=0
+[2026-05-02T06:40:20.289598+00:00] run=41 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T06:43:00.703072+00:00] run=41 restart=0 runner_exit_code=0
+[2026-05-02T06:43:45.710974+00:00] run=42 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T06:46:27.744691+00:00] run=42 restart=0 runner_exit_code=0
+[2026-05-02T06:47:12.755453+00:00] run=43 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T06:49:56.924990+00:00] run=43 restart=0 runner_exit_code=0
+[2026-05-02T06:50:41.938181+00:00] run=44 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T06:53:24.328220+00:00] run=44 restart=0 runner_exit_code=0
+[2026-05-02T06:54:09.339388+00:00] run=45 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T06:56:53.627458+00:00] run=45 restart=0 runner_exit_code=0
+[2026-05-02T06:57:38.642366+00:00] run=46 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T07:00:29.335049+00:00] run=46 restart=0 runner_exit_code=0
+[2026-05-02T07:01:14.347271+00:00] run=47 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T07:04:05.902191+00:00] run=47 restart=0 runner_exit_code=0
+[2026-05-02T07:04:50.913363+00:00] run=48 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T07:07:32.441835+00:00] run=48 restart=0 runner_exit_code=0
+[2026-05-02T07:08:17.453522+00:00] run=49 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T07:10:56.962946+00:00] run=49 restart=0 runner_exit_code=0
+[2026-05-02T07:11:41.971435+00:00] run=50 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T07:14:23.478141+00:00] run=50 restart=0 runner_exit_code=0
+[2026-05-02T07:15:08.487092+00:00] run=51 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T07:17:47.656670+00:00] run=51 restart=0 runner_exit_code=0
+[2026-05-02T07:18:32.668728+00:00] run=52 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T07:21:22.704075+00:00] run=52 restart=0 runner_exit_code=0
+[2026-05-02T07:22:07.714150+00:00] run=53 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T07:24:50.057373+00:00] run=53 restart=0 runner_exit_code=0
+[2026-05-02T07:25:35.068738+00:00] run=54 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T07:28:14.064003+00:00] run=54 restart=0 runner_exit_code=0
+[2026-05-02T07:28:59.075292+00:00] run=55 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T07:31:41.299224+00:00] run=55 restart=0 runner_exit_code=0
+[2026-05-02T07:32:26.311140+00:00] run=56 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T07:35:05.240547+00:00] run=56 restart=0 runner_exit_code=0
+[2026-05-02T07:35:50.250777+00:00] run=57 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T07:38:30.499248+00:00] run=57 restart=0 runner_exit_code=0
+[2026-05-02T07:39:15.510770+00:00] run=58 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T07:41:55.155312+00:00] run=58 restart=0 runner_exit_code=0
+[2026-05-02T07:42:40.165045+00:00] run=59 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T07:45:19.076527+00:00] run=59 restart=0 runner_exit_code=0
+[2026-05-02T07:46:04.089428+00:00] run=60 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T07:48:43.457243+00:00] run=60 restart=0 runner_exit_code=0
+[2026-05-02T07:49:28.466958+00:00] run=61 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T07:52:08.629952+00:00] run=61 restart=0 runner_exit_code=0
+[2026-05-02T07:52:53.642068+00:00] run=62 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T07:55:39.136974+00:00] run=62 restart=0 runner_exit_code=0
+[2026-05-02T07:56:24.148974+00:00] run=63 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T07:59:05.673683+00:00] run=63 restart=0 runner_exit_code=0
+[2026-05-02T07:59:50.688282+00:00] run=64 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T08:02:30.562097+00:00] run=64 restart=0 runner_exit_code=0
+[2026-05-02T08:03:15.573646+00:00] run=65 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T08:05:55.140215+00:00] run=65 restart=0 runner_exit_code=0
+[2026-05-02T08:06:40.151892+00:00] run=66 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T08:09:19.224739+00:00] run=66 restart=0 runner_exit_code=0
+[2026-05-02T08:10:04.236669+00:00] run=67 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T08:12:45.828789+00:00] run=67 restart=0 runner_exit_code=0
+[2026-05-02T08:13:30.841607+00:00] run=68 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T08:16:59.821488+00:00] run=68 restart=0 runner_exit_code=0
+[2026-05-02T08:17:44.836535+00:00] run=69 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T08:20:54.642839+00:00] run=69 restart=0 runner_exit_code=0
+[2026-05-02T08:21:39.656329+00:00] run=70 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T08:24:48.001748+00:00] run=70 restart=0 runner_exit_code=0
+[2026-05-02T08:25:33.016667+00:00] run=71 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T08:28:40.894070+00:00] run=71 restart=0 runner_exit_code=0
+[2026-05-02T08:29:25.909296+00:00] run=72 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T08:32:34.509632+00:00] run=72 restart=0 runner_exit_code=0
+[2026-05-02T08:33:19.523264+00:00] run=73 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T08:36:28.459786+00:00] run=73 restart=0 runner_exit_code=0
+[2026-05-02T08:37:13.472685+00:00] run=74 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T08:40:21.024982+00:00] run=74 restart=0 runner_exit_code=0
+[2026-05-02T08:41:06.038880+00:00] run=75 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T08:44:14.266931+00:00] run=75 restart=0 runner_exit_code=0
+[2026-05-02T08:44:59.280656+00:00] run=76 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T08:48:07.371980+00:00] run=76 restart=0 runner_exit_code=0
+[2026-05-02T08:48:52.385531+00:00] run=77 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T08:52:02.578686+00:00] run=77 restart=0 runner_exit_code=0
+[2026-05-02T08:52:47.591990+00:00] run=78 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T08:55:55.631672+00:00] run=78 restart=0 runner_exit_code=0
+[2026-05-02T08:56:40.645239+00:00] run=79 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T08:59:49.065744+00:00] run=79 restart=0 runner_exit_code=0
+[2026-05-02T09:00:34.078994+00:00] run=80 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T09:03:43.621628+00:00] run=80 restart=0 runner_exit_code=0
+[2026-05-02T09:04:28.634694+00:00] run=81 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T09:07:37.906960+00:00] run=81 restart=0 runner_exit_code=0
+[2026-05-02T09:08:22.920958+00:00] run=82 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T09:11:33.194940+00:00] run=82 restart=0 runner_exit_code=0
+[2026-05-02T09:12:18.208138+00:00] run=83 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T09:15:14.884646+00:00] run=83 restart=0 runner_exit_code=0
+[2026-05-02T09:15:59.900086+00:00] run=84 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T09:19:03.236980+00:00] run=84 restart=0 runner_exit_code=0
+[2026-05-02T09:19:48.250374+00:00] run=85 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T09:22:48.276347+00:00] run=85 restart=0 runner_exit_code=0
+[2026-05-02T09:23:33.289698+00:00] run=86 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T09:26:44.642827+00:00] run=86 restart=0 runner_exit_code=0
+[2026-05-02T09:27:29.656686+00:00] run=87 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T09:30:48.740120+00:00] run=87 restart=0 runner_exit_code=0
+[2026-05-02T09:31:33.756146+00:00] run=88 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T09:34:36.054581+00:00] run=88 restart=0 runner_exit_code=0
+[2026-05-02T09:35:21.069536+00:00] run=89 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T09:38:03.464217+00:00] run=89 restart=0 runner_exit_code=0
+[2026-05-02T09:38:48.489379+00:00] run=90 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T09:41:24.687802+00:00] run=90 restart=0 runner_exit_code=0
+[2026-05-02T09:42:09.701838+00:00] run=91 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T09:44:45.631040+00:00] run=91 restart=0 runner_exit_code=0
+[2026-05-02T09:45:30.640812+00:00] run=92 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T09:48:07.260400+00:00] run=92 restart=0 runner_exit_code=0
+[2026-05-02T09:48:52.270851+00:00] run=93 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T09:51:52.510832+00:00] run=93 restart=0 runner_exit_code=0
+[2026-05-02T09:52:37.524780+00:00] run=94 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T09:55:42.101123+00:00] run=94 restart=0 runner_exit_code=0
+[2026-05-02T09:56:27.117683+00:00] run=95 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py
+[2026-05-02T09:56:39.463566+00:00] run=1 restart=0 starting runner=C:\github\0. Main\SmartFood\tools\kuper\kuper_fetch_all_details.py

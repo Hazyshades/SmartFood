@@ -1,0 +1,1813 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/zakuski-iz-ribi-moreproduktov",
+    "fetched_at": "2026-05-04T06:19:36.446136+00:00"
+  },
+  "section": {
+    "slug": "riba-ikra-dari-morya",
+    "name": "Рыба, икра, дары моря"
+  },
+  "category": {
+    "slug": "zakuski-iz-ribi-moreproduktov",
+    "name": "Закуски из рыбы, морепродуктов",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Рыба, икра, дары моря",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Закуски из рыбы, морепродуктов"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/17605303-riet-meridian-iz-tuntsa-100-g-3ee5d78",
+      "external_id": "17605303",
+      "name": "Риет Меридиан из тунца 100 г",
+      "price_text": "Цена без скидки за 1 шт.174,00 ₽Цена со скидкой за 1 шт.129,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3NjA1MzAzL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNTIlM0EzNS44MTY3OTUlMkIwMCUzQTAwLzE3NjA1MzAzXzEuanBn.jpg",
+      "card_text": "5\n10\nСкидка\n-26%\nРиет Меридиан из тунца 100 г\n100 г\nЦена без скидки за 1 шт.\n174,00 ₽\nЦена со скидкой за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1384076-riet-meridian-iz-tuntsa-s-olivkami-ogurtsami-100-g-9da04db",
+      "external_id": "1384076",
+      "name": "Риет Меридиан из тунца с оливками-огурцами 100 г",
+      "price_text": "Цена без скидки за 1 шт.162,00 ₽Цена со скидкой за 1 шт.129,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzODQwNzYvb3JpZ2luYWwvMS8yMDI1LTEwLTMxJTIwMDklM0E1MiUzQTA4LjU4NDI3NyUyQjAwJTNBMDAvMTM4NDA3Nl8xLmpwZw==.jpg",
+      "card_text": "4,9\n10\nСкидка\n-20%\nРиет Меридиан из тунца с оливками-огурцами 100 г\n100 г\nЦена без скидки за 1 шт.\n162,00 ₽\nЦена со скидкой за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/433257-morskaya-kapusta-russkoe-more-klassicheskaya-450-g-9086a80",
+      "external_id": "433257",
+      "name": "Морская капуста Русское Море классическая 450 гБольшая порция",
+      "price_text": "Цена за 1 шт.162,00 ₽",
+      "old_price_text": "Цена за 1 шт.162,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQzMzI1Ny9vcmlnaW5hbC8xLzIwMjMtMDMtMjJUMTIlM0EwNiUzQTI2Ljc3MDAwMCUyQjAwJTNBMDAvNDMzMjU3XzEuanBn.jpg",
+      "card_text": "4,4\n4\nМорская капуста Русское Море классическая 450 г\nБольшая порция\n450 г\nЦена за 1 шт.\n162,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15236830-maslo-ikorno-seledochnoe-santa-bremor-buterbrodnoe-100-g-3f2eaf1",
+      "external_id": "15236830",
+      "name": "Масло икорно-селедочное Санта Бремор бутербродное 100 г",
+      "price_text": "Цена за 1 шт.64,90 ₽",
+      "old_price_text": "Цена за 1 шт.64,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjM2ODMwL29yaWdpbmFsLzEvMjAyNS0wMS0yMCUyMDEwJTNBNDYlM0E1NS40MDUwODMlMkIwMCUzQTAwLzE1MjM2ODMwXzEuanBn.jpg",
+      "card_text": "4,3\n4\nМасло икорно-селедочное Санта Бремор бутербродное 100 г\n100 г\nЦена за 1 шт.\n64,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/21922575-tunets-otvarnoy-meridian-v-zhele-200-g-3d75a74",
+      "external_id": "21922575",
+      "name": "Тунец отварной Меридиан в желе 200 г",
+      "price_text": "Цена за 1 шт.152,00 ₽",
+      "old_price_text": "Цена за 1 шт.152,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxOTIyNTc1L29yaWdpbmFsLzEvMjAyNi0wMy0xOCUyMDA5JTNBMzUlM0EzNC4yODgyMDMlMkIwMCUzQTAwLzIxOTIyNTc1XzEuanBn.jpg",
+      "card_text": "4,8\n5\nТунец отварной Меридиан в желе 200 г\n200 г\nЦена за 1 шт.\n152,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22611806-salat-russkoe-more-morskaya-kapusta-po-koreyski-s-morkov-yu-200-g",
+      "external_id": "22611806",
+      "name": "Салат Русское море Морская капуста по-корейски с морковью...",
+      "price_text": "Цена за 1 шт.93,90 ₽",
+      "old_price_text": "Цена за 1 шт.93,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyNjExODA2L29yaWdpbmFsLzEvMjAyNi0wMy0xMSUyMDAzJTNBMzQlM0ExMi45NDcyNjMlMkIwMCUzQTAwLzIyNjExODA2XzEuanBn.jpg",
+      "card_text": "4,4\n11\nСалат Русское море Морская капуста по-корейски с морковью...\n200 г\nЦена за 1 шт.\n93,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/49121909-pasta-santa-bremor-atlantik-iz-lobstera-150-g-321d83f",
+      "external_id": "49121909",
+      "name": "Паста Санта Бремор Атлантик из лобстера 150 г",
+      "price_text": "Цена за 1 шт.142,00 ₽",
+      "old_price_text": "Цена за 1 шт.142,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ5MTIxOTA5L29yaWdpbmFsLzEvMjAyNS0xMS0yMSUyMDE5JTNBNDMlM0EwMS42ODY5MzElMkIwMCUzQTAwLzQ5MTIxOTA5XzEuanBn.jpg",
+      "card_text": "мало оценок\nПаста Санта Бремор Атлантик из лобстера 150 г\n150 г\nЦена за 1 шт.\n142,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15086833-ikornaya-pasta-santa-bremor-lososevaya-100-g-9ce3dea",
+      "external_id": "15086833",
+      "name": "Икорная паста Санта Бремор лососевая 100 г",
+      "price_text": "Цена без скидки за 1 шт.71,90 ₽Цена со скидкой за 1 шт.59,89 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.59,89 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDg2ODMzL29yaWdpbmFsLzEvMjAyNi0wMi0xNiUyMDEyJTNBMTklM0E0Ni4zODI2MjElMkIwMCUzQTAwLzE1MDg2ODMzXzEuanBn.jpg",
+      "card_text": "2,8\n4\nСкидка\n-17%\nИкорная паста Санта Бремор лососевая 100 г\n100 г\nЦена без скидки за 1 шт.\n71,90 ₽\nЦена со скидкой за 1 шт.\n59,89 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/29996-riet-meridian-iz-lososya-s-kapersami-ukropom-100-g-c7a6ced",
+      "external_id": "29996",
+      "name": "Риет Меридиан из лосося с каперсами-укропом 100 г",
+      "price_text": "Цена за 1 шт.177,00 ₽",
+      "old_price_text": "Цена за 1 шт.177,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI5OTk2L29yaWdpbmFsLzEvMjAyNS0wNS0xNSUyMDE1JTNBMjAlM0EzNy45NjE4ODElMkIwMCUzQTAwLzI5OTk2XzEuanBn.jpg",
+      "card_text": "4,5\n7\nРиет Меридиан из лосося с каперсами-укропом 100 г\n100 г\nЦена за 1 шт.\n177,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15571829-salat-meridian-dal-nevostochnyy-morskaya-kapusta-450-g-f929640",
+      "external_id": "15571829",
+      "name": "Салат Меридиан Дальневосточный морская капуста 450 гБольшая порция",
+      "price_text": "Цена без скидки за 1 шт.172,00 ₽Цена со скидкой за 1 шт.149,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.149,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NTcxODI5L29yaWdpbmFsLzEvMjAyNi0wMi0xOSUyMDE0JTNBNTElM0EyMy42MDc2NDglMkIwMCUzQTAwLzE1NTcxODI5XzEuanBn.jpg",
+      "card_text": "4,3\n15\nСкидка\n-13%\nСалат Меридиан Дальневосточный морская капуста 450 г\nБольшая порция\n450 г\nЦена без скидки за 1 шт.\n172,00 ₽\nЦена со скидкой за 1 шт.\n149,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/47446259-riet-russkoe-more-iz-morskoy-kapusty-s-ovoschami-150-g",
+      "external_id": "47446259",
+      "name": "Риет Русское море из морской капусты с овощами 150 г",
+      "price_text": "Цена за 1 шт.95,90 ₽",
+      "old_price_text": "Цена за 1 шт.95,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3NDQ2MjU5L29yaWdpbmFsLzEvMjAyNS0xMC0yMyUyMDA4JTNBNDAlM0E1My45MDQ1MTMlMkIwMCUzQTAwLzQ3NDQ2MjU5XzEuanBn.jpg",
+      "card_text": "мало оценок\n2\nРиет Русское море из морской капусты с овощами 150 г\n150 г\nЦена за 1 шт.\n95,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/27758834-pasta-santa-bremor-krab-v-slivochnom-souse-150-g-c983b0f",
+      "external_id": "27758834",
+      "name": "Паста Санта Бремор Краб в сливочном соусе 150 г",
+      "price_text": "Цена за 1 шт.109,00 ₽",
+      "old_price_text": "Цена за 1 шт.109,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3NzU4ODM0L29yaWdpbmFsLzEvMjAyNi0wMi0xMCUyMDE2JTNBMTUlM0E0OC40MzYzMDAlMkIwMCUzQTAwLzI3NzU4ODM0XzEuanBn.jpg",
+      "card_text": "4\n3\nПаста Санта Бремор Краб в сливочном соусе 150 г\n150 г\nЦена за 1 шт.\n109,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20279281-salat-ul-tramarin-dal-nevostochnyy-iz-morskoy-kapusty-220-g-8b2e6fa",
+      "external_id": "20279281",
+      "name": "Салат Ультрамарин Дальневосточный из морской капусты 220 г",
+      "price_text": "Цена за 1 шт.95,90 ₽",
+      "old_price_text": "Цена за 1 шт.95,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMjc5MjgxL29yaWdpbmFsLzEvMjAyNC0xMi0xMiUyMDExJTNBMDYlM0EwOC4yNzAxODAlMkIwMCUzQTAwLzIwMjc5MjgxXzEuanBn.jpg",
+      "card_text": "4,6\n3\nBMPL 10% от 3 шт\nСалат Ультрамарин Дальневосточный из морской капусты 220 г\n220 г\nЦена за 1 шт.\n95,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/47372610-pasta-santa-bremor-losos-140-g-f0fa698",
+      "external_id": "47372610",
+      "name": "Паста Санта Бремор лосось 140 г",
+      "price_text": "Цена за 1 шт.122,00 ₽",
+      "old_price_text": "Цена за 1 шт.122,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3MzcyNjEwL29yaWdpbmFsLzEvMjAyNS0wOC0yOCUyMDEzJTNBMDclM0EwNS4wODk5NTklMkIwMCUzQTAwLzQ3MzcyNjEwXzEuanBn.jpg",
+      "card_text": "мало оценок\nПаста Санта Бремор лосось 140 г\n140 г\nЦена за 1 шт.\n122,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/32859936-salat-russkoe-more-chuka-iz-morskih-vodorosley-s-orehovym-sousom-150-g-f7e8e88",
+      "external_id": "32859936",
+      "name": "Салат Русское море Чука из морских водорослей с ореховым...",
+      "price_text": "Цена за 1 шт.166,00 ₽",
+      "old_price_text": "Цена за 1 шт.166,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMyODU5OTM2L29yaWdpbmFsLzEvMjAyNi0wMi0yMCUyMDE0JTNBMzUlM0EwNy4zNTgwMzUlMkIwMCUzQTAwLzMyODU5OTM2XzEuanBn.jpg",
+      "card_text": "4,5\n4\nСалат Русское море Чука из морских водорослей с ореховым...\n150 г\nЦена за 1 шт.\n166,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24924712-zalivnoe-meridian-iz-gorbushi-otvarnoy-v-zhele-200-g-7181c93",
+      "external_id": "24924712",
+      "name": "Заливное Меридиан из горбуши отварной в желе 200 г",
+      "price_text": "Цена за 1 шт.184,00 ₽",
+      "old_price_text": "Цена за 1 шт.184,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0OTI0NzEyL29yaWdpbmFsLzEvMjAyMy0wNi0yN1QxMyUzQTIxJTNBMzMuOTQ3MTU2JTJCMDAlM0EwMC8yNDkyNDcxMl8xLmpwZw==.jpg",
+      "card_text": "4,2\n4\nЗаливное Меридиан из горбуши отварной в желе 200 г\n200 г\nЦена за 1 шт.\n184,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/36119825-sel-d-russkoe-more-file-kusochki-v-masle-s-aromatom-dyma-500-g-4c52765",
+      "external_id": "36119825",
+      "name": "Сельдь Русское море филе-кусочки в масле с ароматом дыма...",
+      "price_text": "Цена за 1 шт.319,00 ₽",
+      "old_price_text": "Цена за 1 шт.319,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2MTE5ODI1L29yaWdpbmFsLzEvMjAyNC0wOC0xOVQwOSUzQTI1JTNBMjcuMDk0MzQ2JTJCMDAlM0EwMC8zNjExOTgyNV8xLmpwZw==.jpg",
+      "card_text": "4,9\n1\nСельдь Русское море филе-кусочки в масле с ароматом дыма...\n500 г\nЦена за 1 шт.\n319,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/26580919-pasta-santa-bremor-kal-mar-v-slivochnom-souse-s-avokado-150-g-d432ce2",
+      "external_id": "26580919",
+      "name": "Паста Санта Бремор Кальмар в сливочном соусе с авокадо 150 г",
+      "price_text": "Цена за 1 шт.129,00 ₽",
+      "old_price_text": "Цена за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2NTgwOTE5L29yaWdpbmFsLzEvMjAyNi0wMS0xNiUyMDA3JTNBNDAlM0ExNS40MDU2MzklMkIwMCUzQTAwLzI2NTgwOTE5XzEuanBn.jpg",
+      "card_text": "мало оценок\n2\nПаста Санта Бремор Кальмар в сливочном соусе с авокадо 150 г\n150 г\nЦена за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19629949-pasta-santa-bremor-antarktik-kril-iz-krilya-s-avokado-150-g-d51b264",
+      "external_id": "19629949",
+      "name": "Паста Санта Бремор Антарктик Криль из криля с авокадо 150 г",
+      "price_text": "Цена за 1 шт.146,00 ₽",
+      "old_price_text": "Цена за 1 шт.146,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NjI5OTQ5L29yaWdpbmFsLzEvMjAyNS0xMC0zMCUyMDE0JTNBNDQlM0E0Ni42NDcwNjclMkIwMCUzQTAwLzE5NjI5OTQ5XzEuanBn.jpg",
+      "card_text": "мало оценок\n1\nПаста Санта Бремор Антарктик Криль из криля с авокадо 150 г\n150 г\nЦена за 1 шт.\n146,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/41835-pasta-santa-bremor-antarktik-iz-krilya-klassicheskaya-150-g-e0f29ed",
+      "external_id": "41835",
+      "name": "Паста Санта Бремор Антарктик из криля классическая 150 г",
+      "price_text": "Цена за 1 шт.131,00 ₽",
+      "old_price_text": "Цена за 1 шт.131,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQxODM1L29yaWdpbmFsLzEvMjAyNi0wMi0xMSUyMDEyJTNBMzMlM0E0MC4yNzgxMTElMkIwMCUzQTAwLzQxODM1XzEuanBn.jpg",
+      "card_text": "4,6\n23\nПаста Санта Бремор Антарктик из криля классическая 150 г\n150 г\nЦена за 1 шт.\n131,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/23853494-krevetki-russkoe-more-korolevskie-v-zalivke-180-g-8adb543",
+      "external_id": "23853494",
+      "name": "Креветки Русское море королевские в заливке 180 г",
+      "price_text": "Цена за 1 шт.285,00 ₽",
+      "old_price_text": "Цена за 1 шт.285,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzODUzNDk0L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQ2JTNBMzAuODQ0MDQ1JTJCMDAlM0EwMC8yMzg1MzQ5NF8xLmpwZw==.jpg",
+      "card_text": "4,5\n7\nКреветки Русское море королевские в заливке 180 г\n180 г\nЦена за 1 шт.\n285,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15293646-krem-pasta-santa-bremor-antarktik-kril-iz-moreproduktov-slivochno-chesnochnaya-150-g-e64d18a",
+      "external_id": "15293646",
+      "name": "Крем-паста Санта Бремор Антарктик-Криль из морепродуктов...",
+      "price_text": "Цена за 1 шт.131,00 ₽",
+      "old_price_text": "Цена за 1 шт.131,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjkzNjQ2L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDglM0ExMC4yMjMzODIlMkIwMCUzQTAwLzE1MjkzNjQ2XzEuanBn.jpg",
+      "card_text": "мало оценок\n1\nКрем-паста Санта Бремор Антарктик-Криль из морепродуктов...\n150 г\nЦена за 1 шт.\n131,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/41816-pasta-santa-bremor-antarktik-kril-podkopchennyy-iz-moreproduktov-krem-150-g-21fc6af",
+      "external_id": "41816",
+      "name": "Паста Санта Бремор Антарктик криль подкопченный из...",
+      "price_text": "Цена за 1 шт.131,00 ₽",
+      "old_price_text": "Цена за 1 шт.131,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQxODE2L29yaWdpbmFsLzEvMjAyNi0wNC0xNyUyMDE4JTNBMTQlM0EwOS42NjczMTglMkIwMCUzQTAwLzQxODE2XzEuanBn.jpg",
+      "card_text": "4,2\n11\nПаста Санта Бремор Антарктик криль подкопченный из...\n150 г\nЦена за 1 шт.\n131,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/17605303-riet-meridian-iz-tuntsa-100-g-3ee5d78",
+      "external_id": "17605303",
+      "name": "Риет Меридиан из тунца 100 г",
+      "price_line": "129,00 ₽ за 100 г",
+      "composition": "Тунец полосатый (katsuwonus pelamis), вода, масло подсолнечное рафинированное дезодорированное, сливки сухие, соль, молочный белок, лук репчатый сушеный, загустители гуаровая и ксантановая камеди, перец черный молотый.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид закуски": "Риет",
+        "Вид рыбы": "Тунец",
+        "Вес": "100.0 г",
+        "Заливка": "Масло",
+        "Добавки": "Лук",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "При температуре от 0°С до +5°С",
+        "Срок хранения": "4 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от 0°С до +5°С",
+        "Срок хранения 2": "2 сут"
+      },
+      "description": "Риет (паштет) из мяса тунца. Идеально для бутербродов на завтрак. Риеты относятся к линейке продуктов Меридиан-Эко. В составе исключительно натуральные продукты без консервантов, красите­лей, искусственных добавок и усилителей вкуса. Длительный срок хранения достигается пастеризацией.",
+      "collections_line": "В подборках Вес, гр: 51 - 100Вид закуски: РиетВид рыбы: ТунецБренд: МеридианВид упаковки: Стеклянная банкаКалорийность на 100 гр, ккал: 201 - 300Заливка: МаслоДобавки: ЛукТип продукта: Закуски из рыбы",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 10,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Евгения",
+          "date": "2026-04-27",
+          "text": "Очень вкусно и питательно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2025-03-15",
+          "text": "Вкусно!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-01-19",
+          "text": "Очень полезно, вкусно! Рекомендую!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3NjA1MzAzL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNTIlM0EzNS44MTY3OTUlMkIwMCUzQTAwLzE3NjA1MzAzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Закуски из рыбы, морепродуктов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1384076-riet-meridian-iz-tuntsa-s-olivkami-ogurtsami-100-g-9da04db",
+      "external_id": "1384076",
+      "name": "Риет Меридиан из тунца с оливками-огурцами 100 г",
+      "price_line": "129,00 ₽ за 100 г",
+      "composition": "Тунец полосатый (katsuwonus pelamis), тунец желтоперый (thunnus albacares), вода, масло подсолнечное рафинированное дезодорированное, сливки сухие, оливки зеленые консервированные (оливки, соль, антиокислитель аскорбиновая кислота, регуляторы кислотности лимонная и молочная кислоты), огурцы маринованные (огурцы, сахар, соль, регулятор кислотности уксусная кислота ледяная), соль, молочный белок, загустители гуаровая и ксантановая камеди, перец черный молотый.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид закуски": "Риет",
+        "Вид рыбы": "Тунец",
+        "Вес": "100.0 г",
+        "Заливка": "Без заливки/заправки",
+        "Добавки": "Оливки, Маринованные огурцы",
+        "Вид упаковки": "Стеклянная банка",
+        "Аннотация к содержанию жиров": "из них насыщенных 0,8 г",
+        "Условия хранения": "При температуре от 0ºС до +5ºС",
+        "Срок хранения": "4 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от 0°С до +5°С",
+        "Срок хранения 2": "2 сут"
+      },
+      "description": "Риет (паштет) из мяса тунца с добавлением оливок и маринованных огурцов. Натуральный чистый состав, без красителей, консервантов и усилителей вкуса. Содержит омега-3 жирные кислоты. Идеально для полезного завтрака или перекуса, хорошо сочетается с хлебцами или зерновым хлебом. Тунец полосатый (Katsuwonus pelamis), вода, масло подсолнечное рафинированное дезодорированное, сливки сухие, оливки зеленые консервированные (оливки, соль, антиокислитель аскорбиновая кислота, регуляторы кислотности лимонная и молочная кислоты), огурцы маринованные (огурцы, сахар, соль, регулятор кислотности уксусная кислота ледяная), соль, молочный белок, загустители гуаровая и ксантановая камеди, перец черный молотый.",
+      "collections_line": "В подборках Вид рыбы: ТунецБренд: МеридианТип продукта: Закуски из рыбыВес, гр: 51 - 100Заливка: НетДобавки: ОливкиВид упаковки: Стеклянная банкаКалорийность на 100 гр, ккал: 201 - 300Вид закуски: Риет",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 10,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2025-01-19",
+          "text": "Очень полезно, вкусно! Рекомендую!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2024-05-10",
+          "text": "Великолепный риет. Нежный, вкусный. Минус в маленьком обьеме баночки, а так, все супер!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2023-12-09",
+          "text": "Оч классно и качественно приготовлено! Текстура пушка.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzODQwNzYvb3JpZ2luYWwvMS8yMDI1LTEwLTMxJTIwMDklM0E1MiUzQTA4LjU4NDI3NyUyQjAwJTNBMDAvMTM4NDA3Nl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Закуски из рыбы, морепродуктов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/433257-morskaya-kapusta-russkoe-more-klassicheskaya-450-g-9086a80",
+      "external_id": "433257",
+      "name": "Морская капуста Русское Море классическая 450 г",
+      "price_line": "168,00 ₽ за 450 г · Вкус Азии",
+      "composition": "Капуста морская, масло растительное, сахар, соль, вода, регулятор кислотности: уксусная кислота, пряности, консерванты: бензоат натрия, сорбат калия; подсластитель сахарин. Продукция аквакультуры.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид салата": "Морские водоросли",
+        "Основные ингредиенты": "Морская капуста",
+        "Заливка": "Масло",
+        "Вес": "450.0 г",
+        "Кухни мира": "Азиатская",
+        "Вид упаковки": "Пластиковая банка",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "3 мес"
+      },
+      "description": "Санта Бремор предлагает больше, чем качественные продукты: возможность ежедневно радовать потребителей интересными блюдами, дарить настоящее наслаждение вкусом.",
+      "collections_line": "В подборках Бренд: Русское мореВид упаковки: Пластиковая банкаЗаливка: МаслоТип продукта: СалатКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 401 - 500",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Рей",
+          "date": "2025-06-09",
+          "text": "Скажем честно: вокруг можно встретить не мало \"морской капусты\", способной отбить желание её кушать, но эта, к счастью, не из этих - за это \"Спасибо\".",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2025-05-02",
+          "text": "Хорошая капуста.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Любовь",
+          "date": "2024-11-07",
+          "text": "Капуста грубая и сладкая.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQzMzI1Ny9vcmlnaW5hbC8xLzIwMjYtMDQtMjclMjAxOCUzQTExJTNBNTcuMTExOTEwJTJCMDAlM0EwMC80MzMyNTdfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Закуски из рыбы, морепродуктов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15236830-maslo-ikorno-seledochnoe-santa-bremor-buterbrodnoe-100-g-3f2eaf1",
+      "external_id": "15236830",
+      "name": "Масло икорно-селедочное Санта Бремор бутербродное 100 г",
+      "price_line": "72,90 ₽ за 100 г",
+      "composition": "Масла растительные (пальмовое, подсолнечное, соевое), вода питьевая, филе-кусочки сельди атлантической соленые (сельдь, соль, регуляторы кислотности: винная, лимонная кислоты; усилитель вкуса и аромата глутамат натрия 1-замещенный), соль, лук солено-маринованный (лук, соль, регулятор кислотности уксусная кислота ледяная), сухое обезжиренное молоко, икра сельди атлантической соленая (икра, соль), ароматизатор, загуститель Е466, эмульгаторы: Е471, Е476, антиокислители: токоферолы, концентрат смеси, альфа-Токоферол, Е304i, лимонная кислота, сахар, консерванты: сорбат калия, бензоат натрия, краситель каротины.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид закуски": "Масло",
+        "Вид рыбы": "Сельдь",
+        "Вес": "100.0 г",
+        "Заливка": "Без заливки/заправки",
+        "Добавки": "Без добавок",
+        "Вид упаковки": "Пластиковая банка",
+        "Примечание к составу": "Может содержать незначительное количество компонентов, используемых при производстве другой продукции (соя).",
+        "Условия хранения": "при температуре от +2°С до +6°С",
+        "Срок хранения": "4 мес"
+      },
+      "description": "Санта Бремор — мульти категорийный производитель. Компания начинала свою работу в 1998 году, с переработки сельди. Сегодня выпускает более 1000 наименований продуктов питания в 13 категориях: сельдь, красная рыба, икра натуральная, икра мойвы в соусе, спреды, морепродукты, сурими, консервы, салаты, водоросли, полуфабрикаты, мороженое, вода и напитки. Продукция предприятия реализуется в 45 странах мира.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjM2ODMwL29yaWdpbmFsLzEvMjAyNS0wMS0yMCUyMDEwJTNBNDYlM0E1NS40MDUwODMlMkIwMCUzQTAwLzE1MjM2ODMwXzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/21922575-tunets-otvarnoy-meridian-v-zhele-200-g-3d75a74",
+      "external_id": "21922575",
+      "name": "Тунец отварной Меридиан в желе 200 г",
+      "price_line": "169,99 ₽ за 200 г",
+      "composition": "Тунец желтоперый (thunnus albacares) отварной, вода, желатин пищевой, соль (содержит агент антислеживающий е536), уксусная кислота пищевая, регуляторы кислотности: винная, лимонная и яблочная кислоты, консервант бензоат натрия, экстракты пряностей, усилитель вкуса и аромата глутамат натрия 1-замещенный.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид закуски": "Заливное из рыбы",
+        "Вид рыбы": "Треска",
+        "Вес": "200.0 г",
+        "Заливка": "Желе",
+        "Добавки": "Пряности",
+        "Вид упаковки": "Пластиковая банка",
+        "Условия хранения": "при температуре от +2°С до +6°С",
+        "Срок хранения": "75 сут"
+      },
+      "description": "Тунец — группа морских рыб, относящаяся к семейству скумбриевые. В производстве продукта используется желтоперый тунец. Мясо тунца имеет железистый привкус, типичный для данного вида рыбы. Основные преимущества продукта: Мясо тунца считается деликатесом. Ничего лишнего! Мясо тунца + желе.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxOTIyNTc1L29yaWdpbmFsLzEvMjAyNi0wMy0xOCUyMDA5JTNBMzUlM0EzNC4yODgyMDMlMkIwMCUzQTAwLzIxOTIyNTc1XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22611806-salat-russkoe-more-morskaya-kapusta-po-koreyski-s-morkov-yu-200-g",
+      "external_id": "22611806",
+      "name": "Салат Русское море Морская капуста по-корейски с морковью 200 г",
+      "price_line": "99,90 ₽ за 200 г · Мало калорий",
+      "composition": "Капуста морская (ламинария японская) шинкованная вареная, вода питьевая, морковь, сахар, соль, масло: подсолнечное (С) или рапсовое (D); регуляторы кислотности: лимонная, яблочная кислоты; пряности, консерванты: бензоат натрия, сорбат калия; натуральный экстракт специй, подсластитель сахарин.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид салата": "Морские водоросли",
+        "Основные ингредиенты": "Морская капуста, Морковь",
+        "Заливка": "Масло",
+        "Вес": "200.0 г",
+        "Кухни мира": "Корейская",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "При температуре от -3°С до +5°С",
+        "Срок хранения": "4 мес"
+      },
+      "description": "Морская капуста по-корейски от Русское море - это пикантное, немного острое, но очень вкусное блюдо. Обладает ярким и сочным вкусом, отлично подходит к рыбным блюдам и блюдам из морепродуктов. Морская капуста - это полезный и малокалорийный продукт, в составе содержится большое количество витаминов и микроэлементов, необходимых для организма человека. Благодаря низкому содержанию жиров и высокой пищевой ценности морская капуста отлично подходит для диетического питания. Для любителей более пикантных вкусов - тонко сочетает вкус морской капусты, моркови и тщательно подобранной композиции специй. Стремление к натуральности состава и пользы: низкая калорийность, отсутствие холестерина, польза витаминов и минералов. Морскую капусту считают очень полезной для здоровья благодаря высокому содержанию йода, кальция и других витаминов и минералов. Морские водоросли являются природным антиоксидантом, выводят токсины из организма.",
+      "collections_line": "В подборках Вид упаковки: КонтейнерКалорийность на 100 гр, ккал: До 99Вес, гр: 101 - 200Заливка: МаслоБренд: Русское мореТип продукта: Салат",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 11,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Светлана",
+          "date": "2026-02-09",
+          "text": "Вкусный салат очень. А главное нет уксусной кислоты и нет много соли, не острый. С удовольствием покупаю. Спасибо производителю и Метро.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Максим",
+          "date": "2025-05-17",
+          "text": "Вкусная. Низкокалорийная.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Валерий",
+          "date": "2025-03-07",
+          "text": "Хороший салат",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyNjExODA2L29yaWdpbmFsLzEvMjAyNi0wMy0xMSUyMDAzJTNBMzQlM0ExMi45NDcyNjMlMkIwMCUzQTAwLzIyNjExODA2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Закуски из рыбы, морепродуктов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/49121909-pasta-santa-bremor-atlantik-iz-lobstera-150-g-321d83f",
+      "external_id": "49121909",
+      "name": "Паста Санта Бремор Атлантик из лобстера 150 г",
+      "price_line": "139,00 ₽ за 150 г",
+      "composition": "масло растительное, мясо американского лобстера вареное измельченное, вода питьевая, загустители: Е1414, ксантановая камедь; сахар, соль, яичный желток сухой, молоко сухое обезжиренное, ароматизаторы, мясо креветки вареное (К-креветка Кидди, М-креветка бомбейская, З-индо-западно-тихоокеанская креветка, P-креветка индийская белая), регулятор кислотности уксусная кислота ледяная, усилитель вкуса и аромата Е621",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид закуски": "Паста",
+        "Вид морепродукта": "Крабы",
+        "Вес": "150.0 г",
+        "Заливка": "Без заливки/заправки",
+        "Добавки": "Без добавок",
+        "Вид упаковки": "Пластиковая банка",
+        "Условия хранения": "при температуре от +2°C до +4°C",
+        "Срок хранения": "4 мес"
+      },
+      "description": "Уникальное сырьё - мясо натурального лобстера в составе. Яркий, изысканный вкус с высокой степенью запоминаемости. Деликатесный продукт по доступной цене. Разнообразие ситуаций потребления (питательный перекус, к основному приёму пищи, закуска на вечер). Подходит для разнообразных закусок, для встреч с друзьями, на праздник или воскресный завтрак всей семьей.",
+      "collections_line": "В подборках Вес, гр: 101 - 200Заливка: НетДобавки: Без добавокВид закуски: ПастаБренд: Санта БреморКалорийность на 100 гр, ккал: 401 - 500Вид морепродуктов: КрабыВид упаковки: Пластиковая банкаТип продукта: Закуски из морепродуктов",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ5MTIxOTA5L29yaWdpbmFsLzEvMjAyNS0xMS0yMSUyMDE5JTNBNDMlM0EwMS42ODY5MzElMkIwMCUzQTAwLzQ5MTIxOTA5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Закуски из рыбы, морепродуктов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15086833-ikornaya-pasta-santa-bremor-lososevaya-100-g-9ce3dea",
+      "external_id": "15086833",
+      "name": "Икорная паста Санта Бремор лососевая 100 г",
+      "price_line": "59,89 ₽ за 100 г",
+      "composition": "Масло мягкое растительное (растительные масла и жиры, стабилизаторы: Е466, желатин; пищевые добавки: эмульгаторы Е476, Е471, Е322, краситель В-каротин, регулятор кислотности лимонная кислота, антиокислители смеси токоферолов, аскорбилпальмитат: соль, сахар, вода), кусочки соленого лосося, красители пищевые натуральные: экстракт паприки, кармин, Е150b, загуститель Е415, ароматизатор жидкий дым, консерванты: бензоат натрия, сорбат калия.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид закуски": "Масло",
+        "Вид рыбы": "Лосось",
+        "Вес": "100.0 г",
+        "Заливка": "Масло",
+        "Добавки": "Без добавок",
+        "Вид упаковки": "Пластиковая банка",
+        "Условия хранения": "При температуре от +2°C до +6°C",
+        "Срок хранения": "3 мес"
+      },
+      "description": "Питательный рыбный продукт.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDg2ODMzL29yaWdpbmFsLzEvMjAyNi0wMi0xNiUyMDEyJTNBMTklM0E0Ni4zODI2MjElMkIwMCUzQTAwLzE1MDg2ODMzXzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/29996-riet-meridian-iz-lososya-s-kapersami-ukropom-100-g-c7a6ced",
+      "external_id": "29996",
+      "name": "Риет Меридиан из лосося с каперсами-укропом 100 г",
+      "price_line": "187,00 ₽ за 100 г",
+      "composition": "Горбуша дальневосточная из семейства лососевых, каперсы, лук и укроп, а также сливки в сухом виде, растительное масло и вода, перец черный в молотом виде, камедь (гуаровая, ксантановая).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид закуски": "Риет",
+        "Вид рыбы": "Лосось",
+        "Вес": "100.0 г",
+        "Заливка": "Без заливки/заправки",
+        "Добавки": "Каперсы, Укроп",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "При температуре от 0ºС до +5ºС",
+        "Срок хранения": "4 мес"
+      },
+      "description": "Риет Меридиан из лосося с каперсами и укропом, 100 гзапеченный паштет с крупной текстурой, от привычного паштета его отличает консистенция, риетвсегда характеризуется крупными волокнами с кусочками рыбы. Он отличается особой степенью натуральности, так как в его состав входят лишь экологически чистые компоненты, а также гармоничным вкусом, который удивит даже самых требовательных гурманов. Риет можно употреблять в чистом виде или же задействовать для создания бутербродов или сандвичей на завтрак. Короткий срок хранения лишь подтверждает натуральность ингредиентов.",
+      "collections_line": "В подборках Бренд: МеридианВес, гр: 51 - 100Вид рыбы: ЛососьВид упаковки: Стеклянная банкаТип продукта: Закуски из рыбыКалорийность на 100 гр, ккал: 201 - 300Заливка: НетДобавки: УкропВид закуски: Риет",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2025-01-19",
+          "text": "Очень полезно, вкусно! Рекомендую!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2024-01-06",
+          "text": "Для меня слишком соленый. Но с хлебцами нормально.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Даниил",
+          "date": "2023-12-27",
+          "text": "Вкусно, свеже",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI5OTk2L29yaWdpbmFsLzEvMjAyNS0wNS0xNSUyMDE1JTNBMjAlM0EzNy45NjE4ODElMkIwMCUzQTAwLzI5OTk2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Закуски из рыбы, морепродуктов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15571829-salat-meridian-dal-nevostochnyy-morskaya-kapusta-450-g-f929640",
+      "external_id": "15571829",
+      "name": "Салат Меридиан Дальневосточный морская капуста 450 г",
+      "price_line": "149,00 ₽ за 450 г · Мало калорий",
+      "composition": "Капуста морская отварная, вода, сахар, соль, уксусная кислота пищевая, регулятор кислотности молочная кислота, консерванты бензоат натрия и сорбат калия, экстракты специй, подсластитель сахарин.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид салата": "Морские водоросли",
+        "Основные ингредиенты": "Морская капуста",
+        "Заливка": "В собственном соку",
+        "Вес": "450.0 г",
+        "Кухни мира": "Азиатская",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "При температуре от 0°С до +5°C",
+        "Срок хранения": "3 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от 0°С до +6°C",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Салат Дальневосточный это натуральная отварная морская капуста с добавлением рассола и растительного масла. Салаты из морской капусты Меридиан – идеальный вариант для тех, кто хочет с пользой разнообразить свой ежедневный рацион. Низкое содержание калорий, витамины А, В, С, Е и источник органического йода.",
+      "collections_line": "В подборках Вес, гр: 401 - 500Бренд: МеридианТип продукта: СалатКалорийность на 100 гр, ккал: До 99Заливка: В собственном сокуВид упаковки: Контейнер",
+      "reviews_summary": {
+        "rating_value": 4.3,
+        "review_count": 15,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Лидия",
+          "date": "2026-02-23",
+          "text": "Да сладкий ' но меньше уксуса 'чем в остальных салатах' вкусный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дмитрий",
+          "date": "2024-07-07",
+          "text": "Сладкий - добавили много подсластителя; Вкуса морской капусты почти нет - ее переварили, также из-за этого она слишком мягкая. Но самая главная проблема, полиэтиленовые куски от белого промышленного мешка. Больше не куплю.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2024-04-19",
+          "text": "Уважаемый производитель! Просьба рассмотреть вариант производства морской капусты без сахара, ароматных сиропов и прочих наполнителей.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NTcxODI5L29yaWdpbmFsLzEvMjAyNi0wMi0xOSUyMDE0JTNBNTElM0EyMy42MDc2NDglMkIwMCUzQTAwLzE1NTcxODI5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Закуски из рыбы, морепродуктов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/47446259-riet-russkoe-more-iz-morskoy-kapusty-s-ovoschami-150-g",
+      "external_id": "47446259",
+      "name": "Риет Русское море из морской капусты с овощами 150 г",
+      "price_line": "95,90 ₽ за 150 г",
+      "composition": "капуста морская (ламинария японская) шинкованная вареная, вода питьевая, масло растительное, морковь, лук, сахар, паприка, соль, томаты, чеснок, изолят соевого белка, регуляторы кислотности: лимонная кислота, уксусная кислота ледяная; перец черный, перец красный, растительное волокно, усилитель вкуса и аромата глутамат натрия 1-замещенный, консерванты: бензоат натрия, сорбат калия",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид закуски": "Риет",
+        "Вид морепродукта": "Морская капуста",
+        "Вес": "150.0 г",
+        "Заливка": "Без заливки/заправки",
+        "Добавки": "Овощи",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "при температуре от -3°С до +5°С",
+        "Срок хранения": "4 мес"
+      },
+      "description": "это новый сегмент продуктов из водорослей, предлагающий широкое разнообразие ситуаций потребления:намазка на хлеб  гарнир  закуска или салат  начинка для выпечки  с любимыми снеками",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 100 - 200Заливка: НетДобавки: ОвощиВид закуски: РиетБренд: Русское мореВес, гр: 101 - 200Вид морепродуктов: Морская капустаВид упаковки: КонтейнерТип продукта: Закуски из морепродуктов",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2026-04-08",
+          "text": "Понравился риет; хорошо в качестве гарнира к рыбе.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Грибанова",
+          "date": "2025-11-14",
+          "text": "Вкусно. Но острая, соленая.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3NDQ2MjU5L29yaWdpbmFsLzEvMjAyNS0xMC0yMyUyMDA4JTNBNDAlM0E1My45MDQ1MTMlMkIwMCUzQTAwLzQ3NDQ2MjU5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Закуски из рыбы, морепродуктов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/27758834-pasta-santa-bremor-krab-v-slivochnom-souse-150-g-c983b0f",
+      "external_id": "27758834",
+      "name": "Паста Санта Бремор Краб в сливочном соусе 150 г",
+      "price_line": "79,99 ₽ за 150 г",
+      "composition": "Рыбная продукция: мясо крабовое (имитация) (фарш рыбный (сурими): мясо рыбы, сахар, яичный белок, стабилизаторы: пирофосфат натрия, полифосфат натрия; вода питьевая, крахмалы: кукурузный, тапиоковый; масло растительное, соль, регулятор кислотности гидрокарбонат натрия, загустители: каррагинан из водорослей, тары камедь; ароматизатор, эмульгатор моно- и диглицериды жирных кислот, красители: кармины, экстракт паприки), мясо кальмара вареное (Л-кальмар перуанско-чилийский гигантский; Б-кальмар командорский), мясо краба камчатского вареное; масло растительное, вода питьевая, крахмал картофельный, сахар, соль, яичный желток, сухое обезжиренное молоко, сливки сухие, ароматизаторы, загуститель ксантановая камедь, консерванты: бензоат натрия, сорбат калия; регулятор кислотности уксусная кислота ледяная, краситель каротины. Продукт может содержать следы сои, глютена.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид закуски": "Паста",
+        "Вид морепродукта": "Крабы",
+        "Вес": "150.0 г",
+        "Заливка": "Соус",
+        "Добавки": "Кальмар",
+        "Вид упаковки": "Пластиковая банка",
+        "Условия хранения": "При температуре от -2°С до +4°С",
+        "Срок хранения": "4 мес"
+      },
+      "description": "Отличается нежной пастообразной текстурой и выразительным вкусом. Он подойдет для приготовления сэндвичей, бутербродов, аппетитных холодных закусок. Такой продукт внесет приятное разнообразие в привычное меню и будет полезен для здоровья. Он богат белком, витаминами из группы В и Е, содержит селен, йод, калий, медь, фосфор и другие элементы.",
+      "collections_line": "В подборках Заливка: СоусДобавки: КальмарВес, гр: 101 - 200Вид закуски: ПастаВид морепродуктов: КрабыБренд: Санта БреморВид упаковки: Пластиковая банкаТип продукта: Закуски из морепродуктовКалорийность на 100 гр, ккал: 201 - 300",
+      "reviews_summary": {
+        "rating_value": null,
+        "review_count": null,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Феликс",
+          "date": "2026-02-24",
+          "text": "Вкусно. Крабовый салат без лишних ингредиентов.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Любовь",
+          "date": "2024-03-29",
+          "text": "Крабовые палочки в майонезном соусе",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2024-03-28",
+          "text": "Очень вкусно. Дочке тоже понравилось",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3NzU4ODM0L29yaWdpbmFsLzEvMjAyNi0wMi0xMCUyMDE2JTNBMTUlM0E0OC40MzYzMDAlMkIwMCUzQTAwLzI3NzU4ODM0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Закуски из рыбы, морепродуктов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20279281-salat-ul-tramarin-dal-nevostochnyy-iz-morskoy-kapusty-220-g-8b2e6fa",
+      "external_id": "20279281",
+      "name": "Салат Ультрамарин Дальневосточный из морской капусты 220 г",
+      "price_line": "82,90 ₽ за 220 г",
+      "composition": "Капуста морская, заливка уксусная (вода питьевая, сахар, регулятор кислотности - кислота уксусная), лук сушеный, масло растительное, соль пищевая, пряности молотые (перец душистый, перец черный, корица, гвоздика, лист лавровый).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Консервы из морепродуктов",
+        "Вид": "Морская капуста",
+        "Форма выпуска": "Тонкоизмельченная",
+        "Заливка": "Уксус",
+        "Вес": "220.0 г",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от 0°С до +25°С и относительной влажности не более 75%",
+        "Срок хранения": "3,0 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: Металлическая банкаТип продукта: Консервы из морепродуктовВес, гр: 201 - 300Калорийность на 100 гр, ккал: До 99Заливка: УксусБренд: Ультрамарин",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Мария",
+          "date": "2026-04-13",
+          "text": "Хорошая капуста, минимальный состав",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Вячеслав",
+          "date": "2025-09-22",
+          "text": "Не совсем салат - только водоросли.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дарья",
+          "date": "2024-10-22",
+          "text": "Очень хороший",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMjc5MjgxL29yaWdpbmFsLzEvMjAyNC0xMi0xMiUyMDExJTNBMDYlM0EwOC4yNzAxODAlMkIwMCUzQTAwLzIwMjc5MjgxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Закуски из рыбы, морепродуктов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/47372610-pasta-santa-bremor-losos-140-g-f0fa698",
+      "external_id": "47372610",
+      "name": "Паста Санта Бремор лосось 140 г",
+      "price_line": "116,00 ₽ за 140 г",
+      "composition": "рыбная продукция (рыбы тресковые* вареные на пару: ^Д-сайда, ^П-пикша, треска атлантическая; тунец желтоперый* соленый (рыба, соль); рыбы лососевые подкопченные: форель радужная, лосось атлантический (семга)), масло растительное, вода питьевая, белок соевый, сахар, загустители: Е1414, Е1422, ксантановая камедь; соль, яичный желток, красители: кармины, экстракт паприки; ароматизатор, регулятор кислотности уксусная кислота ледяная. Продукт может содержать следы ракообразных",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид закуски": "Паста",
+        "Вид рыбы": "Лосось, Скумбрия",
+        "Вес": "140.0 г",
+        "Добавки": "Без добавок",
+        "Вид упаковки": "Пластиковая банка",
+        "Условия хранения": "при температуре от +2°С до +6°С",
+        "Срок хранения": "4 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: Санта БреморВид упаковки: Пластиковая банкаВес, гр: 101 - 200Вид рыбы: ЛососьТип продукта: Закуски из рыбыКалорийность на 100 гр, ккал: 301 - 400Добавки: Без добавокВид закуски: Паста",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3MzcyNjEwL29yaWdpbmFsLzEvMjAyNS0wOC0yOCUyMDEzJTNBMDclM0EwNS4wODk5NTklMkIwMCUzQTAwLzQ3MzcyNjEwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Закуски из рыбы, морепродуктов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/32859936-salat-russkoe-more-chuka-iz-morskih-vodorosley-s-orehovym-sousom-150-g-f7e8e88",
+      "external_id": "32859936",
+      "name": "Салат Русское море Чука из морских водорослей с ореховым соусом 150 г",
+      "price_line": "157,00 ₽ за 150 г · Мало калорий",
+      "composition": "водоросли шинкованные вареные (стебелек ундарии перистой, ламинария японская), сахар, вода питьевая, соевый соус (вода, соевые бобы, пшеница, соль), масло кунжутное, рисовый уксус, семя кунжутное обжаренное, арахис обжаренный, агент желирующий агар, уксус, соль, усилитель вкуса и аромата глутамат натрия 1-замещенный, консерванты: сорбат калия, бензоат натрия; грецкий орех обжаренный, перец чили, экстракт сафлора, регулятор кислотности лимонная кислота, дрожжевой экстракт, загуститель ксантановая камедь",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид салата": "Морские водоросли",
+        "Основные ингредиенты": "Водоросли, Орехи, Перец",
+        "Заливка": "Соус",
+        "Вес": "150.0 г",
+        "Кухни мира": "Азиатская",
+        "Вид упаковки": "Персональная упаковка",
+        "Условия хранения": "при температуре от -3°С до +5°С",
+        "Срок хранения": "4 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: Персональная упаковкаКалорийность на 100 гр, ккал: До 99Вес, гр: 101 - 200Заливка: СоусБренд: Санта БреморТип продукта: Салат",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMyODU5OTM2L29yaWdpbmFsLzEvMjAyNi0wMi0yMCUyMDE0JTNBMzUlM0EwNy4zNTgwMzUlMkIwMCUzQTAwLzMyODU5OTM2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Закуски из рыбы, морепродуктов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24924712-zalivnoe-meridian-iz-gorbushi-otvarnoy-v-zhele-200-g-7181c93",
+      "external_id": "24924712",
+      "name": "Заливное Меридиан из горбуши отварной в желе 200 г",
+      "price_line": "184,00 ₽ за 200 г",
+      "composition": "Горбуша отварная, вода, желирующий компонент, винная, лимонная, яблочная кислота, лимон, клюква, соль, специи, консервант Е211.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид закуски": "Заливное из рыбы",
+        "Вид рыбы": "Горбуша",
+        "Вес": "200.0 г",
+        "Заливка": "Желе",
+        "Добавки": "Без добавок",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "при температуре от +2°С до +6°С",
+        "Срок хранения": "2 мес"
+      },
+      "description": "Нежная отварная горбуша в желе — это прекрасный выбор для тех, кто хочет начать правильно питаться по утрам, но не успевает готовить соответствующие блюда. Она содержит очень мало калорий, но при этом богата кальцием, фосфором и витаминами. Рыба обладает отличным вкусом, а легкое желе практически тает во рту, оставляя небольшую кислинку.",
+      "collections_line": "В подборках Бренд: МеридианВид упаковки: ЛотокКалорийность на 100 гр, ккал: 201 - 300Вид закуски: Заливное из рыбыВид рыбы: ГорбушаТип продукта: Закуски из рыбыВес, гр: 101 - 200Заливка: ЖелеДобавки: Без добавок",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2025-05-02",
+          "text": "Приятный, чистый вкус, без лишних добавок и специй. Хороший источник белка. Корректная пищевая ценность: Б - 16 г, Ж - 5 г. Калорийность - 110 ккал / 100 г.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-03-27",
+          "text": "Очень понравилось, но солоновато",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2025-02-21",
+          "text": "Очень вкусно! Не пожалели о покупке. Особенно с такой хорошей скидкой!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0OTI0NzEyL29yaWdpbmFsLzEvMjAyMy0wNi0yN1QxMyUzQTIxJTNBMzMuOTQ3MTU2JTJCMDAlM0EwMC8yNDkyNDcxMl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Закуски из рыбы, морепродуктов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/36119825-sel-d-russkoe-more-file-kusochki-v-masle-s-aromatom-dyma-500-g-4c52765",
+      "external_id": "36119825",
+      "name": "Сельдь Русское море филе-кусочки в масле с ароматом дыма 500 г",
+      "price_line": "339,00 ₽ за 500 г",
+      "composition": "филе сельди, масло растительное, соль, регуляторы кислотности: винная, лимонная кислоты; усилитель вкуса и аромата глутамат натрия, консерванты: бензоат натрия, сорбат калия, ароматизаторы",
+      "general_info": {
+        "Вид рыбы": "Сельдь",
+        "Вес": "500.0 г",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "при температуре от -3°С до +3°С",
+        "Срок хранения": "3 мес"
+      },
+      "description": "Сельдь Русское море филе-кусочки с ароматом дыма, 500г — замечательный вариант для сытного и полезного перекуса. Сельдь уже нарезана на филе-кусочки, остается только выложить на хлеб. Особый посол сохраняет традиционный вкус рыбы, аромат дыма дарит наслаждение любимым продуктом.",
+      "collections_line": "В подборках Тип продукта: Закуски из рыбыБренд: Русское мореВид упаковки: КонтейнерКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 401 - 500Вид рыбы: Сельдь",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2026-04-08",
+          "text": "Вкусная, в меру соленая.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2MTE5ODI1L29yaWdpbmFsLzEvMjAyNC0wOC0xOVQwOSUzQTI1JTNBMjcuMDk0MzQ2JTJCMDAlM0EwMC8zNjExOTgyNV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Закуски из рыбы, морепродуктов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/26580919-pasta-santa-bremor-kal-mar-v-slivochnom-souse-s-avokado-150-g-d432ce2",
+      "external_id": "26580919",
+      "name": "Паста Санта Бремор Кальмар в сливочном соусе с авокадо 150 г",
+      "price_line": "125,00 ₽ за 150 г",
+      "composition": "Масло растительное, мясо кальмара вареное (Л - кальмар перуанско-чилийский гигантский; Б - кальмар командорский), вода питьевая, кукурузный и картофельный крахмалы, сахар, пюре из авокадо, соль, ароматизаторы, яичный желток, загуститель ксантановая камедь, консерванты: бензоат натрия, сорбат калия; сливки сухие, регулятор кислотности уксусная кислота ледяная, красители: медные комплексы хлорофиллов и хлорофиллинов, каротины. Продукт может содержать следы рыбы, ракообразных.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид закуски": "Паста",
+        "Вид морепродукта": "Кальмары",
+        "Вес": "150.0 г",
+        "Заливка": "Соус",
+        "Добавки": "Авокадо",
+        "Вид упаковки": "Пластиковая банка",
+        "Условия хранения": "При температуре от -2°C до +4°C",
+        "Срок хранения": "4 мес",
+        "Условия хранения 2": "После вскрытия хранить при температуре +4(±2)°С",
+        "Срок хранения 2": "2 сут"
+      },
+      "description": "Кальмар в сливочном соусе c авокадо — нежная паста с кусочками кальмара и и пюре авокадо. Вкус этой пасты нежный и маслянистый. В составе продукта два вида кальмара, которые имеют разную структуру мяса, что способствуют созданию многогранного вкуса. Сливочный вкус пасты достигается за счет добавления сливок в состав. Благодаря деликатному вмешиванию ингредиентов, паста приобретает воздушную консистенцию и нежный сливочный вкус. Кальмар в сливочном соусе идеально сочетается с сухариками и хлебцами, хрустящей чиабатой и венской вафлей, бородинским хлебом и крекерами, кукурузными и картофельными чипсами, картофелем фри и вареным яйцом, овощами и зеленью.",
+      "collections_line": "В подборках Добавки: АвокадоВид морепродуктов: КальмарыБренд: Санта БреморВид упаковки: Пластиковая банкаВид закуски: ПастаТип продукта: Закуски из морепродуктовКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 101 - 200Заливка: Соус",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Максим",
+          "date": "2025-05-23",
+          "text": "Вкусно, но очень много соли.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Маргарита",
+          "date": "2025-03-10",
+          "text": "Очень вкусно.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2NTgwOTE5L29yaWdpbmFsLzEvMjAyNi0wMS0xNiUyMDA3JTNBNDAlM0ExNS40MDU2MzklMkIwMCUzQTAwLzI2NTgwOTE5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Закуски из рыбы, морепродуктов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19629949-pasta-santa-bremor-antarktik-kril-iz-krilya-s-avokado-150-g-d51b264",
+      "external_id": "19629949",
+      "name": "Паста Санта Бремор Антарктик Криль из криля с авокадо 150 г",
+      "price_line": "147,00 ₽ за 150 г",
+      "composition": "Масло растительное, мясо антарктического криля* вареное, вода питьевая, сахар, крахмал картофельный, соль, пюре из авокадо, ароматизаторы, яичный желток, сухое обезжиренное молоко, регуляторы кислотности: уксусная кислота ледяная, молочная, яблочная, лимонная кислоты; загуститель ксантановая камедь, красители: медные комплексы хлорофиллов и хлорофиллинов, каротины.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид закуски": "Паста",
+        "Вид морепродукта": "Криль",
+        "Вес": "150.0 г",
+        "Заливка": "Без заливки/заправки",
+        "Добавки": "Авокадо",
+        "Вид упаковки": "Пластиковая банка",
+        "Примечание к составу": "Продукт может содержать следы рыбы.",
+        "Условия хранения": "При температуре от -2°С до +4°С",
+        "Срок хранения": "4 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: Санта БреморВид упаковки: Пластиковая банкаТип продукта: Закуски из морепродуктовЗаливка: НетДобавки: АвокадоКалорийность на 100 гр, ккал: 401 - 500Вес, гр: 101 - 200Вид закуски: ПастаВид морепродуктов: Криль",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Валерий",
+          "date": "2025-03-07",
+          "text": "Очень вкусная паста",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NjI5OTQ5L29yaWdpbmFsLzEvMjAyNS0xMC0zMCUyMDE0JTNBNDQlM0E0Ni42NDcwNjclMkIwMCUzQTAwLzE5NjI5OTQ5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Закуски из рыбы, морепродуктов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/41835-pasta-santa-bremor-antarktik-iz-krilya-klassicheskaya-150-g-e0f29ed",
+      "external_id": "41835",
+      "name": "Паста Санта Бремор Антарктик из криля классическая 150 г",
+      "price_line": "131,00 ₽ за 150 г",
+      "composition": "Масло растительное, мясо антарктического криля вареное, вода питьевая, сахар, крахмал картофельный, соль, яичный желток, сухое обезжиренное молоко, ароматизаторы, регуляторы кислотности: уксусная кислота ледяная, молочная, яблочная, лимонная кислоты; загуститель ксантановая камедь, красители: кармины, экстракт паприки.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид закуски": "Паста",
+        "Вид морепродукта": "Криль",
+        "Вес": "150.0 г",
+        "Заливка": "Крем",
+        "Добавки": "Без добавок",
+        "Вид упаковки": "Пластиковая банка",
+        "Примечание к составу": "Продукт может содержать следы рыбы.",
+        "Условия хранения": "При температуре от -2°С до +4°С",
+        "Срок хранения": "4 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до + 6°С",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Антарктик Криль — необычное сочетание сладко-сливочной крем-пасты с кусочками криля. Мясо дикого криля — невероятно вкусное и ароматное, имеет неповторимую упругую и сочную структуру. Криль — это маленькая креветка-рачок, обитающая в чистых холодных водах Антарктики на глубине около 300 метров, сохраняет в себе всю свежесть ледников и богатство вкуса от природы. Несмотря на крохотный размер, он обладает высокой пищевой ценностью: это важнейший источник белка, витаминов и минеральных веществ. Добавление воздушного сладко-сливочного соуса придает продукту особый вкус. Антарктик Криль идеально сочетается с сухариками и хлебцами, хрустящей чиабатой и венской вафлей, бородинским хлебом и крекерами, кукурузными и картофельными чипсами, картофелем фри и вареным яйцом, овощами и зеленью.",
+      "collections_line": "В подборках Вид упаковки: Пластиковая банкаТип продукта: Закуски из морепродуктовВид морепродуктов: КрильКалорийность на 100 гр, ккал: 401 - 500Вес, гр: 101 - 200Заливка: КремДобавки: Без добавокВид закуски: ПастаБренд: Санта Бремор",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 23,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Станислав",
+          "date": "2026-02-04",
+          "text": "Горький,есть не возможно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александра",
+          "date": "2024-10-12",
+          "text": "Вот бы такую в киллограмовой таре!))) очень вкусная!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Демьян",
+          "date": "2024-09-01",
+          "text": "Отличная штука, как закуска для намазки на крекеры",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQxODM1L29yaWdpbmFsLzEvMjAyNi0wMi0xMSUyMDEyJTNBMzMlM0E0MC4yNzgxMTElMkIwMCUzQTAwLzQxODM1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Закуски из рыбы, морепродуктов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/23853494-krevetki-russkoe-more-korolevskie-v-zalivke-180-g-8adb543",
+      "external_id": "23853494",
+      "name": "Креветки Русское море королевские в заливке 180 г",
+      "price_line": "289,00 ₽ за 180 г",
+      "composition": "Вода питьевая, мясо креветки вареное (45%), соль поваренная, регуляторы кислотности: уксусная кислота леденая, лимонная кислота, усилитель вкуса и аромата глутамат натрия -1 замещенный, сахар.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид закуски": "Заливное из морепродуктов",
+        "Вид морепродукта": "Креветки",
+        "Вес": "180.0 г",
+        "Заливка": "Рассол",
+        "Добавки": "Без добавок",
+        "Вид упаковки": "Лоток",
+        "Примечание к составу": "Продукт может содержать следы горчицы, рыбы, моллюсков,яичных продуктов,злаков.",
+        "Условия хранения": "при температуре от +2°С до +6°С",
+        "Срок хранения": "4 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до +5°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Отличаются приятным пикантным вкусом и станут удачным дополнением к различным салатам, пицце и закускам.",
+      "collections_line": "В подборках Бренд: Русское мореКалорийность на 100 гр, ккал: До 99Вес, гр: 101 - 200Заливка: РассолДобавки: Без добавокВид упаковки: ЛотокТип продукта: Закуски из морепродуктовВид закуски: Заливное из морепродуктовВид морепродуктов: Креветки",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталия",
+          "date": "2025-12-14",
+          "text": "Сплошной уксус. Кислая резина.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2025-06-15",
+          "text": "Очень вкусно, взяла на пробу, теперь всегда буду брать",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Светлана",
+          "date": "2025-01-27",
+          "text": "Мешал вкус и запах.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzODUzNDk0L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQ2JTNBMzAuODQ0MDQ1JTJCMDAlM0EwMC8yMzg1MzQ5NF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Закуски из рыбы, морепродуктов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15293646-krem-pasta-santa-bremor-antarktik-kril-iz-moreproduktov-slivochno-chesnochnaya-150-g-e64d18a",
+      "external_id": "15293646",
+      "name": "Крем-паста Санта Бремор Антарктик-Криль из морепродуктов сливочно-чесночная 150 г",
+      "price_line": "131,00 ₽ за 150 г",
+      "composition": "Масло растительное, мясо криля, вода питьевая, сахар, крахмал картофельный, соль, чеснок, яичный желток, сухое обезжиренное молоко, ароматизаторы, сливки сухие, регуляторы кислотности (уксусная кислота ледяная, молочная, яблочная, лимонная кислоты), загуститель ксантановая камедь, консерванты (бензоат натрия, сорбат калия).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид закуски": "Паста",
+        "Вид морепродукта": "Криль",
+        "Вес": "150.0 г",
+        "Заливка": "Масло",
+        "Добавки": "Чеснок",
+        "Вид упаковки": "Пластиковая банка",
+        "Условия хранения": "При температуре +4(±2)°С",
+        "Срок хранения": "4 мес"
+      },
+      "description": "Преимущества: омега-3; ценный белок; без консервантов; дикий антарктический криль.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 401 - 500Заливка: МаслоВид закуски: ПастаВид морепродуктов: КрильБренд: Санта БреморТип продукта: Закуски из морепродуктовВес, гр: 101 - 200Добавки: ЧеснокВид упаковки: Пластиковая банка",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2024-08-28",
+          "text": "Очень вкусно! Уже много лет покупаю этот продукт, особенно радуют акции на эту пасту. Перепробовала все варианты, но именно сливочно-чесночная с крилем самая вкусная. Рекомендую к покупке!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjkzNjQ2L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDglM0ExMC4yMjMzODIlMkIwMCUzQTAwLzE1MjkzNjQ2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Закуски из рыбы, морепродуктов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/41816-pasta-santa-bremor-antarktik-kril-podkopchennyy-iz-moreproduktov-krem-150-g-21fc6af",
+      "external_id": "41816",
+      "name": "Паста Санта Бремор Антарктик криль подкопченный из морепродуктов крем 150 г",
+      "price_line": "131,00 ₽ за 150 г",
+      "composition": "Масло подсолнечное, мясо криля, яичный желток, стабилизаторы, молочный белок, сахар, соль, чеснок, ароматизатор.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид закуски": "Паста",
+        "Вид морепродукта": "Криль",
+        "Вес": "150.0 г",
+        "Заливка": "Крем",
+        "Добавки": "Без добавок",
+        "Вид упаковки": "Пластиковая банка",
+        "Условия хранения": "При температуре +4(±2)°С",
+        "Срок хранения": "4,0 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до + 6°С",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Антарктик Криль — необычное сочетание сладко-сливочной крем-пасты с кусочками криля. Мясо дикого криля — невероятно вкусное и ароматное, имеет неповторимую упругую и сочную структуру. Криль — это маленькая креветка-рачок, обитающая в чистых холодных водах Антарктики на глубине около 300 метров, сохраняет в себе всю свежесть ледников и богатство вкуса от природы. Несмотря на крохотный размер, он обладает высокой пищевой ценностью: это важнейший источник белка, витаминов и минеральных веществ. Добавление воздушного сладко-сливочного соуса придает продукту особый вкус. Антарктик Криль идеально сочетается с сухариками и хлебцами, хрустящей чиабатой и венской вафлей, бородинским хлебом и крекерами, кукурузными и картофельными чипсами, картофелем фри и вареным яйцом, овощами и зеленью.",
+      "collections_line": "В подборках Бренд: Санта БреморВид упаковки: Пластиковая банкаТип продукта: Закуски из морепродуктовВес, гр: 101 - 200Заливка: КремВид закуски: ПастаКалорийность на 100 гр, ккал: 401 - 500Добавки: Без добавокВид морепродуктов: Криль",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQxODE2L29yaWdpbmFsLzEvMjAyNi0wNC0xNyUyMDE4JTNBMTQlM0EwOS42NjczMTglMkIwMCUzQTAwLzQxODE2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Закуски из рыбы, морепродуктов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "section": "Готовая еда",
+    "fetched_at": "2026-05-02T09:55:22.350426+00:00"
+  },
+  "summary": {
+    "categories": 12,
+    "items_by_category_sum": 0,
+    "unique_product_urls": 0
+  },
+  "categories": [
+    {
+      "name": "Завтраки",
+      "slug": "zavtraki",
+      "url": "https://kuper.ru/categories/zavtraki",
+      "file": "C:/github/0. Main/SmartFood/kuper_gotovaya-eda_section_details/zavtraki.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Салаты, закуски",
+      "slug": "salati-zakuski",
+      "url": "https://kuper.ru/categories/salati-zakuski",
+      "file": "C:/github/0. Main/SmartFood/kuper_gotovaya-eda_section_details/salati-zakuski.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Супы",
+      "slug": "supi",
+      "url": "https://kuper.ru/categories/supi",
+      "file": "C:/github/0. Main/SmartFood/kuper_gotovaya-eda_section_details/supi.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Вторые блюда",
+      "slug": "vtorie-blyuda",
+      "url": "https://kuper.ru/categories/vtorie-blyuda",
+      "file": "C:/github/0. Main/SmartFood/kuper_gotovaya-eda_section_details/vtorie-blyuda.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Замороженные блюда, пицца",
+      "slug": "zamorozhennie-blyuda-pitstsa",
+      "url": "https://kuper.ru/categories/zamorozhennie-blyuda-pitstsa",
+      "file": "C:/github/0. Main/SmartFood/kuper_gotovaya-eda_section_details/zamorozhennie-blyuda-pitstsa.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Консервированные блюда",
+      "slug": "konservirovannie-blyuda",
+      "url": "https://kuper.ru/categories/konservirovannie-blyuda",
+      "file": "C:/github/0. Main/SmartFood/kuper_gotovaya-eda_section_details/konservirovannie-blyuda.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Залить кипятком",
+      "slug": "zalit-kipyatkom",
+      "url": "https://kuper.ru/categories/zalit-kipyatkom",
+      "file": "C:/github/0. Main/SmartFood/kuper_gotovaya-eda_section_details/zalit-kipyatkom.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Сэндвичи, пицца, пирожки",
+      "slug": "sendvichi-pitstsa-pirozhki",
+      "url": "https://kuper.ru/categories/sendvichi-pitstsa-pirozhki",
+      "file": "C:/github/0. Main/SmartFood/kuper_gotovaya-eda_section_details/sendvichi-pitstsa-pirozhki.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Суши, роллы, онигири",
+      "slug": "sushi-rolli-onigiri",
+      "url": "https://kuper.ru/categories/sushi-rolli-onigiri",
+      "file": "C:/github/0. Main/SmartFood/kuper_gotovaya-eda_section_details/sushi-rolli-onigiri.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Десерты, выпечка, фрукты",
+      "slug": "deserti-vipechka-frukti",
+      "url": "https://kuper.ru/categories/deserti-vipechka-frukti",
+      "file": "C:/github/0. Main/SmartFood/kuper_gotovaya-eda_section_details/deserti-vipechka-frukti.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Чай, кофе",
+      "slug": "chaj-kofe-2e0b973",
+      "url": "https://kuper.ru/categories/chaj-kofe-2e0b973",
+      "file": "C:/github/0. Main/SmartFood/kuper_gotovaya-eda_section_details/chaj-kofe-2e0b973.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Соки, лимонады",
+      "slug": "soki-limonadi-e7c9400",
+      "url": "https://kuper.ru/categories/soki-limonadi-e7c9400",
+      "file": "C:/github/0. Main/SmartFood/kuper_gotovaya-eda_section_details/soki-limonadi-e7c9400.json",
+      "items": 0,
+      "done": false
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "status": 200,
+  "ok": true,
+  "url": "https://5d.5ka.ru/api/catalog/v2/stores/35XY/products/3403476?mode=store&include_restrict=true",
+  "payload": {
+    "plu": 3403476,
+    "name": "Масло сладкосливочное Красная цена Крестьянское 72.5% БЗМЖ 180г",
+    "image_links": {
+      "small": [
+        "https://catalog-images.x5static.net/product/1168952-main/320x320.jpeg?updated_at=2025-02-28T09:56:37.787Z"
+      ],
+      "normal": [
+        "https://catalog-images.x5static.net/product/1168952-main/800x800.jpeg?updated_at=2025-02-28T09:56:37.787Z"
+      ]
+    },
+    "uom": "шт",
+    "step": "1.0",
+    "rating": {
+      "rating_average": 4.91,
+      "rates_count": 57425,
+      "reviews_count": null
+    },
+    "promo": null,
+    "prices": [
+      {
+        "value": "119.99",
+        "placement_type": "regular_primary"
+      }
+    ],
+    "labels": null,
+    "cpd_labels": null,
+    "property_clarification": "180 г",
+    "has_age_restriction": false,
+    "stock_limit": "66.00",
+    "median_price": null,
+    "initial_weight_step": "1.0",
+    "min_weight": "1.0",
+    "max_qty_per_order": null,
+    "prices_cpd": null,
+    "price_piece_unit": null,
+    "description": "Масло Крестьянское «Красная цена» —  натуральный продукт из жирных пастеризованных сливок. Имеет нежный вкус и сливочный аромат. Подходит для приготовления бутербродов, выпечки, кремов и соусов, вкусно добавлять в каши.",
+    "description_md": "Масло Крестьянское «Красная цена» —  натуральный продукт из жирных пастеризованных сливок. Имеет нежный вкус и сливочный аромат. Подходит для приготовления бутербродов, выпечки, кремов и соусов, вкусно добавлять в каши.",
+    "description_html": "<p>Масло Крестьянское «Красная цена» —  натуральный продукт из жирных пастеризованных сливок. Имеет нежный вкус и сливочный аромат. Подходит для приготовления бутербродов, выпечки, кремов и соусов, вкусно добавлять в каши.</p>",
+    "nutrients": [
+      {
+        "value": "1.0",
+        "text": "белки"
+      },
+      {
+        "value": "72.5",
+        "text": "жиры"
+      },
+      {
+        "value": "1.4",
+        "text": "углеводы"
+      },
+      {
+        "value": "662.0",
+        "text": "ккал"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Вес",
+        "value": "0.18",
+        "uom": "кг"
+      },
+      {
+        "name": "Срок хранения",
+        "value": "2 месяца",
+        "uom": null
+      },
+      {
+        "name": "Условия хранения",
+        "value": "при температуре не выше -18°С",
+        "uom": null
+      },
+      {
+        "name": "Бренд",
+        "value": "Красная цена",
+        "uom": null
+      },
+      {
+        "name": "Страна производства",
+        "value": "Россия",
+        "uom": null
+      },
+      {
+        "name": "Белки",
+        "value": "1.0",
+        "uom": "г"
+      },
+      {
+        "name": "Жиры",
+        "value": "72.5",
+        "uom": "г"
+      },
+      {
+        "name": "Углеводы",
+        "value": "1.4",
+        "uom": "г"
+      },
+      {
+        "name": "Энергетическая ценность",
+        "value": "662.0",
+        "uom": "ккал"
+      }
+    ],
+    "ingredients": "высокожирные пастеризованные сливки",
+    "ingredients_html": null,
+    "is_available": true,
+    "is_various_manufacturers": true,
+    "is_marketplace": false,
+    "marketplace_informer": null,
+    "badges": [],
+    "orange_loyalty_points": 70,
+    "can_view_reviews": false,
+    "features": null,
+    "pharmacy": null,
+    "stickers": null,
+    "social_proof": null,
+    "navigation_section": null,
+    "is_quality_mark": false,
+    "price_unit_label": null,
+    "package_quantity": null,
+    "x5_packet_banner": null,
+    "allergens": null,
+    "main_v2_photo": null,
+    "service_options": null
+  },
+  "sap_code": "35XY",
+  "delivery_panel_store": {
+    "selectedAddress": {
+      "value": null,
+      "coordinates": [],
+      "sapCode": "35XY",
+      "shopAddress": "Москва, Севастопольский проспект, 28к2"
+    },
+    "selectedStore": {
+      "coordinates": [],
+      "sapCode": "35XY",
+      "shopAddress": ""
+    },
+    "filterData": {
+      "value": "",
+      "source": [],
+      "loadingState": 0,
+      "coordinates": [],
+      "selectedItem": null,
+      "hasDelivery": 0,
+      "sapCode": "35XY",
+      "shopAddress": "Москва, Севастопольский проспект, 28к2",
+      "error": null
+    },
+    "geoPositionError": false,
+    "fetchApplyPrevAddress": 1,
+    "isReadyForStorage": true
+  },
+  "source_page_url": "https://5ka.ru/product/maslo-sladkoslivochnoe-krasnaya-tsena-krestyanskoe--3403476/"
+}

@@ -1,0 +1,1697 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/polufabrikati-iz-myasa-ptitsi",
+    "fetched_at": "2026-05-04T03:07:34.791297+00:00"
+  },
+  "section": {
+    "slug": "myaso-ptitsa",
+    "name": "Мясо, птица"
+  },
+  "category": {
+    "slug": "polufabrikati-iz-myasa-ptitsi",
+    "name": "Фарш, полуфабрикаты",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Мясо, птица",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Фарш, полуфабрикаты"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/36050140-farsh-iz-file-grudki-petelinka-premium-ohlazhdennyy-450-g-d2a03ca",
+      "external_id": "36050140",
+      "name": "Фарш из филе грудки Петелинка Премиум охлажденный 450 г",
+      "price_text": "Цена без скидки за 1 шт.235,00 ₽Цена со скидкой за 1 шт.199,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.199,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2MDUwMTQwL29yaWdpbmFsLzEvMjAyNC0wOC0xOVQwNCUzQTIxJTNBMjEuODU0NjY4JTJCMDAlM0EwMC8zNjA1MDE0MF8xLmpwZw==.avif",
+      "card_text": "Скидка\n-15%\nФарш из филе грудки Петелинка Премиум охлажденный 450 г\n450 г\nЦена без скидки за 1 шт.\n235,00 ₽\nЦена со скидкой за 1 шт.\n199,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15108780-shnitsel-kurinyy-petelinka-ohlazhdennyy-300-g-98e535e",
+      "external_id": "15108780",
+      "name": "Шницель куриный Петелинка охлажденный 300 г",
+      "price_text": "Цена без скидки за 1 шт.169,00 ₽Цена со скидкой за 1 шт.129,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MTA4NzgwL29yaWdpbmFsLzEvMjAyNC0xMC0zMFQxMyUzQTMzJTNBNDguNDI2MjM4JTJCMDAlM0EwMC8xNTEwODc4MF8xLmpwZw==.avif",
+      "card_text": "4,2\n10\nСкидка\n-24%\nШницель куриный Петелинка охлажденный 300 г\n300 г\nЦена без скидки за 1 шт.\n169,00 ₽\nЦена со скидкой за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/132045-farsh-govyazhiy-samson-ohlazhdennyy-750-g-1f06920",
+      "external_id": "132045",
+      "name": "Фарш говяжий Самсон охлажденный 750 г",
+      "price_text": "Цена за 1 шт.869,00 ₽",
+      "old_price_text": "Цена за 1 шт.869,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzMjA0NS9vcmlnaW5hbC8xLzIwMjUtMDItMTklMjAwOCUzQTU1JTNBMDkuMDgyNTU0JTJCMDAlM0EwMC8xMzIwNDVfMS5qcGc=.avif",
+      "card_text": "4,8\n12\nФарш говяжий Самсон охлажденный 750 г\n750 г\nЦена за 1 шт.\n869,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/42407-naggetsy-kurinye-metro-chef-zamorozhennye-1-5-kg",
+      "external_id": "42407",
+      "name": "Наггетсы куриные METRO Chef замороженные 1,5 кгЗаморозка",
+      "price_text": "Цена за 1 шт.999,00 ₽",
+      "old_price_text": "Цена за 1 шт.999,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyNDA3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0ExMy45OTM5MzklMkIwMCUzQTAwLzQyNDA3XzEuanBn.avif",
+      "card_text": "4,2\n54\nBMPL 10% от 2 шт\nНаггетсы куриные METRO Chef замороженные 1,5 кг\nЗаморозка\n1 500 г\nЦена за 1 шт.\n999,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/132040-farsh-svino-govyazhiy-samson-domashniy-ohlazhdennyy-750-g-862202c",
+      "external_id": "132040",
+      "name": "Фарш свино-говяжий Самсон Домашний охлажденный 750 г",
+      "price_text": "Цена за 1 шт.597,00 ₽",
+      "old_price_text": "Цена за 1 шт.597,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzMjA0MC9vcmlnaW5hbC8xLzIwMjUtMDItMTklMjAwOCUzQTU1JTNBMTcuNDQ4NjE2JTJCMDAlM0EwMC8xMzIwNDBfMS5qcGc=.avif",
+      "card_text": "4,7\n2\nФарш свино-говяжий Самсон Домашний охлажденный 750 г\n750 г\nЦена за 1 шт.\n597,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/132044-farsh-govyazhiy-samson-ohlazhdennyy-400-g-2f4057f",
+      "external_id": "132044",
+      "name": "Фарш говяжий Самсон охлажденный 400 г",
+      "price_text": "Цена за 1 шт.499,00 ₽",
+      "old_price_text": "Цена за 1 шт.499,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzMjA0NC9vcmlnaW5hbC8xLzIwMjUtMDItMTklMjAwOCUzQTU1JTNBMTguMTYzNzEzJTJCMDAlM0EwMC8xMzIwNDRfMS5qcGc=.avif",
+      "card_text": "4,9\n20\nФарш говяжий Самсон охлажденный 400 г\n400 г\nЦена за 1 шт.\n499,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/33163037-shashlyk-svinoy-ostankino-ohlazhdennyy-2-kg-b4c33f8",
+      "external_id": "33163037",
+      "name": "Шашлык свиной Останкино охлажденный ~2 кг",
+      "price_text": "Цена без скидки за 1 шт.958,00 ₽Цена со скидкой за 1 шт.758,02 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.758,02 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzMTYzMDM3L29yaWdpbmFsLzEvMjAyNC0wNC0xOVQxMSUzQTI5JTNBMDIuMjc3NzIyJTJCMDAlM0EwMC8zMzE2MzAzN18xLmpwZw==.avif",
+      "card_text": "5\n1\nСкидка\n-21%\nШашлык свиной Останкино охлажденный ~2 кг\n2 000 г\nЦена без скидки за 1 шт.\n958,00 ₽\nЦена со скидкой за 1 шт.\n758,02 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/247858-burger-govyazhiy-praymbif-layt-ohlazhdennyy-320-g",
+      "external_id": "247858",
+      "name": "Бургер говяжий ПраймБиф Лайт охлажденный 320 г",
+      "price_text": "Цена за 1 шт.389,00 ₽",
+      "old_price_text": "Цена за 1 шт.389,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0Nzg1OC9vcmlnaW5hbC8xLzIwMjUtMTEtMjYlMjAxMiUzQTE2JTNBNDYuMDMxNzYwJTJCMDAlM0EwMC8yNDc4NThfMS5qcGc=.avif",
+      "card_text": "5\n4\nБургер говяжий ПраймБиф Лайт охлажденный 320 г\n320 г\nЦена за 1 шт.\n389,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/46057420-kotlety-iz-indeyki-indilayt-halyal-ohlazhdyonnye-400-g",
+      "external_id": "46057420",
+      "name": "Котлеты из индейки Индилайт Халяль охлаждённые 400 гХаляль",
+      "price_text": "Цена за 1 шт.341,00 ₽",
+      "old_price_text": "Цена за 1 шт.341,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2MDU3NDIwL29yaWdpbmFsLzEvMjAyNS0xMC0wMSUyMDEyJTNBNTElM0E1MC42NDEzNDIlMkIwMCUzQTAwLzQ2MDU3NDIwXzEuanBn.avif",
+      "card_text": "5\nКотлеты из индейки Индилайт Халяль охлаждённые 400 г\nХаляль\n400 г\nЦена за 1 шт.\n341,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/104787-farsh-svino-govyazhiy-samson-domashniy-ohlazhdennyy-400-g",
+      "external_id": "104787",
+      "name": "Фарш свино-говяжий Самсон Домашний охлажденный 400 г",
+      "price_text": "Цена за 1 шт.339,00 ₽",
+      "old_price_text": "Цена за 1 шт.339,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwNDc4Ny9vcmlnaW5hbC8xLzIwMjUtMDItMTklMjAwOCUzQTU1JTNBMDIuMzA1ODQ4JTJCMDAlM0EwMC8xMDQ3ODdfMS5qcGc=.avif",
+      "card_text": "4,5\n9\nФарш свино-говяжий Самсон Домашний охлажденный 400 г\n400 г\nЦена за 1 шт.\n339,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/150382-burger-iz-mramornoy-govyadiny-praymbif-ohlazhdennyy-390-g",
+      "external_id": "150382",
+      "name": "Бургер из мраморной говядины ПраймБиф охлажденный 390 г",
+      "price_text": "Цена за 1 шт.449,00 ₽",
+      "old_price_text": "Цена за 1 шт.449,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDM4Mi9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E0MiUzQTEwLjQxNjMzMiUyQjAwJTNBMDAvMTUwMzgyXzEuanBn.avif",
+      "card_text": "4,8\n14\nБургер из мраморной говядины ПраймБиф охлажденный 390 г\n390 г\nЦена за 1 шт.\n449,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/39059309-kolbaski-blizhnie-gorki-avstriyskie-iz-svininy-ohlazhdennye-400-g",
+      "external_id": "39059309",
+      "name": "Колбаски Ближние Горки Австрийские из свинины охлажденные...",
+      "price_text": "Цена без скидки за 1 шт.269,01 ₽Цена со скидкой за 1 шт.179,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.179,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5MDU5MzA5L29yaWdpbmFsLzEvMjAyNC0xMi0xNyUyMDE0JTNBMDAlM0EzMy43MTQ0MzUlMkIwMCUzQTAwLzM5MDU5MzA5XzEuanBn.avif",
+      "card_text": "Скидка\n-33%\nКолбаски Ближние Горки Австрийские из свинины охлажденные...\n400 г\nЦена без скидки за 1 шт.\n269,01 ₽\nЦена со скидкой за 1 шт.\n179,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/48610776-file-grudki-indeyki-indilayt-v-slivochnom-souse-ohlazhdyonnoe-800-g-80fc2b1",
+      "external_id": "48610776",
+      "name": "Филе грудки индейки Индилайт в сливочном соусе охлаждённое...",
+      "price_text": "Цена без скидки за 1 шт.489,01 ₽Цена со скидкой за 1 шт.409,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.409,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4NjEwNzc2L29yaWdpbmFsLzEvMjAyNi0wNC0yMyUyMDE0JTNBMjElM0E1NS42MDU0ODklMkIwMCUzQTAwLzQ4NjEwNzc2XzEuanBn.jpg",
+      "card_text": "5\n3\nСкидка\n-16%\nФиле грудки индейки Индилайт в сливочном соусе охлаждённое...\n800 г\nЦена без скидки за 1 шт.\n489,01 ₽\nЦена со скидкой за 1 шт.\n409,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/106322-kolbaski-svinye-blizhnie-gorki-chevapchichi-ohlazhdennye-300-g",
+      "external_id": "106322",
+      "name": "Колбаски свиные Ближние Горки Чевапчичи охлажденные 300 г",
+      "price_text": "Цена без скидки за 1 шт.249,00 ₽Цена со скидкой за 1 шт.139,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.139,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwNjMyMi9vcmlnaW5hbC8xLzIwMjYtMDMtMjUlMjAxMyUzQTM0JTNBNTguNjgyNjExJTJCMDAlM0EwMC8xMDYzMjJfMS5qcGc=.jpg",
+      "card_text": "4,4\n7\nСкидка\n-44%\nКолбаски свиные Ближние Горки Чевапчичи охлажденные 300 г\n300 г\nЦена без скидки за 1 шт.\n249,00 ₽\nЦена со скидкой за 1 шт.\n139,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/347604-kolbaski-kurinye-petruha-master-bavarskie-ohlazhdennye-600-g-80ce9ad",
+      "external_id": "347604",
+      "name": "Колбаски куриные Петруха мастер Баварские охлажденные 600 г",
+      "price_text": "Цена без скидки за 1 шт.239,00 ₽Цена со скидкой за 1 шт.215,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.215,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0NzYwNC9vcmlnaW5hbC8xLzIwMjUtMDQtMDklMjAxMCUzQTUyJTNBNTAuNjI0MDkwJTJCMDAlM0EwMC8zNDc2MDRfMS5qcGc=.jpg",
+      "card_text": "4,7\n23\nСкидка\n-10%\nКолбаски куриные Петруха мастер Баварские охлажденные 600 г\n600 г\nЦена без скидки за 1 шт.\n239,00 ₽\nЦена со скидкой за 1 шт.\n215,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15652908-kotlety-kurinye-petruha-master-slivochnye-s-syrom-ohlazhdennye-500-g",
+      "external_id": "15652908",
+      "name": "Котлеты куриные Петруха Мастер сливочные с сыром...",
+      "price_text": "Цена без скидки за 1 шт.199,00 ₽Цена со скидкой за 1 шт.179,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.179,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NjUyOTA4L29yaWdpbmFsLzEvMjAyNS0wNC0wOSUyMDEwJTNBNTIlM0ExMi4zNTU5MDklMkIwMCUzQTAwLzE1NjUyOTA4XzEuanBn.jpg",
+      "card_text": "мало оценок\n1\nСкидка\n-10%\nКотлеты куриные Петруха Мастер сливочные с сыром...\n500 г\nЦена без скидки за 1 шт.\n199,00 ₽\nЦена со скидкой за 1 шт.\n179,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20417301-frikadel-ki-iz-indeyki-indilayt-ohlazhdennye-300-g",
+      "external_id": "20417301",
+      "name": "Фрикадельки из индейки Индилайт охлажденные 300 г",
+      "price_text": "Цена за 1 шт.195,00 ₽",
+      "old_price_text": "Цена за 1 шт.195,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNDE3MzAxL29yaWdpbmFsLzEvMjAyNS0wMi0xMiUyMDEwJTNBMzMlM0EzNy42MTE2NDAlMkIwMCUzQTAwLzIwNDE3MzAxXzEuanBn.jpg",
+      "card_text": "4,9\n3\nФрикадельки из индейки Индилайт охлажденные 300 г\n300 г\nЦена за 1 шт.\n195,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1474502-farsh-iz-indeyki-indilayt-klassicheskiy-ohlazhdennyy-450-g",
+      "external_id": "1474502",
+      "name": "Фарш из индейки Индилайт Классический охлажденный 450 г",
+      "price_text": "Цена за 1 шт.239,00 ₽",
+      "old_price_text": "Цена за 1 шт.239,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0NzQ1MDIvb3JpZ2luYWwvMS8yMDI1LTEwLTI0JTIwMTUlM0ExNiUzQTIyLjYyNTkyNiUyQjAwJTNBMDAvMTQ3NDUwMl8xLmpwZw==.jpg",
+      "card_text": "4,2\n14\nФарш из индейки Индилайт Классический охлажденный 450 г\n450 г\nЦена за 1 шт.\n239,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1478436-kotlety-kurinye-miratorg-mini-s-motsarelloy-ohlazhdennye-380-g-36d57ea",
+      "external_id": "1478436",
+      "name": "Котлеты куриные Мираторг мини с моцареллой охлажденные 380 г",
+      "price_text": "Цена без скидки за 1 шт.239,00 ₽Цена со скидкой за 1 шт.179,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.179,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0Nzg0MzYvb3JpZ2luYWwvMS8yMDI2LTA0LTMwVDA3JTNBMDMlM0ExNC4wMjU3NzAlMkIwMCUzQTAwLzE0Nzg0MzZfMS5wbmc=.jpg",
+      "card_text": "4,6\n7\nСкидка\n-25%\nКотлеты куриные Мираторг мини с моцареллой охлажденные 380 г\n380 г\nЦена без скидки за 1 шт.\n239,00 ₽\nЦена со скидкой за 1 шт.\n179,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19858688-kolbaski-cherkizovo-bavarskie-i-chorizo-ohlazhdennye-540-g",
+      "external_id": "19858688",
+      "name": "Колбаски Черкизово Баварские и Чоризо охлажденные 540 г",
+      "price_text": "Цена без скидки за 1 шт.365,00 ₽Цена со скидкой за 1 шт.289,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.289,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5ODU4Njg4L29yaWdpbmFsLzEvMjAyNS0xMS0wMSUyMDA4JTNBNDclM0EwNi44MzAwNDElMkIwMCUzQTAwLzE5ODU4Njg4XzEuanBn.jpg",
+      "card_text": "4,8\n11\nСкидка\n-21%\nКолбаски Черкизово Баварские и Чоризо охлажденные 540 г\n540 г\nЦена без скидки за 1 шт.\n365,00 ₽\nЦена со скидкой за 1 шт.\n289,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/33101254-farsh-iz-file-indeyki-indilayt-ohlazhdennyy-450-g",
+      "external_id": "33101254",
+      "name": "Фарш из филе индейки Индилайт охлажденный 450 г",
+      "price_text": "Цена за 1 шт.280,01 ₽",
+      "old_price_text": "Цена за 1 шт.280,01 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzMTAxMjU0L29yaWdpbmFsLzEvMjAyNi0wMy0xNiUyMDEwJTNBNDAlM0E0NC44MjA2NjglMkIwMCUzQTAwLzMzMTAxMjU0XzEuanBn.jpg",
+      "card_text": "мало оценок\nФарш из филе индейки Индилайт охлажденный 450 г\n450 г\nЦена за 1 шт.\n280,01 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/36050140-farsh-iz-file-grudki-petelinka-premium-ohlazhdennyy-450-g-d2a03ca",
+      "external_id": "36050140",
+      "name": "Фарш из филе грудки Петелинка Премиум охлажденный 450 г",
+      "price_line": "199,00 ₽ за 450 г",
+      "composition": "Филе и кожа цыплят-бройлеров, пшеничная клетчатка, мальтодекстрин, натуральный ароматизатор, соль, экстракт лимона, чеснок.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Фарш",
+        "Вид мяса": "Курица",
+        "Режим хранения": "Охлажденные",
+        "Вес": "450.0 г",
+        "Обработка": "Фаршированные",
+        "Вид упаковки": "Вакуумная упаковка",
+        "Условия хранения": "Мин -2℃ макс 2 ℃",
+        "Срок хранения": "10 сут"
+      },
+      "description": "Фарш премиум из филе грудки петелинка охлажденная 450 г",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 100 - 200Вес, гр: 401 - 500Режим хранения: В холодильникеВид упаковки: ВакуумнаяВид мяса: КурицаВид полуфабриката: ФаршБренд: Петелинка",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2MDUwMTQwL29yaWdpbmFsLzEvMjAyNC0wOC0xOVQwNCUzQTIxJTNBMjEuODU0NjY4JTJCMDAlM0EwMC8zNjA1MDE0MF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15108780-shnitsel-kurinyy-petelinka-ohlazhdennyy-300-g-98e535e",
+      "external_id": "15108780",
+      "name": "Шницель куриный Петелинка охлажденный 300 г",
+      "price_line": "129,00 ₽ за 300 г",
+      "composition": "Филе, кожа грудки цыплят бройлеров, пшеничная мука, вода, рапсовое масло, декстроза, дрожжи, соль, специи: паприка, куркума; красный перец, пищевые волокна, молочная сыворотка, декстроза, натуральные ароматизаторы, мальтодекстрин, экстракт лимона, чеснок, картофельный крахмал.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Шницель",
+        "Вид мяса": "Курица",
+        "Режим хранения": "Охлажденные",
+        "Вес": "300.0 г",
+        "Обработка": "Рубленые",
+        "Вид упаковки": "Лоток",
+        "Примечание к составу": "Продукт может содержать следовые количества: горчицы; злаков, содержащих глютен; кунжута; сельдерея; сои; яиц и продукты их переработки.",
+        "Условия хранения": "При температуре от -2°С до +2°С",
+        "Срок хранения": "8 сут"
+      },
+      "description": "Шницель куриный Петелинка — это натуральный продукт из куриного филе и ароматных специй. В составе нет вредных Е-добавок. Благодаря панировке, шницель от Петелинки обладают хрустящей корочкой, что делает их еще более сочными и вкусными.",
+      "collections_line": "В подборках Бренд: ПетелинкаКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 201 - 300Вид мяса: КурицаРежим хранения: В холодильникеВид упаковки: ЛотокВид полуфабриката: Шницель",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 10,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Денис",
+          "date": "2025-02-26",
+          "text": "Хороший вкусный шницель, но простенький и дешёвенький. Состоит из двух больших котлет, которые вполне можно разрезать на две части и подавать с гарниром. Главное не пересушить.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Лика",
+          "date": "2024-12-28",
+          "text": "Гадкие котлеты! Шницелем не назовешь. Сделаны не понятно из чего. На вкус как будто губку ешь",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Нина",
+          "date": "2024-07-30",
+          "text": "Вкусный и сочный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MTA4NzgwL29yaWdpbmFsLzEvMjAyNC0xMC0zMFQxMyUzQTMzJTNBNDguNDI2MjM4JTJCMDAlM0EwMC8xNTEwODc4MF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/132045-farsh-govyazhiy-samson-ohlazhdennyy-750-g-1f06920",
+      "external_id": "132045",
+      "name": "Фарш говяжий Самсон охлажденный 750 г",
+      "price_line": "869,00 ₽ за 750 г",
+      "composition": "говядина, вода, декстроза, соль, регуляторы кислотности (цитраты натрия, ацетаты натрия), антиокислитель (аскорбат натрия), концентрат на основе лимонного сока (сок лимона, консервант - пиросульфит натрия)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Фарш",
+        "Вид мяса": "Говядина",
+        "Режим хранения": "Охлажденные",
+        "Вес": "750.0 г",
+        "Обработка": "Рубленые",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "При температуре от -1,5°С до +4°С",
+        "Срок хранения": "12 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре +4(±2)°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Фарш «Самсон» из говядины высшей категории А произведен из постной говядины, поэтому жирность фарша составляет всего 7,5%, а структура — однородная и нежная. Фарш обеспечивает ресторанное качество таким сложным блюдам, как лазанья, бургерные котлеты, пироги, рулеты с начинкой, а также любым другим вашим кулинарным экспериментам. Низкая жирность фарша понравится всем, кто следит за своей физической формой и стремится поддерживать сбалансированный рацион питания. По вашему вкусу, фарш из говядины «Самсон» можно смешивать с другими видами фарша. Фарш производится в форматах 400 г, 750 г и 1,8 кг. Не содержит ГМО и гормонов роста.",
+      "collections_line": "В подборках Бренд: СамсонКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 701 - 1000Вид мяса: ГовядинаРежим хранения: В холодильникеВид упаковки: ЛотокВид полуфабриката: Фарш",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 12,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2025-09-29",
+          "text": "Понравился. Подходит для приготовления в домашних условиях различных мясных блюд, хорошая упаковка.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Гордеева",
+          "date": "2025-07-05",
+          "text": "Пожалела, что повелась на высокие оценки. Фарш с краской. Первый раз в жизни промывала фарш. Про вкус не скажу, еще ничего из него сделать не успела.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2025-07-04",
+          "text": "отличный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzMjA0NS9vcmlnaW5hbC8xLzIwMjUtMDItMTklMjAwOCUzQTU1JTNBMDkuMDgyNTU0JTJCMDAlM0EwMC8xMzIwNDVfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/42407-naggetsy-kurinye-metro-chef-zamorozhennye-1-5-kg",
+      "external_id": "42407",
+      "name": "Наггетсы куриные METRO Chef замороженные 1,5 кг",
+      "price_line": "999,00 ₽ за 1 500 г · Заморозка",
+      "composition": "Мясо цыпленка, вода питьевая, сухари панировочные (мука пшеничная, вода питьевая, дрожжи хлебопекарные, соль пищевая, куркума, краситель аннато), кожа куриная, масло растительное, мука пшеничная, пищевые волокна (клетчатка), белок яичный, крахмал гороховый, соль пищевая, крахмал кукурузный, сахар, мука рисовая.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Наггетсы",
+        "Вид мяса": "Курица",
+        "Режим хранения": "Замороженные",
+        "Вес": "1500.0 г",
+        "Обработка": "Панированные",
+        "Вид упаковки": "Флоу-пак",
+        "Примечание к составу": "Содержит следы продуктов молочных, яичных; порошка горчичного, кунжута, сельдерея.",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "Не подлежит повторному замораживанию"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefВид упаковки: Флоу-пакВес, гр: 1001 - 1500Режим хранения: В морозилкеКалорийность на 100 гр, ккал: 100 - 200Вид мяса: КурицаВид полуфабриката: Наггетсы",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 54,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2025-08-21",
+          "text": "Нормальные наггетсы,но стрипсы данного производителя нравятся больше",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дмитрий",
+          "date": "2025-07-23",
+          "text": "На 4 из 5, похавал с кайфом , на неделю хватит",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2025-03-21",
+          "text": "Вкусные наггетсы, всегда беру когда по скидке.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyNDA3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0ExMy45OTM5MzklMkIwMCUzQTAwLzQyNDA3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/132040-farsh-svino-govyazhiy-samson-domashniy-ohlazhdennyy-750-g-862202c",
+      "external_id": "132040",
+      "name": "Фарш свино-говяжий Самсон Домашний охлажденный 750 г",
+      "price_line": "597,00 ₽ за 750 г",
+      "composition": "свинина, говядина, вода, декстроза, соль, регуляторы кислотности (цитраты натрия, ацетаты натрия), антиокислитель (аскорбат натрия), концентрат на основе лимонного сока (сок лимона, консервант – пиросульфит натрия)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Фарш",
+        "Вид мяса": "Говядина, Свинина",
+        "Режим хранения": "Охлажденные",
+        "Вес": "750.0 г",
+        "Обработка": "Рубленые",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "При температуре от -1,5°С до +4°С",
+        "Срок хранения": "14 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре +4(±2)°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Домашний фарш «Самсон» произведен из филейных кусков свинины и содержит много говядины, поэтому жирность фарша составляет всего 10%, а структура — однородная и нежная. Фарш «Самсон» станет великолепной основой для ваших домашних рецептов и обеспечит ресторанный уровень качества любимым блюдам. Попробуйте приготовить из него домашние котлеты, фрикадельки или пасту болоньезе, чтобы оценить по достоинству. Низкая жирность фарша понравится всем, кто следит за своей физической формой и стремится поддерживать сбалансированный рацион питания. Фарш производится в форматах 400 г, 750 г и 1,8 кг. Не содержит ГМО и гормонов роста.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 100 - 200Вес, гр: 701 - 1000Вид мяса: СвининаВид полуфабриката: ФаршБренд: СамсонРежим хранения: В холодильникеВид упаковки: Лоток",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "ИРИНА",
+          "date": "2024-09-06",
+          "text": "ФАРШ НЕ ЖИРНЫЙ",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2024-07-05",
+          "text": "Фарш сам по себе хороший, но в каждой упаковке, будь это большая или маленькая, недовес. Минус производителю",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzMjA0MC9vcmlnaW5hbC8xLzIwMjUtMDItMTklMjAwOCUzQTU1JTNBMTcuNDQ4NjE2JTJCMDAlM0EwMC8xMzIwNDBfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/132044-farsh-govyazhiy-samson-ohlazhdennyy-400-g-2f4057f",
+      "external_id": "132044",
+      "name": "Фарш говяжий Самсон охлажденный 400 г",
+      "price_line": "499,00 ₽ за 400 г",
+      "composition": "говядина, вода, декстроза, соль, регуляторы кислотности (цитраты натрия, ацетаты натрия), антиокислитель (аскорбат натрия), концентрат на основе лимонного сока (сок лимона, консервант - пиросульфит натрия)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Фарш",
+        "Вид мяса": "Говядина",
+        "Режим хранения": "Охлажденные",
+        "Вес": "400.0 г",
+        "Обработка": "Рубленые",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "При температуре от -1,5°С до +4°С",
+        "Срок хранения": "12 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре +4(±2)°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Фарш «Самсон» из говядины высшей категории А произведен из постной говядины, поэтому жирность фарша составляет всего 7,5%, а структура — однородная и нежная. Фарш обеспечивает ресторанное качество таким сложным блюдам, как лазанья, бургерные котлеты, пироги, рулеты с начинкой, а также любым другим вашим кулинарным экспериментам. Низкая жирность фарша понравится всем, кто следит за своей физической формой и стремится поддерживать сбалансированный рацион питания. По вашему вкусу, фарш из говядины «Самсон» можно смешивать с другими видами фарша. Фарш производится в форматах 400 г, 750 г и 1,8 кг. Не содержит ГМО и гормонов роста.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 100 - 200Вид мяса: ГовядинаВид полуфабриката: ФаршВес, гр: 301 - 400Режим хранения: В холодильникеБренд: СамсонВид упаковки: Лоток",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 20,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2025-09-08",
+          "text": "Фарш хороший. Добавила в фарш индейки. Очень вкусно и быстрая готовка",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2025-05-21",
+          "text": "Хороший фарш.Не жирный.Рекомендую.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алла",
+          "date": "2024-10-24",
+          "text": "Фарш качественный, без лишнего жира, пекли пироги, очень вкусные подучились. Спасибо поставщику.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzMjA0NC9vcmlnaW5hbC8xLzIwMjUtMDItMTklMjAwOCUzQTU1JTNBMTguMTYzNzEzJTJCMDAlM0EwMC8xMzIwNDRfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/33163037-shashlyk-svinoy-ostankino-ohlazhdennyy-2-kg-b4c33f8",
+      "external_id": "33163037",
+      "name": "Шашлык свиной Останкино охлажденный ~2 кг",
+      "price_line": "758,02 ₽ за 2 000 г",
+      "composition": "свинина, вода, лук, соль, комплексные пищевые добавки (регуляторы кислотности: Е450(i), E262(i, ii), E331(iii); стабилизаторы: Е407, Е415; антиокислители: Е316, Е330; сахар); перец черный молотый",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Шашлык",
+        "Вид мяса": "Свинина",
+        "Режим хранения": "Охлажденные",
+        "Вес": "2000.0 г",
+        "Обработка": "В маринаде",
+        "Вид упаковки": "Ведро",
+        "Условия хранения": "при температуре от +2°С до +6°С",
+        "Срок хранения": "12 сут"
+      },
+      "description": "Шашлык Останкино из свинины охлажденный замаринован с луком и черным перцем. Шашлык можно обжарить на гриле, шампурах или мангале. Мясо получается сочным и очень ароматным после приготовления. Идеальный вариант для вкусного ужина в компании друзей на открытом воздухе.",
+      "collections_line": "В подборках Вид мяса: СвининаВид полуфабриката: ШашлыкВид упаковки: ВедроКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 1501 - 2000Режим хранения: В холодильникеБренд: Останкино",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2024-07-06",
+          "text": "Классный, вкусный. Одно мясо, не надо обрезать. Куски большие, разрезаю на 2-3 части",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzMTYzMDM3L29yaWdpbmFsLzEvMjAyNC0wNC0xOVQxMSUzQTI5JTNBMDIuMjc3NzIyJTJCMDAlM0EwMC8zMzE2MzAzN18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/247858-burger-govyazhiy-praymbif-layt-ohlazhdennyy-320-g",
+      "external_id": "247858",
+      "name": "Бургер говяжий ПраймБиф Лайт охлажденный 320 г",
+      "price_line": "409,00 ₽ за 320 г",
+      "composition": "котлетное мясо из мраморной говядины",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Бургер",
+        "Вид мяса": "Говядина",
+        "Режим хранения": "Охлажденные",
+        "Вес": "320.0 г",
+        "Обработка": "Рубленые",
+        "Вид упаковки": "Вакуумная упаковка",
+        "Условия хранения": "при температуре не выше +5°С",
+        "Срок хранения": "20 сут"
+      },
+      "description": "Приготовленный на сковороде или гриле бургер стейк из мраморной говядины ПраймБиф обладают превосходным насыщенным вкусом, приятным послевкусием и насыщенным мясным ароматом, а так же содержит в себе ряд полезных витаминов и минералов.",
+      "collections_line": "В подборках Вес, гр: 301 - 400Вид мяса: ГовядинаРежим хранения: В холодильникеВид полуфабриката: БургерВид упаковки: ВакуумнаяКалорийность на 100 гр, ккал: 201 - 300Бренд: ПраймБиф",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2026-04-10",
+          "text": "Фарш хороший, сочный, не жирный. Но стало попадаться больше твердых фрагментов. Раньше лучше был.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дарья",
+          "date": "2026-03-27",
+          "text": "Самый вкусный и сочнейший бургер! Без соли и других добавок как у других производителей - это тоже плюс!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2026-01-21",
+          "text": "Часто берем для бургеров и просто так котлетой. Качество всегда на высоте, а в составе только говядина",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0Nzg1OC9vcmlnaW5hbC8xLzIwMjUtMTEtMjYlMjAxMiUzQTE2JTNBNDYuMDMxNzYwJTJCMDAlM0EwMC8yNDc4NThfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/46057420-kotlety-iz-indeyki-indilayt-halyal-ohlazhdyonnye-400-g",
+      "external_id": "46057420",
+      "name": "Котлеты из индейки Индилайт Халяль охлаждённые 400 г",
+      "price_line": "359,00 ₽ за 400 г · Халяль",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Котлеты",
+        "Вид мяса": "Индейка",
+        "Режим хранения": "Охлажденные",
+        "Вес": "400.0 г",
+        "Обработка": "Рубленые",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "при температуре +4(±2)°С",
+        "Срок хранения": "14 сут"
+      },
+      "description": "Это нарезанные плоские ломтики продолговатой формы нежного филе птицы. Котлеты идеальный для запекания в духовом шкафу, обжаривания в панировке, кляре, а также на гриле или сковороде. Мясо получается сочным и мягким вне зависимости от способа кулинарной обработки.",
+      "collections_line": "В подборках Вид упаковки: ЛотокКалорийность на 100 гр, ккал: 100 - 200Вид полуфабриката: КотлетыБренд: ИндилайтВес, гр: 301 - 400Вид мяса: ИндейкаРежим хранения: В холодильникеОсобенности: Халяль",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2MDU3NDIwL29yaWdpbmFsLzEvMjAyNS0xMC0wMSUyMDEyJTNBNTElM0E1MC42NDEzNDIlMkIwMCUzQTAwLzQ2MDU3NDIwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/104787-farsh-svino-govyazhiy-samson-domashniy-ohlazhdennyy-400-g",
+      "external_id": "104787",
+      "name": "Фарш свино-говяжий Самсон Домашний охлажденный 400 г",
+      "price_line": "339,00 ₽ за 400 г",
+      "composition": "свинина, говядина, вода, декстроза, соль, регуляторы кислотности (цитраты натрия, ацетаты натрия), антиокислители (аскорбат натрия, изоаскорбат натрия), концентрат на основе лимонного сока (сок лимона, консервант – сульфит натрия)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Фарш",
+        "Вид мяса": "Говядина, Свинина",
+        "Режим хранения": "Охлажденные",
+        "Вес": "400.0 г",
+        "Обработка": "Рубленые",
+        "Вид упаковки": "Лоток",
+        "Примечание к составу": "Продукт может содержать следы горчицы, злаков, кунжута, молока, сельдерея, сои, яиц продуктов переработки. Произведено с использованием замороженного сырья.",
+        "Условия хранения": "При температуре от -1,5°С до +4°С",
+        "Срок хранения": "14 сут"
+      },
+      "description": "Домашний фарш «Самсон» произведен из филейных кусков свинины и содержит много говядины, поэтому жирность фарша составляет всего 10%, а структура — однородная и нежная. Фарш «Самсон» станет великолепной основой для ваших домашних рецептов и обеспечит ресторанный уровень качества любимым блюдам. Попробуйте приготовить из него домашние котлеты, фрикадельки или пасту болоньезе, чтобы оценить по достоинству. Низкая жирность фарша понравится всем, кто следит за своей физической формой и стремится поддерживать сбалансированный рацион питания. Фарш производится в форматах 400 г, 750 г и 1,8 кг. Не содержит ГМО и гормонов роста.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 100 - 200Вид мяса: СвининаРежим хранения: В холодильникеВид полуфабриката: ФаршБренд: СамсонВид упаковки: ЛотокВес, гр: 301 - 400",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 9,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2026-03-11",
+          "text": "Фарш вкусный,беру уже 3ий раз.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Сергей",
+          "date": "2025-07-28",
+          "text": "Классный фарш",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-01-10",
+          "text": "Купила такой фарш первый раз. Хорошая консистенция. Без посторонних запахов и привкусов. Котлеты получилмсь замечательные. Спасибо производителю",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwNDc4Ny9vcmlnaW5hbC8xLzIwMjUtMDItMTklMjAwOCUzQTU1JTNBMDIuMzA1ODQ4JTJCMDAlM0EwMC8xMDQ3ODdfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/150382-burger-iz-mramornoy-govyadiny-praymbif-ohlazhdennyy-390-g",
+      "external_id": "150382",
+      "name": "Бургер из мраморной говядины ПраймБиф охлажденный 390 г",
+      "price_line": "449,00 ₽ за 390 г",
+      "composition": "Говядина мраморная.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Бургер",
+        "Вид мяса": "Говядина",
+        "Режим хранения": "Охлажденные",
+        "Вес": "390.0 г",
+        "Обработка": "Рубленые",
+        "Вид упаковки": "Защитная атмосфера",
+        "Условия хранения": "При температуре от 0°С до +4°С",
+        "Срок хранения": "10 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от 0°C до +6°C",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Праймбиф — это премиальный бренд продукции из мяса черных ангусов, в основе которого лежит особый подход к генетике, откорму и выращиванию животных в самых экологически чистых регионах России.",
+      "collections_line": "В подборках Бренд: ПраймБифВид упаковки: Защитная атмосфераКалорийность на 100 гр, ккал: 301 - 400Режим хранения: В холодильникеВес, гр: 301 - 400Вид мяса: ГовядинаВид полуфабриката: Бургер",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 14,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2026-04-17",
+          "text": "Все хорошо. Вкусно! Но стали попадаться крупные куски. Оценку не снижают, но обратите внимание производителя.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Вячеслав",
+          "date": "2025-09-10",
+          "text": "Вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2025-04-26",
+          "text": "Не очень похоже на бургер",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDM4Mi9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E0MiUzQTEwLjQxNjMzMiUyQjAwJTNBMDAvMTUwMzgyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/39059309-kolbaski-blizhnie-gorki-avstriyskie-iz-svininy-ohlazhdennye-400-g",
+      "external_id": "39059309",
+      "name": "Колбаски Ближние Горки Австрийские из свинины охлажденные 400 г",
+      "price_line": "0,00 ₽ за 400 г",
+      "composition": "свинина, вода, лук репчатый, соль, пряности и их экстракты, чеснок, регуляторы кислотности ацетат натрия, цитрат натрия 3-замещенный, трифосфат натрия 5-замещенный, декстроза, усилитель вкуса и аромата Е621, экстракт дрожжей, масло растительное подсолнечное, антиокислители аскорбат натрия, аскорбиновая кислота, изоаскорбат натрия, лимонная кислота, ароматизатор, мальтодекстрин, концентрат лимонный сок лимона, консервант пиросульфит натрия, загуститель альгинат натрия",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Колбаски",
+        "Вид мяса": "Свинина",
+        "Режим хранения": "Охлажденные",
+        "Вес": "400.0 г",
+        "Вид упаковки": "Вакуумная упаковка",
+        "Условия хранения": "при температуре от 0°C до +4°C",
+        "Срок хранения": "15 сут"
+      },
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5MDU5MzA5L29yaWdpbmFsLzEvMjAyNC0xMi0xNyUyMDE0JTNBMDAlM0EzMy43MTQ0MzUlMkIwMCUzQTAwLzM5MDU5MzA5XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/48610776-file-grudki-indeyki-indilayt-v-slivochnom-souse-ohlazhdyonnoe-800-g-80fc2b1",
+      "external_id": "48610776",
+      "name": "Филе грудки индейки Индилайт в сливочном соусе охлаждённое 800 г",
+      "price_line": "459,00 ₽ за 800 г",
+      "composition": "филе грудки индейки, соус вода, соль, масло подсолнечное, масло оливковое, сахар, мука пшеничная, декстроза, чеснок, петрушка, горчичный порошок, тмин, перец чёрный, укроп, куркума, дрожжевой экстракт, ароматизаторы натуральные, ароматизатор, сливки сухие",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Филе",
+        "Вид мяса": "Индейка",
+        "Режим хранения": "Охлажденные",
+        "Вес": "800.0 г",
+        "Обработка": "В маринаде",
+        "Вид упаковки": "Вакуумная упаковка",
+        "Условия хранения": "при температуре от +0°С до +4°С",
+        "Срок хранения": "10 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: ИндилайтВид упаковки: ВакуумнаяКалорийность на 100 гр, ккал: 100 - 200Вид мяса: ИндейкаРежим хранения: В холодильникеВес, гр: 701 - 1000Вид полуфабриката: Филе",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Людмила",
+          "date": "2026-01-16",
+          "text": "И правда, вкусное. Мягкое, но для любителей травок - муравок, чеснока и сливок. В аэрогриле -топчик 👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2025-12-29",
+          "text": "Очень вкусно, хороший маринад.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2025-12-19",
+          "text": "Очень вкусная индейка. 30 мин в аэрогриле и ужин семье обеспечен.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4NjEwNzc2L29yaWdpbmFsLzEvMjAyNi0wNC0yMyUyMDE0JTNBMjElM0E1NS42MDU0ODklMkIwMCUzQTAwLzQ4NjEwNzc2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/106322-kolbaski-svinye-blizhnie-gorki-chevapchichi-ohlazhdennye-300-g",
+      "external_id": "106322",
+      "name": "Колбаски свиные Ближние Горки Чевапчичи охлажденные 300 г",
+      "price_line": "139,00 ₽ за 300 г",
+      "composition": "Свинина, вода, лук репчатый, соль, белок животный (свиной), пищевые волокна (пшеничные), петрушка, паприка, концентрат свекольный, стабилизаторы – фосфаты пищевые (пирофосфат натрия, трифосфат натрия), декстроза, антиокислители – аскорбиновая кислота, аскорбат натрия, регулятор кислотности – ацетат натрия, цитрат натрия, экстракты пряностей, ароматизатор Говядина, экстракт дрожжей, усилитель вкуса и аромата – глутамат натрия.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Колбаски",
+        "Вид мяса": "Свинина",
+        "Режим хранения": "Охлажденные",
+        "Вес": "300.0 г",
+        "Обработка": "Рубленые",
+        "Вид упаковки": "Лоток",
+        "Примечание к составу": "Без ГМО.",
+        "Условия хранения": "При температуре от 0°С до +4°С",
+        "Срок хранения": "15 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "12 ч"
+      },
+      "description": "Ближние Горки — это высококачественный продукт, который проходит многоэтапный контроль и соответствует высочайшим требованиям к экологичности, безопасности и санитарному состоянию. При приготовлении нашей продукции мы придерживаемся фермерских традиций. Продукция Ближние Горки — эко мясо для здорового питания.",
+      "collections_line": "В подборках Вид мяса: СвининаРежим хранения: В холодильникеБренд: Ближние ГоркиВид упаковки: ЛотокВес, гр: 201 - 300Вид полуфабриката: КолбаскиКалорийность на 100 гр, ккал: 201 - 300",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Михаил",
+          "date": "2026-04-18",
+          "text": "Съедобно. Но котлеты лучше😃",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2025-08-27",
+          "text": "Вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Лариса",
+          "date": "2024-04-03",
+          "text": "Не ожидала даже, что они такие вкусные!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwNjMyMi9vcmlnaW5hbC8xLzIwMjYtMDMtMjUlMjAxMyUzQTM0JTNBNTguNjgyNjExJTJCMDAlM0EwMC8xMDYzMjJfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/347604-kolbaski-kurinye-petruha-master-bavarskie-ohlazhdennye-600-g-80ce9ad",
+      "external_id": "347604",
+      "name": "Колбаски куриные Петруха мастер Баварские охлажденные 600 г",
+      "price_line": "0,00 ₽ за 600 г",
+      "composition": "Малое филе тушки цыплят-бройлеров, кожа цыплят-бройлеров, мякоть бедра бескостная цыпленка-бройлера, вода питьевая, соль поваренная пищевая выварочная экстра йодированная (соль пищевая, йодат калия, агент антислеживающий Е536), комплексная пищевая добавка (пряности (чеснок, перец черный, перец душистый, лук), соль, усилитель вкуса и аромата Е621, сахар, декстроза, экстракты пряностей), комплексная пищевая добавка (соль, петрушка, базилик, лук, усилитель вкуса и аромата Е621, специи, декстроза, частично отвержденный растительный жир, порошок карри, регулятор кислотности Е330, пряности (кориандр, перец черный, чеснок)), комплексная пищевая добавка (лактат натрия – агент влагоудерживающий, ацетат натрия – консервант, диацетат натрия – консервант).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Колбаски",
+        "Вид мяса": "Курица",
+        "Режим хранения": "Охлажденные",
+        "Вес": "600.0 г",
+        "Обработка": "Рубленые",
+        "Вид упаковки": "Лоток",
+        "Примечание к составу": "Возможно наличие компонентов, используемых в производстве: горчицы, сельдерея, молока, злаков, содержащих глютен, и продуктов их переработки.",
+        "Условия хранения": "При температуре от 0°C до +4°C",
+        "Срок хранения": "10,0 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от 0°С до +4°С",
+        "Срок хранения 2": "72 ч"
+      },
+      "description": "Колбаски Петруха Мастер изготовлены из кусочков филе и мякоти бедра. Колбаски Петруха Мастер идеально подходят для домашней кухни круглый год! Сковорода, мультиварка или духовка — подробные инструкции написаны на обороте этикетки. Легко и быстро для вкусного ужина!",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0NzYwNC9vcmlnaW5hbC8xLzIwMjUtMDQtMDklMjAxMCUzQTUyJTNBNTAuNjI0MDkwJTJCMDAlM0EwMC8zNDc2MDRfMS5qcGc="
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15652908-kotlety-kurinye-petruha-master-slivochnye-s-syrom-ohlazhdennye-500-g",
+      "external_id": "15652908",
+      "name": "Котлеты куриные Петруха Мастер сливочные с сыром охлажденные 500 г",
+      "price_line": "179,00 ₽ за 500 г",
+      "composition": "Малое филе тушки цыплят-бройлеров, кожа цыплят-бройлеров, мясо бескостное кусковое окорочков цыплят-бройлеров, вода питьевая, мясо бескостное кусковое грудной части цыплят-бройлеров, панировочные сухари (мука пшеничная, масло рапсовое, декстроза, дрожжи, соль, специи), сыр (молоко нормализованное пастеризованное, соль (содержит антислеживающий агент Е536), добавка комплексная пищевая (уплотнитель-хлорид кальция, вода), молокосвертывающий ферментный препарат животного происхождения, закваска на основе термофильных молочнокислых микроорганизмов), масло сливочное, натуральное пищевое волокно (клетчатка из растительного сырья), комплексная пищевая добавка (декстроза, регулятор кислотности Е451i, желирующие агенты Е407а, Е508, соль, усилитель вкуса и аромата Е621, ароматизаторы (содержат производные ячменя, молока), антиокислитель Е316, загустители Е417, Е415), соль поваренная пищевая выварочная экстра йодированная (соль, йодат калия, агент антислеживающий Е536), комплексная пищевая добавка (агент влагоудерживающий Е325, консервант Е262i, консервант Е262ii), комплексная пищевая добавка (соль, ароматизаторы (курицы и мяса), сироп глюкозы, мальтодекстрин, глюкоза, дрожжевой экстракт, агент антислеживающий Е551). Возможно наличие компонентов: горчицы, сои, сельдерея, злаков, содержащих глютен, и продуктов их переработки.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Котлеты",
+        "Вид мяса": "Курица",
+        "Режим хранения": "Охлажденные",
+        "Вес": "500.0 г",
+        "Обработка": "Рубленые",
+        "Вид упаковки": "Лоток",
+        "Примечание к составу": "Возможно наличие компонентов: горчицы, сои, сельдерея, злаков, содержащих глютен, и продуктов их переработки",
+        "Условия хранения": "При температуре от -1°C до +4°C",
+        "Срок хранения": "10 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "24 ч"
+      },
+      "description": "Котлеты в хрустящей панировке с тягучим сыром сулугуни теперь могут чаще появляться на Вашем столе, радуя всю семью! Все трудности по приготовлению Петруха Мастер взял на себя, чтобы Вы могли быстро и просто приготовить обед или ужин и всегда были уверены в результате!",
+      "collections_line": "В подборках Бренд: ПетрухаКалорийность на 100 гр, ккал: 201 - 300Вид полуфабриката: КотлетыВид упаковки: ЛотокВес, гр: 401 - 500Вид мяса: КурицаРежим хранения: В холодильнике",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Анастасия",
+          "date": "2025-09-28",
+          "text": "Вкусные котлеты",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NjUyOTA4L29yaWdpbmFsLzEvMjAyNS0wNC0wOSUyMDEwJTNBNTIlM0ExMi4zNTU5MDklMkIwMCUzQTAwLzE1NjUyOTA4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20417301-frikadel-ki-iz-indeyki-indilayt-ohlazhdennye-300-g",
+      "external_id": "20417301",
+      "name": "Фрикадельки из индейки Индилайт охлажденные 300 г",
+      "price_line": "195,00 ₽ за 300 г",
+      "composition": "Мясо индейки, вода, мука пшеничная, молочный белок, сухое молоко, мука рисовая, пищевые волокна, соль, сахар, пряности (перец белый, чеснок), экстракты пряностей (перец белый, чеснок, смесь перцев), экстракты фруктов (лимон, помело), мальтодекстрин кукурузный.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Фрикадельки",
+        "Вид мяса": "Индейка",
+        "Режим хранения": "Охлажденные",
+        "Вес": "300.0 г",
+        "Обработка": "Рубленые",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "При температуре от 0°C до +2°C",
+        "Срок хранения": "10 сут"
+      },
+      "description": "Небольшие шарики из белого мяса подходят для диетического и детского питания. Они быстро готовятся и сочетаются с любыми гарнирами. Белое мясо индейки богато аминокислотами, витаминами красоты А и Е, а также полезными минералами.",
+      "collections_line": "В подборках Вид упаковки: ЛотокКалорийность на 100 гр, ккал: 201 - 300Режим хранения: В холодильникеВес, гр: 201 - 300Вид мяса: ИндейкаВид полуфабриката: ФрикаделькиБренд: Индилайт",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2025-07-11",
+          "text": "Любимые фрикадельки моих детей) Отличный состав",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алина",
+          "date": "2024-12-19",
+          "text": "Супчик оказался вкусный!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Эльмира",
+          "date": "2022-11-19",
+          "text": "По скидке (это около 100р) можно взять, ребенку понравилось",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNDE3MzAxL29yaWdpbmFsLzEvMjAyNS0wMi0xMiUyMDEwJTNBMzMlM0EzNy42MTE2NDAlMkIwMCUzQTAwLzIwNDE3MzAxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1474502-farsh-iz-indeyki-indilayt-klassicheskiy-ohlazhdennyy-450-g",
+      "external_id": "1474502",
+      "name": "Фарш из индейки Индилайт Классический охлажденный 450 г",
+      "price_line": "199,99 ₽ за 450 г",
+      "composition": "Мясо индейки, кожа индейки, мальтодекстрин, натуральный ароматизатор, соль, экстракт лимона, чеснок",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Фарш",
+        "Вид мяса": "Индейка",
+        "Режим хранения": "Охлажденные",
+        "Вес": "450.0 г",
+        "Обработка": "Рубленые",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Примечание к составу": "Может содержать глютен, лактозу, горчицу, сою, сельдерей, яйца, кунжут, арахис, орехи и/или продукты их переработки",
+        "Условия хранения": "При температуре не выше +5°С",
+        "Срок хранения": "10 сут",
+        "Условия хранения 2": "После вскрытия хранить при температуре от 0°С до +4°С",
+        "Срок хранения 2": "12 ч"
+      },
+      "description": "Фарш индейки подходит для любых блюд. Дайте волю фантазии и радуйте близких новым меню каждый день. Котлеты, тефтели, фрикадельки, запеканки — готовьте разнообразно и с удовольствием.",
+      "collections_line": "В подборках Бренд: ИндилайтВид упаковки: КонтейнерКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 401 - 500Вид полуфабриката: ФаршВид мяса: ИндейкаРежим хранения: В холодильнике",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 56,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2026-04-17",
+          "text": "Хороший фарш.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2025-09-08",
+          "text": "Всегда его покупаю, добавляю 1/2 говяжьего фарша. Очень и вкусно . спасибо",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Кристина",
+          "date": "2024-02-17",
+          "text": "Делала голубцы, есть невозсожно запах очень специфичный. Однозначно брать больше не буду",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0NzQ1MDIvb3JpZ2luYWwvMS8yMDI1LTEwLTI0JTIwMTUlM0ExNiUzQTIyLjYyNTkyNiUyQjAwJTNBMDAvMTQ3NDUwMl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1478436-kotlety-kurinye-miratorg-mini-s-motsarelloy-ohlazhdennye-380-g-36d57ea",
+      "external_id": "1478436",
+      "name": "Котлеты куриные Мираторг мини с моцареллой охлажденные 380 г",
+      "price_line": "179,00 ₽ за 380 г",
+      "composition": "Филе цыпленка-бройлера, кожа куриная, вода, соль, сыр (молоко, сливки, бактериальная закваска термофильных культур, вода), мука (пшеничная, рисовая), крахмал пшеничный, масло растительное, дрожжи, паприка, куркума.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Котлеты",
+        "Вид мяса": "Курица",
+        "Режим хранения": "Охлажденные",
+        "Вес": "380.0 г",
+        "Обработка": "Панированные, Рубленые",
+        "Вид упаковки": "Лоток",
+        "Примечание к составу": "Продукт может содержать следы глютена, зерновых, горчицы, сои.",
+        "Условия хранения": "При температуре от 0°C до +2°C",
+        "Срок хранения": "10 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от 0°C до +2°C",
+        "Срок хранения 2": "12 ч"
+      },
+      "description": "Мини-котлеты из цыпленка-бройлера дополнены нежной моцареллой и душистыми специями. Продукт быстро готовится, а результат порадует сочной начинкой, изумительным вкусом и ароматом.",
+      "collections_line": "В подборках Вид полуфабриката: КотлетыКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 301 - 400Режим хранения: В холодильникеБренд: МираторгВид упаковки: ЛотокВид мяса: Курица",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Дарья",
+          "date": "2025-11-01",
+          "text": "Совершенно не впечатлили. Запекала в духовке, почитав отзывы, сыр так-же вытек сразу, котлеты резиновые абсолютно, а вкус не спасает даже сыр, больше точно не возьму, повелась на отзывы.. есть другие котлеты, гораздо вкуснее",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2024-01-24",
+          "text": "Очень вкусные,у меня ребёнок не ест ничего мясного ,а эти котлетки уплетает.единственный минус весь сыр вытекает,внутри практически ничего не остается.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Сергей",
+          "date": "2024-01-22",
+          "text": "Не плохие котлетки , не феерия конечно по вкусу но вкусно )) запекал в духовке",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0Nzg0MzYvb3JpZ2luYWwvMS8yMDI2LTA0LTMwVDA3JTNBMDMlM0ExNC4wMjU3NzAlMkIwMCUzQTAwLzE0Nzg0MzZfMS5wbmc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19858688-kolbaski-cherkizovo-bavarskie-i-chorizo-ohlazhdennye-540-g",
+      "external_id": "19858688",
+      "name": "Колбаски Черкизово Баварские и Чоризо охлажденные 540 г",
+      "price_line": "0,00 ₽ за 540 г",
+      "composition": "Свинина, вода, соль, лук, чеснок, горчица, паприка, петрушка, чили, черный перец, имбирь, натуральные ароматизаторы, сахар, мальтодекстрин, усилитель вкуса и аромата (глутамат натрия 1-замещенный), регуляторы кислотности (лимонная кислота, трифосфаты, ацетаты и цитраты натрия), загустители (гуаровая и ксантановая камедь), пищевые волокна, глюкоза, экстракты пряностей, дрожжевой экстракт, антиокислитель (аскорбат натрия), сок лимона, консервант (пиросульфит натрия).Колбаски Чоризо. Свинина, вода, соль, пряности и их экстракты, мальтодекстрин, глюкоза, усилитель вкуса и аромата (глутамат натрия 1-замещенный), антиокислители (аскорбиновая и лимонная кислота, аскорбат натрия), краситель (экстракт паприки, капсантин, капсорубин), ароматизаторы, дрожжевой экстракт, пищевые волокна, регуляторы кислотности (трифосфаты, ацетаты и цитраты натрия), стабилизаторы (пирофосфаты), сок лимона, консервант (пиросульфит натрия).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Колбаски",
+        "Вид мяса": "Свинина",
+        "Режим хранения": "Охлажденные",
+        "Вес": "540.0 г",
+        "Обработка": "Рубленые",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "При температуре от +2°C до +6°C",
+        "Срок хранения": "25 сут"
+      },
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5ODU4Njg4L29yaWdpbmFsLzEvMjAyNS0xMS0wMSUyMDA4JTNBNDclM0EwNi44MzAwNDElMkIwMCUzQTAwLzE5ODU4Njg4XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/33101254-farsh-iz-file-indeyki-indilayt-ohlazhdennyy-450-g",
+      "external_id": "33101254",
+      "name": "Фарш из филе индейки Индилайт охлажденный 450 г",
+      "price_line": "329,00 ₽ за 450 г",
+      "composition": "филе грудки индейки. Может содержать глютен, лактозу, горчицу, сою, сельдерей, яйца, кунжут, арахис, орехи и/или продукты их переработки",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Фарш",
+        "Вид мяса": "Индейка",
+        "Режим хранения": "Охлажденные",
+        "Вес": "450.0 г",
+        "Обработка": "Рубленые",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "при температуре от +2°C до +6°C",
+        "Срок хранения": "10 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: ИндилайтКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 401 - 500Вид мяса: ИндейкаВид упаковки: ЛотокРежим хранения: В холодильникеВид полуфабриката: Фарш",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzMTAxMjU0L29yaWdpbmFsLzEvMjAyNi0wMy0xNiUyMDEwJTNBNDAlM0E0NC44MjA2NjglMkIwMCUzQTAwLzMzMTAxMjU0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

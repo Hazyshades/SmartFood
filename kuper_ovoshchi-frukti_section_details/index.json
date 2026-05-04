@@ -1,0 +1,78 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "section": "Овощи, фрукты",
+    "fetched_at": "2026-04-27T16:32:34.333402+00:00"
+  },
+  "summary": {
+    "categories": 8,
+    "items_by_category_sum": 160,
+    "unique_product_urls": 159
+  },
+  "categories": [
+    {
+      "name": "Овощи",
+      "slug": "ovoshchi",
+      "url": "https://kuper.ru/categories/ovoshchi",
+      "file": "C:/github/0. Main/SmartFood/kuper_ovoshchi-frukti_section_details/ovoshchi.json",
+      "items": 21,
+      "done": true
+    },
+    {
+      "name": "Фрукты",
+      "slug": "frukti",
+      "url": "https://kuper.ru/categories/frukti",
+      "file": "C:/github/0. Main/SmartFood/kuper_ovoshchi-frukti_section_details/frukti.json",
+      "items": 20,
+      "done": true
+    },
+    {
+      "name": "Ягоды",
+      "slug": "yagodi",
+      "url": "https://kuper.ru/categories/yagodi",
+      "file": "C:/github/0. Main/SmartFood/kuper_ovoshchi-frukti_section_details/yagodi.json",
+      "items": 14,
+      "done": true
+    },
+    {
+      "name": "Зелень, салаты",
+      "slug": "zelen-salati",
+      "url": "https://kuper.ru/categories/zelen-salati",
+      "file": "C:/github/0. Main/SmartFood/kuper_ovoshchi-frukti_section_details/zelen-salati.json",
+      "items": 23,
+      "done": true
+    },
+    {
+      "name": "Грибы",
+      "slug": "gribi",
+      "url": "https://kuper.ru/categories/gribi",
+      "file": "C:/github/0. Main/SmartFood/kuper_ovoshchi-frukti_section_details/gribi.json",
+      "items": 22,
+      "done": true
+    },
+    {
+      "name": "Замороженные овощи, фрукты",
+      "slug": "zamorozhennie-ovoshchi-frukti",
+      "url": "https://kuper.ru/categories/zamorozhennie-ovoshchi-frukti",
+      "file": "C:/github/0. Main/SmartFood/kuper_ovoshchi-frukti_section_details/zamorozhennie-ovoshchi-frukti.json",
+      "items": 21,
+      "done": true
+    },
+    {
+      "name": "Овощные консервы",
+      "slug": "ovoshchnie-konservi",
+      "url": "https://kuper.ru/categories/ovoshchnie-konservi",
+      "file": "C:/github/0. Main/SmartFood/kuper_ovoshchi-frukti_section_details/ovoshchnie-konservi.json",
+      "items": 17,
+      "done": true
+    },
+    {
+      "name": "Фруктовые, ягодные консервы",
+      "slug": "fruktovie-yagodnie-konservi",
+      "url": "https://kuper.ru/categories/fruktovie-yagodnie-konservi",
+      "file": "C:/github/0. Main/SmartFood/kuper_ovoshchi-frukti_section_details/fruktovie-yagodnie-konservi.json",
+      "items": 22,
+      "done": true
+    }
+  ]
+}

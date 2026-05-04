@@ -1,0 +1,1262 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/salati-zakuski",
+    "fetched_at": "2026-05-04T12:20:06.769196+00:00"
+  },
+  "section": {
+    "slug": "gotovaya-eda",
+    "name": "Готовая еда"
+  },
+  "category": {
+    "slug": "salati-zakuski",
+    "name": "Салаты, закуски",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Готовая еда",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Салаты, закуски"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/31219-humus-sababa-retsept-iz-ierusalima-300-g",
+      "external_id": "31219",
+      "name": "Хумус Sababa Рецепт из Иерусалима 300 г",
+      "price_text": "Цена без скидки за 1 шт.319,00 ₽Цена со скидкой за 1 шт.249,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.249,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxMjE5L29yaWdpbmFsLzEvMjAyNC0wNC0wNFQxNCUzQTA4JTNBMDguOTUwMTI1JTJCMDAlM0EwMC8zMTIxOV8xLmpwZw==.avif",
+      "card_text": "4,9\n21\nСкидка\n-22%\nХумус Sababa Рецепт из Иерусалима 300 г\n300 г\nЦена без скидки за 1 шт.\n319,00 ₽\nЦена со скидкой за 1 шт.\n249,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/38425805-kapusta-kvashenaya-fine-life-po-derevenski-800-g-6a74892",
+      "external_id": "38425805",
+      "name": "Капуста квашеная Fine Life по-деревенски 800 г",
+      "price_text": "Цена за 1 шт.118,00 ₽",
+      "old_price_text": "Цена за 1 шт.118,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM4NDI1ODA1L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDE0JTNBMjMlM0EyNy4zMjEwMjklMkIwMCUzQTAwLzM4NDI1ODA1XzEuanBn.avif",
+      "card_text": "3,4\n8\nКапуста квашеная Fine Life по-деревенски 800 г\n800 г\nЦена за 1 шт.\n118,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15239839-kapusta-kvashenaya-metro-chef-2-kg",
+      "external_id": "15239839",
+      "name": "Капуста квашеная METRO Chef 2 кг",
+      "price_text": "Цена за 1 шт.279,00 ₽",
+      "old_price_text": "Цена за 1 шт.279,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjM5ODM5L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0EzMS44MDg1OTUlMkIwMCUzQTAwLzE1MjM5ODM5XzEuanBn.avif",
+      "card_text": "3,9\n42\nКапуста квашеная METRO Chef 2 кг\n2 кг\nЦена за 1 шт.\n279,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/38731343-kapusta-kvashenaya-belaya-dacha-klassicheskaya-450-g-3c24199",
+      "external_id": "38731343",
+      "name": "Капуста квашеная Белая Дача классическая 450 г",
+      "price_text": "Цена за 1 шт.135,00 ₽",
+      "old_price_text": "Цена за 1 шт.135,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM4NzMxMzQzL29yaWdpbmFsLzEvMjAyNi0wNC0yOCUyMDE4JTNBMTclM0E1Ni42OTg0MDglMkIwMCUzQTAwLzM4NzMxMzQzXzEuanBn.avif",
+      "card_text": "4,4\n10\nКапуста квашеная Белая Дача классическая 450 г\n450 г\nЦена за 1 шт.\n135,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16841-salat-fresh-secret-morkov-po-koreyski-600-g-e3fbdd0",
+      "external_id": "16841",
+      "name": "Салат Fresh Secret морковь по-корейски 600 гВкус Азии",
+      "price_text": "Цена за 1 шт.255,00 ₽",
+      "old_price_text": "Цена за 1 шт.255,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2ODQxL29yaWdpbmFsLzEvMjAyNi0wMi0xMyUyMDE1JTNBNDUlM0ExMC40NjM4NDUlMkIwMCUzQTAwLzE2ODQxXzEuanBn.avif",
+      "card_text": "4,4\n13\nСалат Fresh Secret морковь по-корейски 600 г\nВкус Азии\n600 г\nЦена за 1 шт.\n255,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/42811728-kapusta-dobrosot-kvashenaya-500-g",
+      "external_id": "42811728",
+      "name": "Капуста Добросот квашеная 500 г",
+      "price_text": "Цена за 1 шт.90,90 ₽",
+      "old_price_text": "Цена за 1 шт.90,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyODExNzI4L29yaWdpbmFsLzEvMjAyNC0xMi0xMCUyMDE2JTNBMTElM0EzNy44MDAzNDklMkIwMCUzQTAwLzQyODExNzI4XzEuanBn.avif",
+      "card_text": "мало оценок\n1\nКапуста Добросот квашеная 500 г\n500 г\nЦена за 1 шт.\n90,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16593730-salat-traditsii-vkusa-morkov-po-koreyski-300-g-4f871e6",
+      "external_id": "16593730",
+      "name": "Салат Традиции вкуса морковь по-корейски 300 гМало калорий",
+      "price_text": "Цена за 1 шт.79,90 ₽",
+      "old_price_text": "Цена за 1 шт.79,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTkzNzMwL29yaWdpbmFsLzEvMjAyNi0wMi0xNyUyMDEzJTNBNTklM0EwNC43ODk1NDUlMkIwMCUzQTAwLzE2NTkzNzMwXzEuanBn.avif",
+      "card_text": "3,8\n3\nСалат Традиции вкуса морковь по-корейски 300 г\nМало калорий\n300 г\nЦена за 1 шт.\n79,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/41536266-salat-creative-kitchen-sel-d-pod-shuboy-400-g-49a2f7c",
+      "external_id": "41536266",
+      "name": "Салат Creative Kitchen Сельдь под шубой 400 гБольшая порция",
+      "price_text": "Цена за 1 шт.282,00 ₽",
+      "old_price_text": "Цена за 1 шт.282,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQxNTM2MjY2L29yaWdpbmFsLzEvMjAyNi0wMi0yNiUyMDExJTNBNDMlM0EzNS4xOTE4ODMlMkIwMCUzQTAwLzQxNTM2MjY2XzEuanBn.avif",
+      "card_text": "мало оценок\n2\nСалат Creative Kitchen Сельдь под шубой 400 г\nБольшая порция\n400 г\nЦена за 1 шт.\n282,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/38680807-kapusta-kvashenaya-belaya-dacha-fitnes-450-g-ee4fe15",
+      "external_id": "38680807",
+      "name": "Капуста квашеная Белая Дача Фитнес 450 г",
+      "price_text": "Цена за 1 шт.135,00 ₽",
+      "old_price_text": "Цена за 1 шт.135,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM4NjgwODA3L29yaWdpbmFsLzEvMjAyNC0xMi0wOSUyMDE0JTNBMzElM0ExNi4zMTQ0ODklMkIwMCUzQTAwLzM4NjgwODA3XzEuanBn.avif",
+      "card_text": "4,3\n9\nКапуста квашеная Белая Дача Фитнес 450 г\n450 г\nЦена за 1 шт.\n135,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/34707877-salat-belaya-dacha-klassicheskiy-morkov-po-koreyski-350-g-a6d5a03",
+      "external_id": "34707877",
+      "name": "Салат Белая Дача Классический Морковь по-корейски 350 гМало калорий",
+      "price_text": "Цена за 1 шт.134,00 ₽",
+      "old_price_text": "Цена за 1 шт.134,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0NzA3ODc3L29yaWdpbmFsLzEvMjAyNi0wMi0yMCUyMDA5JTNBMDIlM0EzNy44OTk1ODclMkIwMCUzQTAwLzM0NzA3ODc3XzEuanBn.avif",
+      "card_text": "4,4\n5\nСалат Белая Дача Классический Морковь по-корейски 350 г\nМало калорий\n350 г\nЦена за 1 шт.\n134,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/124936-salat-creative-kitchen-tsezar-ohlazhdennyy-200-g-133b960",
+      "external_id": "124936",
+      "name": "Салат Creative Kitchen Цезарь охлажденный 200 г",
+      "price_text": "Цена за 1 шт.329,00 ₽",
+      "old_price_text": "Цена за 1 шт.329,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNDkzNi9vcmlnaW5hbC8xLzIwMjYtMDItMTMlMjAxNSUzQTQ0JTNBNTIuNzM1MzI4JTJCMDAlM0EwMC8xMjQ5MzZfMS5qcGc=.avif",
+      "card_text": "4,6\n9\nBMPL 6% от 2 шт\nСалат Creative Kitchen Цезарь охлажденный 200 г\n200 г\nЦена за 1 шт.\n329,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/124977-salat-creative-kitchen-olivie-ohlazhdennyy-400-g-67f0ee2",
+      "external_id": "124977",
+      "name": "Салат Creative Kitchen Оливье охлажденный 400 гБольшая порция",
+      "price_text": "Цена за 1 шт.319,00 ₽",
+      "old_price_text": "Цена за 1 шт.319,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNDk3Ny9vcmlnaW5hbC8xLzIwMjYtMDItMTMlMjAxNSUzQTQ0JTNBMjcuODE3NDE2JTJCMDAlM0EwMC8xMjQ5NzdfMS5qcGc=.avif",
+      "card_text": "4,8\n3\nBMPL 10% от 2 шт\nСалат Creative Kitchen Оливье охлажденный 400 г\nБольшая порция\n400 г\nЦена за 1 шт.\n319,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/17281503-kapusta-domashnie-traditsii-v-marinade-s-hrenom-i-tminom-250-g-234368d",
+      "external_id": "17281503",
+      "name": "Капуста Домашние Традиции в маринаде с хреном и тмином 250 г",
+      "price_text": "Цена за 1 шт.54,90 ₽",
+      "old_price_text": "Цена за 1 шт.54,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3MjgxNTAzL29yaWdpbmFsLzEvMjAyMy0xMS0zMFQxOCUzQTUyJTNBNDIuOTc4MzcwJTJCMDAlM0EwMC8xNzI4MTUwM18xLmpwZw==.avif",
+      "card_text": "4,8\n4\nКапуста Домашние Традиции в маринаде с хреном и тмином 250 г\n250 г\nЦена за 1 шт.\n54,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/291768-salat-creative-kitchen-sel-d-pod-shuboy-250-g",
+      "external_id": "291768",
+      "name": "Салат Creative Kitchen Сельдь под шубой 250 г",
+      "price_text": "Цена за 1 шт.177,00 ₽",
+      "old_price_text": "Цена за 1 шт.177,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI5MTc2OC9vcmlnaW5hbC8xLzIwMjYtMDQtMjklMjAxMiUzQTA2JTNBMDIuMjcwMzIxJTJCMDAlM0EwMC8yOTE3NjhfMS5qcGc=.avif",
+      "card_text": "4,7\n9\nСалат Creative Kitchen Сельдь под шубой 250 г\n250 г\nЦена за 1 шт.\n177,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/31960181-salat-russkoe-more-iz-vodorosley-chuka-150-g-68b612c",
+      "external_id": "31960181",
+      "name": "Салат Русское море из водорослей чука 150 гВкус Азии",
+      "price_text": "Цена за 1 шт.146,00 ₽",
+      "old_price_text": "Цена за 1 шт.146,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxOTYwMTgxL29yaWdpbmFsLzEvMjAyNi0wNC0wNiUyMDE0JTNBMDYlM0EwMi4zMDM4OTglMkIwMCUzQTAwLzMxOTYwMTgxXzEuanBn.avif",
+      "card_text": "мало оценок\n1\nСалат Русское море из водорослей чука 150 г\nВкус Азии\n150 г\nЦена за 1 шт.\n146,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/30730119-kapusta-marinovannaya-domashnie-shedevry-diet-500-g-b54c60f",
+      "external_id": "30730119",
+      "name": "Капуста маринованная Домашние шедевры Diet 500 г",
+      "price_text": "Цена за 1 шт.85,90 ₽",
+      "old_price_text": "Цена за 1 шт.85,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwNzMwMTE5L29yaWdpbmFsLzEvMjAyNC0wNy0yOVQwOSUzQTI0JTNBMjQuMjQ5MTU4JTJCMDAlM0EwMC8zMDczMDExOV8xLmpwZw==.avif",
+      "card_text": "4,6\n4\nКапуста маринованная Домашние шедевры Diet 500 г\n500 г\nЦена за 1 шт.\n85,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1287453-humus-salaty-delikatesy-s-kedrovymi-oreshkami-200-g-df4ed9f",
+      "external_id": "1287453",
+      "name": "Хумус Салаты&Деликатесы с кедровыми орешками 200 гМного белка",
+      "price_text": "Цена за 1 шт.142,00 ₽",
+      "old_price_text": "Цена за 1 шт.142,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyODc0NTMvb3JpZ2luYWwvMS8yMDIyLTA4LTIyVDE5JTNBNTUlM0EwNC42NDYwMDAlMkIwMCUzQTAwLzEyODc0NTNfMS5qcGc=.jpg",
+      "card_text": "Хумус Салаты&Деликатесы с кедровыми орешками 200 г\nМного белка\n200 г\nЦена за 1 шт.\n142,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/88749-kapusta-kvashenaya-shinkovannaya-s-morkov-yu-i-limonom-500-g-b30bf63",
+      "external_id": "88749",
+      "name": "Капуста квашеная шинкованная с морковью и лимоном 500 г",
+      "price_text": "Цена за 1 шт.98,90 ₽",
+      "old_price_text": "Цена за 1 шт.98,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg4NzQ5L29yaWdpbmFsLzEvMjAyNi0wNC0zMCUyMDE0JTNBMzQlM0E1OC40NzI5ODQlMkIwMCUzQTAwLzg4NzQ5XzEuanBn.jpg",
+      "card_text": "4,2\n16\nКапуста квашеная шинкованная с морковью и лимоном 500 г\n500 г\nЦена за 1 шт.\n98,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/50055724-zakuska-fine-life-sparzha-v-souse-marinovannaya-po-koreyski-250-g",
+      "external_id": "50055724",
+      "name": "Закуска Fine Life Спаржа в соусе маринованная по-корейски...Много белка",
+      "price_text": "Цена за 1 шт.195,00 ₽",
+      "old_price_text": "Цена за 1 шт.195,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUwMDU1NzI0L29yaWdpbmFsLzEvMjAyNi0wMi0xNiUyMDA5JTNBMTclM0E0MS4xNzU4NjYlMkIwMCUzQTAwLzUwMDU1NzI0XzEuanBn.jpg",
+      "card_text": "Закуска Fine Life Спаржа в соусе маринованная по-корейски...\nМного белка\n250 г\nЦена за 1 шт.\n195,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/125775-morkov-metro-chef-marinovannaya-po-koreyski-500-g-c6a4e51",
+      "external_id": "125775",
+      "name": "Морковь Metro Chef маринованная по-корейски 500 гМало калорий",
+      "price_text": "Цена за 1 шт.226,00 ₽",
+      "old_price_text": "Цена за 1 шт.226,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNTc3NS9vcmlnaW5hbC8xLzIwMjYtMDItMTMlMjAxNSUzQTQ1JTNBMjUuMTM2NTM0JTJCMDAlM0EwMC8xMjU3NzVfMS5qcGc=.jpg",
+      "card_text": "4,3\n18\nBMPL 5% от 2 шт\nМорковь Metro Chef маринованная по-корейски 500 г\nМало калорий\n500 г\nЦена за 1 шт.\n226,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/38174536-kapusta-kvashenaya-metro-chef-s-morkov-yu-5-kg",
+      "external_id": "38174536",
+      "name": "Капуста квашеная METRO Chef с морковью 5 кг",
+      "price_text": "Цена за 1 шт.549,00 ₽",
+      "old_price_text": "Цена за 1 шт.549,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM4MTc0NTM2L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0EyNC4zMTQ1ODglMkIwMCUzQTAwLzM4MTc0NTM2XzEuanBn.jpg",
+      "card_text": "4,4\n3\nКапуста квашеная METRO Chef с морковью 5 кг\n5 кг\nЦена за 1 шт.\n549,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/46060756-humus-sababa-neapolitanskiy-300-g",
+      "external_id": "46060756",
+      "name": "Хумус Sababa Неаполитанский 300 г",
+      "price_text": "Цена без скидки за 1 шт.359,00 ₽Цена со скидкой за 1 шт.279,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.279,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2MDYwNzU2L29yaWdpbmFsLzEvMjAyNS0wNC0wNyUyMDEyJTNBMjUlM0E0OC4zMTkzOTclMkIwMCUzQTAwLzQ2MDYwNzU2XzEuanBn.jpg",
+      "card_text": "5\n2\nСкидка\n-22%\nХумус Sababa Неаполитанский 300 г\n300 г\nЦена без скидки за 1 шт.\n359,00 ₽\nЦена со скидкой за 1 шт.\n279,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/31218-humus-sababa-retsept-iz-nazareta-300-g",
+      "external_id": "31218",
+      "name": "Хумус Sababa Рецепт из Назарета 300 г",
+      "price_text": "Цена без скидки за 1 шт.359,00 ₽Цена со скидкой за 1 шт.279,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.279,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxMjE4L29yaWdpbmFsLzEvMjAyNS0xMC0xNyUyMDE0JTNBNTYlM0EzMC44MDEwNDglMkIwMCUzQTAwLzMxMjE4XzEuanBn.jpg",
+      "card_text": "5\n13\nСкидка\n-22%\nХумус Sababa Рецепт из Назарета 300 г\n300 г\nЦена без скидки за 1 шт.\n359,00 ₽\nЦена со скидкой за 1 шт.\n279,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/31219-humus-sababa-retsept-iz-ierusalima-300-g",
+      "external_id": "31219",
+      "name": "Хумус Sababa Рецепт из Иерусалима 300 г",
+      "price_line": "249,00 ₽ за 300 г",
+      "composition": "Нут, вода, кунжутная паста, масло растительное, масло оливковое, соль, регулятор кислотности: лимонная кислота (Е-330), консервант сорбат калия (Е-202).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Основные ингредиенты": "Нут",
+        "Заливка": "Масло",
+        "Вес": "300.0 г",
+        "Вид упаковки": "Пластиковая банка",
+        "Условия хранения": "При температуре от 0°С до +5°C",
+        "Срок хранения": "45,0 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до +6ºC",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Признанный средиземноморский деликатес. Отлично сочетается с блюдами на гриле, овощами и соленьями. Идеальная заправка для сэндвичей, брускетта и бутербродов.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 301 - 400Заливка: МаслоВид упаковки: Пластиковая банкаТип продукта: ХумусВес, гр: 201 - 300Бренд: Sababa",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 21,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Вера",
+          "date": "2026-03-26",
+          "text": "Отличный хумус, приятной текстуры и без посыпки сверху. Буду брать ещё",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Максим",
+          "date": "2026-01-29",
+          "text": "Вкусно, но без скидки слишком дорого.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2024-10-09",
+          "text": "Консистенция приятная, но вкус… для меня безвкусный(( больше нравится с приправами",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxMjE5L29yaWdpbmFsLzEvMjAyNC0wNC0wNFQxNCUzQTA4JTNBMDguOTUwMTI1JTJCMDAlM0EwMC8zMTIxOV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Салаты, закуски"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/38425805-kapusta-kvashenaya-fine-life-po-derevenski-800-g-6a74892",
+      "external_id": "38425805",
+      "name": "Капуста квашеная Fine Life по-деревенски 800 г",
+      "price_line": "119,00 ₽ за 800 г",
+      "composition": "капуста белокочанная, морковь столовая, соль пищевая",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные соленья",
+        "Вид овощей": "Капуста",
+        "Вес": "800.0 г",
+        "Заливка": "Рассол",
+        "Форма выпуска": "Резаные",
+        "Способ обработки": "Без обработки",
+        "Способ консервации": "Квашеные",
+        "Вид упаковки": "Пластиковая банка",
+        "Условия хранения": "при температуре от +2°С до +10°С",
+        "Срок хранения": "45 сут"
+      },
+      "description": "Капуста квашеная по-домашнему удивительно хрустящая и сочная. Можно использовать как самостоятельную закуску либо использовать для приготовления супа или салата. Изготовлена из отборных нашинкованных овощей и полностью готова к подаче на стол. Блюдо с выразительным ярким вкусом можно предлагать в качестве отдельной закуски, тушить и подавать как гарнир к мясу или птице, использовать для приготовления аппетитных кислых щей.",
+      "collections_line": "В подборках Бренд: Fine LifeКалорийность на 100 гр, ккал: До 99Вес, гр: 701 - 1000Заливка: РассолВид упаковки: Пластиковая банкаСпособ обработки: Без обработкиФорма выпуска: РезаныеСпособ консервации: КвашеныеТип продукта: Овощные соленьяВид овощных консервов: Овощные закускиВид овощей: Капуста",
+      "reviews_summary": {
+        "rating_value": 3.4,
+        "review_count": 8,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2026-03-06",
+          "text": "Кисловатая и мягкая ....если бы знал что будет такой не купил",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Евгений",
+          "date": "2026-03-04",
+          "text": "Хорошая, хрустящая. Но хотелось бы покислее, поядрёнее.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Максим",
+          "date": "2026-01-09",
+          "text": "Очень кислая.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM4NDI1ODA1L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDE0JTNBMjMlM0EyNy4zMjEwMjklMkIwMCUzQTAwLzM4NDI1ODA1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Овощные консервы, грибы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15239839-kapusta-kvashenaya-metro-chef-2-kg",
+      "external_id": "15239839",
+      "name": "Капуста квашеная METRO Chef 2 кг",
+      "price_line": "279,00 ₽ за 2 кг",
+      "composition": "Капуста белокочанная, морковь столовая, соль пищевая.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные соленья",
+        "Вид овощей": "Капуста",
+        "Разновидность": "Белокочанная",
+        "Вес": "2.0 кг",
+        "Заливка": "В собственном соку",
+        "Форма выпуска": "Резаные",
+        "Способ обработки": "Засол",
+        "Способ консервации": "Квашеные",
+        "Вид упаковки": "Пластиковое ведро",
+        "Примечание к составу": "Без ГМО.",
+        "Условия хранения": "При температуре от +1°C до +4°C",
+        "Срок хранения": "25,0 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefКалорийность на 100 гр, ккал: До 99Заливка: В собственном сокуСпособ обработки: ЗасолСпособ консервации: КвашеныеТип продукта: Овощные соленьяВид упаковки: Пластиковое ведроВес, гр: 1501 - 2000Форма выпуска: РезаныеВид овощных консервов: Овощные консервы однокомпонентныеВид овощей: Капуста",
+      "reviews_summary": {
+        "rating_value": 3.9,
+        "review_count": 42,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юлия",
+          "date": "2026-03-15",
+          "text": "Откровенно недоквашеная капуста. Мало кислоты, много соли, бактерии недоработали. Буду доводить до ума.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Михаил",
+          "date": "2026-02-21",
+          "text": "Капуста шикарная, хрустит, соли в меру, цена приятная за 2 кг вообще копейки.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алексей",
+          "date": "2026-02-12",
+          "text": "Возможно ещё не усолилась усолится в холодильнике",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjM5ODM5L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0EzMS44MDg1OTUlMkIwMCUzQTAwLzE1MjM5ODM5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Овощные консервы, грибы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/38731343-kapusta-kvashenaya-belaya-dacha-klassicheskaya-450-g-3c24199",
+      "external_id": "38731343",
+      "name": "Капуста квашеная Белая Дача классическая 450 г",
+      "price_line": "128,99 ₽ за 450 г",
+      "composition": "капуста белокочанная, вода, морковь, соль, стартовая культура молочнокислых микроорганизмов (lactobacillus plantarum)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Вид овощей": "Капуста",
+        "Вес": "450.0 г",
+        "Заливка": "В собственном соку",
+        "Форма выпуска": "Резаные",
+        "Способ обработки": "Без обработки",
+        "Способ консервации": "Квашеные",
+        "Вид упаковки": "Пластиковая банка",
+        "Условия хранения": "при температуре от +1°C до +4°C",
+        "Срок хранения": "2 мес"
+      },
+      "description": "Квашенная капуста «Классическая» Белая Дача приготовлена по традиционному рецепту. Сами растим — сами квасим, используя 100% естественную ферментацию с живыми пробиотиками и витаминами.",
+      "collections_line": "В подборках Бренд: Белая ДачаЗаливка: В собственном сокуФорма выпуска: РезаныеСпособ консервации: КвашеныеВид упаковки: Пластиковая банкаТип продукта: Овощные консервыВид овощных консервов: Овощные консервы однокомпонентныеКалорийность на 100 гр, ккал: До 99Вес, гр: 401 - 500Способ обработки: Без обработкиВид овощей: Капуста",
+      "reviews_summary": {
+        "rating_value": 4.3,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2025-10-08",
+          "text": "Вообще не квашеная.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2025-03-15",
+          "text": "Она просто супер! Как домашняя",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Владимир",
+          "date": "2025-02-22",
+          "text": "Вкусная, качественная, классический вариант нравится больше других.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM4NzMxMzQzL29yaWdpbmFsLzEvMjAyNi0wNC0yOCUyMDE4JTNBMTclM0E1Ni42OTg0MDglMkIwMCUzQTAwLzM4NzMxMzQzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Овощные консервы, грибы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16841-salat-fresh-secret-morkov-po-koreyski-600-g-e3fbdd0",
+      "external_id": "16841",
+      "name": "Салат Fresh Secret морковь по-корейски 600 г",
+      "price_line": "255,00 ₽ за 600 г · Вкус Азии",
+      "composition": "Морковь, уксус, сахар, соль, специи, растительное масло, чеснок, усилитель вкуса Е621.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид салата": "Овощной",
+        "Основные ингредиенты": "Морковь по-корейски",
+        "Заливка": "Заправка",
+        "Вес": "600.0 г",
+        "Кухни мира": "Корейская",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Примечание к составу": "Без ГМО.",
+        "Условия хранения": "При температуре 0°С до +6°C",
+        "Срок хранения": "14 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре 0°С до +6°C",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Freshsecret дарит только приятные эмоции. Радовать себя и своих близких вкусными блюдами… Быстро приготовить угощение к внезапному приходу гостей… Избавиться от утомительных хлопот на праздник – позволит наша продукция торговой марки Freshsecret. Под маркой Freshsecret производятся разнообразные салаты, приготовленные по традиционным рецептам, полюбившиеся многим классические корейские закуски, суши и роллы, а также нежные, тонкие блинчики. Мы готовим по рецептам, разработанными и тщательно проверенными технологами.",
+      "collections_line": "В подборках Вес, гр: 501 - 700Вид салата: Морковь по-корейскиБренд: Fresh SecretВид упаковки: КонтейнерКалорийность на 100 гр, ккал: 100 - 200Заливка: ЗаправкаТип продукта: Салат",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 13,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Людмила",
+          "date": "2024-08-15",
+          "text": "Испортилась, уже несколько раз покупаем и сама морковь сухая и стала значительно острее, чем было",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2024-04-13",
+          "text": "Очень вкусная , буду брать еще",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Олеся",
+          "date": "2024-01-25",
+          "text": "Очень вкусная и каллорийность невысокая",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2ODQxL29yaWdpbmFsLzEvMjAyNi0wMi0xMyUyMDE1JTNBNDUlM0ExMC40NjM4NDUlMkIwMCUzQTAwLzE2ODQxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Салаты, закуски"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/42811728-kapusta-dobrosot-kvashenaya-500-g",
+      "external_id": "42811728",
+      "name": "Капуста Добросот квашеная 500 г",
+      "price_line": "114,00 ₽ за 500 г",
+      "composition": "капуста белокочанная шинкованная, морковь свежая, соль поваренная пищевая",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные соленья",
+        "Вид овощей": "Капуста",
+        "Вес": "500.0 г",
+        "Способ консервации": "Квашеные",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "при температуре от -1°С до +4°С",
+        "Срок хранения": "1 мес"
+      },
+      "description": "Квашеная капуста богата витамином А, кальцием, марганцем, калием. Органические кислоты квашеной капусты снижают воздействие свободных радикалов, которые разрушают клетки. И главное свойство, которое как никогда актуально в осенне-зимний период — квашеная капуста укрепляет иммунитет, поскольку богата витамином С.",
+      "collections_line": "В подборках Вид овощных консервов: Ассорти из овощейБренд: ДобросотКалорийность на 100 гр, ккал: До 99Вид овощей: КапустаСпособ консервации: КвашеныеВид упаковки: КонтейнерВес, гр: 401 - 500Тип продукта: Овощные соленья",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юлия",
+          "date": "2025-12-21",
+          "text": "Идеальная квашеная капуста. Получила 21 декабря, изготовлена 12 декабря. Если дольше хранить, не знаю сохранит ли качество",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyODExNzI4L29yaWdpbmFsLzEvMjAyNC0xMi0xMCUyMDE2JTNBMTElM0EzNy44MDAzNDklMkIwMCUzQTAwLzQyODExNzI4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Овощные консервы, грибы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16593730-salat-traditsii-vkusa-morkov-po-koreyski-300-g-4f871e6",
+      "external_id": "16593730",
+      "name": "Салат Традиции вкуса морковь по-корейски 300 г",
+      "price_line": "79,90 ₽ за 300 г · Мало калорий",
+      "composition": "Морковь свежая, масло подсолнечное, соль пищевая, чеснок сушеный гранулированный, коринадр молотый, перец красный острый молотый, регулятор кислотности (уксусная кислота), консерванты (сорбат калия, бензоат натрия), усилитель вкуса (глутамат натрия), смесь подсластителей Аспасвит 185ю",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид салата": "Овощной",
+        "Основные ингредиенты": "Морковь по-корейски",
+        "Заливка": "Масло",
+        "Вес": "300.0 г",
+        "Кухни мира": "Корейская",
+        "Вид упаковки": "Пластиковая банка",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "45 сут"
+      },
+      "description": "Салат - холодное блюдо из кусочков овощей, зелени, различных других растений, грибов, с добавлением приправы. Салатом считается любое сочетание ингредиентов, имеющее заправку или приправу, либо и то, и другое.",
+      "collections_line": "В подборках Бренд: Традиции вкусаВид упаковки: Пластиковая банкаКалорийность на 100 гр, ккал: До 99Вес, гр: 201 - 300Тип продукта: СалатВид салата: Морковь по-корейскиЗаливка: Масло",
+      "reviews_summary": {
+        "rating_value": 3.8,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Дарья",
+          "date": "2026-04-06",
+          "text": "Вкусная и в меру острая! Беру не первый раз!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Natalya",
+          "date": "2026-01-15",
+          "text": "вкусная морковь, но очень много воды и сахара.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Viktoria",
+          "date": "2024-03-28",
+          "text": "Брала для хот долгов, понравилась",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTkzNzMwL29yaWdpbmFsLzEvMjAyNi0wMi0xNyUyMDEzJTNBNTklM0EwNC43ODk1NDUlMkIwMCUzQTAwLzE2NTkzNzMwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Салаты, закуски"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/41536266-salat-creative-kitchen-sel-d-pod-shuboy-400-g-49a2f7c",
+      "external_id": "41536266",
+      "name": "Салат Creative Kitchen Сельдь под шубой 400 г",
+      "price_line": "282,00 ₽ за 400 г · Большая порция",
+      "composition": "филе сельди филе сельди без кости, соль, свекла столовая отварная, картофель отварной, майонез масло подсолнечное рафинированное дезодорированное, вода, яичный желток уксус из пищевого сырья, соль поваренная пищевая, загуститель крахмал модифицированный, масло горчичное, консервант сорбиновая кислота, краситель В-каротин, экстракт перца черного, подсластитель сахарин, морковь столовая отварная, яйцо куриное, лук репчатый свежий, укроп свежий, консервант Е202",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид салата": "Рыбный",
+        "Основные ингредиенты": "Яйцо, Сельдь, Картофель, Свёкла, Морковь, Лук",
+        "Заливка": "Майонез",
+        "Вес": "400.0 г",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "при температуре от +2°C до +6°C",
+        "Срок хранения": "7 сут"
+      },
+      "description": "Салат сельдь под шубой представляет собой не только очень вкусный, но и очень красивый салат. Выложенный аккуратными слоями он очень выгодно смотрится в разрезе. Его можно подать к праздничному столу в порционных салатниках, маленьких тарелочках или на плоском прозрачном блюде. Сверху его стоит украсить веточками петрушки. Становится более сытным, если его дополнить свежеиспеченным хлебом. Это беспроигрышный вариант закуски к алкогольным напиткам. Салат готовится из качественных ингредиентов по классическому рецепту, знакомому каждому с детства. Нежный вкус свеклы с кусочками слабосоленой рыбы становится более насыщенным благодаря майонезной заправке. Гости точно попросят добавки. Он придает сил, наполняет организм множеством витаминов и поднимает настроение.",
+      "collections_line": "В подборках Заливка: МайонезБренд: Creative KitchenВид упаковки: КонтейнерТип продукта: СалатВес, гр: 301 - 400Калорийность на 100 гр, ккал: 100 - 200Вид салата: Рыбный",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юлия",
+          "date": "2026-04-25",
+          "text": "Вкусный салат, селёдка вкусная,свекла то же,все ингредиенты сбалансирована,даже не ожидала,что так понравится",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Владимир",
+          "date": "2025-09-22",
+          "text": "Шуба для селёдки вкусная ,но могли бы добавить и селёдку, ее там вообще нет .",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQxNTM2MjY2L29yaWdpbmFsLzEvMjAyNi0wMi0yNiUyMDExJTNBNDMlM0EzNS4xOTE4ODMlMkIwMCUzQTAwLzQxNTM2MjY2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Салаты, закуски"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/38680807-kapusta-kvashenaya-belaya-dacha-fitnes-450-g-ee4fe15",
+      "external_id": "38680807",
+      "name": "Капуста квашеная Белая Дача Фитнес 450 г",
+      "price_line": "165,99 ₽ за 450 г",
+      "composition": "капуста белокочанная, вода, свекла, соль, стартовая культура молочнокислых микроорганизмов (lactobacillus plantarum)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные соленья",
+        "Вид овощей": "Капуста",
+        "Вес": "450.0 г",
+        "Заливка": "В собственном соку",
+        "Форма выпуска": "Резаные",
+        "Способ обработки": "Засол",
+        "Способ консервации": "Квашеные",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "при температуре от +1°C до +4°C",
+        "Срок хранения": "2 мес"
+      },
+      "description": "Квашенная капуста «Фитнесс» Белая Дача легкая и полезная, без добавления сахара, с натуральным фрешем свеклы, идеальный продукт для тех, кто ведет здоровый образ жизни, придерживаясь сбалансированного питания. Сами растим — сами квасим, используя 100% естественную ферментацию с живыми пробиотиками и витаминами.",
+      "collections_line": "В подборках Бренд: Белая ДачаСпособ обработки: ЗасолФорма выпуска: РезаныеВес, гр: 401 - 500Вид овощей: КапустаВид упаковки: Стеклянная банкаСпособ консервации: КвашеныеКалорийность на 100 гр, ккал: До 99Заливка: В собственном сокуТип продукта: Овощные соленьяВид овощных консервов: Овощные консервы однокомпонентные",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 1,
+        "best_rating": 4,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2026-01-15",
+          "text": "Крышка была вздутая, даже не стали пробовать",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM4NjgwODA3L29yaWdpbmFsLzEvMjAyNC0xMi0wOSUyMDE0JTNBMzElM0ExNi4zMTQ0ODklMkIwMCUzQTAwLzM4NjgwODA3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Овощные консервы, грибы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/34707877-salat-belaya-dacha-klassicheskiy-morkov-po-koreyski-350-g-a6d5a03",
+      "external_id": "34707877",
+      "name": "Салат Белая Дача Классический Морковь по-корейски 350 г",
+      "price_line": "99,99 ₽ за 350 г · Мало калорий",
+      "composition": "морковь, масло растительное, соль, усилитель вкуса и аромата глутамат натрия, уксусная кислота, паприка молотая, перец чили молотый, кориандр молотый, консервант сорбат калия, подсластители (цикламат натрия, сахарин), ароматизатор чеснока идентичный натуральному",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид салата": "Овощной",
+        "Основные ингредиенты": "Морковь по-корейски",
+        "Заливка": "Масло",
+        "Вес": "350.0 г",
+        "Кухни мира": "Корейская",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре от +1°C до +6°C",
+        "Срок хранения": "2 мес",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Морковка по-корейски Белая Дача мы сами выращиваем и сами готовим морковь, выбирая натуральные специи. Этот продукт приготовлен по классической рецептуре и полностью соответствует требованиям пищевой безопасности.",
+      "collections_line": "В подборках Тип продукта: СалатКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 301 - 400Вид салата: Морковь по-корейскиЗаливка: МаслоБренд: Белая ДачаВид упаковки: Пакет",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0NzA3ODc3L29yaWdpbmFsLzEvMjAyNi0wMi0yMCUyMDA5JTNBMDIlM0EzNy44OTk1ODclMkIwMCUzQTAwLzM0NzA3ODc3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Салаты, закуски"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/124936-salat-creative-kitchen-tsezar-ohlazhdennyy-200-g-133b960",
+      "external_id": "124936",
+      "name": "Салат Creative Kitchen Цезарь охлажденный 200 г",
+      "price_line": "329,00 ₽ за 200 г",
+      "composition": "Салат китайский, куриное филе, сыр, соус, сухари.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид салата": "Мясной",
+        "Основные ингредиенты": "Курица",
+        "Заливка": "Соус",
+        "Вес": "200.0 г",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Примечание к составу": "Без ГМО.",
+        "Условия хранения": "При температуре 0°С до +6°C",
+        "Срок хранения": "7 сут"
+      },
+      "description": "Компания Mr. Food осуществляет производство большого количества наименований качественных салатов для ресторанов, кафе и торговых точек в Москве. Среди продукции фабрики представлены готовые салаты на любой вкус: мясные, рыбные, овощные. Мы предлагаем блюда, приготовленные по традиционным русским и изысканным европейским рецептам. Как и для всей продукции компании, для производства салатов мы используем только свежие овощи, мясные и рыбные нарезки, а также заправки, специи и другие ингредиенты. Готовые салаты — это отличный способ разнообразить меню для ресторанов и кафе с ограниченными возможностями кухни. Мы предлагаем высококачественную продукцию по разумным ценам.",
+      "collections_line": "В подборках Бренд: Creative KitchenВид упаковки: КонтейнерКалорийность на 100 гр, ккал: 100 - 200Тип продукта: СалатВес, гр: 101 - 200Вид салата: МяснойЗаливка: Соус",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 9,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Эльвира",
+          "date": "2024-09-14",
+          "text": "Очень часто беру этот салат. Всегда всё свежее! И отличный соус!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2023-04-14",
+          "text": "Вкусный салат, нам понравился! Заправка тоже ничегошная)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Оксана",
+          "date": "2023-04-05",
+          "text": "Свежий и вкусный салат, все ингредиенты отдельно. Хрустящие гренки. Супер. Рекомендую.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNDkzNi9vcmlnaW5hbC8xLzIwMjYtMDItMTMlMjAxNSUzQTQ0JTNBNTIuNzM1MzI4JTJCMDAlM0EwMC8xMjQ5MzZfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Салаты, закуски"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/124977-salat-creative-kitchen-olivie-ohlazhdennyy-400-g-67f0ee2",
+      "external_id": "124977",
+      "name": "Салат Creative Kitchen Оливье охлажденный 400 г",
+      "price_line": "319,00 ₽ за 400 г · Большая порция",
+      "composition": "Огурцы свежие, маринованные, ветчина, морковь, картофель, горошек консервированный, укроп, майонез.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид салата": "Мясной",
+        "Основные ингредиенты": "Ветчина",
+        "Заливка": "Майонез",
+        "Вес": "400.0 г",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Примечание к составу": "Без ГМО.",
+        "Условия хранения": "При температуре 0°С до +6°C",
+        "Срок хранения": "7 сут"
+      },
+      "description": "Компания Mr. Food осуществляет производство большого количества наименований качественных салатов для ресторанов, кафе и торговых точек в Москве. Среди продукции фабрики представлены готовые салаты на любой вкус: мясные, рыбные, овощные. Мы предлагаем блюда, приготовленные по традиционным русским и изысканным европейским рецептам. Как и для всей продукции компании, для производства салатов мы используем только свежие овощи, мясные и рыбные нарезки, а также заправки, специи и другие ингредиенты. Готовые салаты — это отличный способ разнообразить меню для ресторанов и кафе с ограниченными возможностями кухни. Мы предлагаем высококачественную продукцию по разумным ценам.",
+      "collections_line": "В подборках Бренд: Creative KitchenВид упаковки: КонтейнерКалорийность на 100 гр, ккал: 100 - 200Заливка: МайонезТип продукта: СалатВес, гр: 301 - 400Вид салата: Мясной",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2025-09-09",
+          "text": "Нормальный вариант, когда некогда. Сверху чуть майонеза, ломтик ветчины и на ура))",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-05-30",
+          "text": "Очень вкусный, как дома",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2024-01-10",
+          "text": "Пожалели ветчины. Совсем мало её положили. В основном одна картошка.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNDk3Ny9vcmlnaW5hbC8xLzIwMjYtMDItMTMlMjAxNSUzQTQ0JTNBMjcuODE3NDE2JTJCMDAlM0EwMC8xMjQ5NzdfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Салаты, закуски"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/17281503-kapusta-domashnie-traditsii-v-marinade-s-hrenom-i-tminom-250-g-234368d",
+      "external_id": "17281503",
+      "name": "Капуста Домашние Традиции в маринаде с хреном и тмином 250 г",
+      "price_line": "62,90 ₽ за 250 г",
+      "composition": "Капуста белокочанная, морковь, соль, сахар, хрен, тмин.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Вид овощей": "Капуста",
+        "Разновидность": "Белокочанная",
+        "Вид закуски": "Салат",
+        "Вес": "250.0 г",
+        "Заливка": "Маринад",
+        "Форма выпуска": "Резаные",
+        "Способ обработки": "Засол",
+        "Способ консервации": "Маринованные",
+        "Вид упаковки": "Пластиковая банка",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "25,0 сут"
+      },
+      "description": "У торговой марки Домашние шедевры можно найти блюда к столу на каждый день и в профессиональную кухню. Они знакомы нам c детства: разнообразные соленья, квашенья, маринады, салаты и полуфабрикаты из свежих овощей. Все приготовлено по старинным рецептам из отборных продуктов, выращенных на русской земле.",
+      "collections_line": "В подборках Вес, гр: 201 - 300Способ обработки: ЗасолФорма выпуска: РезаныеКалорийность на 100 гр, ккал: До 99Вид упаковки: Пластиковая банкаЗаливка: МаринадВид закуски: СалатТип продукта: Овощные консервыБренд: Домашние ТрадицииВид овощей: КапустаСпособ консервации: МаринованныеВид овощных консервов: Овощные закуски",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Оксана",
+          "date": "2025-11-15",
+          "text": "Вкусно, спасибо, мне понравилось",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-11",
+          "text": "Вкусно, хрустящая, необычный вкус",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Иванова",
+          "date": "2023-11-09",
+          "text": "Очень сладкая. Хрена и тмина не видно.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3MjgxNTAzL29yaWdpbmFsLzEvMjAyMy0xMS0zMFQxOCUzQTUyJTNBNDIuOTc4MzcwJTJCMDAlM0EwMC8xNzI4MTUwM18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Овощные консервы, грибы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

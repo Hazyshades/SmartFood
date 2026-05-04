@@ -1,0 +1,1744 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/zamorozhennie-ovoshchi-frukti",
+    "fetched_at": "2026-05-02T20:51:16.401220+00:00"
+  },
+  "section": {
+    "slug": "ovoshchi-frukti",
+    "name": "Овощи, фрукты"
+  },
+  "category": {
+    "slug": "zamorozhennie-ovoshchi-frukti",
+    "name": "Замороженные овощи, фрукты",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Замороженные овощи, фрукты"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/44587431-klubnika-metro-chef-zamorozhennaya-1-kg",
+      "external_id": "44587431",
+      "name": "Клубника Metro Chef замороженная 1 кг",
+      "price_text": "Цена за 1 шт.459,00 ₽",
+      "old_price_text": "Цена за 1 шт.459,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ0NTg3NDMxL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0E0NS4zNDM2NjclMkIwMCUzQTAwLzQ0NTg3NDMxXzEuanBn.avif",
+      "card_text": "4,6\n9\nКлубника Metro Chef замороженная 1 кг\n1 кг\nЦена за 1 шт.\n459,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/247046-ovoschnaya-smes-kapusta-brokkoli-agama-zamorozhennaya-400-g-cf77e4f",
+      "external_id": "247046",
+      "name": "Овощная смесь Капуста Брокколи Agama замороженная 400 г",
+      "price_text": "Цена без скидки за 1 шт.224,00 ₽Цена со скидкой за 1 шт.169,01 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.169,01 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NzA0Ni9vcmlnaW5hbC8xLzIwMjUtMDktMzAlMjAwOSUzQTEyJTNBMTEuMjg2NTM2JTJCMDAlM0EwMC8yNDcwNDZfMS5qcGc=.avif",
+      "card_text": "Скидка\n-25%\nОвощная смесь Капуста Брокколи Agama замороженная 400 г\n400 г\nЦена без скидки за 1 шт.\n224,00 ₽\nЦена со скидкой за 1 шт.\n169,01 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15933133-smorodina-chernaya-metro-chef-zamorozhennaya-300-g",
+      "external_id": "15933133",
+      "name": "Смородина черная Metro Chef замороженная 300 г",
+      "price_text": "Цена за 1 шт.359,00 ₽",
+      "old_price_text": "Цена за 1 шт.359,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1OTMzMTMzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0E1NS44NTQ0NjclMkIwMCUzQTAwLzE1OTMzMTMzXzEuanBn.avif",
+      "card_text": "4,8\n15\nBMPL 6% от 3 шт\nСмородина черная Metro Chef замороженная 300 г\n300 г\nЦена за 1 шт.\n359,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15744153-fasol-struchkovaya-metro-chef-rezanaya-bystrozamorozhennaya-400-g-9deddc5",
+      "external_id": "15744153",
+      "name": "Фасоль стручковая Metro Chef резаная быстрозамороженная 400...",
+      "price_text": "Цена за 1 шт.128,00 ₽",
+      "old_price_text": "Цена за 1 шт.128,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NzQ0MTUzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0EwNS43OTc5MDMlMkIwMCUzQTAwLzE1NzQ0MTUzXzEuanBn.avif",
+      "card_text": "4,5\n16\nBMPL 5% от 2 шт\nФасоль стручковая Metro Chef резаная быстрозамороженная 400...\n400 г\nЦена за 1 шт.\n128,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16518861-klubnika-metro-chef-bystrozamorozhennaya-300-g",
+      "external_id": "16518861",
+      "name": "Клубника Metro Chef быстрозамороженная 300 г",
+      "price_text": "Цена за 1 шт.161,00 ₽",
+      "old_price_text": "Цена за 1 шт.161,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTE4ODYxL29yaWdpbmFsLzEvMjAyNS0wNC0yOCUyMDA4JTNBNTYlM0ExOC43MjE2MDAlMkIwMCUzQTAwLzE2NTE4ODYxXzEuanBn.avif",
+      "card_text": "4,5\n37\nBMPL 10% от 3 шт\nКлубника Metro Chef быстрозамороженная 300 г\n300 г\nЦена за 1 шт.\n161,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/48723194-kotlety-kartofel-nye-metro-chef-zamorozhennye-1-kg",
+      "external_id": "48723194",
+      "name": "Котлеты картофельные METRO Chef замороженные 1 кг",
+      "price_text": "Цена за 1 шт.539,00 ₽",
+      "old_price_text": "Цена за 1 шт.539,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4NzIzMTk0L29yaWdpbmFsLzEvMjAyNS0xMC0yMyUyMDA4JTNBNDElM0E0OC4yMjA4MTAlMkIwMCUzQTAwLzQ4NzIzMTk0XzEuanBn.avif",
+      "card_text": "5\n15\nКотлеты картофельные METRO Chef замороженные 1 кг\n1 кг\nЦена за 1 шт.\n539,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15221175-vishnya-metro-chef-bez-kostochek-bystrozamorozhennaya-300-g",
+      "external_id": "15221175",
+      "name": "Вишня Metro Chef без косточек быстрозамороженная 300 г",
+      "price_text": "Цена за 1 шт.319,00 ₽",
+      "old_price_text": "Цена за 1 шт.319,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjIxMTc1L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDYlM0E0OC41OTYxODclMkIwMCUzQTAwLzE1MjIxMTc1XzEuanBn.avif",
+      "card_text": "4,4\n69\nBMPL 10% от 3 шт\nВишня Metro Chef без косточек быстрозамороженная 300 г\n300 г\nЦена за 1 шт.\n319,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16518896-ezhevika-metro-chef-bystrozamorozhennaya-300-g",
+      "external_id": "16518896",
+      "name": "Ежевика Metro Chef быстрозамороженная 300 г",
+      "price_text": "Цена за 1 шт.229,00 ₽",
+      "old_price_text": "Цена за 1 шт.229,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTE4ODk2L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0E0NS4xNDAwMzklMkIwMCUzQTAwLzE2NTE4ODk2XzEuanBn.avif",
+      "card_text": "4\n17\nBMPL 10% от 3 шт\nЕжевика Metro Chef быстрозамороженная 300 г\n300 г\nЦена за 1 шт.\n229,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16518894-kapusta-bryussel-skaya-metro-chef-zamorozhennaya-400-g-8bf632d",
+      "external_id": "16518894",
+      "name": "Капуста брюссельская Metro Chef замороженная 400 г",
+      "price_text": "Цена за 1 шт.166,00 ₽",
+      "old_price_text": "Цена за 1 шт.166,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTE4ODk0L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDUlM0EzNS44MTgwMzglMkIwMCUzQTAwLzE2NTE4ODk0XzEuanBn.avif",
+      "card_text": "3,6\n38\nКапуста брюссельская Metro Chef замороженная 400 г\n400 г\nЦена за 1 шт.\n166,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/39812527-vishnya-agama-bez-kostochki-zamorozhennaya-300-g-5a0aad5",
+      "external_id": "39812527",
+      "name": "Вишня Agama без косточки замороженная 300 г",
+      "price_text": "Цена за 1 шт.329,00 ₽",
+      "old_price_text": "Цена за 1 шт.329,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5ODEyNTI3L29yaWdpbmFsLzEvMjAyNC0xMS0wOFQwOCUzQTA3JTNBMDUuODUyMjA3JTJCMDAlM0EwMC8zOTgxMjUyN18xLmpwZWc=.avif",
+      "card_text": "мало оценок\n1\nBMPL 10% от 3 шт\nВишня Agama без косточки замороженная 300 г\n300 г\nЦена за 1 шт.\n329,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/44587435-vishnya-metro-chef-zamorozhennaya-bez-kostochek-1-kg",
+      "external_id": "44587435",
+      "name": "Вишня Metro Chef замороженная без косточек 1 кг",
+      "price_text": "Цена за 1 шт.1 049,00 ₽",
+      "old_price_text": "Цена за 1 шт.1 049,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ0NTg3NDM1L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDUlM0EwOC44NzAyMjclMkIwMCUzQTAwLzQ0NTg3NDM1XzEuanBn.avif",
+      "card_text": "мало оценок\n1\nВишня Metro Chef замороженная без косточек 1 кг\n1 кг\nЦена за 1 шт.\n1 049,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16518888-goroshek-zelenyy-aro-zamorozhennyy-1-kg-f7b84e4",
+      "external_id": "16518888",
+      "name": "Горошек зеленый Aro замороженный 1 кг",
+      "price_text": "Цена за 1 шт.267,00 ₽",
+      "old_price_text": "Цена за 1 шт.267,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTE4ODg4L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0ExMy41MTg1MTUlMkIwMCUzQTAwLzE2NTE4ODg4XzEuanBn.avif",
+      "card_text": "4,9\n23\nГорошек зеленый Aro замороженный 1 кг\n1 кг\nЦена за 1 шт.\n267,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16518860-smes-yagod-metro-chef-bystrozamorozhennaya-300-g",
+      "external_id": "16518860",
+      "name": "Смесь ягод Metro Chef быстрозамороженная 300 г",
+      "price_text": "Цена за 1 шт.245,00 ₽",
+      "old_price_text": "Цена за 1 шт.245,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTE4ODYwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0EzNS4wNjUxMTklMkIwMCUzQTAwLzE2NTE4ODYwXzEuanBn.avif",
+      "card_text": "3,9\n16\nBMPL 10% от 3 шт\nСмесь ягод Metro Chef быстрозамороженная 300 г\n300 г\nЦена за 1 шт.\n245,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/17281465-zamorozhennaya-smes-metro-chef-meksikanskaya-400-g-0d8dfca",
+      "external_id": "17281465",
+      "name": "Замороженная смесь Metro Chef Мексиканская 400 г",
+      "price_text": "Цена за 1 шт.158,00 ₽",
+      "old_price_text": "Цена за 1 шт.158,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3MjgxNDY1L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0E0My4yNzIwMTElMkIwMCUzQTAwLzE3MjgxNDY1XzEuanBn.avif",
+      "card_text": "4,4\n19\nЗамороженная смесь Metro Chef Мексиканская 400 г\n400 г\nЦена за 1 шт.\n158,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16518890-fasol-struchkovaya-aro-rezanaya-zamorozhennaya-1-kg-42e927f",
+      "external_id": "16518890",
+      "name": "Фасоль стручковая Aro резаная замороженная 1 кг",
+      "price_text": "Цена за 1 шт.213,00 ₽",
+      "old_price_text": "Цена за 1 шт.213,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTE4ODkwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0EyMS4xMDA5NjMlMkIwMCUzQTAwLzE2NTE4ODkwXzEuanBn.avif",
+      "card_text": "4,8\n11\nФасоль стручковая Aro резаная замороженная 1 кг\n1 кг\nЦена за 1 шт.\n213,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1278820-ovoschnaya-smes-bonduelle-vok-po-aziatski-zamorozhennaya-400-g",
+      "external_id": "1278820",
+      "name": "Овощная смесь Bonduelle Вок По-азиатски замороженная 400 г",
+      "price_text": "Цена без скидки за 1 шт.309,00 ₽Цена со скидкой за 1 шт.189,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.189,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNzg4MjAvb3JpZ2luYWwvMS8yMDI1LTA1LTE2JTIwMTElM0EwNCUzQTMyLjEzNDMyMiUyQjAwJTNBMDAvMTI3ODgyMF8xLmpwZw==.avif",
+      "card_text": "5\nСкидка\n-39%\nОвощная смесь Bonduelle Вок По-азиатски замороженная 400 г\n400 г\nЦена без скидки за 1 шт.\n309,00 ₽\nЦена со скидкой за 1 шт.\n189,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/21542401-ovoschnaya-smes-bondyuel-krem-sup-s-shampin-onami-zamorozhennaya-350-g-94379ad",
+      "external_id": "21542401",
+      "name": "Овощная смесь Бондюэль Крем-суп с шампиньонами замороженная...",
+      "price_text": "Цена без скидки за 1 шт.281,00 ₽Цена со скидкой за 1 шт.169,01 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.169,01 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxNTQyNDAxL29yaWdpbmFsLzEvMjAyNS0wNS0xNiUyMDE0JTNBNTMlM0EwMy4wODM4MTclMkIwMCUzQTAwLzIxNTQyNDAxXzEuanBn.jpg",
+      "card_text": "4,9\n13\nСкидка\n-40%\nОвощная смесь Бондюэль Крем-суп с шампиньонами замороженная...\n350 г\nЦена без скидки за 1 шт.\n281,00 ₽\nЦена со скидкой за 1 шт.\n169,01 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15149547-ovoschnaya-smes-hortex-brokkoli-s-tsvetnoy-kapustoy-zamorozhennaya-400-g-5c747b3",
+      "external_id": "15149547",
+      "name": "Овощная смесь Hortex брокколи с цветной капустой...",
+      "price_text": "Цена без скидки за 1 шт.242,00 ₽Цена со скидкой за 1 шт.159,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.159,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MTQ5NTQ3L29yaWdpbmFsLzEvMjAyNi0wNC0yNyUyMDA4JTNBMDIlM0EzNy40NTI5MTAlMkIwMCUzQTAwLzE1MTQ5NTQ3XzEuanBn.jpg",
+      "card_text": "5\n2\nСкидка\n-34%\nОвощная смесь Hortex брокколи с цветной капустой...\n400 г\nЦена без скидки за 1 шт.\n242,00 ₽\nЦена со скидкой за 1 шт.\n159,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/21542422-ovoschnaya-smes-bonduelle-krem-sup-s-tsvetnoy-kapustoy-zamorozhennaya-350-g",
+      "external_id": "21542422",
+      "name": "Овощная смесь Bonduelle Крем-суп с цветной капустой...",
+      "price_text": "Цена без скидки за 1 шт.281,00 ₽Цена со скидкой за 1 шт.169,01 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.169,01 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxNTQyNDIyL29yaWdpbmFsLzEvMjAyNS0xMi0yNSUyMDE5JTNBMTElM0E1Ny40OTQyNjclMkIwMCUzQTAwLzIxNTQyNDIyXzEuanBn.jpg",
+      "card_text": "4,8\n9\nСкидка\n-40%\nОвощная смесь Bonduelle Крем-суп с цветной капустой...\n350 г\nЦена без скидки за 1 шт.\n281,00 ₽\nЦена со скидкой за 1 шт.\n169,01 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/44234022-tsvetnaya-kapusta-agama-zamorozhennaya-400-g-8ac0b56",
+      "external_id": "44234022",
+      "name": "Цветная капуста Agama замороженная 400 г",
+      "price_text": "Цена без скидки за 1 шт.204,00 ₽Цена со скидкой за 1 шт.138,99 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.138,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ0MjM0MDIyL29yaWdpbmFsLzEvMjAyNS0wNS0wNiUyMDE1JTNBNTYlM0EzMC4zNjkxNTglMkIwMCUzQTAwLzQ0MjM0MDIyXzEuanBn.jpg",
+      "card_text": "мало оценок\nСкидка\n-32%\nЦветная капуста Agama замороженная 400 г\n400 г\nЦена без скидки за 1 шт.\n204,00 ₽\nЦена со скидкой за 1 шт.\n138,99 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/50543405-chernika-aro-sadovaya-zamorozhennaya-1-kg-2787e09",
+      "external_id": "50543405",
+      "name": "Черника ARO садовая замороженная 1 кг",
+      "price_text": "Цена за 1 шт.869,00 ₽",
+      "old_price_text": "Цена за 1 шт.869,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUwNTQzNDA1L29yaWdpbmFsLzEvMjAyNi0wNC0wMiUyMDEzJTNBMDUlM0E0Mi4xMTIzNDAlMkIwMCUzQTAwLzUwNTQzNDA1XzEuanBn.jpg",
+      "card_text": "Черника ARO садовая замороженная 1 кг\n1 кг\nЦена за 1 шт.\n869,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/44587431-klubnika-metro-chef-zamorozhennaya-1-kg",
+      "external_id": "44587431",
+      "name": "Клубника Metro Chef замороженная 1 кг",
+      "price_line": "479,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Вид фруктов/ягод": "Клубника",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Целые",
+        "Вес": "1.0 кг",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefСпособ обработки: ЦелыеКалорийность на 100 гр, ккал: До 99Вес, гр: 701 - 1000Вид фруктов, ягод: Клубника",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 9,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Лариса",
+          "date": "2026-03-08",
+          "text": "Клубника шикарная ягодка к ягодке",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2026-02-15",
+          "text": "Отличная ароматная ягода",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2026-01-09",
+          "text": "Отличная клубника! Ароматная! Сладкая!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ0NTg3NDMxL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0E0NS4zNDM2NjclMkIwMCUzQTAwLzQ0NTg3NDMxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/247046-ovoschnaya-smes-kapusta-brokkoli-agama-zamorozhennaya-400-g-cf77e4f",
+      "external_id": "247046",
+      "name": "Овощная смесь Капуста Брокколи Agama замороженная 400 г",
+      "price_line": "164,99 ₽ за 400 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Овощные полуфабрикаты однокомпонентные",
+        "Основа": "Капуста брокколи",
+        "Добавки": "Без добавок",
+        "Вес": "400.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ заморозки": "Быстрая",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "2 г"
+      },
+      "description": "Благодаря способу шоковой заморозки продукция Hortex содержит максимально возможное количество витаминов, сохраняя при этом лучшие вкусовые качества спелых овощей и ягод, которые попадают в упаковку прямо с полей. Безопасность продукции обеспечивается углубленной, многоступенчатой системой управления ресурсами - современный производственный процесс, транспортировка и хранение.",
+      "collections_line": "В подборках Вид упаковки: ПакетВид овощей: Капуста брокколиВид полуфабрикатов: ОвощиДобавки: Без добавокКалорийность на 100 гр, ккал: До 99Вес, гр: 301 - 400Тип продукта: Овощные полуфабрикатыБренд: Agama",
+      "reviews_summary": {
+        "rating_value": 3,
+        "review_count": 1,
+        "best_rating": 3,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2023-02-26",
+          "text": "У нас была свежая дата выработки",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NzA0Ni9vcmlnaW5hbC8xLzIwMjUtMDktMzAlMjAwOSUzQTEyJTNBMTEuMjg2NTM2JTJCMDAlM0EwMC8yNDcwNDZfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15933133-smorodina-chernaya-metro-chef-zamorozhennaya-300-g",
+      "external_id": "15933133",
+      "name": "Смородина черная Metro Chef замороженная 300 г",
+      "price_line": "369,00 ₽ за 300 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид фруктов/ягод": "Смородина чёрная",
+        "Способ обработки": "Целые",
+        "Вес": "300.0 г",
+        "Способ заморозки": "Быстрая",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "2 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: ПакетКалорийность на 100 гр, ккал: До 99Вес, гр: 201 - 300Бренд: METRO ChefСпособ обработки: ЦелыеВид фруктов, ягод: Смородина чёрная",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 15,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2025-07-04",
+          "text": "Рекомендуем. Качество отличное и целостность ягод, и вкус.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2025-03-12",
+          "text": "Обычная, ягода вообщем целая, но с огорода не сравнить. Нужно обязательно мыть. Вот не помыла, сварила пятиминутку, попробовала …и с каждой ложкой скрежет мелкодисперсного песка на зубах",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2024-11-19",
+          "text": "Хорошая ягода",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1OTMzMTMzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0E1NS44NTQ0NjclMkIwMCUzQTAwLzE1OTMzMTMzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15744153-fasol-struchkovaya-metro-chef-rezanaya-bystrozamorozhennaya-400-g-9deddc5",
+      "external_id": "15744153",
+      "name": "Фасоль стручковая Metro Chef резаная быстрозамороженная 400 г",
+      "price_line": "128,00 ₽ за 400 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Овощные полуфабрикаты однокомпонентные",
+        "Основа": "Стручковая фасоль",
+        "Добавки": "Без добавок",
+        "Вес": "400.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ заморозки": "Быстрая",
+        "Условия хранения": "При температуре -18°С",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: До 99Вид овощей: Стручковая фасольТип продукта: Овощные полуфабрикатыДобавки: Без добавокБренд: METRO ChefВид упаковки: ПакетВес, гр: 301 - 400Вид полуфабрикатов: Овощи",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 16,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2025-03-30",
+          "text": "Купила две пачки и в обеих была грязь, которая скрипела на зубах. А в остальном фасоль вкусная))",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Виктория",
+          "date": "2025-02-27",
+          "text": "Вкусная и качественная, при готовке в кашу не превращается. Потемневших стручков нет.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Надежда",
+          "date": "2024-02-03",
+          "text": "Хорошая фасоль. Стручки без мусора.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NzQ0MTUzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0EwNS43OTc5MDMlMkIwMCUzQTAwLzE1NzQ0MTUzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16518861-klubnika-metro-chef-bystrozamorozhennaya-300-g",
+      "external_id": "16518861",
+      "name": "Клубника Metro Chef быстрозамороженная 300 г",
+      "price_line": "161,00 ₽ за 300 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид фруктов/ягод": "Клубника",
+        "Способ обработки": "Целые",
+        "Вес": "300.0 г",
+        "Способ заморозки": "Быстрая",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "2 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Вес, гр: 201 - 300Способ обработки: ЦелыеБренд: METRO ChefВид упаковки: ПакетКалорийность на 100 гр, ккал: До 99Вид фруктов, ягод: Клубника",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 37,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Михаил",
+          "date": "2026-04-27",
+          "text": "Вкусная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2026-04-16",
+          "text": "Отличная ягода 🍓",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2026-03-28",
+          "text": "Клубника вкусная, со вкусом настоящей клубники, не перемороженная.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTE4ODYxL29yaWdpbmFsLzEvMjAyNS0wNC0yOCUyMDA4JTNBNTYlM0ExOC43MjE2MDAlMkIwMCUzQTAwLzE2NTE4ODYxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/48723194-kotlety-kartofel-nye-metro-chef-zamorozhennye-1-kg",
+      "external_id": "48723194",
+      "name": "Котлеты картофельные METRO Chef замороженные 1 кг",
+      "price_line": "499,00 ₽ за 1 кг",
+      "composition": "картофель свежий, масло подсолнечное, хлопья картофельные, крахмал картофельный, соль, лук репчатый сушеный, перец белый молотый, агент влагоудерживающий дигидропирофосфат натрия",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Котлеты",
+        "Основа": "Картофель",
+        "Добавки": "Без добавок",
+        "Способ обработки": "В панировке",
+        "Вес": "1.0 кг",
+        "Режим хранения": "Замороженные",
+        "Условия хранения": "при температуре не выше -18°С"
+      },
+      "description": "Картофельный овальный хэшбраун METRO Chef это необычная закуска, изготовленная из тёртого картофеля с добавлением сушеного лука и белого перца. Хэшбрауны легко приготовить тремя разными способами. Духовка: разогревать в предварительно нагретой духовке до температуры 220С до полного прогревания в течение 15-20 минут, перевернув один раз. Фритюрница: в предварительно нагретое до 175С масло поместите замороженные хэшбрауны в небольшом количестве и обжаривайте 3-4 минуты до хрустящей корочки и золотистого цвета. Аэрогриль: готовить 12-16 минут при температуре 190С, перевернув один раз, до полного прогревания.",
+      "collections_line": "В подборках Вид полуфабрикатов: КотлетыКалорийность на 100 гр, ккал: 100 - 200Вид овощей: КартофельДобавки: Без добавокБренд: METRO ChefВес, гр: 701 - 1000Способ обработки: В панировкеТип продукта: Овощные полуфабрикаты",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 17,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "МАРИНА",
+          "date": "2026-04-29",
+          "text": "Вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2026-04-28",
+          "text": "Очень вкусные!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Руслан",
+          "date": "2026-04-15",
+          "text": "Это очень вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4NzIzMTk0L29yaWdpbmFsLzEvMjAyNS0xMC0yMyUyMDA4JTNBNDElM0E0OC4yMjA4MTAlMkIwMCUzQTAwLzQ4NzIzMTk0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15221175-vishnya-metro-chef-bez-kostochek-bystrozamorozhennaya-300-g",
+      "external_id": "15221175",
+      "name": "Вишня Metro Chef без косточек быстрозамороженная 300 г",
+      "price_line": "319,00 ₽ за 300 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид фруктов/ягод": "Вишня",
+        "Структура": "Без косточки",
+        "Способ обработки": "Целые",
+        "Вес": "300.0 г",
+        "Способ заморозки": "Быстрая",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Вес, гр: 201 - 300Способ обработки: ЦелыеВид упаковки: ПакетКалорийность на 100 гр, ккал: До 99Вид фруктов, ягод: ВишняБренд: METRO Chef",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 69,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2026-04-02",
+          "text": "Крупная, вкусная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Валентина",
+          "date": "2025-12-22",
+          "text": "Мне понравилось",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2025-08-14",
+          "text": "Хорошего качества продукция. Рекомендую однозначно и утвердительно.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjIxMTc1L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDYlM0E0OC41OTYxODclMkIwMCUzQTAwLzE1MjIxMTc1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16518896-ezhevika-metro-chef-bystrozamorozhennaya-300-g",
+      "external_id": "16518896",
+      "name": "Ежевика Metro Chef быстрозамороженная 300 г",
+      "price_line": "229,00 ₽ за 300 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид фруктов/ягод": "Ежевика",
+        "Структура": "Без косточки",
+        "Способ обработки": "Целые",
+        "Вес": "300.0 г",
+        "Способ заморозки": "Быстрая",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "2 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: До 99Вид фруктов, ягод: ЕжевикаВид упаковки: ПакетВес, гр: 201 - 300Способ обработки: ЦелыеБренд: METRO Chef",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 17,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юлия",
+          "date": "2024-08-28",
+          "text": "Вкусная, достойный замороженный продукт ✅",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-07",
+          "text": "Ужасная ягода, отдает прям какой то рыбной чешуей",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-01",
+          "text": "Неспелая, а соответственно, не вкусная.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTE4ODk2L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0E0NS4xNDAwMzklMkIwMCUzQTAwLzE2NTE4ODk2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16518894-kapusta-bryussel-skaya-metro-chef-zamorozhennaya-400-g-8bf632d",
+      "external_id": "16518894",
+      "name": "Капуста брюссельская Metro Chef замороженная 400 г",
+      "price_line": "157,00 ₽ за 400 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Овощные полуфабрикаты однокомпонентные",
+        "Основа": "Капуста брюссельская",
+        "Добавки": "Без добавок",
+        "Вес": "400.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ заморозки": "Обычная",
+        "Условия хранения": "При температуре от -18°С до -5°С",
+        "Срок хранения": "2 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefВес, гр: 301 - 400Вид овощей: Капуста брюссельскаяВид полуфабрикатов: ОвощиДобавки: Без добавокВид упаковки: ПакетКалорийность на 100 гр, ккал: До 99Тип продукта: Овощные полуфабрикаты",
+      "reviews_summary": {
+        "rating_value": 3.6,
+        "review_count": 38,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Евгения",
+          "date": "2025-11-27",
+          "text": "Хорошая капуста, чистая, не горчит!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Мария",
+          "date": "2025-10-30",
+          "text": "Отличная капуста! Ярко зеленого цвета, не выморожена. Нежная на вкус",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Павел",
+          "date": "2025-03-13",
+          "text": "Отличная брюсселька! А кому верхние листочки не нравятся, так должны знать, что это не белокочанная, верхние листочки не жёсткие. Рекомендую!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTE4ODk0L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDUlM0EzNS44MTgwMzglMkIwMCUzQTAwLzE2NTE4ODk0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/39812527-vishnya-agama-bez-kostochki-zamorozhennaya-300-g-5a0aad5",
+      "external_id": "39812527",
+      "name": "Вишня Agama без косточки замороженная 300 г",
+      "price_line": "339,00 ₽ за 300 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид фруктов/ягод": "Вишня",
+        "Способ обработки": "Целые",
+        "Вес": "300.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "2 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: AgamaВес, гр: 201 - 300Вид фруктов, ягод: ВишняВид упаковки: ПакетКалорийность на 100 гр, ккал: До 99Способ обработки: Целые",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5ODEyNTI3L29yaWdpbmFsLzEvMjAyNC0xMS0wOFQwOCUzQTA3JTNBMDUuODUyMjA3JTJCMDAlM0EwMC8zOTgxMjUyN18xLmpwZWc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/44587435-vishnya-metro-chef-zamorozhennaya-bez-kostochek-1-kg",
+      "external_id": "44587435",
+      "name": "Вишня Metro Chef замороженная без косточек 1 кг",
+      "price_line": "1 019,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Вид фруктов/ягод": "Вишня",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Целые",
+        "Вес": "1.0 кг",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefКалорийность на 100 гр, ккал: До 99Вес, гр: 701 - 1000Вид фруктов, ягод: ВишняСпособ обработки: Целые",
+      "reviews_summary": {
+        "rating_value": 1,
+        "review_count": 1,
+        "best_rating": 1,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юлия",
+          "date": "2026-01-04",
+          "text": "Очень много попадается косточек, в том числе раздробленных. Использовать в выпечке такую вишню опасно для зубов.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ0NTg3NDM1L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDUlM0EwOC44NzAyMjclMkIwMCUzQTAwLzQ0NTg3NDM1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16518888-goroshek-zelenyy-aro-zamorozhennyy-1-kg-f7b84e4",
+      "external_id": "16518888",
+      "name": "Горошек зеленый Aro замороженный 1 кг",
+      "price_line": "279,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Овощные полуфабрикаты однокомпонентные",
+        "Основа": "Горох",
+        "Добавки": "Без добавок",
+        "Вес": "1.0 кг",
+        "Режим хранения": "Замороженные",
+        "Способ заморозки": "Быстрая",
+        "Условия хранения": "При температуре от -18°С до -5°С",
+        "Срок хранения": "2 г"
+      },
+      "description": "В кулинарии горошек зеленый используют в свежем, отварном, замороженном и консервированном видах. Он замечательно сочетается с мясом, рыбой, картофелем, яйцами и сыром. Многие рестораны готовят из него рагу, пюре и крем-суп. Из зеленого горошка производят муку и крупу, которую используют при выпечке. В зимнее время зеленый горошек замороженный – это кладезь полезных витаминов и минералов. Именно зеленый горошек замороженный препятствует всасыванию вредного холестерина в кишечник. Чтоб заготовить этот овощ впрок в замороженном виде, необходимо освободить его от створок, пробланшировать в кипящей воде, затем окунуть в холодную воду, уложить по кулькам и заморозить. Хранится горошек при температуре 180С 9 месяцев. Для приготовления блюд из замороженного горошка, его размораживать не следует. Из него можно приготовить соусы, суфле с рисом в мультиварке, оладьи и др.",
+      "collections_line": "В подборках Вид полуфабрикатов: ОвощиВид упаковки: ПакетВес, гр: 701 - 1000Вид овощей: ГорохТип продукта: Овощные полуфабрикатыДобавки: Без добавокБренд: AROКалорийность на 100 гр, ккал: До 99",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 23,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Светлана",
+          "date": "2025-10-27",
+          "text": "Вкусный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2025-10-12",
+          "text": "Устроило качество",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Науменко",
+          "date": "2025-07-29",
+          "text": "Зеленый. Молодой. Очень вкусный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTE4ODg4L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0ExMy41MTg1MTUlMkIwMCUzQTAwLzE2NTE4ODg4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16518860-smes-yagod-metro-chef-bystrozamorozhennaya-300-g",
+      "external_id": "16518860",
+      "name": "Смесь ягод Metro Chef быстрозамороженная 300 г",
+      "price_line": "241,00 ₽ за 300 г",
+      "composition": "Клубника, черника, ежевика, малина, красная смородина, черная смородина в равных пропорциях.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид фруктов/ягод": "Голубика, Ежевика, Клубника, Малина, Смородина красная, Смородина чёрная",
+        "Способ обработки": "Целые",
+        "Вес": "300.0 г",
+        "Способ заморозки": "Быстрая",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "2 г"
+      },
+      "description": "Помидоры METRO CHEF - сочные вкусные итальянские помидоры, выращенные под неаполитанским солнцем на вулканических почвах у подножия Везувия. Только отборные помидоры, бережно упакованные в течение нескольких часов после сбора.",
+      "collections_line": "В подборках Вид упаковки: ПакетСпособ обработки: ЦелыеВид фруктов, ягод: МалинаКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 201 - 300Бренд: METRO Chef",
+      "reviews_summary": {
+        "rating_value": 3.9,
+        "review_count": 16,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2026-03-06",
+          "text": "Всё-таки у Метро заморозка ягоды и качество сырья на высоком уровне. Много раз убеждались. И скидки не бывают лишними)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Мария",
+          "date": "2024-04-20",
+          "text": "Ягода вся в снегу, для декора не подойдет, видимо хранили неправильно. На компот отлично.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Орешкина",
+          "date": "2024-04-14",
+          "text": "Много смородины, 3 огромные клубники, 4 ежевики, малина вся ломаная неизвестно где и бонусом раковина от улитки!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTE4ODYwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0EzNS4wNjUxMTklMkIwMCUzQTAwLzE2NTE4ODYwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог-SEO",
+        "Продукты",
+        "Овощи, фрукты",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/17281465-zamorozhennaya-smes-metro-chef-meksikanskaya-400-g-0d8dfca",
+      "external_id": "17281465",
+      "name": "Замороженная смесь Metro Chef Мексиканская 400 г",
+      "price_line": "158,00 ₽ за 400 г",
+      "composition": "Зеленая фасоль, зеленый горошек, сладкая кукуруза, кубики моркови,красный перец.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Овощное ассорти",
+        "Основа": "Кукуруза",
+        "Добавки": "Без добавок",
+        "Вес": "400.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ заморозки": "Обычная",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "2 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: ПакетВид полуфабрикатов: Овощное ассортиБренд: METRO ChefКалорийность на 100 гр, ккал: До 99Вес, гр: 301 - 400Вид овощей: КукурузаТип продукта: Овощные полуфабрикатыДобавки: Без добавок",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 19,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2025-03-13",
+          "text": "Постоянно беру,отличное сочетание овощей!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Олеся",
+          "date": "2025-03-02",
+          "text": "Последние недели 3-4 - одна морковка! Я заказываю по 12-13 пакетов, умножьте на 3 недели ! Мне есть уже с чем сравнивать и статистика перед глазами .",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алена",
+          "date": "2024-12-12",
+          "text": "Мне понравилась смесь. Рекомендую",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3MjgxNDY1L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0E0My4yNzIwMTElMkIwMCUzQTAwLzE3MjgxNDY1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16518890-fasol-struchkovaya-aro-rezanaya-zamorozhennaya-1-kg-42e927f",
+      "external_id": "16518890",
+      "name": "Фасоль стручковая Aro резаная замороженная 1 кг",
+      "price_line": "213,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Овощные полуфабрикаты однокомпонентные",
+        "Основа": "Стручковая фасоль",
+        "Добавки": "Без добавок",
+        "Вес": "1.0 кг",
+        "Режим хранения": "Замороженные",
+        "Способ заморозки": "Обычная",
+        "Условия хранения": "При температуре от -18°С до -5°С",
+        "Срок хранения": "2 г"
+      },
+      "description": "Фасоль зеленая стручковая быстрозамороженная. Овощи одного помологического сорта, зрелые, чистые, без повреждений насекомыми. Перед приготовлением овощи не требуют предварительной разморозки. Продукт послужит удачным гарниром к мясным и рыбным блюдам.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: До 99Вес, гр: 701 - 1000Вид овощей: Стручковая фасольДобавки: Без добавокБренд: AROВид упаковки: ПакетТип продукта: Овощные полуфабрикатыВид полуфабрикатов: Овощи",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 11,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Мария",
+          "date": "2024-05-17",
+          "text": "Вкусная фасоль, я готовлю ее чаще с яйцами. А нсли замешать микс из риса/макарон, чего-то мясного, этой фасоли и яиц - вообще огонь! Она добвляет сочности любому блюду))",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2024-05-04",
+          "text": "Сочная, не жёсткая, нежная 👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Екатерина",
+          "date": "2024-02-06",
+          "text": "Хороша",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTE4ODkwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0EyMS4xMDA5NjMlMkIwMCUzQTAwLzE2NTE4ODkwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1278820-ovoschnaya-smes-bonduelle-vok-po-aziatski-zamorozhennaya-400-g",
+      "external_id": "1278820",
+      "name": "Овощная смесь Bonduelle Вок По-азиатски замороженная 400 г",
+      "price_line": "189,00 ₽ за 400 г",
+      "composition": "перец сладкий, капуста цветная соцветия, морковь, фасоль стручковая, грибы шампиньоны резаные, лук репчатый, имбирь",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Овощное ассорти",
+        "Основа": "Фасоль, Морковь, Перец, Корень имбиря, Капуста цветная",
+        "Добавки": "Грибы",
+        "Вес": "400.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ заморозки": "Обычная",
+        "Условия хранения": "при температуре не выше -18°C и относительной влажности воздуха не более 95%",
+        "Срок хранения": "2 г"
+      },
+      "description": "Вок – настоящая жемчужина азиатской кухни. Традиция готовить в глубокой сковороде-вок пришла из Азии и уже захватила весь мир. Такой способ приготовления сохраняет все полезные свойства овощей и дарит блюду неповторимую текстуру – все ингредиенты остаются сочными, упругими и чуть хрустящими. Насладитесь оригинальным вкусом овощей-вок! А правильное настроение Bonduelle берет на себя!",
+      "collections_line": "В подборках Тип продукта: Овощные полуфабрикатыДобавки: ГрибыБренд: BonduelleВид упаковки: ПакетВес, гр: 301 - 400Вид овощей: Корень имбиряВид полуфабрикатов: Овощное ассортиКалорийность на 100 гр, ккал: До 99",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNzg4MjAvb3JpZ2luYWwvMS8yMDI1LTA1LTE2JTIwMTElM0EwNCUzQTMyLjEzNDMyMiUyQjAwJTNBMDAvMTI3ODgyMF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/21542401-ovoschnaya-smes-bondyuel-krem-sup-s-shampin-onami-zamorozhennaya-350-g-94379ad",
+      "external_id": "21542401",
+      "name": "Овощная смесь Бондюэль Крем-суп с шампиньонами замороженная 350 г",
+      "price_line": "169,01 ₽ за 350 г",
+      "composition": "грибы шампиньоны, картофель, лук репчатый, чеснок, перец черный молотый",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Набор для приготовления",
+        "Основа": "Лук, Чеснок, Картофель",
+        "Добавки": "Специи и пряности, Грибы",
+        "Способ обработки": "Резаные",
+        "Вес": "350.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ заморозки": "Обычная",
+        "Условия хранения": "при температуре не выше -18°C и относительной влажности воздуха не более 95%",
+        "Срок хранения": "2 г"
+      },
+      "description": "Бондюэль впервые представляет овощные крем-супы. Овощи, выращены на экологически чистых полях Черноземья, вымыты, почищены и нарезаны, а для аромата и вкуса к ним добавлены пряные травы и специи. Приготовьте любимый нежный крем-суп из шампиньонов в 3 шага всего за 12 минут на три порции для всей семьи",
+      "collections_line": "В подборках Добавки: Специи и пряностиБренд: БондюэльКалорийность на 100 гр, ккал: До 99Вес, гр: 301 - 400Способ обработки: РезаныеВид овощей: КартофельТип продукта: Овощные полуфабрикатыВид упаковки: ПакетВид полуфабрикатов: Набор для приготовления",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 13,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Стелла",
+          "date": "2026-04-25",
+          "text": "Отличный суп. В конце варки взбиваю погружным блендером, добавляю сливки. При подаче добавляю немного сухариков для супа и поджаренный бекон.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "денис",
+          "date": "2025-10-07",
+          "text": "Вкусный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Полина",
+          "date": "2025-09-17",
+          "text": "По рецепту получается вкусный грибной суп. Удобно, делается быстро",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxNTQyNDAxL29yaWdpbmFsLzEvMjAyNS0wNS0xNiUyMDE0JTNBNTMlM0EwMy4wODM4MTclMkIwMCUzQTAwLzIxNTQyNDAxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15149547-ovoschnaya-smes-hortex-brokkoli-s-tsvetnoy-kapustoy-zamorozhennaya-400-g-5c747b3",
+      "external_id": "15149547",
+      "name": "Овощная смесь Hortex брокколи с цветной капустой замороженная 400 г",
+      "price_line": "159,00 ₽ за 400 г",
+      "composition": "Цветная капуста, капуста брокколи.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Овощное ассорти",
+        "Основа": "Капуста цветная, Капуста брокколи",
+        "Добавки": "Без добавок",
+        "Вес": "400.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ заморозки": "Быстрая",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "2 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Добавки: Без добавокБренд: HortexВид упаковки: ПакетКалорийность на 100 гр, ккал: До 99Вид овощей: Капуста цветнаяВес, гр: 301 - 400Тип продукта: Овощные полуфабрикатыВид полуфабрикатов: Овощное ассорти",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "нина",
+          "date": "2026-01-22",
+          "text": "Хорошая заморозка, если не \"залежалая\".",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2024-04-27",
+          "text": "Отличная смесь! Вкус хороший!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MTQ5NTQ3L29yaWdpbmFsLzEvMjAyNi0wNC0yNyUyMDA4JTNBMDIlM0EzNy40NTI5MTAlMkIwMCUzQTAwLzE1MTQ5NTQ3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/21542422-ovoschnaya-smes-bonduelle-krem-sup-s-tsvetnoy-kapustoy-zamorozhennaya-350-g",
+      "external_id": "21542422",
+      "name": "Овощная смесь Bonduelle Крем-суп с цветной капустой замороженная 350 г",
+      "price_line": "169,01 ₽ за 350 г",
+      "composition": "Капуста цветная, морковь, картофель, лук репчатый, кабачок, зелень укропа, чеснок, куркума молотая, перец черный молотый.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Набор для приготовления",
+        "Основа": "Лук, Чеснок, Морковь, Кабачки, Картофель, Капуста цветная",
+        "Добавки": "Специи и пряности",
+        "Способ обработки": "Резаные",
+        "Вес": "350.0 г",
+        "Режим хранения": "Замороженные",
+        "Условия хранения": "При температуре не выше -18°C и относительной влажности воздуха не более 95%",
+        "Срок хранения": "2 г"
+      },
+      "description": "Bonduelle впервые представляет овощные крем-супы. Овощи, выращены на экологически чистых полях Черноземья, вымыты, почищены и нарезаны, а для аромата и вкуса к ним добавлены пряные травы и специи. Приготовьте любимый нежный крем-суп из цветной капусты, богатой витаминами, минералами и клетчаткой, в 3 шага всего за 12 минут на три порции для всей семьи",
+      "collections_line": "В подборках Вид упаковки: ПакетКалорийность на 100 гр, ккал: До 99Вес, гр: 301 - 400Способ обработки: РезаныеВид овощей: КабачкиДобавки: Специи и пряностиБренд: BonduelleТип продукта: Овощные полуфабрикатыВид полуфабрикатов: Набор для приготовления",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 9,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Тимур",
+          "date": "2026-01-24",
+          "text": "Хорошая смесь, хороший вкус! Готовится легко и быстро.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2025-05-03",
+          "text": "Очень вкусный суп получился! Делали на курином бульоне.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Оксана",
+          "date": "2025-04-29",
+          "text": "Добавляю ещё пачку замороженной цветной капусты или брокколи, побольше сливок и за уши не оттянишь)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxNTQyNDIyL29yaWdpbmFsLzEvMjAyNS0xMi0yNSUyMDE5JTNBMTElM0E1Ny40OTQyNjclMkIwMCUzQTAwLzIxNTQyNDIyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/44234022-tsvetnaya-kapusta-agama-zamorozhennaya-400-g-8ac0b56",
+      "external_id": "44234022",
+      "name": "Цветная капуста Agama замороженная 400 г",
+      "price_line": "138,99 ₽ за 400 г",
+      "composition": "цветная капуста",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Овощные полуфабрикаты однокомпонентные",
+        "Основа": "Капуста цветная",
+        "Добавки": "Без добавок",
+        "Способ обработки": "Резаные",
+        "Вес": "400.0 г",
+        "Режим хранения": "Замороженные",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид полуфабрикатов: ОвощиДобавки: Без добавокКалорийность на 100 гр, ккал: До 99Вес, гр: 301 - 400Вид овощей: Капуста цветнаяТип продукта: Овощные полуфабрикатыБренд: AgamaСпособ обработки: Резаные",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ0MjM0MDIyL29yaWdpbmFsLzEvMjAyNS0wNS0wNiUyMDE1JTNBNTYlM0EzMC4zNjkxNTglMkIwMCUzQTAwLzQ0MjM0MDIyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные овощи, фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/50543405-chernika-aro-sadovaya-zamorozhennaya-1-kg-2787e09",
+      "external_id": "50543405",
+      "name": "Черника ARO садовая замороженная 1 кг",
+      "price_line": "869,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Вид фруктов/ягод": "Черника",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Целые",
+        "Вес": "1.0 кг",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Замороженная черника используется для приготовления десертов, компотов, варенья, основы для коктейлей, смузи, начинки для пирогов и так дaлее.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUwNTQzNDA1L29yaWdpbmFsLzEvMjAyNi0wNC0wMiUyMDEzJTNBMDUlM0E0Mi4xMTIzNDAlMkIwMCUzQTAwLzUwNTQzNDA1XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

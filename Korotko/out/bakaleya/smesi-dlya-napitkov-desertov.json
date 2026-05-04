@@ -1,0 +1,1479 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/smesi-dlya-napitkov-desertov",
+    "fetched_at": "2026-05-04T11:03:04.502736+00:00"
+  },
+  "section": {
+    "slug": "bakaleya",
+    "name": "Макароны, крупы, мука"
+  },
+  "category": {
+    "slug": "smesi-dlya-napitkov-desertov",
+    "name": "Смеси для напитков, десертов",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Макароны, крупы, мука",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Смеси для напитков, десертов"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/17421190-smes-dlya-prigotovleniya-napitka-russkiy-produkt-kisel-malinovyy-190-g-5b51e58",
+      "external_id": "17421190",
+      "name": "Смесь для приготовления напитка Русский Продукт Кисель...",
+      "price_text": "Цена за 1 шт.77,90 ₽",
+      "old_price_text": "Цена за 1 шт.77,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3NDIxMTkwL29yaWdpbmFsLzEvMjAyMy0xMS0zMFQxOCUzQTUzJTNBNTIuMzU2MTM5JTJCMDAlM0EwMC8xNzQyMTE5MF8xLmpwZw==.avif",
+      "card_text": "3,7\n2\nСмесь для приготовления напитка Русский Продукт Кисель...\n190 г\nЦена за 1 шт.\n77,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15261781-smes-dlya-prigotovleniya-deserta-dr-oetker-happy-nature-zhele-so-vkusom-mango-i-marakuyi-41-g",
+      "external_id": "15261781",
+      "name": "Смесь для приготовления десерта Dr. Oetker Happy Nature...",
+      "price_text": "Цена без скидки за 1 шт.79,90 ₽Цена со скидкой за 1 шт.62,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.62,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjYxNzgxL29yaWdpbmFsLzEvMjAyMy0xMS0zMFQxOCUzQTQyJTNBNDUuNzM2NjU4JTJCMDAlM0EwMC8xNTI2MTc4MV8xLmpwZw==.avif",
+      "card_text": "4,8\n4\nСкидка\n-21%\nСмесь для приготовления десерта Dr. Oetker Happy Nature...\n41 г\nЦена без скидки за 1 шт.\n79,90 ₽\nЦена со скидкой за 1 шт.\n62,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/18519828-smes-dlya-prigotovleniya-napitka-russkiy-produkt-kisel-klyukvennyy-190-g",
+      "external_id": "18519828",
+      "name": "Смесь для приготовления напитка Русский Продукт Кисель...",
+      "price_text": "Цена за 1 шт.77,90 ₽",
+      "old_price_text": "Цена за 1 шт.77,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4NTE5ODI4L29yaWdpbmFsLzEvMjAyNS0wNC0xOCUyMDE1JTNBNTglM0E0My4yMDAxMTAlMkIwMCUzQTAwLzE4NTE5ODI4XzEuanBn.avif",
+      "card_text": "4,3\n4\nСмесь для приготовления напитка Русский Продукт Кисель...\n190 г\nЦена за 1 шт.\n77,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/97389-smes-dlya-prigotovleniya-deserta-drbakers-zhele-so-vkusom-lesnyh-yagod-45-g-1c270ef",
+      "external_id": "97389",
+      "name": "Смесь для приготовления десерта DrBakers Желе со вкусом...",
+      "price_text": "Цена за 1 шт.72,90 ₽",
+      "old_price_text": "Цена за 1 шт.72,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzk3Mzg5L29yaWdpbmFsLzEvMjAyNS0wNC0xNiUyMDEyJTNBMjklM0EzMi45NTU1OTklMkIwMCUzQTAwLzk3Mzg5XzEuanBn.avif",
+      "card_text": "4,7\n5\nСмесь для приготовления десерта DrBakers Желе со вкусом...\n45 г\nЦена за 1 шт.\n72,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/38907141-smes-dlya-prigotovleniya-napitka-russkiy-produkt-kisel-vishnevyy-500-g",
+      "external_id": "38907141",
+      "name": "Смесь для приготовления напитка Русский Продукт Кисель...",
+      "price_text": "Цена за 1 шт.211,00 ₽",
+      "old_price_text": "Цена за 1 шт.211,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM4OTA3MTQxL29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDE1JTNBNTElM0ExNS45Mzk0NDQlMkIwMCUzQTAwLzM4OTA3MTQxXzEuanBn.avif",
+      "card_text": "3,7\n3\nСмесь для приготовления напитка Русский Продукт Кисель...\n500 г\nЦена за 1 шт.\n211,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15098087-gotovaya-smes-dlya-morozhenogo-s-pudov-morozhenoe-domashnee-klubnichnoe-70-g",
+      "external_id": "15098087",
+      "name": "Готовая смесь для мороженого С.Пудовъ Мороженое домашнее...",
+      "price_text": "Цена за 1 шт.131,00 ₽",
+      "old_price_text": "Цена за 1 шт.131,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDk4MDg3L29yaWdpbmFsLzEvMjAyMy0xMS0zMFQxOCUzQTM4JTNBMjkuMDg2NjE4JTJCMDAlM0EwMC8xNTA5ODA4N18xLmpwZw==.avif",
+      "card_text": "мало оценок\n2\nГотовая смесь для мороженого С.Пудовъ Мороженое домашнее...\n70 г\nЦена за 1 шт.\n131,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/47173523-smes-dlya-prigotovleniya-napitka-almafood-raf-dolce-karamel-1-kg-4a10791",
+      "external_id": "47173523",
+      "name": "Смесь для приготовления напитка Almafood Raf-Dolce карамель...",
+      "price_text": "Цена за 1 шт.1 034,00 ₽",
+      "old_price_text": "Цена за 1 шт.1 034,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3MTczNTIzL29yaWdpbmFsLzEvMjAyNS0wNi0yNCUyMDEzJTNBMzMlM0EzNC4xODc3MzklMkIwMCUzQTAwLzQ3MTczNTIzXzEuanBn.avif",
+      "card_text": "Смесь для приготовления напитка Almafood Raf-Dolce карамель...\n1 кг\nЦена за 1 шт.\n1 034,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20325057-smes-dlya-prigotovleniya-deserta-s-pudov-domashnee-morozhenoe-shokoladnoe-70-g",
+      "external_id": "20325057",
+      "name": "Смесь для приготовления десерта С.Пудовъ Домашнее мороженое...",
+      "price_text": "Цена за 1 шт.131,00 ₽",
+      "old_price_text": "Цена за 1 шт.131,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMzI1MDU3L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTU0JTNBMDQuOTUyODc3JTJCMDAlM0EwMC8yMDMyNTA1N18xLmpwZw==.avif",
+      "card_text": "мало оценок\n1\nСмесь для приготовления десерта С.Пудовъ Домашнее мороженое...\n70 г\nЦена за 1 шт.\n131,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20964684-smes-dlya-prigotovleniya-napitka-leovit-leo-kids-obscheukreplyayuschiy-s-12-mesyatsev-5-sht-h-12-g",
+      "external_id": "20964684",
+      "name": "Смесь для приготовления напитка Леовит Leo Kids...",
+      "price_text": "Цена за 1 шт.238,00 ₽",
+      "old_price_text": "Цена за 1 шт.238,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwOTY0Njg0L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTUzJTNBNDUuMTA0OTEwJTJCMDAlM0EwMC8yMDk2NDY4NF8xLmpwZw==.avif",
+      "card_text": "мало оценок\n2\nСмесь для приготовления напитка Леовит Leo Kids...\n60 г\nЦена за 1 шт.\n238,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/106095-kisel-leovit-ochischayuschiy-400-g",
+      "external_id": "106095",
+      "name": "Кисель Леовит очищающий 400 г",
+      "price_text": "Цена без скидки за 1 шт.609,00 ₽Цена со скидкой за 1 шт.549,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.549,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwNjA5NS9vcmlnaW5hbC8xLzIwMjUtMDUtMzAlMjAwNyUzQTE1JTNBNTQuMDU2MTMyJTJCMDAlM0EwMC8xMDYwOTVfMS5qcGc=.avif",
+      "card_text": "4,3\n7\nСкидка\n-10%\nКисель Леовит очищающий 400 г\n400 г\nЦена без скидки за 1 шт.\n609,00 ₽\nЦена со скидкой за 1 шт.\n549,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20964685-smes-dlya-prigotovleniya-napitka-leovit-leo-kids-kisel-uspokaivayuschiy-s-12-mesyatsev-5-sht-h-12-g",
+      "external_id": "20964685",
+      "name": "Смесь для приготовления напитка Леовит Leo Kids Кисель...",
+      "price_text": "Цена за 1 шт.238,00 ₽",
+      "old_price_text": "Цена за 1 шт.238,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwOTY0Njg1L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTUzJTNBNDUuMzY1NTI0JTJCMDAlM0EwMC8yMDk2NDY4NV8xLmpwZw==.avif",
+      "card_text": "2,3\n3\nСмесь для приготовления напитка Леовит Leo Kids Кисель...\n60 г\nЦена за 1 шт.\n238,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/36149-kontsentrat-kvasnogo-susla-rada-650-g",
+      "external_id": "36149",
+      "name": "Концентрат квасного сусла Рада 650 г",
+      "price_text": "Цена за 1 шт.267,00 ₽",
+      "old_price_text": "Цена за 1 шт.267,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2MTQ5L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTMxJTNBNTIuNzU0MDE3JTJCMDAlM0EwMC8zNjE0OV8xLmpwZw==.avif",
+      "card_text": "4,8\n3\nКонцентрат квасного сусла Рада 650 г\n650 г\nЦена за 1 шт.\n267,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/234735-nabor-glintmeyster-dlya-glintveyna-skandinavskiy-glegg-44-g",
+      "external_id": "234735",
+      "name": "Набор ГлинтМейстер для глинтвейна скандинавский глегг 44 г",
+      "price_text": "Цена за 1 шт.149,00 ₽",
+      "old_price_text": "Цена за 1 шт.149,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzNDczNS9vcmlnaW5hbC8xLzIwMjMtMTEtMjRUMTElM0E0NyUzQTM5Ljg2ODI3MCUyQjAwJTNBMDAvMjM0NzM1XzEuanBn.avif",
+      "card_text": "Набор ГлинтМейстер для глинтвейна скандинавский глегг 44 г\n44 г\nЦена за 1 шт.\n149,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/47156804-smes-dlya-prigotovleniya-napitka-almafood-vanil-rastitel-nyy-1-kg-7f92aa7",
+      "external_id": "47156804",
+      "name": "Смесь для приготовления напитка Almafood ваниль...",
+      "price_text": "Цена без скидки за 1 шт.1 159,00 ₽Цена со скидкой за 1 шт.869,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.869,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3MTU2ODA0L29yaWdpbmFsLzEvMjAyNS0wNi0yNCUyMDEzJTNBMzElM0E0Ny4wNTA5ODAlMkIwMCUzQTAwLzQ3MTU2ODA0XzEuanBn.avif",
+      "card_text": "Скидка\n-25%\nСмесь для приготовления напитка Almafood ваниль...\n1 кг\nЦена без скидки за 1 шт.\n1 159,00 ₽\nЦена со скидкой за 1 шт.\n869,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/43876190-smes-dlya-prigotovleniya-napitka-almafood-topping-creamy-rich-rastitel-nyy-1kg-7e0b05e",
+      "external_id": "43876190",
+      "name": "Смесь для приготовления напитка Almafood Topping Creamy...",
+      "price_text": "Цена без скидки за 1 шт.1 049,00 ₽Цена со скидкой за 1 шт.849,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.849,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQzODc2MTkwL29yaWdpbmFsLzEvMjAyNC0xMi0yMyUyMDE1JTNBNDklM0EzNi4wMzQzMzclMkIwMCUzQTAwLzQzODc2MTkwXzEuanBn.avif",
+      "card_text": "Скидка\n-19%\nСмесь для приготовления напитка Almafood Topping Creamy...\n1 кг\nЦена без скидки за 1 шт.\n1 049,00 ₽\nЦена со скидкой за 1 шт.\n849,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/49039484-smes-dlya-prigotovleniya-deserta-dr-bakers-fruktovaya-i-yagodnaya-nachinka-38-g",
+      "external_id": "49039484",
+      "name": "Смесь для приготовления десерта Dr.Bakers фруктовая и...",
+      "price_text": "Цена без скидки за 1 шт.79,90 ₽Цена со скидкой за 1 шт.51,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.51,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ5MDM5NDg0L29yaWdpbmFsLzEvMjAyNi0wNC0wMyUyMDE1JTNBMjElM0E0Ny4zNzY5MjMlMkIwMCUzQTAwLzQ5MDM5NDg0XzEuanBn.avif",
+      "card_text": "Скидка\n-35%\nСмесь для приготовления десерта Dr.Bakers фруктовая и...\n38 г\nЦена без скидки за 1 шт.\n79,90 ₽\nЦена со скидкой за 1 шт.\n51,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/272607-smes-dlya-glintveyna-glintmeyster-al-piyskiy-44-g",
+      "external_id": "272607",
+      "name": "Смесь для глинтвейна ГлинтМейстер Альпийский 44 г",
+      "price_text": "Цена за 1 шт.149,00 ₽",
+      "old_price_text": "Цена за 1 шт.149,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MjYwNy9vcmlnaW5hbC8xLzIwMjItMDgtMjNUMDUlM0E1MiUzQTIzLjM3NjAwMCUyQjAwJTNBMDAvMjcyNjA3XzEuanBn.jpg",
+      "card_text": "Смесь для глинтвейна ГлинтМейстер Альпийский 44 г\n44 г\nЦена за 1 шт.\n149,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/47173524-smes-dlya-prigotovleniya-napitka-almafood-raf-dolce-banan-1-kg-189e709",
+      "external_id": "47173524",
+      "name": "Смесь для приготовления напитка Almafood Raf-Dolce банан 1...",
+      "price_text": "Цена без скидки за 1 шт.1 269,00 ₽Цена со скидкой за 1 шт.959,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.959,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3MTczNTI0L29yaWdpbmFsLzEvMjAyNS0wNi0yNCUyMDEzJTNBMzMlM0EzMS4zNDE2OTElMkIwMCUzQTAwLzQ3MTczNTI0XzEuanBn.jpg",
+      "card_text": "Скидка\n-24%\nСмесь для приготовления напитка Almafood Raf-Dolce банан 1...\n1 кг\nЦена без скидки за 1 шт.\n1 269,00 ₽\nЦена со скидкой за 1 шт.\n959,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/51059879-smes-dlya-prigotovleniya-kokteylya-magic-sip-forrest-berries-bezalkogol-naya-700-ml",
+      "external_id": "51059879",
+      "name": "Смесь для приготовления коктейля Magic Sip Forrest Berries...",
+      "price_text": "Цена без скидки за 1 шт.849,00 ₽Цена со скидкой за 1 шт.749,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.749,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUxMDU5ODc5L29yaWdpbmFsLzEvMjAyNi0wMy0zMSUyMDE4JTNBMTQlM0EzOC40OTQyNDglMkIwMCUzQTAwLzUxMDU5ODc5XzEuanBn.jpg",
+      "card_text": "Скидка\n-12%\nСмесь для приготовления коктейля Magic Sip Forrest Berries...\n700 г\nЦена без скидки за 1 шт.\n849,00 ₽\nЦена со скидкой за 1 шт.\n749,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/51059878-smes-dlya-prigotovleniya-kokteylya-magic-sip-mint-ant-pomegranate-bezalkogol-naya-700-ml",
+      "external_id": "51059878",
+      "name": "Смесь для приготовления коктейля Magic Sip Mint ant...",
+      "price_text": "Цена без скидки за 1 шт.849,00 ₽Цена со скидкой за 1 шт.749,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.749,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUxMDU5ODc4L29yaWdpbmFsLzEvMjAyNi0wMy0zMSUyMDE4JTNBMTUlM0EzNi44NjQ3MjAlMkIwMCUzQTAwLzUxMDU5ODc4XzEuanBn.jpg",
+      "card_text": "Скидка\n-12%\nСмесь для приготовления коктейля Magic Sip Mint ant...\n700 г\nЦена без скидки за 1 шт.\n849,00 ₽\nЦена со скидкой за 1 шт.\n749,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/51059875-smes-dlya-prigotovleniya-kokteylya-magic-sip-tropical-mix-bezalkogol-naya-700-ml",
+      "external_id": "51059875",
+      "name": "Смесь для приготовления коктейля Magic Sip Tropical Mix...",
+      "price_text": "Цена без скидки за 1 шт.849,00 ₽Цена со скидкой за 1 шт.749,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.749,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUxMDU5ODc1L29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDIwJTNBNDElM0EzOS40MTAwMTUlMkIwMCUzQTAwLzUxMDU5ODc1XzEuanBn.jpg",
+      "card_text": "Скидка\n-12%\nСмесь для приготовления коктейля Magic Sip Tropical Mix...\n700 г\nЦена без скидки за 1 шт.\n849,00 ₽\nЦена со скидкой за 1 шт.\n749,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/51059877-smes-dlya-prigotovleniya-kokteylya-magic-sip-strawberry-cake-and-tonka-bezalkogol-naya-700-ml",
+      "external_id": "51059877",
+      "name": "Смесь для приготовления коктейля Magic Sip Strawberry Cake...",
+      "price_text": "Цена без скидки за 1 шт.849,00 ₽Цена со скидкой за 1 шт.749,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.749,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUxMDU5ODc3L29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDIwJTNBNDElM0EzMC4xMDQzNjElMkIwMCUzQTAwLzUxMDU5ODc3XzEuanBn.jpg",
+      "card_text": "Скидка\n-12%\nСмесь для приготовления коктейля Magic Sip Strawberry Cake...\n700 г\nЦена без скидки за 1 шт.\n849,00 ₽\nЦена со скидкой за 1 шт.\n749,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/17421190-smes-dlya-prigotovleniya-napitka-russkiy-produkt-kisel-malinovyy-190-g-5b51e58",
+      "external_id": "17421190",
+      "name": "Смесь для приготовления напитка Русский Продукт Кисель малиновый 190 г",
+      "price_line": "73,90 ₽ за 190 г",
+      "composition": "Сахар и сироп глюкозно-фруктозный, крахмал картофельный, сок малиновый натуральный концентрированный, регулятор кислотности - кислота лимонная, ароматизатор, краситель - кармины.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид напитка": "Кисель",
+        "Вес": "190.0 г",
+        "Вкус": "Малина",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "1 г"
+      },
+      "description": "Кисель — традиционное десертное блюдо русской кухни, история которого насчитывает несколько столетий. Компания Русский продукт поддерживает традицию его приготовления, представляя коллекцию брикетированных киселей для варки с разнообразными фруктовыми и ягодными вкусами. Ароматный и густой напиток можно готовить круглый год без особых хлопот и траты времени: литр киселя из смеси Русский продукт готовится за 15-20 минут.",
+      "collections_line": "В подборках Вид упаковки: ПакетТип продукта: Смесь для приготовления напиткаВид напитка: КисельБренд: Русский Продукт",
+      "reviews_summary": {
+        "rating_value": 3.7,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Надежда",
+          "date": "2025-11-26",
+          "text": "Твёрдые как камень. Срок изготовления и 14.01.25. Ужасный кисель",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-10-12",
+          "text": "Давно не готовила кисель. Ребёнок попросил. Больше всего ниавится клубничный, но если его нет - малиновый. Розовое очарование с детства",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3NDIxMTkwL29yaWdpbmFsLzEvMjAyMy0xMS0zMFQxOCUzQTUzJTNBNTIuMzU2MTM5JTJCMDAlM0EwMC8xNzQyMTE5MF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Смеси для напитков, десертов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15261781-smes-dlya-prigotovleniya-deserta-dr-oetker-happy-nature-zhele-so-vkusom-mango-i-marakuyi-41-g",
+      "external_id": "15261781",
+      "name": "Смесь для приготовления десерта Dr. Oetker Happy Nature Желе со вкусом манго и маракуйи 41 г",
+      "price_line": "62,90 ₽ за 41 г",
+      "composition": "Сахар, желатин пищевой, регулятор кислотности: лимонная кислота, краситель пищевой: каротины, натуральный яблочный сухой концентрат (мальтодекстрин, яблочный сок), натуральные ароматизаторы.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид десерта": "Желе",
+        "Вес": "41.0 г",
+        "Вкус": "Манго, Маракуйя",
+        "Вид упаковки": "Саше-пакет",
+        "Примечание к составу": "Может содержать следы молока, глютена, сои, яиц, кунжута и орехов.",
+        "Условия хранения": "При температуре не выше +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "После вскрытия упаковки хранить в прохладном месте"
+      },
+      "description": "Представляем новую линейку натурального желе — Happy Nature! Новые вкусы, яркие цвета, а в составе только натуральные компоненты (без искусственных красителей и ароматизаторов), фруктовый сок и еще меньше сахара, по сравнению с классическим желе Dr.Oetker.",
+      "collections_line": "В подборках Вид упаковки: Саше-пакетТип продукта: Смесь для приготовления десертаБренд: Dr. Oetker",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Элдар",
+          "date": "2023-11-20",
+          "text": "Рекомендую",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2023-04-15",
+          "text": "Маловато, всего 200 мл!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2023-03-12",
+          "text": "Очень вкусно. Получаетс не прозрасное желе но вкус извиняет все. Рекомендую.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjYxNzgxL29yaWdpbmFsLzEvMjAyMy0xMS0zMFQxOCUzQTQyJTNBNDUuNzM2NjU4JTJCMDAlM0EwMC8xNTI2MTc4MV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Смеси для напитков, десертов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/18519828-smes-dlya-prigotovleniya-napitka-russkiy-produkt-kisel-klyukvennyy-190-g",
+      "external_id": "18519828",
+      "name": "Смесь для приготовления напитка Русский Продукт Кисель клюквенный 190 г",
+      "price_line": "73,90 ₽ за 190 г",
+      "composition": "Сахар и сироп глюкозно-фруктозный, крахмал ( картофельный, кукурузный) сок клюквенный натуральный концентрированный, регулятор кислотности - кислота лимонная, ароматизатор, краситель - антоцианин.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид напитка": "Кисель",
+        "Вес": "190.0 г",
+        "Вкус": "Клюква",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше +25°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "1 г"
+      },
+      "description": "Кисель — традиционное десертное блюдо русской кухни, история которого насчитывает несколько столетий. Компания Русский Продукт поддерживает традицию его приготовления, представляя коллекцию брикетированных киселей для варки с разнообразными фруктовыми и ягодными вкусами. Ароматный и густой напиток можно готовить круглый год без особых хлопот и траты времени: литр киселя из смеси Русский Продукт готовится за 15-20 минут.",
+      "collections_line": "В подборках Вид упаковки: ПакетТип продукта: Смесь для приготовления напиткаВид напитка: КисельБренд: Русский Продукт",
+      "reviews_summary": {
+        "rating_value": 4.3,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Надежда",
+          "date": "2025-11-26",
+          "text": "Как камень а не кисель",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-11-08",
+          "text": "Вкусный кисель, но воды надо на стакан больше, чем рекомендуется, иначе получается очень густой",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Светлана",
+          "date": "2024-02-28",
+          "text": "Легко приготовить и очень вкусный!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4NTE5ODI4L29yaWdpbmFsLzEvMjAyNS0wNC0xOCUyMDE1JTNBNTglM0E0My4yMDAxMTAlMkIwMCUzQTAwLzE4NTE5ODI4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Смеси для напитков, десертов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/97389-smes-dlya-prigotovleniya-deserta-drbakers-zhele-so-vkusom-lesnyh-yagod-45-g-1c270ef",
+      "external_id": "97389",
+      "name": "Смесь для приготовления десерта DrBakers Желе со вкусом лесных ягод 45 г",
+      "price_line": "72,90 ₽ за 45 г",
+      "composition": "сахар, желатин пищевой, лимонная кислота (регулятор кислотности), ароматизатор, красители пищевые: антоцианы",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид десерта": "Желе",
+        "Вес": "45.0 г",
+        "Вкус": "Лесная ягода",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Бумажный пакет",
+        "Примечание к составу": "Может содержать следы молока, глютена, сои, яиц, кунжута и орехов",
+        "Условия хранения": "при температуре от 0°С до +25°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Оригинальный вкус коктейля из лесных ягод Желе Dr Bakers отличается ярким цветом, быстро застывает и держит форму Легко готовится с добавлением 200 мл воды и не требует добавления сахара Из застывшего желе можно Приготовить десерты различной формы, многослойные, с добавлением фруктов и удивить близких и друзей необычным угощением!",
+      "collections_line": "В подборках Бренд: Dr.BakersВид упаковки: Бумажный пакетТип продукта: Смесь для приготовления десерта",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2023-06-24",
+          "text": "Очень вкусное желе получилось, не сильно сладкое, густое- можно резать ножом, приготовление - очень простое. Можно добавлять любые ягоды( кроме тех, что указаны на упаковке), получается ещё вкуснее. Рекомендую к покупке!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2023-04-15",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2023-03-12",
+          "text": "Не очень-то выраженный вкус лесной ягоды, но для разнообразия нормально.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzk3Mzg5L29yaWdpbmFsLzEvMjAyNS0wNC0xNiUyMDEyJTNBMjklM0EzMi45NTU1OTklMkIwMCUzQTAwLzk3Mzg5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Смеси для напитков, десертов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/38907141-smes-dlya-prigotovleniya-napitka-russkiy-produkt-kisel-vishnevyy-500-g",
+      "external_id": "38907141",
+      "name": "Смесь для приготовления напитка Русский Продукт Кисель вишневый 500 г",
+      "price_line": "207,99 ₽ за 500 г",
+      "composition": "сахар и сироп глюкозно-фруктозный, крахмал ( картофельный, кукурузный), сок вишневый натуральный концентрированный, регуляторкислотности – кислота лимонная, ароматизатор, краситель – кармин",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид напитка": "Кисель",
+        "Вес": "500.0 г",
+        "Вкус": "Вишня",
+        "Вид упаковки": "Персональная упаковка",
+        "Условия хранения": "при температуре не выше +25°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Традиционный формат, полюбившийся еще с советского времени. Удобно готовить дома, на даче и в походе. Содержит натуральный вишневый сок. Без искусственных красителей.",
+      "collections_line": "В подборках Вид упаковки: Персональная упаковкаТип продукта: Смесь для приготовления напиткаВид напитка: КисельБренд: Русский Продукт",
+      "reviews_summary": {
+        "rating_value": null,
+        "review_count": null,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Светлана",
+          "date": "2026-01-13",
+          "text": "Очень химический вкус.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Галина",
+          "date": "2025-12-22",
+          "text": "Удобно,быстро и вкусно. Неожиданно приятно, спасибо.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Максим",
+          "date": "2025-02-20",
+          "text": "Неожиданно прям очень понравилось. Если заваривать по рецептуре на упаковке то получается очень густой кисель, так что я в итоге стал раза в 1.5 класть меньше. Кстати, развесовка, что на упаковке судя по всему для чайных ложек без горки. Имейте ввиду. Я сам пользуюсь весами, но если ложками с горкой разводить в количестве, что на упаковке, то в таком киселе, я думаю, ложка стоять будет.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM4OTA3MTQxL29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDE1JTNBNTElM0ExNS45Mzk0NDQlMkIwMCUzQTAwLzM4OTA3MTQxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Смеси для напитков, десертов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15098087-gotovaya-smes-dlya-morozhenogo-s-pudov-morozhenoe-domashnee-klubnichnoe-70-g",
+      "external_id": "15098087",
+      "name": "Готовая смесь для мороженого С.Пудовъ Мороженое домашнее клубничное 70 г",
+      "price_line": "131,00 ₽ за 70 г",
+      "composition": "Сахарная пудра, глюкозный сироп, гидрогенизированное растительное масло, молочный белок, сок клубники сухой, пищевая морская соль, пищевые добавки: загуститель-гуаровая камедь, стабилизаторы (Е472а, Е466), ароматизаторы (клубника, ванилин), пищевой краситель (Е124).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид десерта": "Мороженое",
+        "Вес": "70.0 г",
+        "Вкус": "Клубника",
+        "Количество в упаковке": "1 пак",
+        "Вид упаковки": "Саше-пакет",
+        "Условия хранения": "При температуре не выше +25°C",
+        "Срок хранения": "1 г"
+      },
+      "description": "Клубничное мороженое всегда дарит ощущение праздника! Настоящее натуральное домашнее мороженое на десерт поднимает настроение и вызывает чувство радости и счастья!",
+      "collections_line": "В подборках Вид упаковки: Саше-пакетТип продукта: Смесь для приготовления десертаБренд: С.Пудовъ",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Андрей",
+          "date": "2026-03-22",
+          "text": "вкусно!!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Валентина",
+          "date": "2026-01-07",
+          "text": "Легко готовить с миксером.Вкусно получается",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDk4MDg3L29yaWdpbmFsLzEvMjAyMy0xMS0zMFQxOCUzQTM4JTNBMjkuMDg2NjE4JTJCMDAlM0EwMC8xNTA5ODA4N18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Смеси для напитков, десертов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/47173523-smes-dlya-prigotovleniya-napitka-almafood-raf-dolce-karamel-1-kg-4a10791",
+      "external_id": "47173523",
+      "name": "Смесь для приготовления напитка Almafood Raf-Dolce карамель 1 кг",
+      "price_line": "1 034,00 ₽ за 1 кг",
+      "composition": "сахар, рафинированный гидрогенизированный растительный жир кокосовый, сироп глюкозы, молоко сухое обезжиренное, молоко сухое цельное, молочный белок, соль поваренная, стабилизаторы E340, E452, эмульгатор E481, ароматизатор пищевой, агент антислеживающий Е551",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид напитка": "Растворимый напиток",
+        "Вес": "1.0 кг",
+        "Вкус": "Карамель",
+        "Вид упаковки": "Гассет пакет",
+        "Условия хранения": "при температуре от +5°С до +25°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Raf-Dolce Caramel - это растворимая смесь для приготовления кофейно-молочных напитков с карамельным вкусом и нотками миндаля. Она идеально подходит для приготовления раф-кофе в вендинговых автоматах и автоматических кофемашинах. А нежный аромат карамели подарит идеальную десертную сладость.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3MTczNTIzL29yaWdpbmFsLzEvMjAyNS0wNi0yNCUyMDEzJTNBMzMlM0EzNC4xODc3MzklMkIwMCUzQTAwLzQ3MTczNTIzXzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20325057-smes-dlya-prigotovleniya-deserta-s-pudov-domashnee-morozhenoe-shokoladnoe-70-g",
+      "external_id": "20325057",
+      "name": "Смесь для приготовления десерта С.Пудовъ Домашнее мороженое шоколадное 70 г",
+      "price_line": "131,00 ₽ за 70 г",
+      "composition": "Сахарная пудра, какао-порошок, глюкозный сироп, гидрогенизированное растительное масло, молочный белок, загуститель гуаровая камедь, стабилизаторы (эфиры глицерина и лимонной и жирных кислот, карбоксиметилцеллюлоза), ароматизаторы (шоколад, ванилин), пищевая морская соль.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид десерта": "Мороженое",
+        "Вес": "70.0 г",
+        "Вкус": "Шоколад",
+        "Вид упаковки": "Саше-пакет",
+        "Примечание к составу": "Может содержать следы глютена, сои, яиц, орехов, арахиса, кунжута, сельдерея, горчицы.",
+        "Условия хранения": "При температуре не выше +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Тип продукта: Смесь для приготовления десертаБренд: С.ПудовъВид упаковки: Саше-пакет",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 1,
+        "best_rating": 4,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Полина",
+          "date": "2023-07-30",
+          "text": "Получается нормальное мороженое. Но учитывая, что сам пакетик 50 рублей по акции, плюс ещё нужно молоко ( а желательно вообще на сливках делать), то выгоднее и проще просто килограмм мороженого купить.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMzI1MDU3L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTU0JTNBMDQuOTUyODc3JTJCMDAlM0EwMC8yMDMyNTA1N18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Смеси для напитков, десертов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20964684-smes-dlya-prigotovleniya-napitka-leovit-leo-kids-obscheukreplyayuschiy-s-12-mesyatsev-5-sht-h-12-g",
+      "external_id": "20964684",
+      "name": "Смесь для приготовления напитка Леовит Leo Kids общеукрепляющий с 12 месяцев 5 шт х 12 г",
+      "price_line": "239,00 ₽ за 60 г",
+      "composition": "Сахароза, крахмал, яблоки, свекла, витамин С, витамин Е, цинк, эхинацея пурпурная, корень слодки, родиола розовая, имбирь, пыльца цветочная, овес, корица, пищевые волокна, лимонная кислота, ароматизатор натуральный.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид напитка": "Кисель",
+        "Вес": "60.0 г",
+        "Вкус": "Фруктовый",
+        "Количество в упаковке": "5 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Примечание к составу": "В приготовленном продукте возможно присутствие осадка, это нормально: осадок – это мелкие кусочки ягодных и фруктовых косточек, а также кусочки кожуры.",
+        "Условия хранения": "При температуре +20(±5)°С",
+        "Срок хранения": "2 г"
+      },
+      "description": "Кисель Общеукрепляющий — специализированный пищевой продукт диетического лечебного и диетического профилактического питания для детей с 12 месяцев для дополнительной защиты и укрепления иммунитета в период заболеваний. Вкусный и полезный кисель содержит лекарственные травы, натуральные ингредиенты и функциональные дозировки компонентов, способствующие профилактики заболеваний и укрепления здоровья. Рецепт киселя Общеукрепляющего, разработан российскими специалистами в области детской диетологии и педиатрами с учетом особенностей и потребностей детского организма и рекомендован для использования в педиатрии, содержит безопасные функциональные дозировки компонентов. Кисель Общеукрепляющий поможет улучшить иммунный ответ организма и повысить тонус, укрепить детский иммунитет и быстрее справляться с заболеваниями. Кисели Leo Kids имеют доказанную безопасность и эффективность, которая доказана клинически.",
+      "collections_line": "В подборках Вид упаковки: КартоннаяТип продукта: Смесь для приготовления напиткаВид напитка: КисельБренд: Леовит",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Анна",
+          "date": "2024-10-08",
+          "text": "Вкусный, не сладкий.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2023-05-05",
+          "text": "1 пакетик рассчитан на 120 мл воды.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwOTY0Njg0L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTUzJTNBNDUuMTA0OTEwJTJCMDAlM0EwMC8yMDk2NDY4NF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Смеси для напитков, десертов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/106095-kisel-leovit-ochischayuschiy-400-g",
+      "external_id": "106095",
+      "name": "Кисель Леовит очищающий 400 г",
+      "price_line": "731,88 ₽ за 400 г",
+      "composition": "фрукты и ягоды (яблоко, барбарис), свекла, минеральное вещество - магния сульфат, мука овсяная, сельдерей, экстракт кукурузных рылец, кориандр, лавровый лист, чай зеленый",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид напитка": "Кисель",
+        "Вес": "400.0 г",
+        "Вкус": "Плодово-ягодный",
+        "Вид упаковки": "Пластиковая банка",
+        "Условия хранения": "при температуре от +2°С до +25°С",
+        "Срок хранения": "10 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: Пластиковая банкаТип продукта: Смесь для приготовления напиткаВид напитка: КисельБренд: Леовит",
+      "reviews_summary": {
+        "rating_value": null,
+        "review_count": null,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Вера",
+          "date": "2025-11-06",
+          "text": "Отличный продукт",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ксения",
+          "date": "2024-03-14",
+          "text": "Безполезная штука . Но !!! По вкусу приятная , как в прочем и обычные кисели , которые в разы дешевле",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Максот",
+          "date": "2024-03-11",
+          "text": "Вкусный 👍хороший состав! Пью вместо приема пищи или когда хочется сладкого. Очень люблю кисели этой ТМ. Не приторный.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwNjA5NS9vcmlnaW5hbC8xLzIwMjUtMDUtMzAlMjAwNyUzQTE1JTNBNTQuMDU2MTMyJTJCMDAlM0EwMC8xMDYwOTVfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Смеси для напитков, десертов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20964685-smes-dlya-prigotovleniya-napitka-leovit-leo-kids-kisel-uspokaivayuschiy-s-12-mesyatsev-5-sht-h-12-g",
+      "external_id": "20964685",
+      "name": "Смесь для приготовления напитка Леовит Leo Kids Кисель успокаивающий с 12 месяцев 5 шт х 12 г",
+      "price_line": "238,00 ₽ за 60 г",
+      "composition": "Сахароза, крахмал картофельный, фрукты (яблоки, груши), мелисса лекарственная, экстракты (пустырника, валерианы лекарственной, боярышника, куркумы, мускатного ореха), мука овсяная, кориандр, пищевые волокна (гуаровая камедь), регулятор кислотности - лимонная кислота, ароматизатор натуральный. На предприятии перерабатываются: арахис, кунжут, сельдерей, соя, молоко.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид напитка": "Кисель",
+        "Вес": "60.0 г",
+        "Вкус": "Фруктовый",
+        "Количество в упаковке": "5 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Примечание к составу": "В готовом продукте возможно присутствие осадка, осадок — это мелкие кусочки ягодных и фруктовых косточек, и кусочки кожуры.",
+        "Условия хранения": "При температуре от +2°С до +25°С",
+        "Срок хранения": "2 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: КартоннаяТип продукта: Смесь для приготовления напиткаВид напитка: КисельБренд: Леовит",
+      "reviews_summary": {
+        "rating_value": 2.3,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Екатерина",
+          "date": "2024-03-21",
+          "text": "Не вкусный и даже близко не кисель",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ляйсан",
+          "date": "2023-11-21",
+          "text": "Нам кисель нравится. Берем ребенку не первую упаковку. Вкус непривычным кажется, но привыкаешь и влюбляешься. Нет излишней сладости, поэтому кому-то может не понравиться",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Вера",
+          "date": "2022-12-30",
+          "text": "Отвратительный вкус, даже отдаленно не напоминает Кисель. Ребенок наотрез отказался",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwOTY0Njg1L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTUzJTNBNDUuMzY1NTI0JTJCMDAlM0EwMC8yMDk2NDY4NV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Смеси для напитков, десертов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/36149-kontsentrat-kvasnogo-susla-rada-650-g",
+      "external_id": "36149",
+      "name": "Концентрат квасного сусла Рада 650 г",
+      "price_line": "267,00 ₽ за 650 г",
+      "composition": "мука ржаная, солод ржаной ферментированный, солод ячменный,вода",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид напитка": "Квас",
+        "Вес": "650.0 г",
+        "Вид муки": "Пшеничная",
+        "Вкус": "Натуральный",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "при температуре от +2°С до +25°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Концентрат квасного сусла Рада на 25 литров кваса",
+      "collections_line": "В подборках Бренд: РадаВид упаковки: Стеклянная банкаТип продукта: Смесь для приготовления напиткаВид напитка: Квас",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Олег",
+          "date": "2023-12-26",
+          "text": "Концентрат отличный, но стал намного жиже, чем раньше.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Вадим",
+          "date": "2023-08-04",
+          "text": "Отличная основа для домашнего кваса. Но придётся самим на свой вкус дозировать дрожжи и сахар, так как по рекомендованной рецептуре показалось не очень",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2023-05-21",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2MTQ5L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTMxJTNBNTIuNzU0MDE3JTJCMDAlM0EwMC8zNjE0OV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Смеси для напитков, десертов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/234735-nabor-glintmeyster-dlya-glintveyna-skandinavskiy-glegg-44-g",
+      "external_id": "234735",
+      "name": "Набор ГлинтМейстер для глинтвейна скандинавский глегг 44 г",
+      "price_line": "156,00 ₽ за 44 г",
+      "composition": "изюм, имбирь, миндаль, бадьян, гвоздика, корица",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид напитка": "Алкогольный напиток",
+        "Вес": "44.0 г",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "при температуре не выше +20°С",
+        "Срок хранения": "2 г"
+      },
+      "description": "Набор специй ГлинтМейстер Скандинавский глегг для глинтвейна, весом 44 грамма, добавит оригинальный вкус и аромат вашему глинтвейну Включает в себя Смесь экзотических специй, таких как изюм, имбирь, миндаль, которые придают глинтвейну уникальный и насыщенный вкус Этот набор специй идеально подходит для приготовления глинтвейна дома и сделает вашу зимнюю вечеринку более интересной и запоминающейся",
+      "collections_line": "В подборках Тип продукта: Смесь для приготовления напиткаВид напитка: Алкогольный напитокБренд: ГлинтМейстерВид упаковки: Картонная",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzNDczNS9vcmlnaW5hbC8xLzIwMjMtMTEtMjRUMTElM0E0NyUzQTM5Ljg2ODI3MCUyQjAwJTNBMDAvMjM0NzM1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Смеси для напитков, десертов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/47156804-smes-dlya-prigotovleniya-napitka-almafood-vanil-rastitel-nyy-1-kg-7f92aa7",
+      "external_id": "47156804",
+      "name": "Смесь для приготовления напитка Almafood ваниль растительный 1 кг",
+      "price_line": "869,00 ₽ за 1 кг",
+      "composition": "сахар, гидрогенизированное растительное масло (кокосовое, пальмовое), глюкозный сироп, молоко сухое цельное, молоко сухое обезжиренное, сыворотка сухая молочная, молочный белок, соль поваренная, стабилизаторы (E340ii, E412, E452i), эмульгаторы (E471, E472e), регулятор кислотности E500ii, ароматизатор пищевой, агент антислеживающий Е551",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид напитка": "Коктейль",
+        "Вес": "1.0 кг",
+        "Вкус": "Ваниль",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре от +5°С до +25°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Vanilla Shake - настоящий десерт в стакане. Погрузитесь в сладкий мир ванили с каждым глотком этого освежающего напитка. Это смесь для приготовления холодных напитков в вендинговых автоматах и автоматических кофемашинах. Подходит для всех вендинговых кофейных автоматов и автоматических кофемашин.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3MTU2ODA0L29yaWdpbmFsLzEvMjAyNS0wNi0yNCUyMDEzJTNBMzElM0E0Ny4wNTA5ODAlMkIwMCUzQTAwLzQ3MTU2ODA0XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/43876190-smes-dlya-prigotovleniya-napitka-almafood-topping-creamy-rich-rastitel-nyy-1kg-7e0b05e",
+      "external_id": "43876190",
+      "name": "Смесь для приготовления напитка Almafood Topping Creamy Rich растительный 1кг",
+      "price_line": "849,00 ₽ за 1 кг",
+      "composition": "сыворотка молочная сухая, молоко сухое обезжиренное, ароматизаторы, сироп",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид напитка": "Растворимый напиток",
+        "Вес": "1.0 кг",
+        "Вкус": "Сливки",
+        "Условия хранения": "при температуре от 0°С до +25°С и относительной влажности не более 85%",
+        "Срок хранения": "1 г"
+      },
+      "description": "Нежные сливки с молочным вкусом специально для вендинговых аппаратов. Стабильная сливочная пенка делает вкус напитка нежным и мягким. Благодаря стабильной пенке и насыщенной массовой доле жира, этот продукт обеспечивает великолепный вкус и текстуру.",
+      "collections_line": "В подборках Тип продукта: Смесь для приготовления напиткаВид напитка: Растворимый напитокБренд: Almafood",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQzODc2MTkwL29yaWdpbmFsLzEvMjAyNC0xMi0yMyUyMDE1JTNBNDklM0EzNi4wMzQzMzclMkIwMCUzQTAwLzQzODc2MTkwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Смеси для напитков, десертов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/49039484-smes-dlya-prigotovleniya-deserta-dr-bakers-fruktovaya-i-yagodnaya-nachinka-38-g",
+      "external_id": "49039484",
+      "name": "Смесь для приготовления десерта Dr.Bakers фруктовая и ягодная начинка 38 г",
+      "price_line": "51,90 ₽ за 38 г",
+      "composition": "сахар, загустители: модифицированный крахмал, камедь ксантановая",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вес": "38.0 г",
+        "Вкус": "Фруктовый, Ягодное ассорти",
+        "Вид упаковки": "Саше",
+        "Условия хранения": "при температуре от +10°C до +25°C",
+        "Срок хранения": "18 мес"
+      },
+      "description": "Продукт-помощник для приготовления фруктово-ягодных начинок. Пищевой концентрат, при помощи которого вы сможете легко и быстро приготовить традиционный французский десерт в домашних условиях. Для того, чтобы желе приобрело желаемую структуру и изумительный вкус, рекомендуется строго следовать инструкции, представленной на упаковке продукта. Готовый десерт можно украсить свежими ягодами, фруктами или взбитыми сливками.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ5MDM5NDg0L29yaWdpbmFsLzEvMjAyNi0wNC0wMyUyMDE1JTNBMjElM0E0Ny4zNzY5MjMlMkIwMCUzQTAwLzQ5MDM5NDg0XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/272607-smes-dlya-glintveyna-glintmeyster-al-piyskiy-44-g",
+      "external_id": "272607",
+      "name": "Смесь для глинтвейна ГлинтМейстер Альпийский 44 г",
+      "price_line": "149,00 ₽ за 44 г",
+      "composition": "изюм, имбирь, корица, кардамон, гвоздика, ямайский перец (душистый)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид напитка": "Алкогольный напиток",
+        "Вес": "44.0 г",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "при температуре не выше +20°C",
+        "Срок хранения": "24 мес"
+      },
+      "description": "Альпийский белый глинтвейн с выраженным ароматом корицы, нотками винограда и яблока",
+      "collections_line": "В подборках Бренд: ГлинтМейстерВид упаковки: КартоннаяТип продукта: Смесь для приготовления напиткаВид напитка: Алкогольный напиток",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MjYwNy9vcmlnaW5hbC8xLzIwMjItMDgtMjNUMDUlM0E1MiUzQTIzLjM3NjAwMCUyQjAwJTNBMDAvMjcyNjA3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Смеси для напитков, десертов"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/47173524-smes-dlya-prigotovleniya-napitka-almafood-raf-dolce-banan-1-kg-189e709",
+      "external_id": "47173524",
+      "name": "Смесь для приготовления напитка Almafood Raf-Dolce банан 1 кг",
+      "price_line": "0,00 ₽ за 1 кг",
+      "composition": "сахар, рафинированный гидрогенизированный растительный жир (кокосовый), сироп глюкозы, молоко сухое обезжиренное, молоко сухое цельное, молочный белок, соль поваренная, стабилизаторы (E340, E452), эмульгатор",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид напитка": "Растворимый напиток",
+        "Вес": "1.0 кг",
+        "Вкус": "Банан",
+        "Вид упаковки": "Гассет пакет",
+        "Условия хранения": "при температуре от +5°С до +25°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Raf-Banana - это растворимая смесь для приготовления кофейно-молочных напитков в вендинговых автоматах и автоматических кофемашинах. Созданная для идеального раф-кофе, она позволяет добиться воздушной текстуры и создать нежную стабильную пенку в чашке. Яркий банановый вкус хорошо гармонирует с нотами банана. Отлично подойдет для любителей сладостей из детства.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3MTczNTI0L29yaWdpbmFsLzEvMjAyNS0wNi0yNCUyMDEzJTNBMzMlM0EzMS4zNDE2OTElMkIwMCUzQTAwLzQ3MTczNTI0XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/51059879-smes-dlya-prigotovleniya-kokteylya-magic-sip-forrest-berries-bezalkogol-naya-700-ml",
+      "external_id": "51059879",
+      "name": "Смесь для приготовления коктейля Magic Sip Forrest Berries безалкогольная 700 мл",
+      "price_line": "749,00 ₽ за 700 г",
+      "composition": "вода подготовленная, сахар, сок голубики концентрированный, регуляторы кислотности лимонная кислота, яблочная кислота, винная кислота, консерванты цитрат натрия, сорбат калия, бензоат натрия, натуральные ароматизаторы, цветы василька сухоцвет, ягоды черемухи сухоцвет, краситель изабелла, витаминный премикс цитрат магния, цитрат калия, пантотеновая кислота - В5, тиамин - В1, пиридоксин - В6",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид напитка": "Коктейль",
+        "Вес": "700.0 г",
+        "Вкус": "Вишня, Лесная ягода",
+        "Вид упаковки": "Стеклянная бутылка",
+        "Условия хранения": "при температуре от 0°С до +20°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от 0°С до +6°С",
+        "Срок хранения 2": "1 мес"
+      },
+      "description": "Отлично подойдет для разнообразных алкогольных и безалкогольных коктейлей. Он также может быть использован как основа для чая или лимонада. Самый простой способ сделать натуральный лимонад - это смешать нашу основу с минералкой. Больше рецептов разместили в карточке товара. Сироп для коктейлей в профессиональном сообществе называют кордиал, так что наш кордиал лесные ягоды может стать отличным помощником за барной стойкой. Основа ягодно-цветочная отлично сбалансирована по сладости и кислотности.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUxMDU5ODc5L29yaWdpbmFsLzEvMjAyNi0wMy0zMSUyMDE4JTNBMTQlM0EzOC40OTQyNDglMkIwMCUzQTAwLzUxMDU5ODc5XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/51059878-smes-dlya-prigotovleniya-kokteylya-magic-sip-mint-ant-pomegranate-bezalkogol-naya-700-ml",
+      "external_id": "51059878",
+      "name": "Смесь для приготовления коктейля Magic Sip Mint ant pomegranate безалкогольная 700 мл",
+      "price_line": "749,00 ₽ за 700 г",
+      "composition": "вода подготовленная, сахар, концентрированный гранатовый сок, регуляторы кислотности лимонная кислота, яблочная кислота, винная кислота, цитрат калия, консерванты цитрат натрия, сорбат калия, бензоат натрия, цитрат магния, пантотеновая кислота, натуральный ароматизатор, тиамин, пиридоксин",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид напитка": "Коктейль",
+        "Вес": "700.0 г",
+        "Вкус": "Мята, Гранат",
+        "Вид упаковки": "Стеклянная бутылка",
+        "Условия хранения": "при температуре от 0°С до +20°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от 0°С до +6°С",
+        "Срок хранения 2": "1 мес"
+      },
+      "description": "Отлично подойдет для разнообразных алкогольных и безалкогольных коктейлей. Он также может быть использован как основа для чая или лимонада. Самый простой способ сделать натуральный лимонад - это смешать нашу основу с минералкой. Больше рецептов разместили в карточке товара. Сироп для коктейлей в профессиональном сообществе называют кордиал, так что наш кордиал гранат мята может стать отличным помощником за барной стойкой. Основа мята гранат отлично сбалансирована по сладости и кислотности.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUxMDU5ODc4L29yaWdpbmFsLzEvMjAyNi0wMy0zMSUyMDE4JTNBMTUlM0EzNi44NjQ3MjAlMkIwMCUzQTAwLzUxMDU5ODc4XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/51059875-smes-dlya-prigotovleniya-kokteylya-magic-sip-tropical-mix-bezalkogol-naya-700-ml",
+      "external_id": "51059875",
+      "name": "Смесь для приготовления коктейля Magic Sip Tropical Mix безалкогольная 700 мл",
+      "price_line": "749,00 ₽ за 700 г",
+      "composition": "вода подготовленная, сахар, пюре манго, пюре маракуйи, регуляторы кислотности лимонная кислота, яблочная кислота, винная кислота, антиокислитель аскорбиновая кислота, натуральные ароматизаторы, консерванты цитрат натрия, сорбат калия, бензоат натрия, витаминный премикс цитрат магния, цитрат калия, пантотеновая кислота - B5, тиамин - B1, пиридоксин - B6",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид напитка": "Коктейль",
+        "Вес": "700.0 г",
+        "Вкус": "Тропик",
+        "Вид упаковки": "Стеклянная бутылка",
+        "Условия хранения": "при температуре от 0°С до +20°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от 0°С до +6°С",
+        "Срок хранения 2": "1 мес"
+      },
+      "description": "Отлично подойдет для разнообразных алкогольных и безалкогольных коктейлей. Он также может быть использован как основа для чая или лимонада. Самый простой способ сделать натуральный лимонад - это смешать нашу основу с минералкой. Больше рецептов разместили в карточке товара. Сироп для коктейлей в профессиональном сообществе называют кордиал, так что наш кордиал маракуйя может стать отличным помощником за барной стойкой. Основа манго-маракуйя отлично сбалансирована по сладости и кислотности.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUxMDU5ODc1L29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDIwJTNBNDElM0EzOS40MTAwMTUlMkIwMCUzQTAwLzUxMDU5ODc1XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/51059877-smes-dlya-prigotovleniya-kokteylya-magic-sip-strawberry-cake-and-tonka-bezalkogol-naya-700-ml",
+      "external_id": "51059877",
+      "name": "Смесь для приготовления коктейля Magic Sip Strawberry Cake and Tonka безалкогольная 700 мл",
+      "price_line": "749,00 ₽ за 700 г",
+      "composition": "вода подготовленная, сахар, сок клубники концентрированный, регуляторы кислотности лимонная кислота, яблочная кислота, винная кислота, консерванты цитрат натрия, сорбат калия, бензоат натрия, натуральные ароматизаторы, бобы тонка, витаминный премикс цитрат магния, цитрат калия, пантотеновая кислота - В5, тиамин - В1, пиридоксин - B6",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид напитка": "Коктейль",
+        "Вес": "700.0 г",
+        "Вкус": "Земляника",
+        "Вид упаковки": "Стеклянная бутылка",
+        "Условия хранения": "при температуре от 0°С до +20°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от 0°С до +6°С",
+        "Срок хранения 2": "1 мес"
+      },
+      "description": "Отлично подойдет для разнообразных алкогольных и безалкогольных коктейлей. Он также может быть использован как основа для чая или лимонада. Самый простой способ сделать натуральный лимонад - это смешать нашу основу с минералкой. Больше рецептов разместили в карточке товара. Сироп для коктейлей в профессиональном сообществе называют кордиал, так что наш кордиал печенье-бобы тонка может стать отличным помощником за барной стойкой. Основа земляника - бобы тонка отлично сбалансирована по сладости и кислотности.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUxMDU5ODc3L29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDIwJTNBNDElM0EzMC4xMDQzNjElMkIwMCUzQTAwLzUxMDU5ODc3XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

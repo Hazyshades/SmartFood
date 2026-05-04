@@ -1,0 +1,78 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "section": "Соусы, специи, масла",
+    "fetched_at": "2026-05-02T09:55:34.441083+00:00"
+  },
+  "summary": {
+    "categories": 8,
+    "items_by_category_sum": 0,
+    "unique_product_urls": 0
+  },
+  "categories": [
+    {
+      "name": "Растительные масла",
+      "slug": "rastitelnie-masla",
+      "url": "https://kuper.ru/categories/rastitelnie-masla",
+      "file": "C:/github/0. Main/SmartFood/kuper_sousi-spetsii-masla_section_details/rastitelnie-masla.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Соусы, заправки",
+      "slug": "sousi-zapravki",
+      "url": "https://kuper.ru/categories/sousi-zapravki",
+      "file": "C:/github/0. Main/SmartFood/kuper_sousi-spetsii-masla_section_details/sousi-zapravki.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Специи",
+      "slug": "spetsii",
+      "url": "https://kuper.ru/categories/spetsii",
+      "file": "C:/github/0. Main/SmartFood/kuper_sousi-spetsii-masla_section_details/spetsii.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Кетчуп, томатная паста",
+      "slug": "ketchup-tomatnaya-pasta",
+      "url": "https://kuper.ru/categories/ketchup-tomatnaya-pasta",
+      "file": "C:/github/0. Main/SmartFood/kuper_sousi-spetsii-masla_section_details/ketchup-tomatnaya-pasta.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Горчица, хрен, аджика",
+      "slug": "gorchitsa-khren-adzhika",
+      "url": "https://kuper.ru/categories/gorchitsa-khren-adzhika",
+      "file": "C:/github/0. Main/SmartFood/kuper_sousi-spetsii-masla_section_details/gorchitsa-khren-adzhika.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Майонез",
+      "slug": "majonez",
+      "url": "https://kuper.ru/categories/majonez",
+      "file": "C:/github/0. Main/SmartFood/kuper_sousi-spetsii-masla_section_details/majonez.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Уксус, лимонный сок",
+      "slug": "uksus-limonnij-sok",
+      "url": "https://kuper.ru/categories/uksus-limonnij-sok",
+      "file": "C:/github/0. Main/SmartFood/kuper_sousi-spetsii-masla_section_details/uksus-limonnij-sok.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Сахар, соль",
+      "slug": "sol-sakhar",
+      "url": "https://kuper.ru/categories/sol-sakhar",
+      "file": "C:/github/0. Main/SmartFood/kuper_sousi-spetsii-masla_section_details/sol-sakhar.json",
+      "items": 0,
+      "done": false
+    }
+  ]
+}

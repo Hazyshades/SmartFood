@@ -1,0 +1,1993 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/blini-oladi-sirniki",
+    "fetched_at": "2026-05-04T08:07:43.460654+00:00"
+  },
+  "section": {
+    "slug": "zamorozka",
+    "name": "Заморозка"
+  },
+  "category": {
+    "slug": "blini-oladi-sirniki",
+    "name": "Блины, оладьи, сырники",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Заморозка",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Блины, оладьи, сырники"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/42444-syrniki-metro-chef-zamorozhennye-75-g-h-12-sht",
+      "external_id": "42444",
+      "name": "Сырники METRO Chef замороженные 75 г х 12 штЗаморозка",
+      "price_text": "Цена за 1 шт.629,00 ₽",
+      "old_price_text": "Цена за 1 шт.629,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyNDQ0L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0E1NS42MjEwNzglMkIwMCUzQTAwLzQyNDQ0XzEuanBn.avif",
+      "card_text": "3,9\n99\nBMPL 10% от 2 шт\nСырники METRO Chef замороженные 75 г х 12 шт\nЗаморозка\n900 г\nЦена за 1 шт.\n629,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19544293-olad-i-metro-chef-mini-zamorozhennye-800-g",
+      "external_id": "19544293",
+      "name": "Оладьи Metro Chef Мини замороженные 800 гЗаморозка",
+      "price_text": "Цена за 1 шт.329,00 ₽",
+      "old_price_text": "Цена за 1 шт.329,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NTQ0MjkzL29yaWdpbmFsLzEvMjAyNi0wMi0yMSUyMDE1JTNBMjElM0E0Mi43ODYwMjMlMkIwMCUzQTAwLzE5NTQ0MjkzXzEucG5n.avif",
+      "card_text": "4,7\n50\nBMPL 10% от 2 шт\nОладьи Metro Chef Мини замороженные 800 г\nЗаморозка\n800 г\nЦена за 1 шт.\n329,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20325233-bliny-metro-chef-s-yablokom-zamorozhennye-320-g",
+      "external_id": "20325233",
+      "name": "Блины Metro Chef с яблоком замороженные 320 гЗаморозка",
+      "price_text": "Цена за 1 шт.188,00 ₽",
+      "old_price_text": "Цена за 1 шт.188,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMzI1MjMzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0ExNy4wMzg5MTklMkIwMCUzQTAwLzIwMzI1MjMzXzEuanBn.avif",
+      "card_text": "4,6\n33\nБлины Metro Chef с яблоком замороженные 320 г\nЗаморозка\n320 г\nЦена за 1 шт.\n188,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20325231-bliny-metro-chef-s-myasom-zamorozhennye-320-g",
+      "external_id": "20325231",
+      "name": "Блины Metro Chef с мясом замороженные 320 гЗаморозка",
+      "price_text": "Цена за 1 шт.256,00 ₽",
+      "old_price_text": "Цена за 1 шт.256,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMzI1MjMxL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0EyMS45NjA0ODUlMkIwMCUzQTAwLzIwMzI1MjMxXzEuanBn.avif",
+      "card_text": "4,1\n25\nБлины Metro Chef с мясом замороженные 320 г\nЗаморозка\n320 г\nЦена за 1 шт.\n256,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20325232-bliny-metro-chef-s-vetchinoy-i-syrom-320-g",
+      "external_id": "20325232",
+      "name": "Блины Metro Chef с ветчиной и сыром 320 гЗаморозка",
+      "price_text": "Цена за 1 шт.227,00 ₽",
+      "old_price_text": "Цена за 1 шт.227,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMzI1MjMyL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDglM0EzMC43MjYwNDYlMkIwMCUzQTAwLzIwMzI1MjMyXzEuanBn.avif",
+      "card_text": "2,4\n35\nБлины Metro Chef с ветчиной и сыром 320 г\nЗаморозка\n320 г\nЦена за 1 шт.\n227,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/59825-bliny-s-pylu-s-zharu-bez-nachinki-zamorozhennye-360-g",
+      "external_id": "59825",
+      "name": "Блины С пылу с жару без начинки замороженные 360 гЗаморозка",
+      "price_text": "Цена за 1 шт.157,00 ₽",
+      "old_price_text": "Цена за 1 шт.157,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU5ODI1L29yaWdpbmFsLzEvMjAyNi0wNC0yMSUyMDE1JTNBMjYlM0EzNS4zNzcxMTQlMkIwMCUzQTAwLzU5ODI1XzEuanBn.avif",
+      "card_text": "4,9\n26\nBMPL 10% от 2 шт\nБлины С пылу с жару без начинки замороженные 360 г\nЗаморозка\n360 г\nЦена за 1 шт.\n157,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15209756-blinchiki-morozko-s-myasom-zamorozhennye-420-g-73a98d0",
+      "external_id": "15209756",
+      "name": "Блинчики Морозко с мясом замороженные 420 гЗаморозка",
+      "price_text": "Цена за 1 шт.199,00 ₽",
+      "old_price_text": "Цена за 1 шт.199,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjA5NzU2L29yaWdpbmFsLzEvMjAyMi0wOC0yMlQxNSUzQTEzJTNBMTMuNzM3MDAwJTJCMDAlM0EwMC8xNTIwOTc1Nl8xLmpwZw==.avif",
+      "card_text": "4,6\n5\nБлинчики Морозко с мясом замороженные 420 г\nЗаморозка\n420 г\nЦена за 1 шт.\n199,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/42377-bliny-metro-chef-s-tvorogom-zamorozhennye-1-kg",
+      "external_id": "42377",
+      "name": "Блины METRO Chef с творогом замороженные 1 кгЗаморозка",
+      "price_text": "Цена за 1 шт.569,00 ₽",
+      "old_price_text": "Цена за 1 шт.569,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyMzc3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0EzMC40MTE3NDklMkIwMCUzQTAwLzQyMzc3XzEuanBn.avif",
+      "card_text": "4,5\n25\nBMPL 11% от 2 шт\nБлины METRO Chef с творогом замороженные 1 кг\nЗаморозка\n1 кг\nЦена за 1 шт.\n569,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/86799-bliny-metro-chef-klassicheskie-zamorozhennye-500-g",
+      "external_id": "86799",
+      "name": "Блины METRO Chef Классические замороженные 500 гЗаморозка",
+      "price_text": "Цена за 1 шт.193,00 ₽",
+      "old_price_text": "Цена за 1 шт.193,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg2Nzk5L29yaWdpbmFsLzEvMjAyNS0wMi0yNyUyMDE0JTNBMzElM0ExOC4xMzM5MDclMkIwMCUzQTAwLzg2Nzk5XzEuanBn.avif",
+      "card_text": "3,1\n60\nBMPL 10% от 2 шт\nБлины METRO Chef Классические замороженные 500 г\nЗаморозка\n500 г\nЦена за 1 шт.\n193,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/42370-blinchiki-s-pylu-s-zharu-gost-s-myasom-zamorozhennye-360-g",
+      "external_id": "42370",
+      "name": "Блинчики С пылу с жару ГОСТ с мясом замороженные 360 гЗаморозка",
+      "price_text": "Цена за 1 шт.219,00 ₽",
+      "old_price_text": "Цена за 1 шт.219,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyMzcwL29yaWdpbmFsLzEvMjAyNS0xMS0wMVQxMyUzQTEzJTNBMjQuOTYxMTA3JTJCMDAlM0EwMC80MjM3MF8xLmpwZw==.avif",
+      "card_text": "3,8\n23\nBMPL 5% от 2 шт\nБлинчики С пылу с жару ГОСТ с мясом замороженные 360 г\nЗаморозка\n360 г\nЦена за 1 шт.\n219,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/127124-blinchiki-s-pylu-s-zharu-gost-s-vetchinoy-i-syrom-zamorozhennye-360-g-73c3380",
+      "external_id": "127124",
+      "name": "Блинчики С пылу с жару ГОСТ с ветчиной и сыром замороженные...Заморозка",
+      "price_text": "Цена за 1 шт.218,00 ₽",
+      "old_price_text": "Цена за 1 шт.218,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNzEyNC9vcmlnaW5hbC8xLzIwMjUtMDEtMTZUMTAlM0E0NyUzQTQ3LjUzNzUwMCUyQjAwJTNBMDAvMTI3MTI0XzEucG5n.avif",
+      "card_text": "4,1\n18\nBMPL 5% от 2 шт\nБлинчики С пылу с жару ГОСТ с ветчиной и сыром замороженные...\nЗаморозка\n360 г\nЦена за 1 шт.\n218,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/42376-bliny-metro-chef-s-klubnikoy-zamorozhennye-1-kg",
+      "external_id": "42376",
+      "name": "Блины METRO Chef с клубникой замороженные 1 кгЗаморозка",
+      "price_text": "Цена за 1 шт.559,00 ₽",
+      "old_price_text": "Цена за 1 шт.559,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyMzc2L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0E0OS42MzUwNDYlMkIwMCUzQTAwLzQyMzc2XzEuanBn.avif",
+      "card_text": "4,1\n30\nBMPL 11% от 2 шт\nБлины METRO Chef с клубникой замороженные 1 кг\nЗаморозка\n1 кг\nЦена за 1 шт.\n559,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/42372-blinchiki-s-pylu-s-zharu-gost-s-tvorogom-zamorozhennye-360-g-e64dbce",
+      "external_id": "42372",
+      "name": "Блинчики С пылу с жару ГОСТ с творогом замороженные 360 гЗаморозка",
+      "price_text": "Цена за 1 шт.198,00 ₽",
+      "old_price_text": "Цена за 1 шт.198,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyMzcyL29yaWdpbmFsLzEvMjAyNC0xMS0xMyUyMDE1JTNBNTAlM0EyMC45ODk3MjYlMkIwMCUzQTAwLzQyMzcyXzEuanBn.avif",
+      "card_text": "4,8\n21\nBMPL 10% от 2 шт\nБлинчики С пылу с жару ГОСТ с творогом замороженные 360 г\nЗаморозка\n360 г\nЦена за 1 шт.\n198,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/46304131-syrniki-fine-life-zamorozhennye-520-g-022d479",
+      "external_id": "46304131",
+      "name": "Сырники Fine Life замороженные 520 гЗаморозка",
+      "price_text": "Цена за 1 шт.389,00 ₽",
+      "old_price_text": "Цена за 1 шт.389,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2MzA0MTMxL29yaWdpbmFsLzEvMjAyNS0wNC0yNSUyMDA5JTNBMzYlM0EzMi4xNjUzODAlMkIwMCUzQTAwLzQ2MzA0MTMxXzEuanBn.avif",
+      "card_text": "мало оценок\n1\nBMPL 10% от 2 шт\nСырники Fine Life замороженные 520 г\nЗаморозка\n520 г\nЦена за 1 шт.\n389,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/65793-blinchiki-sibirskaya-kollektsiya-handmade-osobaya-selektsiya-s-govyadinoy-limousines-zamorozhennye-400-g-de61b37",
+      "external_id": "65793",
+      "name": "Блинчики Sибирская коллекция Handmade Особая селекция с...Заморозка",
+      "price_text": "Цена без скидки за 1 шт.529,00 ₽Цена со скидкой за 1 шт.409,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.409,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY1NzkzL29yaWdpbmFsLzEvMjAyNC0xMi0wNiUyMDExJTNBMzklM0EyOC43NDU0MzUlMkIwMCUzQTAwLzY1NzkzXzEuanBn.avif",
+      "card_text": "4,4\n52\nСкидка\n-23%\nБлинчики Sибирская коллекция Handmade Особая селекция с...\nЗаморозка\n400 г\nЦена без скидки за 1 шт.\n529,00 ₽\nЦена со скидкой за 1 шт.\n409,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/46424647-blinchiki-ostankino-s-myasom-zamorozhennye-350-g-f982db4",
+      "external_id": "46424647",
+      "name": "Блинчики Останкино с мясом замороженные 350 гЗаморозка",
+      "price_text": "Цена без скидки за 1 шт.178,00 ₽Цена со скидкой за 1 шт.119,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.119,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2NDI0NjQ3L29yaWdpbmFsLzEvMjAyNS0xMC0wMiUyMDA5JTNBMTIlM0E1Ni40NjA4MzYlMkIwMCUzQTAwLzQ2NDI0NjQ3XzEuanBn.avif",
+      "card_text": "3\n4\nСкидка\n-33%\nБлинчики Останкино с мясом замороженные 350 г\nЗаморозка\n350 г\nЦена без скидки за 1 шт.\n178,00 ₽\nЦена со скидкой за 1 шт.\n119,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/47812016-bliny-metro-chef-s-funduchno-shokoladnoy-pastoy-zamorozhennye-320-g",
+      "external_id": "47812016",
+      "name": "Блины METRO Chef с фундучно-шоколадной пастой замороженные...Заморозка",
+      "price_text": "Цена без скидки за 1 шт.281,00 ₽Цена со скидкой за 1 шт.229,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.229,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3ODEyMDE2L29yaWdpbmFsLzEvMjAyNS0wOC0xMiUyMDE2JTNBMzYlM0EwMy40NTQ1OTYlMkIwMCUzQTAwLzQ3ODEyMDE2XzEuanBn.jpg",
+      "card_text": "мало оценок\nСкидка\n-19%\nБлины METRO Chef с фундучно-шоколадной пастой замороженные...\nЗаморозка\n320 г\nЦена без скидки за 1 шт.\n281,00 ₽\nЦена со скидкой за 1 шт.\n229,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/65794-blinchiki-sibirskaya-kollektsiya-handmade-s-tvorogom-zamorozhennye-5-sht-400-g-2af6d1c",
+      "external_id": "65794",
+      "name": "Блинчики Sибирская коллекция Handmade с творогом...Заморозка",
+      "price_text": "Цена без скидки за 1 шт.499,00 ₽Цена со скидкой за 1 шт.409,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.409,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY1Nzk0L29yaWdpbmFsLzEvMjAyNi0wNC0yMSUyMDE1JTNBMjYlM0ExNS4wNzM4MzUlMkIwMCUzQTAwLzY1Nzk0XzEuanBn.jpg",
+      "card_text": "4,6\n20\nСкидка\n-18%\nБлинчики Sибирская коллекция Handmade с творогом...\nЗаморозка\n400 г\nЦена без скидки за 1 шт.\n499,00 ₽\nЦена со скидкой за 1 шт.\n409,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/93257-blinchiki-sibirskaya-kollektsiya-handmade-s-malinoy-zamorozhennye-400-g-08381b7",
+      "external_id": "93257",
+      "name": "Блинчики Sибирская коллекция Handmade с малиной...Заморозка",
+      "price_text": "Цена без скидки за 1 шт.479,00 ₽Цена со скидкой за 1 шт.409,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.409,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzkzMjU3L29yaWdpbmFsLzEvMjAyNi0wNC0wNyUyMDE4JTNBMTIlM0E1MC40OTkyODYlMkIwMCUzQTAwLzkzMjU3XzEuanBn.jpg",
+      "card_text": "4,5\n4\nСкидка\n-15%\nБлинчики Sибирская коллекция Handmade с малиной...\nЗаморозка\n400 г\nЦена без скидки за 1 шт.\n479,00 ₽\nЦена со скидкой за 1 шт.\n409,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20512524-bliny-metro-chef-s-vishney-zamorozhennye-320-g",
+      "external_id": "20512524",
+      "name": "Блины Metro Chef с вишней замороженные 320 гЗаморозка",
+      "price_text": "Цена за 1 шт.209,00 ₽",
+      "old_price_text": "Цена за 1 шт.209,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNTEyNTI0L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDglM0EwMi41Njg2ODElMkIwMCUzQTAwLzIwNTEyNTI0XzEuanBn.jpg",
+      "card_text": "2,6\n33\nБлины Metro Chef с вишней замороженные 320 г\nЗаморозка\n320 г\nЦена за 1 шт.\n209,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/42366-olad-i-s-pylu-s-zharu-sytnye-domashnie-zamorozhennye-280-g",
+      "external_id": "42366",
+      "name": "Оладьи С пылу с жару Сытные Домашние замороженные 280 гЗаморозка",
+      "price_text": "Цена без скидки за 1 шт.131,00 ₽Цена со скидкой за 1 шт.99,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.99,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyMzY2L29yaWdpbmFsLzEvMjAyNi0wNC0yMSUyMDE3JTNBMTMlM0EzNC40NTI1OTklMkIwMCUzQTAwLzQyMzY2XzEuanBn.jpg",
+      "card_text": "4,5\n36\nСкидка\n-24%\nОладьи С пылу с жару Сытные Домашние замороженные 280 г\nЗаморозка\n280 г\nЦена без скидки за 1 шт.\n131,00 ₽\nЦена со скидкой за 1 шт.\n99,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/26920036-syrniki-metro-chef-zamorozhennye-70-g-h-100-sht",
+      "external_id": "26920036",
+      "name": "Сырники Metro Chef замороженные 70 г х 100 штЗаморозка",
+      "price_text": "Цена за 1 шт.3 949,00 ₽",
+      "old_price_text": "Цена за 1 шт.3 949,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2OTIwMDM2L29yaWdpbmFsLzEvMjAyNi0wMi0xNiUyMDEzJTNBNTclM0ExMS4yMDMyNzAlMkIwMCUzQTAwLzI2OTIwMDM2XzEuanBn.jpg",
+      "card_text": "4,1\n10\nСырники Metro Chef замороженные 70 г х 100 шт\nЗаморозка\n7 кг\nЦена за 1 шт.\n3 949,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/42444-syrniki-metro-chef-zamorozhennye-75-g-h-12-sht",
+      "external_id": "42444",
+      "name": "Сырники METRO Chef замороженные 75 г х 12 шт",
+      "price_line": "629,00 ₽ за 900 г · Заморозка",
+      "composition": "Творог, сахар, вода питьевая, крупа манная (содержит глютен), масло подсолнечное, молоко сухое, загуститель Е401, уплотнитель, стабилизатор Е450, пищевые волокна пшеничные, ароматизатор.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Творог",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Бездрожжевое",
+        "Вес": "900.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Требуют приготовления",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Без ГМО.",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После разморозки повторно замораживать не рекомендуется"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: ПакетТип продукта: СырникиКалорийность на 100 гр, ккал: 100 - 200Бренд: METRO ChefВес, гр: 701 - 1000",
+      "reviews_summary": {
+        "rating_value": 3.9,
+        "review_count": 99,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Виталий",
+          "date": "2026-02-23",
+          "text": "Видимо в разных регионах делают разные сырники. В Новосибирске были топ, вкусные, творожные, нежные. В Петербурге нежные, но совершенно не вкусные. Такое ощущение что готовят из пасты творожной, а не из творога.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2026-02-20",
+          "text": "Давно их беру, больше творога во вкусе, чем муки или крахмала (по сравнению с другими).",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2026-01-25",
+          "text": "Нам понравились",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyNDQ0L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0E1NS42MjEwNzglMkIwMCUzQTAwLzQyNDQ0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19544293-olad-i-metro-chef-mini-zamorozhennye-800-g",
+      "external_id": "19544293",
+      "name": "Оладьи Metro Chef Мини замороженные 800 г",
+      "price_line": "329,00 ₽ за 800 г · Заморозка",
+      "composition": "Мука пшеничная высшего сорта, сахар, вода, молочная сыворотка, меланж пастеризованный (продукт яичный), масло растительное, разрыхлитель : гидрокарбонат натрия, соль, регулятор кислотности : кислота лимонная, стабилизатор : ксантановая камедь.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Бездрожжевое",
+        "Вес": "800.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Требуют приготовления",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Продукт содержит глютен, лактозу, яичные продукты.",
+        "Условия хранения": "При температуре не выше -18°C",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "Продукт повторно не замораживать."
+      },
+      "description": null,
+      "collections_line": "В подборках Тип продукта: ОладьиВес, гр: 701 - 1000Бренд: METRO ChefВид упаковки: ПакетКалорийность на 100 гр, ккал: 201 - 300",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 50,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Евгения",
+          "date": "2026-04-03",
+          "text": "Всегда беру, едят хорошо, очень сладкие. И быстро",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Аделина",
+          "date": "2026-02-16",
+          "text": "Очень вкусно и удобно! Не скупайте все, пожалуйста…",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алина",
+          "date": "2026-02-08",
+          "text": "Обычные вкусные оладьи,в меру сладкие, удобно, что жможно разогревать в микроволновке. Палочка- выручалочка, если лень делать самой на завтрак Неожиданно рекомендую.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NTQ0MjkzL29yaWdpbmFsLzEvMjAyNi0wMi0yMSUyMDE1JTNBMjElM0E0Mi43ODYwMjMlMkIwMCUzQTAwLzE5NTQ0MjkzXzEucG5n"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20325233-bliny-metro-chef-s-yablokom-zamorozhennye-320-g",
+      "external_id": "20325233",
+      "name": "Ничего не нашлось",
+      "price_line": null,
+      "composition": null,
+      "general_info": {},
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://kuper.ru/_next/static/media/logo_share_kuper.48436a09.png"
+      ],
+      "categories": [],
+      "store_name": null,
+      "store_names": []
+    },
+    {
+      "product_url": "https://kuper.ru/products/20325231-bliny-metro-chef-s-myasom-zamorozhennye-320-g",
+      "external_id": "20325231",
+      "name": "Блины Metro Chef с мясом замороженные 320 г",
+      "price_line": "265,00 ₽ за 320 г · Заморозка",
+      "composition": "Начинка (говядина, мясо птицы, лук репчатый, масло подсолнечное, соль пищевая, перец черный молотый, чеснок); тесто (вода питьевая, мука пшеничная хлебопекарная, меланж яичный, масло сливочное, молоко сухое цельное, сахар, соль пищевая).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Мясо",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Бездрожжевое",
+        "Вес": "320.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Требуют приготовления",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Блинчики с мясом замороженные, 320г – сытный и аппетитный продукт, который придется по душе взрослым и детям. Готовые к употреблению блинчики можно приготовить двумя способами. Первый – разогреть их сковороде, добавив кусочек сливочного масла. Таким образом блинчики приобретут красивую румяную корочку и станут слегка хрустящими. Второй способ – поместить продукт на 1-2 минуты в микроволновую печь. Готовое блюдо отлично сочетается со сметаной и натуральный йогуртом, а также со сливочным маслом и различными соусами. Перед готовкой блинчики не нужно размораживать. Повторное замораживание не рекомендовано. Блинчики с сытной начинкой отлично справляются с чувством голода и прекрасно восстанавливают силы. Они могут заменить собой завтрак или любой другой прием пищи и стать полноценным перекусом. В умеренном количестве блинчики не навредят фигуре и изредка их можно включать в меню различных диет.",
+      "collections_line": "В подборках Бренд: METRO ChefТип продукта: БлиныКалорийность на 100 гр, ккал: 201 - 300Вид упаковки: ЛотокВес, гр: 301 - 400",
+      "reviews_summary": {
+        "rating_value": 4.1,
+        "review_count": 25,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Дарья",
+          "date": "2025-09-22",
+          "text": "Очень вкусные!!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2025-06-20",
+          "text": "Мясо безвкусное! Не вкусные блинчики.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дарья",
+          "date": "2025-02-03",
+          "text": "Перепробовали все блины , из всех нравятся эти ( ну очень достойные , мяса много ) и сибирская коллекция , но тут цена сказка , спасибо метро !",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMzI1MjMxL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0EyMS45NjA0ODUlMkIwMCUzQTAwLzIwMzI1MjMxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20325232-bliny-metro-chef-s-vetchinoy-i-syrom-320-g",
+      "external_id": "20325232",
+      "name": "Блины Metro Chef с ветчиной и сыром 320 г",
+      "price_line": "248,00 ₽ за 320 г · Заморозка",
+      "composition": "Начинка (ветчина (мясо птицы, свинина, вода питьевая, крахмал картофельный, соль пищевая, соль нитритная, ароматизатор Дым), сыр Голландский (пастеризованное коровье молоко, мезофильная закваска, соль пищевая, хлористый кальций); тесто (вода питьевая, мука пшеничная хлебопекарная, меланж яичный, масло сливочное, молоко сухое цельное, сахар, соль пищевая).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Ветчина",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Бездрожжевое",
+        "Вес": "320.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Требуют приготовления",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Блинчики с ветчиной и сыром, 320г – сытный и аппетитный продукт, который придется по душе взрослым и детям. Готовые к употреблению блинчики можно приготовить двумя способами. Первый – разогреть их сковороде, добавив кусочек сливочного масла. Таким образом блинчики приобретут красивую румяную корочку и станут слегка хрустящими. Второй способ – поместить продукт на 1-2 минуты в микроволновую печь. Готовое блюдо отлично сочетается со сметаной и натуральный йогуртом, а также со сливочным маслом и различными соусами. Перед готовкой блинчики не нужно размораживать. Повторное замораживание не рекомендовано. Блинчики с сытной начинкой отлично справляются с чувством голода и прекрасно восстанавливают силы. Они могут заменить собой завтрак или любой другой прием пищи и стать полноценным перекусом.",
+      "collections_line": "В подборках Вид упаковки: ЛотокКалорийность на 100 гр, ккал: 100 - 200Тип продукта: БлиныВес, гр: 301 - 400Бренд: METRO Chef",
+      "reviews_summary": {
+        "rating_value": 2.4,
+        "review_count": 35,
+        "best_rating": 2,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Марина",
+          "date": "2025-07-24",
+          "text": "Начинки стало мало, а теста очень много. Блины стали большие и очень толстые. Наверняка есть ГОСТ или ТУ по соотношению начинки и теста. Здесь он не соблюдается.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Сусанна",
+          "date": "2025-03-21",
+          "text": "Пересоленные, тесто толстое",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2024-10-07",
+          "text": "Одни хрящи(это буквально, а не образно), никакой ветчины, и сыра тоже нет. Странное блюдо...",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMzI1MjMyL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDglM0EzMC43MjYwNDYlMkIwMCUzQTAwLzIwMzI1MjMyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/59825-bliny-s-pylu-s-zharu-bez-nachinki-zamorozhennye-360-g",
+      "external_id": "59825",
+      "name": "Блины С пылу с жару без начинки замороженные 360 г",
+      "price_line": "167,00 ₽ за 360 г · Заморозка",
+      "composition": "Вода питьевая, мука пшеничная хлебопекарная, натуральная молочная сыворотка, сахар, яичный порошок, масло растительное, соль поваренная пищевая, разрыхлитель сода пищевая.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Масло",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Бездрожжевое",
+        "Вес": "360.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Требуют приготовления",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Без красителей.",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "6,0 мес",
+        "Условия хранения 2": "После разморозки повторно замораживать не рекомендуется"
+      },
+      "description": "Быстрозамороженные блины С Пылу С Жару – это идеальный вариант быстрого и вкусного завтрака для всей семьи. Достаточно разогреть полуфабрикаты, добавить любимую начинку и приступить к трапезе. У блинов натуральный состав. Блюдо готовят из муки высшего сорта, молочной сыворотки, яиц, сахара и растительного масла. Хранят полуфабрикаты в морозильнике не дольше полугода. Блины разогревают на сковороде, в СВЧ-печи или духовке. Через 3-10 минут блюдо подают на стол.",
+      "collections_line": "В подборках Тип продукта: БлиныВес, гр: 301 - 400Бренд: С пылу с жаруВид упаковки: ПакетКалорийность на 100 гр, ккал: 100 - 200",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 26,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Людмила",
+          "date": "2026-04-05",
+          "text": "Блины вкусные но привезли маленькие начинку не завернуть",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2026-03-28",
+          "text": "Хорошие блины на завтрак.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Регина",
+          "date": "2026-02-12",
+          "text": "Очень вкусные блины",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU5ODI1L29yaWdpbmFsLzEvMjAyNi0wNC0yMSUyMDE1JTNBMjYlM0EzNS4zNzcxMTQlMkIwMCUzQTAwLzU5ODI1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15209756-blinchiki-morozko-s-myasom-zamorozhennye-420-g-73a98d0",
+      "external_id": "15209756",
+      "name": "Блинчики Морозко с мясом замороженные 420 г",
+      "price_line": "188,00 ₽ за 420 г · Заморозка",
+      "composition": "мука пшеничная хлебопекарная высшего сорта, вода питьевая, говядина, лук репчатый, мясо куриное механической обвалки, сахар, масло растительное, шпик, молоко сухое обезжиренное, белок соевый, соль, меланж пастеризованный (продукт яичный), комплексная пищевая добавка: порошок пекарский (разрыхлители: дигидропирофосфат натрия, гидрокарбонат натрия; крахмал кукурузный, агент антислеживающий карбонат кальция), натуральное пищевое волокно, перец черный молотый",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Мясо",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Бездрожжевое",
+        "Вес": "420.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Требуют приготовления",
+        "Количество в упаковке": "6 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Тонкие и румяные блинчики Морозко с мясом давно полюбились покупателям.",
+      "collections_line": "В подборках Бренд: МорозкоВид упаковки: КартоннаяВес, гр: 401 - 500Тип продукта: БлиныКалорийность на 100 гр, ккал: 201 - 300",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юлия",
+          "date": "2025-09-18",
+          "text": "Невкусные. Выкинули",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Людмила",
+          "date": "2025-08-22",
+          "text": "очень вкусные.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2025-03-12",
+          "text": "Одни из самых вкусных блинчиков! Вкусное тесто и начинка из мяса не сухая, её не так чтобы очень прямо много, но к такой толщине блинчика подходит идеально, и на вкус очень нравится! Стала брать уже их на постоянной основе, легко разогревать",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjA5NzU2L29yaWdpbmFsLzEvMjAyMi0wOC0yMlQxNSUzQTEzJTNBMTMuNzM3MDAwJTJCMDAlM0EwMC8xNTIwOTc1Nl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/42377-bliny-metro-chef-s-tvorogom-zamorozhennye-1-kg",
+      "external_id": "42377",
+      "name": "Блины METRO Chef с творогом замороженные 1 кг",
+      "price_line": "569,00 ₽ за 1 кг · Заморозка",
+      "composition": "Вода питьевая, мука пшеничная хлебопекарная, творог с массовой долей жира 18% (молоко коровье нормализованное пастеризованное, с использованием закваски молочнокислых микроорганизмов), сахар-песок, сыворотка молочная, крупа манная, масло подсолнечное, соль поваренная, разрыхлитель: сода пищевая, регулятор кислотности: лимонная кислота, ароматизатор \"Ванилин\", идентичный натуральному.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Творог",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Бездрожжевое",
+        "Вес": "1.0 кг",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Требуют приготовления",
+        "Вид упаковки": "Лоток",
+        "Примечание к составу": "Без ГМО.",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После разморозки повторно замораживать не рекомендуется"
+      },
+      "description": "METRO Cash&amp;Carry; – это имя стоит за одной из величайших историй успеха в современной торговле. На протяжении почти более 50 лет компания предлагает профессиональным клиентам широчайший ассортимент товаров, специально подобранных для их нужд.",
+      "collections_line": "В подборках Вид упаковки: ЛотокТип продукта: БлиныКалорийность на 100 гр, ккал: 201 - 300Бренд: METRO ChefВес, гр: 701 - 1000",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 25,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Лариса",
+          "date": "2026-04-25",
+          "text": "Вкусные блинчики. Понравилось и тесто, и начинка. Творога много, приятное послевкусие.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Маргарита",
+          "date": "2025-09-16",
+          "text": "Люблю блинчики с творогом, но именно эти блинчики меня не впечалили, тесто невкусное, ещё и с каким-то неприятным привкусом, отдала соседям, больше не куплю..",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-10-06",
+          "text": "Отличные вкусные блинчики.После оттаивания обжарила на сковороде.Мягкие,во рту таят",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyMzc3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0EzMC40MTE3NDklMkIwMCUzQTAwLzQyMzc3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/86799-bliny-metro-chef-klassicheskie-zamorozhennye-500-g",
+      "external_id": "86799",
+      "name": "Блины METRO Chef Классические замороженные 500 г",
+      "price_line": "213,00 ₽ за 500 г · Заморозка",
+      "composition": "Мука пшеничная, вода, молоко сухое, сахар, растительное масло, яичный порошок, соль.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Масло",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Бездрожжевое",
+        "Вес": "500.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Требуют приготовления",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Без ГМО.",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "6,0 мес",
+        "Условия хранения 2": "После разморозки повторно замораживать не рекомендуется"
+      },
+      "description": "Блинчики классические круглые Metro Chef, 500 г порадуют гостей или членов семьи. Этот продукт подойдет для очень быстрого приготовления. Он не займет у хозяйки много времени. Достаточно разморозить готовые блинчики, а после подать их к столу разогретыми на сковороде или в микроволновой печи. Заморозка готовых блинов осуществляется по специальной технологии. При этом продукт не теряет своих качеств. После размораживания блинчики сохраняют форму, выглядят аппетитно, без нарушения структуры. Традиционные круглые блины — блюдо питательное. Оно сумеет разнообразить меню, порадовать присутствующих и не оставить их голодными. Блинчики можно есть без начинки или с ее добавлением, в сочетании с различными соусами, сметаной. Лакомство хорошо сочетается с медом, джемом, фруктово-ягодными йогуртами, массами, полученными на основе бананов, тыквы. Особенно если при подаче его полить шоколадом. Также классические блины можно использовать не только в качестве десерта. В них нередко заворачивают измельченное мясо, творог, грибы с картофелем, рыбу. Особо интригуют блинчики с икрой. При наличии минимума времени этот продукт выручит любую хозяйку.",
+      "collections_line": "В подборках Бренд: METRO ChefВес, гр: 401 - 500Вид упаковки: ПакетТип продукта: БлиныКалорийность на 100 гр, ккал: До 99",
+      "reviews_summary": {
+        "rating_value": 3.1,
+        "review_count": 60,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Руслан",
+          "date": "2026-02-06",
+          "text": "Не вкусные, жесткие, толстые, греешь каменеют, становятся как резина. Пожалела, что взяла сразу 3 упаковки(",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2025-07-22",
+          "text": "Беру как основу для блинный тортов и рулетов, когда некогда печь самой. Идеальны для этих целей",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Галина",
+          "date": "2025-06-07",
+          "text": "Не вкусные. Напомнили резину. Больше не возьму.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg2Nzk5L29yaWdpbmFsLzEvMjAyNS0wMi0yNyUyMDE0JTNBMzElM0ExOC4xMzM5MDclMkIwMCUzQTAwLzg2Nzk5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/42370-blinchiki-s-pylu-s-zharu-gost-s-myasom-zamorozhennye-360-g",
+      "external_id": "42370",
+      "name": "Блинчики С пылу с жару ГОСТ с мясом замороженные 360 г",
+      "price_line": "231,00 ₽ за 360 г · Заморозка",
+      "composition": "Тесто: вода питьевая, мука пшеничная хлебопекарная высшего сорта, сыворотка молочная, меланж яичный пастеризованный (продукт яичный), масло растительное, сахар, соль, разрыхлитель: гидрокарбонат натрия, регулятор кислотности: кислота лимонная; начинка: говядина, вода питьевая, лук репчатый, мясо птицы, мука соевая , мука пшеничная хлебопекарная высшего сорта, клетчатка пшеничная , соль, соевый белок,перец черный молотый.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Мясо",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Бездрожжевое",
+        "Вес": "360.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Требуют приготовления",
+        "Вид упаковки": "Пластиковый пакет, Лоток",
+        "Примечание к составу": "Без красителей.",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Традиционное русское блюдо - блинчики с мясом теперь доступны в любое время и без лишней траты времени. Замороженные полуфабрикаты необходимо просто разогреть и питательная закуска будет радовать своим насыщенным вкусом и чудесным ароматом.",
+      "collections_line": "В подборках Вид упаковки: ЛотокТип продукта: БлиныКалорийность на 100 гр, ккал: 100 - 200Бренд: С пылу с жаруВес, гр: 301 - 400",
+      "reviews_summary": {
+        "rating_value": 3.8,
+        "review_count": 23,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Алексей",
+          "date": "2025-12-28",
+          "text": "Какая-то партия с минимальным количеством мяса и абсолютно невкусные попалась. В общем качество упало а цена выросла.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Валерий",
+          "date": "2025-05-20",
+          "text": "Берём часто на завтрак или ужин. Блины отличного качества, вкусное тесто и начинка. Если есть время, то подогреваем их на сковороде, они получаются с красивой золотистой корочкой.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-19",
+          "text": "Шикарные! Спасибо. Люблю их.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyMzcwL29yaWdpbmFsLzEvMjAyNS0xMS0wMVQxMyUzQTEzJTNBMjQuOTYxMTA3JTJCMDAlM0EwMC80MjM3MF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/127124-blinchiki-s-pylu-s-zharu-gost-s-vetchinoy-i-syrom-zamorozhennye-360-g-73c3380",
+      "external_id": "127124",
+      "name": "Блинчики С пылу с жару ГОСТ с ветчиной и сыром замороженные 360 г",
+      "price_line": "229,00 ₽ за 360 г · Заморозка",
+      "composition": "Тесто: вода питьевая, мука пшеничная хлебопекарная высшего сорта, сыворотка молочная, меланж яичный пастеризованный (продукт яичный), масло растительное, сахар, соль, разрыхлитель: гидрокарбонат натрия, регулятор кислотности: кислота лимонная; начинка: ветчина (свинина, вода, мясо птицы механической обвалки, крахмал картофельный, комплексный состав для рассолов (стабилизатор пирофосфат, загуститель: каррагинан, сахара (декстроза, мальтодекстрин, лактоза), экстракт кардамона), посолочная смесь (поваренная соль, фиксатор окраски нитрит натрия), соевый белок, регуляторы кислотности: ацетат натрия, цитрат натрия, усилитель вкуса глутамат натрия, кориандр), продукт плавленый (вода питьевая, заменитель молочного жира (рафинированное дезодорированное пальмовое масло, антиокислитель токоферолы, концентрат смеси), крахмал картофельный нативный, сухое обезжиренное молоко), комплексная пищевая добавка (эмульгатор полифосфат натрия, регулятор кислотности цитрат натрия 3-замещенный, эмульгатор дигидропирофосфат натрия, регулятор кислотности), сыр (молоко пастеризованное, бактериальная закваска мезофильных молочнокислых микроорганизмов, молокосвертывающий ферментный препарат микробного происхождения), соль поваренная пищевая, ароматизатор пищевой, краситель бета-каротин, регулятор кислотности лимонная кислота), сыр (молоко обезжиренное пастеризованное, соль пищевая, закваска бактериальная мезофильных и термофильных молочнокислых микроорганизмов, уплотнитель – хлорид кальция, технологическое вспомогательное средство – сычужный фермент животного происхождения), вода питьевая, масло сливочное, молочный белок, сыр жирный, регулятор кислотности -комплексная пищевая добавка, соль пищевая, консервант - сорбат калия, краситель бета-каротин), вода питьевая, комплексная пищевая добавка (эмульгатор Е406i, стабилизатор Е466), соль.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Ветчина, Сыр",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Вес": "360.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Требуют приготовления",
+        "Количество в упаковке": "6 шт",
+        "Вид упаковки": "Пластиковый пакет, Лоток",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После разморозки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут",
+        "Условия хранения 3": "Продукт не подлежит повторному замораживанию."
+      },
+      "description": "Замороженные круглые блинчики двусторонней обжарки с начинками, свернутые трубочкой, и без начинки. Готовый продукт! Только разогреть!",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 100 - 200Вес, гр: 301 - 400Бренд: С пылу с жаруВид упаковки: ЛотокТип продукта: Блины",
+      "reviews_summary": {
+        "rating_value": 4.1,
+        "review_count": 18,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Валерий",
+          "date": "2025-05-21",
+          "text": "Удивило, что в упаковке блинов 6 штук, обычно производители кладут 4-5. Не больше. При этом ветчины много в блинчиках и сыр при готовке не вытекает, но хорошо расплавляется. По вкусу понравились. Тесто вкусное, не сильно пресное, тоненькое и начинка сочная, не пересоленные вообще и скручены интересно.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Кристина",
+          "date": "2024-09-04",
+          "text": "Вкусные блинчики, на сливочном масле отлично",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Эльвира",
+          "date": "2024-08-21",
+          "text": "Ветчина не жуется",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNzEyNC9vcmlnaW5hbC8xLzIwMjUtMDEtMTZUMTAlM0E0NyUzQTQ3LjUzNzUwMCUyQjAwJTNBMDAvMTI3MTI0XzEucG5n"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/42376-bliny-metro-chef-s-klubnikoy-zamorozhennye-1-kg",
+      "external_id": "42376",
+      "name": "Блины METRO Chef с клубникой замороженные 1 кг",
+      "price_line": "519,00 ₽ за 1 кг · Заморозка",
+      "composition": "Вода питьевая, мука пшеничная хлебопекарная, клубника, натуральная молочная сыворотка, сахар, яичный меланж, масло растительное, соль поваренная пищевая, разрыхлитель сода пищевая, ароматизатор идентичный натуральному ванилин.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Клубника",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Бездрожжевое",
+        "Вес": "1.0 кг",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Требуют приготовления",
+        "Вид упаковки": "Лоток",
+        "Примечание к составу": "Без ГМО.",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После разморозки повторно замораживать не рекомендуется"
+      },
+      "description": "METRO Cash&amp;Carry; – это имя стоит за одной из величайших историй успеха в современной торговле. На протяжении почти более 50 лет компания предлагает профессиональным клиентам широчайший ассортимент товаров, специально подобранных для их нужд.",
+      "collections_line": "В подборках Вид упаковки: ЛотокТип продукта: БлиныВес, гр: 701 - 1000Бренд: METRO ChefКалорийность на 100 гр, ккал: 201 - 300",
+      "reviews_summary": {
+        "rating_value": 4.1,
+        "review_count": 30,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Павел",
+          "date": "2026-02-21",
+          "text": "При разогреве в микроволновке вся начинка выйдет наружу и только ложкой можно есть такие блины, раньше такого не было... Ужас а не блины",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2026-02-07",
+          "text": "Выгодная упаковка и цена. Вкусные!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2024-11-14",
+          "text": "Абсолютно невкусно. Причём перепробовала все блины, но именно с клубникой мне не понравились.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyMzc2L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0E0OS42MzUwNDYlMkIwMCUzQTAwLzQyMzc2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/42372-blinchiki-s-pylu-s-zharu-gost-s-tvorogom-zamorozhennye-360-g-e64dbce",
+      "external_id": "42372",
+      "name": "Блинчики С пылу с жару ГОСТ с творогом замороженные 360 г",
+      "price_line": "198,00 ₽ за 360 г · Заморозка",
+      "composition": "Тесто: вода питьевая, мука пшеничная хлебопекарная высшего сорта, молочная сыворотка, меланж пастеризованный (продукт яичный), масло растительное, сахар, соль, разрыхлитель: гидрокарбонат натрия, регулятор кислотности: кислота лимонная, ароматизатор ванильно-сливочный; начинка: творог (молоко нормализованное, закваска), сахар, вода питьевая, крупа манная, комплексная пищевая добавка (загуститель Е1422, крахмал пшеничный, сыворотка молочная сухая, краситель диоксид титана, ароматизатор сливок), эмульгатор Е460i, стабилизатор Е466, консервант – сорбат калия, ароматизатор ванилин.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Творог",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Бездрожжевое",
+        "Вес": "360.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Требуют приготовления",
+        "Вид упаковки": "Пластиковый пакет, Лоток",
+        "Примечание к составу": "Без красителей.",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Замечательные воздушные блинчики с нежнейшей творожной начинкой. Такой замороженный продукт отличный вариант для быстрого завтрака или полдника. Предварительная разморозка не требуется – можно сразу подогревать блинчики в микроволновке или духовке.",
+      "collections_line": "В подборках Бренд: С пылу с жаруВид упаковки: ПакетТип продукта: БлиныВес, гр: 301 - 400Калорийность на 100 гр, ккал: 100 - 200",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 21,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Людмила",
+          "date": "2025-10-05",
+          "text": "Очень вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Сергей",
+          "date": "2025-08-05",
+          "text": "Очень мало творога, творог рыхлый безвкусный как обезжиренный, сам блин очень тонкий... на троечку...",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Валерий",
+          "date": "2025-05-21",
+          "text": "Блины, как домашние. Нежный творог со сливочным вкусом в начинке, блинное тесто тает во рту. Берём не первый раз и любим их всей семьёй. Времени на приготовление не занимают много, подогрела в микроволновке - и готово.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyMzcyL29yaWdpbmFsLzEvMjAyNC0xMS0xMyUyMDE1JTNBNTAlM0EyMC45ODk3MjYlMkIwMCUzQTAwLzQyMzcyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/46304131-syrniki-fine-life-zamorozhennye-520-g-022d479",
+      "external_id": "46304131",
+      "name": "Сырники Fine Life замороженные 520 г",
+      "price_line": "389,00 ₽ за 520 г · Заморозка",
+      "composition": "творог с массовой долей жира 5% (молоко нормализованное, закваска), мука пшеничная хлебопекарная высшего сорта, сахар, ароматизатор ванилин",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Ванилин",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Бездрожжевое",
+        "Вес": "520.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Требуют приготовления",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "2 мес"
+      },
+      "description": "Сырники Fine Life сделаны из натурального творога, не содержат растительных жиров и вредных добавок. Не требуют разморозки, поэтому быстро готовятся двумя способами: 1.Не размораживая, обжарить с двух сторон на малом огне в течение 6-8 минут, не накрывая крышкой. 2. Не размораживая, выложить на разогретую с маслом сковороду, обжарить с двух сторон до золотистой корочки в течение 3 минут, убавить нагрев, накрыть сковороду крышкой и довести до готовности в течение 8-10 минут.",
+      "collections_line": "В подборках Вид упаковки: КартоннаяКалорийность на 100 гр, ккал: 100 - 200Тип продукта: СырникиВес, гр: 501 - 700Бренд: Fine Life",
+      "reviews_summary": {
+        "rating_value": 1,
+        "review_count": 1,
+        "best_rating": 1,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Александр",
+          "date": "2025-05-14",
+          "text": "очень много муки, тяжело называть это сырниками",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2MzA0MTMxL29yaWdpbmFsLzEvMjAyNS0wNC0yNSUyMDA5JTNBMzYlM0EzMi4xNjUzODAlMkIwMCUzQTAwLzQ2MzA0MTMxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/65793-blinchiki-sibirskaya-kollektsiya-handmade-osobaya-selektsiya-s-govyadinoy-limousines-zamorozhennye-400-g-de61b37",
+      "external_id": "65793",
+      "name": "Блинчики Sибирская коллекция Handmade Особая селекция с говядиной Limousineс замороженные 400 г",
+      "price_line": "279,99 ₽ за 400 г · Заморозка",
+      "composition": "Тесто - мука пшеничная высший сорт, вода питьевая, молоко сухое, меланж яичный, масло сливочное, масло подсолнечное высший сорт, сахар, соль, разрыхлитель (гидрокарбонат натрия); начинка - говядина, мясо кур, лук репчатый, масло подсолнечное высший сорт, вода питьевая, мука пшеничная высший сорт, соль, чеснок сушеный, перец черный молотый.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Мясо",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Бездрожжевое",
+        "Вес": "400.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Требуют приготовления",
+        "Количество в упаковке": "5 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Примечание к составу": "Без красителей. Без ГМО и соевых белков.",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После разморозки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут",
+        "Условия хранения 3": "Продукт не подлежит повторному замораживанию."
+      },
+      "description": "Блинчики сделаны из воздушного теста с нежной мясной начинкой. Сытные полуфабрикаты подходят к чаю и ароматному кофе. Идеальны для семейного завтрака и ужина. Начинка для блинчиков приготовлена из отборной нежирной говядины и куриного филе. Чтобы фарш был вкуснее, в него добавляют соль, молотый черный перец и чеснок. Разогревают блины в микроволновке или на сковороде. При обжарке поверхность сковороды смазывают растительным маслом.",
+      "collections_line": "В подборках Вид упаковки: КартоннаяТип продукта: БлиныКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 301 - 400Бренд: Sибирская коллекция",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": null,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Кравцова",
+          "date": "2026-04-14",
+          "text": "Вкусные. Покупаю постоянно.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Евгений",
+          "date": "2026-03-04",
+          "text": "Лучшие полуфабрикатные блины из тех что пробовал",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ксения",
+          "date": "2026-02-22",
+          "text": "Вкусные, сытные и много начинки . Всегда берём",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY1NzkzL29yaWdpbmFsLzEvMjAyNC0xMi0wNiUyMDExJTNBMzklM0EyOC43NDU0MzUlMkIwMCUzQTAwLzY1NzkzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/46424647-blinchiki-ostankino-s-myasom-zamorozhennye-350-g-f982db4",
+      "external_id": "46424647",
+      "name": "Блинчики Останкино с мясом замороженные 350 г",
+      "price_line": "119,00 ₽ за 350 г · Заморозка",
+      "composition": "тесто для блинов: мука пшеничная в/с, вода, молоко сухое обезжиренное, сахар, масло растительное, сухой яичный меланж, соль, разрыхлитель гидрокарбонат натрия. Начинка: свинина, говядина, вода, соевый белок, соль, лук жареный, мука пшеничная, масло пальмовое, животный белок говяжий, петрушка, укроп, растительная клетчатка, специи, ароматизаторы, усилитель вкуса и аромата глутамат натрия, перец черный",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Свинина, Говядина",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Бездрожжевое",
+        "Вес": "350.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Не требуют приготовления",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "4 мес"
+      },
+      "description": "Продукт полностью готов к употреблению. Только разогреть. Помогут быстро утолить голод и не отнимут много времени на приготовление. Они полностью готовы к употреблению и требуют только разогрева. Подавать это сытное вкусное блюдо можно в сочетании со сметаной.",
+      "collections_line": "В подборках Бренд: ОстанкиноВид упаковки: КонтейнерТип продукта: БлиныКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 301 - 400",
+      "reviews_summary": {
+        "rating_value": 3,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2026-02-14",
+          "text": "Супер блинчики, вкусные, тесто нежное, пальчики оближешь, беру часто, спасибо продавцу 👍 рекомендую",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александр",
+          "date": "2025-08-25",
+          "text": "Отличные блинчики.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дарья",
+          "date": "2025-08-24",
+          "text": "Сократили количество блинов в упаковке, теперь их 5. При этом размер блинчиков больше не стал :(",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2NDI0NjQ3L29yaWdpbmFsLzEvMjAyNS0xMC0wMiUyMDA5JTNBMTIlM0E1Ni40NjA4MzYlMkIwMCUzQTAwLzQ2NDI0NjQ3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/47812016-bliny-metro-chef-s-funduchno-shokoladnoy-pastoy-zamorozhennye-320-g",
+      "external_id": "47812016",
+      "name": "Блины METRO Chef с фундучно-шоколадной пастой замороженные 320 г",
+      "price_line": "229,00 ₽ за 320 г · Заморозка",
+      "composition": "тесто: вода питьевая, мука пшеничная хлебопекарная высшего сорта, продукты яичные, молоко сухое цельное, сахар, масло подсолнечное, масло сливочное, соль пищевая; начинка: фундучно-шоколадная паста (ядро ореха фундука обжаренное, какао тертое, сахар тростниковый, какао-масло, эмульгатор лецитин соевый)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Паста ореховая",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Бездрожжевое",
+        "Вес": "320.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Требуют приготовления",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Замороженные блинчики METRO Chef с фундучно-шоколадной пастой это прекрасный вариант сладкого завтрака. Густая начинки с таким знакомым вкусом в сладковатом тесте на сливочном масле. Их легко готовить - замороженные блинчики разогреть в микроволновой печи в течение 1-2 минуты. Время приготовления может меняться в зависимости от используемого типа оборудования и посуды. В одной упаковке пять одинаковых блинчиков",
+      "collections_line": "В подборках Бренд: METRO ChefТип продукта: БлиныВид упаковки: ЛотокКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 301 - 400",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3ODEyMDE2L29yaWdpbmFsLzEvMjAyNS0wOC0xMiUyMDE2JTNBMzYlM0EwMy40NTQ1OTYlMkIwMCUzQTAwLzQ3ODEyMDE2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/65794-blinchiki-sibirskaya-kollektsiya-handmade-s-tvorogom-zamorozhennye-5-sht-400-g-2af6d1c",
+      "external_id": "65794",
+      "name": "Блинчики Sибирская коллекция Handmade с творогом замороженные 5 шт 400 г",
+      "price_line": "409,00 ₽ за 400 г · Заморозка",
+      "composition": "Начинка - творог (нормализованное молоко, закваска), сахар — песок, вода питьевая, ванилин. Тесто — мука пшеничная, вода питьевое, молоко сухое, меланж яичный, масло сливочное, масло растительное, сахар , соль поваренная пищевая, разрыхлитель (гидрокарбонат натрия). Противопоказано для лиц, имеющих аллергическую реакцию или индивидуальную непереносимость к глютену, молочному или яичному белку.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Творог",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Бездрожжевое",
+        "Вес": "400.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Требуют приготовления",
+        "Количество в упаковке": "5 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Примечание к составу": "Без красителей.",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "6,0 мес",
+        "Условия хранения 2": "После разморозки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут",
+        "Условия хранения 3": "Продукт не подлежит повторному замораживанию."
+      },
+      "description": "Блинчики — это настоящая классика. В них простое сочетание начинки и теста нашло свое идеальное воплощение. Sибирская коллекция бережно хранит эту часть кулинарной культуры, собрав воедино самое лучшее: пельмени, вареники, блины, хинкали и манты. Попробуйте домашнюю классику, сделанную с любовью!",
+      "collections_line": "В подборках Вид упаковки: КартоннаяТип продукта: БлиныВес, гр: 301 - 400Бренд: Sибирская коллекцияКалорийность на 100 гр, ккал: 201 - 300",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 20,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2025-12-08",
+          "text": "Товар изменился в худшую сторону. Раньше были вполне достойнве блинчики, иногда брала на завтраа. А теперь начинки практически нет! Развернула блин и взвесила количество творога - 11 грамм. Больше брать не буду!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2025-10-14",
+          "text": "Очень вкусные блинчики,хороший творог, думаю натуральный потому что нет изжоги.Дороговато правда",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дарья",
+          "date": "2024-03-11",
+          "text": "Вкусные, начинки достаточно, чувствуется творог, не приторно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY1Nzk0L29yaWdpbmFsLzEvMjAyNi0wNC0yMSUyMDE1JTNBMjYlM0ExNS4wNzM4MzUlMkIwMCUzQTAwLzY1Nzk0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/93257-blinchiki-sibirskaya-kollektsiya-handmade-s-malinoy-zamorozhennye-400-g-08381b7",
+      "external_id": "93257",
+      "name": "Блинчики Sибирская коллекция Handmade с малиной замороженные 400 г",
+      "price_line": "409,00 ₽ за 400 г · Заморозка",
+      "composition": "Тесто - мука пшеничная высший сорт, вода питьевая, масло сливочное, масло подсолнечное высший сорт, молоко сухое, меланж яичный, сахар, соль, разрыхлитель (гидрокарбонат натрия); начинка - малина свежезамороженная, сахар, ванилин.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Ягоды",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Вес": "400.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Требуют приготовления",
+        "Количество в упаковке": "5 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Примечание к составу": "Без ГМО.",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "6,0 мес",
+        "Условия хранения 2": "После разморозки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут",
+        "Условия хранения 3": "Продукт не подлежит повторному замораживанию."
+      },
+      "description": "Блинчики — это настоящая классика. В них простое сочетание начинки и теста нашло свое идеальное воплощение. Сибирская коллекция бережно хранит эту часть кулинарной культуры, собрав воедино самое лучшее: пельмени, вареники, блины, хинкали и манты. Попробуйте домашнюю классику, сделанную с любовью!",
+      "collections_line": "В подборках Тип продукта: БлиныКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 301 - 400Бренд: Sибирская коллекцияВид упаковки: Картонная",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2026-04-18",
+          "text": "Вкусные блинчики",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Карина",
+          "date": "2025-11-12",
+          "text": "В малину добавили крахмал и стала какая-то склизкая консистенция, которая все портит, сами блины по вкусу пресные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Людмила",
+          "date": "2025-08-14",
+          "text": "Очень вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzkzMjU3L29yaWdpbmFsLzEvMjAyNi0wNC0wNyUyMDE4JTNBMTIlM0E1MC40OTkyODYlMkIwMCUzQTAwLzkzMjU3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20512524-bliny-metro-chef-s-vishney-zamorozhennye-320-g",
+      "external_id": "20512524",
+      "name": "Блины Metro Chef с вишней замороженные 320 г",
+      "price_line": "209,00 ₽ за 320 г · Заморозка",
+      "composition": "Начинка (вишня без косточки быстрозамороженная, сахар, крахмал тапиоковый, вода питьевая); тесто (вода питьевая, мука пшеничная хлебопекарная высшего сорта, меланж яичный, масло сливочное, молоко сухое цельное, сахар, соль пищевая).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Вишня",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Бездрожжевое",
+        "Вес": "320.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Требуют приготовления",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Блинчики с вишней замороженные, 320г – сытный и аппетитный продукт, который придется по душе взрослым и детям. Готовые к употреблению блинчики можно приготовить двумя способами. Первый – разогреть их сковороде, добавив кусочек сливочного масла. Таким образом блинчики приобретут красивую румяную корочку и станут слегка хрустящими. Второй способ – поместить продукт на 1-2 минуты в микроволновую печь. Готовое блюдо отлично сочетается со сметаной и натуральный йогуртом, со сгущенным молоком и джемом, с шоколадной пастой и медом. Сверху блинчики можно украсить свежими фруктами и ягодами. Перед готовкой блинчики не нужно размораживать. Повторное замораживание не рекомендовано. Блинчики отлично справляются с чувством голода и прекрасно восстанавливают силы. Они могут заменить собой завтрак или любой другой прием пищи и стать полноценным перекусом. В умеренном количестве блинчики не навредят фигуре и изредка их можно включать в меню различных диет.",
+      "collections_line": "В подборках Бренд: METRO ChefТип продукта: БлиныКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 301 - 400Вид упаковки: Лоток",
+      "reviews_summary": {
+        "rating_value": 2.6,
+        "review_count": 33,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Екатерина",
+          "date": "2026-04-07",
+          "text": "Просто ужасные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Валентина",
+          "date": "2025-02-18",
+          "text": "Соленый невкусный блин и чуть чуть варенья. Разочарование. Жаль, что не прочла отзывы заранее",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Лина",
+          "date": "2024-07-12",
+          "text": "Очень вкусные блинчики. Не сладкие, со сметаной огонь",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNTEyNTI0L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDglM0EwMi41Njg2ODElMkIwMCUzQTAwLzIwNTEyNTI0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/42366-olad-i-s-pylu-s-zharu-sytnye-domashnie-zamorozhennye-280-g",
+      "external_id": "42366",
+      "name": "Оладьи С пылу с жару Сытные Домашние замороженные 280 г",
+      "price_line": "99,90 ₽ за 280 г · Заморозка",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, вода питьевая, сахар, меланж яичный пастеризованный (продукт яичный), молочная сыворотка, разрыхлитель: гидрокарбонат натрия, соль, регулятор кислотности: кислота лимонная, стабилизатор: ксантановая камедь, масло растительное.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Масло",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Бездрожжевое",
+        "Вес": "280.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Требуют приготовления",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Без ГМО.",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "6,0 мес",
+        "Условия хранения 2": "После разморозки повторно замораживать не рекомендуется"
+      },
+      "description": "Замороженный полуфабрикат российского производства, приготовленный по традиционному домашнему кулинарному рецепту. Блинчики имеют знакомый с детства вкус бабушкиных оладий. Блюдо можно подавать как со сметаной, так и с медом или молоком. В состав продукта входят натуральные ингредиенты высокого качества. Не содержит ГМО.",
+      "collections_line": "В подборках Вид упаковки: ПакетКалорийность на 100 гр, ккал: 201 - 300Бренд: С пылу с жаруТип продукта: ОладьиВес, гр: 201 - 300",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 36,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2025-11-14",
+          "text": "Не вкусные, резиновые.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Карина",
+          "date": "2025-09-16",
+          "text": "Очень вкусные и сразу готовые, только подогреть 🫶🏼",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Валерий",
+          "date": "2025-05-21",
+          "text": "вкусные оладушки, как домашние, моей семьей очень понравились, можно было даже не говорить что они покупные)) В меру сладкие, добавляем к ним варенье или джем, пальчики оближешь.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyMzY2L29yaWdpbmFsLzEvMjAyNi0wNC0yMSUyMDE3JTNBMTMlM0EzNC40NTI1OTklMkIwMCUzQTAwLzQyMzY2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/26920036-syrniki-metro-chef-zamorozhennye-70-g-h-100-sht",
+      "external_id": "26920036",
+      "name": "Сырники Metro Chef замороженные 70 г х 100 шт",
+      "price_line": "3 949,00 ₽ за 7 кг · Заморозка",
+      "composition": "Творог (молоко цельное, молоко обезжиренное, хлористый кальций, молокосвертывающий фермент животного происхождения, закваска прямого внесения), вода питьевая, крупа манная, лимонная кислота, ароматизатор идентичный натуральному ванилин.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Ванилин",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Бездрожжевое",
+        "Вес": "7.0 кг",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Требуют приготовления",
+        "Количество в упаковке": "100 шт",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "при температуре не выше -18°C",
+        "Срок хранения": "6 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefВид упаковки: КонтейнерТип продукта: СырникиВес, гр: Более 5000Калорийность на 100 гр, ккал: 201 - 300",
+      "reviews_summary": {
+        "rating_value": 4.1,
+        "review_count": 10,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2025-09-25",
+          "text": "Прекрасные сырники!!! Разогреваю без масла!!! в сковороде под крышкой или в духовке , получаются супер вкусно и не жирно!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Павел",
+          "date": "2025-09-14",
+          "text": "Отличные сырники",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2025-09-11",
+          "text": "Жирные очень, совсем не такие как в в упаковке по 12 шт",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2OTIwMDM2L29yaWdpbmFsLzEvMjAyNi0wMi0xNiUyMDEzJTNBNTclM0ExMS4yMDMyNzAlMkIwMCUzQTAwLzI2OTIwMDM2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

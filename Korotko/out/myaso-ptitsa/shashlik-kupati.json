@@ -1,0 +1,1452 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/shashlik-kupati",
+    "fetched_at": "2026-05-04T04:08:53.174512+00:00"
+  },
+  "section": {
+    "slug": "myaso-ptitsa",
+    "name": "Мясо, птица"
+  },
+  "category": {
+    "slug": "shashlik-kupati",
+    "name": "Шашлык, купаты",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Мясо, птица",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Шашлык, купаты"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/39059309-kolbaski-blizhnie-gorki-avstriyskie-iz-svininy-ohlazhdennye-400-g",
+      "external_id": "39059309",
+      "name": "Колбаски Ближние Горки Австрийские из свинины охлажденные...",
+      "price_text": "Цена без скидки за 1 шт.269,01 ₽Цена со скидкой за 1 шт.179,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.179,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5MDU5MzA5L29yaWdpbmFsLzEvMjAyNC0xMi0xNyUyMDE0JTNBMDAlM0EzMy43MTQ0MzUlMkIwMCUzQTAwLzM5MDU5MzA5XzEuanBn.avif",
+      "card_text": "Скидка\n-33%\nКолбаски Ближние Горки Австрийские из свинины охлажденные...\n400 г\nЦена без скидки за 1 шт.\n269,01 ₽\nЦена со скидкой за 1 шт.\n179,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/33163037-shashlyk-svinoy-ostankino-ohlazhdennyy-2-kg-b4c33f8",
+      "external_id": "33163037",
+      "name": "Шашлык свиной Останкино охлажденный ~2 кг",
+      "price_text": "Цена без скидки за 1 шт.958,00 ₽Цена со скидкой за 1 шт.758,02 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.758,02 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzMTYzMDM3L29yaWdpbmFsLzEvMjAyNC0wNC0xOVQxMSUzQTI5JTNBMDIuMjc3NzIyJTJCMDAlM0EwMC8zMzE2MzAzN18xLmpwZw==.avif",
+      "card_text": "5\n1\nСкидка\n-21%\nШашлык свиной Останкино охлажденный ~2 кг\n2 000 г\nЦена без скидки за 1 шт.\n958,00 ₽\nЦена со скидкой за 1 шт.\n758,02 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/46281568-shashlyk-iz-file-bedra-indeyki-indilayt-klassicheskiy-ohlazhdyonnyy-800-g-8202159",
+      "external_id": "46281568",
+      "name": "Шашлык из филе бедра индейки Индилайт Классический...",
+      "price_text": "Цена за 1 шт.639,00 ₽",
+      "old_price_text": "Цена за 1 шт.639,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2MjgxNTY4L29yaWdpbmFsLzEvMjAyNi0wNC0yMCUyMDE4JTNBMzQlM0E1NS42NzE2NjYlMkIwMCUzQTAwLzQ2MjgxNTY4XzEuanBn.avif",
+      "card_text": "мало оценок\nШашлык из филе бедра индейки Индилайт Классический...\n800 г\nЦена за 1 шт.\n639,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/247858-burger-govyazhiy-praymbif-layt-ohlazhdennyy-320-g",
+      "external_id": "247858",
+      "name": "Бургер говяжий ПраймБиф Лайт охлажденный 320 г",
+      "price_text": "Цена за 1 шт.389,00 ₽",
+      "old_price_text": "Цена за 1 шт.389,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0Nzg1OC9vcmlnaW5hbC8xLzIwMjUtMTEtMjYlMjAxMiUzQTE2JTNBNDYuMDMxNzYwJTJCMDAlM0EwMC8yNDc4NThfMS5qcGc=.avif",
+      "card_text": "5\n4\nБургер говяжий ПраймБиф Лайт охлажденный 320 г\n320 г\nЦена за 1 шт.\n389,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/150382-burger-iz-mramornoy-govyadiny-praymbif-ohlazhdennyy-390-g",
+      "external_id": "150382",
+      "name": "Бургер из мраморной говядины ПраймБиф охлажденный 390 г",
+      "price_text": "Цена за 1 шт.449,00 ₽",
+      "old_price_text": "Цена за 1 шт.449,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDM4Mi9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E0MiUzQTEwLjQxNjMzMiUyQjAwJTNBMDAvMTUwMzgyXzEuanBn.avif",
+      "card_text": "4,8\n14\nБургер из мраморной говядины ПраймБиф охлажденный 390 г\n390 г\nЦена за 1 шт.\n449,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/45918955-kupaty-blizhnie-gorki-gril-iz-svininy-ohlazhdennye-400-g-7b1f115",
+      "external_id": "45918955",
+      "name": "Купаты Ближние Горки гриль из свинины охлажденные 400 г",
+      "price_text": "Цена без скидки за 1 шт.299,00 ₽Цена со скидкой за 1 шт.159,01 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.159,01 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ1OTE4OTU1L29yaWdpbmFsLzEvMjAyNS0wNS0wNiUyMDExJTNBMDElM0EwNC4wMjc3OTUlMkIwMCUzQTAwLzQ1OTE4OTU1XzEuanBn.avif",
+      "card_text": "мало оценок\nСкидка\n-47%\nКупаты Ближние Горки гриль из свинины охлажденные 400 г\n400 г\nЦена без скидки за 1 шт.\n299,00 ₽\nЦена со скидкой за 1 шт.\n159,01 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15100-kupaty-myasnye-ostankino-assorti-ohlazhdennye-1-28-kg-669f184",
+      "external_id": "15100",
+      "name": "Купаты мясные Останкино ассорти охлажденные ~1,28 кг",
+      "price_text": "Цена без скидки за 1 шт.907,53 ₽Цена со скидкой за 1 шт.715,52 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.715,52 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MTAwL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQyJTNBMjQuNDYwMjYxJTJCMDAlM0EwMC8xNTEwMF8xLmpwZw==.avif",
+      "card_text": "4,5\n31\nСкидка\n-21%\nКупаты мясные Останкино ассорти охлажденные ~1,28 кг\n1 280 г\nЦена без скидки за 1 шт.\n907,53 ₽\nЦена со скидкой за 1 шт.\n715,52 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/46304028-grudinka-telyach-ya-na-kosti-metro-chef-ohlazhdyonnaya-800-g-0c9aa78",
+      "external_id": "46304028",
+      "name": "Грудинка телячья на кости METRO Chef охлаждённая ~800 г",
+      "price_text": "Цена за 1 шт.896,80 ₽",
+      "old_price_text": "Цена за 1 шт.896,80 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2MzA0MDI4L29yaWdpbmFsLzEvMjAyNS0wNC0yNSUyMDEzJTNBMTIlM0E0MS4xNDcwMjclMkIwMCUzQTAwLzQ2MzA0MDI4XzEuanBn.avif",
+      "card_text": "мало оценок\nГрудинка телячья на кости METRO Chef охлаждённая ~800 г\n800 г\nЦена за 1 шт.\n896,80 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/105669-kolbaski-svino-govyazh-i-miratorg-dlya-grilya-ohlazhdennye-400-g-2ec6ed5",
+      "external_id": "105669",
+      "name": "Колбаски свино-говяжьи Мираторг для гриля охлажденные 400 г",
+      "price_text": "Цена без скидки за 1 шт.249,00 ₽Цена со скидкой за 1 шт.199,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.199,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwNTY2OS9vcmlnaW5hbC8xLzIwMjYtMDQtMjMlMjAxMSUzQTM4JTNBMDYuNTA5NjgxJTJCMDAlM0EwMC8xMDU2NjlfMS5qcGc=.avif",
+      "card_text": "4,8\n7\nСкидка\n-20%\nКолбаски свино-говяжьи Мираторг для гриля охлажденные 400 г\n400 г\nЦена без скидки за 1 шт.\n249,00 ₽\nЦена со скидкой за 1 шт.\n199,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/106322-kolbaski-svinye-blizhnie-gorki-chevapchichi-ohlazhdennye-300-g",
+      "external_id": "106322",
+      "name": "Колбаски свиные Ближние Горки Чевапчичи охлажденные 300 г",
+      "price_text": "Цена без скидки за 1 шт.249,00 ₽Цена со скидкой за 1 шт.139,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.139,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwNjMyMi9vcmlnaW5hbC8xLzIwMjYtMDMtMjUlMjAxMyUzQTM0JTNBNTguNjgyNjExJTJCMDAlM0EwMC8xMDYzMjJfMS5qcGc=.avif",
+      "card_text": "4,4\n7\nСкидка\n-44%\nКолбаски свиные Ближние Горки Чевапчичи охлажденные 300 г\n300 г\nЦена без скидки за 1 шт.\n249,00 ₽\nЦена со скидкой за 1 шт.\n139,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/347604-kolbaski-kurinye-petruha-master-bavarskie-ohlazhdennye-600-g-80ce9ad",
+      "external_id": "347604",
+      "name": "Колбаски куриные Петруха мастер Баварские охлажденные 600 г",
+      "price_text": "Цена без скидки за 1 шт.239,00 ₽Цена со скидкой за 1 шт.215,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.215,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0NzYwNC9vcmlnaW5hbC8xLzIwMjUtMDQtMDklMjAxMCUzQTUyJTNBNTAuNjI0MDkwJTJCMDAlM0EwMC8zNDc2MDRfMS5qcGc=.avif",
+      "card_text": "4,7\n23\nСкидка\n-10%\nКолбаски куриные Петруха мастер Баварские охлажденные 600 г\n600 г\nЦена без скидки за 1 шт.\n239,00 ₽\nЦена со скидкой за 1 шт.\n215,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19858688-kolbaski-cherkizovo-bavarskie-i-chorizo-ohlazhdennye-540-g",
+      "external_id": "19858688",
+      "name": "Колбаски Черкизово Баварские и Чоризо охлажденные 540 г",
+      "price_text": "Цена без скидки за 1 шт.365,00 ₽Цена со скидкой за 1 шт.289,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.289,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5ODU4Njg4L29yaWdpbmFsLzEvMjAyNS0xMS0wMSUyMDA4JTNBNDclM0EwNi44MzAwNDElMkIwMCUzQTAwLzE5ODU4Njg4XzEuanBn.avif",
+      "card_text": "4,8\n11\nСкидка\n-21%\nКолбаски Черкизово Баварские и Чоризо охлажденные 540 г\n540 г\nЦена без скидки за 1 шт.\n365,00 ₽\nЦена со скидкой за 1 шт.\n289,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/60862-chevapchichi-iz-mramornoy-govyadiny-miratorg-black-angus-ohlazhdennye-300-g-c8202b9",
+      "external_id": "60862",
+      "name": "Чевапчичи из мраморной говядины Мираторг Black Angus...",
+      "price_text": "Цена без скидки за 1 шт.269,02 ₽Цена со скидкой за 1 шт.219,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.219,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzYwODYyL29yaWdpbmFsLzEvMjAyNS0wNi0yNyUyMDA5JTNBMjUlM0EwMS44OTIyNjIlMkIwMCUzQTAwLzYwODYyXzEuanBn.avif",
+      "card_text": "3,7\n21\nСкидка\n-19%\nЧевапчичи из мраморной говядины Мираторг Black Angus...\n300 г\nЦена без скидки за 1 шт.\n269,02 ₽\nЦена со скидкой за 1 шт.\n219,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/23762926-kolbaski-iz-indeyki-pava-pava-dlya-zharki-ohlazhdennye-400-g",
+      "external_id": "23762926",
+      "name": "Колбаски из индейки Пава-Пава для жарки охлажденные 400 г",
+      "price_text": "Цена без скидки за 1 шт.329,00 ₽Цена со скидкой за 1 шт.259,01 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.259,01 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzNzYyOTI2L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQ2JTNBMjkuNTM4NDQxJTJCMDAlM0EwMC8yMzc2MjkyNl8xLmpwZw==.avif",
+      "card_text": "3,9\n5\nСкидка\n-21%\nКолбаски из индейки Пава-Пава для жарки охлажденные 400 г\n400 г\nЦена без скидки за 1 шт.\n329,00 ₽\nЦена со скидкой за 1 шт.\n259,01 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/128497-steyk-tender-pork-miratorg-mramornyy-iz-sheyki-svinoy-ohlazhdennyy-280-g",
+      "external_id": "128497",
+      "name": "Стейк Tender Pork Мираторг Мраморный из шейки свиной...",
+      "price_text": "Цена без скидки за 1 шт.225,02 ₽Цена со скидкой за 1 шт.199,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.199,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyODQ5Ny9vcmlnaW5hbC8xLzIwMjUtMDYtMjclMjAwOSUzQTI1JTNBMDQuMzkxNzgxJTJCMDAlM0EwMC8xMjg0OTdfMS5qcGc=.avif",
+      "card_text": "4,2\n20\nСкидка\n-12%\nСтейк Tender Pork Мираторг Мраморный из шейки свиной...\n280 г\nЦена без скидки за 1 шт.\n225,02 ₽\nЦена со скидкой за 1 шт.\n199,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15152-kupaty-svinye-ostankino-nyurnbergskie-ohlazhdennye-400-g-9ea0658",
+      "external_id": "15152",
+      "name": "Купаты свиные Останкино Нюрнбергские охлажденные 400 г",
+      "price_text": "Цена без скидки за 1 шт.289,00 ₽Цена со скидкой за 1 шт.229,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.229,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MTUyL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQyJTNBMjguNTY4ODEzJTJCMDAlM0EwMC8xNTE1Ml8xLmpwZw==.avif",
+      "card_text": "4,1\n6\nСкидка\n-21%\nКупаты свиные Останкино Нюрнбергские охлажденные 400 г\n400 г\nЦена без скидки за 1 шт.\n289,00 ₽\nЦена со скидкой за 1 шт.\n229,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/33430756-kolbaski-kurinye-troekurovo-gril-ohlazhdennye-380-g",
+      "external_id": "33430756",
+      "name": "Колбаски куриные Троекурово Гриль охлажденные 380 г",
+      "price_text": "Цена без скидки за 1 шт.179,00 ₽Цена со скидкой за 1 шт.149,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.149,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzNDMwNzU2L29yaWdpbmFsLzEvMjAyNi0wNC0wNyUyMDE1JTNBMjglM0EzMi42NTAzOTglMkIwMCUzQTAwLzMzNDMwNzU2XzEuanBn.jpg",
+      "card_text": "Скидка\n-17%\nКолбаски куриные Троекурово Гриль охлажденные 380 г\n380 г\nЦена без скидки за 1 шт.\n179,00 ₽\nЦена со скидкой за 1 шт.\n149,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/56865-steyk-govyazhiy-miratorg-striployn-ohlazhdennyy-320-g-0a18753",
+      "external_id": "56865",
+      "name": "Стейк говяжий Мираторг Стриплойн охлажденный 320 г",
+      "price_text": "Цена без скидки за 1 шт.909,00 ₽Цена со скидкой за 1 шт.819,01 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.819,01 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU2ODY1L29yaWdpbmFsLzEvMjAyNi0wMy0yNSUyMDE0JTNBMjYlM0EyMi4zNTIzNjYlMkIwMCUzQTAwLzU2ODY1XzEuanBn.jpg",
+      "card_text": "4,4\n31\nСкидка\n-10%\nСтейк говяжий Мираторг Стриплойн охлажденный 320 г\n320 г\nЦена без скидки за 1 шт.\n909,00 ₽\nЦена со скидкой за 1 шт.\n819,01 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20667822-shashlyk-iz-grudki-indeyki-indilayt-s-tsedroy-limona-ohlazhdennyy-1-kg",
+      "external_id": "20667822",
+      "name": "Шашлык из грудки индейки Индилайт с цедрой лимона...",
+      "price_text": "Цена без скидки за 1 шт.659,00 ₽Цена со скидкой за 1 шт.559,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.559,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNjY3ODIyL29yaWdpbmFsLzEvMjAyMi0wOS0xNlQxMyUzQTI3JTNBMTIuMzUxMDAwJTJCMDAlM0EwMC8yMDY2NzgyMl8xLmpwZw==.jpg",
+      "card_text": "5\n5\nСкидка\n-15%\nШашлык из грудки индейки Индилайт с цедрой лимона...\n1 000 г\nЦена без скидки за 1 шт.\n659,00 ₽\nЦена со скидкой за 1 шт.\n559,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/46313144-kebabchichi-iz-govyadiny-i-yagnyatiny-miratorg-ohlazhdyonnye-300-g",
+      "external_id": "46313144",
+      "name": "Кебабчичи из говядины и ягнятины Мираторг охлаждённые 300 г",
+      "price_text": "Цена без скидки за 1 шт.349,00 ₽Цена со скидкой за 1 шт.259,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.259,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2MzEzMTQ0L29yaWdpbmFsLzEvMjAyNi0wNC0yNyUyMDE3JTNBMTclM0EzMC4xMDM5NTYlMkIwMCUzQTAwLzQ2MzEzMTQ0XzEuanBn.jpg",
+      "card_text": "Скидка\n-26%\nКебабчичи из говядины и ягнятины Мираторг охлаждённые 300 г\n300 г\nЦена без скидки за 1 шт.\n349,00 ₽\nЦена со скидкой за 1 шт.\n259,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/39059309-kolbaski-blizhnie-gorki-avstriyskie-iz-svininy-ohlazhdennye-400-g",
+      "external_id": "39059309",
+      "name": "Колбаски Ближние Горки Австрийские из свинины охлажденные 400 г",
+      "price_line": "0,00 ₽ за 400 г",
+      "composition": "свинина, вода, лук репчатый, соль, пряности и их экстракты, чеснок, регуляторы кислотности ацетат натрия, цитрат натрия 3-замещенный, трифосфат натрия 5-замещенный, декстроза, усилитель вкуса и аромата Е621, экстракт дрожжей, масло растительное подсолнечное, антиокислители аскорбат натрия, аскорбиновая кислота, изоаскорбат натрия, лимонная кислота, ароматизатор, мальтодекстрин, концентрат лимонный сок лимона, консервант пиросульфит натрия, загуститель альгинат натрия",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Колбаски",
+        "Вид мяса": "Свинина",
+        "Режим хранения": "Охлажденные",
+        "Вес": "400.0 г",
+        "Вид упаковки": "Вакуумная упаковка",
+        "Условия хранения": "при температуре от 0°C до +4°C",
+        "Срок хранения": "15 сут"
+      },
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5MDU5MzA5L29yaWdpbmFsLzEvMjAyNC0xMi0xNyUyMDE0JTNBMDAlM0EzMy43MTQ0MzUlMkIwMCUzQTAwLzM5MDU5MzA5XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/33163037-shashlyk-svinoy-ostankino-ohlazhdennyy-2-kg-b4c33f8",
+      "external_id": "33163037",
+      "name": "Шашлык свиной Останкино охлажденный ~2 кг",
+      "price_line": "758,02 ₽ за 2 000 г",
+      "composition": "свинина, вода, лук, соль, комплексные пищевые добавки (регуляторы кислотности: Е450(i), E262(i, ii), E331(iii); стабилизаторы: Е407, Е415; антиокислители: Е316, Е330; сахар); перец черный молотый",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Шашлык",
+        "Вид мяса": "Свинина",
+        "Режим хранения": "Охлажденные",
+        "Вес": "2000.0 г",
+        "Обработка": "В маринаде",
+        "Вид упаковки": "Ведро",
+        "Условия хранения": "при температуре от +2°С до +6°С",
+        "Срок хранения": "12 сут"
+      },
+      "description": "Шашлык Останкино из свинины охлажденный замаринован с луком и черным перцем. Шашлык можно обжарить на гриле, шампурах или мангале. Мясо получается сочным и очень ароматным после приготовления. Идеальный вариант для вкусного ужина в компании друзей на открытом воздухе.",
+      "collections_line": "В подборках Режим хранения: В холодильникеВид полуфабриката: ШашлыкБренд: ОстанкиноКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 1501 - 2000Вид мяса: СвининаВид упаковки: Ведро",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2024-07-06",
+          "text": "Классный, вкусный. Одно мясо, не надо обрезать. Куски большие, разрезаю на 2-3 части",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzMTYzMDM3L29yaWdpbmFsLzEvMjAyNC0wNC0xOVQxMSUzQTI5JTNBMDIuMjc3NzIyJTJCMDAlM0EwMC8zMzE2MzAzN18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/46281568-shashlyk-iz-file-bedra-indeyki-indilayt-klassicheskiy-ohlazhdyonnyy-800-g-8202159",
+      "external_id": "46281568",
+      "name": "Шашлык из филе бедра индейки Индилайт Классический охлаждённый 800 г",
+      "price_line": "589,99 ₽ за 800 г",
+      "composition": "филе бедра индейки, маринад (вода, соль, томатный порошок, паприка, лук, чеснок, томаты сушёные измельченные, сахар, орегано, чабер, перец чёрный, перец чили, гороховые волокна, пшеничные волокна, крахмал картофельный, псиллиум, глюкоза, перец чёрный, горчичное семя, кориандр, перец красный, масло подсолнечное)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Шашлык",
+        "Вид мяса": "Индейка",
+        "Режим хранения": "Охлажденные",
+        "Вес": "800.0 г",
+        "Обработка": "В маринаде",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "при температуре от -1°С до +2°С",
+        "Срок хранения": "15 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 100 - 200Вес, гр: 701 - 1000Вид полуфабриката: ШашлыкВид упаковки: Дой-пакВид мяса: ИндейкаРежим хранения: В холодильникеБренд: Индилайт",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2MjgxNTY4L29yaWdpbmFsLzEvMjAyNi0wNC0yMCUyMDE4JTNBMzQlM0E1NS42NzE2NjYlMkIwMCUzQTAwLzQ2MjgxNTY4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/247858-burger-govyazhiy-praymbif-layt-ohlazhdennyy-320-g",
+      "external_id": "247858",
+      "name": "Бургер говяжий ПраймБиф Лайт охлажденный 320 г",
+      "price_line": "409,00 ₽ за 320 г",
+      "composition": "котлетное мясо из мраморной говядины",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Бургер",
+        "Вид мяса": "Говядина",
+        "Режим хранения": "Охлажденные",
+        "Вес": "320.0 г",
+        "Обработка": "Рубленые",
+        "Вид упаковки": "Вакуумная упаковка",
+        "Условия хранения": "при температуре не выше +5°С",
+        "Срок хранения": "20 сут"
+      },
+      "description": "Приготовленный на сковороде или гриле бургер стейк из мраморной говядины ПраймБиф обладают превосходным насыщенным вкусом, приятным послевкусием и насыщенным мясным ароматом, а так же содержит в себе ряд полезных витаминов и минералов.",
+      "collections_line": "В подборках Бренд: ПраймБифВид упаковки: ВакуумнаяВес, гр: 301 - 400Вид мяса: ГовядинаРежим хранения: В холодильникеВид полуфабриката: БургерКалорийность на 100 гр, ккал: 201 - 300",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2026-04-10",
+          "text": "Фарш хороший, сочный, не жирный. Но стало попадаться больше твердых фрагментов. Раньше лучше был.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дарья",
+          "date": "2026-03-27",
+          "text": "Самый вкусный и сочнейший бургер! Без соли и других добавок как у других производителей - это тоже плюс!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2026-01-21",
+          "text": "Часто берем для бургеров и просто так котлетой. Качество всегда на высоте, а в составе только говядина",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0Nzg1OC9vcmlnaW5hbC8xLzIwMjUtMTEtMjYlMjAxMiUzQTE2JTNBNDYuMDMxNzYwJTJCMDAlM0EwMC8yNDc4NThfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/150382-burger-iz-mramornoy-govyadiny-praymbif-ohlazhdennyy-390-g",
+      "external_id": "150382",
+      "name": "Бургер из мраморной говядины ПраймБиф охлажденный 390 г",
+      "price_line": "449,00 ₽ за 390 г",
+      "composition": "Говядина мраморная.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Бургер",
+        "Вид мяса": "Говядина",
+        "Режим хранения": "Охлажденные",
+        "Вес": "390.0 г",
+        "Обработка": "Рубленые",
+        "Вид упаковки": "Защитная атмосфера",
+        "Условия хранения": "При температуре от 0°С до +4°С",
+        "Срок хранения": "10 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от 0°C до +6°C",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Праймбиф — это премиальный бренд продукции из мяса черных ангусов, в основе которого лежит особый подход к генетике, откорму и выращиванию животных в самых экологически чистых регионах России.",
+      "collections_line": "В подборках Вид упаковки: Защитная атмосфераРежим хранения: В холодильникеВид полуфабриката: БургерБренд: ПраймБифКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 301 - 400Вид мяса: Говядина",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 14,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2026-04-17",
+          "text": "Все хорошо. Вкусно! Но стали попадаться крупные куски. Оценку не снижают, но обратите внимание производителя.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Вячеслав",
+          "date": "2025-09-10",
+          "text": "Вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2025-04-26",
+          "text": "Не очень похоже на бургер",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDM4Mi9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E0MiUzQTEwLjQxNjMzMiUyQjAwJTNBMDAvMTUwMzgyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/45918955-kupaty-blizhnie-gorki-gril-iz-svininy-ohlazhdennye-400-g-7b1f115",
+      "external_id": "45918955",
+      "name": "Купаты Ближние Горки гриль из свинины охлажденные 400 г",
+      "price_line": "159,01 ₽ за 400 г",
+      "composition": "Свинина, вода, лук репчатый, соль, пряности и экстракты, пищевые волокна (пшеничные), загуститель (дикрахмалфосфат), антиокислитель – аскорбиновая кислота, регулятор кислотности (трифосфат натрия), сельдерей, горчица, чеснок, декстроза, экстракт дрожжей, усилитель вкуса и аромата – глутамат натрия",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Купаты",
+        "Вид мяса": "Свинина",
+        "Режим хранения": "Охлажденные",
+        "Вес": "400.0 г",
+        "Обработка": "В специях",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "при температуре не ниже и не выше +4°С",
+        "Срок хранения": "15 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: ЛотокБренд: Ближние ГоркиКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 301 - 400Вид мяса: СвининаРежим хранения: В холодильникеВид полуфабриката: Купаты",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ1OTE4OTU1L29yaWdpbmFsLzEvMjAyNS0wNS0wNiUyMDExJTNBMDElM0EwNC4wMjc3OTUlMkIwMCUzQTAwLzQ1OTE4OTU1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15100-kupaty-myasnye-ostankino-assorti-ohlazhdennye-1-28-kg-669f184",
+      "external_id": "15100",
+      "name": "Купаты мясные Останкино ассорти охлажденные ~1,28 кг",
+      "price_line": "715,52 ₽ за 1 280 г",
+      "composition": "Купаты Московские: свинина, животный белок, соль, комплексная пищевая добавка (пряности, сахар, горчица, усилитель вкуса и аромата Е621, ароматизаторы). Купаты Нюрнбергские: свинина, соль, комплексная пищевая добавка (пряности,усилитель вкуса и аромата Е621, антиокислитель аскорбиновая кислота); сахар. Колбаски-гриль Мясной микс с говядиной: свинина, говядина, животный белок, соль, комплексная пищевая добавка (сахар, пряности и экстракты пряностей, антиокислитель аскорбиновая кислота).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Купаты",
+        "Вид мяса": "Говядина, Свинина",
+        "Режим хранения": "Охлажденные",
+        "Вес": "1280.0 г",
+        "Обработка": "Рубленые",
+        "Вид упаковки": "Лоток",
+        "Примечание к составу": "Без ГМО.",
+        "Условия хранения": "При температуре от +2°С до +4°С",
+        "Срок хранения": "11 сут",
+        "Условия хранения 2": "При температуре от 0°С до +6°С",
+        "Срок хранения 2": "12 ч"
+      },
+      "description": "Останкинский мясоперерабатывающий комбинат — ведущий производитель продуктов мясопереработки и полуфабрикатов в центральной России. Останкино придерживается международных стандартов в производстве продукции, которая благодаря своему качеству, натуральности и вкусу пользуется признанием среди покупателей.",
+      "collections_line": "В подборках Бренд: ОстанкиноВид мяса: СвининаВид упаковки: ЛотокКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 1001 - 1500Режим хранения: В холодильникеВид полуфабриката: Купаты",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 31,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Светлана",
+          "date": "2026-03-20",
+          "text": "Колбаски очень понравились",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александр",
+          "date": "2025-05-24",
+          "text": "Сильно снизилось качество. Красных колбасок не было, только розовые.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2025-03-02",
+          "text": "Вкусные.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MTAwL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQyJTNBMjQuNDYwMjYxJTJCMDAlM0EwMC8xNTEwMF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/46304028-grudinka-telyach-ya-na-kosti-metro-chef-ohlazhdyonnaya-800-g-0c9aa78",
+      "external_id": "46304028",
+      "name": "Грудинка телячья на кости METRO Chef охлаждённая ~800 г",
+      "price_line": "896,80 ₽ за 800 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид мяса": "Телятина",
+        "Часть туши": "Грудинка",
+        "Структура": "На кости",
+        "Вес": "800.0 г",
+        "Режим хранения": "Охлажденные",
+        "Вид упаковки": "Вакуумная упаковка",
+        "Условия хранения": "при температуре от +2°C до +6°C",
+        "Срок хранения": "5 сут"
+      },
+      "description": "Грудинка на кости METRO Chef это куски массой до 200г, полученные при распиливании грудинно-реберного отруба с хрящами без грудной кости, упакованные в лоток с газовой атмосферой. Идеально подойдёт для запекания в духовке со специями.",
+      "collections_line": "В подборках Бренд: METRO ChefВид упаковки: ВакуумнаяКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 701 - 1000Вид мяса: Телятина",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2MzA0MDI4L29yaWdpbmFsLzEvMjAyNS0wNC0yNSUyMDEzJTNBMTIlM0E0MS4xNDcwMjclMkIwMCUzQTAwLzQ2MzA0MDI4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Шашлык, купаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/105669-kolbaski-svino-govyazh-i-miratorg-dlya-grilya-ohlazhdennye-400-g-2ec6ed5",
+      "external_id": "105669",
+      "name": "Колбаски свино-говяжьи Мираторг для гриля охлажденные 400 г",
+      "price_line": "199,00 ₽ за 400 г",
+      "composition": "Свинина, говядина, вода питьевая, уксус столовый пищевой, соль поваренная пищевая, натуральные специи и экстракты специй: чеснок, перец черный, перец белый, лук, майоран, кориандр, тмин, усилитель вкуса глутамат натрия, дрожжевой экстракт, сахар, регуляторы кислотности: глюконат натрия (Е576), карбонат натрия (Е500i).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Колбаски",
+        "Вид мяса": "Говядина, Свинина",
+        "Режим хранения": "Охлажденные",
+        "Вес": "400.0 г",
+        "Обработка": "Рубленые",
+        "Вид упаковки": "Лоток",
+        "Примечание к составу": "Без ГМО.",
+        "Условия хранения": "При температуре от -1°C до +4°C",
+        "Срок хранения": "15 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре +4(±2)°С"
+      },
+      "description": "Колбаски приготовлены без искусственных добавок и усилителей вкуса. Фарш из охлажденной свинины и говядины приправлен натуральными пряностями — черным и красным перцем, сушеным луком и чесноком. Колбаски довольно жирные, поэтому получаются очень сочными.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 301 - 400Режим хранения: В холодильникеВид полуфабриката: КолбаскиВид упаковки: ЛотокВес, гр: 301 - 400Вид мяса: СвининаБренд: Мираторг",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Анастасия",
+          "date": "2026-02-12",
+          "text": "Не ем обычно такие штуки, из за хрящей и жира. А эти прям вкусные, внутри мясо.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2025-02-21",
+          "text": "Вкусные колбаски, не жирные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Иван",
+          "date": "2025-01-14",
+          "text": "Супер качество👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwNTY2OS9vcmlnaW5hbC8xLzIwMjYtMDQtMjMlMjAxMSUzQTM4JTNBMDYuNTA5NjgxJTJCMDAlM0EwMC8xMDU2NjlfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/106322-kolbaski-svinye-blizhnie-gorki-chevapchichi-ohlazhdennye-300-g",
+      "external_id": "106322",
+      "name": "Колбаски свиные Ближние Горки Чевапчичи охлажденные 300 г",
+      "price_line": "139,00 ₽ за 300 г",
+      "composition": "Свинина, вода, лук репчатый, соль, белок животный (свиной), пищевые волокна (пшеничные), петрушка, паприка, концентрат свекольный, стабилизаторы – фосфаты пищевые (пирофосфат натрия, трифосфат натрия), декстроза, антиокислители – аскорбиновая кислота, аскорбат натрия, регулятор кислотности – ацетат натрия, цитрат натрия, экстракты пряностей, ароматизатор Говядина, экстракт дрожжей, усилитель вкуса и аромата – глутамат натрия.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Колбаски",
+        "Вид мяса": "Свинина",
+        "Режим хранения": "Охлажденные",
+        "Вес": "300.0 г",
+        "Обработка": "Рубленые",
+        "Вид упаковки": "Лоток",
+        "Примечание к составу": "Без ГМО.",
+        "Условия хранения": "При температуре от 0°С до +4°С",
+        "Срок хранения": "15 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "12 ч"
+      },
+      "description": "Ближние Горки — это высококачественный продукт, который проходит многоэтапный контроль и соответствует высочайшим требованиям к экологичности, безопасности и санитарному состоянию. При приготовлении нашей продукции мы придерживаемся фермерских традиций. Продукция Ближние Горки — эко мясо для здорового питания.",
+      "collections_line": "В подборках Бренд: Ближние ГоркиВид упаковки: ЛотокКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 201 - 300Вид полуфабриката: КолбаскиВид мяса: СвининаРежим хранения: В холодильнике",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Михаил",
+          "date": "2026-04-18",
+          "text": "Съедобно. Но котлеты лучше😃",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2025-08-27",
+          "text": "Вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Лариса",
+          "date": "2024-04-03",
+          "text": "Не ожидала даже, что они такие вкусные!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwNjMyMi9vcmlnaW5hbC8xLzIwMjYtMDMtMjUlMjAxMyUzQTM0JTNBNTguNjgyNjExJTJCMDAlM0EwMC8xMDYzMjJfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/347604-kolbaski-kurinye-petruha-master-bavarskie-ohlazhdennye-600-g-80ce9ad",
+      "external_id": "347604",
+      "name": "Колбаски куриные Петруха мастер Баварские охлажденные 600 г",
+      "price_line": "0,00 ₽ за 600 г",
+      "composition": "Малое филе тушки цыплят-бройлеров, кожа цыплят-бройлеров, мякоть бедра бескостная цыпленка-бройлера, вода питьевая, соль поваренная пищевая выварочная экстра йодированная (соль пищевая, йодат калия, агент антислеживающий Е536), комплексная пищевая добавка (пряности (чеснок, перец черный, перец душистый, лук), соль, усилитель вкуса и аромата Е621, сахар, декстроза, экстракты пряностей), комплексная пищевая добавка (соль, петрушка, базилик, лук, усилитель вкуса и аромата Е621, специи, декстроза, частично отвержденный растительный жир, порошок карри, регулятор кислотности Е330, пряности (кориандр, перец черный, чеснок)), комплексная пищевая добавка (лактат натрия – агент влагоудерживающий, ацетат натрия – консервант, диацетат натрия – консервант).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Колбаски",
+        "Вид мяса": "Курица",
+        "Режим хранения": "Охлажденные",
+        "Вес": "600.0 г",
+        "Обработка": "Рубленые",
+        "Вид упаковки": "Лоток",
+        "Примечание к составу": "Возможно наличие компонентов, используемых в производстве: горчицы, сельдерея, молока, злаков, содержащих глютен, и продуктов их переработки.",
+        "Условия хранения": "При температуре от 0°C до +4°C",
+        "Срок хранения": "10,0 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от 0°С до +4°С",
+        "Срок хранения 2": "72 ч"
+      },
+      "description": "Колбаски Петруха Мастер изготовлены из кусочков филе и мякоти бедра. Колбаски Петруха Мастер идеально подходят для домашней кухни круглый год! Сковорода, мультиварка или духовка — подробные инструкции написаны на обороте этикетки. Легко и быстро для вкусного ужина!",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0NzYwNC9vcmlnaW5hbC8xLzIwMjUtMDQtMDklMjAxMCUzQTUyJTNBNTAuNjI0MDkwJTJCMDAlM0EwMC8zNDc2MDRfMS5qcGc="
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19858688-kolbaski-cherkizovo-bavarskie-i-chorizo-ohlazhdennye-540-g",
+      "external_id": "19858688",
+      "name": "Колбаски Черкизово Баварские и Чоризо охлажденные 540 г",
+      "price_line": "0,00 ₽ за 540 г",
+      "composition": "Свинина, вода, соль, лук, чеснок, горчица, паприка, петрушка, чили, черный перец, имбирь, натуральные ароматизаторы, сахар, мальтодекстрин, усилитель вкуса и аромата (глутамат натрия 1-замещенный), регуляторы кислотности (лимонная кислота, трифосфаты, ацетаты и цитраты натрия), загустители (гуаровая и ксантановая камедь), пищевые волокна, глюкоза, экстракты пряностей, дрожжевой экстракт, антиокислитель (аскорбат натрия), сок лимона, консервант (пиросульфит натрия).Колбаски Чоризо. Свинина, вода, соль, пряности и их экстракты, мальтодекстрин, глюкоза, усилитель вкуса и аромата (глутамат натрия 1-замещенный), антиокислители (аскорбиновая и лимонная кислота, аскорбат натрия), краситель (экстракт паприки, капсантин, капсорубин), ароматизаторы, дрожжевой экстракт, пищевые волокна, регуляторы кислотности (трифосфаты, ацетаты и цитраты натрия), стабилизаторы (пирофосфаты), сок лимона, консервант (пиросульфит натрия).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Колбаски",
+        "Вид мяса": "Свинина",
+        "Режим хранения": "Охлажденные",
+        "Вес": "540.0 г",
+        "Обработка": "Рубленые",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "При температуре от +2°C до +6°C",
+        "Срок хранения": "25 сут"
+      },
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5ODU4Njg4L29yaWdpbmFsLzEvMjAyNS0xMS0wMSUyMDA4JTNBNDclM0EwNi44MzAwNDElMkIwMCUzQTAwLzE5ODU4Njg4XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/60862-chevapchichi-iz-mramornoy-govyadiny-miratorg-black-angus-ohlazhdennye-300-g-c8202b9",
+      "external_id": "60862",
+      "name": "Чевапчичи из мраморной говядины Мираторг Black Angus охлажденные 300 г",
+      "price_line": "219,00 ₽ за 300 г",
+      "composition": "Говядина, вода, поваренная соль, декстроза, специи, лук, чеснок, паприка, сухари панировочные из хлебных сухарей высшего сорти (крошка сухарная), стабилизатор К331, Е450, Е452, регулятор кислотности Е500, Е451, загуститель Е415. На территории предприятия используются: мясо цыпленка-бройлера, ягнятина, сельдерей, горчица и продукты переработки, в связи с чем продукт может содержать их следы.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Чевапчичи",
+        "Вид мяса": "Говядина",
+        "Режим хранения": "Охлажденные",
+        "Вес": "300.0 г",
+        "Обработка": "Рубленые",
+        "Вид упаковки": "Газонаполненная упаковка",
+        "Условия хранения": "При температуре от -1,5°С до +4°С",
+        "Срок хранения": "12,0 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от 0°С до +4°С",
+        "Срок хранения 2": "2 сут"
+      },
+      "description": "Чевапчичи из мраморной говядины — сочные балканские колбаски с репчатым луком и душистыми специями. Пикантность блюду придает паприка. В готовом виде мясное изделие обладает ярким вкусом и аппетитным ароматом.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 301 - 400Вес, гр: 201 - 300Режим хранения: В холодильникеВид полуфабриката: ЧевапчичиБренд: МираторгВид упаковки: ГазонаполненнаяВид мяса: Говядина",
+      "reviews_summary": {
+        "rating_value": 3.7,
+        "review_count": 21,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Марина",
+          "date": "2025-11-24",
+          "text": "Согласна с предыдущим отзывом. Еще и части костей попадаются.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Вячеслав",
+          "date": "2025-05-31",
+          "text": "Раньше вкусное мясо. Сейчас в 2025 году, жир жилы вода и специи",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Виктория",
+          "date": "2025-05-02",
+          "text": "Вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzYwODYyL29yaWdpbmFsLzEvMjAyNS0wNi0yNyUyMDA5JTNBMjUlM0EwMS44OTIyNjIlMkIwMCUzQTAwLzYwODYyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/23762926-kolbaski-iz-indeyki-pava-pava-dlya-zharki-ohlazhdennye-400-g",
+      "external_id": "23762926",
+      "name": "Ничего не нашлось",
+      "price_line": null,
+      "composition": null,
+      "general_info": {},
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://kuper.ru/_next/static/media/logo_share_kuper.48436a09.png"
+      ],
+      "categories": [],
+      "store_name": null,
+      "store_names": []
+    },
+    {
+      "product_url": "https://kuper.ru/products/128497-steyk-tender-pork-miratorg-mramornyy-iz-sheyki-svinoy-ohlazhdennyy-280-g",
+      "external_id": "128497",
+      "name": "Стейк Tender Pork Мираторг Мраморный из шейки свиной охлажденный 280 г",
+      "price_line": "199,00 ₽ за 280 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид мяса": "Свинина",
+        "Часть туши": "Шея",
+        "Структура": "На кости",
+        "Вес": "280.0 г",
+        "Режим хранения": "Охлажденные",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "при температуре от -1°С до +4°С",
+        "Срок хранения": "12 сут"
+      },
+      "description": "Свиной стейк с небольшой косточкой и прослойками жира идеально подходит для приготовления на сковороде, мангале или гриле. Мясо получается нежным, сочным, с насыщенным и необычным вкусом.",
+      "collections_line": "В подборках Вид мяса: СвининаВид упаковки: ЛотокБренд: МираторгКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 201 - 300",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 20,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Оксана",
+          "date": "2025-10-16",
+          "text": "В целом, хороший стейк. Иногда бывает менее насыщенный вкус мяса. Иногда слишком много жира. Минус -- достаточно большая кость.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Светлана",
+          "date": "2025-06-12",
+          "text": "Мясо свежее. Мягкое и вкусное! Будем покупать еще)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-08-22",
+          "text": "Шикарный стейк",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyODQ5Ny9vcmlnaW5hbC8xLzIwMjUtMDYtMjclMjAwOSUzQTI1JTNBMDQuMzkxNzgxJTJCMDAlM0EwMC8xMjg0OTdfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Шашлык, купаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15152-kupaty-svinye-ostankino-nyurnbergskie-ohlazhdennye-400-g-9ea0658",
+      "external_id": "15152",
+      "name": "Купаты свиные Останкино Нюрнбергские охлажденные 400 г",
+      "price_line": "229,00 ₽ за 400 г",
+      "composition": "Свинина, соль, комплексная пищевая добавка (пряности, усилитель вкуса и аромата Е621, антиокислитель аскорбиновая кислота); сахар.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Купаты",
+        "Вид мяса": "Свинина",
+        "Режим хранения": "Охлажденные",
+        "Вес": "400.0 г",
+        "Обработка": "Рубленые",
+        "Вид упаковки": "Лоток",
+        "Примечание к составу": "Без ГМО.",
+        "Условия хранения": "При температуре от +2°С до +4°С",
+        "Срок хранения": "11 сут",
+        "Условия хранения 2": "При температуре от 0°С до +6°С",
+        "Срок хранения 2": "12 ч"
+      },
+      "description": "Останкинский мясоперерабатывающий комбинат — ведущий производитель продуктов мясопереработки и полуфабрикатов в центральной России. Останкино придерживается международных стандартов в производстве продукции, которая благодаря своему качеству, натуральности и вкусу пользуется признанием среди покупателей.",
+      "collections_line": "В подборках Вид упаковки: ЛотокВес, гр: 301 - 400Бренд: ОстанкиноКалорийность на 100 гр, ккал: 201 - 300Вид мяса: СвининаРежим хранения: В холодильникеВид полуфабриката: Купаты",
+      "reviews_summary": {
+        "rating_value": 4.1,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Александр",
+          "date": "2025-12-30",
+          "text": "Куча костей, сколько раз покупал , но с таким не сталкивался декабрь 2025",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Никита",
+          "date": "2025-02-20",
+          "text": "Одни кости",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Василий",
+          "date": "2024-12-30",
+          "text": "ОЧЕНЬ МНОГО КОСТЕЙ! Вроде вкусно, чуть зубы не переломал",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MTUyL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQyJTNBMjguNTY4ODEzJTJCMDAlM0EwMC8xNTE1Ml8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/33430756-kolbaski-kurinye-troekurovo-gril-ohlazhdennye-380-g",
+      "external_id": "33430756",
+      "name": "Колбаски куриные Троекурово Гриль охлажденные 380 г",
+      "price_line": "149,00 ₽ за 380 г",
+      "composition": "филе цыплят-бройлеров, кожа цыплят-бройлеров, мясо цыплят-бройлеров механической обвалки, вода питьевая, соль поваренная пищевая, овощи сушеные (чеснок, морковь, красный перец, лук), дрожжевой экстракт, глюкоза (из пшеницы), пряности (пажитник, черный перец), мука рисовая, карамелизованный сахарный порошок, зелень петрушки сушеная, экстракты пряностей, клетчатка пшеничная, томат сушеный, сахар, специи (паприка, паприка копченая, красный перец чили, черный перец), натуральные ароматизаторы (содержат продукты переработки ячменя), стабилизаторы: Е450, Е452, регулятор кислотности Е451, лимонная кислота, ацетат натрия, диацетат натрия, цитрат натрия, антиокислитель Е223",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Колбаски",
+        "Вид мяса": "Птица",
+        "Режим хранения": "Охлажденные",
+        "Вес": "380.0 г",
+        "Обработка": "Рубленые",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "при температуре от -2°С до +2°С",
+        "Срок хранения": "10 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: ЛотокВес, гр: 301 - 400Вид мяса: ПтицаРежим хранения: В холодильникеБренд: ТроекуровоКалорийность на 100 гр, ккал: 201 - 300Вид полуфабриката: Колбаски",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzNDMwNzU2L29yaWdpbmFsLzEvMjAyNi0wNC0wNyUyMDE1JTNBMjglM0EzMi42NTAzOTglMkIwMCUzQTAwLzMzNDMwNzU2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/56865-steyk-govyazhiy-miratorg-striployn-ohlazhdennyy-320-g-0a18753",
+      "external_id": "56865",
+      "name": "Стейк говяжий Мираторг Стриплойн охлажденный 320 г",
+      "price_line": "809,00 ₽ за 320 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид мяса": "Говядина",
+        "Часть туши": "Тонкий край",
+        "Структура": "Без кости",
+        "Вес": "320.0 г",
+        "Режим хранения": "Охлажденные",
+        "Категория мясного продукта": "Категория А",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "при температуре от 0°С до +6°С",
+        "Срок хранения": "21 сут",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Стейк стриплойн говяжий, Мираторг 320 г представляет собой часть отруба тонкого края с жировой прослойкой не более 3-5 мм. Благодаря этому мясо имеет особую текстуру и получило свое более известное название мраморное. Оно необычайно нежное и очень вкусное, считается деликатесным сортом. Эта часть туши отлично подходит для приготовления самых разных блюд. Ее часто используют для приготовления стейков на открытом огне. В домашних условиях обычно их жарят или запекают. Степень прожарки может быть любой, но лучше всего использовать вариант medium rare. Чтобы сохранить оригинальный вкус рекомендуется использовать минимум специй, но при желании можно использовать любые, предназначенные для говядины. Подавать готовые стейки можно в качестве самостоятельного блюда с различными соусами или зеленью. В качестве гарнира отлично подходят салаты, овощи, грибы, картофель, каши или макаронные изделия.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU2ODY1L29yaWdpbmFsLzEvMjAyNi0wMy0yNSUyMDE0JTNBMjYlM0EyMi4zNTIzNjYlMkIwMCUzQTAwLzU2ODY1XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20667822-shashlyk-iz-grudki-indeyki-indilayt-s-tsedroy-limona-ohlazhdennyy-1-kg",
+      "external_id": "20667822",
+      "name": "Шашлык из грудки индейки Индилайт с цедрой лимона охлажденный ~1 кг",
+      "price_line": "559,00 ₽ за 1 000 г",
+      "composition": "Филе грудки индейки, вода , майонез (масло подсолнечное, масло оливковое, вода , сахар, яичный желток, соль , лимонный сок, уксус, горчичное масло),соль , чеснок дробленый, цедра лимона, экстракты фруктов (лимон, помело), экстракты специй (смесь перцев), мальтодекстрин кукурузный.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Шашлык",
+        "Вид мяса": "Индейка",
+        "Режим хранения": "Охлажденные",
+        "Вес": "1000.0 г",
+        "Обработка": "В маринаде",
+        "Вид упаковки": "Пакет",
+        "Условия хранения": "При температуре от 0°С до +2°С",
+        "Срок хранения": "15 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от 0°C до +2°C",
+        "Срок хранения 2": "12 ч"
+      },
+      "description": null,
+      "collections_line": "В подборках Вес, гр: 701 - 1000Вид мяса: ИндейкаВид полуфабриката: ШашлыкБренд: ИндилайтВид упаковки: ПакетКалорийность на 100 гр, ккал: 100 - 200Режим хранения: В холодильнике",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Эльвира",
+          "date": "2026-04-11",
+          "text": "Вкусно!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александр",
+          "date": "2025-08-12",
+          "text": "Пишу с аккаунта мужа Согласна, вкусно. Но дорого.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дарья",
+          "date": "2025-08-12",
+          "text": "Очень вкусно!!! Но дороговато",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNjY3ODIyL29yaWdpbmFsLzEvMjAyMi0wOS0xNlQxMyUzQTI3JTNBMTIuMzUxMDAwJTJCMDAlM0EwMC8yMDY2NzgyMl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/46313144-kebabchichi-iz-govyadiny-i-yagnyatiny-miratorg-ohlazhdyonnye-300-g",
+      "external_id": "46313144",
+      "name": "Кебабчичи из говядины и ягнятины Мираторг охлаждённые 300 г",
+      "price_line": "280,99 ₽ за 300 г",
+      "composition": "говядина, ягнятина, вода питьевая, зира, лук , чеснок, перец чёрный молотый, горчица, соль, подорожник молотый, масло подсолнечное, сахар, экстракт дрожжевой, регуляторы кислотности лимонная кислота, декстроза, усилитель вкуса и аромата Е621",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Чевапчичи",
+        "Вид мяса": "Ягнятина, Говядина",
+        "Режим хранения": "Охлажденные",
+        "Вес": "300.0 г",
+        "Обработка": "Рубленые",
+        "Вид упаковки": "Газонаполненная упаковка",
+        "Условия хранения": "при температуре от -1,5°С до +4°С",
+        "Срок хранения": "15 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: МираторгВид мяса: ЯгнятинаРежим хранения: В холодильникеВид упаковки: ГазонаполненнаяКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 201 - 300Вид полуфабриката: Чевапчичи",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2MzEzMTQ0L29yaWdpbmFsLzEvMjAyNi0wNC0yNyUyMDE3JTNBMTclM0EzMC4xMDM5NTYlMkIwMCUzQTAwLzQ2MzEzMTQ0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Мясо, птица",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фарш, полуфабрикаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

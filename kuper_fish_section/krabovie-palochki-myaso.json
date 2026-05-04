@@ -1,0 +1,267 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "category_url": "https://kuper.ru/categories/krabovie-palochki-myaso",
+    "fetched_at": "2026-04-27T10:46:35.588296+00:00",
+    "mode": "listing"
+  },
+  "category": {
+    "name": "Крабовые палочки, мясо",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Рыба, икра, дары моря",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Крабовые палочки, мясо"
+    ],
+    "visited_categories": [
+      "https://kuper.ru/categories/krabovie-palochki-myaso"
+    ],
+    "discovered_categories": [],
+    "categories": [
+      {
+        "url": "https://kuper.ru/categories/krabovie-palochki-myaso",
+        "name": "Крабовые палочки, мясо",
+        "title": "Крабовые палочки, мясо купить по низкой цене с доставкой на дом в Купер",
+        "breadcrumbs": [
+          "Главная",
+          "Каталог",
+          "Продукты",
+          "Рыба, икра, дары моря",
+          "Овощи, фрукты",
+          "Орехи, сухофрукты, семечки",
+          "Сладости",
+          "Молоко, сыр, яйца, растительные продукты",
+          "Мясо, птица",
+          "Колбасы, сосиски, деликатесы",
+          "Заморозка",
+          "Макароны, крупы, мука",
+          "Хлеб, хлебцы, выпечка",
+          "Готовая еда",
+          "Вода, соки, напитки",
+          "Чай, кофе",
+          "Соусы, специи, масла",
+          "Чипсы, снеки, сухофрукты",
+          "Консервы, соленья, варенье",
+          "Подарочные корзины",
+          "Крабовые палочки, мясо"
+        ],
+        "collected_items": 21
+      }
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/21085550-krabovye-palochki-russkoe-more-snezhnyy-krab-ohlazhdennye-150-g-1e4ba3e",
+      "external_id": "21085550",
+      "name": "Крабовые палочки Русское море Снежный краб охлажденные 150 г",
+      "price_text": "Цена без скидки за 1 шт.164,00 ₽Цена со скидкой за 1 шт.109,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.109,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxMDg1NTUwL29yaWdpbmFsLzEvMjAyNS0wOS0xMiUyMDA3JTNBMzIlM0EwNy4yOTY5NjklMkIwMCUzQTAwLzIxMDg1NTUwXzEuanBn.avif",
+      "card_text": "4,9\n6\nСкидка\n-34%\nКрабовые палочки Русское море Снежный краб охлажденные 150 г\n150 г\nЦена без скидки за 1 шт.\n164,00 ₽\nЦена со скидкой за 1 шт.\n109,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/202142-krabovye-palochki-russkoe-more-korolevskiy-krab-250-g-de0ce42",
+      "external_id": "202142",
+      "name": "Крабовые палочки Русское море Королевский краб 250 г",
+      "price_text": "Цена за 1 шт.265,00 ₽",
+      "old_price_text": "Цена за 1 шт.265,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMjE0Mi9vcmlnaW5hbC8xLzIwMjYtMDQtMDclMjAwNyUzQTQ1JTNBMjQuODMwMzE5JTJCMDAlM0EwMC8yMDIxNDJfMS5qcGc=.avif",
+      "card_text": "4,8\n37\nКрабовые палочки Русское море Королевский краб 250 г\n250 г\nЦена за 1 шт.\n265,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/61371-krabovoe-myaso-russkoe-more-200-g-4cd71d6",
+      "external_id": "61371",
+      "name": "Крабовое мясо Русское море 200 г",
+      "price_text": "Цена за 1 шт.134,00 ₽",
+      "old_price_text": "Цена за 1 шт.134,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzYxMzcxL29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDIwJTNBNDUlM0E1Mi4yODk1MzMlMkIwMCUzQTAwLzYxMzcxXzEuanBn.avif",
+      "card_text": "4,2\n6\nКрабовое мясо Русское море 200 г\n200 г\nЦена за 1 шт.\n134,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/32432-krabovye-palochki-russkoe-more-ohlazhdennye-200-g-e8a8e1c",
+      "external_id": "32432",
+      "name": "Крабовые палочки Русское море охлажденные 200 г",
+      "price_text": "Цена за 1 шт.134,00 ₽",
+      "old_price_text": "Цена за 1 шт.134,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMyNDMyL29yaWdpbmFsLzEvMjAyNi0wMy0yNSUyMDE2JTNBMjIlM0ExMS45NDIzNTQlMkIwMCUzQTAwLzMyNDMyXzEuanBn.avif",
+      "card_text": "4,1\n14\nКрабовые палочки Русское море охлажденные 200 г\n200 г\nЦена за 1 шт.\n134,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/27078673-zakuska-meridian-surimi-shariki-s-myagkim-syrom-i-lesnymi-gribami-100-g",
+      "external_id": "27078673",
+      "name": "Закуска Меридиан Сурими шарики с мягким сыром и лесными...",
+      "price_text": "Цена без скидки за 1 шт.276,00 ₽Цена со скидкой за 1 шт.219,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.219,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MDc4NjczL29yaWdpbmFsLzEvMjAyNi0wNC0yMyUyMDExJTNBMzglM0EzMi42NTk2NDglMkIwMCUzQTAwLzI3MDc4NjczXzEuanBn.avif",
+      "card_text": "5\n6\nСкидка\n-21%\nЗакуска Меридиан Сурими шарики с мягким сыром и лесными...\n100 г\nЦена без скидки за 1 шт.\n276,00 ₽\nЦена со скидкой за 1 шт.\n219,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19858652-krabovye-palochki-russkoe-more-salatnye-ohlazhdennye-400-g",
+      "external_id": "19858652",
+      "name": "Крабовые палочки Русское море Салатные охлажденные 400 г",
+      "price_text": "Цена за 1 шт.286,00 ₽",
+      "old_price_text": "Цена за 1 шт.286,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5ODU4NjUyL29yaWdpbmFsLzEvMjAyNC0wMi0xNlQxNyUzQTEyJTNBMzEuMjgxNDM0JTJCMDAlM0EwMC8xOTg1ODY1Ml8xLmpwZw==.avif",
+      "card_text": "4\n11\nКрабовые палочки Русское море Салатные охлажденные 400 г\n400 г\nЦена за 1 шт.\n286,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/27078711-zakuska-meridian-surimi-shariki-s-myagkim-syrom-tomatami-bazilikom-100-g",
+      "external_id": "27078711",
+      "name": "Закуска Меридиан Сурими шарики с мягким...",
+      "price_text": "Цена за 1 шт.268,00 ₽",
+      "old_price_text": "Цена за 1 шт.268,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MDc4NzExL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQ3JTNBNTQuNTY0NTk3JTJCMDAlM0EwMC8yNzA3ODcxMV8xLmpwZw==.avif",
+      "card_text": "5\n7\nЗакуска Меридиан Сурими шарики с мягким...\n100 г\nЦена за 1 шт.\n268,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/139468-krabovye-palochki-vici-snezhnyy-krab-500-g-e0177e5",
+      "external_id": "139468",
+      "name": "Крабовые палочки Vici Снежный краб 500 г",
+      "price_text": "Цена за 1 шт.619,00 ₽",
+      "old_price_text": "Цена за 1 шт.619,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzOTQ2OC9vcmlnaW5hbC8xLzIwMjYtMDQtMDMlMjAxMSUzQTAwJTNBMDMuNTU2OTUyJTJCMDAlM0EwMC8xMzk0NjhfMS5qcGc=.avif",
+      "card_text": "4,9\n5\nКрабовые палочки Vici Снежный краб 500 г\n500 г\nЦена за 1 шт.\n619,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24998397-krabovye-palochki-meridian-snezhnyy-krab-ohlazhdennye-200-g-dd53230",
+      "external_id": "24998397",
+      "name": "Крабовые палочки Меридиан Снежный краб охлажденные 200 г",
+      "price_text": "Цена без скидки за 1 шт.212,00 ₽Цена со скидкой за 1 шт.169,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.169,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0OTk4Mzk3L29yaWdpbmFsLzEvMjAyNi0wNC0wNSUyMDE1JTNBNTAlM0EwMS4zODU1MzIlMkIwMCUzQTAwLzI0OTk4Mzk3XzEuanBn.avif",
+      "card_text": "4,5\n4\nСкидка\n-20%\nКрабовые палочки Меридиан Снежный краб охлажденные 200 г\n200 г\nЦена без скидки за 1 шт.\n212,00 ₽\nЦена со скидкой за 1 шт.\n169,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/42403-krabovoe-myaso-aro-zamorozhennoe-500-g",
+      "external_id": "42403",
+      "name": "Крабовое мясо Aro замороженное 500 гЗаморозка",
+      "price_text": "Цена за 1 шт.177,00 ₽",
+      "old_price_text": "Цена за 1 шт.177,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyNDAzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0EwNy4xMjQ5OTclMkIwMCUzQTAwLzQyNDAzXzEuanBn.avif",
+      "card_text": "4,7\n15\nКрабовое мясо Aro замороженное 500 г\nЗаморозка\n500 г\nЦена за 1 шт.\n177,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/42404-krabovye-palochki-aro-zamorozhennye-500-g",
+      "external_id": "42404",
+      "name": "Крабовые палочки Aro замороженные 500 гЗаморозка",
+      "price_text": "Цена за 1 шт.182,00 ₽",
+      "old_price_text": "Цена за 1 шт.182,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyNDA0L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0E1Ny4wNjA3MTIlMkIwMCUzQTAwLzQyNDA0XzEuanBn.avif",
+      "card_text": "4,7\n8\nКрабовые палочки Aro замороженные 500 г\nЗаморозка\n500 г\nЦена за 1 шт.\n182,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/18118134-krabovye-palochki-santa-bremor-horeca-500-g-9cab28a",
+      "external_id": "18118134",
+      "name": "Крабовые палочки Санта Бремор Horeca 500 гЗаморозка",
+      "price_text": "Цена за 1 шт.349,00 ₽",
+      "old_price_text": "Цена за 1 шт.349,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4MTE4MTM0L29yaWdpbmFsLzEvMjAyNi0wNC0wOCUyMDE0JTNBNTElM0EzNi42NDI2NzklMkIwMCUzQTAwLzE4MTE4MTM0XzEuanBn.avif",
+      "card_text": "5\n12\nКрабовые палочки Санта Бремор Horeca 500 г\nЗаморозка\n500 г\nЦена за 1 шт.\n349,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/52911-krabovye-palochki-aro-zamorozhennye-100-g",
+      "external_id": "52911",
+      "name": "Крабовые палочки Aro замороженные 100 гЗаморозка",
+      "price_text": "Цена за 1 шт.40,90 ₽",
+      "old_price_text": "Цена за 1 шт.40,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUyOTExL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0EzNi4zMjE1MDMlMkIwMCUzQTAwLzUyOTExXzEuanBn.avif",
+      "card_text": "3,4\n6\nКрабовые палочки Aro замороженные 100 г\nЗаморозка\n100 г\nЦена за 1 шт.\n40,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15282381-krabovye-palochki-russkoe-more-krab-roll-s-tvorozhnym-syrom-ohlazhdennye-180-g",
+      "external_id": "15282381",
+      "name": "Крабовые палочки Русское море Краб-ролл с творожным сыром...",
+      "price_text": "Цена за 1 шт.156,00 ₽",
+      "old_price_text": "Цена за 1 шт.156,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjgyMzgxL29yaWdpbmFsLzEvMjAyNi0wNC0wOCUyMDE1JTNBMDQlM0EzNC4xOTY0OTclMkIwMCUzQTAwLzE1MjgyMzgxXzEuanBn.avif",
+      "card_text": "4,8\n3\nКрабовые палочки Русское море Краб-ролл с творожным сыром...\n180 г\nЦена за 1 шт.\n156,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15242253-krabovyy-rulet-russkoe-more-roll-s-tvorozhnym-syrom-zelen-yu-180-g",
+      "external_id": "15242253",
+      "name": "Крабовый рулет Русское море Ролл с творожным сыром-зеленью...",
+      "price_text": "Цена за 1 шт.154,00 ₽",
+      "old_price_text": "Цена за 1 шт.154,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjQyMjUzL29yaWdpbmFsLzEvMjAyNi0wMy0yNSUyMDE2JTNBMjIlM0E1OC4zNDMyMjclMkIwMCUzQTAwLzE1MjQyMjUzXzEuanBn.avif",
+      "card_text": "4,4\n7\nКрабовый рулет Русское море Ролл с творожным сыром-зеленью...\n180 г\nЦена за 1 шт.\n154,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/17786044-krabovye-palochki-vici-sarimi-kama-zamorozhennye-500-g",
+      "external_id": "17786044",
+      "name": "Крабовые палочки Vici Sarimi Kama замороженные 500 гЗаморозка",
+      "price_text": "Цена за 1 шт.519,00 ₽",
+      "old_price_text": "Цена за 1 шт.519,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3Nzg2MDQ0L29yaWdpbmFsLzEvMjAyMi0wOC0yMlQyMyUzQTM2JTNBNDguNTU1MDAwJTJCMDAlM0EwMC8xNzc4NjA0NF8xLmpwZw==.avif",
+      "card_text": "мало оценок\n1\nКрабовые палочки Vici Sarimi Kama замороженные 500 г\nЗаморозка\n500 г\nЦена за 1 шт.\n519,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15149952-roll-russkoe-more-lososevyy-s-syrom-180-g",
+      "external_id": "15149952",
+      "name": "Ролл Русское море лососевый с сыром 180 г",
+      "price_text": "Цена за 1 шт.145,00 ₽",
+      "old_price_text": "Цена за 1 шт.145,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MTQ5OTUyL29yaWdpbmFsLzEvMjAyNi0wNC0wOCUyMDE1JTNBMDQlM0E0MS4xNjg0NTUlMkIwMCUzQTAwLzE1MTQ5OTUyXzEuanBn.jpg",
+      "card_text": "2,8\n13\nРолл Русское море лососевый с сыром 180 г\n180 г\nЦена за 1 шт.\n145,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/17115-krabovoe-myaso-vici-zamorozhennoe-1-kg",
+      "external_id": "17115",
+      "name": "Крабовое мясо Vici замороженное 1 кгЗаморозка",
+      "price_text": "Цена за 1 шт.689,00 ₽",
+      "old_price_text": "Цена за 1 шт.689,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3MTE1L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTI1JTNBMTYuOTAyMzY0JTJCMDAlM0EwMC8xNzExNV8xLmpwZw==.jpg",
+      "card_text": "3,9\n8\nBMPL 10% от 3 шт\nКрабовое мясо Vici замороженное 1 кг\nЗаморозка\n1 кг\nЦена за 1 шт.\n689,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/52796-krabovoe-myaso-metro-chef-zamorozhennoe-1-kg",
+      "external_id": "52796",
+      "name": "Крабовое мясо Metro Chef замороженное 1 кгЗаморозка",
+      "price_text": "Цена без скидки за 1 шт.479,00 ₽Цена со скидкой за 1 шт.336,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.336,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUyNzk2L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTMlM0EzNy42MTE2MzklMkIwMCUzQTAwLzUyNzk2XzEuanBn.jpg",
+      "card_text": "4,4\n16\nСкидка\n-30%\nКрабовое мясо Metro Chef замороженное 1 кг\nЗаморозка\n1 кг\nЦена без скидки за 1 шт.\n479,00 ₽\nЦена со скидкой за 1 шт.\n336,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/52827-krabovye-palochki-metro-chef-zamorozhennye-1-kg",
+      "external_id": "52827",
+      "name": "Крабовые палочки Metro Chef замороженные 1 кгЗаморозка",
+      "price_text": "Цена без скидки за 1 шт.429,00 ₽Цена со скидкой за 1 шт.309,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.309,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUyODI3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0E1MC4xMzA3NzUlMkIwMCUzQTAwLzUyODI3XzEuanBn.jpg",
+      "card_text": "4,3\n11\nСкидка\n-28%\nКрабовые палочки Metro Chef замороженные 1 кг\nЗаморозка\n1 кг\nЦена без скидки за 1 шт.\n429,00 ₽\nЦена со скидкой за 1 шт.\n309,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/21085748-krabovoe-myaso-vici-zamorozhennoe-220-g",
+      "external_id": "21085748",
+      "name": "Крабовое мясо Vici замороженное 220 гЗаморозка",
+      "price_text": "Цена за 1 шт.158,00 ₽",
+      "old_price_text": "Цена за 1 шт.158,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxMDg1NzQ4L29yaWdpbmFsLzEvMjAyNi0wNC0wMiUyMDEzJTNBMDYlM0EzNS4xNzM5MjElMkIwMCUzQTAwLzIxMDg1NzQ4XzEuanBn.jpg",
+      "card_text": "Крабовое мясо Vici замороженное 220 г\nЗаморозка\n220 г\nЦена за 1 шт.\n158,00 ₽\nВ корзину"
+    }
+  ],
+  "details": [],
+  "raw": {
+    "dry_run": true,
+    "fetch_details": false,
+    "max_products": 500,
+    "max_scrolls": 120
+  }
+}

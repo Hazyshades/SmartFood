@@ -1,0 +1,285 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "category_url": "https://kuper.ru/categories/solenaya-kopchenaya-riba",
+    "fetched_at": "2026-04-27T10:45:19.087780+00:00",
+    "mode": "listing"
+  },
+  "category": {
+    "name": "Соленая, копченая рыба",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Рыба, икра, дары моря",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Соленая, копченая рыба"
+    ],
+    "visited_categories": [
+      "https://kuper.ru/categories/solenaya-kopchenaya-riba"
+    ],
+    "discovered_categories": [],
+    "categories": [
+      {
+        "url": "https://kuper.ru/categories/solenaya-kopchenaya-riba",
+        "name": "Соленая, копченая рыба",
+        "title": "Соленая, копченая рыба купить по низкой цене с доставкой на дом в Купер",
+        "breadcrumbs": [
+          "Главная",
+          "Каталог",
+          "Продукты",
+          "Рыба, икра, дары моря",
+          "Овощи, фрукты",
+          "Орехи, сухофрукты, семечки",
+          "Сладости",
+          "Молоко, сыр, яйца, растительные продукты",
+          "Мясо, птица",
+          "Колбасы, сосиски, деликатесы",
+          "Заморозка",
+          "Макароны, крупы, мука",
+          "Хлеб, хлебцы, выпечка",
+          "Готовая еда",
+          "Вода, соки, напитки",
+          "Чай, кофе",
+          "Соусы, специи, масла",
+          "Чипсы, снеки, сухофрукты",
+          "Консервы, соленья, варенье",
+          "Подарочные корзины",
+          "Соленая, копченая рыба"
+        ],
+        "collected_items": 23
+      }
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/1380137-sel-d-russkoe-more-k-kartoshke-slabosolenaya-file-v-masle-400-g-64dfc93",
+      "external_id": "1380137",
+      "name": "Сельдь Русское Море К картошке слабосоленая филе в масле...",
+      "price_text": "Цена без скидки за 1 шт.259,00 ₽Цена со скидкой за 1 шт.199,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.199,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzODAxMzcvb3JpZ2luYWwvMS8yMDI2LTAzLTA1JTIwMDclM0EzOSUzQTI2LjUzOTQyNSUyQjAwJTNBMDAvMTM4MDEzN18xLmpwZw==.avif",
+      "card_text": "4,9\n8\nСкидка\n-23%\nСельдь Русское Море К картошке слабосоленая филе в масле...\n400 г\nЦена без скидки за 1 шт.\n259,00 ₽\nЦена со скидкой за 1 шт.\n199,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/21600736-skumbriya-holodnogo-kopcheniya-ekstra-fish-potroshenaya-bez-golovy-350-g-f255dfd",
+      "external_id": "21600736",
+      "name": "Скумбрия холодного копчения Экстра Фиш потрошеная без...",
+      "price_text": "Цена за 1 шт.332,15 ₽",
+      "old_price_text": "Цена за 1 шт.332,15 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxNjAwNzM2L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTU1JTNBMTkuNTM5NDcyJTJCMDAlM0EwMC8yMTYwMDczNl8xLmpwZw==.avif",
+      "card_text": "5\n2\nСкумбрия холодного копчения Экстра Фиш потрошеная без...\n350 г\nЦена за 1 шт.\n332,15 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/846330-gorbusha-ekstra-fish-goryachego-kopcheniya-ded8cb1",
+      "external_id": "846330",
+      "name": "Горбуша Экстра Фиш горячего копчения",
+      "price_text": "Цена за 1 кг1 099,00 ₽",
+      "old_price_text": "Цена за 1 кг1 099,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg0NjMzMC9vcmlnaW5hbC8xLzIwMjItMDgtMjNUMDYlM0E0MSUzQTM3LjQ1MDAwMCUyQjAwJTNBMDAvODQ2MzMwXzEuanBn.avif",
+      "card_text": "Горбуша Экстра Фиш горячего копчения\n1 099,00 ₽ за 1 кг\nЦена за 1 кг\n1 099,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1471985-anchous-baltiyskiy-bereg-file-pryanogo-posola-v-masle-145-g-6aad227",
+      "external_id": "1471985",
+      "name": "Анчоус Балтийский Берег филе пряного посола в масле 145 г",
+      "price_text": "Цена за 1 шт.196,00 ₽",
+      "old_price_text": "Цена за 1 шт.196,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0NzE5ODUvb3JpZ2luYWwvMS8yMDI2LTAzLTEyJTIwMTglM0EzNyUzQTMxLjg1ODc2MCUyQjAwJTNBMDAvMTQ3MTk4NV8xLmpwZw==.avif",
+      "card_text": "4,3\n15\nАнчоус Балтийский Берег филе пряного посола в масле 145 г\n145 г\nЦена за 1 шт.\n196,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19179278-skumbriya-ekstra-fish-goryachego-kopcheniya-potroshenaya-bez-golovy-350-g-044a905",
+      "external_id": "19179278",
+      "name": "Скумбрия Экстра Фиш горячего копчения потрошеная без головы...",
+      "price_text": "Цена за 1 шт.426,65 ₽",
+      "old_price_text": "Цена за 1 шт.426,65 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5MTc5Mjc4L29yaWdpbmFsLzEvMjAyMi0wOC0yM1QyMiUzQTU1JTNBMzMuNTQyMDAwJTJCMDAlM0EwMC8xOTE3OTI3OF8xLmpwZw==.avif",
+      "card_text": "Скумбрия Экстра Фиш горячего копчения потрошеная без головы...\n350 г\nЦена за 1 шт.\n426,65 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/46036284-sel-d-solyonaya-russkoe-more-islandka-file-lomtiki-v-krasnovinnoy-zalivke-115-g",
+      "external_id": "46036284",
+      "name": "Сельдь солёная Русское море Исландка филе ломтики в...",
+      "price_text": "Цена за 1 шт.161,00 ₽",
+      "old_price_text": "Цена за 1 шт.161,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2MDM2Mjg0L29yaWdpbmFsLzEvMjAyNS0wNC0wNyUyMDEzJTNBMzUlM0EzNy44Mzk3MDclMkIwMCUzQTAwLzQ2MDM2Mjg0XzEuanBn.avif",
+      "card_text": "Сельдь солёная Русское море Исландка филе ломтики в...\n115 г\nЦена за 1 шт.\n161,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/37946508-forel-raduzhnaya-slabosolenaya-russkoe-more-file-150-g-2935d83",
+      "external_id": "37946508",
+      "name": "Форель радужная слабосоленая Русское море филе 150 г",
+      "price_text": "Цена за 1 шт.439,00 ₽",
+      "old_price_text": "Цена за 1 шт.439,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM3OTQ2NTA4L29yaWdpbmFsLzEvMjAyNi0wMi0xMCUyMDE2JTNBMTYlM0ExNi40NzUxNTklMkIwMCUzQTAwLzM3OTQ2NTA4XzEuanBn.avif",
+      "card_text": "3,8\n3\nФорель радужная слабосоленая Русское море филе 150 г\n150 г\nЦена за 1 шт.\n439,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/840249-sel-d-matias-file-v-masle-400-g",
+      "external_id": "840249",
+      "name": "Сельдь Матиас филе в масле 400 г",
+      "price_text": "Цена за 1 шт.329,00 ₽",
+      "old_price_text": "Цена за 1 шт.329,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg0MDI0OS9vcmlnaW5hbC8xLzIwMjYtMDMtMTIlMjAxOCUzQTQwJTNBNDYuMTI3NjMwJTJCMDAlM0EwMC84NDAyNDlfMS5qcGc=.avif",
+      "card_text": "Сельдь Матиас филе в масле 400 г\n400 г\nЦена за 1 шт.\n329,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/241203-sel-d-slabosolenaya-matias-kusochki-file-v-masle-260-g-be14b3f",
+      "external_id": "241203",
+      "name": "Сельдь слабосоленая Матиас кусочки филе в масле 260 г",
+      "price_text": "Цена за 1 шт.293,00 ₽",
+      "old_price_text": "Цена за 1 шт.293,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MTIwMy9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E0NiUzQTM2LjYyMTI5NSUyQjAwJTNBMDAvMjQxMjAzXzEuanBn.avif",
+      "card_text": "4,8\n25\nСельдь слабосоленая Матиас кусочки филе в масле 260 г\n260 г\nЦена за 1 шт.\n293,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1135089-skumbriya-holodnogo-kopcheniya-russkoe-more-tushka-bez-golovy-300-g-e676015",
+      "external_id": "1135089",
+      "name": "Скумбрия холодного копчения Русское море тушка без головы...",
+      "price_text": "Цена за 1 шт.449,00 ₽",
+      "old_price_text": "Цена за 1 шт.449,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMzUwODkvb3JpZ2luYWwvMS8yMDI2LTAxLTE2JTIwMDclM0E0MCUzQTIxLjI0MzYzMiUyQjAwJTNBMDAvMTEzNTA4OV8xLmpwZw==.avif",
+      "card_text": "4,1\n11\nСкумбрия холодного копчения Русское море тушка без головы...\n300 г\nЦена за 1 шт.\n449,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15543-sel-d-slabosolenaya-matias-delikatesnaya-file-v-masle-250-g-d32512d",
+      "external_id": "15543",
+      "name": "Сельдь слабосоленая Матиас Деликатесная филе в масле 250 г",
+      "price_text": "Цена за 1 шт.218,00 ₽",
+      "old_price_text": "Цена за 1 шт.218,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NTQzL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA4JTNBNTIlM0EyMy45NTc4NzklMkIwMCUzQTAwLzE1NTQzXzEuanBn.avif",
+      "card_text": "4,6\n11\nСельдь слабосоленая Матиас Деликатесная филе в масле 250 г\n250 г\nЦена за 1 шт.\n218,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/25828-kil-ka-solenaya-baltiyskiy-bereg-tushka-pryanogo-posola-400-g-58d2c14",
+      "external_id": "25828",
+      "name": "Килька соленая Балтийский Берег тушка пряного посола 400 г",
+      "price_text": "Цена за 1 шт.142,00 ₽",
+      "old_price_text": "Цена за 1 шт.142,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1ODI4L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDMlM0E0Mi43MzM4OTUlMkIwMCUzQTAwLzI1ODI4XzEuanBn.avif",
+      "card_text": "3,4\n12\nКилька соленая Балтийский Берег тушка пряного посола 400 г\n400 г\nЦена за 1 шт.\n142,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/291401-forel-slabosolenaya-russkoe-more-file-200-g-8462309",
+      "external_id": "291401",
+      "name": "Форель слабосоленая Русское море филе 200 г",
+      "price_text": "Цена за 1 шт.749,00 ₽",
+      "old_price_text": "Цена за 1 шт.749,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI5MTQwMS9vcmlnaW5hbC8xLzIwMjYtMDQtMjMlMjAxNSUzQTM2JTNBNTguMDE5NjUyJTJCMDAlM0EwMC8yOTE0MDFfMS5qcGc=.jpg",
+      "card_text": "4,6\n13\nФорель слабосоленая Русское море филе 200 г\n200 г\nЦена за 1 шт.\n749,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/99675-forel-slabosolenaya-meridian-kusok-file-150-g-f2fc4d3",
+      "external_id": "99675",
+      "name": "Форель слабосоленая Меридиан кусок филе 150 г",
+      "price_text": "Цена без скидки за 1 шт.419,00 ₽Цена со скидкой за 1 шт.369,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.369,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzk5Njc1L29yaWdpbmFsLzEvMjAyNi0wNC0wOSUyMDE4JTNBMDIlM0EzOC4wOTc2ODUlMkIwMCUzQTAwLzk5Njc1XzEuanBn.jpg",
+      "card_text": "3,2\n7\nСкидка\n-12%\nФорель слабосоленая Меридиан кусок филе 150 г\n150 г\nЦена без скидки за 1 шт.\n419,00 ₽\nЦена со скидкой за 1 шт.\n369,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/50472786-vomer-holodnogo-kopcheniya-tushka",
+      "external_id": "50472786",
+      "name": "Вомер холодного копчения тушка",
+      "price_text": "Цена за 1 кг143,70 ₽",
+      "old_price_text": "Цена за 1 кг143,70 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUwNDcyNzg2L29yaWdpbmFsLzEvMjAyNi0wMy0wNSUyMDEyJTNBMTYlM0EwNi42MzAwMjQlMkIwMCUzQTAwLzUwNDcyNzg2XzEuanBn.jpg",
+      "card_text": "Вомер холодного копчения тушка\n479,00 ₽ за 1 кг\nЦена за 1 кг\n143,70 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19693125-terpug-ekstra-fish-goryachego-kopcheniya-potroshenyy-s-golovoy-1-2-kg-880b9d6",
+      "external_id": "19693125",
+      "name": "Терпуг Экстра Фиш горячего копчения потрошеный с головой...",
+      "price_text": "Цена без скидки за 1 шт.1 198,80 ₽Цена со скидкой за 1 шт.958,80 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.958,80 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NjkzMTI1L29yaWdpbmFsLzEvMjAyMi0wOC0yMlQxNCUzQTA4JTNBNDkuNTc1MDAwJTJCMDAlM0EwMC8xOTY5MzEyNV8xLmpwZw==.jpg",
+      "card_text": "мало оценок\n1\nСкидка\n-20%\nТерпуг Экстра Фиш горячего копчения потрошеный с головой...\n1,2 кг\nЦена без скидки за 1 шт.\n1 198,80 ₽\nЦена со скидкой за 1 шт.\n958,80 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24925187-kizhuch-slabosolenyy-meridian-lomtiki-120-g-a4a0bfc",
+      "external_id": "24925187",
+      "name": "Кижуч слабосоленый Меридиан ломтики 120 г",
+      "price_text": "Цена без скидки за 1 шт.519,00 ₽Цена со скидкой за 1 шт.379,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.379,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0OTI1MTg3L29yaWdpbmFsLzEvMjAyMy0wNi0yN1QxMyUzQTIyJTNBNDguNTcyNzQ5JTJCMDAlM0EwMC8yNDkyNTE4N18xLmpwZw==.jpg",
+      "card_text": "Скидка\n-27%\nКижуч слабосоленый Меридиан ломтики 120 г\n120 г\nЦена без скидки за 1 шт.\n519,00 ₽\nЦена со скидкой за 1 шт.\n379,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/47013476-forel-raduzhnaya-holodnogo-kopcheniya-ekstra-fish-hrebet-200-g",
+      "external_id": "47013476",
+      "name": "Форель радужная холодного копчения Экстра Фиш хребет ~200 г",
+      "price_text": "Цена за 1 шт.175,80 ₽",
+      "old_price_text": "Цена за 1 шт.175,80 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3MDEzNDc2L29yaWdpbmFsLzEvMjAyNS0wOC0yNyUyMDE0JTNBMjUlM0EyMy45Njg2NjElMkIwMCUzQTAwLzQ3MDEzNDc2XzEuanBn.jpg",
+      "card_text": "Форель радужная холодного копчения Экстра Фиш хребет ~200 г\n200 г\nЦена за 1 шт.\n175,80 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/281560-sel-d-extra-fish-slabosolenaya-file-cb89b4f",
+      "external_id": "281560",
+      "name": "Сельдь Extra fish слабосоленая филе",
+      "price_text": "Цена за 1 кг349,00 ₽",
+      "old_price_text": "Цена за 1 кг349,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4MTU2MC9vcmlnaW5hbC8xLzIwMjUtMDQtMDMlMjAwOSUzQTIxJTNBNDYuNzA3NjYyJTJCMDAlM0EwMC8yODE1NjBfMS5qcGc=.jpg",
+      "card_text": "Сельдь Extra fish слабосоленая филе\n349,00 ₽ за 1 кг\nЦена за 1 кг\n349,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/37239276-ryba-maslyanaya-holodnogo-kopcheniya-ekstra-fish-kusochki-file-450-g-317f258",
+      "external_id": "37239276",
+      "name": "Рыба Масляная холодного копчения Экстра Фиш кусочки филе...",
+      "price_text": "Цена без скидки за 1 шт.899,55 ₽Цена со скидкой за 1 шт.719,55 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.719,55 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM3MjM5Mjc2L29yaWdpbmFsLzEvMjAyNC0wOC0xOVQxNCUzQTU2JTNBMDMuMDE3NzEwJTJCMDAlM0EwMC8zNzIzOTI3Nl8xLnBuZw==.jpg",
+      "card_text": "Скидка\n-20%\nРыба Масляная холодного копчения Экстра Фиш кусочки филе...\n450 г\nЦена без скидки за 1 шт.\n899,55 ₽\nЦена со скидкой за 1 шт.\n719,55 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/50472808-sel-d-hododnogo-kopcheniya-file",
+      "external_id": "50472808",
+      "name": "Сельдь хододного копчения филе",
+      "price_text": "Цена за 1 кг639,00 ₽",
+      "old_price_text": "Цена за 1 кг639,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUwNDcyODA4L29yaWdpbmFsLzEvMjAyNi0wMy0wNSUyMDEyJTNBMTclM0ExNS40MzMwODUlMkIwMCUzQTAwLzUwNDcyODA4XzEuanBn.jpg",
+      "card_text": "Сельдь хододного копчения филе\n639,00 ₽ за 1 кг\nЦена за 1 кг\n639,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/33101733-sardina-holodnogo-kopcheniya-ekstra-fish-tihookeanskaya-300-g-3a58b30",
+      "external_id": "33101733",
+      "name": "Сардина холодного копчения Экстра Фиш Тихоокеанская ~300 г",
+      "price_text": "Цена за 1 шт.164,70 ₽",
+      "old_price_text": "Цена за 1 шт.164,70 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzMTAxNzMzL29yaWdpbmFsLzEvMjAyNC0wNi0yN1QxMyUzQTEzJTNBMDYuNDg4ODA2JTJCMDAlM0EwMC8zMzEwMTczM18xLmpwZWc=.jpg",
+      "card_text": "Сардина холодного копчения Экстра Фиш Тихоокеанская ~300 г\n300 г\nЦена за 1 шт.\n164,70 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22864561-omul-slabosolenyy-arktika-file-lomtiki-v-masle-200-g-094c627",
+      "external_id": "22864561",
+      "name": "Омуль слабосоленый Арктика филе-ломтики в масле 200 г",
+      "price_text": "Цена за 1 шт.649,00 ₽",
+      "old_price_text": "Цена за 1 шт.649,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyODY0NTYxL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQ1JTNBNTUuNzc5NTgwJTJCMDAlM0EwMC8yMjg2NDU2MV8xLmpwZw==.jpg",
+      "card_text": "4,9\n9\nОмуль слабосоленый Арктика филе-ломтики в масле 200 г\n200 г\nЦена за 1 шт.\n649,00 ₽\nВ корзину"
+    }
+  ],
+  "details": [],
+  "raw": {
+    "dry_run": true,
+    "fetch_details": false,
+    "max_products": 500,
+    "max_scrolls": 120
+  }
+}

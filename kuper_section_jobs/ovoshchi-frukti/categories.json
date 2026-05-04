@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Овощи",
+    "slug": "ovoshchi"
+  },
+  {
+    "name": "Фрукты",
+    "slug": "frukti"
+  },
+  {
+    "name": "Ягоды",
+    "slug": "yagodi"
+  },
+  {
+    "name": "Зелень, салаты",
+    "slug": "zelen-salati"
+  },
+  {
+    "name": "Грибы",
+    "slug": "gribi"
+  },
+  {
+    "name": "Замороженные овощи, фрукты",
+    "slug": "zamorozhennie-ovoshchi-frukti"
+  },
+  {
+    "name": "Овощные консервы",
+    "slug": "ovoshchnie-konservi"
+  },
+  {
+    "name": "Фруктовые, ягодные консервы",
+    "slug": "fruktovie-yagodnie-konservi"
+  }
+]

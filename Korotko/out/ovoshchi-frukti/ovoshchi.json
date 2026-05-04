@@ -1,0 +1,1909 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/ovoshchi",
+    "fetched_at": "2026-05-02T20:03:07.251499+00:00"
+  },
+  "section": {
+    "slug": "ovoshchi-frukti",
+    "name": "Овощи, фрукты"
+  },
+  "category": {
+    "slug": "ovoshchi",
+    "name": "Овощи",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Овощи"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/126446-ogurtsy-korotkoplodnye-e487962",
+      "external_id": "126446",
+      "name": "Огурцы короткоплодные",
+      "price_text": "Цена за 1 кг69,30 ₽",
+      "old_price_text": "Цена за 1 кг69,30 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNjQ0Ni9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E0MSUzQTAzLjQ1MzA1NCUyQjAwJTNBMDAvMTI2NDQ2XzEuanBn.avif",
+      "card_text": "3,8\n88\nОгурцы короткоплодные\n231,00 ₽ за 1 кг\nЦена за 1 кг\n69,30 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/121647-perets-krasnyy-c8f1945",
+      "external_id": "121647",
+      "name": "Перец красный",
+      "price_text": "Цена за 1 кг159,50 ₽",
+      "old_price_text": "Цена за 1 кг159,50 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMTY0Ny9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E0MCUzQTUyLjc5NDUzNCUyQjAwJTNBMDAvMTIxNjQ3XzEuanBn.avif",
+      "card_text": "4,4\n98\nПерец красный\n319,00 ₽ за 1 кг\nЦена за 1 кг\n159,50 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/121640-luk-repchatyy-f6e2e10",
+      "external_id": "121640",
+      "name": "Лук репчатый",
+      "price_text": "Цена за 1 кг18,95 ₽",
+      "old_price_text": "Цена за 1 кг18,95 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMTY0MC9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E0MCUzQTUyLjAxNjkxNiUyQjAwJTNBMDAvMTIxNjQwXzEuanBn.avif",
+      "card_text": "4\n154\nЛук репчатый\n37,90 ₽ за 1 кг\nЦена за 1 кг\n18,95 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/101497-perets-sladkiy-zheltyy-5f424c7",
+      "external_id": "101497",
+      "name": "Перец сладкий желтый",
+      "price_text": "Цена за 1 кг169,50 ₽",
+      "old_price_text": "Цена за 1 кг169,50 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwMTQ5Ny9vcmlnaW5hbC8xLzIwMjYtMDItMDYlMjAwNyUzQTMyJTNBMzcuMDAwNzAzJTJCMDAlM0EwMC8xMDE0OTdfMS5qcGc=.avif",
+      "card_text": "4,4\n13\nПерец сладкий желтый\n339,00 ₽ за 1 кг\nЦена за 1 кг\n169,50 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/88011-chesnok-e85fde2",
+      "external_id": "88011",
+      "name": "Чеснок",
+      "price_text": "Цена за 1 кг33,90 ₽",
+      "old_price_text": "Цена за 1 кг33,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg4MDExL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUxJTNBNDYuNDUzNzU5JTJCMDAlM0EwMC84ODAxMV8xLmpwZw==.avif",
+      "card_text": "4,2\n42\nЧеснок\n339,00 ₽ за 1 кг\nЦена за 1 кг\n33,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/39641690-ogurtsy-kornishony-300-g-870c5a7",
+      "external_id": "39641690",
+      "name": "Огурцы корнишоны 300 г",
+      "price_text": "Цена за 1 шт.149,00 ₽",
+      "old_price_text": "Цена за 1 шт.149,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5NjQxNjkwL29yaWdpbmFsLzEvMjAyNC0xMS0wMiUyMDE1JTNBMDAlM0EyNC4zOTI5NDclMkIwMCUzQTAwLzM5NjQxNjkwXzEuanBn.avif",
+      "card_text": "4\n3\nОгурцы корнишоны 300 г\n300 г\nЦена за 1 шт.\n149,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/44770306-ogurtsy-botanika-korotkoplodnye-gladkie-420-g-bb64a7f",
+      "external_id": "44770306",
+      "name": "Огурцы Ботаника короткоплодные гладкие 420 г",
+      "price_text": "Цена за 1 шт.155,00 ₽",
+      "old_price_text": "Цена за 1 шт.155,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ0NzcwMzA2L29yaWdpbmFsLzEvMjAyNi0wMS0yMSUyMDE1JTNBMDUlM0E1My42NTU5MjUlMkIwMCUzQTAwLzQ0NzcwMzA2XzEuanBn.avif",
+      "card_text": "4,5\n4\nОгурцы Ботаника короткоплодные гладкие 420 г\n420 г\nЦена за 1 шт.\n155,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/121666-pomidory-rozovye-a5903f0",
+      "external_id": "121666",
+      "name": "Помидоры розовые",
+      "price_text": "Цена за 1 кг179,50 ₽",
+      "old_price_text": "Цена за 1 кг179,50 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMTY2Ni9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E0MCUzQTUzLjU1ODIzNSUyQjAwJTNBMDAvMTIxNjY2XzEuanBn.avif",
+      "card_text": "3,2\n116\nПомидоры розовые\n359,00 ₽ за 1 кг\nЦена за 1 кг\n179,50 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/89582-morkov-mytaya-1a7ee3d",
+      "external_id": "89582",
+      "name": "Морковь мытая",
+      "price_text": "Цена за 1 кг107,00 ₽",
+      "old_price_text": "Цена за 1 кг107,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg5NTgyL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUxJTNBNTAuMDE3ODMxJTJCMDAlM0EwMC84OTU4Ml8xLmpwZw==.avif",
+      "card_text": "4,4\n67\nМорковь мытая\n107,00 ₽ за 1 кг\nЦена за 1 кг\n107,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/645465-kartofel-ranniy-debc0e6",
+      "external_id": "645465",
+      "name": "Картофель ранний",
+      "price_text": "Цена за 1 кг38,45 ₽",
+      "old_price_text": "Цена за 1 кг38,45 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY0NTQ2NS9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1MyUzQTMwLjkwMDU3NCUyQjAwJTNBMDAvNjQ1NDY1XzEuanBn.avif",
+      "card_text": "4,2\n102\nКартофель ранний\n76,90 ₽ за 1 кг\nЦена за 1 кг\n38,45 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/23559271-pomidory-eko-kul-tura-na-vetke-450-g-e79cb85",
+      "external_id": "23559271",
+      "name": "Помидоры Эко-культура на ветке 450 г",
+      "price_text": "Цена за 1 шт.249,00 ₽",
+      "old_price_text": "Цена за 1 шт.249,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzNTU5MjcxL29yaWdpbmFsLzEvMjAyNC0wMy0xM1QxNSUzQTMwJTNBMzAuNDg1NjcyJTJCMDAlM0EwMC8yMzU1OTI3MV8xLmpwZw==.avif",
+      "card_text": "5\n2\nПомидоры Эко-культура на ветке 450 г\n450 г\nЦена за 1 шт.\n249,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/36303181-kartofel-dlya-varki-metro-chef-3-kg-7a4c9b2",
+      "external_id": "36303181",
+      "name": "Картофель для варки METRO Chef 3 кг",
+      "price_text": "Цена за 1 шт.269,01 ₽",
+      "old_price_text": "Цена за 1 шт.269,01 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2MzAzMTgxL29yaWdpbmFsLzEvMjAyNS0wNS0xNVQwNiUzQTA3JTNBNDkuNTg3NTM0JTJCMDAlM0EwMC8zNjMwMzE4MV8xLnBuZw==.avif",
+      "card_text": "4,1\n28\nКартофель для варки METRO Chef 3 кг\n3 кг\nЦена за 1 шт.\n269,01 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1504977-kartofel-165bd48",
+      "external_id": "1504977",
+      "name": "Картофель",
+      "price_text": "Цена за 1 кг15,45 ₽",
+      "old_price_text": "Цена за 1 кг15,45 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDQ5Nzcvb3JpZ2luYWwvMS8yMDI0LTA0LTAyVDA4JTNBNDIlM0ExMC42NjU0MzglMkIwMCUzQTAwLzE1MDQ5NzdfMS5qcGc=.avif",
+      "card_text": "3,5\n302\nКартофель\n30,90 ₽ за 1 кг\nЦена за 1 кг\n15,45 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/45580-kabachki-gruntovye-aeab399",
+      "external_id": "45580",
+      "name": "Кабачки грунтовые",
+      "price_text": "Цена за 1 кг149,50 ₽",
+      "old_price_text": "Цена за 1 кг149,50 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ1NTgwL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUwJTNBMzEuOTk3Njg2JTJCMDAlM0EwMC80NTU4MF8xLmpwZw==.avif",
+      "card_text": "4,5\n72\nКабачки грунтовые\n299,00 ₽ за 1 кг\nЦена за 1 кг\n149,50 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16035282-ogurtsy-metro-chef-gladkie-fc12277",
+      "external_id": "16035282",
+      "name": "Огурцы Metro Chef гладкие",
+      "price_text": "Цена за 1 кг40,80 ₽",
+      "old_price_text": "Цена за 1 кг40,80 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MDM1MjgyL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0E1Mi40NzcxNzMlMkIwMCUzQTAwLzE2MDM1MjgyXzEuanBn.avif",
+      "card_text": "3,8\n26\nОгурцы Metro Chef гладкие\n136,00 ₽ за 1 кг\nЦена за 1 кг\n40,80 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/134932-ogurtsy-sredneplodnye-6de7228",
+      "external_id": "134932",
+      "name": "Огурцы среднеплодные",
+      "price_text": "Цена за 1 кг55,80 ₽",
+      "old_price_text": "Цена за 1 кг55,80 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNDkzMi9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0EzNyUzQTM4LjAxMTY3MyUyQjAwJTNBMDAvMTM0OTMyXzEuanBn.avif",
+      "card_text": "2,6\n44\nОгурцы среднеплодные\n186,00 ₽ за 1 кг\nЦена за 1 кг\n55,80 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/25913-baklazhany-1dca3c2",
+      "external_id": "25913",
+      "name": "Баклажаны",
+      "price_text": "Цена за 1 кг113,50 ₽",
+      "old_price_text": "Цена за 1 кг113,50 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1OTEzL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQ3JTNBMjEuMDQ0MDc5JTJCMDAlM0EwMC8yNTkxM18xLmpwZw==.jpg",
+      "card_text": "4,2\n48\nБаклажаны\n227,00 ₽ за 1 кг\nЦена за 1 кг\n113,50 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/45579-pomidory-krasnye-6bdb760",
+      "external_id": "45579",
+      "name": "Помидоры красные",
+      "price_text": "Цена за 1 кг142,00 ₽",
+      "old_price_text": "Цена за 1 кг142,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ1NTc5L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUwJTNBMzEuNzQ4MDU1JTJCMDAlM0EwMC80NTU3OV8xLmpwZw==.jpg",
+      "card_text": "3,8\n93\nПомидоры красные\n284,00 ₽ за 1 кг\nЦена за 1 кг\n142,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/65988-kapusta-belokochannaya-rannyaya-1-4-kg-9c041d6",
+      "external_id": "65988",
+      "name": "Капуста белокочанная ранняя ~1,4 кг",
+      "price_text": "Цена за 1 шт.127,26 ₽",
+      "old_price_text": "Цена за 1 шт.127,26 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY1OTg4L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUxJTNBMDguNDA4MzA2JTJCMDAlM0EwMC82NTk4OF8xLmpwZw==.jpg",
+      "card_text": "4,2\n36\nКапуста белокочанная ранняя ~1,4 кг\n1,4 кг\nЦена за 1 шт.\n127,26 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15921668-pomidory-metro-chef-3002257",
+      "external_id": "15921668",
+      "name": "Помидоры METRO Chef",
+      "price_text": "Цена за 1 кг142,00 ₽",
+      "old_price_text": "Цена за 1 кг142,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1OTIxNjY4L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0EwOS4xNTc1NjIlMkIwMCUzQTAwLzE1OTIxNjY4XzEuanBn.jpg",
+      "card_text": "3,3\n40\nПомидоры METRO Chef\n284,00 ₽ за 1 кг\nЦена за 1 кг\n142,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/155175-kapusta-belokochannaya-1-8-kg-69cd558",
+      "external_id": "155175",
+      "name": "Капуста белокочанная ~1,8 кг",
+      "price_text": "Цена за 1 шт.75,42 ₽",
+      "old_price_text": "Цена за 1 шт.75,42 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NTE3NS9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E0MiUzQTUyLjU3NDU3NSUyQjAwJTNBMDAvMTU1MTc1XzEuanBn.jpg",
+      "card_text": "4,1\n85\nКапуста белокочанная ~1,8 кг\n1,8 кг\nЦена за 1 шт.\n75,42 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/126446-ogurtsy-korotkoplodnye-e487962",
+      "external_id": "126446",
+      "name": "Огурцы короткоплодные",
+      "price_line": "62,40 ₽ за 300 г",
+      "composition": null,
+      "general_info": {
+        "Способ обработки": "Без обработки",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид овощей": "Огурцы",
+        "Разновидность": "Короткоплодные",
+        "Сорт": "Без сорта",
+        "Вес": "300.0 г",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "При температуре от +4°С до +8°С",
+        "Срок хранения": "14 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: Без упаковкиСпособ обработки: Без обработкиБренд: Без брендаВес, гр: 201 - 300Вид овощей: ОгурцыТип продукта: Свежие овощи",
+      "reviews_summary": {
+        "rating_value": 3.8,
+        "review_count": 88,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Марина",
+          "date": "2026-03-04",
+          "text": "Сочные, хрустящие.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Мария",
+          "date": "2025-11-10",
+          "text": "В пакете огурцы разного размера, от корнишонов до короткоплодных, мелких больше",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2025-10-31",
+          "text": "Огурцы переморожены, превратились в кашу",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNjQ0Ni9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E0MSUzQTAzLjQ1MzA1NCUyQjAwJTNBMDAvMTI2NDQ2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Овощи"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/121647-perets-krasnyy-c8f1945",
+      "external_id": "121647",
+      "name": "Перец красный",
+      "price_line": "129,51 ₽ за 500 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Без обработки",
+        "Вид овощей": "Перец",
+        "Разновидность": "Красный, Сладкий",
+        "Сорт": "Без сорта",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "При температуре от +5°С до +10°С",
+        "Срок хранения": "14,0 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид овощей: ПерецБренд: Без брендаВид упаковки: Без упаковкиСпособ обработки: Без обработкиТип продукта: Свежие овощи",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 98,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Екатерина",
+          "date": "2026-02-27",
+          "text": "свежие. но цена оставляет желать лучшего.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Валентина",
+          "date": "2025-10-01",
+          "text": "Свежий",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2025-09-18",
+          "text": "Уже немного мягковат",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMTY0Ny9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E0MCUzQTUyLjc5NDUzNCUyQjAwJTNBMDAvMTIxNjQ3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Овощи"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/121640-luk-repchatyy-f6e2e10",
+      "external_id": "121640",
+      "name": "Лук репчатый",
+      "price_line": "249,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Без обработки",
+        "Вид овощей": "Лук",
+        "Разновидность": "Репчатый",
+        "Сорт": "Без сорта",
+        "Вес": "500.0 г",
+        "Вид упаковки": "Полиэтиленовый пакет",
+        "Условия хранения": "При температуре от 0°С до +1°С",
+        "Срок хранения": "30 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вес, гр: 401 - 500Способ обработки: Без обработкиВид овощей: ЛукБренд: Без брендаТип продукта: Свежие овощиВид упаковки: Пакет",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 154,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2026-04-16",
+          "text": "Хороший, луковый суп получается очень вкусным",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александр",
+          "date": "2026-03-05",
+          "text": "Лук свежайший, вкусный, но сборщик выбрал огромные луковицы, что очень неудобно.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2026-01-20",
+          "text": "Лук положили мороженный и весь мягкий",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMTY0MC9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E0MCUzQTUyLjAxNjkxNiUyQjAwJTNBMDAvMTIxNjQwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Овощи"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/101497-perets-sladkiy-zheltyy-5f424c7",
+      "external_id": "101497",
+      "name": "Перец сладкий желтый",
+      "price_line": "149,50 ₽ за 300 г",
+      "composition": null,
+      "general_info": {
+        "Способ обработки": "Без обработки",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид овощей": "Перец",
+        "Разновидность": "Жёлтый, Сладкий",
+        "Сорт": "Без сорта",
+        "Вес": "300.0 г",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "При температуре +10°С",
+        "Срок хранения": "14,0 сут"
+      },
+      "description": "Сладкий болгарский перец – это один из типов перца, выведенного в прошлом веке болгарскими селекционерами. Кроме желтого перца, есть еще красный и зеленый. Это наиболее распространенные виды болгарского перца. Желтый вид перца обладает крупными мясистыми плодами и отличается повышенным содержанием ценных минеральных веществ, в особенности калия и фосфора.",
+      "collections_line": "В подборках Вид упаковки: Без упаковкиВес, гр: 201 - 300Вид овощей: ПерецТип продукта: Свежие овощиБренд: Без брендаСпособ обработки: Без обработки",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 13,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Владимир",
+          "date": "2026-02-17",
+          "text": "Хороший перчик, крупный упругий, нужно было брать больше.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Лилия",
+          "date": "2024-11-11",
+          "text": "Перец хороший, свежий!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алексей",
+          "date": "2024-09-27",
+          "text": "Не свежий. Пожамконый",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwMTQ5Ny9vcmlnaW5hbC8xLzIwMjYtMDItMDYlMjAwNyUzQTMyJTNBMzcuMDAwNzAzJTJCMDAlM0EwMC8xMDE0OTdfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Овощи"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/88011-chesnok-e85fde2",
+      "external_id": "88011",
+      "name": "Чеснок",
+      "price_line": "297,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Без обработки",
+        "Вид овощей": "Чеснок",
+        "Сорт": "Без сорта",
+        "Вес": "100.0 г",
+        "Вид упаковки": "Полиэтиленовый пакет",
+        "Условия хранения": "При температуре от +2°С до +10°С",
+        "Срок хранения": "1 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: Без брендаВес, гр: 51 - 100Способ обработки: Без обработкиВид упаковки: ПакетТип продукта: Свежие овощи",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 42,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2026-02-08",
+          "text": "Чеснок хороший*",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Нина",
+          "date": "2025-12-19",
+          "text": "Вяловатый",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2025-12-08",
+          "text": "Хороший чеснок",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg4MDExL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUxJTNBNDYuNDUzNzU5JTJCMDAlM0EwMC84ODAxMV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Зелень, салаты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/39641690-ogurtsy-kornishony-300-g-870c5a7",
+      "external_id": "39641690",
+      "name": "Огурцы корнишоны 300 г",
+      "price_line": "139,00 ₽ за 300 г",
+      "composition": "огурцы",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Без обработки",
+        "Вид овощей": "Огурцы",
+        "Разновидность": "Корнишоны",
+        "Сорт": "Без сорта",
+        "Вес": "300.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре от +2°С до +6°С",
+        "Срок хранения": "14 сут"
+      },
+      "description": "Корнишоны – маленькие огурчики с большим потенциалом! Этот сорт отличается декоративностью и миниатюрностью плодов – не более 11 см в длину. Плотные и упругие корнишоны обладают нежной, сочной, хрустящей мякотью и приятным мягким вкусом. Такие огурчики хороши не только в свежем виде, но и в маринованном. Интересно, что аппетитный огуречный хруст сохраняется у плодов даже после термообработки!",
+      "collections_line": "В подборках Вид упаковки: ПакетВес, гр: 201 - 300Способ обработки: Без обработкиВид овощей: ОгурцыБренд: Без брендаТип продукта: Свежие овощи",
+      "reviews_summary": {
+        "rating_value": 4.1,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2026-05-02",
+          "text": "Неплохие, но суховатые некоторые, видно, что влагу не набирали",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2026-04-21",
+          "text": "Огурцы с каким-то привкусом. Надо полностью очищать кожуру. Плюс ещё начали желтеть",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Светлана",
+          "date": "2026-03-20",
+          "text": "Отличные огурчики, крутящие, вкусные, но мало)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5NjQxNjkwL29yaWdpbmFsLzEvMjAyNC0xMS0wMiUyMDE1JTNBMDAlM0EyNC4zOTI5NDclMkIwMCUzQTAwLzM5NjQxNjkwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Овощи"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/44770306-ogurtsy-botanika-korotkoplodnye-gladkie-420-g-bb64a7f",
+      "external_id": "44770306",
+      "name": "Огурцы Ботаника короткоплодные гладкие 420 г",
+      "price_line": "171,00 ₽ за 420 г",
+      "composition": "огурцы Ботаника короткоплодные",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Без обработки",
+        "Вид овощей": "Огурцы",
+        "Разновидность": "Гладкие, Короткоплодные",
+        "Сорт": "Без сорта",
+        "Вес": "420.0 г",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "при температуре +4(±2)°С",
+        "Срок хранения": "14 сут"
+      },
+      "description": "Короткоплодные огурцы отличаются тонкой кожицей насыщенного зеленого цвета. Овощи обладают сочной хрустящей структурой с практически незаметными семечками. Отличаются привлекательным товарным видом и хрустящей текстурой. Сорт прекрасно подойдет для употребления в свежем виде: такие огурцы можно добавлять в салаты, закуски, сэндвичи.",
+      "collections_line": "В подборках Вид упаковки: ЛотокСпособ обработки: Без обработкиВид овощей: ОгурцыТип продукта: Свежие овощиБренд: БотаникаВес, гр: 401 - 500",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Алена",
+          "date": "2025-05-17",
+          "text": "Вкусные, сочные, хрустящие, ароматные!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Максим",
+          "date": "2025-05-11",
+          "text": "Хорошие огурцы. Мне понравились. Не кислые, ароматные.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ягелло",
+          "date": "2025-04-15",
+          "text": "Очень вкусные хрустящие огурчики. В упаковке 4 шт. Корка тонкая. Сочные.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ0NzcwMzA2L29yaWdpbmFsLzEvMjAyNi0wMS0yMSUyMDE1JTNBMDUlM0E1My42NTU5MjUlMkIwMCUzQTAwLzQ0NzcwMzA2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Овощи"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/121666-pomidory-rozovye-a5903f0",
+      "external_id": "121666",
+      "name": "Помидоры розовые",
+      "price_line": "239,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Без обработки",
+        "Вид овощей": "Помидоры",
+        "Разновидность": "Розовый",
+        "Сорт": "Без сорта",
+        "Вес": "300.0 г",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "При температуре от +3°С до +5°С",
+        "Срок хранения": "14,0 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: Без брендаСпособ обработки: Без обработкиВид овощей: ПомидорыТип продукта: Свежие овощиВид упаковки: Без упаковкиВес, гр: 201 - 300",
+      "reviews_summary": {
+        "rating_value": 3.2,
+        "review_count": 116,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Александр",
+          "date": "2026-04-22",
+          "text": "Не зрелые. Кислые и хрустят.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2026-04-17",
+          "text": "Помидоры жёсткие, не сочные и не похожи на\" розовые помидоры \". Выброшенные деньги",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Светлана",
+          "date": "2026-03-07",
+          "text": "Хорошие помидоры!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMTY2Ni9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E0MCUzQTUzLjU1ODIzNSUyQjAwJTNBMDAvMTIxNjY2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Овощи"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/89582-morkov-mytaya-1a7ee3d",
+      "external_id": "89582",
+      "name": "Морковь мытая",
+      "price_line": "90,90 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Мытые",
+        "Вид овощей": "Морковь",
+        "Сорт": "Без сорта",
+        "Вид упаковки": "Полиэтиленовый пакет",
+        "Условия хранения": "При температуре от +3°С до +8°С",
+        "Срок хранения": "1 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Способ обработки: МытыеВид овощей: МорковьВид упаковки: ПакетТип продукта: Свежие овощиБренд: Без бренда",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 67,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Иван",
+          "date": "2026-04-09",
+          "text": "Очень вкусная морковь, сладкая, сочная, в суп такую даже жалко ))",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2026-03-28",
+          "text": "По форме рожка мороженного Гигант. Чистая, мытая, как будто почистили. На вкус сладкая без горечи",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Руслан",
+          "date": "2025-12-29",
+          "text": "Обычно приезжает крупная, в этот раз все морковки примерно по 15-20 см.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg5NTgyL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUxJTNBNTAuMDE3ODMxJTJCMDAlM0EwMC84OTU4Ml8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Овощи"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/645465-kartofel-ranniy-debc0e6",
+      "external_id": "645465",
+      "name": "Картофель ранний",
+      "price_line": "36,95 ₽ за 500 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Без обработки",
+        "Вид овощей": "Картофель",
+        "Разновидность": "Белый",
+        "Сорт": "Без сорта",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "8 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: ПакетВид овощей: КартофельБренд: Без брендаСпособ обработки: Без обработкиТип продукта: Свежие овощи",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 102,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2026-04-08",
+          "text": "Вкусный картофель!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Светлана",
+          "date": "2026-03-20",
+          "text": "Очень хороший картофель, вкусно, чисто и размер отличный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Константин",
+          "date": "2025-08-28",
+          "text": "Сразу - вроде, ничего. Но если полежит - становится мягким, при варке - стеклянистый. Переудобрили!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY0NTQ2NS9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1MyUzQTMwLjkwMDU3NCUyQjAwJTNBMDAvNjQ1NDY1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Овощи"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/23559271-pomidory-eko-kul-tura-na-vetke-450-g-e79cb85",
+      "external_id": "23559271",
+      "name": "Помидоры Эко-культура на ветке 450 г",
+      "price_line": "99,00 ₽ за 450 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Без обработки",
+        "Вид овощей": "Помидоры",
+        "Разновидность": "На ветке",
+        "Сорт": "Без сорта",
+        "Вес": "450.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +2°C до +16°C и относительной влажности воздуха 85-90%",
+        "Срок хранения": "21 сут"
+      },
+      "description": "Красные томаты черри на ветке &#34;Эко-культура&#34; имеют красивую сливовидную форму, насыщенный цвет, прекрасный аромат. Когда вы оказываетесь в его власти, томаты оставляют после себя удивительно долгое и невероятно сладкое послевкусие, которое не оставляет шанса другим томатам попасть на ваш стол.",
+      "collections_line": "В подборках Вес, гр: 401 - 500Тип продукта: Свежие овощиВид упаковки: ПакетСпособ обработки: Без обработкиВид овощей: ПомидорыБренд: Эко-культура",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzNTU5MjcxL29yaWdpbmFsLzEvMjAyNC0wMy0xM1QxNSUzQTMwJTNBMzAuNDg1NjcyJTJCMDAlM0EwMC8yMzU1OTI3MV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Овощи"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/36303181-kartofel-dlya-varki-metro-chef-3-kg-7a4c9b2",
+      "external_id": "36303181",
+      "name": "Картофель для варки METRO Chef 3 кг",
+      "price_line": "229,00 ₽ за 3 кг",
+      "composition": "картофель",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Без обработки",
+        "Вид овощей": "Картофель",
+        "Сорт": "Без сорта",
+        "Вес": "3.0 кг",
+        "Вид упаковки": "Сетка",
+        "Условия хранения": "При температуре от +2°С до +3°С",
+        "Срок хранения": "21 сут"
+      },
+      "description": "Картофель для варки METRO Chef порадует вас легкой рассыпчатостью и ярким сладковатым вкусом. Добавьте сметану, масло, свежий укроп, и отварной картофель станет прекрасным полноценным весенним блюдом.",
+      "collections_line": "В подборках Бренд: METRO ChefВид упаковки: СеткаСпособ обработки: Без обработкиВид овощей: КартофельТип продукта: Набор овощейВес, гр: 2001 - 3000",
+      "reviews_summary": {
+        "rating_value": 4.1,
+        "review_count": 29,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2026-05-01",
+          "text": "Пришла вся зелёная.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "ШОГИЯ",
+          "date": "2026-04-06",
+          "text": "свежие, вкусные, на подбор. всегда беру их на всю семью",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2026-02-13",
+          "text": "Просто мелочь ,а не картошка которая на картинке",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2MzAzMTgxL29yaWdpbmFsLzEvMjAyNS0wNS0xNVQwNiUzQTA3JTNBNDkuNTg3NTM0JTJCMDAlM0EwMC8zNjMwMzE4MV8xLnBuZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Овощи"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1504977-kartofel-165bd48",
+      "external_id": "1504977",
+      "name": "Картофель",
+      "price_line": "249,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Способ обработки": "Без обработки",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид овощей": "Картофель",
+        "Разновидность": "Белый",
+        "Сорт": "Без сорта",
+        "Вес": "500.0 г",
+        "Вид упаковки": "Полиэтиленовый пакет",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "1 мес"
+      },
+      "description": "METRO Cash&amp;Carry; – это имя стоит за одной из величайших историй успеха в современной торговле. На протяжении почти более 50 лет компания предлагает профессиональным клиентам широчайший ассортимент товаров, специально подобранных для их нужд.",
+      "collections_line": "В подборках Способ обработки: Без обработкиВид овощей: КартофельБренд: Без брендаВид упаковки: ПакетВес, гр: 401 - 500Тип продукта: Свежие овощи",
+      "reviews_summary": {
+        "rating_value": 3.5,
+        "review_count": 302,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Жанна",
+          "date": "2026-04-09",
+          "text": "Внешне картофель не плохой, но мелкий, и в добавок более 70 % зелёного.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2026-03-29",
+          "text": "Половина зеленой, мягкая, много счищать.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Сергей",
+          "date": "2026-03-22",
+          "text": "Картофель перемороженный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDQ5Nzcvb3JpZ2luYWwvMS8yMDI0LTA0LTAyVDA4JTNBNDIlM0ExMC42NjU0MzglMkIwMCUzQTAwLzE1MDQ5NzdfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Овощи"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/45580-kabachki-gruntovye-aeab399",
+      "external_id": "45580",
+      "name": "Кабачки грунтовые",
+      "price_line": "124,50 ₽ за 500 г",
+      "composition": null,
+      "general_info": {
+        "Способ обработки": "Без обработки",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид овощей": "Кабачки",
+        "Сорт": "Без сорта",
+        "Особенности": "Грунтовые",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "При температуре от +5°С до +10°С",
+        "Срок хранения": "10 сут"
+      },
+      "description": "Кабачки богаты калием, железом, витамином С, каротином, органическими кислотами, клетчаткой, витаминами группы В и РР, при этом легко усваиваются и обладают очень низкой калорийностью, оказывают стимулирующее действие на желудочно-кишечный тракт. Являются диетическим продуктом, который чрезвычайно полезен для рациона спортсменов, людей с проблемами пищеварения или идущим на поправку после болезни, для детского питания. В овоще содержатся пищевые волокна, которые эффективно выводят из организма токсичные вещества, избыток жидкости и холестерина.",
+      "collections_line": "В подборках Бренд: Без брендаВид упаковки: Без упаковкиСпособ обработки: Без обработкиВид овощей: КабачкиТип продукта: Свежие овощиОсобенности: Грунтовые",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 72,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2025-09-05",
+          "text": "Отличные кабачки! Свежие. Буду готовить овощное рагу.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2025-07-31",
+          "text": "«Замученные» кабачки",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталия",
+          "date": "2025-07-29",
+          "text": "Пожарила, очень вкусные кабачки!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ1NTgwL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUwJTNBMzEuOTk3Njg2JTJCMDAlM0EwMC80NTU4MF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Овощи"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16035282-ogurtsy-metro-chef-gladkie-fc12277",
+      "external_id": "16035282",
+      "name": "Огурцы Metro Chef гладкие",
+      "price_line": "26,97 ₽ за 300 г",
+      "composition": null,
+      "general_info": {
+        "Способ обработки": "Мытые",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид овощей": "Огурцы",
+        "Разновидность": "Гладкие",
+        "Сорт": "Без сорта",
+        "Вид упаковки": "Полиэтиленовый пакет",
+        "Условия хранения": "При температуре от +4°С до +8°С",
+        "Срок хранения": "13 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Способ обработки: МытыеВид овощей: ОгурцыТип продукта: Свежие овощиБренд: METRO ChefВид упаковки: Пакет",
+      "reviews_summary": {
+        "rating_value": 3.8,
+        "review_count": 26,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2025-09-05",
+          "text": "Отличные огурцы!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алёна",
+          "date": "2024-12-21",
+          "text": "В этот раз пришли ужасного качества, ни кто есть не стал 😢",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2024-02-17",
+          "text": "Безвкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MDM1MjgyL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0E1Mi40NzcxNzMlMkIwMCUzQTAwLzE2MDM1MjgyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Овощи"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/134932-ogurtsy-sredneplodnye-6de7228",
+      "external_id": "134932",
+      "name": "Огурцы среднеплодные",
+      "price_line": "183,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Способ обработки": "Без обработки",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид овощей": "Огурцы",
+        "Разновидность": "Среднеплодные",
+        "Сорт": "Без сорта",
+        "Вес": "300.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +3°С до +8°С",
+        "Срок хранения": "14 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид овощей: ОгурцыТип продукта: Свежие овощиВид упаковки: ПакетСпособ обработки: Без обработкиБренд: Без брендаВес, гр: 201 - 300",
+      "reviews_summary": {
+        "rating_value": 2.6,
+        "review_count": 44,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Александр",
+          "date": "2026-04-22",
+          "text": "Перезрели. Начали желтеть и потеряли хруст.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Тарана",
+          "date": "2026-03-12",
+          "text": "Шикарные, хрустящие 👍🏻",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2025-09-18",
+          "text": "Мягкие, большие и желтеть начали",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNDkzMi9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0EzNyUzQTM4LjAxMTY3MyUyQjAwJTNBMDAvMTM0OTMyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Овощи"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/25913-baklazhany-1dca3c2",
+      "external_id": "25913",
+      "name": "Баклажаны",
+      "price_line": "199,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Способ обработки": "Без обработки",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид овощей": "Баклажан",
+        "Сорт": "Без сорта",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "При температуре от +8°C до +10°C",
+        "Срок хранения": "15 сут"
+      },
+      "description": "&#34;Баклажан – один из самых желанных овощей на столах у россиян, хотя сам родом из Азии. Полезные свойства «синеньких» — так любя их называют гурманы – сложно переоценить. В них много клетчатки, микроэлементов и витаминов, которые сохраняются даже после тушения и обжарки. Особенно вкусны молодые плоды. Их отличает глубокий фиолетовый глянец и упругая мякоть, а вот в перезрелых и крупных овощах много семечек и они горчат.",
+      "collections_line": "В подборках Вид упаковки: Без упаковкиСпособ обработки: Без обработкиТип продукта: Свежие овощиБренд: Без брендаВид овощей: Баклажан",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 48,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Людмила",
+          "date": "2025-12-21",
+          "text": "Баклажаны крупные, блестящие снаружи. Внутри - на 1/4 объема- мякоть коричневая.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Надежда",
+          "date": "2025-09-19",
+          "text": "Боклажаны мелкие , качество не очень , Из 4 кг только штуки 4 нормальные Больше брать не буду",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2025-06-21",
+          "text": "Заказала их чтоб рулетики сделать, 500 грамм, то есть в среднем два небольших или один огромный. Привезли 4 мулипуськи, размером с колючий огурец) впервые вижу таких мелких, правда, ну чуть больше сосиски-купата. Зафаршировала и кинула в аэрогриль, рулетикт с таких не сделать, но приколько всеж :)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1OTEzL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQ3JTNBMjEuMDQ0MDc5JTJCMDAlM0EwMC8yNTkxM18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Овощи"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/45579-pomidory-krasnye-6bdb760",
+      "external_id": "45579",
+      "name": "Помидоры красные",
+      "price_line": "119,00 ₽ за 500 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Без обработки",
+        "Вид овощей": "Помидоры",
+        "Разновидность": "Красный",
+        "Сорт": "Без сорта",
+        "Вес": "500.0 г",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "При температуре от +3°С до +7°С",
+        "Срок хранения": "21,0 сут"
+      },
+      "description": "Славятся низкой калорийностью и высоким содержанием витаминов, клетчатки, пектина и минеральных веществ. В них содержатся также каротиноиды, кислоты и мощный антиоксидант ликопин. Помидор - незаменимый продукт в мировой кулинарии. Он - основа многочисленных соусов, маринадов, кетчупа, испанского холодного супа Гаспачо или итальянской закуски Капрезе. С ним делают салаты, его тушат, солят и консервируют. Помидоры на веточке особенно красиво смотрятся в запеченном виде.",
+      "collections_line": "В подборках Бренд: Без брендаВид упаковки: Без упаковкиСпособ обработки: Без обработкиВес, гр: 401 - 500Вид овощей: ПомидорыТип продукта: Свежие овощи",
+      "reviews_summary": {
+        "rating_value": 3.8,
+        "review_count": 93,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Светлана",
+          "date": "2026-03-07",
+          "text": "Хорошие помидоры !",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2026-02-10",
+          "text": "Целые,среднего размера,но очень бледные,чуть розоватые.Надо лежать и лежать...",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2026-01-07",
+          "text": "Хорошее качество",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ1NTc5L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUwJTNBMzEuNzQ4MDU1JTJCMDAlM0EwMC80NTU3OV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Овощи"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/65988-kapusta-belokochannaya-rannyaya-1-4-kg-9c041d6",
+      "external_id": "65988",
+      "name": "Капуста белокочанная ранняя ~1,4 кг",
+      "price_line": "130,06 ₽ за 1,4 кг",
+      "composition": null,
+      "general_info": {
+        "Способ обработки": "Без обработки",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид овощей": "Капуста",
+        "Разновидность": "Белокочанная",
+        "Сорт": "Без сорта",
+        "Вес": "1.4 кг",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "При температуре от 0°С до +3°С",
+        "Срок хранения": "30 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид овощей: КапустаВид упаковки: Без упаковкиВес, гр: 1001 - 1500Способ обработки: Без обработкиТип продукта: Свежие овощиБренд: Без бренда",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 36,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Галина",
+          "date": "2025-07-02",
+          "text": "Хорошая, свежая капуста",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Виктория",
+          "date": "2025-04-03",
+          "text": "Это не молодая капуста, самая обычная старая и дорогая(((",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Светлана",
+          "date": "2024-05-12",
+          "text": "Рыхлая, не плотная.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY1OTg4L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUxJTNBMDguNDA4MzA2JTJCMDAlM0EwMC82NTk4OF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Овощи"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15921668-pomidory-metro-chef-3002257",
+      "external_id": "15921668",
+      "name": "Помидоры METRO Chef",
+      "price_line": "276,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Способ обработки": "Мытые",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид овощей": "Помидоры",
+        "Сорт": "Без сорта",
+        "Вес": "500.0 г",
+        "Вид упаковки": "Полиэтиленовый пакет",
+        "Условия хранения": "При температуре от +3°С до +7°С",
+        "Срок хранения": "15,0 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вес, гр: 401 - 500Вид овощей: ПомидорыВид упаковки: ПакетСпособ обработки: МытыеТип продукта: Свежие овощиБренд: METRO Chef",
+      "reviews_summary": {
+        "rating_value": 3.3,
+        "review_count": 40,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2026-04-15",
+          "text": "Хорошие, но не вау.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2025-09-16",
+          "text": "Прекрасные плотненькие помидоры, не сладкие, но это сорт такой. Спасибо",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александр",
+          "date": "2025-07-14",
+          "text": "Абсолютно не имеют вкуса, водянистые. Если б с закрытыми глазами ел, то даже и не понял бы, что это помидор.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1OTIxNjY4L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0EwOS4xNTc1NjIlMkIwMCUzQTAwLzE1OTIxNjY4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Овощи"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/155175-kapusta-belokochannaya-1-8-kg-69cd558",
+      "external_id": "155175",
+      "name": "Капуста белокочанная ~1,8 кг",
+      "price_line": "86,22 ₽ за 1,8 кг",
+      "composition": null,
+      "general_info": {
+        "Способ обработки": "Без обработки",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид овощей": "Капуста",
+        "Разновидность": "Белокочанная",
+        "Сорт": "Без сорта",
+        "Вес": "1.8 кг",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +2°С до +8°С",
+        "Срок хранения": "21 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид овощей: КапустаБренд: Без брендаВид упаковки: ПакетВес, гр: 1501 - 2000Способ обработки: Без обработкиТип продукта: Свежие овощи",
+      "reviews_summary": {
+        "rating_value": 4.1,
+        "review_count": 85,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Алла",
+          "date": "2026-04-20",
+          "text": "Капуста не очень хорошая , листы попадаются с чернотой.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Виктория",
+          "date": "2026-02-01",
+          "text": "Капусте чем то болеет, листья местами черные, как будто высушенные места",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2025-11-23",
+          "text": "Отличная капуста.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NTE3NS9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E0MiUzQTUyLjU3NDU3NSUyQjAwJTNBMDAvMTU1MTc1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Овощи"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

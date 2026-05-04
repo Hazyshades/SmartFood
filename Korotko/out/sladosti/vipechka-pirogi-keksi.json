@@ -1,0 +1,1976 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/vipechka-pirogi-keksi",
+    "fetched_at": "2026-05-03T01:48:09.737875+00:00"
+  },
+  "section": {
+    "slug": "sladosti",
+    "name": "Сладости"
+  },
+  "category": {
+    "slug": "vipechka-pirogi-keksi",
+    "name": "Выпечка, пироги, кексы",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Сладости",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Выпечка, пироги, кексы"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/15981367-keksy-yubileynoe-mini-s-molochnym-shokoladom-140-g",
+      "external_id": "15981367",
+      "name": "Кексы Юбилейное Мини с молочным шоколадом 140 г",
+      "price_text": "Цена без скидки за 1 шт.161,00 ₽Цена со скидкой за 1 шт.139,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.139,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1OTgxMzY3L29yaWdpbmFsLzEvMjAyNS0xMi0wMSUyMDEyJTNBMzAlM0EyNC43NjMwMDUlMkIwMCUzQTAwLzE1OTgxMzY3XzEuanBn.jpg",
+      "card_text": "5\n2\nСкидка\n-14%\nКексы Юбилейное Мини с молочным шоколадом 140 г\n140 г\nЦена без скидки за 1 шт.\n161,00 ₽\nЦена со скидкой за 1 шт.\n139,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/18498640-shtrudel-metro-chef-yabloko-vishnya-zamorozhennyy-600-g",
+      "external_id": "18498640",
+      "name": "Штрудель Metro Chef яблоко-вишня замороженный 600 гЗаморозка",
+      "price_text": "Цена без скидки за 1 шт.419,00 ₽Цена со скидкой за 1 шт.359,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.359,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4NDk4NjQwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0EzMC40MzczNDclMkIwMCUzQTAwLzE4NDk4NjQwXzEuanBn.jpg",
+      "card_text": "2,9\n27\nСкидка\n-14%\nШтрудель Metro Chef яблоко-вишня замороженный 600 г\nЗаморозка\n600 г\nЦена без скидки за 1 шт.\n419,00 ₽\nЦена со скидкой за 1 шт.\n359,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/18498641-shtrudel-metro-chef-yabloko-koritsa-zamorozhennyy-600-g",
+      "external_id": "18498641",
+      "name": "Штрудель Metro Chef яблоко-корица замороженный 600 гЗаморозка",
+      "price_text": "Цена без скидки за 1 шт.359,00 ₽Цена со скидкой за 1 шт.309,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.309,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4NDk4NjQxL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDUlM0EzNS4zMTM3NjUlMkIwMCUzQTAwLzE4NDk4NjQxXzEuanBn.jpg",
+      "card_text": "3,8\n25\nСкидка\n-14%\nШтрудель Metro Chef яблоко-корица замороженный 600 г\nЗаморозка\n600 г\nЦена без скидки за 1 шт.\n359,00 ₽\nЦена со скидкой за 1 шт.\n309,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/18498642-shtrudel-metro-chef-yabloko-chernaya-smorodina-zamorozhennyy-600-g",
+      "external_id": "18498642",
+      "name": null,
+      "price_text": null,
+      "old_price_text": null,
+      "image": null,
+      "card_text": null
+    },
+    {
+      "product_url": "https://kuper.ru/products/20034-ulitka-cheremushki-s-kremom-i-izyumom-2-sht-h-50-g",
+      "external_id": "20034",
+      "name": "Улитка Черемушки с кремом и изюмом 2 шт х 50 г",
+      "price_text": "Цена за 1 шт.66,90 ₽",
+      "old_price_text": "Цена за 1 шт.66,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMDM0L29yaWdpbmFsLzEvMjAyNi0wNC0wNiUyMDEyJTNBMjUlM0E1My4zNTMzMjYlMkIwMCUzQTAwLzIwMDM0XzEuanBn.avif",
+      "card_text": "4,7\n5\nУлитка Черемушки с кремом и изюмом 2 шт х 50 г\n100 г\nЦена за 1 шт.\n66,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20146-shtrudel-cheremushki-s-yablokom-70-g-0f639e8",
+      "external_id": "20146",
+      "name": "Штрудель Черемушки с яблоком 70 г",
+      "price_text": "Цена за 1 шт.49,90 ₽",
+      "old_price_text": "Цена за 1 шт.49,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMTQ2L29yaWdpbmFsLzEvMjAyNC0xMC0xNyUyMDEyJTNBMjglM0EwNy41NzcwMTIlMkIwMCUzQTAwLzIwMTQ2XzEuanBn.jpg",
+      "card_text": "Штрудель Черемушки с яблоком 70 г\n70 г\nЦена за 1 шт.\n49,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22903298-bulochka-hlebnyy-dom-s-koritsey-zamorozhennaya-90-g-x-2-sht",
+      "external_id": "22903298",
+      "name": "Булочка Хлебный Дом с корицей замороженная 90 г x 2 штЗаморозка",
+      "price_text": "Цена за 1 шт.111,00 ₽",
+      "old_price_text": "Цена за 1 шт.111,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyOTAzMjk4L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNSUzQTI5JTNBMzYuMDc5NDQ5JTJCMDAlM0EwMC8yMjkwMzI5OF8xLmpwZw==.avif",
+      "card_text": "4,7\n35\nБулочка Хлебный Дом с корицей замороженная 90 г x 2 шт\nЗаморозка\n180 г\nЦена за 1 шт.\n111,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24008-vatrushka-cheremushki-s-tvorozhnoy-nachinkoy-100-g-2c6718f",
+      "external_id": "24008",
+      "name": "Ватрушка Черемушки с творожной начинкой 100 г",
+      "price_text": "Цена за 1 шт.73,90 ₽",
+      "old_price_text": "Цена за 1 шт.73,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MDA4L29yaWdpbmFsLzEvMjAyNC0wNC0wNFQxNCUzQTA3JTNBMzMuODI5MzA5JTJCMDAlM0EwMC8yNDAwOF8xLmpwZw==.jpg",
+      "card_text": "мало оценок\n1\nВатрушка Черемушки с творожной начинкой 100 г\n100 г\nЦена за 1 шт.\n73,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24085-konvertik-master-pirogov-venskiy-s-grushey-70-g-40b06d9",
+      "external_id": "24085",
+      "name": "Конвертик Мастер Пирогов Венский с грушей 70 г",
+      "price_text": "Цена за 1 шт.59,90 ₽",
+      "old_price_text": "Цена за 1 шт.59,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MDg1L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTMxJTNBMzUuNzExMTM0JTJCMDAlM0EwMC8yNDA4NV8xLmpwZw==.jpg",
+      "card_text": "4\n3\nКонвертик Мастер Пирогов Венский с грушей 70 г\n70 г\nЦена за 1 шт.\n59,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24107-vatrushka-master-pirogov-s-tvorogom-100-g-54f98f1",
+      "external_id": "24107",
+      "name": "Ватрушка Мастер Пирогов с творогом 100 г",
+      "price_text": "Цена за 1 шт.93,90 ₽",
+      "old_price_text": "Цена за 1 шт.93,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MTA3L29yaWdpbmFsLzEvMjAyNi0wMS0wNCUyMDE1JTNBMDclM0E1OS4xNTQ3MDUlMkIwMCUzQTAwLzI0MTA3XzEuanBn.avif",
+      "card_text": "5\n2\nВатрушка Мастер Пирогов с творогом 100 г\n100 г\nЦена за 1 шт.\n93,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24782132-rulet-master-pirogov-s-makom-i-izyum-250-g",
+      "external_id": "24782132",
+      "name": null,
+      "price_text": null,
+      "old_price_text": null,
+      "image": null,
+      "card_text": null
+    },
+    {
+      "product_url": "https://kuper.ru/products/25874303-sloyka-hlebnyy-dom-sladkaya-klubnika-55-g",
+      "external_id": "25874303",
+      "name": "Слойка Хлебный Дом сладкая клубника 55 г",
+      "price_text": "Цена за 1 шт.37,90 ₽",
+      "old_price_text": "Цена за 1 шт.37,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1ODc0MzAzL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNSUzQTM4JTNBNDIuOTU4Njc5JTJCMDAlM0EwMC8yNTg3NDMwM18xLmpwZw==.avif",
+      "card_text": "мало оценок\n1\nСлойка Хлебный Дом сладкая клубника 55 г\n55 г\nЦена за 1 шт.\n37,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/25874316-sloyka-hlebnyy-dom-s-yablokom-55-g",
+      "external_id": "25874316",
+      "name": "Слойка Хлебный Дом с яблоком 55 г",
+      "price_text": "Цена за 1 шт.37,90 ₽",
+      "old_price_text": "Цена за 1 шт.37,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1ODc0MzE2L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNSUzQTM4JTNBNDMuMTQ4MzQ5JTJCMDAlM0EwMC8yNTg3NDMxNl8xLmpwZw==.avif",
+      "card_text": "3,8\n3\nСлойка Хлебный Дом с яблоком 55 г\n55 г\nЦена за 1 шт.\n37,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/26900542-pirozhok-ya-pekar-karel-skiy-s-brusnikoy-zamorozhennyy-87-g-x-4-sht",
+      "external_id": "26900542",
+      "name": "Пирожок Я-пекарь﻿ Карельский с брусникой замороженный 87 г...Заморозка",
+      "price_text": "Цена за 1 шт.319,00 ₽",
+      "old_price_text": "Цена за 1 шт.319,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2OTAwNTQyL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNSUzQTQ5JTNBMTQuMDA0NDA1JTJCMDAlM0EwMC8yNjkwMDU0Ml8xLmpwZw==.avif",
+      "card_text": "5\n5\nBMPL 10% от 2 шт\nПирожок Я-пекарь﻿ Карельский с брусникой замороженный 87 г...\nЗаморозка\n348 г\nЦена за 1 шт.\n319,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/30308-kruassany-7-days-s-kremom-so-vkusom-vanil-65-g-h-4-sht",
+      "external_id": "30308",
+      "name": "Круассаны 7 Days с кремом со вкусом ваниль 65 г х 4 шт",
+      "price_text": "Цена без скидки за 1 шт.224,00 ₽Цена со скидкой за 1 шт.179,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.179,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwMzA4L29yaWdpbmFsLzEvMjAyNi0wMi0xOCUyMDE1JTNBMjQlM0EyMC43OTYyNDklMkIwMCUzQTAwLzMwMzA4XzEuanBn.jpg",
+      "card_text": "5\n3\nСкидка\n-20%\nКруассаны 7 Days с кремом со вкусом ваниль 65 г х 4 шт\n260 г\nЦена без скидки за 1 шт.\n224,00 ₽\nЦена со скидкой за 1 шт.\n179,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/30745169-pletenka-delifrance-klenovyy-pekan-80-g",
+      "external_id": "30745169",
+      "name": "Плетенка Delifrance Кленовый пекан 80 г",
+      "price_text": "Цена за 1 шт.109,00 ₽",
+      "old_price_text": "Цена за 1 шт.109,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwNzQ1MTY5L29yaWdpbmFsLzEvMjAyNC0xMi0yNCUyMDEwJTNBMzUlM0E0NS40NjA5NTIlMkIwMCUzQTAwLzMwNzQ1MTY5XzEuanBn.avif",
+      "card_text": "мало оценок\n1\nПлетенка Delifrance Кленовый пекан 80 г\n80 г\nЦена за 1 шт.\n109,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/34265-kruassany-7-days-s-kremom-kakao-65-g-h-4-sht-5e4ec76",
+      "external_id": "34265",
+      "name": "Круассаны 7 Days с кремом какао 65 г х 4 шт",
+      "price_text": "Цена без скидки за 1 шт.224,00 ₽Цена со скидкой за 1 шт.179,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.179,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0MjY1L29yaWdpbmFsLzEvMjAyNi0wMi0xOCUyMDE1JTNBMjMlM0ExNy4wNTI1NjYlMkIwMCUzQTAwLzM0MjY1XzEuanBn.jpg",
+      "card_text": "5\nСкидка\n-20%\nКруассаны 7 Days с кремом какао 65 г х 4 шт\n260 г\nЦена без скидки за 1 шт.\n224,00 ₽\nЦена со скидкой за 1 шт.\n179,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/37239278-ulitka-delifrance-s-koritsey-75-g-93bb18a",
+      "external_id": "37239278",
+      "name": "Улитка Delifrance с корицей 75 г",
+      "price_text": "Цена за 1 шт.71,90 ₽",
+      "old_price_text": "Цена за 1 шт.71,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM3MjM5Mjc4L29yaWdpbmFsLzEvMjAyNC0wOC0yN1QxMiUzQTM0JTNBMDYuOTAzMzU4JTJCMDAlM0EwMC8zNzIzOTI3OF8xLmpwZw==.avif",
+      "card_text": "мало оценок\nУлитка Delifrance с корицей 75 г\n75 г\nЦена за 1 шт.\n71,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/39185612-vatrushka-hlebnyy-dom-s-tvorogom-80-g-c14dba5",
+      "external_id": "39185612",
+      "name": "Ватрушка Хлебный Дом с творогом 80 г",
+      "price_text": "Цена без скидки за 1 шт.78,90 ₽Цена со скидкой за 1 шт.58,91 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.58,91 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5MTg1NjEyL29yaWdpbmFsLzEvMjAyNS0xMS0wMSUyMDA4JTNBMjUlM0E0NC4wODQ4MDMlMkIwMCUzQTAwLzM5MTg1NjEyXzEuanBn.avif",
+      "card_text": "Скидка\n-25%\nВатрушка Хлебный Дом с творогом 80 г\n80 г\nЦена без скидки за 1 шт.\n78,90 ₽\nЦена со скидкой за 1 шт.\n58,91 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/39626243-keks-ulker-8-kek-s-kakao-40-g",
+      "external_id": "39626243",
+      "name": "Кекс Ulker 8 Kek с какао 40 г",
+      "price_text": "Цена без скидки за 1 шт.51,90 ₽Цена со скидкой за 1 шт.39,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.39,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5NjI2MjQzL29yaWdpbmFsLzEvMjAyNC0xMS0wMiUyMDE0JTNBMTQlM0EyOS4yNzQ4NTAlMkIwMCUzQTAwLzM5NjI2MjQzXzEuanBn.jpg",
+      "card_text": "мало оценок\n1\nСкидка\n-23%\nКекс Ulker 8 Kek с какао 40 г\n40 г\nЦена без скидки за 1 шт.\n51,90 ₽\nЦена со скидкой за 1 шт.\n39,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/42319-kruassany-evropeyskiy-hleb-s-shokoladnym-kremom-zamorozhennye-90-g-h-3-sht-761d174",
+      "external_id": "42319",
+      "name": "Круассаны Европейский Хлеб с шоколадным кремом замороженные...Заморозка",
+      "price_text": "Цена за 1 шт.168,00 ₽",
+      "old_price_text": "Цена за 1 шт.168,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyMzE5L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTMyJTNBMjMuMjQ1NzE3JTJCMDAlM0EwMC80MjMxOV8xLmpwZw==.avif",
+      "card_text": "4\n15\nКруассаны Европейский Хлеб с шоколадным кремом замороженные...\nЗаморозка\n270 г\nЦена за 1 шт.\n168,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/42320-kruassany-evropeyskiy-hleb-s-karamel-yu-zamorozhennye-65-g-h-5-sht-722f5db",
+      "external_id": "42320",
+      "name": "Круассаны Европейский Хлеб с карамелью замороженные 65 г х...Заморозка",
+      "price_text": "Цена без скидки за 1 шт.191,00 ₽Цена со скидкой за 1 шт.143,36 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.143,36 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyMzIwL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTMyJTNBMjMuNDE4NDM0JTJCMDAlM0EwMC80MjMyMF8xLmpwZw==.avif",
+      "card_text": "3,6\n21\nСкидка\n-25%\nКруассаны Европейский Хлеб с карамелью замороженные 65 г х...\nЗаморозка\n325 г\nЦена без скидки за 1 шт.\n191,00 ₽\nЦена со скидкой за 1 шт.\n143,36 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/46215567-rulet-7-days-yagodnoe-assorti-200-g-9d209e4",
+      "external_id": "46215567",
+      "name": null,
+      "price_text": null,
+      "old_price_text": null,
+      "image": null,
+      "card_text": null
+    },
+    {
+      "product_url": "https://kuper.ru/products/49141-konvertik-master-pirogov-konvertik-s-vishney-70-g",
+      "external_id": "49141",
+      "name": "Конвертик Мастер Пирогов Конвертик с вишней 70 г",
+      "price_text": "Цена за 1 шт.59,90 ₽",
+      "old_price_text": "Цена за 1 шт.59,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ5MTQxL29yaWdpbmFsLzEvMjAyNS0wOS0wMyUyMDE1JTNBMTclM0E0Ni4wOTAyMDIlMkIwMCUzQTAwLzQ5MTQxXzEuanBn.avif",
+      "card_text": "5\n3\nBMPL 5% от 3 шт\nКонвертик Мастер Пирогов Конвертик с вишней 70 г\n70 г\nЦена за 1 шт.\n59,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/72017-konvertik-master-pirogov-konvertik-s-chernikoy-70-g",
+      "external_id": "72017",
+      "name": "Конвертик Мастер Пирогов Конвертик с черникой 70 г",
+      "price_text": "Цена за 1 шт.59,90 ₽",
+      "old_price_text": "Цена за 1 шт.59,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzcyMDE3L29yaWdpbmFsLzEvMjAyNC0xMS0xNSUyMDE0JTNBMDIlM0ExMi42MDI4MTUlMkIwMCUzQTAwLzcyMDE3XzEuanBn.jpg",
+      "card_text": "мало оценок\n1\nКонвертик Мастер Пирогов Конвертик с черникой 70 г\n70 г\nЦена за 1 шт.\n59,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/39626247-keks-ulker-8-kek-s-bananom-40-g",
+      "external_id": "39626247",
+      "name": "Кекс Ulker 8 Kek с бананом 40 г",
+      "price_text": "Цена без скидки за 1 шт.51,90 ₽Цена со скидкой за 1 шт.39,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.39,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5NjI2MjQ3L29yaWdpbmFsLzEvMjAyNC0xMS0wMiUyMDE0JTNBMTQlM0E1MC42MTE0NTYlMkIwMCUzQTAwLzM5NjI2MjQ3XzEuanBn.jpg",
+      "card_text": "5\n2\nСкидка\n-23%\nКекс Ulker 8 Kek с бананом 40 г\n40 г\nЦена без скидки за 1 шт.\n51,90 ₽\nЦена со скидкой за 1 шт.\n39,90 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/15981367-keksy-yubileynoe-mini-s-molochnym-shokoladom-140-g",
+      "external_id": "15981367",
+      "name": "Кексы Юбилейное Мини с молочным шоколадом 140 г",
+      "price_line": "139,00 ₽ за 140 г",
+      "composition": "Мука ПШЕНИЧНАЯ, масло растительное (пальмовое), кусочки молочного шоколада (сахар, МОЛОКО сухое цельное, какао тертое, масло какао, сыворотка сухая МОЛОЧНАЯ, эмульгатор (лецитин СОЕВЫЙ), ароматизатор), сахар, сироп глюкозно-фруктозный, ЯЙЦА, вода, агент влагоудерживающий (глицерин), разрыхлители (дигидропирофосфат натрия, гидрокарбонат натрия), соль, эмульгатор (эфиры полиглицерина и жирных кислот), ароматизатор, загуститель (камедь ксантановая).",
+      "general_info": {
+        "Способ приготовления": "Не требуют приготовления",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Шоколад",
+        "Вид теста": "Бисквитное",
+        "Режим хранения": "При комнатной температуре",
+        "Вес": "140.0 г",
+        "Количество в упаковке": "5 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Аннотация к содержанию жиров": "в том числе насыщенные жирные кислоты 10 г",
+        "Аннотация к содержанию углеводов": "в том числе сахара 29 г",
+        "Условия хранения": "При температуре не выше +23°C",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Мини-кексы Юбилейное – новый взгляд на любимую классику. Кексы с кусочками нежного молочного шоколада подарят сладкие воспоминания о счастливых моментах, которые объединяют нас, ведь все мы из одного теста. Уже более 110 лет бренд Юбилейное радует сердца и приносит гармонию в каждый день. Кусочки молочного шоколада делают каждый кекс еще вкуснее Удобная упаковка 140 г — отличный вариант для перекуса в офисе или на прогулке. Без консервантов и красителей, только из тщательно отобранных ингредиентов. Идеально для чаепития или кофе-брейка. Юбилейное — это отличная идея для того, чтобы подарить себе и близким немного счастья в каждом кусочке. Мини-кексы Юбилейное идеальны с чаем, кофе или как самостоятельный десерт. Наслаждайтесь мгновениями уюта и погружайтесь в атмосферу тепла и воспоминаний. Юбилейное – повод поделиться теплом с близкими и почувствовать, что у нас гораздо больше общего, чем кажется.",
+      "collections_line": "В подборках Тип продукта: КексКалорийность на 100 гр, ккал: 401 - 500Вес, гр: 101 - 200Начинка и добавки: ШоколадБренд: ЮбилейноеВид упаковки: КартоннаяВид теста: БисквитноеНачинка: СладкаяРежим хранения: При комнатной температуре",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Яна",
+          "date": "2024-07-24",
+          "text": "Очень вкусные кексы! Мягкие. Единственное, что плохо - это пальмовое масло.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2022-12-02",
+          "text": "Очень вкусные, каждый кексик отдельно упакован, удобно брать с собой.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1OTgxMzY3L29yaWdpbmFsLzEvMjAyNS0xMi0wMSUyMDEyJTNBMzAlM0EyNC43NjMwMDUlMkIwMCUzQTAwLzE1OTgxMzY3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Круассаны, пироги, выпечка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/18498640-shtrudel-metro-chef-yabloko-vishnya-zamorozhennyy-600-g",
+      "external_id": "18498640",
+      "name": "Штрудель Metro Chef яблоко-вишня замороженный 600 г",
+      "price_line": "359,00 ₽ за 600 г · Заморозка",
+      "composition": "Начинка (яблоко свежее, вишня свежемороженая, сахар, загуститель дикрахмаладипат ацетилированный, мальтодекстрин), мука пшеничная высшего сорта, масло подсолнечное, соль пищевая.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ приготовления": "Не требуют приготовления",
+        "Начинка и добавки": "Яблоко, Вишня",
+        "Вид теста": "Бездрожжевое",
+        "Режим хранения": "Замороженные",
+        "Вес": "600.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "При температуре -18°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После разморозки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 501 - 700Режим хранения: В морозилкеНачинка и добавки: ВишняВид упаковки: КартоннаяТип продукта: ШтрудельВид теста: БездрожжевоеНачинка: Сладкая",
+      "reviews_summary": {
+        "rating_value": 2.9,
+        "review_count": 27,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Светлана",
+          "date": "2025-02-07",
+          "text": "Очень вкусно, а с шариком мороженого- объедение.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-13",
+          "text": "А мне нравится, не знаю, почему такой низкий рейтинг, с мороженым или греческим йогуртом, отлично!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александр",
+          "date": "2024-05-03",
+          "text": "Невкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4NDk4NjQwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0EzMC40MzczNDclMkIwMCUzQTAwLzE4NDk4NjQwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Сладости",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Выпечка, пироги, кексы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/18498641-shtrudel-metro-chef-yabloko-koritsa-zamorozhennyy-600-g",
+      "external_id": "18498641",
+      "name": "Штрудель Metro Chef яблоко-корица замороженный 600 г",
+      "price_line": "309,00 ₽ за 600 г · Заморозка",
+      "composition": "Начинка (яблоко свежее, сахар, загуститель дикрахмаладипат ацетилированный, мальтодекстрин, корица), мука пшеничная высшего сорта, масло подсолнечное, соль пищевая.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ приготовления": "Не требуют приготовления",
+        "Начинка и добавки": "Яблоко, Корица",
+        "Вид теста": "Бездрожжевое",
+        "Режим хранения": "Замороженные",
+        "Вес": "600.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "При температуре -18°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После разморозки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: КартоннаяКалорийность на 100 гр, ккал: 100 - 200Вид теста: БездрожжевоеНачинка: СладкаяНачинка и добавки: КорицаБренд: METRO ChefТип продукта: ШтрудельВес, гр: 501 - 700Режим хранения: В морозилке",
+      "reviews_summary": {
+        "rating_value": 3.8,
+        "review_count": 25,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Анжелика",
+          "date": "2026-03-22",
+          "text": "Очень вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2026-03-18",
+          "text": "В духовку на 10 минут на 180 градусов - отличные получаются. Что для меня важно - нет молока и следов молока (может у кого тоже аллергия). Не калорийные для десерта",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ксения",
+          "date": "2026-03-03",
+          "text": "Разогревала в микроволновке , получилась как каша. Клестер . Разочарована 🙁",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4NDk4NjQxL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDUlM0EzNS4zMTM3NjUlMkIwMCUzQTAwLzE4NDk4NjQxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Сладости",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Выпечка, пироги, кексы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/18498642-shtrudel-metro-chef-yabloko-chernaya-smorodina-zamorozhennyy-600-g",
+      "external_id": "18498642",
+      "name": "Штрудель Metro Chef яблоко-черная смородина замороженный 600 г",
+      "price_line": "339,00 ₽ за 600 г · Заморозка",
+      "composition": "Начинка (яблоко свежее, черная смородина, сахар, загуститель дикрахмаладипат ацетилированный, мальтодекстрин), мука пшеничная высшего сорта, масло подсолнечное, соль пищевая.",
+      "general_info": {
+        "Способ приготовления": "Не требуют приготовления",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Яблоко, Чёрная смородина",
+        "Вид теста": "Бездрожжевое",
+        "Режим хранения": "Замороженные",
+        "Вес": "600.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "При температуре -18°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После разморозки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefКалорийность на 100 гр, ккал: 201 - 300Начинка: СладкаяВес, гр: 501 - 700Режим хранения: В морозилкеНачинка и добавки: Чёрная смородинаВид упаковки: КартоннаяТип продукта: ШтрудельВид теста: Бездрожжевое",
+      "reviews_summary": {
+        "rating_value": 3.5,
+        "review_count": 11,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Светлана",
+          "date": "2025-02-07",
+          "text": "Штрудель сделан по классическому рецепту, само название австро- германское. Те кто пишет , что нет слоёного теста, не знают вкуса правильного штруделя.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алеся",
+          "date": "2024-05-28",
+          "text": "Штрудель бомба, в меру сладкий , чувствуется вкус смородины , как домашний 👍🏼 всей семье пониавился , оказалось мало",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2024-03-13",
+          "text": "Второй раз беру потому что забываю, что он был не вкусный. Горчит, сухой, совсем не похож на штрудель. Порезан сразу на 4 кусочка. По инструкции готовить в микроволновке.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4NDk4NjQyL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0E1My4wNTMzMDglMkIwMCUzQTAwLzE4NDk4NjQyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Сладости",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Выпечка, пироги, кексы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20034-ulitka-cheremushki-s-kremom-i-izyumom-2-sht-h-50-g",
+      "external_id": "20034",
+      "name": "Улитка Черемушки с кремом и изюмом 2 шт х 50 г",
+      "price_line": "66,90 ₽ за 100 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, молоко питьевое пастеризованное топленое, вода питьевая, маргарин (рафинированные дезодорированные растительные масла в натуральном и отвержденном виде, вода, соль пищевая, эмульгаторы: Е471, Е475, ароматизатор, регулятор кислотности лимонная кислота, краситель аннато-куркумин), виноград сушеный, сахар, яйца куриные, начинка термостабильная Кремфил ванильный (глюкозный сироп, вода, сахар, загустители: крахмал кукурузный, Е466, жир растительный, соль, красители Е171, Е160а, консервант сорбат калия, регулятор кислотности винная кислота, ароматизатор, эмульгатор Е435), наполнитель (сахар, патока, жир растительный, сухие молочные продукты, стабилизатор пектины, консервант сорбат калия, красители: Е150a, E150c, E150d), смесь сухая для кремов и начинок (пудра сахарная, крахмал модифицированный, молоко цельное сухое, загуститель Е401, ароматизатор, краситель Е160а), дрожжи хлебопекарные, соль поваренная пищевая.",
+      "general_info": {
+        "Способ приготовления": "Не требуют приготовления",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Изюм, Крем",
+        "Вид теста": "Сдобное",
+        "Режим хранения": "При комнатной температуре",
+        "Вес": "100.0 г",
+        "Количество в упаковке": "2 шт",
+        "Вид упаковки": "Флоу-пак",
+        "Примечание к составу": "Может содержать следы соевого лецитина.",
+        "Условия хранения": "При температуре не выше +25°С и относительной влажности воздуха не более 85%",
+        "Срок хранения": "3 сут"
+      },
+      "description": "Булочка из дрожжевого теста с добавлением нежной кремовой начинки и изюма обладает имеет приятный ванильный аромат. Такая выпечка с мягкой текстурой идеально дополнит чашку горячего чая или кофе с утра. Булочку можно взять с собой на работу и съесть во время обеденного перерыва. Она обладает в меру сладким вкусом с небольшой кислинкой от изюма.",
+      "collections_line": "В подборках Начинка и добавки: ИзюмВид упаковки: Флоу-пакТип продукта: УлиткаКалорийность на 100 гр, ккал: 301 - 400Вид теста: СдобноеНачинка: СладкаяВес, гр: 51 - 100Режим хранения: При комнатной температуреБренд: Черемушки",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2024-02-12",
+          "text": "Мне не понравились улитки,крем странный внутри!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Игорь",
+          "date": "2023-12-07",
+          "text": "Мало крема. Раньше было больше начинки. Теперь от начинки только воспоминания. Булка вкусная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2023-09-26",
+          "text": "Вкусные булочки с изумом и кремом. Свежие и сочные.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMDM0L29yaWdpbmFsLzEvMjAyNi0wNC0wNiUyMDEyJTNBMjUlM0E1My4zNTMzMjYlMkIwMCUzQTAwLzIwMDM0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Круассаны, пироги, выпечка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20146-shtrudel-cheremushki-s-yablokom-70-g-0f639e8",
+      "external_id": "20146",
+      "name": "Штрудель Черемушки с яблоком 70 г",
+      "price_line": "49,90 ₽ за 70 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, вода питьевая, маргарин (масла растительные рафинированные дезодорированные (пальмовое, пальмовое модифицированное), вода, эмульгаторы: Е472с, Е475, соль, консервант кислота сорбиновая, регулятор кислотности Е 330), сахар, яблоки запеченные (сухие яблоки, загуститель модифицированный крахмал (картофельный, кукурузный), сахар, яблочный порошок, фруктоза, регуляторы кислотности: Е330, аскорбиновая кислота, картофельное волокно, ароматизатор, антиокислитель диоксид серы), маргарин (рафинированные, дезодорированные масла в натуральном и модифицированном виде (пальмовое и его фракции, подсолнечное, кокосовое), вода, эмульгаторы: Е471, Е475, соль, антиокислители: Е304, Е306, регулятор кислотности Е330, ароматизатор, красители: куркумин, аннато), загуститель Е1442, соль, комплексная пищевая добавка (эмульгатор Е471, стабилизатор Е170, фермент альфа-амилаза), пюре яблочное, ароматизатор, регуляторы кислотности: Е330, Е331, Е332, загуститель геллановая камедь.",
+      "general_info": {
+        "Способ приготовления": "Не требуют приготовления",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Яблоко",
+        "Вид теста": "Бездрожжевое",
+        "Режим хранения": "При комнатной температуре",
+        "Вес": "70.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Флоу-пак",
+        "Примечание к составу": "Может содержать следы молока, яиц и продуктов их переработки.",
+        "Условия хранения": "При температуре не выше +25°С и относительной влажности воздуха не более 85%",
+        "Срок хранения": "3 сут"
+      },
+      "description": "Штрудель - это вкусная булочка, приготовленная из нежного слоеного теста и начинки из яблочного джема. Лакомство обладает не слишком сладким вкусом, в котором чувствуется умеренная кислинка. Фруктовая начинка содержит витамины и полезные микроэлементы. Такую выпечку можно использовать в качестве вкусного и сытного дополнения к завтраку или подавать во время домашнего чаепития.",
+      "collections_line": "В подборках Вид упаковки: Флоу-пакКалорийность на 100 гр, ккал: 301 - 400Режим хранения: При комнатной температуреБренд: ЧеремушкиТип продукта: ШтрудельВид теста: БездрожжевоеНачинка: СладкаяВес, гр: 51 - 100Начинка и добавки: Яблоко",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMTQ2L29yaWdpbmFsLzEvMjAyNC0xMC0xNyUyMDEyJTNBMjglM0EwNy41NzcwMTIlMkIwMCUzQTAwLzIwMTQ2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Круассаны, пироги, выпечка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22903298-bulochka-hlebnyy-dom-s-koritsey-zamorozhennaya-90-g-x-2-sht",
+      "external_id": "22903298",
+      "name": "Булочка Хлебный Дом с корицей замороженная 90 г x 2 шт",
+      "price_line": "111,00 ₽ за 180 г · Заморозка",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, вода питьевая, маргарин (рафинированные дезодорированные растительные масла, вода, эмульгаторы (Е472c, Е475), соль, консервант Е200, регулятор кислотности лимонная кислота), маргарин (рафинированные дезодорированные растительные масла, вода, эмульгаторы (Е471, Е433, Е322), соль, консерванты (Е200, Е211), ароматизатор, краситель Е160а, регулятор кислотности Е330), сахар, сахар для посыпки, дрожжи хлебопекарные, концентрат пищевой (сахар, загуститель Е1414, сыворотка молочная сухая, молоко сухое обезжиренное, жировой порошок (кокосовый), соль, эмульгатор Е481, краситель Е160а, стабилизатор Е401, ароматизатор), комплексная пищевая добавка (пшеничная клейковина, эмульгатор Е472е, антиокислитель Е300, ферментный препарат микробного происхождения), меланж яичный жидкий, корица, соль (соль, агент антислеживающий Е536).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ приготовления": "Требуют приготовления",
+        "Начинка и добавки": "Корица",
+        "Вид теста": "Бездрожжевое",
+        "Режим хранения": "Замороженные",
+        "Вес": "180.0 г",
+        "Количество в упаковке": "2 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: Хлебный ДомВид упаковки: ПакетВес, гр: 101 - 200Режим хранения: В морозилкеТип продукта: БулочкаКалорийность на 100 гр, ккал: 401 - 500Вид теста: БездрожжевоеНачинка: СладкаяНачинка и добавки: Корица",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 35,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Диана",
+          "date": "2025-12-24",
+          "text": "Вкусная, сверху булочки крупный сахарок - так приятно хрустит после выпекания как карамелька. Обязательно буду брать еще",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2025-08-13",
+          "text": "При выпекании они очень сильно пахнут кассией, но после остывания уже норм и на вкус тоже вкусные, словно сочные (жирные).",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Виктория",
+          "date": "2025-05-21",
+          "text": "Беру второй раз .Запекала в духовке и в аэрогрилле , очень вкусно спасибо производителю!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyOTAzMjk4L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNSUzQTI5JTNBMzYuMDc5NDQ5JTJCMDAlM0EwMC8yMjkwMzI5OF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Сладости",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Выпечка, пироги, кексы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24008-vatrushka-cheremushki-s-tvorozhnoy-nachinkoy-100-g-2c6718f",
+      "external_id": "24008",
+      "name": "Ватрушка Черемушки с творожной начинкой 100 г",
+      "price_line": "73,90 ₽ за 100 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, сметана (нормализованные сливки, закваска), сахар белый, творог (молоко цельное, молоко обезжиренное, с использованием молочнокислых микроорганизмов), вода, меланж, дрожжи хлебопекарные прессованные, масло подсолнечное высокоолеиновое рафинированное дезодорированное, крахмал картофельный, соль, яичный порошок, белок яичный сухой обессахаренный, ароматизатор натуральный Ваниль.",
+      "general_info": {
+        "Способ приготовления": "Не требуют приготовления",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Творог",
+        "Вид теста": "Дрожжевое",
+        "Режим хранения": "При комнатной температуре",
+        "Вес": "100.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Флоу-пак",
+        "Условия хранения": "При температуре от +6°С до +25°С",
+        "Срок хранения": "5 сут"
+      },
+      "description": "Приготовленная в лучших традициях славянской кухни, она представляет собой десерт из пышной ароматной сдобы. Сладкая ватрушка станет идеальным дополнением к кружке любимого горячего чая или кофе. Кроме того, ее можно взять с собой в качестве перекуса, ведь она имеет удобную индивидуальную упаковку.",
+      "collections_line": "В подборках Начинка: СладкаяРежим хранения: При комнатной температуреБренд: ЧеремушкиВид упаковки: Флоу-пакВид теста: ДрожжевоеВес, гр: 51 - 100Начинка и добавки: ТворогТип продукта: ВатрушкаКалорийность на 100 гр, ккал: 401 - 500",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Анна",
+          "date": "2023-02-04",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MDA4L29yaWdpbmFsLzEvMjAyNC0wNC0wNFQxNCUzQTA3JTNBMzMuODI5MzA5JTJCMDAlM0EwMC8yNDAwOF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Круассаны, пироги, выпечка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24085-konvertik-master-pirogov-venskiy-s-grushey-70-g-40b06d9",
+      "external_id": "24085",
+      "name": "Конвертик Мастер Пирогов Венский с грушей 70 г",
+      "price_line": "0,00 ₽ за 70 г",
+      "composition": "Фруктовая начинка Яблоко-груша: (яблоко, груша, сахар, загустители: кукурузный крахмал, геллановая камедь; натуральные ароматизаторы Яблоко, Груша, вода) , Тесто: мука пшеничная высшего сорта, маргарин (масла растительные рафинированные дезодорированные, вода, ароматизатор натуральный), вода, сахар белый, дрожжи хлебопекарные прессованный, меланж, соль. Не содержит ГМО.",
+      "general_info": {
+        "Способ приготовления": "Не требуют приготовления",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Груша",
+        "Вид теста": "Слоеное",
+        "Режим хранения": "При комнатной температуре",
+        "Вес": "70.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Флоу-пак",
+        "Примечание к составу": "Продукт может содержать следы молочных продуктов, арахиса, кунжута, горчицы.",
+        "Условия хранения": "При температуре не выше +25°С",
+        "Срок хранения": "4 сут"
+      },
+      "description": "Слойка Мастер Пироговъ Венский конвертик с грушей, 70 г — нежное, ароматное лакомство для завтраков, перекусов во время полдника. Воздушное слоеное тесто свернуто небольшим конвертиком, в котором находится нежнейшая начинка, приготовленная из перетертой с сахаром грушевой мякоти. Слойка прекрасно сочетается с кофе, чаем, молоком, кефиром, питьевым йогуртом или какао.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MDg1L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTMxJTNBMzUuNzExMTM0JTJCMDAlM0EwMC8yNDA4NV8xLmpwZw=="
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24107-vatrushka-master-pirogov-s-tvorogom-100-g-54f98f1",
+      "external_id": "24107",
+      "name": "Ватрушка Мастер Пирогов с творогом 100 г",
+      "price_line": "0,00 ₽ за 100 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, сметана (нормализованные сливки, закваска), сахар белый, творог (молоко цельное, молоко обезжиренное, с использованием молочнокислых микроорганизмов), вода, меланж, дрожжи хлебопекарные прессованные, масло подсолнечное высокоолеиновое рафинированное дезодорированное, крахмал картофельный, соль, яичный порошок, белок яичный сухой обессахаренный, ароматизатор натуральный Ваниль.",
+      "general_info": {
+        "Способ приготовления": "Не требуют приготовления",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Творог",
+        "Вид теста": "Дрожжевое",
+        "Режим хранения": "При комнатной температуре",
+        "Вес": "100.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Флоу-пак",
+        "Примечание к составу": "Продукт может сожержать следы арахиса, кунжута.",
+        "Условия хранения": "При температуре не выше +25°С",
+        "Срок хранения": "3 сут"
+      },
+      "description": "Ватрушка Мастер Пироговъ с творогом, 100 г — любимая классика, с большим количеством вкусной творожной начинки приятной плотной консистенции на нежном сдобном тесте. Сдобная ватрушка выпечена из пшеничной хлебопекарной муки высшего сорта и других полностью натуральных ингредиентов.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MTA3L29yaWdpbmFsLzEvMjAyNi0wMS0wNCUyMDE1JTNBMDclM0E1OS4xNTQ3MDUlMkIwMCUzQTAwLzI0MTA3XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24782132-rulet-master-pirogov-s-makom-i-izyum-250-g",
+      "external_id": "24782132",
+      "name": "Рулет Мастер Пирогов с маком и изюм 250 г",
+      "price_line": "116,00 ₽ за 250 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, вода, сахар белый, мак, изюм, меланж, маргарин (масла растительные рафинированные дезодорированные, вода, ароматизатор натуральный), повидло яблочное (яблоки, сахар), патока, дрожжи хлебопекарные прессованные, яичный порошок, соль, смесь сухая (загуститель кукурузный крахмал), ароматизатор натуральный ваниль сливочная.",
+      "general_info": {
+        "Способ приготовления": "Не требуют приготовления",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Мак, Изюм",
+        "Вид теста": "Дрожжевое",
+        "Режим хранения": "Охлажденные",
+        "Вес": "250.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет, Флоу-пак",
+        "Примечание к составу": "Продукт может содержать следы арахиса, кунжута.",
+        "Условия хранения": "При температуре не ниже +6°C",
+        "Срок хранения": "5 сут"
+      },
+      "description": "Попробуйте пирог с маком и изюмом, который сочетает в себе нежный бисквит и ароматическую начинку. Это прекрасное дополнение к чаю или кофе. Вес порции составляет 250 грамм.",
+      "collections_line": "В подборках Бренд: Мастер ПироговВид упаковки: ПакетТип продукта: РулетКалорийность на 100 гр, ккал: 301 - 400Вид теста: ДрожжевоеНачинка: СладкаяВес, гр: 201 - 300Режим хранения: В холодильникеНачинка и добавки: Изюм",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NzgyMTMyL29yaWdpbmFsLzEvMjAyNC0wNy0xMVQwOCUzQTQzJTNBMzguMzU2MTk3JTJCMDAlM0EwMC8yNDc4MjEzMl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Круассаны, пироги, выпечка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/25874303-sloyka-hlebnyy-dom-sladkaya-klubnika-55-g",
+      "external_id": "25874303",
+      "name": "Слойка Хлебный Дом сладкая клубника 55 г",
+      "price_line": "37,90 ₽ за 55 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, начинка клубничная (клубника, сахар, загуститель – E1422, регулятор кислотности –кислота лимонная, консервант – сорбат калия), вода питьевая, маргарин (масла растительные рафинированные дезодорированные, в томчисле модифицированные, вода, эмульгаторы: моно- и диглицериды жирных кислот, эфиры полиглицерина и жирных кислот, лецитин соевый,соль, консерванты: сорбиновая кислота, бензоат натрия, краситель – каротины, ароматизатор, регулятор кислотности – кислоталимонная), сахар, дрожжи хлебопекарные, молоко сухое цельное, глютен пшеничный, соль, улучшитель хлебопекарный (мука пшеничная,эмульгатор – стеароил-2-лактилат кальция, антиокислитель – кислота аскорбиновая, вещество для обработки муки Е920, ферментмикробного происхождения).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ приготовления": "Не требуют приготовления",
+        "Начинка и добавки": "Клубника",
+        "Вид теста": "Слоеное",
+        "Режим хранения": "При комнатной температуре",
+        "Вес": "55.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Флоу-пак",
+        "Условия хранения": "При температуре не ниже +6°С",
+        "Срок хранения": "7 сут"
+      },
+      "description": "Слойка Хлебный дом Сладкая клубника представляет собой аппетитное хлебобулочное изделие, приготовленное из хрустящего слоеного теста, которое буквально тает во рту. Отличается насыщенным, оригинальным вкусом и приятным ароматом, который может понравиться всем любителям выпечки с добавками. Лакомство подарит хорошее настроение, заряд энергии и сил. Оно может стать идеальным вариантом завтрака или сытного перекуса в течение целого дня на работе, учебе или во время путешествия. Угощение быстро утоляет чувство голода и насыщает организм. Продукт хорошо сочетается с горячими и холодными напитками: молоком, чаем, кофе, йогуртом или соками. Может стать особой изюминкой обеденного или праздничного стола. Рекомендуется хранить в прохладном месте при температуре от +20С до +25С и относительной влажности воздуха не более 75%. На этикетке с фирменным логотипом производитель разместил всю необходимую информацию: о составе, дате изготовления и многое другое. Чтобы хлебобулочное изделие как можно дольше было ароматным и вкусным, рекомендуется хранить его в хлебнице из натурального дерева. А чтобы продукт оставался длительное время свежим и сдобным, в теплое время года лучше его в холодильнике, обернув пергаментом. Хлебный Дом — бренд, который принадлежит компании Fazer. Под ним выпускаются слоеное дрожжевое и бездрожжевое тесто, хлеб и хлебобулочные изделия. Особенностью компании является применение современных технологий, акцент на натуральный состав производимых продуктов, безопасность товаров для покупателей.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 301 - 400Вид теста: СлоеноеНачинка: СладкаяВес, гр: 51 - 100Тип продукта: СлойкаРежим хранения: При комнатной температуреНачинка и добавки: КлубникаБренд: Хлебный ДомВид упаковки: Флоу-пак",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Алла",
+          "date": "2024-08-05",
+          "text": "Вкусненькая! Покупаю уже не в первый раз.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1ODc0MzAzL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNSUzQTM4JTNBNDIuOTU4Njc5JTJCMDAlM0EwMC8yNTg3NDMwM18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Круассаны, пироги, выпечка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/25874316-sloyka-hlebnyy-dom-s-yablokom-55-g",
+      "external_id": "25874316",
+      "name": "Слойка Хлебный Дом с яблоком 55 г",
+      "price_line": "37,90 ₽ за 55 г",
+      "composition": "Начинка Яблоко (сахар, яблоко, вода питьевая, загуститель крахмал кукурузный, антиокислитель кислота аскорбиновая, ароматизатор Яблоко , краситель бета-каротин), мука пшеничная хлебопекарная высшего сорта, вода, маргарин.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ приготовления": "Не требуют приготовления",
+        "Начинка и добавки": "Яблоко",
+        "Вид теста": "Слоеное",
+        "Режим хранения": "При комнатной температуре",
+        "Вес": "55.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Флоу-пак",
+        "Условия хранения": "При температуре не ниже +6°С",
+        "Срок хранения": "7,0 сут"
+      },
+      "description": "Слойка Хлебный дом Спелое яблоко - аппетитное хлебобулочное изделие, приготовленное из хрустящего слоеного теста, которое буквально тает во рту. Отличается насыщенным, оригинальным вкусом и приятным ароматом, который может понравиться всем любителям выпечки с добавками. Лакомство подарит хорошее настроение, заряд энергии и сил. Оно может стать идеальным вариантом завтрака или сытного перекуса в течение целого дня на работе, учебе или во время путешествия. Угощение быстро утоляет чувство голода и насыщает организм. Продукт хорошо сочетается с горячими и холодными напитками: молоком, чаем, кофе, йогуртом или соками. Может стать особой изюминкой обеденного или праздничного стола. Рекомендуется хранить в прохладном месте при температуре от +20С до +25С и относительной влажности воздуха не более 75%. На этикетке с фирменным логотипом производитель разместил всю необходимую информацию: о составе, дате изготовления и многое другое. Чтобы хлебобулочное изделие как можно дольше было ароматным и вкусным, рекомендуется хранить его в хлебнице из натурального дерева. А чтобы продукт оставался длительное время свежим и сдобным, в теплое время года лучше его в холодильнике, обернув пергаментом. Хлебный Дом — бренд, который принадлежит компании Fazer. Под ним выпускаются слоеное дрожжевое и бездрожжевое тесто, хлеб и хлебобулочные изделия. Особенностью компании является применение современных технологий, акцент на натуральный состав производимых продуктов, безопасность товаров для покупателей.",
+      "collections_line": "В подборках Бренд: Хлебный ДомВид упаковки: Флоу-пакВид теста: СлоеноеНачинка: СладкаяРежим хранения: При комнатной температуреНачинка и добавки: ЯблокоТип продукта: СлойкаКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 51 - 100",
+      "reviews_summary": {
+        "rating_value": 3.8,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2024-07-23",
+          "text": "Вкусно, спасибо!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2024-03-29",
+          "text": "Тесто вкусное. Но на упаковке написано «много начинки»…начинки вообще нет, половину булочки съела и начинка была только чуть-чуть в самом низу",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Тамара",
+          "date": "2024-02-27",
+          "text": "Яблок в слойке нет!!! Только на картинке упаковки. На ней изображено действительно мноооого яблок. Зато очень много каких-то жиров в тесте, которые очень долго сохраняются во рту. Бррррр! В общем, не советую. Очень плохой продукт.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1ODc0MzE2L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNSUzQTM4JTNBNDMuMTQ4MzQ5JTJCMDAlM0EwMC8yNTg3NDMxNl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Круассаны, пироги, выпечка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/26900542-pirozhok-ya-pekar-karel-skiy-s-brusnikoy-zamorozhennyy-87-g-x-4-sht",
+      "external_id": "26900542",
+      "name": "Пирожок Я-пекарь Карельский с брусникой замороженный 87 г x 4 шт",
+      "price_line": "296,00 ₽ за 348 г · Заморозка",
+      "composition": "Мука пшеничная хлебопекарная высший сорт, сахар-песок, вода питьевая, продукт яичный (меланж), брусника быстрозамороженная, яблоко быстрозамороженное, масла растительные рафинированные дезодорированные: подсолнечное, кокосовое, молоко сухое цельное 26%, дрожжи хлебопекарные сухие инстантные, эмульгаторы (моно- и диглицериды жирных кислот, эфиры полиглицерина и жирных кислот, стеароил-2-лактилат натрия, сорбитан моностеарат), соль пищевая, крахмал кукурузный, антиокислители (аскорбилпальмитат, токоферолы, концентрат смеси, бутилгидрокситолуол, изоаскорбат натрия), разрыхлитель-гидрокарбонат натрия, регулятор кислотности-лимонная кислота, консервант-сорбиновая кислота, ароматизаторы, красители ( куркумин, аннато экстракты)",
+      "general_info": {
+        "Способ приготовления": "Требуют приготовления",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Брусника",
+        "Вид теста": "Дрожжевое",
+        "Режим хранения": "Замороженные",
+        "Вес": "348.0 г",
+        "Количество в упаковке": "4 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "При температуре не выше -18℃",
+        "Срок хранения": "6 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид теста: ДрожжевоеНачинка: СладкаяРежим хранения: В морозилкеНачинка и добавки: БрусникаВид упаковки: КартоннаяТип продукта: ПирожокКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 301 - 400Бренд: Я-пекарь",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Жанна",
+          "date": "2025-10-12",
+          "text": "Очень вкусные! В меру сладкие, мягкое тесто.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Галина",
+          "date": "2025-09-20",
+          "text": "Это очень хорошо! Идеальное сочетание теста и начинки, нет лишней сладости, легкие, деликатные. Восторг! Рекомендую гурманам.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2025-07-03",
+          "text": "Очень вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2OTAwNTQyL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNSUzQTQ5JTNBMTQuMDA0NDA1JTJCMDAlM0EwMC8yNjkwMDU0Ml8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Сладости",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Выпечка, пироги, кексы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/30308-kruassany-7-days-s-kremom-so-vkusom-vanil-65-g-h-4-sht",
+      "external_id": "30308",
+      "name": "Круассаны 7 Days с кремом со вкусом ваниль 65 г х 4 шт",
+      "price_line": "179,99 ₽ за 260 г",
+      "composition": "Тесто: мука пшеничная хлебопекарная высшего сорта, маргарин (масло растительное (пальмовое масло), вода, соль, эмульгатор (моно- и диглицериды жирных кислот), регулятор кислотности (лимонная кислота), консервант (сорбат калия)), вода, сахар, масло растительное (пальмовое масло), дрожжи хлебопекарные прессованные, соль, стабилизатор (моно- и диглицериды жирных кислот), ароматизатор, консервант (пропионат кальция); крем со вкусом \"ваниль\" 23%: сахар, масло растительное (пальмовое масло), вода, молоко сухое обезжиренное, декстроза, спирт этиловый ректификованный из пищевого сырья \"Люкс\" 96.3% об., желток яичный сухой, эмульгатор (эфиры полиглицирина и жирных кислот), стабилизатор (камедь целлюлозы), регуляторы кислотности (дигидропирофосфат натрия, орто-Фосфорная кислота), ароматизаторы, консервант (сорбат калия), лактоза.",
+      "general_info": {
+        "Способ приготовления": "Не требуют приготовления",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Крем, Ваниль",
+        "Вид теста": "Слоеное",
+        "Режим хранения": "При комнатной температуре",
+        "Вес": "260.0 г",
+        "Количество в упаковке": "4 шт",
+        "Вид упаковки": "Флоу-пак",
+        "Примечание к составу": "Продукт может содержать незначительное количество: яичных продуктов, соевых продуктов, орехов.",
+        "Условия хранения": "при температуре +6°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "5 мес"
+      },
+      "description": "Круассан 7Days с кремом со вкусом ваниль - фирменный мягкий круассан из слоёного теста с нежной кремовой начинкой с ванильным вкусом. Оцените сочетание высокого качества, воздушных слоев теста и изысканного вкуса Круассан - прекрасно подойдёт к любым напиткам: чаю и кофе. Круассан 7Days можно взять с собой в самолёт, в путешествие на машине, для пикника или поездки в поезде. Сделайте ваш день еще вкуснее и зарядитесь хорошим настроением вместе с выпечкой от 7Days! Набор из 4 круассанов по 65 г - отличный выбор для большой семьи, а также для тех, кто любит баловать себя сладким с запасом на всю неделю. Наслаждайтесь перерывом с любимой выпечкой 7Days!",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: Более 1000Начинка: СладкаяВес, гр: 201 - 300Режим хранения: При комнатной температуреНачинка и добавки: ВанильБренд: 7 DaysВид упаковки: Флоу-пакВид теста: Слоеное",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwMzA4L29yaWdpbmFsLzEvMjAyNi0wMi0xOCUyMDE1JTNBMjQlM0EyMC43OTYyNDklMkIwMCUzQTAwLzMwMzA4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Круассаны, пироги, выпечка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/30745169-pletenka-delifrance-klenovyy-pekan-80-g",
+      "external_id": "30745169",
+      "name": "Плетенка Delifrance Кленовый пекан 80 г",
+      "price_line": "109,00 ₽ за 80 г",
+      "composition": "Мука пшеничная, растительный маргарин (негидрогенизированные пальмовые и рапсовые растительные жиры и масла, вода, соль, эмульгатор: Е471 (моно- и диглицериды жирных кислот), регулятор кислотности: Е330 (лимонная кислота)), начинка 21% (сироп глюкозы, сгущенное молоко, влагоудерживающий агент: E422 (глицерин), кленовый сироп 5%, сливочное масло, загустители: E401 (альгинат натрия), E440 (пектин), карамельный ароматизатор (сахар, вода), консервант: Е270 (молочная кислота), эмульгатор: Е471 (моно- и диглицериды жирных кислот), натуральный ароматизатор, вода, соль, регулятор кислотности: E333 (цитраты кальция)), вода, орехи пекан 6%, сахар, пшеничная клейковина, дрожжи, соль, эмульгаторы: Е322 (лецитин), E472e (эфиры глицерина, диацетилвинной и жирных кислот), вещество для обработки муки: Е300 (аскорбиновая кислота), Е920 (L-цистеин), ферментный препарат.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ приготовления": "Требуют приготовления",
+        "Начинка и добавки": "Кленовый сироп",
+        "Вид теста": "Слоеное",
+        "Режим хранения": "При комнатной температуре",
+        "Вес": "80.0 г",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Плетенка Delifrance кленовый пекан, 80г позволит побаловать себя и близких аппетитной домашней выпечкой, не затрачивая время и усилия на замешивание теста. Продукт представляет собой подготовленные к выпеканию замороженные полуфабрикаты: небольшие плетеные булочки-косички, изготовленные из нежного слоеного теста. Воздушная слойка обладает особенно изысканным и пикантным вкусом благодаря добавлению в состав сладкого кленового сиропа. Оригинальный вид выпечке придают украшающие ее сверху кусочки ореха пекан.",
+      "collections_line": "В подборках Вид упаковки: Без упаковкиВес, гр: 51 - 100Режим хранения: При комнатной температуреТип продукта: ПлетенкаКалорийность на 100 гр, ккал: 401 - 500Вид теста: СлоеноеНачинка: СладкаяНачинка и добавки: Кленовый сиропБренд: Delifrance",
+      "reviews_summary": {
+        "rating_value": 1,
+        "review_count": 1,
+        "best_rating": 1,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Евгений",
+          "date": "2026-02-22",
+          "text": "Плетенка невкусная и непропеченая.Не рекомендую.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwNzQ1MTY5L29yaWdpbmFsLzEvMjAyNC0xMi0yNCUyMDEwJTNBMzUlM0E0NS40NjA5NTIlMkIwMCUzQTAwLzMwNzQ1MTY5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Круассаны, пироги, выпечка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/34265-kruassany-7-days-s-kremom-kakao-65-g-h-4-sht-5e4ec76",
+      "external_id": "34265",
+      "name": "Круассаны 7 Days с кремом какао 65 г х 4 шт",
+      "price_line": "189,99 ₽ за 260 г",
+      "composition": "Cостав: мука ПШЕНИЧНАЯ хлебопекарная высшего сорта, вода, масла растительные (пальмовое, подсолнечное), сахар, жир растительный (пальмовый), сироп глюкозный, сироп глюкозно-фруктозный, какао-порошок, дрожжи хлебопекарные прессованные, эмульгаторы (моно- и диглицериды жирных кислот, эфиры полиглицерина и жирных кислот), МОЛОКО сухое обезжиренное, соль, спирт этиловый ректификованный из пищевого сырья, ароматизатор, консерванты (пропионат кальция, сорбат калия), загуститель (альгинат натрия), продукт ЯИЧНЫЙ. МОЖЕТ СОДЕРЖАТЬ СЛЕДЫ ОРЕХОВ.",
+      "general_info": {
+        "Способ приготовления": "Не требуют приготовления",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Крем, Какао",
+        "Вид теста": "Слоеное",
+        "Режим хранения": "При комнатной температуре",
+        "Вес": "260.0 г",
+        "Количество в упаковке": "4 шт",
+        "Вид упаковки": "Флоу-пак",
+        "Аннотация к содержанию жиров": "В том числе насыщенные жирные кислоты 14 г",
+        "Аннотация к содержанию углеводов": "В том числе сахар 17 г",
+        "Условия хранения": "при температуре не ниже +6°С и относительной влажности воздуха 75%",
+        "Срок хранения": "5 мес"
+      },
+      "description": "Воздушный круассан из слоеного теста с кремовой начинкой «какао». Его можно брать с собой в качестве перекуса, для пикника или для поездки в поезде, в путешествие на машине или в самолет. Круассаны 7Days в формате мультипак — идеальный выбор для тех, кто любит активную жизнь и всегда держит под рукой запас выпечки.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 401 - 500Вид теста: СлоеноеНачинка: СладкаяВес, гр: 201 - 300Режим хранения: При комнатной температуреБренд: 7 DaysВид упаковки: Флоу-пакНачинка и добавки: Какао",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Кристина",
+          "date": "2025-04-30",
+          "text": "Вкусные очень.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Вероника",
+          "date": "2023-11-18",
+          "text": "Крем слегка приторный.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0MjY1L29yaWdpbmFsLzEvMjAyNi0wMi0xOCUyMDE1JTNBMjMlM0ExNy4wNTI1NjYlMkIwMCUzQTAwLzM0MjY1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Круассаны, пироги, выпечка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/37239278-ulitka-delifrance-s-koritsey-75-g-93bb18a",
+      "external_id": "37239278",
+      "name": "Улитка Delifrance с корицей 75 г",
+      "price_line": "71,90 ₽ за 75 г",
+      "composition": "мука пшеничная высшего сорта, сливочное масло 14%, вода, изюм 14%, сахар-песок, дрожжи, картофельный и кукурузный модифицированный крахмал, порошок молочной сыворотки, глютен пшеничный, соль пищевая поваренная, сухое цельное молоко, пшеничный, мальтодекстрин, яйцо куриное, загуститель: Е415, эмульгатор: Е472е, ароматизатор ваниль, антиокислитель: аскорбиновая кислота, краситель: бета-каротин",
+      "general_info": {
+        "Способ приготовления": "Не требуют приготовления",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Корица",
+        "Вид теста": "Слоеное",
+        "Режим хранения": "При комнатной температуре",
+        "Вес": "75.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре от 0°С до +20°С",
+        "Срок хранения": "3 сут"
+      },
+      "description": "Улитка Delifrance с корицей, 75г - французские булочки улитки в готовом виде отличаются воздушностью и хрустящей текстурой, богатым сливочным вкусом и притягательным ароматом. Их нежное слоеное тесто щедро украшено сладким изюмом. Перед употреблением булочки необходимо испечь. Улитка с изюмом — изысканное ароматное лакомство, которое быстро утоляет голод, и поднимает настроение. Десерт сочетает нежное тесто и аппетитную начинку. Его вкус хорошо дополняют напитки: чай, кофе, молоко, ягодный компот. Изюм обогащает продукт полезными веществами, которые способствуют укреплению иммунитета, сосудов, ускоряют выздоровление при респираторных заболеваниях.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 301 - 400Вид теста: СлоеноеРежим хранения: При комнатной температуреНачинка: СладкаяВес, гр: 51 - 100Начинка и добавки: КорицаБренд: DelifranceВид упаковки: ПакетТип продукта: Улитка",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM3MjM5Mjc4L29yaWdpbmFsLzEvMjAyNC0wOC0yN1QxMiUzQTM0JTNBMDYuOTAzMzU4JTJCMDAlM0EwMC8zNzIzOTI3OF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Круассаны, пироги, выпечка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/39185612-vatrushka-hlebnyy-dom-s-tvorogom-80-g-c14dba5",
+      "external_id": "39185612",
+      "name": "Ватрушка Хлебный Дом с творогом 80 г",
+      "price_line": "58,91 ₽ за 80 г",
+      "composition": "мука пшеничная хлебопекарная высшего сорта, вода питьевая, творог (коровье молоко, закваска; нормализованное молоко, закваска для творога; молоко цельное, молоко обезжиренное, закваска молочнокислых микроорганизмов, уплотнитель хлорид кальция, молокосвертывающий ферментный препарат животного происхождения), сахар белый, меланж, сметана (нормализованные сливки, закваска), молоко цельное сгущенное с сахаром (молоко цельное, молоко обезжиренное, сахар, лактоза), дрожжи хлебопекарные прессованные, сыворотка молочная сухая, масло подсолнечное высокоолеиновое, крахмал кукурузный набухающий пищевой фосфатный, молоко цельное сухое, пищевые волокна, крахмал картофельный, технологическое вспомогательное средство: улучшитель хлебопекарный (пшеничная клейковина, эмульгатор Е472е, антиокислитель Е300, ферменты микробного происхождения альфа-амилаза и гемицеллюлаза, соль), ароматизатор натуральный Ваниль",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ приготовления": "Не требуют приготовления",
+        "Начинка и добавки": "Творог",
+        "Вид теста": "Дрожжевое",
+        "Режим хранения": "При комнатной температуре",
+        "Вес": "80.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре не ниже +6°C",
+        "Срок хранения": "3 сут"
+      },
+      "description": "Ватрушка с нежнейшей начинкой из натурального творога с добавлением натуральной сметаны и сгущенного молока. Изготовлена из сдобного теста. Имеет вид круглой, открытой сверху и защипанной лишь с краев лепешки. Особый вкус ей придает классическая творожная начинка, которая отличается мягкой и плотной текстурой.",
+      "collections_line": "В подборках Вес, гр: 51 - 100Вид упаковки: ПакетТип продукта: ВатрушкаКалорийность на 100 гр, ккал: 201 - 300Режим хранения: При комнатной температуреНачинка и добавки: ТворогБренд: Хлебный ДомВид теста: ДрожжевоеНачинка: Сладкая",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5MTg1NjEyL29yaWdpbmFsLzEvMjAyNS0xMS0wMSUyMDA4JTNBMjUlM0E0NC4wODQ4MDMlMkIwMCUzQTAwLzM5MTg1NjEyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Круассаны, пироги, выпечка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/39626243-keks-ulker-8-kek-s-kakao-40-g",
+      "external_id": "39626243",
+      "name": "Кекс Ulker 8 Kek с какао 40 г",
+      "price_line": "39,90 ₽ за 40 г",
+      "composition": "cахар, пшеничная мука, вода, растительные масла (пальмовое, пальмоядровое), глюкозный сироп, сывороточный порошок (молоко), яйца, осушители (глицерин, сорбит), декстроза, сироп из инвертного сахара, обезжиренный какао-порошок (1,6%), темный шоколад (молоко) (0,6%), соль, модифицированный крахмал, разрыхлители (динатрий дифосфат, гидрокарбонат натрия), консерванты (сорбат калия, пропионат натрия, сорбиновая кислота), эмульгаторы (моно- и диглицериды растительных жирных кислот, соевый лецитин, полирицинолеат полиглицерина), обезжиренное молоко, ароматизаторы, загустители (гуаровая гамма, каррагинан), кислотность регулятор (лимонная кислота)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ приготовления": "Не требуют приготовления",
+        "Начинка и добавки": "Какао",
+        "Вид теста": "Бездрожжевое",
+        "Режим хранения": "При комнатной температуре",
+        "Вес": "40.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре от +18°С до + 22°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Кекс с какао-начинкой в шоколаде. Не содержит свиной жир и производные. Отличная идея для перекуса. Нежный крем внутри мягкого кекса, покрытого глазурью, идеально подходит к чаю любого сорта или к кофе.",
+      "collections_line": "В подборках Вид теста: БездрожжевоеВес, гр: До 50Начинка: СладкаяРежим хранения: При комнатной температуреНачинка и добавки: КакаоБренд: UlkerВид упаковки: ПакетТип продукта: КексКалорийность на 100 гр, ккал: 401 - 500",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Виктория",
+          "date": "2025-12-27",
+          "text": "Дети сказали вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5NjI2MjQzL29yaWdpbmFsLzEvMjAyNC0xMS0wMiUyMDE0JTNBMTQlM0EyOS4yNzQ4NTAlMkIwMCUzQTAwLzM5NjI2MjQzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Круассаны, пироги, выпечка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/42319-kruassany-evropeyskiy-hleb-s-shokoladnym-kremom-zamorozhennye-90-g-h-3-sht-761d174",
+      "external_id": "42319",
+      "name": "Круассаны Европейский Хлеб с шоколадным кремом замороженные 90 г х 3 шт",
+      "price_line": "168,00 ₽ за 270 г · Заморозка",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, вода, маргарин (рафинированные, дезодорированные растительные масла (модифицированные пальмовые, пальмовое, модифицированное масло ши), вода, эмульгаторы E471, E475, E322, соль, консерванты E200, E211, краситель E160а, ароматизатор, регулятор кислотности E330), сахар, дрожжи хлебопекарные, комплексная пищевая добавка (пшеничная клейковина, эмульгатор E472е, загуститель гуаровая камедь, мука пшеничная, сахар, стабилизатор Е466, антиокислитель аскорбиновая кислота), молоко сухое цельное, соль, начинка (сахар (сахароза, лактоза), сыворотка молочная сухая, молоко сухое обезжиренное, какао - порошок, сливки, заменитель молочного жира (масла растительные рафинированные, дезодорированные, в том числе гидрогенизированные,",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ приготовления": "Требуют приготовления",
+        "Начинка и добавки": "Шоколад",
+        "Вид теста": "Дрожжевое",
+        "Режим хранения": "Замороженные",
+        "Вес": "270.0 г",
+        "Количество в упаковке": "3 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Продукт может содержать следы молока. Продукт содержит глютен.",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "ООО Европейский Хлеб с 2005 года в России производит широкий ассортимент замороженной продукции: хлебобулочные полуфабрикаты высокой степени готовности; слоеные изделия со сладкими и гастрономическими начинками; слоеное дрожжевое и бездрожжевое тесто.",
+      "collections_line": "В подборках Вид теста: ДрожжевоеВес, гр: 201 - 300Режим хранения: В морозилкеБренд: Европейский ХлебВид упаковки: ПакетКалорийность на 100 гр, ккал: 301 - 400Начинка: СладкаяНачинка и добавки: Шоколад",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 15,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Марина",
+          "date": "2025-08-27",
+          "text": "Вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-11-08",
+          "text": "Тесто ужас.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-05-10",
+          "text": "Вполне нормальные круассаны!Горяченькие свежеиспечëные к завтраку очень даже здорово! Иногда побаловаться 😋",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyMzE5L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTMyJTNBMjMuMjQ1NzE3JTJCMDAlM0EwMC80MjMxOV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Сладости",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Выпечка, пироги, кексы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/42320-kruassany-evropeyskiy-hleb-s-karamel-yu-zamorozhennye-65-g-h-5-sht-722f5db",
+      "external_id": "42320",
+      "name": "Круассаны Европейский Хлеб с карамелью замороженные 65 г х 5 шт",
+      "price_line": "143,36 ₽ за 325 г · Заморозка",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, вода, маргарин (рафинированные дезодорированные растительные масла ((модифицированные пальмовое, пальмовое, модифицированное масло ши), вода, эмульгатор E471, E475, E322, соль, консерванты E200, E211 краситель E160а, ароматизатор, регулятор кислотности E330), сахар, дрожжи хлебопекарные, комплексная пищевая добавка (пшеничная клейковина, эмульгатор E472e, загуститель гуаровая камедь, мука пшеничная, сахар, стабилизатор E466, антиокислитель аскорбиновая кислота), молоко сухое цельное, соль, начинка (сахар (сахароза, лактоза), молоко сухое обезжиренное, сливки, заменитель молочного жира (масла растительные рафинированные, дезодорированные, в том числе гидрогенизированные, переэтерифицированные пальмовое, подсолнечное), загуститель E1442, краситель E150d, E155, ароматизатор пищевой, консервант сорбат калия, регулятор кислотности лимонная кислота).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ приготовления": "Требуют приготовления",
+        "Начинка и добавки": "Карамель",
+        "Вид теста": "Дрожжевое",
+        "Режим хранения": "Замороженные",
+        "Вес": "325.0 г",
+        "Количество в упаковке": "5 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Продукт может содержать следы молока. Продукт содержит глютен.",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "ООО Европейский Хлеб с 2005 года в России производит широкий ассортимент замороженной продукции: хлебобулочные полуфабрикаты высокой степени готовности; слоеные изделия со сладкими и гастрономическими начинками; слоеное дрожжевое и бездрожжевое тесто.",
+      "collections_line": "В подборках Вид упаковки: ПакетВес, гр: 301 - 400Режим хранения: В морозилкеНачинка и добавки: КарамельБренд: Европейский ХлебКалорийность на 100 гр, ккал: 301 - 400Вид теста: ДрожжевоеНачинка: Сладкая",
+      "reviews_summary": {
+        "rating_value": 3.6,
+        "review_count": 21,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2025-03-13",
+          "text": "Вкусные круассаны, тесто хорошо поднимается",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Светлана",
+          "date": "2024-12-22",
+          "text": "Вкусно. И быстро - 20 минут и круассаны к чаю готовы.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Мария",
+          "date": "2024-09-20",
+          "text": "Отличные круасаны. Вечером в пятницу перекладываю из морозилки в холодильник. В субботу утром включаю духовку на 180 и отправляю их на 15-20 минут. Без пара. Запах выпечки божественный. Утро выходного дня шикарное. Мы любим круасан чуть примять, намазать сливочное масло и полить мёдом.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyMzIwL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTMyJTNBMjMuNDE4NDM0JTJCMDAlM0EwMC80MjMyMF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Сладости",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Выпечка, пироги, кексы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/46215567-rulet-7-days-yagodnoe-assorti-200-g-9d209e4",
+      "external_id": "46215567",
+      "name": "Рулет 7 Days Ягодное ассорти 200 г",
+      "price_line": "99,91 ₽ за 200 г",
+      "composition": "бисквит: мука пшеничная, сахар, глюкозный сироп, инвертный сахарный сироп (сахар, вода питьевая, соль, регулятор кислотности (лимонная кислота)), влагоудерживающие агенты (сорбит, глицерин, пропиленгликоль), вода питьевая, масло растительное (подсолнечное), яичные продукты, эмульгаторы (моно- и диглицериды жирных кислот, эфиры полиглицерина и жирных кислот, лецитин подсолнечный), разрыхлители (дигидропирофосфат натрия, гидрокарбонат натрия), спирт этиловый ректификованный из пищевого сырья Люкс крепость 96,3% об., соль, ароматизатор, регулятор кислотности (лимонная кислота), стабилизатор (ксантановая камедь), консервант (сорбат калия); крем со вкусом ваниль: масло растительное (пальмовое), глюкозный сироп, декстроза, инвертный сахарный сироп (сахар, вода питьевая, соль, регулятор кислотности (лимонная кислота)), спирт этиловый ректификованный из пищевого сырья Люкс крепость 96,3% об., соль, ароматизатор, консервант (сорбат калия); начинка ягодное ассорти: глюкозно-фруктозный сироп, сахар, ягоды замороженные (клубника, красная смородина, ежевика, малина, черника), яблочное пюре (яблоки, антиокислитель (аскорбиновая кислота)), вода питьевая, желирующий агент (пектины), регуляторы кислотности (лимонная кислота, цитраты кальция), ароматизатор, краситель (кармины), консервант (сорбат калия); кондитерская глазурь: сахар, гидрогенизированное растительное масло (пальмоядровое), молоко сухое обезжиренное, лактоза, какао-порошок, эмульгаторы (лецитин подсолнечный, лецитин соевый, сорбитан тристеарат), ароматизатор, консервант (сорбат калия)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ приготовления": "Не требуют приготовления",
+        "Начинка и добавки": "Ягоды, Глазурь кондитерская",
+        "Вид теста": "Бисквитное",
+        "Режим хранения": "При комнатной температуре",
+        "Вес": "200.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре от +6°С до +18°С",
+        "Срок хранения": "5 мес"
+      },
+      "description": "Рулет отлично подойдет как для перекуса, так и для десерта после обеда.",
+      "collections_line": "В подборках Бренд: 7 DaysТип продукта: РулетВид теста: БисквитноеВес, гр: 101 - 200Режим хранения: При комнатной температуреНачинка и добавки: Глазурь кондитерскаяВид упаковки: ПакетКалорийность на 100 гр, ккал: 301 - 400Начинка: Сладкая",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2MjE1NTY3L29yaWdpbmFsLzEvMjAyNi0wNC0xNyUyMDE4JTNBMDMlM0E0MS4zNjk2NjIlMkIwMCUzQTAwLzQ2MjE1NTY3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Круассаны, пироги, выпечка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/49141-konvertik-master-pirogov-konvertik-s-vishney-70-g",
+      "external_id": "49141",
+      "name": "Конвертик Мастер Пирогов Конвертик с вишней 70 г",
+      "price_line": "0,00 ₽ за 70 г",
+      "composition": "Фруктовая начинка: Вишня (вишня, сахар, вода, загустители: кукурузный крахмал, геллановая камедь; пищевые волокна, натуральный ароматизатор Вишня). Тесто: мука пшеничная хлебопекарная высшего сорта, маргарин (масла растительные рафинированные дезодорированные, вода, ароматизатор натуральный), вода, сахар белый, дрожжи хлебопекарные прессованные, меланж, соль. Возможны попадания вишневых косточек.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ приготовления": "Не требуют приготовления",
+        "Начинка и добавки": "Вишня",
+        "Вид теста": "Слоеное",
+        "Режим хранения": "При комнатной температуре",
+        "Вес": "70.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Флоу-пак",
+        "Примечание к составу": "Возможны попадания вишневых косточек.",
+        "Условия хранения": "При температуре от +6°С до +25°С",
+        "Срок хранения": "4 сут"
+      },
+      "description": "Слойка Венский конвертик с вишней - это вкусное, сладкое лакомство с нежной кислой начинкой. Продукт прекрасно подойдет в качестве дополнения к утреннему завтраку для всей семьи или полдника школьнику, работнику офиса. Булочку можно взять для перекуса в дорогу или купить, как угощение на сладкий праздничный стол. Конвертик изготовлен из нежного слоеного теста, свернутого маленьким конвертиком. Внутри находится начинка из перетертой с сахаром вишни. Изделие хлебобулочное слоеное упакованное.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ5MTQxL29yaWdpbmFsLzEvMjAyNS0wOS0wMyUyMDE1JTNBMTclM0E0Ni4wOTAyMDIlMkIwMCUzQTAwLzQ5MTQxXzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/72017-konvertik-master-pirogov-konvertik-s-chernikoy-70-g",
+      "external_id": "72017",
+      "name": "Конвертик Мастер Пирогов Конвертик с черникой 70 г",
+      "price_line": "0,00 ₽ за 70 г",
+      "composition": "Фруктовая начинка Черника (черника, пюре черноплодно-рябиновое, сахар, загустители: кукурузный крахмал, геллановая камедь; вода, натуральный ароматизатор Черника ). Тесто: мука пшеничная хлебопекарная высшего сорта, маргарин (масла растительные рафинированные дезодорированные, вода, ароматизатор натуральный), вода, сахар белый, дрожжи хлебопекарные прессованные, меланж, соль.",
+      "general_info": {
+        "Способ приготовления": "Не требуют приготовления",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Начинка и добавки": "Черника",
+        "Вид теста": "Слоеное",
+        "Режим хранения": "При комнатной температуре",
+        "Вес": "70.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Флоу-пак",
+        "Условия хранения": "При температуре от +6°С до +25°С",
+        "Срок хранения": "4 сут"
+      },
+      "description": "Слойка Венский конвертик с черникой - слоеное хлебобулочное изделие, упакованное по 4 штуки. Нежное тесто свернуто аккуратным конвертиком, внутри которого находится начинка из свежих ягод черники, перетертых с сахаром. Вкусное и нежное лакомство прекрасно подойдет для завтрака детям и взрослым или полдничного перекуса. Вы можете купить булочки в дорогу, чтобы утолить голод во время остановки. Изделие хлебобулочное слоеное упакованное.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzcyMDE3L29yaWdpbmFsLzEvMjAyNC0xMS0xNSUyMDE0JTNBMDIlM0ExMi42MDI4MTUlMkIwMCUzQTAwLzcyMDE3XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/39626247-keks-ulker-8-kek-s-bananom-40-g",
+      "external_id": "39626247",
+      "name": "Кекс Ulker 8 Kek с бананом 40 г",
+      "price_line": "39,90 ₽ за 40 г",
+      "composition": "cахар, пшеничная мука, вода, растительные масла (пальмовое, пальмоядровое), глюкозный сироп, сывороточный порошок (молоко), яйца, осушители (глицерин, сорбит), декстроза, сироп из инвертного сахара, обезжиренный какао-порошок (1,6%), темный шоколад (молоко) (0,6%), соль, модифицированный крахмал, разрыхлители (динатрий дифосфат, гидрокарбонат натрия), консерванты (сорбат калия, пропионат натрия, сорбиновая кислота), эмульгаторы (моно- и диглицериды растительных жирных кислот, соевый лецитин, полирицинолеат полиглицерина), обезжиренное молоко, ароматизаторы, загустители (гуаровая гамма, каррагинан), кислотность регулятор (лимонная кислота), банановый порошок",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ приготовления": "Не требуют приготовления",
+        "Начинка и добавки": "Банан",
+        "Вид теста": "Бездрожжевое",
+        "Режим хранения": "При комнатной температуре",
+        "Вес": "40.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре от +18°С до + 22°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Кекс с банановой начинкой в шоколаде. Не содержит свиной жир и производные. Отличная идея для перекуса. Нежный крем внутри мягкого кекса, покрытого глазурью, идеально подходит к чаю любого сорта или к кофе.",
+      "collections_line": "В подборках Вид теста: БездрожжевоеНачинка: СладкаяНачинка и добавки: БананБренд: UlkerКалорийность на 100 гр, ккал: 401 - 500Вес, гр: До 50Режим хранения: При комнатной температуреВид упаковки: ПакетТип продукта: Кекс",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юлия",
+          "date": "2026-04-08",
+          "text": "очень вкусные ,аромат шикарный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Олег",
+          "date": "2026-03-02",
+          "text": "Очень вкусная вещь, вкус яркий банановый и шоколад в тему",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5NjI2MjQ3L29yaWdpbmFsLzEvMjAyNC0xMS0wMiUyMDE0JTNBMTQlM0E1MC42MTE0NTYlMkIwMCUzQTAwLzM5NjI2MjQ3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Круассаны, пироги, выпечка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

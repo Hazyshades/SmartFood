@@ -1,0 +1,2112 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/slivki",
+    "fetched_at": "2026-05-04T00:04:30.415895+00:00"
+  },
+  "section": {
+    "slug": "moloko-sir-yajtsa-rastitelnie-produkti",
+    "name": "Молоко, сыр, яйца, растительные продукты"
+  },
+  "category": {
+    "slug": "slivki",
+    "name": "Сливки",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Сливки"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/18824671-slivki-metro-chef-sterilizovannye-10-500-ml-8995f0b",
+      "external_id": "18824671",
+      "name": "Сливки METRO Chef стерилизованные 10% 500 мл",
+      "price_text": "Цена без скидки за 1 шт.131,00 ₽Цена со скидкой за 1 шт.119,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.119,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4ODI0NjcxL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDglM0E1NC4xMzE3MDIlMkIwMCUzQTAwLzE4ODI0NjcxXzEuanBn.avif",
+      "card_text": "5\n11\nСкидка\n-9%\nСливки METRO Chef стерилизованные 10% 500 мл\n500 мл\nЦена без скидки за 1 шт.\n131,00 ₽\nЦена со скидкой за 1 шт.\n119,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20441676-slivki-metro-chef-pitievye-ul-trapasterizovannye-bzmzh-10-1-l-0bd5f5a",
+      "external_id": "20441676",
+      "name": "Сливки Metro Chef питьевые ультрапастеризованные БЗМЖ 10% 1...",
+      "price_text": "Цена без скидки за 1 шт.206,00 ₽Цена со скидкой за 1 шт.189,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.189,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNDQxNjc2L29yaWdpbmFsLzEvMjAyNS0wOS0zMCUyMDA5JTNBMTElM0E0Ny42MjI0ODUlMkIwMCUzQTAwLzIwNDQxNjc2XzEuanBn.avif",
+      "card_text": "5\n12\nСкидка\n-8%\nСливки Metro Chef питьевые ультрапастеризованные БЗМЖ 10% 1...\n1 000 мл\nЦена без скидки за 1 шт.\n206,00 ₽\nЦена со скидкой за 1 шт.\n189,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/18824672-slivki-metro-chef-sterilizovannye-20-500-ml-beb3479",
+      "external_id": "18824672",
+      "name": "Сливки METRO Chef стерилизованные 20% 500 мл",
+      "price_text": "Цена без скидки за 1 шт.226,00 ₽Цена со скидкой за 1 шт.214,01 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.214,01 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4ODI0NjcyL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0EyNC4zNzM2ODklMkIwMCUzQTAwLzE4ODI0NjcyXzEuanBn.avif",
+      "card_text": "5\n19\nСкидка\n-5%\nСливки METRO Chef стерилизованные 20% 500 мл\n500 мл\nЦена без скидки за 1 шт.\n226,00 ₽\nЦена со скидкой за 1 шт.\n214,01 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/10141-slivki-petmol-dlya-vzbivaniya-ul-trapasterizovannye-33-bzmzh-500-ml-7e699e6",
+      "external_id": "10141",
+      "name": "Сливки Петмол для взбивания ультрапастеризованные 33% БЗМЖ...",
+      "price_text": "Цена без скидки за 1 шт.509,00 ₽Цена со скидкой за 1 шт.454,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.454,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwMTQxL29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDIwJTNBNDUlM0ExNS4wOTk3MjYlMkIwMCUzQTAwLzEwMTQxXzEuanBn.avif",
+      "card_text": "5\n13\nСкидка\n-11%\nСливки Петмол для взбивания ультрапастеризованные 33% БЗМЖ...\n500 мл\nЦена без скидки за 1 шт.\n509,00 ₽\nЦена со скидкой за 1 шт.\n454,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1661528-slivki-ul-trapasterizovannye-ekoniva-professional-naya-liniya-professional-line-10-1-l",
+      "external_id": "1661528",
+      "name": "Сливки ультрапастеризованные ЭкоНива Профессиональная линия...",
+      "price_text": "Цена без скидки за 1 шт.239,00 ₽Цена со скидкой за 1 шт.219,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.219,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NjE1Mjgvb3JpZ2luYWwvMS8yMDI0LTA5LTE2JTIwMTQlM0ExNiUzQTAyLjczMDE3MSUyQjAwJTNBMDAvMTY2MTUyOF8xLmpwZWc=.avif",
+      "card_text": "4,7\n15\nСкидка\n-8%\nСливки ультрапастеризованные ЭкоНива Профессиональная линия...\n1 000 мл\nЦена без скидки за 1 шт.\n239,00 ₽\nЦена со скидкой за 1 шт.\n219,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/21584521-krem-vzbityy-bianca-lieve-na-rastitel-nyh-maslah-250-g-57e93ae",
+      "external_id": "21584521",
+      "name": "Крем взбитый Bianca Lieve на растительных маслах 250 г",
+      "price_text": "Цена за 1 шт.339,00 ₽",
+      "old_price_text": "Цена за 1 шт.339,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxNTg0NTIxL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDIlM0EzNy40NTQ1ODYlMkIwMCUzQTAwLzIxNTg0NTIxXzEuanBn.avif",
+      "card_text": "3,5\n9\nКрем взбитый Bianca Lieve на растительных маслах 250 г\n250 г\nЦена за 1 шт.\n339,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/270399-slivki-dlya-vzbivaniya-bmk-ul-trapasterizovannye-33-bzmzh-1-l-fc6e1fd",
+      "external_id": "270399",
+      "name": "Сливки для взбивания БМК ультрапастеризованные 33% БЗМЖ 1 л",
+      "price_text": "Цена за 1 шт.589,00 ₽",
+      "old_price_text": "Цена за 1 шт.589,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MDM5OS9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1MyUzQTA1LjQ1ODAzNCUyQjAwJTNBMDAvMjcwMzk5XzEuanBn.avif",
+      "card_text": "4,9\n30\nСливки для взбивания БМК ультрапастеризованные 33% БЗМЖ 1 л\n1 000 мл\nЦена за 1 шт.\n589,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19777-slivki-rioba-pitievye-sterilizovannye-10-bzmzh-10-g-h-10-sht",
+      "external_id": "19777",
+      "name": "Сливки Rioba питьевые стерилизованные 10% БЗМЖ 10 г х 10 шт",
+      "price_text": "Цена за 1 шт.66,90 ₽",
+      "old_price_text": "Цена за 1 шт.66,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5Nzc3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0ExOC40MTA1NDElMkIwMCUzQTAwLzE5Nzc3XzEuanBn.avif",
+      "card_text": "4,5\n8\nСливки Rioba питьевые стерилизованные 10% БЗМЖ 10 г х 10 шт\n100 мл\nЦена за 1 шт.\n66,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/18824673-slivki-metro-chef-ul-trapasterizovannye-33-500-ml-f2c2beb",
+      "external_id": "18824673",
+      "name": "Сливки METRO Chef ультрапастеризованные 33% 500 мл",
+      "price_text": "Цена за 1 шт.329,00 ₽",
+      "old_price_text": "Цена за 1 шт.329,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4ODI0NjczL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDYlM0E0Mi43MjA0NjUlMkIwMCUzQTAwLzE4ODI0NjczXzEuanBn.avif",
+      "card_text": "4,6\n27\nСливки METRO Chef ультрапастеризованные 33% 500 мл\n500 мл\nЦена за 1 шт.\n329,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/10144-slivki-petmol-dlya-vzbivaniya-ul-trapasterizovannye-33-bzmzh-1-l-9160c56",
+      "external_id": "10144",
+      "name": "Сливки Петмол для взбивания ультрапастеризованные 33% БЗМЖ...",
+      "price_text": "Цена за 1 шт.579,00 ₽",
+      "old_price_text": "Цена за 1 шт.579,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwMTQ0L29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDIwJTNBNDUlM0E0My4xNDAxNTglMkIwMCUzQTAwLzEwMTQ0XzEuanBn.avif",
+      "card_text": "4,2\n46\nСливки Петмол для взбивания ультрапастеризованные 33% БЗМЖ...\n1 000 мл\nЦена за 1 шт.\n579,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/26858703-slivki-ehrmann-pitievye-ul-trapasterizovannye-10-bzmzh-10-g-h-10-sht-3db0328",
+      "external_id": "26858703",
+      "name": "Сливки Ehrmann питьевые ультрапастеризованные 10% БЗМЖ 10 г...",
+      "price_text": "Цена за 1 шт.75,90 ₽",
+      "old_price_text": "Цена за 1 шт.75,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2ODU4NzAzL29yaWdpbmFsLzEvMjAyNS0wMy0xNyUyMDEzJTNBMTglM0ExMy4wMzQ0MTUlMkIwMCUzQTAwLzI2ODU4NzAzXzEuanBn.avif",
+      "card_text": "мало оценок\nСливки Ehrmann питьевые ультрапастеризованные 10% БЗМЖ 10 г...\n100 г\nЦена за 1 шт.\n75,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/18824670-slivki-metro-chef-ul-trapasterizovannye-33-1-l-2fc4cec",
+      "external_id": "18824670",
+      "name": "Сливки METRO Chef ультрапастеризованные 33% 1 л",
+      "price_text": "Цена за 1 шт.579,00 ₽",
+      "old_price_text": "Цена за 1 шт.579,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4ODI0NjcwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDUlM0EzNS4wNzY2MDIlMkIwMCUzQTAwLzE4ODI0NjcwXzEuanBn.avif",
+      "card_text": "4,8\n30\nСливки METRO Chef ультрапастеризованные 33% 1 л\n1 000 мл\nЦена за 1 шт.\n579,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/28841591-slivki-vkusnoteevo-ul-trapasterizovannye-10-450-ml-b79b8e6",
+      "external_id": "28841591",
+      "name": "Сливки Вкуснотеево ультрапастеризованные 10% 450 мл",
+      "price_text": "Цена за 1 шт.139,00 ₽",
+      "old_price_text": "Цена за 1 шт.139,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4ODQxNTkxL29yaWdpbmFsLzEvMjAyNi0wNC0yOCUyMDE4JTNBMjQlM0EwNi41MjAxNDUlMkIwMCUzQTAwLzI4ODQxNTkxXzEuanBn.avif",
+      "card_text": "мало оценок\n1\nСливки Вкуснотеево ультрапастеризованные 10% 450 мл\n450 мл\nЦена за 1 шт.\n139,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/270208-slivki-bmk-pitievye-ul-trapasterizovannye-10-bzmzh-500-ml-3e2c93e",
+      "external_id": "270208",
+      "name": "Сливки БМК питьевые ультрапастеризованные 10% БЗМЖ 500 мл",
+      "price_text": "Цена без скидки за 1 шт.136,00 ₽Цена со скидкой за 1 шт.124,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.124,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MDIwOC9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1MiUzQTU1LjY3NzU0MCUyQjAwJTNBMDAvMjcwMjA4XzEuanBn.avif",
+      "card_text": "5\n10\nСкидка\n-9%\nСливки БМК питьевые ультрапастеризованные 10% БЗМЖ 500 мл\n500 мл\nЦена без скидки за 1 шт.\n136,00 ₽\nЦена со скидкой за 1 шт.\n124,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15269564-slivki-prostokvashino-pitievye-ul-trapasterizovannye-20-bzmzh-200-ml-e554eb8",
+      "external_id": "15269564",
+      "name": "Сливки Простоквашино питьевые ультрапастеризованные 20%...",
+      "price_text": "Цена без скидки за 1 шт.125,00 ₽Цена со скидкой за 1 шт.114,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.114,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjY5NTY0L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBMzglM0EyNy40NjI3NTMlMkIwMCUzQTAwLzE1MjY5NTY0XzEuanBn.avif",
+      "card_text": "4,2\n2\nСкидка\n-9%\nСливки Простоквашино питьевые ультрапастеризованные 20%...\n200 мл\nЦена без скидки за 1 шт.\n125,00 ₽\nЦена со скидкой за 1 шт.\n114,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22949821-slivki-domik-v-derevne-pitievye-sterilizovannye-20-bzmzh-200-ml-90720b4",
+      "external_id": "22949821",
+      "name": "Сливки Домик в Деревне питьевые стерилизованные 20% БЗМЖ...",
+      "price_text": "Цена за 1 шт.124,00 ₽",
+      "old_price_text": "Цена за 1 шт.124,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyOTQ5ODIxL29yaWdpbmFsLzEvMjAyNS0wOC0wMSUyMDEzJTNBMzQlM0EzNi44OTAzNjIlMkIwMCUzQTAwLzIyOTQ5ODIxXzEuanBn.avif",
+      "card_text": "4,7\n5\nСливки Домик в Деревне питьевые стерилизованные 20% БЗМЖ...\n200 г\nЦена за 1 шт.\n124,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/207756-slivki-dlya-vzbivaniya-bmk-ul-trapasterizovannye-33-500-ml-c5116f3",
+      "external_id": "207756",
+      "name": "Сливки для взбивания БМК ультрапастеризованные 33% 500 мл",
+      "price_text": "Цена за 1 шт.339,00 ₽",
+      "old_price_text": "Цена за 1 шт.339,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNzc1Ni9vcmlnaW5hbC8xLzIwMjYtMDQtMjIlMjAxMCUzQTA0JTNBNTkuMjkwNDIzJTJCMDAlM0EwMC8yMDc3NTZfMS5qcGc=.jpg",
+      "card_text": "4,5\n28\nСливки для взбивания БМК ультрапастеризованные 33% 500 мл\n500 мл\nЦена за 1 шт.\n339,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1499888-slivki-bmk-pitievye-ul-trapasterizovannye-20-bzmzh-500-ml-5e85755",
+      "external_id": "1499888",
+      "name": "Сливки БМК питьевые ультрапастеризованные 20% БЗМЖ 500 мл",
+      "price_text": "Цена без скидки за 1 шт.238,00 ₽Цена со скидкой за 1 шт.219,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.219,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0OTk4ODgvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBMzUlM0EwNS43NjkxNTAlMkIwMCUzQTAwLzE0OTk4ODhfMS5qcGc=.jpg",
+      "card_text": "4,5\n7\nСкидка\n-8%\nСливки БМК питьевые ультрапастеризованные 20% БЗМЖ 500 мл\n500 мл\nЦена без скидки за 1 шт.\n238,00 ₽\nЦена со скидкой за 1 шт.\n219,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/342565-slivki-campina-pitievye-sterilizovannye-10-bzmzh-17-g-h-10-sht-d654d42",
+      "external_id": "342565",
+      "name": "Сливки Campina питьевые стерилизованные 10% БЗМЖ 17 г х 10...",
+      "price_text": "Цена за 1 шт.124,00 ₽",
+      "old_price_text": "Цена за 1 шт.124,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0MjU2NS9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTklM0EwMCUzQTM2LjY5MTQ3OCUyQjAwJTNBMDAvMzQyNTY1XzEuanBn.jpg",
+      "card_text": "5\n1\nСливки Campina питьевые стерилизованные 10% БЗМЖ 17 г х 10...\n170 г\nЦена за 1 шт.\n124,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1125746-slivki-parmalat-comfort-bezlaktoznye-ul-trapasterizovannye-11-bzmzh-500-ml-6245059",
+      "external_id": "1125746",
+      "name": "Сливки Parmalat Comfort безлактозные ультрапастеризованные...Без лактозы",
+      "price_text": "Цена за 1 шт.274,00 ₽",
+      "old_price_text": "Цена за 1 шт.274,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMjU3NDYvb3JpZ2luYWwvMS8yMDI2LTA0LTIxJTIwMjAlM0EwMCUzQTU2LjI4NTA5OSUyQjAwJTNBMDAvMTEyNTc0Nl8xLmpwZw==.jpg",
+      "card_text": "5\n5\nСливки Parmalat Comfort безлактозные ультрапастеризованные...\nБез лактозы\n500 мл\nЦена за 1 шт.\n274,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/18824669-slivki-metro-chef-sterilizovannye-23-1-l-91f3e2a",
+      "external_id": "18824669",
+      "name": "Сливки METRO Chef стерилизованные 23% 1 л",
+      "price_text": "Цена без скидки за 1 шт.449,00 ₽Цена со скидкой за 1 шт.389,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.389,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4ODI0NjY5L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0EwMy4wMDc5ODMlMkIwMCUzQTAwLzE4ODI0NjY5XzEuanBn.jpg",
+      "card_text": "5\n6\nСкидка\n-13%\nСливки METRO Chef стерилизованные 23% 1 л\n1 000 мл\nЦена без скидки за 1 шт.\n449,00 ₽\nЦена со скидкой за 1 шт.\n389,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1585270-slivki-domik-v-derevne-pitievye-sterilizovannye-20-bzmzh-480-ml",
+      "external_id": "1585270",
+      "name": "Сливки Домик в Деревне питьевые стерилизованные 20% БЗМЖ...",
+      "price_text": "Цена за 1 шт.251,00 ₽",
+      "old_price_text": "Цена за 1 шт.251,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1ODUyNzAvb3JpZ2luYWwvMS8yMDI1LTA4LTAxJTIwMTMlM0EzNCUzQTM5Ljg1MjM5MyUyQjAwJTNBMDAvMTU4NTI3MF8xLmpwZw==.jpg",
+      "card_text": "4,9\n4\nСливки Домик в Деревне питьевые стерилизованные 20% БЗМЖ...\n475 мл\nЦена за 1 шт.\n251,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/18824671-slivki-metro-chef-sterilizovannye-10-500-ml-8995f0b",
+      "external_id": "18824671",
+      "name": "Сливки METRO Chef стерилизованные 10% 500 мл",
+      "price_line": "119,00 ₽ за 500 мл",
+      "composition": "Нормализованные сливки.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сливки",
+        "Вид сливок": "Питьевые",
+        "Тип сырья": "Коровье",
+        "Основа": "Животная",
+        "Жирность": "10 %",
+        "Объем": "500.0 мл",
+        "Количество в упаковке": "1 шт",
+        "Вкус": "Натуральный",
+        "Способ обработки": "Стерилизованные",
+        "Особенности состава": "БЗМЖ, Без консервантов",
+        "Категория продукта": "Натуральный продукт",
+        "Вид упаковки": "Картонная упаковка",
+        "Условия хранения": "При температуре от +2°С до +25°С",
+        "Срок хранения": "4,0 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Объём, л: 0,331 - 0,5Вид сливок: ПитьевыеВид упаковки: КартоннаяКалорийность на 100 гр, ккал: 100 - 200Тип продукта: СливкиЖирность, %: 10 - 14,99Особенности: БЗМЖБренд: METRO Chef",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 11,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Екатерина",
+          "date": "2024-08-02",
+          "text": "Хорошие сливки, густые, однородные. Действительно ультрапастеризованные. Долго хранятся",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Григорий",
+          "date": "2024-02-24",
+          "text": "Брал для супа, по соотношению цена/объём - топ!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Олеся",
+          "date": "2024-01-25",
+          "text": "Хорошие.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4ODI0NjcxL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDglM0E1NC4xMzE3MDIlMkIwMCUzQTAwLzE4ODI0NjcxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сливки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20441676-slivki-metro-chef-pitievye-ul-trapasterizovannye-bzmzh-10-1-l-0bd5f5a",
+      "external_id": "20441676",
+      "name": "Сливки Metro Chef питьевые ультрапастеризованные БЗМЖ 10% 1 л",
+      "price_line": "189,00 ₽ за 1 000 мл",
+      "composition": "Сливки нормализованные.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сливки",
+        "Вид сливок": "Питьевые",
+        "Тип сырья": "Коровье",
+        "Основа": "Животная",
+        "Жирность": "10 %",
+        "Объем": "1000.0 мл",
+        "Количество в упаковке": "1 шт",
+        "Вкус": "Натуральный",
+        "Способ обработки": "Ультрапастеризованные",
+        "Особенности состава": "БЗМЖ, Без ГМО",
+        "Категория продукта": "Без категории",
+        "Вид упаковки": "Тетрапак",
+        "Условия хранения": "При температуре от +2°С до +25°С",
+        "Срок хранения": "4,0 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: ТетрапакКалорийность на 100 гр, ккал: 100 - 200Объём, л: 0,51 - 1Тип продукта: СливкиЖирность, %: 10 - 14,99Бренд: METRO ChefОсобенности: БЗМЖВид сливок: Питьевые",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 12,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2025-07-15",
+          "text": "Покупаем. Нравятся.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Кристина",
+          "date": "2025-07-12",
+          "text": "Очень вкусные качественные и по очень хорошей цене сливки ! Рекомендую 100%",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-04-18",
+          "text": "Хорошие сливки.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNDQxNjc2L29yaWdpbmFsLzEvMjAyNS0wOS0zMCUyMDA5JTNBMTElM0E0Ny42MjI0ODUlMkIwMCUzQTAwLzIwNDQxNjc2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сливки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/18824672-slivki-metro-chef-sterilizovannye-20-500-ml-beb3479",
+      "external_id": "18824672",
+      "name": "Сливки METRO Chef стерилизованные 20% 500 мл",
+      "price_line": "214,01 ₽ за 500 мл",
+      "composition": "Нормализованные сливки.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сливки",
+        "Вид сливок": "Для соуса",
+        "Тип сырья": "Коровье",
+        "Основа": "Животная",
+        "Жирность": "20 %",
+        "Объем": "500.0 мл",
+        "Количество в упаковке": "1 шт",
+        "Вкус": "Натуральный",
+        "Способ обработки": "Стерилизованные",
+        "Особенности состава": "БЗМЖ, Без консервантов",
+        "Категория продукта": "Натуральный продукт",
+        "Вид упаковки": "Картонная упаковка",
+        "Условия хранения": "При температуре от +2°С до +25°С",
+        "Срок хранения": "4,0 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: КартоннаяКалорийность на 100 гр, ккал: 201 - 300Объём, л: 0,331 - 0,5Особенности: БЗМЖБренд: METRO ChefТип продукта: СливкиЖирность, %: 20 - 24,99Вид сливок: Питьевые",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 19,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Анастасия",
+          "date": "2026-01-04",
+          "text": "Отличные! Густеют после закипания, вкус сливочный. Не такие густые как популярные марки, если нужно чуть больше густоты добавляю крахмал разведенный в воде и все.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Екатерина",
+          "date": "2024-02-16",
+          "text": "Очень вкусные, однозначно будем покупать регулярно!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Светлана",
+          "date": "2024-02-08",
+          "text": "Вкусные сливки, взяли попробовать возьмём ещё. Не кислит, нежное.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4ODI0NjcyL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0EyNC4zNzM2ODklMkIwMCUzQTAwLzE4ODI0NjcyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сливки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/10141-slivki-petmol-dlya-vzbivaniya-ul-trapasterizovannye-33-bzmzh-500-ml-7e699e6",
+      "external_id": "10141",
+      "name": "Сливки Петмол для взбивания ультрапастеризованные 33% БЗМЖ 500 мл",
+      "price_line": "454,00 ₽ за 500 мл",
+      "composition": "Сливки, стабилизатор - каррагинан.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сливки",
+        "Вид сливок": "Для взбивания",
+        "Тип сырья": "Коровье",
+        "Основа": "Животная",
+        "Жирность": "33 %",
+        "Объем": "500.0 мл",
+        "Количество в упаковке": "1 шт",
+        "Вкус": "Натуральный",
+        "Способ обработки": "Ультрапастеризованные",
+        "Особенности состава": "БЗМЖ",
+        "Категория продукта": "Без категории",
+        "Вид упаковки": "Тетрапак",
+        "Условия хранения": "При температуре не выше +5°С",
+        "Срок хранения": "100 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "5 сут",
+        "Условия хранения 3": "Избегать попадания солнечных лучей"
+      },
+      "description": "Крем сливочный Сливки для взбивания Петмол сделан из натурального и качественного молока. Сливки легко взбиваются в нежный сливочный крем и являются незаменимым ингредиентом для ваших кондитерских шедевров.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 301 - 400Объём, л: 0,331 - 0,5Особенности: БЗМЖБренд: ПетмолТип продукта: СливкиЖирность, %: 30 - 34,99Вид сливок: ПитьевыеВид упаковки: Тетрапак",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwMTQxL29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDIwJTNBNDUlM0ExNS4wOTk3MjYlMkIwMCUzQTAwLzEwMTQxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сливки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1661528-slivki-ul-trapasterizovannye-ekoniva-professional-naya-liniya-professional-line-10-1-l",
+      "external_id": "1661528",
+      "name": "Сливки ультрапастеризованные ЭкоНива Профессиональная линия Professional Line 10%, 1 л",
+      "price_line": "219,00 ₽ за 1 000 мл",
+      "composition": "Сливки нормализованные.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сливки",
+        "Вид сливок": "Питьевые",
+        "Тип сырья": "Коровье",
+        "Основа": "Животная",
+        "Жирность": "10 %",
+        "Объем": "1000.0 мл",
+        "Количество в упаковке": "1 шт",
+        "Вкус": "Натуральный",
+        "Способ обработки": "Ультрапастеризованные",
+        "Особенности состава": "БЗМЖ, Без консервантов",
+        "Категория продукта": "Без категории",
+        "Вид упаковки": "Картонная упаковка",
+        "Условия хранения": "При температуре +4(±2)°С",
+        "Срок хранения": "4,0 мес"
+      },
+      "description": "Ультрапастеризованные сливки «ЭкоНива Профессиональная линия Professional Line» 10% были разработаны экспертами компании специально для бариста. Ответственный подход к формированию сбалансированного рациона коров позволяет получать высококачественные сливки, которые легко взбиваются в плотную стойкую пену и обеспечивают стабильность качества на кофемашинах любого типа. Благодаря высокотемпературной обработке продукт хранится длительное время в закрытом состоянии при температуре до +25 °С.Сливки «ЭкоНива Профессиональная линия Professional Line» придадут напиткам выраженный сливочный вкус и насыщенный аромат, а также удачным образом будут сочетаться с дескрипторами кофейного зерна. Честный объем сливок — 1 литр — делает продукт удобным для оптовых закупок и порционного использования.",
+      "collections_line": "В подборках Вид упаковки: КартоннаяКалорийность на 100 гр, ккал: 100 - 200Объём, л: 0,51 - 1Особенности: БЗМЖТип продукта: СливкиЖирность, %: 10 - 14,99Вид сливок: ПитьевыеБренд: ЭкоНива",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 15,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2026-04-06",
+          "text": "отличные сливки. а с кофе просто супер",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елизавета",
+          "date": "2025-10-02",
+          "text": "Делали заказ на сливки 20 сентября для кофейни. При нагреве свернулись. Вскрыли несколько пачек. Раньше такого не было:(",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-03-27",
+          "text": "Хорошие. Беру для кофе.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NjE1Mjgvb3JpZ2luYWwvMS8yMDI0LTA5LTE2JTIwMTQlM0ExNiUzQTAyLjczMDE3MSUyQjAwJTNBMDAvMTY2MTUyOF8xLmpwZWc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сливки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/21584521-krem-vzbityy-bianca-lieve-na-rastitel-nyh-maslah-250-g-57e93ae",
+      "external_id": "21584521",
+      "name": "Крем взбитый Bianca Lieve на растительных маслах 250 г",
+      "price_line": "339,00 ₽ за 250 г",
+      "composition": "Вода, пальмовое масло (26,5%), сироп глюкозы, сахар, молочный белок, стабилизатор: Е466, эмульгаторы: Е460, Е472е, Е322, Е472b, соль, ароматизаторы, краситель: Е160а.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Растительный аналог сливок",
+        "Вид сливок": "Взбитые",
+        "Тип сырья": "Растительное",
+        "Основа": "Растительно-жировая",
+        "Жирность": "27 %",
+        "Вес": "250.0 г",
+        "Объем": "250.0 мл",
+        "Количество в упаковке": "1 шт",
+        "Вкус": "Натуральный",
+        "Способ обработки": "Ультрапастеризованные",
+        "Особенности состава": "СЗМЖ",
+        "Категория продукта": "Без категории",
+        "Вид упаковки": "Аэрозольный баллон",
+        "Условия хранения": "При температуре от +5°С до +20°С",
+        "Срок хранения": "1,0 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 301 - 400Вид сливок: ВзбитыеБренд: Bianca LieveВид упаковки: Аэрозольный баллонОбъём, л: До 0,33Тип продукта: Растительный аналог сливокЖирность, %: 25 - 29,99",
+      "reviews_summary": {
+        "rating_value": 3.5,
+        "review_count": 9,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2024-02-18",
+          "text": "Ошиблась, купила. Оказалось пальмовый жир. Будьте веимательны.. из названия продукта сразу не понятно, что это не сливки.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Светлана",
+          "date": "2024-01-17",
+          "text": "Жидкие",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2023-11-25",
+          "text": "Безвкусные, пустые",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxNTg0NTIxL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDIlM0EzNy40NTQ1ODYlMkIwMCUzQTAwLzIxNTg0NTIxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сливки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/270399-slivki-dlya-vzbivaniya-bmk-ul-trapasterizovannye-33-bzmzh-1-l-fc6e1fd",
+      "external_id": "270399",
+      "name": "Сливки для взбивания БМК ультрапастеризованные 33% БЗМЖ 1 л",
+      "price_line": "589,00 ₽ за 1 000 мл",
+      "composition": "Сливки нормализованные.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сливки",
+        "Вид сливок": "Питьевые",
+        "Тип сырья": "Коровье",
+        "Основа": "Животная",
+        "Жирность": "33 %",
+        "Объем": "1000.0 мл",
+        "Количество в упаковке": "1 шт",
+        "Вкус": "Натуральный",
+        "Способ обработки": "Ультрапастеризованные",
+        "Особенности состава": "БЗМЖ",
+        "Категория продукта": "Натуральный продукт",
+        "Вид упаковки": "Картонная упаковка",
+        "Условия хранения": "При температуре от +2ºС до +25ºС",
+        "Срок хранения": "5,0 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Брянский молочный комбинат - признанный лидер на Брянском и Российском рынке по производству широкого ассортимента молочной продукции: молоко, масло сливочное, йогурт натуральный, кефир, сметана, творог - все это далеко не полный список продукции, производимой на предприятии. Молочная продукция - является любимым продуктом питания большого количества Брянских жителей. Кто из нас откажется от вкусного натурального йогурта с утра или в полдник и от стакана свежего горячего молока на ночь? Продукция Брянский молочный комбинат заслужила народное признание в Брянске, также благодаря доступным ценам и всегда хорошему качеству.",
+      "collections_line": "В подборках Вид упаковки: КартоннаяКалорийность на 100 гр, ккал: 301 - 400Объём, л: 0,51 - 1Тип продукта: СливкиВид сливок: ПитьевыеЖирность, %: 30 - 34,99Особенности: БЗМЖБренд: БМК",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 30,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Владимир",
+          "date": "2026-03-09",
+          "text": "Сливки вкусные, взбиватся на раз. Очень нравятся.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2025-06-08",
+          "text": "Вкусняшка! Это лучшие сливки!!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2025-06-04",
+          "text": "Очень вкусные. Взбиваются легко",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MDM5OS9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1MyUzQTA1LjQ1ODAzNCUyQjAwJTNBMDAvMjcwMzk5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сливки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19777-slivki-rioba-pitievye-sterilizovannye-10-bzmzh-10-g-h-10-sht",
+      "external_id": "19777",
+      "name": "Сливки Rioba питьевые стерилизованные 10% БЗМЖ 10 г х 10 шт",
+      "price_line": "71,90 ₽ за 100 мл",
+      "composition": "Сливки, молоко цельное.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сливки",
+        "Вид сливок": "Питьевые",
+        "Тип сырья": "Коровье",
+        "Основа": "Животная",
+        "Жирность": "10 %",
+        "Объем": "100.0 мл",
+        "Количество в упаковке": "10 шт",
+        "Вкус": "Натуральный",
+        "Способ обработки": "Стерилизованные",
+        "Особенности состава": "БЗМЖ",
+        "Категория продукта": "Без категории",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "При температуре от +2°С до +25°С",
+        "Срок хранения": "4,0 мес",
+        "Условия хранения 2": "После вскрытия индивидуальной упаковки употребить сразу"
+      },
+      "description": "Сливки порционные RIOBA 10% для кофе, 10х10 г БЗМЖ (без заменителя молочного жира) обладают приятным, слегка сладковатым вкусом и нежной равномерной консистенцией кремово-белого цвета без присутствия комочков. Они изготовлены из отборного цельного молока. Продукт произведен по современной технологии методом сепарирования без добавления консервантов, что позволяет добиться более высокого содержания жира и отменных вкусовых характеристик. Такие сливки не требуется держать в холодильнике. Их можно хранить при температуре не выше 25°С и употребить в течение 180 суток.Сливки жирностью 10% можно употреблять в качестве самостоятельного напитка, а также добавлять их в кофе, чай или какао. Они подходят для приготовления латте и капучино с нежной воздушной пенкой, могут использоваться для получения разнообразных соусов, десертов, варки крем-супов. Употребление сливок не только позволяет насладиться отменными вкусовыми качествами, но и приносит пользу организму. Этот продукт богат кальцием, калием, магнием, фтором, другими важными для здоровья элементами, а также витаминами из группы В, С, А и РР, содержит аминокислоты и лецитин. Включение сливок в регулярное меню предотвращает появление холестериновых бляшек, укрепляет стенки сосудов, благотворно сказывается на состоянии сердечной мышцы и нервной системы. Продукт помогает укрепить костную ткань, улучшает внешний вид кожи и волос, повышает иммунитет. А удобная порционная форма выпуска позволяет всегда иметь сливки под рукой - дома, в офисе и просто в путешествии. Rioba – эксклюзивный бренд для баров, кафе и отелей. Обладая отличным качеством и запоминающимся дизайном, Rioba предлагает полное решение для бизнеса: от приготовления свежего кофе и оригинальных коктейлей до их сервировки. Цена на продукцию Rioba гораздо привлекательнее, чем у ведущих брендов того же уровня качества.Приобрести сливки ТЫСЯЧА ОЗЕР 10%, 500 мл можно #incity в торговом центре METRO.",
+      "collections_line": "В подборках Бренд: RiobaКалорийность на 100 гр, ккал: 100 - 200Объём, л: До 0,33Жирность, %: 10 - 14,99Особенности: БЗМЖВид упаковки: Пластиковая бутылкаТип продукта: СливкиВид сливок: Питьевые",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 8,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2026-02-26",
+          "text": "Вкус изменился, кофе только испортила вкус жира. До нового года такого не было.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-01-29",
+          "text": "хорошие сливки",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Сергей",
+          "date": "2024-03-25",
+          "text": "Для кофе норм 👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5Nzc3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0ExOC40MTA1NDElMkIwMCUzQTAwLzE5Nzc3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сливки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/18824673-slivki-metro-chef-ul-trapasterizovannye-33-500-ml-f2c2beb",
+      "external_id": "18824673",
+      "name": "Сливки METRO Chef ультрапастеризованные 33% 500 мл",
+      "price_line": "329,00 ₽ за 500 мл",
+      "composition": "Нормализованные сливки.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сливки",
+        "Вид сливок": "Для взбивания",
+        "Тип сырья": "Коровье",
+        "Основа": "Животная",
+        "Жирность": "33 %",
+        "Объем": "500.0 мл",
+        "Количество в упаковке": "1 шт",
+        "Вкус": "Натуральный",
+        "Способ обработки": "Ультрапастеризованные",
+        "Особенности состава": "БЗМЖ, Без консервантов",
+        "Категория продукта": "Натуральный продукт",
+        "Вид упаковки": "Картонная упаковка",
+        "Условия хранения": "При температуре от +2°С до +25°С",
+        "Срок хранения": "4,0 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefВид упаковки: КартоннаяКалорийность на 100 гр, ккал: 301 - 400Объём, л: 0,331 - 0,5Тип продукта: СливкиЖирность, %: 30 - 34,99Особенности: БЗМЖВид сливок: Питьевые",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 27,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Оксана",
+          "date": "2026-03-06",
+          "text": "Раз на раз не приходится. Брала первые несколько раз, сливки были очень густые. Соответственно и взбивались хорошо и быстро. Взяли зимой, один из последних раз, сливки были жидкие, будто это не 33% жирности, а намного меньше. И в итоге не смогла взбить, крем получился очень жидким.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2026-01-31",
+          "text": "Сливки хорошие, но для крема в торт не подошли. Взбились в плотные пики очень быстро, промазала торт…после ночи в холодильнике весь крем растекся…это для мороженого больше сливки или кофе. Второй раз уже та же картина",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2025-07-23",
+          "text": "Мне понравились сливки",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4ODI0NjczL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDYlM0E0Mi43MjA0NjUlMkIwMCUzQTAwLzE4ODI0NjczXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сливки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/10144-slivki-petmol-dlya-vzbivaniya-ul-trapasterizovannye-33-bzmzh-1-l-9160c56",
+      "external_id": "10144",
+      "name": "Сливки Петмол для взбивания ультрапастеризованные 33% БЗМЖ 1 л",
+      "price_line": "579,00 ₽ за 1 000 мл",
+      "composition": "Сливки, стабилизатор - каррагинан.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сливки",
+        "Вид сливок": "Для взбивания",
+        "Тип сырья": "Коровье",
+        "Основа": "Животная",
+        "Жирность": "33 %",
+        "Объем": "1000.0 мл",
+        "Количество в упаковке": "1 шт",
+        "Вкус": "Натуральный",
+        "Способ обработки": "Ультрапастеризованные",
+        "Особенности состава": "БЗМЖ",
+        "Категория продукта": "Без категории",
+        "Вид упаковки": "Тетрапак",
+        "Условия хранения": "При температуре не выше +23°С",
+        "Срок хранения": "100 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "5 сут"
+      },
+      "description": "Крем сливочный Сливки для взбивания Петмол сделан из натурального и качественного молока. Сливки легко взбиваются в нежный сливочный крем и являются незаменимым ингредиентом для ваших кондитерских шедевров.",
+      "collections_line": "В подборках Вид упаковки: ТетрапакКалорийность на 100 гр, ккал: 301 - 400Тип продукта: СливкиЖирность, %: 30 - 34,99Вид сливок: ПитьевыеБренд: ПетмолОбъём, л: 0,51 - 1Особенности: БЗМЖ",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 46,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Мария",
+          "date": "2026-01-09",
+          "text": "НЕ ВЗБИВАЮТСЯ. Если у Вас есть 40 минут свободного времени с очень мощным миксером, то у Вас получится отделить от этих сливок сыворотку, но они все равно не взобьются.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Галина",
+          "date": "2024-11-12",
+          "text": "Рекомендую, хорошо взбиваются.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Иван",
+          "date": "2024-04-01",
+          "text": "Самые лучшие сливки, всегда берем только их",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwMTQ0L29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDIwJTNBNDUlM0E0My4xNDAxNTglMkIwMCUzQTAwLzEwMTQ0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сливки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/26858703-slivki-ehrmann-pitievye-ul-trapasterizovannye-10-bzmzh-10-g-h-10-sht-3db0328",
+      "external_id": "26858703",
+      "name": "Сливки Ehrmann питьевые ультрапастеризованные 10% БЗМЖ 10 г х 10 шт",
+      "price_line": "78,90 ₽ за 100 г",
+      "composition": "Молоко нормализованное.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сливки",
+        "Вид сливок": "Питьевые",
+        "Тип сырья": "Коровье",
+        "Основа": "Животная",
+        "Жирность": "10 %",
+        "Вес": "100.0 г",
+        "Объем": "100.0 мл",
+        "Количество в упаковке": "10 шт",
+        "Вкус": "Натуральный",
+        "Способ обработки": "Ультрапастеризованные",
+        "Особенности состава": "БЗМЖ",
+        "Категория продукта": "Без категории",
+        "Вид упаковки": "Флоу-пак",
+        "Условия хранения": "При температуре +4(±2)°С",
+        "Срок хранения": "5,0 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: Флоу-пакТип продукта: СливкиКалорийность на 100 гр, ккал: 100 - 200Объём, л: До 0,33Жирность, %: 10 - 14,99Особенности: БЗМЖВид сливок: ПитьевыеБренд: Ehrmann",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2ODU4NzAzL29yaWdpbmFsLzEvMjAyNS0wMy0xNyUyMDEzJTNBMTglM0ExMy4wMzQ0MTUlMkIwMCUzQTAwLzI2ODU4NzAzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сливки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/18824670-slivki-metro-chef-ul-trapasterizovannye-33-1-l-2fc4cec",
+      "external_id": "18824670",
+      "name": "Сливки METRO Chef ультрапастеризованные 33% 1 л",
+      "price_line": "579,00 ₽ за 1 000 мл",
+      "composition": "Нормализованные сливки.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сливки",
+        "Вид сливок": "Для взбивания",
+        "Тип сырья": "Коровье",
+        "Основа": "Животная",
+        "Жирность": "33 %",
+        "Объем": "1000.0 мл",
+        "Количество в упаковке": "1 шт",
+        "Вкус": "Натуральный",
+        "Способ обработки": "Ультрапастеризованные",
+        "Особенности состава": "БЗМЖ, Без консервантов",
+        "Категория продукта": "Натуральный продукт",
+        "Вид упаковки": "Картонная упаковка",
+        "Условия хранения": "При температуре от +2°С до +25°С",
+        "Срок хранения": "4,0 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefОбъём, л: 0,51 - 1Вид сливок: ПитьевыеВид упаковки: КартоннаяКалорийность на 100 гр, ккал: 301 - 400Тип продукта: СливкиЖирность, %: 30 - 34,99Особенности: БЗМЖ",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 30,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2026-05-01",
+          "text": "Нравятся сливки этого производителя, никогда не подводили в работе. Пользуюсь только ими.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александр",
+          "date": "2026-03-05",
+          "text": "Порадовали как качество, так и цена. Месяц в холодильнике не отразился на качестве. Не берите, а то вдруг кончится и в следующий раз мне не достанется.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елизавета",
+          "date": "2026-02-01",
+          "text": "Неприятный запах от сливок, практически не взбились",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4ODI0NjcwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDUlM0EzNS4wNzY2MDIlMkIwMCUzQTAwLzE4ODI0NjcwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сливки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/28841591-slivki-vkusnoteevo-ul-trapasterizovannye-10-450-ml-b79b8e6",
+      "external_id": "28841591",
+      "name": "Сливки Вкуснотеево ультрапастеризованные 10% 450 мл",
+      "price_line": "136,99 ₽ за 450 мл",
+      "composition": "нормализованные сливки",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сливки",
+        "Вид сливок": "Питьевые",
+        "Тип сырья": "Коровье",
+        "Основа": "Животная",
+        "Жирность": "10 %",
+        "Объем": "450.0 мл",
+        "Количество в упаковке": "1 шт",
+        "Вкус": "Натуральный",
+        "Способ обработки": "Ультрапастеризованные",
+        "Особенности состава": "БЗМЖ",
+        "Категория продукта": "Без категории",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "При температуре от +2°С до +25°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Сливки Вкуснотеево ультрапастеризованные — это высококачественный продукт, обладающий изысканным насыщенным вкусом и нежным ароматом. При производстве сливок используется бережный температурный режим, который сохраняет чистый вкус, свежесть, полезные свойства и питательную ценность продукта. Вкуснотеево – это 100% натуральные молочные продукты, приготовленные по традиционным рецептам. Мы берем молоко от коров лучших пород с наших собственных ферм. Ответственный подход к формированию сбалансированного рациона коров позволяет получать высококачественные сливки. Ультрапастеризация сливок гарантирует их долгое хранение, сохраняя при этом все полезные свойства. Таким образом, вы можете наслаждаться свежестью и великолепным вкусом в любой момент. Благодаря высокотемпературной обработке продукт хранится длительное время в закрытом состоянии при температуре до +25 °С. Сливки можно хранить без холодильника до открытия, поэтому их удобно взять с собой на работу, на дачу, на пикник. Сливки Вкуснотеево вырабатываются в соответствии с ГОСТ из свежего 100% молока. ● чистый состав ● идеальная текстура ● без растительных жиров ● без консервантов и красителей ● без искусственных добавок ● без сухого молока ● без ГМО Вкуснотеево - эталон качества и привычного вкуса для всех возрастов, для детей и взрослых. Сливки добавляют в кофе и кофейные напитки для придания сливочного вкуса и смягчения кофейной горчинки. Сладковатый вкус сливок позволяет пить кофе со сливками даже без сахара. Кофе со сливками – вкуснейший напиток для настоящих гурманов. Сливки используют для приготовления разнообразных блюд. Сливки прекрасно подойдут для самых разных видов пасты, а также для соусов и супов. Любое блюдо со сливками приобретают кремовую, бархатистую фактуру и насыщенный вкус. Ваш кулинарный талант найдет свое воплощение в каждом блюде, а высокое качество сливок станет вашим верным союзником на пути к созданию великолепных кулинарных изысков. Со сливками Вкуснотеево кулинарные шедевры ресторанного уровня легко можно приготовить дома для своей семьи. В составе продукта присутствуют насыщенные жирные кислоты, органические кислоты и аминокислоты, минералы - магний, натрий, кальций, калий, железо и фосфор, а также витамины группы А, D, В, С, PP. Натуральный и полезный молочный продукт укрепляет иммунитет и положительно влияют практически на все системы и органы человека, являются хорошим средством для борьбы с простудными заболеваниями, помогают сохранить красоту и здоровье. Ассортимент молочной продукции Вкуснотеево включает в себя молоко 1,5%, 2,5%, 3,2%, сливки 10% и 20%, сливки для взбивания 33%, сметану, творог обезжиренный, сливочное масло, творог классической жирности, йогурты, безлактозное молоко, ряженку, молоко Barista для кофе, сырки глазированные и многое другое! Наслаждайтесь вкусной и полезной продукцией! Давайте жить Вкусно!",
+      "collections_line": "В подборках Бренд: ВкуснотеевоОбъём, л: 0,331 - 0,5Тип продукта: СливкиЖирность, %: 10 - 14,99Вид упаковки: Пластиковая бутылкаКалорийность на 100 гр, ккал: 100 - 200Особенности: БЗМЖВид сливок: Питьевые",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Алла",
+          "date": "2025-12-15",
+          "text": "Хорошие сливки. Для кофе отличные.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4ODQxNTkxL29yaWdpbmFsLzEvMjAyNi0wNC0yOCUyMDE4JTNBMjQlM0EwNi41MjAxNDUlMkIwMCUzQTAwLzI4ODQxNTkxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сливки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/270208-slivki-bmk-pitievye-ul-trapasterizovannye-10-bzmzh-500-ml-3e2c93e",
+      "external_id": "270208",
+      "name": "Сливки БМК питьевые ультрапастеризованные 10% БЗМЖ 500 мл",
+      "price_line": "124,00 ₽ за 500 мл",
+      "composition": "Сливки нормализованные.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сливки",
+        "Вид сливок": "Питьевые",
+        "Тип сырья": "Коровье",
+        "Основа": "Животная",
+        "Жирность": "10 %",
+        "Объем": "500.0 мл",
+        "Количество в упаковке": "1 шт",
+        "Вкус": "Натуральный",
+        "Способ обработки": "Ультрапастеризованные",
+        "Особенности состава": "БЗМЖ",
+        "Категория продукта": "Натуральный продукт",
+        "Вид упаковки": "Картонная упаковка",
+        "Условия хранения": "При температуре от +2ºС до +25ºС",
+        "Срок хранения": "5,0 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Брянский молочный комбинат - признанный лидер на Брянском и Российском рынке по производству широкого ассортимента молочной продукции: молоко, масло сливочное, йогурт натуральный, кефир, сметана, творог - все это далеко не полный список продукции, производимой на предприятии. Молочная продукция - является любимым продуктом питания большого количества Брянских жителей. Кто из нас откажется от вкусного натурального йогурта с утра или в полдник и от стакана свежего горячего молока на ночь? Продукция Брянский молочный комбинат заслужила народное признание в Брянске, также благодаря доступным ценам и всегда хорошему качеству.",
+      "collections_line": "В подборках Вид упаковки: КартоннаяОбъём, л: 0,331 - 0,5Жирность, %: 10 - 14,99Особенности: БЗМЖКалорийность на 100 гр, ккал: 100 - 200Тип продукта: СливкиВид сливок: ПитьевыеБренд: БМК",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 10,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2025-06-09",
+          "text": "Вкусные сливки. Этого производителя всегда беру и молоко и более жирные сливки.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2024-10-13",
+          "text": "Очень вкусные сливки. Мне нравиться и вкус и не броская упаковка. Эти сливки беру с оазной степенью жирности. И всегда все соответствует!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2024-04-10",
+          "text": "Очень вкусные сливки ! В кофе самое то!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MDIwOC9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1MiUzQTU1LjY3NzU0MCUyQjAwJTNBMDAvMjcwMjA4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сливки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15269564-slivki-prostokvashino-pitievye-ul-trapasterizovannye-20-bzmzh-200-ml-e554eb8",
+      "external_id": "15269564",
+      "name": "Сливки Простоквашино питьевые ультрапастеризованные 20% БЗМЖ 200 мл",
+      "price_line": "114,00 ₽ за 200 мл",
+      "composition": "Сливки нормализованные.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сливки",
+        "Вид сливок": "Питьевые",
+        "Тип сырья": "Коровье",
+        "Основа": "Животная",
+        "Жирность": "20 %",
+        "Объем": "200.0 мл",
+        "Количество в упаковке": "1 шт",
+        "Вкус": "Натуральный",
+        "Способ обработки": "Ультрапастеризованные",
+        "Особенности состава": "БЗМЖ, Без консервантов",
+        "Категория продукта": "Без категории",
+        "Вид упаковки": "Картонная упаковка",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "4 мес"
+      },
+      "description": "Сливки Простоквашино приготовлены из 100% натурального молока с ближайших ферм, не содержат консервантов, сухого молока и растительных жиров. Они отлично подойдут для приготовления различных блюд.",
+      "collections_line": "В подборках Особенности: БЗМЖВид сливок: ПитьевыеБренд: ПростоквашиноКалорийность на 100 гр, ккал: 201 - 300Объём, л: До 0,33Тип продукта: СливкиЖирность, %: 20 - 24,99Вид упаковки: Картонная",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2024-09-29",
+          "text": "Отличные сливки. Для супов и соусов самое то!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алексеева",
+          "date": "2024-01-31",
+          "text": "Не вкусные,свернулось",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjY5NTY0L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBMzglM0EyNy40NjI3NTMlMkIwMCUzQTAwLzE1MjY5NTY0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сливки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22949821-slivki-domik-v-derevne-pitievye-sterilizovannye-20-bzmzh-200-ml-90720b4",
+      "external_id": "22949821",
+      "name": "Сливки Домик в Деревне питьевые стерилизованные 20% БЗМЖ 200 мл",
+      "price_line": "109,00 ₽ за 200 г",
+      "composition": "сливки нормализованные",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сливки",
+        "Вид сливок": "Для соуса",
+        "Тип сырья": "Коровье",
+        "Основа": "Животная",
+        "Жирность": "20 %",
+        "Вес": "200.0 г",
+        "Объем": "200.0 мл",
+        "Количество в упаковке": "1 шт",
+        "Вкус": "Натуральный",
+        "Способ обработки": "Стерилизованные",
+        "Особенности состава": "Без ароматизаторов",
+        "Категория продукта": "Без категории",
+        "Вид упаковки": "Тетрапак",
+        "Условия хранения": "при температуре oт +2°С до +25°С",
+        "Срок хранения": "4,0 мес",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре +2°С до +6°С",
+        "Срок хранения 2": "2 сут"
+      },
+      "description": "Сливки Домик в деревне 20% жирности в удобном маленьком формате - нежные, вкусные, приготовленные из 100% натурального молока. Сливки с классической жирностью прекрасно подойдут для разных видов пасты, а также для соусов и горячих блюд. Сливочная паста, крем-суп, нежное картофельное пюре или ризотто – любое блюдо со сливками приобретают кремовую, бархатистую фактуру и насыщенный вкус. Домик в Деревне – это 100% натуральные молочные продукты, приготовленные из свежего молока с проверенных ферм, которые отбираются по 250 критериям. Мы следим за качеством и натуральностью молока, чтобы сохранить его истинный вкус и пользу. Сливки Домик в деревне 20% из 100% натурального молока Без добавления консервантов, растительных жиров и красителей Удобный маленький формат Для приготовления любых блюд и для придания сливочного вкуса.",
+      "collections_line": "В подборках Вид упаковки: ТетрапакКалорийность на 100 гр, ккал: 201 - 300Тип продукта: СливкиБренд: Домик в ДеревнеОбъём, л: До 0,33Жирность, %: 20 - 24,99Вид сливок: Питьевые",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2024-10-23",
+          "text": "Хорошего качества, подходит и для кофе и для готовки.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дарья",
+          "date": "2023-10-29",
+          "text": "В кофе самое то",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алла",
+          "date": "2023-10-07",
+          "text": "Одни из моих любимых сливок. Прекрасно подходят доя готовки",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyOTQ5ODIxL29yaWdpbmFsLzEvMjAyNS0wOC0wMSUyMDEzJTNBMzQlM0EzNi44OTAzNjIlMkIwMCUzQTAwLzIyOTQ5ODIxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сливки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/207756-slivki-dlya-vzbivaniya-bmk-ul-trapasterizovannye-33-500-ml-c5116f3",
+      "external_id": "207756",
+      "name": "Сливки для взбивания БМК ультрапастеризованные 33% 500 мл",
+      "price_line": "339,00 ₽ за 500 мл",
+      "composition": "Сливки нормализованные.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сливки",
+        "Вид сливок": "Питьевые",
+        "Тип сырья": "Коровье",
+        "Основа": "Животная",
+        "Жирность": "33 %",
+        "Объем": "500.0 мл",
+        "Количество в упаковке": "1 шт",
+        "Вкус": "Натуральный",
+        "Способ обработки": "Ультрапастеризованные",
+        "Особенности состава": "БЗМЖ",
+        "Категория продукта": "Без категории",
+        "Вид упаковки": "Картонная упаковка",
+        "Условия хранения": "При температуре от +2°С до +25°С",
+        "Срок хранения": "6,0 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре +4(±2)°С",
+        "Срок хранения 2": "3 сут",
+        "Условия хранения 3": "Избегать попадания солнечных лучей"
+      },
+      "description": "Брянский молочный комбинат - признанный лидер на Брянском и Российском рынке по производству широкого ассортимента молочной продукции: молоко, масло сливочное, йогурт натуральный, кефир, сметана, творог - все это далеко не полный список продукции, производимой на предприятии. Молочная продукция - является любимым продуктом питания большого количества Брянских жителей. Кто из нас откажется от вкусного натурального йогурта с утра или в полдник и от стакана свежего горячего молока на ночь? Продукция Брянский молочный комбинат заслужила народное признание в Брянске, также благодаря доступным ценам и всегда хорошему качеству.",
+      "collections_line": "В подборках Бренд: БМКВид упаковки: КартоннаяОбъём, л: 0,331 - 0,5Тип продукта: СливкиОсобенности: БЗМЖВид сливок: ПитьевыеКалорийность на 100 гр, ккал: 301 - 400Жирность, %: 30 - 34,99",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 28,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Александр",
+          "date": "2025-12-29",
+          "text": "Пробовал разные. Остановился них. Просто добавляю куда-нибудь или пью с выпечкой.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2025-11-21",
+          "text": "Плохо взбились , больше не куплю",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Екатерина",
+          "date": "2025-08-11",
+          "text": "Отличные сливки, густые и хорошо взбиваются. Вкусные.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNzc1Ni9vcmlnaW5hbC8xLzIwMjYtMDQtMjIlMjAxMCUzQTA0JTNBNTkuMjkwNDIzJTJCMDAlM0EwMC8yMDc3NTZfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сливки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1499888-slivki-bmk-pitievye-ul-trapasterizovannye-20-bzmzh-500-ml-5e85755",
+      "external_id": "1499888",
+      "name": "Сливки БМК питьевые ультрапастеризованные 20% БЗМЖ 500 мл",
+      "price_line": "219,00 ₽ за 500 мл",
+      "composition": "Сливки нормализованные.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сливки",
+        "Вид сливок": "Питьевые",
+        "Тип сырья": "Коровье",
+        "Основа": "Животная",
+        "Жирность": "20 %",
+        "Объем": "500.0 мл",
+        "Количество в упаковке": "1 шт",
+        "Вкус": "Натуральный",
+        "Способ обработки": "Ультрапастеризованные",
+        "Особенности состава": "БЗМЖ",
+        "Категория продукта": "Натуральный продукт",
+        "Вид упаковки": "Картонная упаковка",
+        "Условия хранения": "При температуре от +2°С до +25°С",
+        "Срок хранения": "6,0 мес",
+        "Условия хранения 2": "После вскрытия упаковки при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Масло, молоко, напиток, паста, спред, сыворотка, сыры плавленые, сырные плавленые продукты - далеко не полный перечень продуктов питания ОАО Брянского молочного комбината, давно и надолго полюбившиеся жителям Брянска и области, а также близлежащих областей.",
+      "collections_line": "В подборках Тип продукта: СливкиЖирность, %: 20 - 24,99Особенности: БЗМЖВид сливок: ПитьевыеБренд: БМКВид упаковки: КартоннаяКалорийность на 100 гр, ккал: 100 - 200Объём, л: 0,331 - 0,5",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Людмила",
+          "date": "2025-05-26",
+          "text": "Любимые сливки.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2024-10-18",
+          "text": "Вкусные, нежные. И для кофе хороши и для манной каши. Прелесть.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Евгения",
+          "date": "2024-02-20",
+          "text": "Свернулись.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0OTk4ODgvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBMzUlM0EwNS43NjkxNTAlMkIwMCUzQTAwLzE0OTk4ODhfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сливки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/342565-slivki-campina-pitievye-sterilizovannye-10-bzmzh-17-g-h-10-sht-d654d42",
+      "external_id": "342565",
+      "name": "Сливки Campina питьевые стерилизованные 10% БЗМЖ 17 г х 10 шт",
+      "price_line": "135,00 ₽ за 170 г",
+      "composition": "Нормализованные сливки.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сливки",
+        "Вид сливок": "Питьевые",
+        "Тип сырья": "Коровье",
+        "Основа": "Животная",
+        "Жирность": "10 %",
+        "Вес": "170.0 г",
+        "Объем": "170.0 мл",
+        "Количество в упаковке": "10 шт",
+        "Вкус": "Натуральный",
+        "Способ обработки": "Стерилизованные",
+        "Особенности состава": "БЗМЖ",
+        "Категория продукта": "Без категории",
+        "Вид упаковки": "Пластиковый стакан, Пластиковый пакет",
+        "Условия хранения": "при температуре oт +2°С до +25°С",
+        "Срок хранения": "5,0 мес",
+        "Условия хранения 2": "После вскрытия упаковки продукт не хранить",
+        "Условия хранения 3": "Избегать попадания солнечных лучей"
+      },
+      "description": "Питьевые ультрапастеризованные сливки готовятся только из натурального цельного молока без добавления консервантов.Благодаря компактной и удобной упаковке сливки всегда будут у вас под рукой, вы сможете побаловать себя чашечкой любимого напитка в любое время и в любом месте. Попробуйте все форматы порционных сливок Campina: порцию в 10 г и порцию в 17 г, и выберите формат, который подходит для Вашего потребления! В ассортименте продуктов под брендом Campina всегда можно найти что-то для себя: порционные сливки, взбитый сливочный крем для украшения десертов, а также нежный греческий йогурт с восхитительной текстурой! Компания Friesland Campina - голландская компания, у истоков которой стоит фермерский кооператив, образованный в 1871 году. Friesland Campina сохраняет и приумножает ценные свойства молока, чтобы сделать их естественным источником энергии каждого человека. Эта миссия компании лежит в основе всех стратегических приоритетов компании. С 1992 года компания активно развивается в России с помощью таких торговых марок, как Fruttis, Campina Нежный, Landliebe, Campina и Friso.",
+      "collections_line": "В подборках Объём, л: До 0,33Тип продукта: СливкиОсобенности: БЗМЖБренд: CampinaВид упаковки: ПакетКалорийность на 100 гр, ккал: 100 - 200Жирность, %: 10 - 14,99Вид сливок: Питьевые",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2025-09-16",
+          "text": "вкусно и достаточно для одной чашки",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0MjU2NS9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTklM0EwMCUzQTM2LjY5MTQ3OCUyQjAwJTNBMDAvMzQyNTY1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сливки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1125746-slivki-parmalat-comfort-bezlaktoznye-ul-trapasterizovannye-11-bzmzh-500-ml-6245059",
+      "external_id": "1125746",
+      "name": "Сливки Parmalat Comfort безлактозные ультрапастеризованные 11% БЗМЖ 500 мл",
+      "price_line": "297,00 ₽ за 500 мл · Без лактозы",
+      "composition": "Нормализованные сливки.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сливки",
+        "Вид сливок": "Питьевые",
+        "Тип сырья": "Коровье",
+        "Основа": "Животная",
+        "Жирность": "11 %",
+        "Объем": "500.0 мл",
+        "Количество в упаковке": "1 шт",
+        "Вкус": "Натуральный",
+        "Способ обработки": "Ультрапастеризованные",
+        "Особенности состава": "БЗМЖ, Без лактозы",
+        "Категория продукта": "Без категории",
+        "Вид упаковки": "Картонная упаковка",
+        "Условия хранения": "При температуре от +2°С до +25°С",
+        "Срок хранения": "6,0 мес",
+        "Условия хранения 2": "Открытый пакет хранить при температуре от +2°С до +6°С"
+      },
+      "description": "Сливки под маркой Parmalat изготавливаются по традиционной итальянской рецептуре. Линейка представлена 3 видами. Сливки для взбивания 35% жирности легко взбиваются и прекрасно держат форму, а кулинарные сливки 23% сделают намного вкуснее и аппетитнее любые блюда из мяса и рыбы. Изумительные сливки 11% предназначены для кофе. У них нежный и гармоничный сливочный вкус.",
+      "collections_line": "В подборках Вид упаковки: КартоннаяКалорийность на 100 гр, ккал: 100 - 200Объём, л: 0,331 - 0,5Без лактозы: ДаВид сливок: ПитьевыеБренд: ParmalatТип продукта: СливкиЖирность, %: 10 - 14,99Особенности: БЗМЖ",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Светлана",
+          "date": "2025-08-18",
+          "text": "Хороши для кофе",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2024-09-12",
+          "text": "Вкусные сливки, подходят для людей с лактазной недостаточностью.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2023-04-17",
+          "text": "Не следят за карточкой товара, привезли по 500 мл в обычном тетрапаке без крышечки, такое хуже хранится",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMjU3NDYvb3JpZ2luYWwvMS8yMDI2LTA0LTIxJTIwMjAlM0EwMCUzQTU2LjI4NTA5OSUyQjAwJTNBMDAvMTEyNTc0Nl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сливки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/18824669-slivki-metro-chef-sterilizovannye-23-1-l-91f3e2a",
+      "external_id": "18824669",
+      "name": "Сливки METRO Chef стерилизованные 23% 1 л",
+      "price_line": "449,00 ₽ за 1 000 мл",
+      "composition": "Нормализованные сливки.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сливки",
+        "Вид сливок": "Для соуса",
+        "Тип сырья": "Коровье",
+        "Основа": "Животная",
+        "Жирность": "23 %",
+        "Объем": "1000.0 мл",
+        "Количество в упаковке": "1 шт",
+        "Вкус": "Натуральный",
+        "Способ обработки": "Стерилизованные",
+        "Особенности состава": "БЗМЖ, Без консервантов",
+        "Категория продукта": "Натуральный продукт",
+        "Вид упаковки": "Картонная упаковка",
+        "Условия хранения": "При температуре от +2°С до +25°С",
+        "Срок хранения": "4,0 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 201 - 300Тип продукта: СливкиОсобенности: БЗМЖВид сливок: ПитьевыеБренд: METRO ChefВид упаковки: КартоннаяОбъём, л: 0,51 - 1Жирность, %: 20 - 24,99",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Максим",
+          "date": "2025-10-24",
+          "text": "Отличные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Margarita",
+          "date": "2024-08-06",
+          "text": "Сливки шикарные!С ярким насыщенны сливочным вкусом!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Жазгул",
+          "date": "2024-08-05",
+          "text": "Вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4ODI0NjY5L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0EwMy4wMDc5ODMlMkIwMCUzQTAwLzE4ODI0NjY5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сливки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1585270-slivki-domik-v-derevne-pitievye-sterilizovannye-20-bzmzh-480-ml",
+      "external_id": "1585270",
+      "name": "Сливки Домик в Деревне питьевые стерилизованные 20% БЗМЖ 480 мл",
+      "price_line": "271,00 ₽ за 475 мл",
+      "composition": "сливки нормализованные",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сливки",
+        "Вид сливок": "Питьевые",
+        "Тип сырья": "Коровье",
+        "Основа": "Животная",
+        "Жирность": "20 %",
+        "Объем": "475.0 мл",
+        "Количество в упаковке": "1 шт",
+        "Вкус": "Натуральный",
+        "Способ обработки": "Стерилизованные",
+        "Особенности состава": "БЗМЖ",
+        "Категория продукта": "Без категории",
+        "Вид упаковки": "Картонная упаковка",
+        "Условия хранения": "при температуре от +2°С до +25°С",
+        "Срок хранения": "4 мес",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре +2°С до +6°С"
+      },
+      "description": "Сливки Домик в деревне 20% жирности - 100% натуральные, приготовлены из свежего молока. Сливки походят к чаю, какао и к кофе. Сливки - универсальный ингредиент для приготовления различных блюд. Также подойдут для приготовления соусов для пасты, для запекания курицы и мяса, крем-супов и выпечки. Блюдо со сливками приобретет сливочный и насыщенный вкус. Бренд Домик в деревне следит за качеством молока, чтобы сохранить его истинный вкус и пользу.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 201 - 300Жирность, %: 20 - 24,99Вид сливок: ПитьевыеБренд: Домик в ДеревнеВид упаковки: КартоннаяОбъём, л: 0,331 - 0,5Тип продукта: СливкиОсобенности: БЗМЖ",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Галина",
+          "date": "2025-12-16",
+          "text": "Хорошие",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Тимур",
+          "date": "2025-03-09",
+          "text": "Сливки хорошие, вкусные, хорошо подходят для соусов. Поставил на одну звезду меньше из-за политики компании - невнятный объём и убрали горлышко с крышечкой.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Андрей",
+          "date": "2024-09-15",
+          "text": "Для пасты в самый раз!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1ODUyNzAvb3JpZ2luYWwvMS8yMDI1LTA4LTAxJTIwMTMlM0EzNCUzQTM5Ljg1MjM5MyUyQjAwJTNBMDAvMTU4NTI3MF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сливки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Молоко",
+    "slug": "moloko"
+  },
+  {
+    "name": "Сыры",
+    "slug": "siyri"
+  },
+  {
+    "name": "Сметана",
+    "slug": "smetana"
+  },
+  {
+    "name": "Сливки",
+    "slug": "slivki"
+  },
+  {
+    "name": "Масло сливочное, маргарин",
+    "slug": "maslo-slivochnoe-margarin"
+  },
+  {
+    "name": "Кисломолочные продукты",
+    "slug": "kislomolochnie-produkti"
+  },
+  {
+    "name": "Творог, творожки",
+    "slug": "tvorog-tvorozhki"
+  },
+  {
+    "name": "Йогурты",
+    "slug": "jogurti"
+  },
+  {
+    "name": "Глазированные сырки, десерты",
+    "slug": "glazirovannie-sirki-deserti"
+  },
+  {
+    "name": "Сгущенное молоко",
+    "slug": "sgushchennoe-moloko"
+  },
+  {
+    "name": "Мороженое",
+    "slug": "morojenoe"
+  },
+  {
+    "name": "Яйца",
+    "slug": "yajtsa"
+  },
+  {
+    "name": "Майонез",
+    "slug": "maionez"
+  },
+  {
+    "name": "Детские молочные продукты",
+    "slug": "detskie-molochnie-produkti"
+  },
+  {
+    "name": "Растительные продукты",
+    "slug": "rastitelnie-molochnie-produkti"
+  }
+]

@@ -1,0 +1,1840 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/morojenoe",
+    "fetched_at": "2026-05-04T01:33:28.932877+00:00"
+  },
+  "section": {
+    "slug": "moloko-sir-yajtsa-rastitelnie-produkti",
+    "name": "Молоко, сыр, яйца, растительные продукты"
+  },
+  "category": {
+    "slug": "morojenoe",
+    "name": "Мороженое",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Мороженое"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/42120-morozhenoe-plombir-metro-chef-vanil-noe-bzmzh-2-5-kg-af9e8cb",
+      "external_id": "42120",
+      "name": "Мороженое пломбир Metro Chef ванильное БЗМЖ 2,5 кг",
+      "price_text": "Цена без скидки за 1 шт.1 549,00 ₽Цена со скидкой за 1 шт.1 399,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.1 399,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyMTIwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0E1NS4yNzEyNDklMkIwMCUzQTAwLzQyMTIwXzEuanBn.avif",
+      "card_text": "4,6\n60\nСкидка\n-10%\nМороженое пломбир Metro Chef ванильное БЗМЖ 2,5 кг\n2 500 г\nЦена без скидки за 1 шт.\n1 549,00 ₽\nЦена со скидкой за 1 шт.\n1 399,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/42077-morozhenoe-plombir-aro-vanil-szmzh-1-kg-773d241",
+      "external_id": "42077",
+      "name": "Мороженое пломбир Aro ваниль СЗМЖ 1 кг",
+      "price_text": "Цена за 1 шт.329,00 ₽",
+      "old_price_text": "Цена за 1 шт.329,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyMDc3L29yaWdpbmFsLzEvMjAyNS0wMi0yNyUyMDA4JTNBNTclM0E0MS41MzYyODUlMkIwMCUzQTAwLzQyMDc3XzEuanBn.avif",
+      "card_text": "4,1\n24\nBMPL 6% от 2 шт\nМороженое пломбир Aro ваниль СЗМЖ 1 кг\n1 000 г\nЦена за 1 шт.\n329,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1504490-morozhenoe-plombir-metro-chef-vanil-noe-so-vkusom-solenoy-karameli-12-bzmzh-1-5-kg-75c5bd8",
+      "external_id": "1504490",
+      "name": "Мороженое пломбир Metro Chef ванильное со вкусом соленой...",
+      "price_text": "Цена без скидки за 1 шт.889,00 ₽Цена со скидкой за 1 шт.679,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.679,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDQ0OTAvb3JpZ2luYWwvMS8yMDI1LTAyLTI1JTIwMTMlM0EwOSUzQTIyLjI5MjY4MSUyQjAwJTNBMDAvMTUwNDQ5MF8xLmpwZw==.avif",
+      "card_text": "4,7\n126\nСкидка\n-24%\nМороженое пломбир Metro Chef ванильное со вкусом соленой...\n1 500 г\nЦена без скидки за 1 шт.\n889,00 ₽\nЦена со скидкой за 1 шт.\n679,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/42118-morozhenoe-plombir-metro-chef-shokoladnyy-s-shokoladnoy-kroshkoy-bzmzh-2-5-kg-7c17beb",
+      "external_id": "42118",
+      "name": "Мороженое пломбир Metro Chef шоколадный с шоколадной...",
+      "price_text": "Цена без скидки за 1 шт.1 539,00 ₽Цена со скидкой за 1 шт.1 399,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.1 399,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyMTE4L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTMlM0E0MS44MjE4MjQlMkIwMCUzQTAwLzQyMTE4XzEuanBn.avif",
+      "card_text": "4,6\n52\nСкидка\n-9%\nМороженое пломбир Metro Chef шоколадный с шоколадной...\n2 500 г\nЦена без скидки за 1 шт.\n1 539,00 ₽\nЦена со скидкой за 1 шт.\n1 399,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1514638-led-pischevoy-ledocool-kubiki-1-kg-41a523e",
+      "external_id": "1514638",
+      "name": "Лед пищевой Ledocool кубики 1 кг",
+      "price_text": "Цена за 1 шт.129,00 ₽",
+      "old_price_text": "Цена за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MTQ2Mzgvb3JpZ2luYWwvMS8yMDI0LTExLTE4JTIwMTYlM0EwOCUzQTQ2LjUyNTUwMyUyQjAwJTNBMDAvMTUxNDYzOF8xLmpwZw==.avif",
+      "card_text": "3,6\n3\nBMPL 10% от 2 шт\nЛед пищевой Ledocool кубики 1 кг\n1 000 г\nЦена за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/46625706-morozhenoe-plombir-fine-life-vanil-noe-12-bzmzh-500-ml",
+      "external_id": "46625706",
+      "name": "Мороженое пломбир Fine Life ванильное 12% БЗМЖ 500 мл",
+      "price_text": "Цена без скидки за 1 шт.399,00 ₽Цена со скидкой за 1 шт.259,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.259,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2NjI1NzA2L29yaWdpbmFsLzEvMjAyNS0wNS0yMSUyMDEzJTNBMjElM0EwNC4yODI4MDQlMkIwMCUzQTAwLzQ2NjI1NzA2XzEuanBn.avif",
+      "card_text": "Скидка\n-35%\nМороженое пломбир Fine Life ванильное 12% БЗМЖ 500 мл\n500 мл\nЦена без скидки за 1 шт.\n399,00 ₽\nЦена со скидкой за 1 шт.\n259,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/42119-morozhenoe-plombir-metro-chef-klubnichnoe-bzmzh-2-5-kg-788835e",
+      "external_id": "42119",
+      "name": "Мороженое пломбир Metro Chef клубничное БЗМЖ 2,5 кг",
+      "price_text": "Цена без скидки за 1 шт.1 489,00 ₽Цена со скидкой за 1 шт.1 299,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.1 299,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyMTE5L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0EyNi44Nzg3NzklMkIwMCUzQTAwLzQyMTE5XzEuanBn.avif",
+      "card_text": "4,6\n26\nСкидка\n-13%\nМороженое пломбир Metro Chef клубничное БЗМЖ 2,5 кг\n2 500 г\nЦена без скидки за 1 шт.\n1 489,00 ₽\nЦена со скидкой за 1 шт.\n1 299,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/47590526-morozhenoe-slivochnoe-brandice-praline-s-orehami-pekan-bzmzh-500-g",
+      "external_id": "47590526",
+      "name": "Мороженое сливочное BRandICE пралине с орехами пекан БЗМЖ...",
+      "price_text": "Цена за 1 шт.919,00 ₽",
+      "old_price_text": "Цена за 1 шт.919,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3NTkwNTI2L29yaWdpbmFsLzEvMjAyNi0wMy0yNSUyMDE0JTNBMDAlM0E1My4xNjE5OTQlMkIwMCUzQTAwLzQ3NTkwNTI2XzEuanBn.avif",
+      "card_text": "Мороженое сливочное BRandICE пралине с орехами пекан БЗМЖ...\n500 г\nЦена за 1 шт.\n919,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/49301912-morozhenoe-plombir-metro-chef-klenovyy-sirop-i-gretskiy-oreh-1-5-kg-bfd739d",
+      "external_id": "49301912",
+      "name": "Мороженое пломбир METRO Chef кленовый сироп и грецкий орех...",
+      "price_text": "Цена без скидки за 1 шт.1 089,00 ₽Цена со скидкой за 1 шт.899,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.899,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ5MzAxOTEyL29yaWdpbmFsLzEvMjAyNS0xMi0wNSUyMDE2JTNBMDklM0E1Mi40Njk3OTElMkIwMCUzQTAwLzQ5MzAxOTEyXzEuanBn.avif",
+      "card_text": "4,8\n3\nСкидка\n-17%\nМороженое пломбир METRO Chef кленовый сироп и грецкий орех...\n1,5 кг\nЦена без скидки за 1 шт.\n1 089,00 ₽\nЦена со скидкой за 1 шт.\n899,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/55120-morozhenoe-ekzo-chernika-ezhevika-szmzh-520-g-4c63372",
+      "external_id": "55120",
+      "name": "Мороженое Эkzo черника-ежевика СЗМЖ 520 г",
+      "price_text": "Цена без скидки за 1 шт.569,00 ₽Цена со скидкой за 1 шт.439,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.439,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU1MTIwL29yaWdpbmFsLzEvMjAyNC0wOC0wOFQxNyUzQTA2JTNBMTEuNjg4MjE5JTJCMDAlM0EwMC81NTEyMF8xLmpwZw==.avif",
+      "card_text": "4,7\n10\nСкидка\n-23%\nМороженое Эkzo черника-ежевика СЗМЖ 520 г\n520 г\nЦена без скидки за 1 шт.\n569,00 ₽\nЦена со скидкой за 1 шт.\n439,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/46625707-morozhenoe-plombir-fine-life-shokoladnoe-12-bzmzh-500-ml",
+      "external_id": "46625707",
+      "name": "Мороженое пломбир Fine Life шоколадное 12% БЗМЖ 500 мл",
+      "price_text": "Цена без скидки за 1 шт.399,00 ₽Цена со скидкой за 1 шт.259,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.259,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2NjI1NzA3L29yaWdpbmFsLzEvMjAyNS0wNS0yMSUyMDEzJTNBMjElM0EwNi4zNDkxNDklMkIwMCUzQTAwLzQ2NjI1NzA3XzEuanBn.avif",
+      "card_text": "Скидка\n-35%\nМороженое пломбир Fine Life шоколадное 12% БЗМЖ 500 мл\n500 мл\nЦена без скидки за 1 шт.\n399,00 ₽\nЦена со скидкой за 1 шт.\n259,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/43700-morozhenoe-plombir-filevskoe-vanil-noe-bzmzh-100-g-58cc4d7",
+      "external_id": "43700",
+      "name": "Мороженое пломбир Филевское ванильное БЗМЖ 100 г",
+      "price_text": "Цена без скидки за 1 шт.82,90 ₽Цена со скидкой за 1 шт.64,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.64,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQzNzAwL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTMzJTNBMzguNzgwNjg0JTJCMDAlM0EwMC80MzcwMF8xLmpwZw==.avif",
+      "card_text": "5\n14\nСкидка\n-22%\nМороженое пломбир Филевское ванильное БЗМЖ 100 г\n100 г\nЦена без скидки за 1 шт.\n82,90 ₽\nЦена со скидкой за 1 шт.\n64,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/48723180-morozhenoe-fine-life-myatnoe-s-shokoladom-75-g",
+      "external_id": "48723180",
+      "name": "Мороженое Fine Life мятное с шоколадом 75 г",
+      "price_text": "Цена без скидки за 1 шт.119,00 ₽Цена со скидкой за 1 шт.99,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.99,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4NzIzMTgwL29yaWdpbmFsLzEvMjAyNS0xMC0yMyUyMDA4JTNBNDElM0ExMS4wMzM4NjMlMkIwMCUzQTAwLzQ4NzIzMTgwXzEuanBn.avif",
+      "card_text": "Скидка\n-16%\nМороженое Fine Life мятное с шоколадом 75 г\n75 г\nЦена без скидки за 1 шт.\n119,00 ₽\nЦена со скидкой за 1 шт.\n99,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/289066-morozhenoe-48-kopeek-plombir-bzmzh-210-g",
+      "external_id": "289066",
+      "name": "Мороженое 48 копеек пломбир БЗМЖ 210 г",
+      "price_text": "Цена за 1 шт.233,00 ₽",
+      "old_price_text": "Цена за 1 шт.233,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4OTA2Ni9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1NSUzQTQyLjMxNDAwNiUyQjAwJTNBMDAvMjg5MDY2XzEuanBn.avif",
+      "card_text": "5\n3\nМороженое 48 копеек пломбир БЗМЖ 210 г\n210 г\nЦена за 1 шт.\n233,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/101127-morozhenoe-slivochnoe-filevskoe-lakomka-v-shokoladnoy-glazuri-bzmzh-90-g-bbc715f",
+      "external_id": "101127",
+      "name": "Мороженое сливочное Филевское Лакомка в шоколадной глазури...",
+      "price_text": "Цена без скидки за 1 шт.103,00 ₽Цена со скидкой за 1 шт.74,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.74,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwMTEyNy9vcmlnaW5hbC8xLzIwMjYtMDQtMjglMjAxOCUzQTIwJTNBNDIuMjE5NjE1JTJCMDAlM0EwMC8xMDExMjdfMS5qcGc=.avif",
+      "card_text": "4,2\n12\nСкидка\n-27%\nМороженое сливочное Филевское Лакомка в шоколадной глазури...\n90 г\nЦена без скидки за 1 шт.\n103,00 ₽\nЦена со скидкой за 1 шт.\n74,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/289067-fruktovyy-led-bon-pari-vzryvnoy-uragan-60-g-3680c72",
+      "external_id": "289067",
+      "name": "Фруктовый лед Бон Пари Взрывной ураган 60 г",
+      "price_text": "Цена за 1 шт.84,90 ₽",
+      "old_price_text": "Цена за 1 шт.84,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4OTA2Ny9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1NSUzQTQzLjQxNDg4NiUyQjAwJTNBMDAvMjg5MDY3XzEuanBn.avif",
+      "card_text": "5\n3\nФруктовый лед Бон Пари Взрывной ураган 60 г\n60 г\nЦена за 1 шт.\n84,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/53002-morozhenoe-korovka-iz-korenovki-plombir-stakanchik-bzmzh-100-g",
+      "external_id": "53002",
+      "name": "Мороженое Коровка из Кореновки пломбир стаканчик БЗМЖ 100 г",
+      "price_text": "Цена без скидки за 1 шт.109,00 ₽Цена со скидкой за 1 шт.87,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.87,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUzMDAyL29yaWdpbmFsLzEvMjAyNi0wNC0yNyUyMDE5JTNBMjUlM0EzMC41NDQ0MDglMkIwMCUzQTAwLzUzMDAyXzEuanBn.jpg",
+      "card_text": "4,9\n16\nСкидка\n-19%\nМороженое Коровка из Кореновки пломбир стаканчик БЗМЖ 100 г\n100 г\nЦена без скидки за 1 шт.\n109,00 ₽\nЦена со скидкой за 1 шт.\n87,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1631480-morozhenoe-plombir-korovka-iz-korenovki-vanil-noe-s-shokoladnoy-kroshkoy-bzmzh-80-g",
+      "external_id": "1631480",
+      "name": "Мороженое пломбир Коровка из Кореновки ванильное с...",
+      "price_text": "Цена за 1 шт.124,00 ₽",
+      "old_price_text": "Цена за 1 шт.124,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MzE0ODAvb3JpZ2luYWwvMS8yMDI1LTEwLTI0JTIwMDclM0EwNyUzQTA3LjE2NzAzMyUyQjAwJTNBMDAvMTYzMTQ4MF8xLmpwZw==.jpg",
+      "card_text": "4,7\n9\nМороженое пломбир Коровка из Кореновки ванильное с...\n80 г\nЦена за 1 шт.\n124,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/327621-morozhenoe-korovka-iz-korenovki-plombir-sendvich-bzmzh-70-g",
+      "external_id": "327621",
+      "name": "Мороженое Коровка из Кореновки пломбир сэндвич БЗМЖ 70 г",
+      "price_text": "Цена за 1 шт.116,00 ₽",
+      "old_price_text": "Цена за 1 шт.116,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMyNzYyMS9vcmlnaW5hbC8xLzIwMjItMDgtMjNUMTMlM0E0NSUzQTE4LjEzNDAwMCUyQjAwJTNBMDAvMzI3NjIxXzEuanBn.jpg",
+      "card_text": "Мороженое Коровка из Кореновки пломбир сэндвич БЗМЖ 70 г\n70 г\nЦена за 1 шт.\n116,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/48038308-morozhenoe-plombir-metro-chef-maskarpone-1-5-kg-f718f4d",
+      "external_id": "48038308",
+      "name": "Мороженое пломбир METRO Chef маскарпоне 1,5 кг",
+      "price_text": "Цена без скидки за 1 шт.1 119,00 ₽Цена со скидкой за 1 шт.949,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.949,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4MDM4MzA4L29yaWdpbmFsLzEvMjAyNS0wOS0wMSUyMDE0JTNBNDYlM0EwNC44MjUzNTclMkIwMCUzQTAwLzQ4MDM4MzA4XzEuanBn.jpg",
+      "card_text": "5\n2\nСкидка\n-15%\nМороженое пломбир METRO Chef маскарпоне 1,5 кг\n1 500 г\nЦена без скидки за 1 шт.\n1 119,00 ₽\nЦена со скидкой за 1 шт.\n949,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/53001-morozhenoe-korovka-iz-korenovki-plombir-krem-bryule-stakanchik-bzmzh-100-g",
+      "external_id": "53001",
+      "name": "Мороженое Коровка из Кореновки пломбир крем-брюле стаканчик...",
+      "price_text": "Цена без скидки за 1 шт.109,00 ₽Цена со скидкой за 1 шт.87,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.87,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUzMDAxL29yaWdpbmFsLzEvMjAyNi0wNC0yOCUyMDE4JTNBMTglM0EwMy4yMDM0NDElMkIwMCUzQTAwLzUzMDAxXzEuanBn.jpg",
+      "card_text": "4,8\n16\nСкидка\n-19%\nМороженое Коровка из Кореновки пломбир крем-брюле стаканчик...\n100 г\nЦена без скидки за 1 шт.\n109,00 ₽\nЦена со скидкой за 1 шт.\n87,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/47588255-morozhenoe-slivochnoe-brandice-beysbol-nyy-oreshek-malinovoe-bzmzh-500-g",
+      "external_id": "47588255",
+      "name": "Мороженое сливочное BRandICE Бейсбольный орешек малиновое...",
+      "price_text": "Цена за 1 шт.919,00 ₽",
+      "old_price_text": "Цена за 1 шт.919,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3NTg4MjU1L29yaWdpbmFsLzEvMjAyNS0xMi0xNiUyMDE3JTNBNTIlM0ExNC42MjkzMDIlMkIwMCUzQTAwLzQ3NTg4MjU1XzEuanBn.jpg",
+      "card_text": "Мороженое сливочное BRandICE Бейсбольный орешек малиновое...\n500 г\nЦена за 1 шт.\n919,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/42120-morozhenoe-plombir-metro-chef-vanil-noe-bzmzh-2-5-kg-af9e8cb",
+      "external_id": "42120",
+      "name": "Мороженое пломбир Metro Chef ванильное БЗМЖ 2,5 кг",
+      "price_line": "1 399,00 ₽ за 2 500 г",
+      "composition": "Молоко цельное, вода питьевая, масло сливочное, сахар, молоко сухое цельное, молоко сухое обезжиренное, стабилизаторе эмульгатор, ароматизатор (ванилин).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мороженое",
+        "Вид": "Пломбир",
+        "Форма": "Ванночка",
+        "Вкус/Добавки": "Ваниль",
+        "Вес": "2500.0 г",
+        "Тип сырья": "Коровье",
+        "Жирность": "15 %",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковое ведёрко",
+        "Примечание к составу": "Продукт изготовлен по традиционной рецептуре из цельного молока и не содержит заменителя молочного жира.",
+        "Условия хранения": "При температуре не выше -18°C",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Добавки: ВанильФорма мороженого: ВанночкаВес, гр: 2001 - 3000Особенности: БЗМЖВид мороженого: ПломбирБренд: METRO ChefВид упаковки: Пластиковое ведроКалорийность на 100 гр, ккал: 201 - 300Жирность, %: 15 - 19,99Тип сырья: Коровье молокоОснова: Животная",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 60,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юлия",
+          "date": "2026-04-15",
+          "text": "Вкусное мороженое",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2026-02-17",
+          "text": "Цена -качество. Мы периодически берем такой пломбир домой в морозилку. +/- меняем ванильное на крем-брюле по наличию товара в магазине.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Екатерина",
+          "date": "2025-11-04",
+          "text": "Вкусное, однородное. Считаю лучшим вариантом. Дети добавляют что угодно для вкуса: карамель, ягоды, шоколад. Выгодно и качество добавок понятно.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyMTIwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0E1NS4yNzEyNDklMkIwMCUzQTAwLzQyMTIwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Мороженое"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/42077-morozhenoe-plombir-aro-vanil-szmzh-1-kg-773d241",
+      "external_id": "42077",
+      "name": "Мороженое пломбир Aro ваниль СЗМЖ 1 кг",
+      "price_line": "359,00 ₽ за 1 000 г",
+      "composition": "Вода питьевая, сахар-песок, молоко цельное сгущенное с сахаром (молоко цельное, молоко обезжиренное, сахар (сахароза, лактоза)), молоко сухое обезжиренное, масло сливочное, заменитель молочного жира (рафинированные дезодорированные растительные масла в натуральном и модифицированном виде (пальмовое и его фракции, подсолнечное, рапсовое, пальмоядровое и его фракции), антиокислитель концентрат смеси токоферолов)), сыворотка молочная сухая, патока крахмальная высокоосахаренная, стабилизатор-эмульгатор (эмульгатор (моно- и диглицериды жирных кислот), стабилизатор (камедь рожкового дерева, гуаровая камедь, каррагинан), экстракт ванили.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мороженое",
+        "Вид": "Пломбир",
+        "Форма": "Колбаса",
+        "Вкус/Добавки": "Ваниль",
+        "Вес": "1000.0 г",
+        "Тип сырья": "Коровье",
+        "Жирность": "6 %",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковая плёнка",
+        "Условия хранения": "При температуре не выше -18°C",
+        "Срок хранения": "1 г"
+      },
+      "description": "Мороженое пломбир ARO Ваниль полено СЗМЖ (с заменителем молочного жира), 1 кг — сливочный десерт с низкой калорийностью (всего 157 ккал на продукта). Натуральный состав из сухого и цельного сгущенного молока, сахара и безопасного ароматизатора полностью повторяет вкус натуральной ванили. Продукт поставляется в тубе из полимерной обертки и хранится в морозильной камере при температуре не выше -18°С до года. В мороженом (6% жирности) содержатся десятки аминокислот белка, различных жирных кислот, минеральных солей. Все это играет большую роль в обмене веществ. Также продукт богат витаминным и минеральным комплексом: фосфором для костей и роста, магнием, калием и железом. Ванильное мороженое становится частым ингредиентом повседневных и изысканных блюд. Для праздничного стола готовят бананы в карамели с жареным мороженым, подают его с кукурузными хлопьями, лимонадом, готовят десерт с фунчезой, а также всевозможные шейки, милшейки и молочные коктейли. Ванильный десерт можно полить вареньем, добавить клубнику, киви, апельсин или стружку шоколада. Его вкус особенно раскрывается с цитрусовым соком, сухофруктами, орехами и даже с голубым сыром, горгонзолой. Обращаем внимание: в состав мороженого входят заменители молочного жира. Приобрести мороженое пломбир ARO Ваниль полено СЗМЖ (с заменителем молочного жира), 1 кг можно #incity в торговом центре METRO.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 100 - 200Вес, гр: 701 - 1000Основа: Растительно-жироваяЖирность, %: 5 - 6,99Тип сырья: Коровье молокоДобавки: ВанильВид упаковки: Пластиковая плёнкаФорма мороженого: КолбасаВид мороженого: ПломбирБренд: ARO",
+      "reviews_summary": {
+        "rating_value": 4.1,
+        "review_count": 24,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Евгений",
+          "date": "2026-03-24",
+          "text": "Мороженое вкусное самое то. Если у вас жирный хлёбыч, то читаите состав внимательнее 6% жира. Это вам не пломбир. Передаю привет кто ставит одну звезду",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Инга",
+          "date": "2026-03-11",
+          "text": "Невкусное мороженое, почитала отзывы заказала его , в итоге коктейль с ним не вкусный и так поесть тоже, в итоге выбросила",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Диана",
+          "date": "2025-08-09",
+          "text": "В меру сладкое мороженное, соотношение цена качество шик. Со сгущенкой получается лучше не придумаешь.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyMDc3L29yaWdpbmFsLzEvMjAyNS0wMi0yNyUyMDA4JTNBNTclM0E0MS41MzYyODUlMkIwMCUzQTAwLzQyMDc3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Мороженое"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1504490-morozhenoe-plombir-metro-chef-vanil-noe-so-vkusom-solenoy-karameli-12-bzmzh-1-5-kg-75c5bd8",
+      "external_id": "1504490",
+      "name": "Мороженое пломбир Metro Chef ванильное со вкусом соленой карамели 12% БЗМЖ 1,5 кг",
+      "price_line": "679,00 ₽ за 1 500 г",
+      "composition": "Вода питьевая, масло сливочное, сахар, молоко сухое цельное, молоко сухое обезжиренное, комплексная пищевая добавка (моно-диглицериды жирных кислот, стабилизаторы: камедь рожкового дерева, гуаровая камедь, каррагинан).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мороженое",
+        "Вид": "Пломбир",
+        "Форма": "Ванночка",
+        "Вкус/Добавки": "Ваниль",
+        "Вес": "1500.0 г",
+        "Тип сырья": "Коровье",
+        "Жирность": "12 %",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefОснова: ЖивотнаяЖирность, %: 10 - 14,99Калорийность на 100 гр, ккал: 100 - 200Тип сырья: Коровье молокоОсобенности: БЗМЖВид упаковки: КонтейнерВес, гр: 1001 - 1500Добавки: ВанильФорма мороженого: ВанночкаВид мороженого: Пломбир",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 126,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Evgeniya",
+          "date": "2026-03-21",
+          "text": "Мороженое вкусное, но где карамель? Её почти нет, раньше постоянно брали это мороженое, карамель прямо в уголках контейнера и на дне хорошим слоем была, сейчас для вида чуть полита сверху.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Людмила",
+          "date": "2025-10-16",
+          "text": "Очень вкусное",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-09-06",
+          "text": "любимое мороженое. всегда его берем. Вкус из детства. Качественный продукт.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDQ0OTAvb3JpZ2luYWwvMS8yMDI1LTAyLTI1JTIwMTMlM0EwOSUzQTIyLjI5MjY4MSUyQjAwJTNBMDAvMTUwNDQ5MF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Мороженое"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/42118-morozhenoe-plombir-metro-chef-shokoladnyy-s-shokoladnoy-kroshkoy-bzmzh-2-5-kg-7c17beb",
+      "external_id": "42118",
+      "name": "Мороженое пломбир Metro Chef шоколадный с шоколадной крошкой БЗМЖ 2,5 кг",
+      "price_line": "1 399,00 ₽ за 2 500 г",
+      "composition": "Молоко цельное, вода питьевая масло сливочное, сахар-песок, глазурь с растительным жиром шоколадная (рафинированный дезодорированный пальмоядровый олеин, сахар-песок, какао- порошок, заменитель масла какао нетемперируемый лауринового типа (масло пальмоядровое (стеарин) гидрогенизированное рафинированное дезодорированное, эмульгаторы: Е492, Е322, ароматизатор идентичный натуральному ванилин), молоко сухое цельное, какао-порошок, молоко сухое обезжиренное, комплексная пищевая добавка (эмульгатор моно- и диглицериды жирных кислот, стабилизаторы: камедь рожкового дерева, гуаровая камедь, каррагинан).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мороженое",
+        "Вид": "Пломбир",
+        "Форма": "Ванночка",
+        "Вкус/Добавки": "Шоколад",
+        "Вес": "2500.0 г",
+        "Тип сырья": "Коровье",
+        "Жирность": "19,8 %",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковое ведёрко",
+        "Примечание к составу": "Продукт не содержит заменителя молочного жира, включает натуральные компоненты.",
+        "Условия хранения": "При температуре не выше -18°C",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 201 - 300Вес, гр: 2001 - 3000Особенности: БЗМЖДобавки: ШоколадФорма мороженого: ВанночкаБренд: METRO ChefВид мороженого: ПломбирВид упаковки: Пластиковое ведроОснова: ЖивотнаяЖирность, %: 15 - 19,99Тип сырья: Коровье молоко",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 52,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Артём",
+          "date": "2026-02-28",
+          "text": "Очень вкусно.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Оксана",
+          "date": "2025-10-23",
+          "text": "Раньше было очень вкусное, последние два раза покупали - качество оставляет желать лучшего, вкус сухого молока. Больше не буду брать!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Сергей",
+          "date": "2025-10-04",
+          "text": "Вкусное",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyMTE4L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTMlM0E0MS44MjE4MjQlMkIwMCUzQTAwLzQyMTE4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Мороженое"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1514638-led-pischevoy-ledocool-kubiki-1-kg-41a523e",
+      "external_id": "1514638",
+      "name": "Лед пищевой Ledocool кубики 1 кг",
+      "price_line": "129,00 ₽ за 1 000 г",
+      "composition": "Общая минерализация: 113,6 мг-л. Жесткость: 1,7 мг-экв/дм³. Хлорид-анионы: 15,1 мг/дм³. Сульфат-анионы: 2,2 мг/дм³. Фосфат-анионы: менее 0,5 мг/дм³. Кальций-катионы: 22,4 мг/дм³. Магний-катионы: 4,5 мг/дм³. Калий-катионы: 1,7 мг/дм³. Фторид-анионы: менее 0,3 мг/дм³.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Лёд пищевой",
+        "Вид": "Лёд пищевой",
+        "Форма": "Кубик",
+        "Вкус/Добавки": "Без добавок",
+        "Вес": "1000.0 г",
+        "Жирность": "0 %",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше -6°С",
+        "Срок хранения": "1,0 г"
+      },
+      "description": "Самая популярная форма льда в виде куба с размерами 28х28х32 мм. или 32х32х32 мм. Это универсальный лед, лаконичный, беспроигрышный вариант! Идеален для любого коктейля!",
+      "collections_line": "В подборках Форма мороженого: КубикВид мороженого: Лед пищевойБренд: LedocoolВес, гр: 701 - 1000Основа: ВодаВид упаковки: ПакетДобавки: Без добавок",
+      "reviews_summary": {
+        "rating_value": 3.6,
+        "review_count": 3,
+        "best_rating": 4,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Мария",
+          "date": "2025-04-22",
+          "text": "Очень крупный лёд",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "МАРИНА",
+          "date": "2025-03-14",
+          "text": "Огромные куски льда",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Вера",
+          "date": "2023-12-16",
+          "text": "Лед отличный: прозрачный, без привкуса и запаха - идеально для коктейлей. Однако это не кубики в общепринятом понятии, а крупные бесформенные колотые куски льда. Для некоторых целей подойдут.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MTQ2Mzgvb3JpZ2luYWwvMS8yMDI0LTExLTE4JTIwMTYlM0EwOCUzQTQ2LjUyNTUwMyUyQjAwJTNBMDAvMTUxNDYzOF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Мороженое"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/46625706-morozhenoe-plombir-fine-life-vanil-noe-12-bzmzh-500-ml",
+      "external_id": "46625706",
+      "name": "Мороженое пломбир Fine Life ванильное 12% БЗМЖ 500 мл",
+      "price_line": "259,00 ₽ за 500 мл",
+      "composition": "вода питьевая, молоко концентрированное обезжиренное, масло сливочное, сахар, молоко сухое обезжиренное, комплексная пищевая добавка (эмульгатор моно-и диглицериды жирных кислот, стабилизаторы: камедь рожкового дерева, гуаровая камедь, каррагинан), экстракт ванили",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мороженое",
+        "Вид": "Пломбир",
+        "Форма": "Ванночка",
+        "Вкус/Добавки": "Ваниль",
+        "Тип сырья": "Коровье",
+        "Жирность": "12 %",
+        "Вид упаковки": "Пластиковая ванночка",
+        "Объем": "500.0 мл",
+        "Условия хранения": "при температуре не выше -18ºC",
+        "Срок хранения": "12 мес"
+      },
+      "description": "Настоящий пломбир с ароматом ванили изготовлен из натурального молока, сливочного масла. Упаковано в удобный контейнер, можно хранить даже после вскрытия упаковки.",
+      "collections_line": "В подборках Бренд: Fine LifeВид упаковки: Пластиковая ванночкаОснова: ЖивотнаяТип сырья: Коровье молокоДобавки: ВанильКалорийность на 100 гр, ккал: 201 - 300Жирность, %: 10 - 14,99Особенности: БЗМЖФорма мороженого: ВанночкаВид мороженого: Пломбир",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2NjI1NzA2L29yaWdpbmFsLzEvMjAyNS0wNS0yMSUyMDEzJTNBMjElM0EwNC4yODI4MDQlMkIwMCUzQTAwLzQ2NjI1NzA2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Мороженое"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/42119-morozhenoe-plombir-metro-chef-klubnichnoe-bzmzh-2-5-kg-788835e",
+      "external_id": "42119",
+      "name": "Мороженое пломбир Metro Chef клубничное БЗМЖ 2,5 кг",
+      "price_line": "1 299,00 ₽ за 2 500 г",
+      "composition": "Молоко цельное, вода питьевая, наполнитель клубника (клубника, сахар, загуститель (Е440, Е1422), регулятор кислотности (Е330, Е331), краситель натуральный (кармин), ароматизатор натуральный клубничный, консервант (Е202), сахар, масло сливочное, молоко сухое цельное, молоко сухое обезжиренное, комплексная пищевая добавка (эмульгатор, моно- и диглицериды жирных кислот), стабилизаторы: камедь рожкового дерева, гуаровая камедь, каррагинан), краситель натуральный (кармин), ароматизаторы (ванилин, клубника). Возможно наличие следов арахиса, орехов, глютена, сои и яиц.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мороженое",
+        "Вид": "Пломбир",
+        "Форма": "Ванночка",
+        "Вкус/Добавки": "Клубника",
+        "Вес": "2500.0 г",
+        "Тип сырья": "Коровье",
+        "Жирность": "10,4 %",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковое ведёрко",
+        "Примечание к составу": "Продукт изготовлен из натуральных компонентов и не содержит заменителя молочного жира.",
+        "Условия хранения": "При температуре не выше -18°C",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Форма мороженого: ВанночкаБренд: METRO ChefВид упаковки: Пластиковое ведроТип сырья: Коровье молокоЖирность, %: 10 - 14,99Калорийность на 100 гр, ккал: 201 - 300Вес, гр: 2001 - 3000Основа: ЖивотнаяВид мороженого: ПломбирОсобенности: БЗМЖДобавки: Клубника",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 26,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2026-04-14",
+          "text": "Мороженое вкусное. Ярко выраженный клубничный вкус. Встречаются кусочки ягоды, првда на любителя сладкое мороженое .",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2026-01-07",
+          "text": "Обалденное мороженое!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2025-08-03",
+          "text": "Очень вкусное. Нет никакого льда, то косточки клубничные у вас хрустят, а не лёд. Не приторно сладкое, натуральный вкус. С цветом только переборщили, как шербет прям выглядит.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyMTE5L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0EyNi44Nzg3NzklMkIwMCUzQTAwLzQyMTE5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Мороженое"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/47590526-morozhenoe-slivochnoe-brandice-praline-s-orehami-pekan-bzmzh-500-g",
+      "external_id": "47590526",
+      "name": "Мороженое сливочное BRandICE пралине с орехами пекан БЗМЖ 500 г",
+      "price_line": "909,00 ₽ за 500 г",
+      "composition": "сливки, восстановленное обезжиренное молоко, сахарный сироп, сыворотка молочная, глюкозный сироп, эмульгатор моно- и диглицериды жирных кислот, стабилизаторы (гуаровая камедь, камедь рожкового дерева, карбоксиметилцеллюлоза), ароматизатор, натуральный краситель бета-каротин), мягкая карамель (сахар, вода, патока, сухое обезжиренное молоко, масло сливочное, стабилизаторы (кукурузный крахмал, фосфат натрия, ксантановая камедь), натуральный краситель сахарный колер, ароматизатор, консервант сорбат калия, соль, эмульгатор лецитин), пекан дробленый карамелизованный (ядра ореха пекан, сахар, патока, сливочное масло, соль)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мороженое",
+        "Вид": "Сливочное",
+        "Форма": "Ведёрко",
+        "Вкус/Добавки": "Орех пекан",
+        "Вес": "500.0 г",
+        "Тип сырья": "Коровье",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковое ведёрко",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3NTkwNTI2L29yaWdpbmFsLzEvMjAyNi0wMy0yNSUyMDE0JTNBMDAlM0E1My4xNjE5OTQlMkIwMCUzQTAwLzQ3NTkwNTI2XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/49301912-morozhenoe-plombir-metro-chef-klenovyy-sirop-i-gretskiy-oreh-1-5-kg-bfd739d",
+      "external_id": "49301912",
+      "name": "Мороженое пломбир METRO Chef кленовый сироп и грецкий орех 1,5 кг",
+      "price_line": "899,00 ₽ за 1,5 кг",
+      "composition": "вода питьевая, сахар, масло сливочное, молоко сухое цельное, молоко цельное сгущенное с сахаром, глюкоза, комплексная пищевая добавка (эмульгатор моно - и диглицериды жирных кислот, стабилизаторы гуаровая камедь, ароматизатор), наполнитель Кленовый сироп (сахар, патока крахмальная, сок яблочный концентрированный, регулятор кислотности лимонная кислота, загуститель, пектины, краситель Е150а, ароматизатор пищевой Клен, консервант сорбиновая кислота), грецкий орех обжаренный дробленый",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мороженое",
+        "Вид": "Пломбир",
+        "Форма": "Баночка",
+        "Вкус/Добавки": "Грецкий орех, Кленовый сироп",
+        "Вес": "1.5 кг",
+        "Тип сырья": "Коровье",
+        "Жирность": "12 %",
+        "Вид упаковки": "Пластиковая банка",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "18 мес"
+      },
+      "description": "Мороженое пломбир METRO Chef с кленовым сиропом и грецким орехом сделан из настоящего сливочного масла, сгущенного молока с добавлением сиропа и обжаренного грецкого ореха. Произведено строго по ГОСТ.",
+      "collections_line": "В подборках Жирность, %: 10 - 14,99Тип сырья: Коровье молокоБренд: METRO ChefОснова: ЖивотнаяДобавки: Грецкий орехВид мороженого: ПломбирКалорийность на 100 гр, ккал: 201 - 300Форма мороженого: Ведерко/БаночкаОсобенности: БЗМЖВид упаковки: Пластиковая банкаВес, гр: 1001 - 1500",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Виктор",
+          "date": "2026-03-09",
+          "text": "очень вкусное мороженое! много орехов и сироп полностью пропитывает всю упаковку!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2026-02-28",
+          "text": "Оооочень вкусное мороженое. Орехи чувствуются отлично, их много Пломбир пропитан вкусом грецкого ореха. Кленовый сироп в тему. Я редко ем мороженое, но это кушаю с большим удовольствием. Беру не первый раз и буду брать ещё.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2026-02-18",
+          "text": "Слишком сладкое, много не съешь. Орехов много. Но больше наверное не возьму.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ5MzAxOTEyL29yaWdpbmFsLzEvMjAyNS0xMi0wNSUyMDE2JTNBMDklM0E1Mi40Njk3OTElMkIwMCUzQTAwLzQ5MzAxOTEyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Мороженое"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/55120-morozhenoe-ekzo-chernika-ezhevika-szmzh-520-g-4c63372",
+      "external_id": "55120",
+      "name": "Мороженое Эkzo черника-ежевика СЗМЖ 520 г",
+      "price_line": "439,00 ₽ за 520 г",
+      "composition": "Вода, сахар, ягоды черники, сироп глюкозы, сухое молоко, черничное пюре, ежевичное пюре, сыворотка сухая, масло сливочное (B) или молочный жир (F), фруктоза, стабилизаторы (камедь рожкового дерева, гуаровая камедь, каррагинан, пектин), эмульгаторы (моно- и диглицериды жирных кислот), регуляторы кислотности (лимонная кислота, цитрат натрия), мальтодекстрин, ароматизатор черника.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мороженое",
+        "Вид": "Молочное, Сорбет",
+        "Форма": "Ведёрко",
+        "Вкус/Добавки": "Лесные ягоды",
+        "Вес": "520.0 г",
+        "Тип сырья": "Коровье",
+        "Жирность": "15 %",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый стакан",
+        "Условия хранения": "При температуре не выше -18°C",
+        "Срок хранения": "18.0 мес"
+      },
+      "description": "Экзо Черника-ежевика – большая порция уникального молочного мороженого без заменителя молочного жира с сочными ягодами черники и черничным и ежевичным пюре. Экзо – это фруктовый взрыв эмоций! Это фрукт, а не лед! Это ни с чем не сравнимое сочетание нежного мороженого, больших сочных кусочков фруктов и фруктовой глазури! И все это безумное наслаждение содержит всего 82 калории на порцию!",
+      "collections_line": "В подборках Вид упаковки: Пластиковый стаканКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 501 - 700Основа: Растительно-жироваяТип сырья: Коровье молокоДобавки: Лесные ягодыБренд: ЭkzoЖирность, %: 15 - 19,99Форма мороженого: Ведерко/БаночкаВид мороженого: Сорбет / Щербет",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 10,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Светлана",
+          "date": "2026-02-16",
+          "text": "Очень вкусное. Сладкое в меру. Арбуз дыня очень очень сладкое.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Лидия",
+          "date": "2026-02-11",
+          "text": "Очень вкусное мороженое",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ксения",
+          "date": "2025-06-02",
+          "text": "Мое самое любимое из фруктовых",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU1MTIwL29yaWdpbmFsLzEvMjAyNC0wOC0wOFQxNyUzQTA2JTNBMTEuNjg4MjE5JTJCMDAlM0EwMC81NTEyMF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Мороженое"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/46625707-morozhenoe-plombir-fine-life-shokoladnoe-12-bzmzh-500-ml",
+      "external_id": "46625707",
+      "name": "Мороженое пломбир Fine Life шоколадное 12% БЗМЖ 500 мл",
+      "price_line": "259,00 ₽ за 500 мл",
+      "composition": "вода питьевая, молоко концентрированное обезжиренное, масло сливочное, сахар, молоко сухое обезжиренное, темный шоколад-порошок (сахар, какао тертое, какао-порошок, ароматизатор ваниль), какао-порошок, комплексная пищевая добавка эмульгатор моно-и диглицериды жирных кислот, стабилизаторы: камедь рожкового дерева, гуаровая камедь, каррагинан)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мороженое",
+        "Вид": "Пломбир",
+        "Форма": "Ванночка",
+        "Вкус/Добавки": "Шоколад",
+        "Тип сырья": "Коровье",
+        "Жирность": "12 %",
+        "Вид упаковки": "Пластиковая ванночка",
+        "Объем": "500.0 мл",
+        "Условия хранения": "при температуре не выше -18ºC",
+        "Срок хранения": "12 мес"
+      },
+      "description": "Классический шоколадный пломбир изготовлен из натурального молока с добавлением сливочного масла и какао-порошка. Упаковано в удобный контейнер, можно хранить даже после вскрытия упаковки.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2NjI1NzA3L29yaWdpbmFsLzEvMjAyNS0wNS0yMSUyMDEzJTNBMjElM0EwNi4zNDkxNDklMkIwMCUzQTAwLzQ2NjI1NzA3XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/43700-morozhenoe-plombir-filevskoe-vanil-noe-bzmzh-100-g-58cc4d7",
+      "external_id": "43700",
+      "name": "Мороженое пломбир Филевское ванильное БЗМЖ 100 г",
+      "price_line": "64,90 ₽ за 100 г",
+      "composition": "Пломбир: молоко коровье цельное, масло сливочное, молоко цельное сгущенное с сахаром (молоко нормализованное, сахар (сахароза)), вода питьевая, сахар, молоко цельное сухое, сухой глюкозный сироп, комплексная пищевая добавка (эмульгатор - моно- и диглицериды жирных кислот, стабилизаторы: гуаровая камедь, камедь рожкового дерева, тары камедь, каррагинан), ароматизатор пищевой Ваниль. Вафельный стаканчик: мука пшеничная, загуститель картофельный крахмал, масло соевое, вода питьевая, эмульгатор соевый лецитин, соль, яичный порошок, красители натуральные пищевые каротины. Глазурь шоколадная: масло растительное, сахар, какао-порошок, эмульгатор соевый лецитин.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мороженое",
+        "Вид": "Пломбир",
+        "Форма": "Стаканчик",
+        "Вкус/Добавки": "Ваниль",
+        "Вес": "100.0 г",
+        "Глазурь": "Шоколадная",
+        "Тип сырья": "Коровье",
+        "Жирность": "16,7 %",
+        "Количество в упаковке": "1 шт",
+        "Количество порций": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Аннотация к содержанию углеводов": "в том числе сахарозы 12,8 г",
+        "Условия хранения": "При температуре не выше -18°C",
+        "Срок хранения": "18 мес"
+      },
+      "description": "Филевский пломбир в вафельном стаканчике – это классический десерт с натуральным пломбиром для всей семьи. Лучшее средство поднять настроение в любую погоду. Удобно употреблять в пищу на ходу, быстрый перекус. Пломбир изготовлен из свежих сливок или молока.",
+      "collections_line": "В подборках Вид упаковки: ПакетФорма мороженого: СтаканчикКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 51 - 100Глазурь: ШоколаднаяТип сырья: Коровье молокоОсобенности: БЗМЖВид мороженого: ПломбирЖирность, %: 15 - 19,99Бренд: ФилевскоеОснова: ЖивотнаяДобавки: Ваниль",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 14,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2026-04-18",
+          "text": "Очень вкусное мороженое, не оторваться, одного всегда мало. Филевское мороженое самое лучшее!👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2025-08-02",
+          "text": "Вкус детства,",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Любовь",
+          "date": "2025-06-15",
+          "text": "Любимое мороженое.Очень вкусное.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQzNzAwL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTMzJTNBMzguNzgwNjg0JTJCMDAlM0EwMC80MzcwMF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Мороженое"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/48723180-morozhenoe-fine-life-myatnoe-s-shokoladom-75-g",
+      "external_id": "48723180",
+      "name": "Мороженое Fine Life мятное с шоколадом 75 г",
+      "price_line": "99,90 ₽ за 75 г",
+      "composition": "сгущенное с сахаром (молоко цельное, молоко обезжиренное, сахар (сахароза, лактоза), сахар, мята свежая, темный шоколад (какао тертое, сахар, масло какао, эмульгатор лецитин соевый, ароматизатор ваниль), сухой глюкозный сироп, стабилизатор камедь рожкового дерева, эмульгатор моно - и диглицериды жирных кислот, стабилизатор гуаровая камедь. Возможно незначительное содержание арахиса, кунжута, орехов, злаков, содержащих глютен, яиц и продуктов их переработки",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мороженое",
+        "Вид": "Сливочное",
+        "Форма": "Ведёрко",
+        "Вкус/Добавки": "Шоколад, Мята",
+        "Вес": "75.0 г",
+        "Глазурь": "Шоколадная",
+        "Тип сырья": "Коровье",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Бумажный стакан",
+        "Условия хранения": "при температуре не выше -18°С"
+      },
+      "description": "Для производства мятного пломбира с шоколадом молоко настаивается на свежей мяте. При этом в сезон используется местная мята, а зимой, когда местная теряет свой аромат - импортная. В мороженое добавлен дробленый бельгийский шоколад. Внутрь стаканчика помещена ложка, так что мороженое удобно есть в любом месте.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4NzIzMTgwL29yaWdpbmFsLzEvMjAyNS0xMC0yMyUyMDA4JTNBNDElM0ExMS4wMzM4NjMlMkIwMCUzQTAwLzQ4NzIzMTgwXzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/289066-morozhenoe-48-kopeek-plombir-bzmzh-210-g",
+      "external_id": "289066",
+      "name": "Мороженое 48 копеек пломбир БЗМЖ 210 г",
+      "price_line": "234,00 ₽ за 210 г",
+      "composition": "Молоко коровье цельное, глюкозный сироп, масло сливочное, сахар, сливки натуральные, молоко сухое обезжиренное, ароматизаторы, эмульгатор моно- и диглицериды жирных кислот, стабилизаторы: гуаровая камедь, камедь рожкового дерева.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мороженое",
+        "Вид": "Пломбир",
+        "Форма": "Брикет",
+        "Вкус/Добавки": "Ваниль",
+        "Вес": "210.0 г",
+        "Тип сырья": "Коровье",
+        "Жирность": "12 %",
+        "Количество в упаковке": "1 шт",
+        "Количество порций": "4 шт",
+        "Вид упаковки": "Флоу-пак",
+        "Примечание к составу": "Продукт может содержать орехи, арахис, сою, глютен.",
+        "Условия хранения": "При температуре не выше -18ºС",
+        "Срок хранения": "18 мес"
+      },
+      "description": "Ароматная ваниль, натуральное молоко и свежие сливки превращают мороженое в насыщенный вкусами десерт!",
+      "collections_line": "В подборках Вид упаковки: Флоу-пакЖирность, %: 10 - 14,99Форма мороженого: БрикетКалорийность на 100 гр, ккал: 100 - 200Основа: ЖивотнаяДобавки: ВанильВес, гр: 201 - 300Особенности: БЗМЖТип сырья: Коровье молокоВид мороженого: ПломбирБренд: 48 копеек",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Светлана",
+          "date": "2026-01-01",
+          "text": "Мороженое пломбир вкусное как и во всех магазинах.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алла",
+          "date": "2025-11-21",
+          "text": "На пломбир мало похож. Но на сладкий клей ПВА похож. Если не разбираться в хим. составе, то в общем, это - сладковатое ванильное лакомство.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4OTA2Ni9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1NSUzQTQyLjMxNDAwNiUyQjAwJTNBMDAvMjg5MDY2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Мороженое"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/101127-morozhenoe-slivochnoe-filevskoe-lakomka-v-shokoladnoy-glazuri-bzmzh-90-g-bbc715f",
+      "external_id": "101127",
+      "name": "Мороженое сливочное Филевское Лакомка в шоколадной глазури БЗМЖ 90 г",
+      "price_line": "74,90 ₽ за 90 г",
+      "composition": "Молоко коровье цельное, масло сливочное, молоко цельное сгущенное с сахаром, вода питьевая, сахар-песок, молоко цельное сухое, сухой глюкозный сироп, стабилизатор-эмульгатор (моно-и диглицериды жирных кислот, гуаровая камедь, камедь плодов рожкового дерева, карбоксиметилцеллюло­­за).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мороженое",
+        "Вид": "Сливочное",
+        "Форма": "Батончик",
+        "Вкус/Добавки": "Сливочный",
+        "Вес": "90.0 г",
+        "Глазурь": "Шоколадная",
+        "Тип сырья": "Коровье",
+        "Жирность": "25,6 %",
+        "Количество в упаковке": "1 шт",
+        "Количество порций": "1 шт",
+        "Вид упаковки": "Персональная упаковка",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Мороженое приготовлено из натурального молока с добавлением сливочного масла. Натуральность десерта подтверждает мягкий сливочный вкус, который совершенно по-особенному раскрывается в послевкусии. По кругу мороженое покрыто равномерным слоем шоколадной глазури.",
+      "collections_line": "В подборках Бренд: ФилевскоеОснова: ЖивотнаяГлазурь: ШоколаднаяДобавки: СливочныйВид мороженого: СливочноеВид упаковки: Персональная упаковкаКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 51 - 100Форма мороженого: БатончикЖирность, %: 25 - 29,99Тип сырья: Коровье молокоОсобенности: БЗМЖ",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 12,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Галина",
+          "date": "2025-07-11",
+          "text": "По-моему, там есть пальма",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дмитрий",
+          "date": "2025-06-12",
+          "text": "Не понравилось. Коровка по вкуснее будет.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-06",
+          "text": "Мороженое просто молочное, вкус соответствует цене и упаковке. Доставили хорошо. Не талое, не мятое.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwMTEyNy9vcmlnaW5hbC8xLzIwMjYtMDQtMjglMjAxOCUzQTIwJTNBNDIuMjE5NjE1JTJCMDAlM0EwMC8xMDExMjdfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Мороженое"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/289067-fruktovyy-led-bon-pari-vzryvnoy-uragan-60-g-3680c72",
+      "external_id": "289067",
+      "name": "Фруктовый лед Бон Пари Взрывной ураган 60 г",
+      "price_line": "87,90 ₽ за 60 г",
+      "composition": "Вода питьевая, сахар, глюкозный сироп, начинка кондитерская (масло подсолнечное, сахар, сыворотка молочная сухая, масло какао, эмульгатор лецитин соевый, краситель аннато, ароматизатор), карамель взрывная (сахар, глюкозный сироп, лактоза), регулятор кислотности лимонная кислота, пюре клубничное, сок апельсиновый концентрированный, красители: красный свекольный, каротины; стабилизатор гуаровая камедь, ароматизаторы.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мороженое",
+        "Вид": "Фруктовый лёд",
+        "Форма": "Эскимо",
+        "Вкус/Добавки": "Апельсин, Карамель, Клубника",
+        "Вес": "60.0 г",
+        "Тип сырья": "Коровье",
+        "Жирность": "2,9 %",
+        "Количество в упаковке": "1 шт",
+        "Количество порций": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Объем": "54.0 мл",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "18 мес"
+      },
+      "description": "Фруктовый лёд объединяет в себе несколько вкусов. Оболочка создана из натурального сока. Внутри — маленькие карамелизированные кусочки, взрывающиеся во рту и дарящие ощущение свежести. В составе нет ни консервантов, ни химических красителей.",
+      "collections_line": "В подборках Вид упаковки: ПакетЖирность, %: 2,6 - 3,5Добавки: АпельсинФорма мороженого: ЭскимоВид мороженого: Фруктовый ледБренд: Бон ПариКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 51 - 100Основа: Растительно-жироваяТип сырья: Коровье молоко",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юлия",
+          "date": "2024-04-21",
+          "text": "Вкусный фруктовый лед. Не приторно-сладкий. Можно сьесть много)))",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2024-04-10",
+          "text": "Мало карамельки ((",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алена",
+          "date": "2023-03-19",
+          "text": "вкусный фруктовый лед! Лопающаяся карамель, только в начале, потом нет. Внутри вкусная начинка. «Лед» снаружи очень сочный.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4OTA2Ny9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1NSUzQTQzLjQxNDg4NiUyQjAwJTNBMDAvMjg5MDY3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Мороженое"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/53002-morozhenoe-korovka-iz-korenovki-plombir-stakanchik-bzmzh-100-g",
+      "external_id": "53002",
+      "name": "Мороженое Коровка из Кореновки пломбир стаканчик БЗМЖ 100 г",
+      "price_line": "87,90 ₽ за 100 г",
+      "composition": "сливки, молоко цельное, молоко цельное сгущенное с сахаром, сахар, вафельный стаканчик (мука пшеничная хлебопекарная, масло растительное, сахар-песок, соль поваренная пищевая, сода питьевая), молоко сухое обезжиренное, стабилизатор Кремодан (моно- и диглицериды жирных кислот, камедь рожкового дерева, гуаровая камедь, каррагинан), ванилин",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мороженое",
+        "Вид": "Пломбир",
+        "Форма": "Стаканчик",
+        "Вкус/Добавки": "Ваниль",
+        "Вес": "100.0 г",
+        "Тип сырья": "Коровье",
+        "Жирность": "15 %",
+        "Количество в упаковке": "1 шт",
+        "Количество порций": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре не выше -18°C",
+        "Срок хранения": "18,0 мес"
+      },
+      "description": "Традиционный образец настоящего классического пломбира. В составе - только натуральные ингредиенты. У мороженого натуральный классический вкус нежных сливок и лёгкий ароматом сгущённого молока. Равномерная консистенция остается мягкой даже при сильной заморозке.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 201 - 300Вид мороженого: ПломбирВес, гр: 51 - 100Добавки: ВанильВид упаковки: ПакетЖирность, %: 15 - 19,99Тип сырья: Коровье молокоОсобенности: БЗМЖФорма мороженого: СтаканчикБренд: Коровка из КореновкиОснова: Животная",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 16,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Алина",
+          "date": "2025-07-22",
+          "text": "Самое вкусное мороженое из ассортимента.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-09-21",
+          "text": "Слишком приторно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Нина",
+          "date": "2024-02-21",
+          "text": "Любимое мороженое! Спасибо за качественный продукт.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUzMDAyL29yaWdpbmFsLzEvMjAyNi0wNC0yNyUyMDE5JTNBMjUlM0EzMC41NDQ0MDglMkIwMCUzQTAwLzUzMDAyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Мороженое"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1631480-morozhenoe-plombir-korovka-iz-korenovki-vanil-noe-s-shokoladnoy-kroshkoy-bzmzh-80-g",
+      "external_id": "1631480",
+      "name": "Мороженое пломбир Коровка из Кореновки ванильное с шоколадной крошкой БЗМЖ 80 г",
+      "price_line": "89,99 ₽ за 80 г",
+      "composition": "Сливки, молоко цельное сгущенное с сахаром, молоко концентрированное обезжиренное, сахар, шоколадная глазурь (сахар, какао тертое, какао-масло, обезвоженный молочный жир, эмульгатор соевый лецитин, ароматизатор ванилин, эмульгатор Е 476), вафельный стаканчик (мука пшеничная хлебопекарная, крахмал кукурузный, масло кокосовое рафинированное дезодорированное, эмульгатор соевый лецитин, сахар, соль поваренная пищевая, разрыхлитель: гидрокарбонат натрия (сода пищевая)), смесь пищевых эмульгаторов и стабилизаторов (эмульгатор: моно- и диглицериды жирных кислот, стабилизаторы: камедь рожкового дерева, гуаровая камедь, каррагинан), ароматизатор ванилин.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мороженое",
+        "Вид": "Пломбир",
+        "Форма": "Стаканчик",
+        "Вкус/Добавки": "Шоколад",
+        "Вес": "80.0 г",
+        "Тип сырья": "Коровье",
+        "Жирность": "15 %",
+        "Количество в упаковке": "1 шт",
+        "Количество порций": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "Повторно не замораживать"
+      },
+      "description": "Мороженое Коровка из Кореновки, так полюбившееся покупателям по всей России, производится на Фабрике настоящего мороженого, оснащенной новейшим европейским оборудованием. Остальная продукция выпускается на знаменитом Кореновском молочно-консервном комбинате, современном производстве с почти 70-летней историей и традициями качества по ГОСТу.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 201 - 300Вес, гр: 51 - 100Основа: ЖивотнаяТип сырья: Коровье молокоОсобенности: БЗМЖДобавки: ШоколадЖирность, %: 15 - 19,99Вид мороженого: ПломбирВид упаковки: ПакетФорма мороженого: СтаканчикБренд: Коровка из Кореновки",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Сергей",
+          "date": "2024-03-21",
+          "text": "Самое вкусное мороженое, очень любим всей семьей",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2023-10-01",
+          "text": "Вкусная шоколадная стружка. Как из детства.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Сергей",
+          "date": "2023-05-30",
+          "text": "Вкусное",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MzE0ODAvb3JpZ2luYWwvMS8yMDI1LTEwLTI0JTIwMDclM0EwNyUzQTA3LjE2NzAzMyUyQjAwJTNBMDAvMTYzMTQ4MF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Мороженое"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/327621-morozhenoe-korovka-iz-korenovki-plombir-sendvich-bzmzh-70-g",
+      "external_id": "327621",
+      "name": "Мороженое Коровка из Кореновки пломбир сэндвич БЗМЖ 70 г",
+      "price_line": "109,00 ₽ за 70 г",
+      "composition": "сливки, молоко цельное сгущенное с сахаром, сахар, вафли листовые (мука пшеничная хлебопекарная, крахмал кукурузный, масло кокосовое рафинированное дезодорированное, эмульгатор соевый лецитин, сахар, соль поваренная пищевая, разрыхлитель сода пищевая), смесь пищевых эмульгаторов и стабилизаторов (эмульгатор: моно- и диглицериды жирных кислот, стабилизаторы: камедь рожкового дерева, гуаровая камедь, каррагинан), ароматизатор ванилин",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мороженое",
+        "Вид": "Пломбир",
+        "Форма": "Брикет",
+        "Вкус/Добавки": "Сливочный",
+        "Вес": "70.0 г",
+        "Тип сырья": "Коровье",
+        "Жирность": "14 %",
+        "Количество в упаковке": "1 шт",
+        "Количество порций": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре не выше -18°C",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMyNzYyMS9vcmlnaW5hbC8xLzIwMjItMDgtMjNUMTMlM0E0NSUzQTE4LjEzNDAwMCUyQjAwJTNBMDAvMzI3NjIxXzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/48038308-morozhenoe-plombir-metro-chef-maskarpone-1-5-kg-f718f4d",
+      "external_id": "48038308",
+      "name": "Мороженое пломбир METRO Chef маскарпоне 1,5 кг",
+      "price_line": "949,00 ₽ за 1 500 г",
+      "composition": "вода питьевая, масло сливочное, сахар, молоко сухое обезжиренное, ароматизатор натуральный «Порошок сыра Маскарпоне», эмульгаторы (моно- и диглицериды жирных кислот, Твин 80), стабилизаторы (карбоксиметилцеллюлоза натриевая соль, гуаровая камедь, каррагинан)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мороженое",
+        "Вид": "Пломбир",
+        "Форма": "Ванночка",
+        "Вкус/Добавки": "Сыр",
+        "Вес": "1500.0 г",
+        "Тип сырья": "Коровье",
+        "Жирность": "12 %",
+        "Вид упаковки": "Пластиковая банка",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Знакомый с детства вкус настоящего пломбира с легким оттенком маскарпоне. Пломбир произведён по ГОСТ на сливочном масле с добавлением молока.",
+      "collections_line": "В подборках Вид упаковки: Пластиковая банкаКалорийность на 100 гр, ккал: 201 - 300Основа: ЖивотнаяДобавки: СырВес, гр: 1001 - 1500Особенности: БЗМЖФорма мороженого: ВанночкаВид мороженого: ПломбирБренд: METRO ChefТип сырья: Коровье молокоЖирность, %: 10 - 14,99",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2026-04-25",
+          "text": "Вкусненькое! ❤️",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александр",
+          "date": "2026-02-15",
+          "text": "Это очень вкусно и похоже на натуральный состав без лишней химии, так как быстро тает в тепле… Буду брать еще.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4MDM4MzA4L29yaWdpbmFsLzEvMjAyNS0wOS0wMSUyMDE0JTNBNDYlM0EwNC44MjUzNTclMkIwMCUzQTAwLzQ4MDM4MzA4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Мороженое"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/53001-morozhenoe-korovka-iz-korenovki-plombir-krem-bryule-stakanchik-bzmzh-100-g",
+      "external_id": "53001",
+      "name": "Мороженое Коровка из Кореновки пломбир крем-брюле стаканчик БЗМЖ 100 г",
+      "price_line": "89,99 ₽ за 100 г",
+      "composition": "Сливки, молоко цельное, вафельный стаканчик (мука пшеничная хлебопекарная, масло растительное, сахар-песок, соль поваренная пищевая, сода питьевая), молоко цельное сгущенное с сахаром, молоко обезжиренное, стабилизатор Кремодан (моно- и диглицериды жирных кислот, камедь рожкового дерева, гуаровая камедь, каррагинан).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мороженое",
+        "Вид": "Пломбир",
+        "Форма": "Стаканчик",
+        "Вкус/Добавки": "Крем-брюле",
+        "Вес": "100.0 г",
+        "Тип сырья": "Коровье",
+        "Жирность": "15 %",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше -18°C",
+        "Срок хранения": "1,0 г"
+      },
+      "description": "Классический пломбир обладает лёгкими карамельными и ванильными нотками во вкусе. У мороженого приятный кремовый цвет с равномерной консистенцией, которая не нарушается даже в морозилке. Всё благодаря его натуральному составу: мороженое никогда не будет «деревянным».",
+      "collections_line": "В подборках Бренд: Коровка из КореновкиВид упаковки: ПакетКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 51 - 100Особенности: БЗМЖВид мороженого: ПломбирЖирность, %: 15 - 19,99Форма мороженого: СтаканчикДобавки: Крем-брюлеОснова: ЖивотнаяТип сырья: Коровье молоко",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2026-04-05",
+          "text": "Как всегда, качество и вкус на высоте! Вкуснотищща!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Сергей",
+          "date": "2024-03-21",
+          "text": "Лучшее мороженое в мире",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Нина",
+          "date": "2024-02-21",
+          "text": "Хорошая консистенция, мужу понравилось. Но я крем - брюле не люблю.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUzMDAxL29yaWdpbmFsLzEvMjAyNi0wNC0yOCUyMDE4JTNBMTglM0EwMy4yMDM0NDElMkIwMCUzQTAwLzUzMDAxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Мороженое"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/47588255-morozhenoe-slivochnoe-brandice-beysbol-nyy-oreshek-malinovoe-bzmzh-500-g",
+      "external_id": "47588255",
+      "name": "Мороженое сливочное BRandICE Бейсбольный орешек малиновое БЗМЖ 500 г",
+      "price_line": "909,00 ₽ за 500 г",
+      "composition": "сливки, восстановленное обезжиренное молоко, прослойка малиновая (глюкозный сироп, сахарный сироп, пюре черной малины, загуститель глицерин (Е422), загуститель альгинат натрия (Е401), ароматизатор малиновый, регулятор кислотности",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Мороженое",
+        "Вид": "Сливочное",
+        "Форма": "Ведёрко",
+        "Вкус/Добавки": "Малина",
+        "Вес": "500.0 г",
+        "Тип сырья": "Коровье",
+        "Жирность": "12 %",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковое ведёрко",
+        "Условия хранения": "при температуре не ниже -18°С",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Добавки: МалинаФорма мороженого: Ведерко/БаночкаКалорийность на 100 гр, ккал: 201 - 300Бренд: BRandICEВид упаковки: Пластиковое ведроОснова: ЖивотнаяЖирность, %: 10 - 14,99Вид мороженого: СливочноеВес, гр: 401 - 500Тип сырья: Коровье молокоОсобенности: БЗМЖ",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3NTg4MjU1L29yaWdpbmFsLzEvMjAyNS0xMi0xNiUyMDE3JTNBNTIlM0ExNC42MjkzMDIlMkIwMCUzQTAwLzQ3NTg4MjU1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Мороженое"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

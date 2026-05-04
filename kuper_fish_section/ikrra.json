@@ -1,0 +1,267 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "category_url": "https://kuper.ru/categories/ikrra",
+    "fetched_at": "2026-04-27T10:45:58.317776+00:00",
+    "mode": "listing"
+  },
+  "category": {
+    "name": "Икра",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Рыба, икра, дары моря",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Икра"
+    ],
+    "visited_categories": [
+      "https://kuper.ru/categories/ikrra"
+    ],
+    "discovered_categories": [],
+    "categories": [
+      {
+        "url": "https://kuper.ru/categories/ikrra",
+        "name": "Икра",
+        "title": "Икра купить по низкой цене с доставкой на дом в Купер",
+        "breadcrumbs": [
+          "Главная",
+          "Каталог",
+          "Продукты",
+          "Рыба, икра, дары моря",
+          "Овощи, фрукты",
+          "Орехи, сухофрукты, семечки",
+          "Сладости",
+          "Молоко, сыр, яйца, растительные продукты",
+          "Мясо, птица",
+          "Колбасы, сосиски, деликатесы",
+          "Заморозка",
+          "Макароны, крупы, мука",
+          "Хлеб, хлебцы, выпечка",
+          "Готовая еда",
+          "Вода, соки, напитки",
+          "Чай, кофе",
+          "Соусы, специи, масла",
+          "Чипсы, снеки, сухофрукты",
+          "Консервы, соленья, варенье",
+          "Подарочные корзины",
+          "Икра"
+        ],
+        "collected_items": 21
+      }
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/45027582-ikra-sel-di-russkoe-more-150-g",
+      "external_id": "45027582",
+      "name": "Икра сельди Русское море 150 г",
+      "price_text": "Цена без скидки за 1 шт.224,00 ₽Цена со скидкой за 1 шт.179,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.179,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ1MDI3NTgyL29yaWdpbmFsLzEvMjAyNS0wNC0xNyUyMDE0JTNBMDYlM0EyMC4yMjcyNzIlMkIwMCUzQTAwLzQ1MDI3NTgyXzEuanBn.avif",
+      "card_text": "4,3\n4\nСкидка\n-20%\nИкра сельди Русское море 150 г\n150 г\nЦена без скидки за 1 шт.\n224,00 ₽\nЦена со скидкой за 1 шт.\n179,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/48200523-ikra-gorbushi-krasnoe-zoloto-zernistaya-500-g-af52aa5",
+      "external_id": "48200523",
+      "name": "Икра горбуши Красное Золото зернистая 500 г",
+      "price_text": "Цена за 1 шт.5 299,00 ₽",
+      "old_price_text": "Цена за 1 шт.5 299,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4MjAwNTIzL29yaWdpbmFsLzEvMjAyNS0wOS0xNSUyMDEzJTNBMDYlM0ExMS44NDM3NDclMkIwMCUzQTAwLzQ4MjAwNTIzXzEuanBn.avif",
+      "card_text": "5\n3\nИкра горбуши Красное Золото зернистая 500 г\n500 г\nЦена за 1 шт.\n5 299,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/56848-ikra-mintaya-rozovaya-russkoe-more-proboynaya-solenaya-130-g",
+      "external_id": "56848",
+      "name": "Икра минтая розовая Русское море пробойная соленая 130 г",
+      "price_text": "Цена без скидки за 1 шт.182,00 ₽Цена со скидкой за 1 шт.129,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU2ODQ4L29yaWdpbmFsLzEvMjAyNi0wMi0xMCUyMDE2JTNBMTYlM0ExNi4xMTk4MjclMkIwMCUzQTAwLzU2ODQ4XzEuanBn.avif",
+      "card_text": "3,9\n24\nСкидка\n-29%\nИкра минтая розовая Русское море пробойная соленая 130 г\n130 г\nЦена без скидки за 1 шт.\n182,00 ₽\nЦена со скидкой за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/31576220-ikra-sel-di-putina-yastychnaya-v-masle-160-g-6a2116b",
+      "external_id": "31576220",
+      "name": "Икра сельди Путина ястычная в масле 160 г",
+      "price_text": "Цена за 1 шт.231,00 ₽",
+      "old_price_text": "Цена за 1 шт.231,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxNTc2MjIwL29yaWdpbmFsLzEvMjAyNi0wNC0wMyUyMDE1JTNBNTYlM0E1Mi42NjEzNjElMkIwMCUzQTAwLzMxNTc2MjIwXzEuanBn.avif",
+      "card_text": "4,7\n15\nИкра сельди Путина ястычная в масле 160 г\n160 г\nЦена за 1 шт.\n231,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/21257037-ikra-sel-di-belaya-russkoe-more-zernistaya-v-masle-100-g",
+      "external_id": "21257037",
+      "name": "Икра сельди белая Русское море зернистая в масле 100 г",
+      "price_text": "Цена за 1 шт.162,00 ₽",
+      "old_price_text": "Цена за 1 шт.162,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxMjU3MDM3L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQ1JTNBMDIuMzE0ODk5JTJCMDAlM0EwMC8yMTI1NzAzN18xLmpwZw==.avif",
+      "card_text": "4,4\n23\nИкра сельди белая Русское море зернистая в масле 100 г\n100 г\nЦена за 1 шт.\n162,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1548348-ikra-treski-russkoe-more-klassicheskaya-130-g",
+      "external_id": "1548348",
+      "name": "Икра трески Русское море Классическая 130 г",
+      "price_text": "Цена без скидки за 1 шт.191,00 ₽Цена со скидкой за 1 шт.159,01 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.159,01 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NDgzNDgvb3JpZ2luYWwvMS8yMDI2LTAyLTEwJTIwMTYlM0ExNSUzQTA2LjM0NDQ1NiUyQjAwJTNBMDAvMTU0ODM0OF8xLmpwZw==.avif",
+      "card_text": "3,1\n5\nСкидка\n-17%\nИкра трески Русское море Классическая 130 г\n130 г\nЦена без скидки за 1 шт.\n191,00 ₽\nЦена со скидкой за 1 шт.\n159,01 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/45914345-ikra-sel-di-russkoe-more-yastychnaya-pryanogo-posola-v-maslyanoy-zalivke-150g-04e50c2",
+      "external_id": "45914345",
+      "name": "Икра сельди Русское море ястычная пряного посола в масляной...",
+      "price_text": "Цена без скидки за 1 шт.276,00 ₽Цена со скидкой за 1 шт.209,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.209,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ1OTE0MzQ1L29yaWdpbmFsLzEvMjAyNS0wMy0zMSUyMDEyJTNBMzklM0ExNi43NzU0NjklMkIwMCUzQTAwLzQ1OTE0MzQ1XzEuanBn.avif",
+      "card_text": "4,3\n2\nСкидка\n-24%\nИкра сельди Русское море ястычная пряного посола в масляной...\n150 г\nЦена без скидки за 1 шт.\n276,00 ₽\nЦена со скидкой за 1 шт.\n209,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/108780-ikra-osetrovaya-imitirovannaya-tsarskaya-osobaya-okrashennaya-220-g",
+      "external_id": "108780",
+      "name": "Икра осетровая имитированная Царская Особая окрашенная 220 г",
+      "price_text": "Цена за 1 шт.114,00 ₽",
+      "old_price_text": "Цена за 1 шт.114,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwODc4MC9vcmlnaW5hbC8xLzIwMjUtMTAtMjclMjAxNiUzQTEwJTNBMDIuMjIzODA1JTJCMDAlM0EwMC8xMDg3ODBfMS5qcGc=.avif",
+      "card_text": "4,7\n17\nИкра осетровая имитированная Царская Особая окрашенная 220 г\n220 г\nЦена за 1 шт.\n114,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1575351-ikra-lososevaya-tungutun-zernistaya-95-g",
+      "external_id": "1575351",
+      "name": "Икра лососевая Тунгутун зернистая 95 г",
+      "price_text": "Цена за 1 шт.899,00 ₽",
+      "old_price_text": "Цена за 1 шт.899,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NzUzNTEvb3JpZ2luYWwvMS8yMDI0LTEwLTI0JTIwMDYlM0E1MiUzQTA3LjA2NjkxNCUyQjAwJTNBMDAvMTU3NTM1MV8xLmpwZw==.avif",
+      "card_text": "3,7\n17\nИкра лососевая Тунгутун зернистая 95 г\n95 г\nЦена за 1 шт.\n899,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/32724438-ikra-sel-di-putina-yastychnaya-v-masle-s-ukropom-i-lukom-160-g",
+      "external_id": "32724438",
+      "name": "Икра сельди Путина ястычная в масле с укропом и луком 160 г",
+      "price_text": "Цена без скидки за 1 шт.231,00 ₽Цена со скидкой за 1 шт.219,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.219,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMyNzI0NDM4L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTU2JTNBMjIuMjk1MTQ1JTJCMDAlM0EwMC8zMjcyNDQzOF8xLmpwZw==.avif",
+      "card_text": "4,7\n5\nСкидка\n-5%\nИкра сельди Путина ястычная в масле с укропом и луком 160 г\n160 г\nЦена без скидки за 1 шт.\n231,00 ₽\nЦена со скидкой за 1 шт.\n219,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20199546-ikra-paltusa-chernaya-lunskoe-more-90-g",
+      "external_id": "20199546",
+      "name": "Икра палтуса черная Лунское море 90 г",
+      "price_text": "Цена за 1 шт.559,00 ₽",
+      "old_price_text": "Цена за 1 шт.559,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMTk5NTQ2L29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDIwJTNBNDQlM0EwNC4xODIzODElMkIwMCUzQTAwLzIwMTk5NTQ2XzEuanBn.avif",
+      "card_text": "Икра палтуса черная Лунское море 90 г\n90 г\nЦена за 1 шт.\n559,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/123932-ikra-lososevaya-kamchatskoe-more-zernistaya-100-g",
+      "external_id": "123932",
+      "name": "Икра лососевая Камчатское море зернистая 100 г",
+      "price_text": "Цена за 1 шт.1 099,00 ₽",
+      "old_price_text": "Цена за 1 шт.1 099,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMzkzMi9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E0MCUzQTU4LjgyOTIwOCUyQjAwJTNBMDAvMTIzOTMyXzEuanBn.avif",
+      "card_text": "4,2\n25\nИкра лососевая Камчатское море зернистая 100 г\n100 г\nЦена за 1 шт.\n1 099,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/47027895-ikra-lososevaya-krasnoe-zoloto-zernistaya-300-g-98a0630",
+      "external_id": "47027895",
+      "name": "Икра лососевая Красное Золото зернистая 300 г",
+      "price_text": "Цена за 1 шт.3 599,00 ₽",
+      "old_price_text": "Цена за 1 шт.3 599,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3MDI3ODk1L29yaWdpbmFsLzEvMjAyNS0xMC0zMCUyMDE2JTNBMTQlM0EwNS44OTU4MzklMkIwMCUzQTAwLzQ3MDI3ODk1XzEuanBn.avif",
+      "card_text": "4,8\n6\nИкра лососевая Красное Золото зернистая 300 г\n300 г\nЦена за 1 шт.\n3 599,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/28322357-ikra-nerki-krasnaya-gorchakov-group-pasterizovannaya-100-g",
+      "external_id": "28322357",
+      "name": "Икра нерки красная Gorchakov Group пастеризованная 100 г",
+      "price_text": "Цена за 1 шт.1 099,00 ₽",
+      "old_price_text": "Цена за 1 шт.1 099,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4MzIyMzU3L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQ4JTNBNTYuMTM1MjQzJTJCMDAlM0EwMC8yODMyMjM1N18xLmpwZw==.avif",
+      "card_text": "4,5\n6\nИкра нерки красная Gorchakov Group пастеризованная 100 г\n100 г\nЦена за 1 шт.\n1 099,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19460194-ikra-gorbushi-vostochnyy-bereg-zernistaya-solenaya-125-g-d2d3157",
+      "external_id": "19460194",
+      "name": "Икра горбуши Восточный Берег зернистая соленая 125 г",
+      "price_text": "Цена за 1 шт.1 569,00 ₽",
+      "old_price_text": "Цена за 1 шт.1 569,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NDYwMTk0L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQ0JTNBMTUuMjQ1ODM4JTJCMDAlM0EwMC8xOTQ2MDE5NF8xLmpwZw==.avif",
+      "card_text": "5\n5\nИкра горбуши Восточный Берег зернистая соленая 125 г\n125 г\nЦена за 1 шт.\n1 569,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16440906-ikra-krasnaya-metro-chef-gorbushi-zernistaya-220-g-e4f2485",
+      "external_id": "16440906",
+      "name": "Икра красная METRO Chef горбуши зернистая 220 г",
+      "price_text": "Цена за 1 шт.2 699,00 ₽",
+      "old_price_text": "Цена за 1 шт.2 699,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NDQwOTA2L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0EwNi4zNTYxNjIlMkIwMCUzQTAwLzE2NDQwOTA2XzEuanBn.avif",
+      "card_text": "4,6\n110\nИкра красная METRO Chef горбуши зернистая 220 г\n220 г\nЦена за 1 шт.\n2 699,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24334453-ikra-moyvy-santa-bremor-ikra-1-delikatesnaya-s-kopchenym-lososem-180-g",
+      "external_id": "24334453",
+      "name": "Икра мойвы Санта Бремор Икра № 1 деликатесная с копченым...",
+      "price_text": "Цена за 1 шт.179,00 ₽",
+      "old_price_text": "Цена за 1 шт.179,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MzM0NDUzL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBMzklM0ExMi4zMzQyMDQlMkIwMCUzQTAwLzI0MzM0NDUzXzEuanBn.jpg",
+      "card_text": "4,4\n3\nИкра мойвы Санта Бремор Икра № 1 деликатесная с копченым...\n180 г\nЦена за 1 шт.\n179,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/202440-ikra-moyvy-santa-bremor-delikatesnaya-s-krevetkoy-180-g-31ca1a3",
+      "external_id": "202440",
+      "name": "Икра мойвы Санта Бремор деликатесная с креветкой 180 г",
+      "price_text": "Цена за 1 шт.178,00 ₽",
+      "old_price_text": "Цена за 1 шт.178,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMjQ0MC9vcmlnaW5hbC8xLzIwMjUtMTAtMzElMjAwOCUzQTU3JTNBNDYuMDg1NDAyJTJCMDAlM0EwMC8yMDI0NDBfMS5qcGc=.jpg",
+      "card_text": "4,5\n13\nИкра мойвы Санта Бремор деликатесная с креветкой 180 г\n180 г\nЦена за 1 шт.\n178,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/48112810-ikra-lososevaya-gorbushi-fine-life-zernistaya-100-g-68d8461",
+      "external_id": "48112810",
+      "name": "Икра лососевая горбуши Fine Life зернистая 100 г",
+      "price_text": "Цена за 1 шт.999,00 ₽",
+      "old_price_text": "Цена за 1 шт.999,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4MTEyODEwL29yaWdpbmFsLzEvMjAyNS0wOS0wOCUyMDEyJTNBNTglM0E1My42MjQ4MjAlMkIwMCUzQTAwLzQ4MTEyODEwXzEuanBn.jpg",
+      "card_text": "4,6\n4\nИкра лососевая горбуши Fine Life зернистая 100 г\n100 г\nЦена за 1 шт.\n999,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/23693700-ikra-mintaya-metro-chef-proboynaya-130-g",
+      "external_id": "23693700",
+      "name": "Икра минтая METRO Chef пробойная 130 г",
+      "price_text": "Цена без скидки за 1 шт.163,00 ₽Цена со скидкой за 1 шт.119,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.119,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzNjkzNzAwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0ExMS4zOTk4MTAlMkIwMCUzQTAwLzIzNjkzNzAwXzEuanBn.jpg",
+      "card_text": "3,3\n6\nСкидка\n-27%\nИкра минтая METRO Chef пробойная 130 г\n130 г\nЦена без скидки за 1 шт.\n163,00 ₽\nЦена со скидкой за 1 шт.\n119,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/23693694-ikra-schuki-metro-chef-proboynaya-130-g",
+      "external_id": "23693694",
+      "name": "Икра щуки METRO Chef пробойная 130 г",
+      "price_text": "Цена без скидки за 1 шт.1 789,00 ₽Цена со скидкой за 1 шт.1 509,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.1 509,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzNjkzNjk0L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0E0NS40Njk5NTQlMkIwMCUzQTAwLzIzNjkzNjk0XzEuanBn.jpg",
+      "card_text": "3,6\n5\nСкидка\n-16%\nИкра щуки METRO Chef пробойная 130 г\n130 г\nЦена без скидки за 1 шт.\n1 789,00 ₽\nЦена со скидкой за 1 шт.\n1 509,00 ₽\nВ корзину"
+    }
+  ],
+  "details": [],
+  "raw": {
+    "dry_run": true,
+    "fetch_details": false,
+    "max_products": 500,
+    "max_scrolls": 120
+  }
+}

@@ -1,0 +1,1792 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/supi-vtorie-blyuda",
+    "fetched_at": "2026-05-04T08:32:09.979887+00:00"
+  },
+  "section": {
+    "slug": "zamorozka",
+    "name": "Заморозка"
+  },
+  "category": {
+    "slug": "supi-vtorie-blyuda",
+    "name": "Супы, вторые блюда",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Заморозка",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Супы, вторые блюда"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/134262-kartofel-fri-metro-chef-obzharennyy-zamorozhennyy-2-5-kg-4dc3299",
+      "external_id": "134262",
+      "name": "Картофель фри METRO Chef обжаренный замороженный 2,5 кгЗаморозка",
+      "price_text": "Цена без скидки за 1 шт.629,00 ₽Цена со скидкой за 1 шт.599,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.599,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNDI2Mi9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAwOCUzQTA4JTNBNTguOTI2ODE1JTJCMDAlM0EwMC8xMzQyNjJfMS5qcGc=.jpg",
+      "card_text": "4,9\n15\nСкидка\n-5%\nКартофель фри METRO Chef обжаренный замороженный 2,5 кг\nЗаморозка\n2 500 г\nЦена без скидки за 1 шт.\n629,00 ₽\nЦена со скидкой за 1 шт.\n599,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/108634-kartofel-fri-metro-chef-obzharennyy-zamorozhennyy-6-h-6-mm-2-5-kg",
+      "external_id": "108634",
+      "name": "Картофель фри Metro Chef обжаренный замороженный 6 х 6 мм...Заморозка",
+      "price_text": "Цена без скидки за 1 шт.629,00 ₽Цена со скидкой за 1 шт.599,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.599,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwODYzNC9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTAzJTNBMzkuMzk0ODI5JTJCMDAlM0EwMC8xMDg2MzRfMS5qcGc=.jpg",
+      "card_text": "5\n5\nСкидка\n-5%\nКартофель фри Metro Chef обжаренный замороженный 6 х 6 мм...\nЗаморозка\n2,5 кг\nЦена без скидки за 1 шт.\n629,00 ₽\nЦена со скидкой за 1 шт.\n599,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19523601-palochki-syrnye-metro-chef-v-panirovke-zamorozhennye-300-g",
+      "external_id": "19523601",
+      "name": "Палочки сырные Metro Chef в панировке замороженные 300 гЗаморозка",
+      "price_text": "Цена за 1 шт.389,00 ₽",
+      "old_price_text": "Цена за 1 шт.389,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NTIzNjAxL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0EzNy4zNzkwMTAlMkIwMCUzQTAwLzE5NTIzNjAxXzEuanBn.jpg",
+      "card_text": "3\n33\nПалочки сырные Metro Chef в панировке замороженные 300 г\nЗаморозка\n300 г\nЦена за 1 шт.\n389,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/138862-lukovye-kol-tsa-metro-chef-v-panirovke-zamorozhennye-1-kg",
+      "external_id": "138862",
+      "name": "Луковые кольца METRO Chef в панировке замороженные 1 кгЗаморозка",
+      "price_text": "Цена за 1 шт.549,00 ₽",
+      "old_price_text": "Цена за 1 шт.549,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzODg2Mi9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTA3JTNBMzIuMjk2MTk0JTJCMDAlM0EwMC8xMzg4NjJfMS5qcGc=.jpg",
+      "card_text": "4,6\n40\nBMPL 9% от 2 шт\nЛуковые кольца METRO Chef в панировке замороженные 1 кг\nЗаморозка\n1 кг\nЦена за 1 шт.\n549,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16519207-shariki-metro-chef-syrnye-v-panirovke-zamorozhennye-500-g-46a9256",
+      "external_id": "16519207",
+      "name": "Шарики Metro Chef сырные в панировке замороженные 500 гЗаморозка",
+      "price_text": "Цена за 1 шт.639,00 ₽",
+      "old_price_text": "Цена за 1 шт.639,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTE5MjA3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0EzNi43NTYzNDQlMkIwMCUzQTAwLzE2NTE5MjA3XzEuanBn.jpg",
+      "card_text": "2,8\n39\nШарики Metro Chef сырные в панировке замороженные 500 г\nЗаморозка\n500 г\nЦена за 1 шт.\n639,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/43968566-draniki-metro-chef-kartofel-nye-zamorozhennye-1-kg-5fd6580",
+      "external_id": "43968566",
+      "name": "Драники METRO Chef картофельные замороженные 1 кгЗаморозка",
+      "price_text": "Цена за 1 шт.659,00 ₽",
+      "old_price_text": "Цена за 1 шт.659,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQzOTY4NTY2L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDE1JTNBMTIlM0EyNi43OTAwMzIlMkIwMCUzQTAwLzQzOTY4NTY2XzEuanBn.jpg",
+      "card_text": "3,5\n12\nДраники METRO Chef картофельные замороженные 1 кг\nЗаморозка\n1 кг\nЦена за 1 шт.\n659,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16518905-lazan-ya-metro-chef-bolonieze-zamorozhennaya-370-g",
+      "external_id": "16518905",
+      "name": "Лазанья Metro Chef Болоньезе замороженная 370 гЗаморозка",
+      "price_text": "Цена за 1 шт.262,00 ₽",
+      "old_price_text": "Цена за 1 шт.262,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTE4OTA1L29yaWdpbmFsLzEvMjAyNi0wMi0xNyUyMDEzJTNBNTglM0ExNy41NDUyODMlMkIwMCUzQTAwLzE2NTE4OTA1XzEuanBn.jpg",
+      "card_text": "3,6\n46\nЛазанья Metro Chef Болоньезе замороженная 370 г\nЗаморозка\n370 г\nЦена за 1 шт.\n262,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/247084-sup-glavsup-solyanka-po-domashnemu-zamorozhennyy-250-g",
+      "external_id": "247084",
+      "name": "Суп Главсуп Солянка по-домашнему замороженный 250 гЗаморозка",
+      "price_text": "Цена за 1 шт.158,00 ₽",
+      "old_price_text": "Цена за 1 шт.158,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NzA4NC9vcmlnaW5hbC8xLzIwMjYtMDQtMDMlMjAxMSUzQTAwJTNBNDYuMzg5NjQyJTJCMDAlM0EwMC8yNDcwODRfMS5qcGc=.jpg",
+      "card_text": "мало оценок\n1\nСуп Главсуп Солянка по-домашнему замороженный 250 г\nЗаморозка\n250 г\nЦена за 1 шт.\n158,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/53064-zhyulien-sytoedov-iz-kuritsy-s-gribami-zamorozhennyy-270-g-85b66d4",
+      "external_id": "53064",
+      "name": "Жюльен Сытоедов из курицы с грибами замороженный 270 гЗаморозка",
+      "price_text": "Цена за 1 шт.223,00 ₽",
+      "old_price_text": "Цена за 1 шт.223,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUzMDY0L29yaWdpbmFsLzEvMjAyNi0wNC0wNSUyMDA4JTNBNTMlM0ExMi4wOTc0ODQlMkIwMCUzQTAwLzUzMDY0XzEuanBn.jpg",
+      "card_text": "4,5\n10\nЖюльен Сытоедов из курицы с грибами замороженный 270 г\nЗаморозка\n270 г\nЦена за 1 шт.\n223,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/139760-sup-glavsup-gorohovyy-s-kopchenostyami-zamorozhennyy-250-g-e452d61",
+      "external_id": "139760",
+      "name": "Суп Главсуп Гороховый с копченостями замороженный 250 гЗаморозка",
+      "price_text": "Цена за 1 шт.141,00 ₽",
+      "old_price_text": "Цена за 1 шт.141,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzOTc2MC9vcmlnaW5hbC8xLzIwMjYtMDQtMjQlMjAxMSUzQTA5JTNBMDguOTMxNDY1JTJCMDAlM0EwMC8xMzk3NjBfMS5qcGc=.jpg",
+      "card_text": "мало оценок\nСуп Главсуп Гороховый с копченостями замороженный 250 г\nЗаморозка\n250 г\nЦена за 1 шт.\n141,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/270527-palochki-metro-chef-motsarella-syrnye-zamorozhennye-1-5-kg",
+      "external_id": "270527",
+      "name": "Палочки METRO Chef Моцарелла Сырные замороженные 1,5 кгЗаморозка",
+      "price_text": "Цена за 1 шт.2 099,00 ₽",
+      "old_price_text": "Цена за 1 шт.2 099,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MDUyNy9vcmlnaW5hbC8xLzIwMjUtMDItMjclMjAwOCUzQTU3JTNBMTkuODEyNjIwJTJCMDAlM0EwMC8yNzA1MjdfMS5qcGc=.jpg",
+      "card_text": "3,9\n10\nПалочки METRO Chef Моцарелла Сырные замороженные 1,5 кг\nЗаморозка\n1,5 кг\nЦена за 1 шт.\n2 099,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/42359-borsch-sytoedov-chernigovskiy-zamorozhennyy-300-g-6eb922b",
+      "external_id": "42359",
+      "name": "Борщ Сытоедов черниговский замороженный 300 гЗаморозка",
+      "price_text": "Цена за 1 шт.187,00 ₽",
+      "old_price_text": "Цена за 1 шт.187,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyMzU5L29yaWdpbmFsLzEvMjAyNS0xMC0xNyUyMDE0JTNBNTYlM0ExNS42NzkxNjUlMkIwMCUzQTAwLzQyMzU5XzEuanBn.jpg",
+      "card_text": "4,9\n17\nBMPL 10% от 2 шт\nБорщ Сытоедов черниговский замороженный 300 г\nЗаморозка\n300 г\nЦена за 1 шт.\n187,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1524165-bul-on-miratorg-kurinyy-zamorozhennyy-500-g-4e02e36",
+      "external_id": "1524165",
+      "name": "Бульон Мираторг Куриный замороженный 500 гЗаморозка",
+      "price_text": "Цена за 1 шт.202,00 ₽",
+      "old_price_text": "Цена за 1 шт.202,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjQxNjUvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBNDIlM0ExNy4yNTE0MjklMkIwMCUzQTAwLzE1MjQxNjVfMS5qcGc=.jpg",
+      "card_text": "3,8\n8\nБульон Мираторг Куриный замороженный 500 г\nЗаморозка\n500 г\nЦена за 1 шт.\n202,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/210710-lapsha-glavobed-s-kuritsey-v-souse-hoysin-zamorozhennaya-300-g-086afaf",
+      "external_id": "210710",
+      "name": "Лапша Главобед с курицей в соусе хойсин замороженная 300 гЗаморозка",
+      "price_text": "Цена за 1 шт.309,00 ₽",
+      "old_price_text": "Цена за 1 шт.309,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxMDcxMC9vcmlnaW5hbC8xLzIwMjYtMDQtMDIlMjAxMyUzQTA2JTNBNTUuMDg1OTA1JTJCMDAlM0EwMC8yMTA3MTBfMS5qcGc=.jpg",
+      "card_text": "Лапша Главобед с курицей в соусе хойсин замороженная 300 г\nЗаморозка\n300 г\nЦена за 1 шт.\n309,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/128706-monetki-metro-chef-syrnye-s-halapen-o-zamorozhennye-1-5-kg",
+      "external_id": "128706",
+      "name": "Монетки METRO Chef сырные с халапеньо замороженные 1,5 кгЗаморозка",
+      "price_text": "Цена за 1 шт.1 969,00 ₽",
+      "old_price_text": "Цена за 1 шт.1 969,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyODcwNi9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTExJTNBMzQuNDM0MTc4JTJCMDAlM0EwMC8xMjg3MDZfMS5qcGc=.jpg",
+      "card_text": "4,5\n10\nBMPL 10% от 2 шт\nМонетки METRO Chef сырные с халапеньо замороженные 1,5 кг\nЗаморозка\n1 500 г\nЦена за 1 шт.\n1 969,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/42458-bifshteks-sytoedov-iz-govyadiny-s-kartofel-nym-pyure-zamorozhennyy-350-g-3e61a23",
+      "external_id": "42458",
+      "name": "Бифштекс Сытоедов из говядины с картофельным пюре...Заморозка",
+      "price_text": "Цена без скидки за 1 шт.275,00 ₽Цена со скидкой за 1 шт.189,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.189,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyNDU4L29yaWdpbmFsLzEvMjAyNS0xMC0xNyUyMDEyJTNBNDklM0EwMi45NjM3ODIlMkIwMCUzQTAwLzQyNDU4XzEuanBn.jpg",
+      "card_text": "3,3\n3\nСкидка\n-31%\nБифштекс Сытоедов из говядины с картофельным пюре...\nЗаморозка\n350 г\nЦена без скидки за 1 шт.\n275,00 ₽\nЦена со скидкой за 1 шт.\n189,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/44777824-lapsha-miratorg-vok-po-aziatski-zamorozhennaya-400-g",
+      "external_id": "44777824",
+      "name": "Лапша Мираторг Вок по-азиатски замороженная 400 гЗаморозка",
+      "price_text": "Цена без скидки за 1 шт.389,00 ₽Цена со скидкой за 1 шт.269,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.269,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ0Nzc3ODI0L29yaWdpbmFsLzEvMjAyNi0wMy0wNiUyMDEwJTNBNDklM0EyOS4yNDIzOTYlMkIwMCUzQTAwLzQ0Nzc3ODI0XzEuanBn.jpg",
+      "card_text": "мало оценок\n1\nСкидка\n-31%\nЛапша Мираторг Вок по-азиатски замороженная 400 г\nЗаморозка\n400 г\nЦена без скидки за 1 шт.\n389,00 ₽\nЦена со скидкой за 1 шт.\n269,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/72222-sup-glavsup-harcho-s-kuritsey-zamorozhennoe-250-g-189ed1e",
+      "external_id": "72222",
+      "name": "Суп Главсуп Харчо с курицей замороженное 250 гЗаморозка",
+      "price_text": "Цена за 1 шт.139,00 ₽",
+      "old_price_text": "Цена за 1 шт.139,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzcyMjIyL29yaWdpbmFsLzEvMjAyNi0wNC0wMiUyMDEzJTNBMDYlM0E1My4xOTc5MTAlMkIwMCUzQTAwLzcyMjIyXzEuanBn.jpg",
+      "card_text": "Суп Главсуп Харчо с курицей замороженное 250 г\nЗаморозка\n250 г\nЦена за 1 шт.\n139,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/25923591-draniki-ot-il-inoy-240-g",
+      "external_id": "25923591",
+      "name": "Драники От Ильиной 240 гЗаморозка",
+      "price_text": "Цена за 1 шт.169,00 ₽",
+      "old_price_text": "Цена за 1 шт.169,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1OTIzNTkxL29yaWdpbmFsLzEvMjAyNi0wMi0xNiUyMDA3JTNBNDklM0EwNi4xNjU2OTAlMkIwMCUzQTAwLzI1OTIzNTkxXzEuanBn.jpg",
+      "card_text": "1,5\n5\nДраники От Ильиной 240 г\nЗаморозка\n240 г\nЦена за 1 шт.\n169,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/193890-ugor-taishan-v-souse-unagi-zharenyy-zamorozhennyy-900-g",
+      "external_id": "193890",
+      "name": "Угорь Taishan в соусе Унаги жареный замороженный ~900 гЗаморозка",
+      "price_text": "Цена за 1 шт.1 835,10 ₽",
+      "old_price_text": "Цена за 1 шт.1 835,10 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5Mzg5MC9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1MyUzQTI4Ljc3NTU0MSUyQjAwJTNBMDAvMTkzODkwXzEuanBn.jpg",
+      "card_text": "3\n3\nУгорь Taishan в соусе Унаги жареный замороженный ~900 г\nЗаморозка\n900 г\nЦена за 1 шт.\n1 835,10 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/193889-ugor-taishan-v-souse-unagi-zharenyy-zamorozhennyy-1-kg-9b0e137",
+      "external_id": "193889",
+      "name": "Угорь Taishan в соусе Унаги жареный замороженный ~1 кгЗаморозка",
+      "price_text": "Цена за 1 шт.2 199,00 ₽",
+      "old_price_text": "Цена за 1 шт.2 199,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5Mzg4OS9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1MyUzQTI4LjYwMTA3MCUyQjAwJTNBMDAvMTkzODg5XzEuanBn.jpg",
+      "card_text": "3,3\n7\nУгорь Taishan в соусе Унаги жареный замороженный ~1 кг\nЗаморозка\n1 кг\nЦена за 1 шт.\n2 199,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/134262-kartofel-fri-metro-chef-obzharennyy-zamorozhennyy-2-5-kg-4dc3299",
+      "external_id": "134262",
+      "name": "Картофель фри METRO Chef обжаренный замороженный 2,5 кг",
+      "price_line": "599,00 ₽ за 2 500 г · Заморозка",
+      "composition": "картофельные дольки,пальмовое масло,декстроза",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Основные ингредиенты": "Картофель",
+        "Вес": "2500.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Разогреть",
+        "Кухни мира": "Европейская",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от 0°С до +6°С",
+        "Срок хранения 2": "12 ч",
+        "Условия хранения 3": "избегать попадания солнечных лучей"
+      },
+      "description": null,
+      "collections_line": "В подборках Тип продукта: ГарнирКалорийность на 100 гр, ккал: До 99Вес, гр: 2001 - 3000Бренд: METRO ChefВид упаковки: Контейнер",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 15,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2026-05-02",
+          "text": "Вкусная В духовке получается хрустящая снаружи, мягкая внутри",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Лидия",
+          "date": "2026-04-19",
+          "text": "Очень вкусный. Регулярно берём, ребёнок любит. Готовлю в аэрогриле. Быстро и без проблем. Много разных марок перепробовали, этот самый лучший",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2026-03-13",
+          "text": "Беру далеко не в первый раз, нам оч нравится. Готовлю в аэрогриле. Вкусно! Рекомендую!)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNDI2Mi9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAwOCUzQTA4JTNBNTguOTI2ODE1JTJCMDAlM0EwMC8xMzQyNjJfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/108634-kartofel-fri-metro-chef-obzharennyy-zamorozhennyy-6-h-6-mm-2-5-kg",
+      "external_id": "108634",
+      "name": "Картофель фри Metro Chef обжаренный замороженный 6 х 6 мм 2,5 кг",
+      "price_line": "599,00 ₽ за 2,5 кг · Заморозка",
+      "composition": "картофель, масло подсолнечное с добавлением рапсового, декстроза моногидрат, стабилизатор е 451",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Основные ингредиенты": "Картофель",
+        "Вес": "2.5 кг",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Разогреть",
+        "Кухни мира": "Европейская",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре -18(±2)°С",
+        "Срок хранения": "2 г",
+        "Условия хранения 2": "После всрытия упаковки хранить при темепратуре от +2°С до +6°С",
+        "Срок хранения 2": "12 ч",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Картофель фри METRO CHEF, 6х6 мм, 2,5 кг — классический картофель фри, изготовленный из отборных сортов картофеля. Это полюбившиеся многим взрослым и детям во всем мире блюдо, характеризующееся насыщенным картофельным вкусом. Такой продукт — незаменимый элемент праздничного стола. Он подойдет как в качестве полноценного сытного гарнира, так и закуски к напиткам. Преимущество данного полуфабриката — его чистый состав: только картофель и растительное масло, благодаря чему его можно давать даже детям. Добавьте в процессе приготовления в картофель фри любимые специи и соль по вкусу, и получите идеальное для вас блюдо. Экспериментируйте — комбинируйте гарнир с различными мясными и рыбными блюдами, например куриными наггетсами или красной рыбой на гриле, с морепродуктами, свежими овощами, а также дополняйте его соусами, кетчупом или майонезом. Картофель фри универсален — он подойдет для повседневного обеда или ужина, детского застолья, праздничного стола и быстрого перекуса. Его приготовление не требует особых навыков и познаний — просто поджарьте картофель во фритюре при температуре 175°C в течение 90 секунд, и у вас получится ароматное блюдо с золотистой хрустящей корочкой и мягкой сердцевиной. Приобрести картофель фри METRO CHEF, 6х6 мм, 2,5 кг можно в торговом центре METRO.",
+      "collections_line": "В подборках Вид упаковки: ПакетТип продукта: ГарнирКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 2001 - 3000Бренд: METRO Chef",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2026-04-09",
+          "text": "Очень вкусный. Беру когда запарка на работе и не хочется тратитт время на чистку обычного картофеля. Просто жарю.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-08-06",
+          "text": "Почему то решил что можно разогреть в волновке и есть) Нужно жарить! А так вкусновато.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталия",
+          "date": "2025-06-28",
+          "text": "самый лучший картофель фри",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwODYzNC9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTAzJTNBMzkuMzk0ODI5JTJCMDAlM0EwMC8xMDg2MzRfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19523601-palochki-syrnye-metro-chef-v-panirovke-zamorozhennye-300-g",
+      "external_id": "19523601",
+      "name": "Палочки сырные Metro Chef в панировке замороженные 300 г",
+      "price_line": "409,00 ₽ за 300 г · Заморозка",
+      "composition": "Сыр (молоко коровье пастеризованное, соль, закваска мезофильных, термофильных, молочнокислых микроорганизмов: молокосвертывающий ферментный препарат животного происхождения, уплотнитель хлорид кальция, консервант нитрат калия, краситель аннато}, сухари панировочные (мука пшеничная, соль пищевая, дрожжи хлебопекарные), вода питьевая, мука пшеничная, масло растительное‚ мука соевая, крахмал кукурузный, стабилизатор дикрахмалфосфат оксипропилированный, загуститель дикрахмаладипат ацетилированный, крахмал картофельный, молоко обезжиренное сухое, чеснок сушеный, продукт яичный, сахар, соль пищевая, перец красный молотый.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Основные ингредиенты": "Сыр",
+        "Вес": "300.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Разогреть",
+        "Кухни мира": "Европейская",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "METRO Chef Палочки сырные в панировке, 300г — основа для создания оригинальной закуски к повседневному или праздничному столу. Продукт изготовлен из натертого твердого сыра и панировочной смеси на основе пшеничной муки, воды, дрожжей, растительного масла. Добавка измельченного лука, чеснока и перца халапеньо придает готовому блюду яркие вкусовые акценты. Полуфабрикат полностью готов к термообработке — обжариванию в масле во фритюрнице или на сковороде. Горячие румяные палочки обладают хрустящей корочкой и сочной начинкой, которая буквально тает во рту. В теплом виде их можно подавать к столу на шпажках, а в холодном — выложить горкой на блюдо и оформить молодой зеленью или свежими овощами.Продукт легко усваивается, укрепляет организм и радует нежным сливочным вкусом. В морозильной камере он может храниться в течение 6 месяцев, и выручит всегда, когда захочется побаловать близких чем-то особенным. Приобрести METRO Chef Палочки сырные в панировке, 300г можно в торговом центре METRO.Товары под брендом METRO Chef разработаны и протестированы совместно с представителями ресторанного бизнеса. Это продукты, созданные шеф-поварами для шеф-поваров и людей, увлеченных гастрономией. Это качество, отвечающее высоким требованиям профессионалов ресторанного бизнеса. Это большие упаковки и оптовые цены.",
+      "collections_line": "В подборках Бренд: METRO ChefВид упаковки: КартоннаяТип продукта: Блюдо из сыраКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 201 - 300",
+      "reviews_summary": {
+        "rating_value": 3,
+        "review_count": 33,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Валентина",
+          "date": "2025-02-18",
+          "text": "Сыр очень мягкий, при этом не тянется. Палочку взять в руки невозможно. Разочаровали.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Любовь",
+          "date": "2025-02-02",
+          "text": "Очень хороший продукт,можно сказать сыр в панировке.отличное качество. Рекомендую",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алексей",
+          "date": "2025-01-10",
+          "text": "Палочки то вкусные, проблема в том что их невозможно пожарить, сыр вытекает , пробовал и во фритюре и на сковороде",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NTIzNjAxL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0EzNy4zNzkwMTAlMkIwMCUzQTAwLzE5NTIzNjAxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/138862-lukovye-kol-tsa-metro-chef-v-panirovke-zamorozhennye-1-kg",
+      "external_id": "138862",
+      "name": "Луковые кольца METRO Chef в панировке замороженные 1 кг",
+      "price_line": "549,00 ₽ за 1 кг · Заморозка",
+      "composition": "лук 45%,вода,пшеничная мука,пальмовое масло,панировка 10% (пшеничная мука,соль),декстрин,пшеничный крахмал,соль,луковый порошок,декстроза,разрыхлители: фосфаты,карбонаты натрия",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Основные ингредиенты": "Овощи",
+        "Вес": "1.0 кг",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Разогреть",
+        "Кухни мира": "Американская",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от 0°С до +6°С",
+        "Срок хранения 2": "12 ч",
+        "Условия хранения 3": "избегать попадания солнечных лучей"
+      },
+      "description": "Луковые кольца Metro Chef, 1 кг – прекрасное дополнение к пивным и другим напиткам, в зависимости от вашего вкуса. Продукт можно подать как отдельное блюдо или в сочетании с другими закусками. Снек весьма сытный и калорийный, поэтому при умеренном употреблении в пищу не навредит фигуре. Большой пачки весом 1 кг хватит на большую компанию друзей и знакомых. METRO Chef – качество для идеального вкуса! Выпуская продукцию под собственными торговыми марками METRO, мы стремимся максимально удовлетворить потребности наших клиентов. Наша цель – понять, какой ассортимент для них актуален и предложить его по привлекательной цене. Мы также внимательно изучаем тенденции рынка, чтобы быть в курсе последних трендов и своевременно предлагать решения под собственными торговыми марками в соответствии с ними. Приобрести луковые кольца Metro Chef, 1 кг можно в торговом центре METRO.Выпуская продукцию под собственными торговыми марками METRO, мы стремимся максимально удовлетворить потребности наших клиентов. Наша цель – понять, какой ассортимент для них актуален и предложить его по привлекательной цене. Мы также внимательно изучаем тенденции рынка, чтобы быть в курсе последних трендов и своевременно предлагать решения под собственными торговыми марками в соответствии с ними. Бренд METRO Chef хорошо известен во всем мире. Продукция этой торговой марки отличается отменным вкусом и превосходным качеством.",
+      "collections_line": "В подборках Тип продукта: Блюдо из овощейКалорийность на 100 гр, ккал: 201 - 300Вид упаковки: КонтейнерВес, гр: 701 - 1000Бренд: METRO Chef",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 40,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2026-04-23",
+          "text": "Совершенно не понравились... Лук там не целиковый, а масса(( Хорошо, что одну упаковку заказала, не больше...",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Борис",
+          "date": "2026-03-16",
+          "text": "Очень вкусные, делал в аэрогриле",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Екатерина",
+          "date": "2025-11-26",
+          "text": "Луковые кольца отвал головы. Готовили в аэрогриле. Очень вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzODg2Mi9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTA3JTNBMzIuMjk2MTk0JTJCMDAlM0EwMC8xMzg4NjJfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16519207-shariki-metro-chef-syrnye-v-panirovke-zamorozhennye-500-g-46a9256",
+      "external_id": "16519207",
+      "name": "Шарики Metro Chef сырные в панировке замороженные 500 г",
+      "price_line": "629,00 ₽ за 500 г · Заморозка",
+      "composition": "сыр (молоко коровье пастеризованное, соль пищевая, закваска чистых культур мезофильных микроорганизмов, уплотнитель хлорид кальция, консервант нитрат калия, краситель аннато), панировочная смесь (мука пшеничная, разрыхлители (е 450 е 500), соль пищевая, масло растительное, декстроза пшеничная, куркума, эмульгатор е471, сахар, регулятор кислотности уксусная кислота ледяная, дрожжи хлебопекарные, краситель экстракт паприки, улучшитель муки (вещество для обработки муки е 920, антиокислитель аскорбиновая кислота), эмульгатор лецитин), вода питьевая, масло растительное, мука (пшеничная и ржаная), крахмал пшеничный, соль пищевая, глютен пшеничный, овощи сушеные (лук, чеснок), ароматизаторы (содержат антиокислитель е220), перец халапеньо маринованный (перец халапеньо зеленый, вода питьевая, соль пищевая, регуляторы кислотности (лимонная и уксусная кислота), консерванты (бензоат и пиросульфат натрия)), стабилизатор, загуститель е 1442; крахмал картофельный, усилитель вкуса и аромата глутамат натрия",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Основные ингредиенты": "Сыр, Овощи",
+        "Вес": "500.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Пожарить",
+        "Кухни мира": "Европейская",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "возможно наличие следов яиц, молока и продуктов их переработки",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "12 ч",
+        "Условия хранения 3": "не допускается попадания прямых солнечных лучей"
+      },
+      "description": "Metro Chef Шарики сырные в панировке, 500 г — основа для создания оригинальной закуски к повседневному или праздничному столу. Продукт изготовлен из натертого твердого сыра и панировочной смеси на основе пшеничной муки, воды, дрожжей, растительного масла. Добавка измельченного лука, чеснока и перца халапеньо придает готовому блюду яркие вкусовые акценты. Полуфабрикат полностью готов к термообработке — обжариванию в масле во фритюрнице или на сковороде. Горячие румяные шарики обладают хрустящей корочкой и сочной начинкой, которая буквально тает во рту. В теплом виде их можно подавать к столу на шпажках, а в холодном — выложить горкой на блюдо и оформить молодой зеленью или свежими овощами.Продукт легко усваивается, укрепляет организм и радует нежным сливочным вкусом. В морозильной камере он может храниться в течение 6 месяцев, и выручит всегда, когда захочется побаловать близких чем-то особенным. Приобрести METRO Chef Шарики сырные в панировке, 500г можно в торговом центре METRO.Товары под брендом METRO Chef разработаны и протестированы совместно с представителями ресторанного бизнеса. Это продукты, созданные шеф-поварами для шеф-поваров и людей, увлеченных гастрономией. Это качество, отвечающее высоким требованиям профессионалов ресторанного бизнеса. Это большие упаковки и оптовые цены.",
+      "collections_line": "В подборках Бренд: METRO ChefВид упаковки: ПакетТип продукта: Блюдо из сыраКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 401 - 500",
+      "reviews_summary": {
+        "rating_value": 2.8,
+        "review_count": 39,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юрий",
+          "date": "2026-03-28",
+          "text": "Готовили в аэрогриле. Вкусно, но лучше не передерживать, а то превратятся в лепешку",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Арпине",
+          "date": "2025-12-19",
+          "text": "Ужасные.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Мирослав",
+          "date": "2025-10-11",
+          "text": "Даже в аэрогриле развалились",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTE5MjA3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0EzNi43NTYzNDQlMkIwMCUzQTAwLzE2NTE5MjA3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/43968566-draniki-metro-chef-kartofel-nye-zamorozhennye-1-kg-5fd6580",
+      "external_id": "43968566",
+      "name": "Драники METRO Chef картофельные замороженные 1 кг",
+      "price_line": "719,00 ₽ за 1 кг · Заморозка",
+      "composition": "картофель, масло подсолнечное рафинированное дезодорированное, лук репчатый, мука пшеничная хлебопекарная высшего сорта, меланж яичный жидкий, укроп свежий, соль, чеснок свежий",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Основные ингредиенты": "Картофель",
+        "Вес": "1.0 кг",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Разогреть",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Драники картофельные METRO Chef изготовлены из натуральных ингредиентов и не содержат усилителей вкуса, красителей и консервантов. Размороженные или замороженные драники нужно разогреть до температуры не ниже 70°С на сковороде или в духовке. Время разогрева зависит от оборудования и его мощности. можно подавать со сметаной, соусами, дополнить зеленью.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 100 - 200Вес, гр: 701 - 1000Вид упаковки: КонтейнерТип продукта: Блюдо из овощейБренд: METRO Chef",
+      "reviews_summary": {
+        "rating_value": 3.5,
+        "review_count": 12,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Лариса",
+          "date": "2026-04-09",
+          "text": "понравились,хотим еще.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2026-01-16",
+          "text": "Вообще не вкусные. Это не драники а оладьи из крахмала",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Антонина",
+          "date": "2026-01-05",
+          "text": "Не вкусные. Раньше были в длинной упаковке - вкусные. Эти ужасны(",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQzOTY4NTY2L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDE1JTNBMTIlM0EyNi43OTAwMzIlMkIwMCUzQTAwLzQzOTY4NTY2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16518905-lazan-ya-metro-chef-bolonieze-zamorozhennaya-370-g",
+      "external_id": "16518905",
+      "name": "Лазанья Metro Chef Болоньезе замороженная 370 г",
+      "price_line": "252,00 ₽ за 370 г · Заморозка",
+      "composition": "соус: вода питьевая, говядина, мясо цыпленка механической обвалки, морковь, паста томатная, молоко сухое обезжиренное, мука пшеничная в/с, спред сливочно-растительный (сливочное масло (пастеризованные сливкиз коровьего молока), заменитель молочного жира (рафинированные дезодорированные растительные масла: пальмовое и его фракции, подсолнечное; эмульгаторы (моно- и диглицериды жирных кислот, соевый лецитин), краситель куркумин, ароматизатор)), лук репчатый, крахмал кукурузный, масло растительное (соевое, подсолнечное, рапсовое), соль пищевая, сахар, перец черный, перец красный, зелень петрушки сушеная, базилик сушеный; тесто для лазаньи: мука из твердой пшеницы в/с, вода питьевая, глютен пшеничный; сыр: (молоко пастеризованное, соль поваренная пищевая, закваска термофильных и мезофильных молочнокислых микроорганизмов, молокосвертывающий ферментный препарат микробного происхождения, консервант нитрат калия, краситель аннато, уплотнитель хлорид кальция)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Основные ингредиенты": "Свинина, Помидоры, Сыр, Овощи",
+        "Вес": "370.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Разогреть",
+        "Кухни мира": "Европейская",
+        "Вид упаковки": "Картонная коробка",
+        "Примечание к составу": "возможно наличие следов яиц, молока и продуктов их переработки",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "9,0 мес",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "12 ч",
+        "Условия хранения 3": "не допускается попадания прямых солнечных лучей"
+      },
+      "description": "Metro Chef Лазанья Болоньезе, 370г – блюдо итальянской кухни, характеризующееся нежной текстурой и ярким вкусом. Хорошо утоляет голод, наполняет энергией и насыщает организм на долгое время. Изготавливается из тонких листов теста, между которыми лежит начинка на основе рагу, дополненная соусом и посыпанная сыром. Аппетитный вид блюда пробуждает аппетит. Такое угощение станет желанным как на семейном, так и на торжественном столе. Блюдо представлено в виде быстрозамороженного продукта. Чтобы приготовить его, разогрейте духовой шкаф до 180-200 градусов, поместите замороженное блюдо в лоток и разогревайте в течение 25-30 минут. Также вы можете воспользоваться микроволновой печью. Для этого разогрейте блюдо в лотке с частично приоткрытой пленкой, установив режим СВЧ, — 5-7 минут при мощности 900 Вт. Если лазанья предварительно разморожена, то разогревайте ее в микроволновой печи в течение 3-4 минут в зависимости от установленной мощности. Приобрести METRO Chef Лазанья Болоньезе, 370г можно в торговом центре METRO.Ассортимент торговой марки METRO Chef представлен всем, что необходимо для удовлетворения кулинарных потребностей разных категорий покупателей. Под этим брендом выпускаются продукты, которые были созданы шеф-поварами, специально для настоящих ценителей и знатоков кухни. В линейке можно найти большой выбор товаров из Европы и Азии. Это молочные продукты, бакалея и пасты, мясо и птица, морепродукты и креветки, замороженные овощи, чай, кофе и какао и многое другое.",
+      "collections_line": "В подборках Бренд: METRO ChefВид упаковки: КартоннаяТип продукта: Блюдо из мясаКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 301 - 400",
+      "reviews_summary": {
+        "rating_value": 3.6,
+        "review_count": 46,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Булат",
+          "date": "2026-01-12",
+          "text": "Мало мяса, вкус не очень, крупноваты куски лука и моркови, соус не очень томатный и не очень вкусный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Сергей",
+          "date": "2026-01-02",
+          "text": "Лазанья неплохая для заморозки",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Olya",
+          "date": "2025-03-05",
+          "text": "Очень люблю эту лазанью !",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTE4OTA1L29yaWdpbmFsLzEvMjAyNi0wMi0xNyUyMDEzJTNBNTglM0ExNy41NDUyODMlMkIwMCUzQTAwLzE2NTE4OTA1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/247084-sup-glavsup-solyanka-po-domashnemu-zamorozhennyy-250-g",
+      "external_id": "247084",
+      "name": "Суп Главсуп Солянка по-домашнему замороженный 250 г",
+      "price_line": "119,99 ₽ за 250 г · Заморозка",
+      "composition": "вода питьевая,картофель свежий,лук репчатый,огурцы соленые (огурцы,вода соль,специи),томатная паста 36%,колбасные изделия: сервелат (свинина,филе тушки куриное,вода,шпик,белок животный,посолочная смесь (соль,фиксатор окраски нитрит натрия),крахмал картофельный,соевый белок,молочный белок,сахар виноградный,пряности,стабилизатор пирофосфат натрия,антиокислитель аскорбиновая кислота,усилитель вкуса и аромата глутамат натрия 1-замещенный),ветчина (говядина,свинина,вода питьевая,нитритно-посолочная смесь (соль,фиксатор окраски нитрит натрия),крахмал картофельный,соевый белок,сахар виноградный,регуляторы кислотности (пирофосфат натрия,ацетат натрия),загуститель каррагинан,антиокислитель аскорбиновая кислота,усилитель вкуса и аромата глутамат натрия 1-замещеный),колбаса вареная (филе птицы,мясо птицы мех.обвалки,говядина,вода питьевая,молоко сухое,животный белок,манка,крахмал картофельный,нитритно-посолочная смесь (соль поваренная пищевая,фиксатор окраски Е250),регулятор кислотности Е451,стабилизатор Е452,загуститель Е407,пряности: перец душистый,орех мускатный),масло подсолнечное рафинированное,лимоны свежие,маслины консервированные (оливки,вода,соль,глюконат железа — стабилизатор цвета,молочная кислота -регулятор кислотности),соль,приправа для говядины (содержит усилители вкус,а и аромата Е621,Е627,Е631,ароматизаторы,краситель Е150с,регулятор кислотности лимонная кислота),универсальная приправа,сахар-песок,ароматизатор коптильный,укроп сушеный,петрушка сушеная,лавр. лист",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид супа": "Солянка",
+        "Основные ингредиенты": "Овощи",
+        "Вес": "250.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Разогреть",
+        "Кухни мира": "Русская",
+        "Вид упаковки": "Пластиковый стакан",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от 0°С до +6°С",
+        "Срок хранения 2": "5 ч",
+        "Условия хранения 3": "избегать попадания солнечных лучей"
+      },
+      "description": "Быстрозамороженный,наиболее популярный в России суп,приготовленный по рецепту с использованием лимона,маслин и трех видов колбас. Этот суп станет одним из любимых на вашем столе.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: До 99Вес, гр: 201 - 300Бренд: ГлавсупВид упаковки: Пластиковый стаканТип продукта: СупВид супа: Солянка",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Мариана",
+          "date": "2026-01-22",
+          "text": "Нормально, но приходится добавлять ингредиенты , но это дело вкуса",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Николай",
+          "date": "2025-12-30",
+          "text": "Вкусный супчик.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2025-07-15",
+          "text": "Очень вкусная солянка",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NzA4NC9vcmlnaW5hbC8xLzIwMjYtMDQtMDMlMjAxMSUzQTAwJTNBNDYuMzg5NjQyJTJCMDAlM0EwMC8yNDcwODRfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/53064-zhyulien-sytoedov-iz-kuritsy-s-gribami-zamorozhennyy-270-g-85b66d4",
+      "external_id": "53064",
+      "name": "Жюльен Сытоедов из курицы с грибами замороженный 270 г",
+      "price_line": "235,00 ₽ за 270 г · Заморозка",
+      "composition": "бульон грибной (вода питьевая, шампиньоны свежие), шампиньоны свежие, куриная грудка, лук репчатый, сливки, мука пшеничная хлебопекарная высшего сорта, масло сливочное, сыр, масло растительное, соль, перец черный молотый",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Основные ингредиенты": "Курица, Грибы",
+        "Вес": "270.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Разогреть",
+        "Кухни мира": "Европейская",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "при температуре -18(±2)°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После всрытия упаковки хранить при темепратуре от +2°С до +6°С",
+        "Срок хранения 2": "12 ч",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Жюльен Сытоедов – это нежная запеканка с грибами и курицей под сливочным соусом. Блюдо подходит для офисных обедов и перекусов в дороге. Упаковано в прочные пластиковые контейнеры. Изысканный вкус полуфабрикату придает густой сливочный соус. В его состав входят сливочное и растительное масло,жирные сливки,мука и специи. Несмотря на такие ингредиенты блюдо низкокалорийное – в 100 гр. жюльена всего 121 ккал. Перед употреблением блюдо разогревают в микроволновке. Через 3-4 минуты можно приступать к трапезе.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 100 - 200Вес, гр: 201 - 300Бренд: СытоедовТип продукта: Блюдо из птицыВид упаковки: Контейнер",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 10,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Евгений",
+          "date": "2026-03-04",
+          "text": "По вкусу- хорошо. По консистенции- жижа. По объёму- мало. Перемешать с варёной гречкой/рисом/вермишелью или чем-то подобным и будет ок.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Сергей",
+          "date": "2024-10-25",
+          "text": "Хороший",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2024-04-26",
+          "text": "Вкусный жюльен!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUzMDY0L29yaWdpbmFsLzEvMjAyNi0wNC0wNSUyMDA4JTNBNTMlM0ExMi4wOTc0ODQlMkIwMCUzQTAwLzUzMDY0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/139760-sup-glavsup-gorohovyy-s-kopchenostyami-zamorozhennyy-250-g-e452d61",
+      "external_id": "139760",
+      "name": "Суп Главсуп Гороховый с копченостями замороженный 250 г",
+      "price_line": "147,99 ₽ за 250 г · Заморозка",
+      "composition": "вода питьевая, горох, лук репчатый, картофель свежий, сервелат, масло подсолнечное рафинированное, соль пищевая, бульон бекон сухая смесь (содержит усилители вкуса и аромата Е621, Е627, Е631, ароматизаторы, краситель Е150С, регулятор кислотности лимонная кислота), морковь сушеная, универсальная приправа, ароматизатор коптильный, укроп сушеный, петрушка сушеная, карри (смесь содержит горчицу, усилитель вкуса и аромата Е627), перец черный. Состав* Свинина, филе куриное, шпик, животный белок гидрированный, соевый белок, нитритно-посолочная смесь (соль пищевая, фиксатор окраски Е250), регулятор кислотности Е451, стабилизатор Е452, загуститель Е407, пряности (перец черный, перец душистый, орех мускатный), чеснок",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид супа": "Гороховый",
+        "Основные ингредиенты": "Горох",
+        "Вес": "250.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Разогреть",
+        "Кухни мира": "Европейская",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от 0°С до +6°С",
+        "Срок хранения 2": "5 ч",
+        "Условия хранения 3": "избегать попадания солнечных лучей"
+      },
+      "description": "Быстрозамороженный,популярный суп,сытный вкусный и ароматный,приготовленный по классическому рецепту с использованием натуральных компонентов.",
+      "collections_line": "В подборках Тип продукта: СупВес, гр: 201 - 300Вид супа: ГороховыйВид упаковки: КартоннаяКалорийность на 100 гр, ккал: До 99Бренд: Главсуп",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzOTc2MC9vcmlnaW5hbC8xLzIwMjYtMDQtMjQlMjAxMSUzQTA5JTNBMDguOTMxNDY1JTJCMDAlM0EwMC8xMzk3NjBfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/270527-palochki-metro-chef-motsarella-syrnye-zamorozhennye-1-5-kg",
+      "external_id": "270527",
+      "name": "Палочки METRO Chef Моцарелла Сырные замороженные 1,5 кг",
+      "price_line": "2 099,00 ₽ за 1,5 кг · Заморозка",
+      "composition": "сыр (пастеризованное коровье молоко, молочная бактериальная культура, соль, уплотнитель хлорид кальция, молокосвертывающий ферментный препарат животного происхождения сычужный фермент, краситель аннато), смесь панировочная (сухари панировочные (мука пшеничная, вода питьевая, соль пищевая, дрожжи хлебопекарные), укроп сушеный), вода питьевая, мука пшеничная, масло растительное (подсолнечное, соевое, рапсовое), загуститель e1422, крахмал картофельный, крахмал кукурузный, молоко обезжиренное сухое, стабилизатор е1442, яичный меланж сухой, сахар, соль пищевая, перец красный молотый, ароматизатор (содержит усилитель вкуса и аромата e621)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Основные ингредиенты": "Сыр",
+        "Вес": "1.5 кг",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Пожарить",
+        "Кухни мира": "Русская",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "возможно наличие следов яиц, молока и продуктов их переработки",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "12 ч",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Палочки сырные METRO Chef Моцарелла в панировке можно употреблять как самостоятельный продукт, так и подавать под пиво, квас, лимонад, сок и других охлаждающие напитки. Это отличная питательная закуска, которая быстро насыщает и устраняет дискомфорт от чувства голода. Блюдо готовится очень легко и просто: палочки на несколько минут нужно поместить во фритюр и обжарить на сковороде до хрустящей золотистой корочки. Приверженцы правильного питания могут приготовить моцареллу в духовке - брусочки выйдут сочными, румяными и без лишних калорий. Палочки прекрасно сочетаются с острым, кисло-сладким и томатным соусом, а также со свежими овощными салатами и зеленью. Они отлично впишутся в повседневный рацион и гармонично дополнят картофель пюре, спагетти, каши и другие гарниры.",
+      "collections_line": "В подборках Вид упаковки: ПакетТип продукта: Блюдо из сыраВес, гр: 1001 - 1500Калорийность на 100 гр, ккал: 201 - 300Бренд: METRO Chef",
+      "reviews_summary": {
+        "rating_value": 3.9,
+        "review_count": 10,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2024-09-04",
+          "text": "сырные палочки отличные🤤 понравились больше чем шарики",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Евгения",
+          "date": "2024-09-02",
+          "text": "Испортилось качество, чувствуется во вкусе много картофеля, что очень странно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Галина",
+          "date": "2024-07-07",
+          "text": "Вкус странный. Пришлось много брусничного соуса лить, чтобы забить вкус каких-то непонятных трав. И Соленые очень по мне. Из плюсов- не растекаются. Много не сьешь, изза привкуса трав и обилия соли.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MDUyNy9vcmlnaW5hbC8xLzIwMjUtMDItMjclMjAwOCUzQTU3JTNBMTkuODEyNjIwJTJCMDAlM0EwMC8yNzA1MjdfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/42359-borsch-sytoedov-chernigovskiy-zamorozhennyy-300-g-6eb922b",
+      "external_id": "42359",
+      "name": "Борщ Сытоедов черниговский замороженный 300 г",
+      "price_line": "187,00 ₽ за 300 г · Заморозка",
+      "composition": "бульон мясной (вода питьевая, говядина, лук репчатый, морковь), свекла, говядина, картофель, капуста белокочанная, перец болгарский, морковь, лук репчатый, сахар-песок, масло подсолнечное рафинированное дезодорированное, томат-паста, соль, чеснок, регулятор кислотности уксусная кислота (9%), петрушка сушеная, перец черный молотый, лавровый лист",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид супа": "Борщ",
+        "Основные ингредиенты": "Капуста, Говядина",
+        "Вес": "300.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Разогреть",
+        "Кухни мира": "Украинская",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "при температуре -18(±2)°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После всрытия упаковки хранить при темепратуре от +2°С до +6°С",
+        "Срок хранения 2": "12 ч",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Борщ Вкусный Суп Черниговский – это настоящий русский борщ, который по достоинству оценят те, кто любит настоящие домашние блюда. В его состав не входит ни одного вредного ингредиента и консервантов, а только наваристый бульон, свежие овощи и ароматные специи. Суп обладает прекрасным вкусом и ароматом и не требует больших затрат на свое приготовление. Производитель рекомендует разогревать этот продукт в микроволновой печи в течение 7 минут на мощности 800W, после чего вы сможете насладиться вкусом настоящего наваристого борща.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: До 99Бренд: СытоедовВид упаковки: КонтейнерТип продукта: СупВес, гр: 201 - 300Вид супа: Борщ",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 17,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Евгений",
+          "date": "2026-03-13",
+          "text": "Это скорее не суп, а бульон в котором суммарно 1.5-2 столовые ложки густоты. Довести бы это количество до 3-4 ложек и было бы просто супер. Вкус очень даже неплохой.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Маргарита",
+          "date": "2025-06-23",
+          "text": "Хороший,один из немногих лучших.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-19",
+          "text": "Как домашний. Выручает, когда некогда готовить",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyMzU5L29yaWdpbmFsLzEvMjAyNS0xMC0xNyUyMDE0JTNBNTYlM0ExNS42NzkxNjUlMkIwMCUzQTAwLzQyMzU5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1524165-bul-on-miratorg-kurinyy-zamorozhennyy-500-g-4e02e36",
+      "external_id": "1524165",
+      "name": "Бульон Мираторг Куриный замороженный 500 г",
+      "price_line": "204,00 ₽ за 500 г · Заморозка",
+      "composition": "бульон куриный, соль пищевая",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид супа": "Бульон",
+        "Основные ингредиенты": "Курица",
+        "Вес": "500.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Разогреть",
+        "Кухни мира": "Русская",
+        "Вид упаковки": "Флоу-пак",
+        "Примечание к составу": "продукт может содержать остаточные следы злаков, яичных, соевых продуктов",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "1 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Бульон Мираторг куриный замороженный представляет собой неизменную классику, которая станет отличным выбором в качестве любого приема пищи. Он характеризуется насыщенным терпким вкусом и ярким мясным ароматом, буквально пробуждающим аппетит. Продукт обладает золотистым цветом. Для производства бульона используются натуральные ингредиенты. Применением современной технологии горячего розлива позволяет сохранить максимум полезных свойств исходных компонентов. Продукция не содержит красителей, консервантов и усилителей вкуса. Концентрированный бульон станет идеальной основой для супа, соуса или второго блюда. Продукт подвержен шоковой заморозке. Выпускается в упаковке типа флоу-пак.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: До 99Вес, гр: 401 - 500Вид супа: БульонВид упаковки: Флоу-пакБренд: МираторгТип продукта: Суп",
+      "reviews_summary": {
+        "rating_value": 3.8,
+        "review_count": 8,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Денис",
+          "date": "2023-12-30",
+          "text": "Вкус средний, не насыщенный, для супа не советую",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Оксана",
+          "date": "2023-07-11",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дарья",
+          "date": "2023-06-06",
+          "text": "Брала бульон для ризотто, все получилось шикарно, бульон рекомендую",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjQxNjUvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBNDIlM0ExNy4yNTE0MjklMkIwMCUzQTAwLzE1MjQxNjVfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/210710-lapsha-glavobed-s-kuritsey-v-souse-hoysin-zamorozhennaya-300-g-086afaf",
+      "external_id": "210710",
+      "name": "Лапша Главобед с курицей в соусе хойсин замороженная 300 г",
+      "price_line": "214,99 ₽ за 300 г · Заморозка",
+      "composition": "лапша домашняя (мука пшеничная высший сорт, яйцо куриное, вода, соль), куриное филе, перец болгарский замороженный, лук репчатый, томаты замороженные, масло подсолнечное рафинированное, соус соевый (вода, обезжиренные соевые бобы, отруби пшеничные, пшеница, консервант бензоат натрия, соль, сахар-песок), томатная паста, соль, масло сливочное 72,5%, сахар-песок, чеснок свежий, имбирь сушеный, петрушка сушеная, перец красный острый",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Основные ингредиенты": "Курица, Лапша",
+        "Вес": "300.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Разогреть",
+        "Кухни мира": "Европейская",
+        "Вид упаковки": "Картонная коробка, Лоток",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от 0°С до +6°С",
+        "Срок хранения 2": "1 сут",
+        "Условия хранения 3": "избегать попадания солнечных лучей"
+      },
+      "description": null,
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 100 - 200Бренд: ГлавобедВид упаковки: КартоннаяВес, гр: 201 - 300Тип продукта: Блюдо из птицы",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxMDcxMC9vcmlnaW5hbC8xLzIwMjYtMDQtMDIlMjAxMyUzQTA2JTNBNTUuMDg1OTA1JTJCMDAlM0EwMC8yMTA3MTBfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/128706-monetki-metro-chef-syrnye-s-halapen-o-zamorozhennye-1-5-kg",
+      "external_id": "128706",
+      "name": "Ничего не нашлось",
+      "price_line": null,
+      "composition": null,
+      "general_info": {},
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://kuper.ru/_next/static/media/logo_share_kuper.48436a09.png"
+      ],
+      "categories": [],
+      "store_name": null,
+      "store_names": []
+    },
+    {
+      "product_url": "https://kuper.ru/products/42458-bifshteks-sytoedov-iz-govyadiny-s-kartofel-nym-pyure-zamorozhennyy-350-g-3e61a23",
+      "external_id": "42458",
+      "name": "Бифштекс Сытоедов из говядины с картофельным пюре замороженный 350 г",
+      "price_line": "189,00 ₽ за 350 г · Заморозка",
+      "composition": "бифштекс (90г): говядина, вода питьевая, шпик свиной, лук репчатый, мука пшеничная хлебопекарная высшего сорта, масло растительное, соль, яйцо куриное, перец черный молотый картофельное пюре (170 г): картофель, молоко, вода питьевая, масло сливочное, соль соус (90 г): бульон мясной (вода питьевая, говядина, морковь, лук репчатый), томат - паста, перец болгарский сладкий, лук репчатый, морковь, сахар - песок, масло растительное, крахмал, соль, уксус, перец черный молотый, базилик",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Основные ингредиенты": "Картофель, Говядина",
+        "Вес": "350.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Разогреть",
+        "Кухни мира": "Европейская",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "при температуре -18(±2)°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После всрытия упаковки хранить при темепратуре от +2°С до +6°С",
+        "Срок хранения 2": "12 ч",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Бифштекс Сытоедов Говядина с Картофельным Пюре изготовлен из говядины и свиного шпика высшего сорта. Этот продукт обладает приятным вкусом, соблазнительным ароматом и аппетитным видом. И, что самое главное, он не требует длительного приготовления – просто поставьте упаковку с бифштексом в микроволновую печь на несколько минут. В результате вы получите сытный и вкусный обед, не содержащий вредных консервантов, эмульгаторов, красителей и ГМО.",
+      "collections_line": "В подборках Бренд: СытоедовКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 301 - 400Вид упаковки: КонтейнерТип продукта: Блюдо из мяса",
+      "reviews_summary": {
+        "rating_value": 3.3,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Валерия",
+          "date": "2025-10-31",
+          "text": "Невкусно. Вид после разогрева отличный, вкус непонятный. Особенно непонятно из какого мяса котлета, на бифштекс не тянет совсем. Из всего блюда самое съедобное - томатный соус. За него 2 звезды.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Руслан",
+          "date": "2024-03-30",
+          "text": "Бифштексу 4 можно поставить, картошка пюре на 2, не выдержила шоковую заморозку, после разморозки получилась с мелкими комками",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Людмила",
+          "date": "2023-10-07",
+          "text": "Бифтекс очень вкусный, сочный, гатуральное вкусное мясо, приготовлего правильно, а вот пюре не понравилось, какое то водянистое, и безвкусное. Упаковка герметичная, не нарушена, срок годности хороший, все свежее, хоть и замороженое, скорее всего с пюре брать не буду, только одно мясо выберу.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQyNDU4L29yaWdpbmFsLzEvMjAyNS0xMC0xNyUyMDEyJTNBNDklM0EwMi45NjM3ODIlMkIwMCUzQTAwLzQyNDU4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/44777824-lapsha-miratorg-vok-po-aziatski-zamorozhennaya-400-g",
+      "external_id": "44777824",
+      "name": "Лапша Мираторг Вок по-азиатски замороженная 400 г",
+      "price_line": "269,00 ₽ за 400 г · Заморозка",
+      "composition": "лапша (вода питьевая, крупа манная из твердых сортов пшеницы, масло растительное, соль, куркума порошок), кабачок, шампиньоны, перец сладкий, фасоль стручковая, морковь, лук, азиатский соус (пальмовое масло, соус соевый (семена сои, соль, уксус спиртовой), вода питьевая, сахар, уксус спиртовой, сок лайма концентрированный, имбирь, ароматиза - торы натуральные, соль, перец кайенский измельченный, чеснок измельченный, загусти - тель ксантановая камедь). на предприятии используются продукты переработки рыбы, ракообразных, моллюсков, молока, сои, горчицы и сельдерея",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Основные ингредиенты": "Лапша",
+        "Вес": "400.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Разморозить, Тушить, Пожарить",
+        "Кухни мира": "Азиатская",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре не выше -18°C",
+        "Срок хранения": "18 мес"
+      },
+      "description": "Аромат китайской культуры у вас дома! Тонкие полоски лапши, щедро пропитанные пряным соусом, сочетаются с обжаренными сочными шампиньонами, хрустящей фасолью, морковью и кабачком. Перед вами шедевр, созданный профессиональным бренд-шефом. Яркий вкус, простой в приготовлении, сытный. но при этом легкий обед. Это и есть магия азиатской кухни на вашем столе просто разогрейте и наслаждайтесь.",
+      "collections_line": "В подборках Вид упаковки: ПакетТип продукта: Блюдо из макаронных изделийВес, гр: 301 - 400Бренд: Мираторг",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Марина",
+          "date": "2025-06-07",
+          "text": "Очень вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ0Nzc3ODI0L29yaWdpbmFsLzEvMjAyNi0wMy0wNiUyMDEwJTNBNDklM0EyOS4yNDIzOTYlMkIwMCUzQTAwLzQ0Nzc3ODI0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/72222-sup-glavsup-harcho-s-kuritsey-zamorozhennoe-250-g-189ed1e",
+      "external_id": "72222",
+      "name": "Суп Главсуп Харчо с курицей замороженное 250 г",
+      "price_line": "75,99 ₽ за 250 г · Заморозка",
+      "composition": "вода,курица,лук репчатый,рис круглозерный,томатная паста,масло подсолнечное,чеснок,соль,зелень кинзы,паприка молотая,морковь сушеная,хмели-сунели (кориандр,укроп,перец красный,базилик,петрушка,корень пастернака,мята,майоран),имбирь,куркума,петрушка,укроп,перец черный,лавровый лист",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид супа": "Харчо",
+        "Основные ингредиенты": "Курица, Овощи",
+        "Вес": "250.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Разогреть",
+        "Кухни мира": "Русская",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "при температуре -18(±2)°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После всрытия упаковки хранить при темепратуре от +2°С до +6°С",
+        "Срок хранения 2": "12 ч",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Готовое блюдо. Только разогреть. После разогрева не отличить от домашнего свежесваренного.",
+      "collections_line": "В подборках Бренд: ГлавсупТип продукта: СупВес, гр: 201 - 300Вид упаковки: КартоннаяКалорийность на 100 гр, ккал: До 99Вид супа: Харчо",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Алина",
+          "date": "2024-01-25",
+          "text": "Отличный суп",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzcyMjIyL29yaWdpbmFsLzEvMjAyNi0wNC0wMiUyMDEzJTNBMDYlM0E1My4xOTc5MTAlMkIwMCUzQTAwLzcyMjIyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/25923591-draniki-ot-il-inoy-240-g",
+      "external_id": "25923591",
+      "name": "Ничего не нашлось",
+      "price_line": null,
+      "composition": null,
+      "general_info": {},
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://kuper.ru/_next/static/media/logo_share_kuper.48436a09.png"
+      ],
+      "categories": [],
+      "store_name": null,
+      "store_names": []
+    },
+    {
+      "product_url": "https://kuper.ru/products/193890-ugor-taishan-v-souse-unagi-zharenyy-zamorozhennyy-900-g",
+      "external_id": "193890",
+      "name": "Угорь Taishan в соусе Унаги жареный замороженный ~900 г",
+      "price_line": "1 907,10 ₽ за 900 г · Заморозка",
+      "composition": "угорь жареный в соусе унаги",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Основные ингредиенты": "Рыба",
+        "Вес": "900.0 г",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Разогреть",
+        "Кухни мира": "Азиатская",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "9 мес",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от 0°С до +6°С",
+        "Срок хранения 2": "1 сут",
+        "Условия хранения 3": "избегать попадания солнечных лучей"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: ПакетБренд: TaishanТип продукта: Блюдо из рыбыКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 701 - 1000",
+      "reviews_summary": {
+        "rating_value": 3,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Анатолий",
+          "date": "2026-01-25",
+          "text": "С упаковки 900г получилось 350г угря, остальное соус унаги, на 350г угря - 550г соуса",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Nadezhda",
+          "date": "2023-04-25",
+          "text": "Раньше был китайский угорь. Сейчас в России делают",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2022-11-06",
+          "text": "Всё вкусно и великолепно и соус и сам угорь , но минус только в том, что соус составляет 1/3 от объема наверно, тоесть соуса оочень много, угорь прям плавает в этом соусе.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5Mzg5MC9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1MyUzQTI4Ljc3NTU0MSUyQjAwJTNBMDAvMTkzODkwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/193889-ugor-taishan-v-souse-unagi-zharenyy-zamorozhennyy-1-kg-9b0e137",
+      "external_id": "193889",
+      "name": "Угорь Taishan в соусе Унаги жареный замороженный ~1 кг",
+      "price_line": "2 259,00 ₽ за 1 кг · Заморозка",
+      "composition": "угорь жареный в соусе унаги",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Основные ингредиенты": "Рыба",
+        "Вес": "1.0 кг",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Разогреть",
+        "Кухни мира": "Азиатская",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "9 мес",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от 0°С до +6°С",
+        "Срок хранения 2": "1 сут",
+        "Условия хранения 3": "избегать попадания солнечных лучей"
+      },
+      "description": "Угорь жареный в соусе Унаги 40% 10 унций свежемороженый – незаменимый компонент для приготовления роллов, суши и прочих закусок, родом из азиатской кухни. В самой Азии угорь – весьма распространенный продукт. Его выбирают не только за непревзойденные вкусовые качества, но и потому что в этой рыбе много различных витаминов и полезных для организма человека аминокислот.Угорь жареный в соусе Унаги готовят по особой технологии. Сначала сочное и нежное обжаренное филе угля обильно промазывают всеми любимым сладковатым Унаги, а затем подвергают шоковой заморозке. Это позволяет длительное время хранить деликатес и использовать тогда, когда понадобится. При этом после разморозки угорь не теряет своих отменных вкусовых качеств и полезных свойств.Суши, роллы, сашими – эля этих блюд угорь просто незаменим. С ним любой продукт приобретает ни с чем не сравнимый аромат и специфический вкус. К тому же уголь идеально подходит для подачи с рисом.Чтобы правильно разморозить угорь, достаньте его из морозильной камеры и положите на нижнюю полку холодильника на 4-6 часов. после этого продукт полностью готов к употреблению в пищу. Приобрести угорь жареный в соусе Унаги 40% 10 УНЦИЙ свежемороженый можно в торговом центре METRO. Бренд: Taishan. Производитель: Ароса ООО. Страна: Россия. Тип продукта: замороженная рыба. Тип рыбы: речная рыба. Вид рыбы: угорь. Разделка: филе. Условия хранения: при температуре не выше -18°С.",
+      "collections_line": "В подборках Бренд: TaishanВид упаковки: ПакетТип продукта: Блюдо из рыбыКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 701 - 1000",
+      "reviews_summary": {
+        "rating_value": 3.3,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Мавлонхуджа",
+          "date": "2025-09-06",
+          "text": "Из 1кг: 300г угорь а 700г соус к сожалению!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-04-12",
+          "text": "Вкусный!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Жанна",
+          "date": "2024-01-08",
+          "text": "Производство Московская область, привезли весом больше килограмма, грубее на вкус, чем был раньше. Жаль.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5Mzg4OS9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1MyUzQTI4LjYwMTA3MCUyQjAwJTNBMDAvMTkzODg5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Готовая еда",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Замороженные блюда, пицца"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

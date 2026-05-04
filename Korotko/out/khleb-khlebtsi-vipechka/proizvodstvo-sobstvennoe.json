@@ -1,0 +1,1661 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/proizvodstvo-sobstvennoe",
+    "fetched_at": "2026-05-04T11:14:53.417483+00:00"
+  },
+  "section": {
+    "slug": "khleb-khlebtsi-vipechka",
+    "name": "Хлеб, хлебцы, выпечка"
+  },
+  "category": {
+    "slug": "proizvodstvo-sobstvennoe",
+    "name": "Собственное производство",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Хлеб, хлебцы, выпечка",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Собственное производство"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/19309012-chiabatta-rustik-pshenichnaya-290-g-2f46a27",
+      "external_id": "19309012",
+      "name": "Чиабатта Рустик пшеничная 290 г",
+      "price_text": "Цена за 1 шт.139,00 ₽",
+      "old_price_text": "Цена за 1 шт.139,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5MzA5MDEyL29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTQ5JTNBMzMuMDk3OTc4JTJCMDAlM0EwMC8xOTMwOTAxMl8xLmpwZw==.avif",
+      "card_text": "4,7\n28\nЧиабатта Рустик пшеничная 290 г\n290 г\nЦена за 1 шт.\n139,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/36977710-chiabatta-hlebnyy-dom-pshenichnaya-210-g-bd4e1fa",
+      "external_id": "36977710",
+      "name": "Чиабатта Хлебный Дом пшеничная 210 г",
+      "price_text": "Цена за 1 шт.76,90 ₽",
+      "old_price_text": "Цена за 1 шт.76,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2OTc3NzEwL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDE1JTNBMzklM0EyNC44NDU1MDIlMkIwMCUzQTAwLzM2OTc3NzEwXzEuanBn.avif",
+      "card_text": "мало оценок\n1\nЧиабатта Хлебный Дом пшеничная 210 г\n210 г\nЦена за 1 шт.\n76,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19309006-baget-izyskannyy-pshenichnyy-250-g-199770a",
+      "external_id": "19309006",
+      "name": "Багет Изысканный пшеничный 250 г",
+      "price_text": "Цена за 1 шт.98,90 ₽",
+      "old_price_text": "Цена за 1 шт.98,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5MzA5MDA2L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTQ5JTNBMzIuMDI5ODExJTJCMDAlM0EwMC8xOTMwOTAwNl8xLmpwZw==.avif",
+      "card_text": "4,6\n29\nБагет Изысканный пшеничный 250 г\n250 г\nЦена за 1 шт.\n98,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/36968532-baget-hlebnyy-dom-mini-110-g-05a2aa6",
+      "external_id": "36968532",
+      "name": "Багет Хлебный Дом мини 110 г",
+      "price_text": "Цена за 1 шт.28,90 ₽",
+      "old_price_text": "Цена за 1 шт.28,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2OTY4NTMyL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDE1JTNBMzklM0EyMC4yOTEwODQlMkIwMCUzQTAwLzM2OTY4NTMyXzEuanBn.avif",
+      "card_text": "мало оценок\nБагет Хлебный Дом мини 110 г\n110 г\nЦена за 1 шт.\n28,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19309018-baget-pshenichnyy-polovinka-s-chesnokom-155-g-5316830",
+      "external_id": "19309018",
+      "name": "Багет пшеничный половинка с чесноком 155 г",
+      "price_text": "Цена за 1 шт.127,00 ₽",
+      "old_price_text": "Цена за 1 шт.127,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5MzA5MDE4L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTQ5JTNBMzQuOTQwNzUwJTJCMDAlM0EwMC8xOTMwOTAxOF8xLmpwZw==.avif",
+      "card_text": "4,9\n19\nБагет пшеничный половинка с чесноком 155 г\n155 г\nЦена за 1 шт.\n127,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19309020-baget-rzhanoy-s-chesnokom-polovinka-180-g",
+      "external_id": "19309020",
+      "name": "Багет ржаной с чесноком половинка 180 г",
+      "price_text": "Цена за 1 шт.117,00 ₽",
+      "old_price_text": "Цена за 1 шт.117,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5MzA5MDIwL29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTQ5JTNBMzUuMjczMTAzJTJCMDAlM0EwMC8xOTMwOTAyMF8xLmpwZw==.avif",
+      "card_text": "4,9\n7\nБагет ржаной с чесноком половинка 180 г\n180 г\nЦена за 1 шт.\n117,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19309014-chiabatta-rzhanaya-240-g-97b406d",
+      "external_id": "19309014",
+      "name": "Чиабатта ржаная 240 г",
+      "price_text": "Цена за 1 шт.103,00 ₽",
+      "old_price_text": "Цена за 1 шт.103,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5MzA5MDE0L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTQ5JTNBMzQuMTc4OTM1JTJCMDAlM0EwMC8xOTMwOTAxNF8xLmpwZw==.avif",
+      "card_text": "4,7\n11\nЧиабатта ржаная 240 г\n240 г\nЦена за 1 шт.\n103,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19018371-baget-trianon-pshenichnyy-290-g",
+      "external_id": "19018371",
+      "name": "Багет Трианон пшеничный 290 г",
+      "price_text": "Цена за 1 шт.97,90 ₽",
+      "old_price_text": "Цена за 1 шт.97,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5MDE4MzcxL29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTQ2JTNBNTIuMTE1MzQzJTJCMDAlM0EwMC8xOTAxODM3MV8xLmpwZw==.avif",
+      "card_text": "4,7\n22\nБагет Трианон пшеничный 290 г\n290 г\nЦена за 1 шт.\n97,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/37239278-ulitka-delifrance-s-koritsey-75-g-93bb18a",
+      "external_id": "37239278",
+      "name": "Улитка Delifrance с корицей 75 г",
+      "price_text": "Цена за 1 шт.71,90 ₽",
+      "old_price_text": "Цена за 1 шт.71,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM3MjM5Mjc4L29yaWdpbmFsLzEvMjAyNC0wOC0yN1QxMiUzQTM0JTNBMDYuOTAzMzU4JTJCMDAlM0EwMC8zNzIzOTI3OF8xLmpwZw==.avif",
+      "card_text": "мало оценок\nУлитка Delifrance с корицей 75 г\n75 г\nЦена за 1 шт.\n71,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/36977709-baget-hlebnyy-dom-traditsionnyy-pshenichnyy-240-g-2ba11da",
+      "external_id": "36977709",
+      "name": "Багет Хлебный Дом Традиционный пшеничный 240 г",
+      "price_text": "Цена за 1 шт.64,90 ₽",
+      "old_price_text": "Цена за 1 шт.64,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2OTc3NzA5L29yaWdpbmFsLzEvMjAyNS0xMS0wMSUyMDA4JTNBNDclM0EwMS43OTg2MjUlMkIwMCUzQTAwLzM2OTc3NzA5XzEuanBn.avif",
+      "card_text": "Багет Хлебный Дом Традиционный пшеничный 240 г\n240 г\nЦена за 1 шт.\n64,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/33017049-burek-hlebnyy-dom-s-kartofelem-i-zelen-yu-140-g-433b153",
+      "external_id": "33017049",
+      "name": "Бурек Хлебный Дом с картофелем и зеленью 140 г",
+      "price_text": "Цена за 1 шт.47,90 ₽",
+      "old_price_text": "Цена за 1 шт.47,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzMDE3MDQ5L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDE1JTNBMzklM0EyMS40NDY2NTclMkIwMCUzQTAwLzMzMDE3MDQ5XzEuanBn.avif",
+      "card_text": "Бурек Хлебный Дом с картофелем и зеленью 140 г\n140 г\nЦена за 1 шт.\n47,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/36977711-chiabatta-hlebnyy-dom-pshenichnaya-210-g-68f4e62",
+      "external_id": "36977711",
+      "name": "Чиабатта Хлебный Дом пшеничная 210 г",
+      "price_text": "Цена за 1 шт.74,90 ₽",
+      "old_price_text": "Цена за 1 шт.74,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2OTc3NzExL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDE1JTNBMzklM0EyMy40MDg0NjMlMkIwMCUzQTAwLzM2OTc3NzExXzEuanBn.avif",
+      "card_text": "Чиабатта Хлебный Дом пшеничная 210 г\n210 г\nЦена за 1 шт.\n74,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19309013-chiabatta-pshenichnaya-s-olivkami-270-g-7076da3",
+      "external_id": "19309013",
+      "name": "Чиабатта пшеничная с оливками 270 г",
+      "price_text": "Цена за 1 шт.165,00 ₽",
+      "old_price_text": "Цена за 1 шт.165,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5MzA5MDEzL29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTQ5JTNBMzMuOTg2OTE3JTJCMDAlM0EwMC8xOTMwOTAxM18xLmpwZw==.avif",
+      "card_text": "4,5\n6\nЧиабатта пшеничная с оливками 270 г\n270 г\nЦена за 1 шт.\n165,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/37239279-kruassan-delifrance-s-maslom-40-g-6f54ba9",
+      "external_id": "37239279",
+      "name": "Круассан Delifrance с маслом 40 г",
+      "price_text": "Цена за 1 шт.49,90 ₽",
+      "old_price_text": "Цена за 1 шт.49,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM3MjM5Mjc5L29yaWdpbmFsLzEvMjAyNC0wOC0yN1QxMiUzQTMzJTNBMjAuMDQzNzA1JTJCMDAlM0EwMC8zNzIzOTI3OV8xLmpwZw==.avif",
+      "card_text": "Круассан Delifrance с маслом 40 г\n40 г\nЦена за 1 шт.\n49,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19309010-chiabatta-pshenichnaya-230-g-331bb40",
+      "external_id": "19309010",
+      "name": "Чиабатта пшеничная 230 г",
+      "price_text": "Цена за 1 шт.145,00 ₽",
+      "old_price_text": "Цена за 1 шт.145,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5MzA5MDEwL29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTQ5JTNBMzIuNzQ3OTczJTJCMDAlM0EwMC8xOTMwOTAxMF8xLmpwZw==.avif",
+      "card_text": "4,8\n2\nЧиабатта пшеничная 230 г\n230 г\nЦена за 1 шт.\n145,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/39161585-bulochka-hlebnyy-dom-dallas-s-tvorogom-85-g",
+      "external_id": "39161585",
+      "name": "Булочка Хлебный Дом Даллас с творогом 85 г",
+      "price_text": "Цена за 1 шт.60,90 ₽",
+      "old_price_text": "Цена за 1 шт.60,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5MTYxNTg1L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDE1JTNBMzklM0EyNi43ODQ4OTIlMkIwMCUzQTAwLzM5MTYxNTg1XzEuanBn.avif",
+      "card_text": "Булочка Хлебный Дом Даллас с творогом 85 г\n85 г\nЦена за 1 шт.\n60,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/36977708-baget-mini-hlebnyy-dom-original-nyy-pshenichnyy-s-chesnochnym-maslom-130-g-0ac10f3",
+      "external_id": "36977708",
+      "name": "Багет мини Хлебный Дом Оригинальный пшеничный с чесночным...",
+      "price_text": "Цена за 1 шт.87,90 ₽",
+      "old_price_text": "Цена за 1 шт.87,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2OTc3NzA4L29yaWdpbmFsLzEvMjAyNC0wOC0yMVQxMiUzQTU0JTNBNTYuMzI0NzU1JTJCMDAlM0EwMC8zNjk3NzcwOF8xLmpwZw==.jpg",
+      "card_text": "мало оценок\n1\nБагет мини Хлебный Дом Оригинальный пшеничный с чесночным...\n130 г\nЦена за 1 шт.\n87,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/37239280-kruassan-delifrance-shokoladnyy-75-g-2b323d0",
+      "external_id": "37239280",
+      "name": "Круассан Delifrance шоколадный 75 г",
+      "price_text": "Цена за 1 шт.119,00 ₽",
+      "old_price_text": "Цена за 1 шт.119,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM3MjM5MjgwL29yaWdpbmFsLzEvMjAyNC0wOC0yN1QxMiUzQTMzJTNBNTcuNjQwNzkyJTJCMDAlM0EwMC8zNzIzOTI4MF8xLmpwZw==.jpg",
+      "card_text": "Круассан Delifrance шоколадный 75 г\n75 г\nЦена за 1 шт.\n119,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/30745167-kruassan-delifrance-s-martsipanom-75-g-a54bf06",
+      "external_id": "30745167",
+      "name": "Круассан Delifrance с марципаном 75 гЗаморозка",
+      "price_text": "Цена за 1 шт.111,00 ₽",
+      "old_price_text": "Цена за 1 шт.111,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwNzQ1MTY3L29yaWdpbmFsLzEvMjAyNC0wMi0wMlQxNyUzQTIxJTNBMDAuMzc2MjQ0JTJCMDAlM0EwMC8zMDc0NTE2N18xLmpwZw==.jpg",
+      "card_text": "Круассан Delifrance с марципаном 75 г\nЗаморозка\n75 г\nЦена за 1 шт.\n111,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/30745169-pletenka-delifrance-klenovyy-pekan-80-g",
+      "external_id": "30745169",
+      "name": "Плетенка Delifrance Кленовый пекан 80 г",
+      "price_text": "Цена за 1 шт.109,00 ₽",
+      "old_price_text": "Цена за 1 шт.109,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwNzQ1MTY5L29yaWdpbmFsLzEvMjAyNC0xMi0yNCUyMDEwJTNBMzUlM0E0NS40NjA5NTIlMkIwMCUzQTAwLzMwNzQ1MTY5XzEuanBn.jpg",
+      "card_text": "мало оценок\n1\nПлетенка Delifrance Кленовый пекан 80 г\n80 г\nЦена за 1 шт.\n109,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19309011-baget-pshenichnyy-polovinka-125-g-h-3-sht-0e7b2da",
+      "external_id": "19309011",
+      "name": "Багет пшеничный половинка 125 г х 3 шт",
+      "price_text": "Цена без скидки за 1 шт.58,90 ₽Цена со скидкой за 1 шт.74,70 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.74,70 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5MzA5MDExL29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTQ5JTNBMzIuOTIxODcxJTJCMDAlM0EwMC8xOTMwOTAxMV8xLmpwZw==.jpg",
+      "card_text": "4,5\n5\nСкидка\n-58%\nБагет пшеничный половинка 125 г х 3 шт\n125 г x 3\nЦена без скидки за 1 шт.\n58,90 ₽\nЦена со скидкой за 1 шт.\n74,70 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/19309012-chiabatta-rustik-pshenichnaya-290-g-2f46a27",
+      "external_id": "19309012",
+      "name": "Чиабатта Рустик пшеничная 290 г",
+      "price_line": "139,00 ₽ за 290 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, вода питьевая, соль пищевая молотая, продукт на основе молочнокислой закваски (вода питьевая, мука ржаная сброженная, мука пшеничная омоложенная заваренная, сахар белый, дрожжи инактивированные), дрожжи прессованные хлебопекарные, мука ржаная обдирная.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Форма выпуска": "Целый",
+        "Вес": "290.0 г",
+        "Рецепт": "Рустик",
+        "Добавки": "Без добавок",
+        "Форма хлеба": "Чиабатта",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "2 сут"
+      },
+      "description": "Чиабатта - это изысканное традиционное изделие, крайне популярное благодаря своей хрустящей корочке и пористому мякиши. В переводе с итальянского языка чиабатта – ковровые тапочки. Такое название дано из-за плоской прямоугольной формы. Хлеб идеально подходит для сэндвичей, бутербродов и других закусок. Его часто подают к первым горячим блюдам, также он прекрасно сочетается с сыром, вином, ветчиной. Продукт полностью натурален: в нем отсутствуют красители, консерванты и другие искусственные добавки.",
+      "collections_line": "В подборках Вид упаковки: ПакетКалорийность на 100 гр, ккал: 301 - 400Вид теста: ДрожжевоеВес, гр: 201 - 300Форма хлеба: ЧиабаттаТип продукта: ХлебВид муки: ПшеничнаяСемечки/хлопья: НетБренд: Без бренда",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 28,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2026-05-02",
+          "text": "Свежая, хрустящая, вкусная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2025-01-10",
+          "text": "Не чиабатта! Плотная, серая, без хрустящей корочки. Не вкусно!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Кирилл",
+          "date": "2024-09-14",
+          "text": "Хорошего качества",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5MzA5MDEyL29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTQ5JTNBMzMuMDk3OTc4JTJCMDAlM0EwMC8xOTMwOTAxMl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Собственное производство"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/36977710-chiabatta-hlebnyy-dom-pshenichnaya-210-g-bd4e1fa",
+      "external_id": "36977710",
+      "name": "Чиабатта Хлебный Дом пшеничная 210 г",
+      "price_line": "77,90 ₽ за 210 г",
+      "composition": "вода питьевая, мука пшеничная хлебопекарная высшего сорта, глютен пшеничный, дрожжи хлебопекарные, соль, агент антислеживающий Е536, масло подсолнечное рафинированное дезодорированное, сахар, солод ржаной белый",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Форма выпуска": "Целый",
+        "Вес": "210.0 г",
+        "Добавки": "Ржаной солод",
+        "Форма хлеба": "Чиабатта",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре от +6°С до +25°С",
+        "Срок хранения": "3 сут"
+      },
+      "description": "Невероятно мягкий итальянский пшеничный хлеб Чиабатта с крупной пористостью и по-настоящему деревенской внешностью: продольный надрез раскрывающий пористый мякиш и присыпанная мукой хрустящая корочка. Без консервантов, улучшителей и ароматизаторов, оригинальная рецептура с добавлением белого ржаного солода. Очень мягкий, воздушный мякиш с крупными порами, изящный продольный надрез, хрустящая рваная корочка, присыпанная мукой и длительная свежесть.",
+      "collections_line": "В подборках Бренд: Хлебный ДомВид муки: ПшеничнаяВид теста: ДрожжевоеФорма хлеба: ЧиабаттаСемечки/хлопья: НетВид упаковки: ПакетТип продукта: ХлебКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 201 - 300",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Галина",
+          "date": "2025-01-11",
+          "text": "Хлеб 🍞 был свежий, вкусный, съели втроём за пять минут, советую",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2OTc3NzEwL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDE1JTNBMzklM0EyNC44NDU1MDIlMkIwMCUzQTAwLzM2OTc3NzEwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Собственное производство"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19309006-baget-izyskannyy-pshenichnyy-250-g-199770a",
+      "external_id": "19309006",
+      "name": "Багет Изысканный пшеничный 250 г",
+      "price_line": "98,90 ₽ за 250 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, вода питьевая, масло сливочное, соль пищевая молотая, дрожжи прессованные хлебопекарные, чеснок сушеный, петрушка сушеная.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Форма выпуска": "Целый",
+        "Вес": "250.0 г",
+        "Добавки": "Без добавок",
+        "Форма хлеба": "Багет",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Содержит злаковые компоненты содержащие клейковину (глютен), продукты переработки молока. Может содержать следы кунжута, семян тыквы, семян подсолнечника, семян льна.",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "2 сут"
+      },
+      "description": "Вкусное хлебобулочное изделие, которое сохраняет все свои свойства благодаря современной процедуре заморозки. Станет хорошим дополнением к завтраку, обеду или ужину. Можно смазывать сливочным маслом, использовать для создания различных бутербродов, подавать к супам и вторым блюдам. Традиционно этот французский хлеб отличается очень нежным мякишем и поджаренной корочкой. Сегодня достоверно неизвестно, из какой страны родом этот продукт. Однако особую популярность он приобрел во Франции, а затем распространился по всему миру.",
+      "collections_line": "В подборках Вид теста: ДрожжевоеФорма хлеба: БагетВид упаковки: ПакетВид муки: ПшеничнаяВес, гр: 201 - 300Семечки/хлопья: НетБренд: Без брендаТип продукта: ХлебКалорийность на 100 гр, ккал: 301 - 400",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 29,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Вера",
+          "date": "2024-09-10",
+          "text": "Свежий",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2024-04-30",
+          "text": "Свежий ,ароматный и хрустящий",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2024-04-26",
+          "text": "Очень жаль, что нет теперь вкусного хлеба из вашей пекарни, это все конечно не то. И мякиш внутри заминается и в целом вкус не тот.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5MzA5MDA2L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTQ5JTNBMzIuMDI5ODExJTJCMDAlM0EwMC8xOTMwOTAwNl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Собственное производство"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/36968532-baget-hlebnyy-dom-mini-110-g-05a2aa6",
+      "external_id": "36968532",
+      "name": "Багет Хлебный Дом мини 110 г",
+      "price_line": "30,90 ₽ за 110 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, вода питьевая, дрожжи хлебопекарные, соль, агент антислеживающий Е536, добавка комплексная пищевая мука пшеничная, технологическое вспомогательное средство - ферменты микробного происхождения, антиокислитель - кислота аскорбиновая.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Форма выпуска": "Целый",
+        "Вес": "110.0 г",
+        "Добавки": "Без добавок",
+        "Форма хлеба": "Багет мини",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "При температуре воздуха от +18°C до +28°С и относительной влажности воздуха не более 75%.",
+        "Срок хранения": "3 сут"
+      },
+      "description": "Небольшая форма классического багета с тонкой хрустящей корочкой и мягким ароматным мякишем.",
+      "collections_line": "В подборках Вид упаковки: Без упаковкиКалорийность на 100 гр, ккал: 201 - 300Вид муки: ПшеничнаяВид теста: ДрожжевоеВес, гр: 101 - 200Форма хлеба: БагетБренд: Хлебный ДомТип продукта: ХлебСемечки/хлопья: Нет",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2OTY4NTMyL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDE1JTNBMzklM0EyMC4yOTEwODQlMkIwMCUzQTAwLzM2OTY4NTMyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Собственное производство"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19309018-baget-pshenichnyy-polovinka-s-chesnokom-155-g-5316830",
+      "external_id": "19309018",
+      "name": "Багет пшеничный половинка с чесноком 155 г",
+      "price_line": "128,00 ₽ за 155 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, вода питьевая, масло сливочное, соль пищевая молотая, дрожжи прессованные хлебопекарные, чеснок сушеный, петрушка сушеная.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Форма выпуска": "Половина",
+        "Вес": "155.0 г",
+        "Добавки": "Чеснок",
+        "Форма хлеба": "Багет",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Содержит злаковые компоненты содержащие клейковину (глютен), продукты переработки молока. Может содержать следы кунжута, семян тыквы, семян подсолнечника, семян льна.",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "2 сут"
+      },
+      "description": "Вкусное хлебобулочное изделие, которое сохраняет все свои свойства благодаря современной процедуре заморозки. Станет хорошим дополнением к завтраку, обеду или ужину. Можно смазывать сливочным маслом, использовать для создания различных бутербродов, подавать к супам и вторым блюдам. Традиционно этот французский хлеб отличается очень нежным мякишем и поджаренной корочкой. Сегодня достоверно неизвестно, из какой страны родом этот продукт. Однако особую популярность он приобрел во Франции, а затем распространился по всему миру.",
+      "collections_line": "В подборках Вид упаковки: ПакетКалорийность на 100 гр, ккал: 301 - 400Вид муки: ПшеничнаяВес, гр: 101 - 200Форма хлеба: БагетТип продукта: ХлебВид теста: ДрожжевоеСемечки/хлопья: НетБренд: Без бренда",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 19,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Денис",
+          "date": "2026-01-03",
+          "text": "Категорически рекомендую, постоянно берем этот вкуснейший багеттик. Если ты конечно не вампир)))",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Тимур",
+          "date": "2025-10-05",
+          "text": "Вкусно, но съедать надо сразу, а то превращается в камень.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2024-08-29",
+          "text": "Не пропеченный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5MzA5MDE4L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTQ5JTNBMzQuOTQwNzUwJTJCMDAlM0EwMC8xOTMwOTAxOF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Собственное производство"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19309020-baget-rzhanoy-s-chesnokom-polovinka-180-g",
+      "external_id": "19309020",
+      "name": "Багет ржаной с чесноком половинка 180 г",
+      "price_line": "129,00 ₽ за 180 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, вода питьевая, масло сливочное, соль пищевая молотая, дрожжи прессованные хлебопекарные, чеснок сушеный, петрушка сушеная.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Ржаная",
+        "Вид теста": "Дрожжевое",
+        "Форма выпуска": "Половина",
+        "Вес": "180.0 г",
+        "Добавки": "Чеснок",
+        "Форма хлеба": "Багет",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Содержит злаковые компоненты содержащие клейковину (глютен), продукты переработки молока. Может содержать следы кунжута, семян тыквы, семян подсолнечника, семян льна.",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "2 сут"
+      },
+      "description": "Вкусное хлебобулочное изделие, которое сохраняет все свои свойства благодаря современной процедуре заморозки. Станет хорошим дополнением к завтраку, обеду или ужину. Можно смазывать сливочным маслом, использовать для создания различных бутербродов, подавать к супам и вторым блюдам. Традиционно этот французский хлеб отличается очень нежным мякишем и поджаренной корочкой. Сегодня достоверно неизвестно, из какой страны родом этот продукт. Однако особую популярность он приобрел во Франции, а затем распространился по всему миру.",
+      "collections_line": "В подборках Тип продукта: ХлебВид теста: ДрожжевоеФорма хлеба: БагетСемечки/хлопья: НетБренд: Без брендаВид упаковки: ПакетКалорийность на 100 гр, ккал: 301 - 400Вид муки: РжанаяВес, гр: 101 - 200",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Tatyana",
+          "date": "2026-04-15",
+          "text": "Замечательный багет , очень вкусный.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталия",
+          "date": "2025-07-23",
+          "text": "Вкусный и ароматный ! А если привезли еще и почти горячим, то багет вообще \"бомба\"! Рекомендую!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Оксана",
+          "date": "2025-01-03",
+          "text": "Очень вкусный багет! Рекомендую",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5MzA5MDIwL29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTQ5JTNBMzUuMjczMTAzJTJCMDAlM0EwMC8xOTMwOTAyMF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Собственное производство"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19309014-chiabatta-rzhanaya-240-g-97b406d",
+      "external_id": "19309014",
+      "name": "Чиабатта ржаная 240 г",
+      "price_line": "97,90 ₽ за 240 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, вода питьевая, соль пищевая молотая, продукт на основе молочнокислой закваски (вода питьевая, мука ржаная сброженная, мука пшеничная омоложенная заваренная, сахар белый, дрожжи инактивированные), дрожжи прессованные хлебопекарные, мука ржаная обдирная.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Ржаная",
+        "Вид теста": "Дрожжевое",
+        "Форма выпуска": "Целый",
+        "Вес": "240.0 г",
+        "Добавки": "Без добавок",
+        "Форма хлеба": "Чиабатта",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "2 сут"
+      },
+      "description": "Чиабатта - это изысканное традиционное изделие, крайне популярное благодаря своей хрустящей корочке и пористому мякиши. В переводе с итальянского языка чиабатта – ковровые тапочки. Такое название дано из-за плоской прямоугольной формы. Хлеб идеально подходит для сэндвичей, бутербродов и других закусок. Его часто подают к первым горячим блюдам, также он прекрасно сочетается с сыром, вином, ветчиной. Продукт полностью натурален: в нем отсутствуют красители, консерванты и другие искусственные добавки.",
+      "collections_line": "В подборках Тип продукта: ХлебКалорийность на 100 гр, ккал: 301 - 400Вид теста: ДрожжевоеФорма хлеба: ЧиабаттаВид упаковки: ПакетВид муки: РжанаяВес, гр: 201 - 300Семечки/хлопья: НетБренд: Без бренда",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 11,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2024-11-14",
+          "text": "Вкуснятина!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Георгий",
+          "date": "2024-07-01",
+          "text": "Единственный хлеб, который покупаю. Но его вечно нет в наличии.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Любовь",
+          "date": "2024-03-17",
+          "text": "Очень вкусная. А через тостер- 😇 вообще улет.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5MzA5MDE0L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTQ5JTNBMzQuMTc4OTM1JTJCMDAlM0EwMC8xOTMwOTAxNF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Собственное производство"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19018371-baget-trianon-pshenichnyy-290-g",
+      "external_id": "19018371",
+      "name": "Багет Трианон пшеничный 290 г",
+      "price_line": "111,00 ₽ за 290 г",
+      "composition": "Мука пшеничная высшего сорта, вода питьевая, соль, продукт на основе молочнокислой закваски (мука ржаная, мука пшеничная осоложенная заваренная, сахар, дрожжи инактивированные) дрожжи хлебопекарные, мука ржаная обдирная.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Форма выпуска": "Целый",
+        "Способ выпечки": "Формовой",
+        "Вес": "290.0 г",
+        "Рецепт": "Трианон",
+        "Добавки": "Без добавок",
+        "Форма хлеба": "Багет",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Содержит глютен. Может содержать следы кунжута, молока и продуктов его переработки.",
+        "Условия хранения": "При температуре от +15°C до +21°C",
+        "Срок хранения": "3 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Семечки/хлопья: НетБренд: Без брендаВид упаковки: ПакетТип продукта: ХлебКалорийность на 100 гр, ккал: 301 - 400Вид муки: ПшеничнаяВид теста: ДрожжевоеВес, гр: 201 - 300Форма хлеба: Багет",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 22,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юлия",
+          "date": "2026-01-10",
+          "text": "Очень вкусный багет!! Классная цена за хороший объем! Нежный мягкий внутри и хрустящая корочка ! Еще бы были постоянно в продаже, а то не всегда словишь даже в магазине (",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2024-10-14",
+          "text": "Потрясающе вкусный батон. Привезли теплым",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Олег",
+          "date": "2024-02-04",
+          "text": "Вкусные. Беру часто.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5MDE4MzcxL29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTQ2JTNBNTIuMTE1MzQzJTJCMDAlM0EwMC8xOTAxODM3MV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Собственное производство"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/37239278-ulitka-delifrance-s-koritsey-75-g-93bb18a",
+      "external_id": "37239278",
+      "name": "Улитка Delifrance с корицей 75 г",
+      "price_line": "71,90 ₽ за 75 г",
+      "composition": "мука пшеничная высшего сорта, сливочное масло 14%, вода, изюм 14%, сахар-песок, дрожжи, картофельный и кукурузный модифицированный крахмал, порошок молочной сыворотки, глютен пшеничный, соль пищевая поваренная, сухое цельное молоко, пшеничный, мальтодекстрин, яйцо куриное, загуститель: Е415, эмульгатор: Е472е, ароматизатор ваниль, антиокислитель: аскорбиновая кислота, краситель: бета-каротин",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ приготовления": "Не требуют приготовления",
+        "Начинка и добавки": "Корица",
+        "Вид теста": "Слоеное",
+        "Режим хранения": "При комнатной температуре",
+        "Вес": "75.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре от 0°С до +20°С",
+        "Срок хранения": "3 сут"
+      },
+      "description": "Улитка Delifrance с корицей, 75г - французские булочки улитки в готовом виде отличаются воздушностью и хрустящей текстурой, богатым сливочным вкусом и притягательным ароматом. Их нежное слоеное тесто щедро украшено сладким изюмом. Перед употреблением булочки необходимо испечь. Улитка с изюмом — изысканное ароматное лакомство, которое быстро утоляет голод, и поднимает настроение. Десерт сочетает нежное тесто и аппетитную начинку. Его вкус хорошо дополняют напитки: чай, кофе, молоко, ягодный компот. Изюм обогащает продукт полезными веществами, которые способствуют укреплению иммунитета, сосудов, ускоряют выздоровление при респираторных заболеваниях.",
+      "collections_line": "В подборках Тип продукта: УлиткаКалорийность на 100 гр, ккал: 301 - 400Вид теста: СлоеноеВес, гр: 51 - 100Начинка и добавки: КорицаБренд: DelifranceВид упаковки: ПакетНачинка: СладкаяРежим хранения: При комнатной температуре",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM3MjM5Mjc4L29yaWdpbmFsLzEvMjAyNC0wOC0yN1QxMiUzQTM0JTNBMDYuOTAzMzU4JTJCMDAlM0EwMC8zNzIzOTI3OF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Круассаны, пироги, выпечка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/36977709-baget-hlebnyy-dom-traditsionnyy-pshenichnyy-240-g-2ba11da",
+      "external_id": "36977709",
+      "name": "Багет Хлебный Дом Традиционный пшеничный 240 г",
+      "price_line": "61,90 ₽ за 240 г",
+      "composition": "мука пшеничная хлебопекарная высшего сорта, вода питьевая, дрожжи хлебопекарные, соль, агент антислеживающий Е536, добавка комплексная пищевая мука пшеничная, технологическое вспомогательное средство - ферменты микробного происхождения, антиокислитель - кислота аскорбиновая",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Форма выпуска": "Целый",
+        "Вес": "240.0 г",
+        "Добавки": "Без добавок",
+        "Форма хлеба": "Багет",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре от +6°С до +25°С",
+        "Срок хранения": "3 сут"
+      },
+      "description": "Классический багет со вкусным нежным мякишем, приготовленный по традиционному рецепту. Великолепен в своей простоте: кусочек сыра, соус песто, салями или джем – будут одинаково прекрасно сочетаться с традиционным багетом.",
+      "collections_line": "В подборках Форма хлеба: БагетСемечки/хлопья: НетБренд: Хлебный ДомВид упаковки: ПакетТип продукта: ХлебКалорийность на 100 гр, ккал: 201 - 300Вид муки: ПшеничнаяВид теста: ДрожжевоеВес, гр: 201 - 300",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2OTc3NzA5L29yaWdpbmFsLzEvMjAyNS0xMS0wMSUyMDA4JTNBNDclM0EwMS43OTg2MjUlMkIwMCUzQTAwLzM2OTc3NzA5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Собственное производство"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/33017049-burek-hlebnyy-dom-s-kartofelem-i-zelen-yu-140-g-433b153",
+      "external_id": "33017049",
+      "name": "Бурек Хлебный Дом с картофелем и зеленью 140 г",
+      "price_line": "46,90 ₽ за 140 г",
+      "composition": "мука пшеничная хлебопекарная высшего сорта,вода питьевая,масло подсолнечное,хлопья картофельные(картофель свежий,краситель куркумин),меланж яичный жидкий,молоко цельное сухое,соль(соль,агент антислеживающий Е536),регулятор кислотности-уксус столовый,дрожжи хлебопекарные сухие дезактивированные,эмульгатор-лецитин соевый,приправа чесночная(загуститель-камедь гуаровая,пряности-чеснок,лук,петрушка,соль);зелень сушеная(петрушка,орегано),консервант сорбат калия",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ приготовления": "Не требуют приготовления",
+        "Начинка и добавки": "Зелень, Картофель",
+        "Вид теста": "Слоеное",
+        "Режим хранения": "Охлажденные",
+        "Вес": "140.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре от +2°C до +6°C",
+        "Срок хранения": "5 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Режим хранения: В холодильникеНачинка и добавки: ЗеленьТип продукта: БурекВид теста: СлоеноеБренд: Хлебный ДомВид упаковки: ПакетКалорийность на 100 гр, ккал: 201 - 300Начинка: СытнаяВес, гр: 101 - 200",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzMDE3MDQ5L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDE1JTNBMzklM0EyMS40NDY2NTclMkIwMCUzQTAwLzMzMDE3MDQ5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Круассаны, пироги, выпечка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/36977711-chiabatta-hlebnyy-dom-pshenichnaya-210-g-68f4e62",
+      "external_id": "36977711",
+      "name": "Чиабатта Хлебный Дом пшеничная 210 г",
+      "price_line": "79,90 ₽ за 210 г",
+      "composition": "мука пшеничная хлебопекарная первого сорта, вода питьевая, глютен пшеничный, дрожжи хлебопекарные, соль, агент антислеживающий Е536, солод ржаной, масло подсолнечное рафинированное дезодорированное, солодовый концентрат солод ржаной ферментированный, солод ржаной неферментированный, солод ячменный, вода, сахар",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Форма выпуска": "Целый",
+        "Вес": "210.0 г",
+        "Добавки": "Без добавок",
+        "Форма хлеба": "Чиабатта",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре от +6°С до +25°С",
+        "Срок хранения": "3 сут"
+      },
+      "description": "Невероятно мягкий итальянский пшеничный хлеб Чиабатта темная - душистая, с оригинальным вкусом за счет добавления ячменного солода. Очень мягкий, воздушный мякиш с крупными порами, изящный продольный надрез, хрустящая рваная корочка, присыпанная мукой и длительная свежесть. Чиабатта выпечена в соответствии с классическими рецептами итальянской кухни: без консервантов, улучшителей и ароматизаторов с добавлением ячменного солода.",
+      "collections_line": "В подборках Бренд: Хлебный ДомКалорийность на 100 гр, ккал: 201 - 300Вид муки: ПшеничнаяВид теста: ДрожжевоеВес, гр: 201 - 300Форма хлеба: ЧиабаттаВид упаковки: ПакетТип продукта: ХлебСемечки/хлопья: Нет",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2OTc3NzExL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDE1JTNBMzklM0EyMy40MDg0NjMlMkIwMCUzQTAwLzM2OTc3NzExXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Собственное производство"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19309013-chiabatta-pshenichnaya-s-olivkami-270-g-7076da3",
+      "external_id": "19309013",
+      "name": "Чиабатта пшеничная с оливками 270 г",
+      "price_line": "169,00 ₽ за 270 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, вода питьевая, оливки высушенные, соль пищевая молотая, продукт на основе молочнокислой закваски (вода питьевая, мука ржаная сброженная, мука пшеничная омоложенная заваренная, сахар белый, дрожжи инактивированные), дрожжи прессованные хлебопекарные, масло оливковое, мука ржаная обдирная.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Форма выпуска": "Целый",
+        "Вес": "270.0 г",
+        "Добавки": "Оливки",
+        "Форма хлеба": "Чиабатта",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Содержит злаковые компоненты содержащие клейковину (глютен). Может содержать следы кунжута, семян тыквы, семян подсолнечника, семян льна, молока и продуктов его переработки.",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "2 сут"
+      },
+      "description": "Чиабатта - это изысканное традиционное изделие, крайне популярное благодаря своей хрустящей корочке и пористому мякиши. В переводе с итальянского языка чиабатта – ковровые тапочки. Такое название дано из-за плоской прямоугольной формы. Хлеб идеально подходит для сэндвичей, бутербродов и других закусок. Его часто подают к первым горячим блюдам, также он прекрасно сочетается с сыром, вином, ветчиной. Продукт полностью натурален: в нем отсутствуют красители, консерванты и другие искусственные добавки.",
+      "collections_line": "В подборках Тип продукта: ХлебКалорийность на 100 гр, ккал: 301 - 400Семечки/хлопья: НетБренд: Без брендаВид муки: ПшеничнаяВид теста: ДрожжевоеВес, гр: 201 - 300Форма хлеба: ЧиабаттаВид упаковки: Пакет",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Tatyana",
+          "date": "2026-04-15",
+          "text": "Замечательные чиабатты -выше всяких похвал",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2025-08-16",
+          "text": "Заказываю не первый раз, но такая невкусная впервые. Аромата оливок нет, хотя если постараться, можно обнаружить. Сама чиабатта деревянная, дату выпечки рассмотреть невозможно. Метро разочаровало.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Машрабхон",
+          "date": "2023-10-09",
+          "text": "Как же вкусно я ела такой Чиабатта только в Франция безумный вкусный запах привосходно немного сливчный масло и красный рыба из Метро благодарю любимый магазин за такой вкуснятино",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5MzA5MDEzL29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTQ5JTNBMzMuOTg2OTE3JTJCMDAlM0EwMC8xOTMwOTAxM18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Собственное производство"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/37239279-kruassan-delifrance-s-maslom-40-g-6f54ba9",
+      "external_id": "37239279",
+      "name": "Круассан Delifrance с маслом 40 г",
+      "price_line": "49,90 ₽ за 40 г",
+      "composition": "мука пшеничная, вода, сливочное масло 18%, сахар, дрожжи, пшеничная клейковина, соль, яйцо (куриное), ароматизатор (молоко), краситель: каротины, вещество для обработки муки: Е300 (аскорбиновая кислота), ферментные препараты",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ приготовления": "Не требуют приготовления",
+        "Начинка и добавки": "Без добавок",
+        "Вид теста": "Слоеное",
+        "Режим хранения": "При комнатной температуре",
+        "Вес": "40.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре от 0°С до +20°С",
+        "Срок хранения": "3 сут"
+      },
+      "description": "Классический круассан на сливочном масле Сливочный круассан - отличное и сытное начало нового дня. Можно начинить изделие кусочком семги или сделать прекрасным дополнением к яичнице.",
+      "collections_line": "В подборках Бренд: DelifranceВид упаковки: ПакетКалорийность на 100 гр, ккал: 301 - 400Режим хранения: При комнатной температуреНачинка и добавки: Без добавокВид теста: СлоеноеНачинка: СытнаяВес, гр: До 50",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM3MjM5Mjc5L29yaWdpbmFsLzEvMjAyNC0wOC0yN1QxMiUzQTMzJTNBMjAuMDQzNzA1JTJCMDAlM0EwMC8zNzIzOTI3OV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Круассаны, пироги, выпечка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19309010-chiabatta-pshenichnaya-230-g-331bb40",
+      "external_id": "19309010",
+      "name": "Чиабатта пшеничная 230 г",
+      "price_line": "153,00 ₽ за 230 г",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, вода питьевая, соль пищевая молотая, продукт на основе молочнокислой закваски (вода питьевая, мука ржаная сброженная, мука пшеничная омоложенная заваренная, сахар белый, дрожжи инактивированные), дрожжи прессованные хлебопекарные, мука ржаная обдирная.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Форма выпуска": "Целый",
+        "Вес": "230.0 г",
+        "Добавки": "Без добавок",
+        "Форма хлеба": "Чиабатта",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "2 сут"
+      },
+      "description": "Чиабатта - это изысканное традиционное изделие, крайне популярное благодаря своей хрустящей корочке и пористому мякиши. В переводе с итальянского языка чиабатта – ковровые тапочки. Такое название дано из-за плоской прямоугольной формы. Хлеб идеально подходит для сэндвичей, бутербродов и других закусок. Его часто подают к первым горячим блюдам, также он прекрасно сочетается с сыром, вином, ветчиной. Продукт полностью натурален: в нем отсутствуют красители, консерванты и другие искусственные добавки.",
+      "collections_line": "В подборках Бренд: Без брендаВид упаковки: ПакетТип продукта: ХлебКалорийность на 100 гр, ккал: 301 - 400Вид муки: ПшеничнаяФорма хлеба: ЧиабаттаВид теста: ДрожжевоеВес, гр: 201 - 300Семечки/хлопья: Нет",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Вадим",
+          "date": "2025-12-13",
+          "text": "Вкусно, но внутри очень много пустот, следовательно использовать под намазку не получится",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2023-07-09",
+          "text": "Самый любимый хлеб ! Вкусный и свежий",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5MzA5MDEwL29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTQ5JTNBMzIuNzQ3OTczJTJCMDAlM0EwMC8xOTMwOTAxMF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Собственное производство"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/39161585-bulochka-hlebnyy-dom-dallas-s-tvorogom-85-g",
+      "external_id": "39161585",
+      "name": "Булочка Хлебный Дом Даллас с творогом 85 г",
+      "price_line": "60,90 ₽ за 85 г",
+      "composition": "мука пшеничная хлебопекарная высшего сорта, маргарин (рафинированные дезодорированные растительные масла), вода, эмульгаторы Е471, Е433, соевый лецитин, соль, консерванты Е200, Е211, ароматизатор, краситель Е160а, регулятор кислотности лимонная кислота, сахар, вода питьевая, творог молоко цельное, молоко обезжиренное, закваска молочнокислых микроорганизмов, уплотнитель хлорид кальция, ферментный препарат животного происхождения, смесь сухая для кремов сахар, загустители Е1414, Е401, сыворотка молочная сухая, молоко сухое цельное, стабилизаторы Е339ii, Е450iii, декстроза, консервант Е202, краситель Е160а, уплотнитель Е516, ароматизатор, дрожжи хлебопекарные, молоко цельное сухое, комплексная пищевая добавка глютен пшеничный, эмульгатор Е472е, антиокислитель Е300, ферментные препараты микробного происхождения, меланж яичный жидкий, соль, агент антислеживающий Е536, меланж яичный сухой, технологическое вспомогательное средство – ферментный препарат мальтодекстрин, ферментный препарат микробного происхождения.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ приготовления": "Требуют приготовления",
+        "Начинка и добавки": "Творог",
+        "Вид теста": "Дрожжевое",
+        "Режим хранения": "Охлажденные",
+        "Вес": "85.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре от +6°С до +25°С",
+        "Срок хранения": "2 сут"
+      },
+      "description": "Нежнейшая дрожжевая булочка с настоящим творогом. Сверху изделие дополнительно покрыто творожной начинкой, вкус которого оттеняет изысканная ванильная нотка.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 301 - 400Вес, гр: 51 - 100Режим хранения: В холодильникеВид упаковки: ПакетВид теста: ДрожжевоеНачинка: СладкаяНачинка и добавки: ТворогБренд: Хлебный ДомТип продукта: Булочка",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5MTYxNTg1L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDE1JTNBMzklM0EyNi43ODQ4OTIlMkIwMCUzQTAwLzM5MTYxNTg1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Круассаны, пироги, выпечка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/36977708-baget-mini-hlebnyy-dom-original-nyy-pshenichnyy-s-chesnochnym-maslom-130-g-0ac10f3",
+      "external_id": "36977708",
+      "name": "Багет мини Хлебный Дом Оригинальный пшеничный с чесночным маслом 130 г",
+      "price_line": "79,90 ₽ за 130 г",
+      "composition": "мука пшеничная хлебопекарная высшего сорта, вода питьевая, масло чесночное масло сливочное, приправа чесночная загуститель - камедь гуаровая, пряности- чеснок, лук и петрушка, соль, дрожжи хлебопекарные, агент антислеживающий Е536, добавка комплексная пищевая мука пшеничная, технологически вспомогательное средство-ферменты микробного происхождения, антиокислитель-кислота аскорбиновая",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Форма выпуска": "Целый",
+        "Вес": "130.0 г",
+        "Добавки": "зелень, Масло чесночное",
+        "Форма хлеба": "Багет мини",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре от +6°С до +25°С",
+        "Срок хранения": "3 сут"
+      },
+      "description": "Небольшие хрустящие багеты с чесночным маслом. Обладают ярким притягательным ароматом, а неповторимые сочетания начинок придают багету пикантный вкус. Поперечные разрезы позволяют легко разделить его на части.",
+      "collections_line": "В подборках Бренд: Хлебный ДомВид упаковки: ПакетВид теста: ДрожжевоеФорма хлеба: БагетТип продукта: ХлебКалорийность на 100 гр, ккал: 301 - 400Вид муки: ПшеничнаяВес, гр: 101 - 200Семечки/хлопья: Нет",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2025-09-21",
+          "text": "Вкусный, свежий!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2OTc3NzA4L29yaWdpbmFsLzEvMjAyNC0wOC0yMVQxMiUzQTU0JTNBNTYuMzI0NzU1JTJCMDAlM0EwMC8zNjk3NzcwOF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Собственное производство"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/37239280-kruassan-delifrance-shokoladnyy-75-g-2b323d0",
+      "external_id": "37239280",
+      "name": "Круассан Delifrance шоколадный 75 г",
+      "price_line": "119,00 ₽ за 75 г",
+      "composition": "пшеничная мука, вода, масло (16%), шоколад (11%) (сахар, какао, какао-масло, эмульгатор: соевый лецитин), сахар, дрожжи, пшеничная клейковина, яйца, соль, эмульгатор: E472e. Средство обработки муки: E300. Красители: бета каротины из природного происхождения, энзимы",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ приготовления": "Не требуют приготовления",
+        "Начинка и добавки": "Шоколад",
+        "Вид теста": "Слоеное",
+        "Режим хранения": "При комнатной температуре",
+        "Вес": "75.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре от 0°С до +20°С",
+        "Срок хранения": "3 сут"
+      },
+      "description": "Круассан Delifrance шоколадный замороженный, 75г - круассан на сливочном масле, внутри нежный шоколад. Круассан имеет гладкую блестящую корочку.",
+      "collections_line": "В подборках Вес, гр: 51 - 100Режим хранения: При комнатной температуреНачинка и добавки: ШоколадБренд: DelifranceВид упаковки: ПакетКалорийность на 100 гр, ккал: 201 - 300Вид теста: СлоеноеНачинка: Сладкая",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM3MjM5MjgwL29yaWdpbmFsLzEvMjAyNC0wOC0yN1QxMiUzQTMzJTNBNTcuNjQwNzkyJTJCMDAlM0EwMC8zNzIzOTI4MF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Круассаны, пироги, выпечка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/30745167-kruassan-delifrance-s-martsipanom-75-g-a54bf06",
+      "external_id": "30745167",
+      "name": "Круассан Delifrance с марципаном 75 г",
+      "price_line": "111,00 ₽ за 75 г · Заморозка",
+      "composition": "Пшеничная мука, вода, начинка 16% (сахар, миндаль 27%, вода, инвертный сахарный сироп, сухой яичный белок, спирт), сливочное масло 14%, сахар, миндальные украшения 3%, дрожжи, пшеничная клейковина, яйца, соль, эмульгатор: Е472е (эфиры глицерина, диацетилвинной и жирных кислот), средство обработки муки: Е300 (аскорбиновая кислота), фермент.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ приготовления": "Требуют приготовления",
+        "Начинка и добавки": "Марципан",
+        "Вид теста": "Слоеное",
+        "Режим хранения": "Замороженные",
+        "Вес": "75.0 г",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Круассан Delifrance с марципаном, 75 г - нежное и вкусное лакомство из мягкого слоеного теста, которое буквально тает во рту и придется по душе всем любителям сладкой выпечки. Оно обладает насыщенной, оригинальной начинкой и нежным ароматом, благодаря чему подарит хорошее настроение и зарядит энергией. Десерт может выступать в качестве легкого завтрака или быстрого перекуса в течение дня в дороге, на учебе или работе. Он быстро утоляет чувство голода и питает организм, повышает работоспособность, придает сил. Круассан идеально сочетается с чашкой горячего чая, кофе, какао, а также киселем, молоком, йогуртами, компотом, соками и т. д. Он станет настоящим украшением как повседневного, так и праздничного стола. Кондитерское изделие принято разрезать пополам на своей тарелке и съедать сначала первую половину, а затем вторую. Продукт поставляется в герметичной упаковке, сохраняющей свежесть в течение всего срока годности, исключающей заветривание, попадание влаги и преждевременную порчу. Его рекомендуется хранить в сухом, защищенном от прямых солнечных лучей месте. На этикетке размещена вся необходимая покупателю информация: о полном составе, энергетической ценности, дате изготовления.Чтобы хлеб дольше был свежим, стоит хранить его в хлебнице из дерева. При этом черный, а также белый хлеб друг от друга нужно раздельно держать – в разных бумажных пакетах. Хлеб не любит тепла и высокой влажности. Чтобы устранить влажность в хлебнице, просто положите в нее кубик сахара или оставьте там чуток соли в льняном мешочке. А чтобы выпечка дольше не теряла своего аппетитного аромата, в пакете, где она хранится, оставьте небольшой ломтик яблока. И еще один нехитрый совет: разрезайте хлеб посередине, а не с края, а затем просто соедините между собой две половинки. Хлеб не так быстро будет терять влагу, а значит, и дольше не будет черстветь. С момента своего создания во Франции, с 1978 года, Dlifrance занимается разработкой хлебобулочных, венских, кондитерских и пикантных изделий для предприятий общественного питания, пекарней и розничных торговых точек в 100 странах мира. 2 млрд изделий в год производит и продает компания Dlifrance по всему миру. Наши корни - в почве, зерне и французском ноу-хау в выпечке.",
+      "collections_line": "В подборках Вид упаковки: Без упаковкиВес, гр: 51 - 100Начинка и добавки: МарципанКалорийность на 100 гр, ккал: 301 - 400Вид теста: СлоеноеНачинка: СладкаяРежим хранения: В морозилкеБренд: Delifrance",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwNzQ1MTY3L29yaWdpbmFsLzEvMjAyNC0wMi0wMlQxNyUzQTIxJTNBMDAuMzc2MjQ0JTJCMDAlM0EwMC8zMDc0NTE2N18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Собственное производство"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/30745169-pletenka-delifrance-klenovyy-pekan-80-g",
+      "external_id": "30745169",
+      "name": "Плетенка Delifrance Кленовый пекан 80 г",
+      "price_line": "109,00 ₽ за 80 г",
+      "composition": "Мука пшеничная, растительный маргарин (негидрогенизированные пальмовые и рапсовые растительные жиры и масла, вода, соль, эмульгатор: Е471 (моно- и диглицериды жирных кислот), регулятор кислотности: Е330 (лимонная кислота)), начинка 21% (сироп глюкозы, сгущенное молоко, влагоудерживающий агент: E422 (глицерин), кленовый сироп 5%, сливочное масло, загустители: E401 (альгинат натрия), E440 (пектин), карамельный ароматизатор (сахар, вода), консервант: Е270 (молочная кислота), эмульгатор: Е471 (моно- и диглицериды жирных кислот), натуральный ароматизатор, вода, соль, регулятор кислотности: E333 (цитраты кальция)), вода, орехи пекан 6%, сахар, пшеничная клейковина, дрожжи, соль, эмульгаторы: Е322 (лецитин), E472e (эфиры глицерина, диацетилвинной и жирных кислот), вещество для обработки муки: Е300 (аскорбиновая кислота), Е920 (L-цистеин), ферментный препарат.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ приготовления": "Требуют приготовления",
+        "Начинка и добавки": "Кленовый сироп",
+        "Вид теста": "Слоеное",
+        "Режим хранения": "При комнатной температуре",
+        "Вес": "80.0 г",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Плетенка Delifrance кленовый пекан, 80г позволит побаловать себя и близких аппетитной домашней выпечкой, не затрачивая время и усилия на замешивание теста. Продукт представляет собой подготовленные к выпеканию замороженные полуфабрикаты: небольшие плетеные булочки-косички, изготовленные из нежного слоеного теста. Воздушная слойка обладает особенно изысканным и пикантным вкусом благодаря добавлению в состав сладкого кленового сиропа. Оригинальный вид выпечке придают украшающие ее сверху кусочки ореха пекан.",
+      "collections_line": "В подборках Бренд: DelifranceВид упаковки: Без упаковкиТип продукта: ПлетенкаКалорийность на 100 гр, ккал: 401 - 500Начинка: СладкаяРежим хранения: При комнатной температуреВид теста: СлоеноеВес, гр: 51 - 100Начинка и добавки: Кленовый сироп",
+      "reviews_summary": {
+        "rating_value": 1,
+        "review_count": 1,
+        "best_rating": 1,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Евгений",
+          "date": "2026-02-22",
+          "text": "Плетенка невкусная и непропеченая.Не рекомендую.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwNzQ1MTY5L29yaWdpbmFsLzEvMjAyNC0xMi0yNCUyMDEwJTNBMzUlM0E0NS40NjA5NTIlMkIwMCUzQTAwLzMwNzQ1MTY5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Круассаны, пироги, выпечка"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19309011-baget-pshenichnyy-polovinka-125-g-h-3-sht-0e7b2da",
+      "external_id": "19309011",
+      "name": "Багет пшеничный половинка 125 г х 3 шт",
+      "price_line": "74,70 ₽ за 125 г x 3",
+      "composition": "Мука пшеничная хлебопекарная высшего сорта, вода питьевая, масло сливочное, соль пищевая молотая, дрожжи прессованные хлебопекарные, чеснок сушеный, петрушка сушеная.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид муки": "Пшеничная",
+        "Вид теста": "Дрожжевое",
+        "Форма выпуска": "Половина",
+        "Вес": "125.0 г",
+        "Добавки": "Без добавок",
+        "Форма хлеба": "Багет",
+        "Количество в упаковке": "3 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Содержит злаковые компоненты содержащие клейковину (глютен), продукты переработки молока. Может содержать следы кунжута, семян тыквы, семян подсолнечника, семян льна.",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "2 сут"
+      },
+      "description": "Вкусное хлебобулочное изделие, которое сохраняет все свои свойства благодаря современной процедуре заморозки. Станет хорошим дополнением к завтраку, обеду или ужину. Можно смазывать сливочным маслом, использовать для создания различных бутербродов, подавать к супам и вторым блюдам. Традиционно этот французский хлеб отличается очень нежным мякишем и поджаренной корочкой. Сегодня достоверно неизвестно, из какой страны родом этот продукт. Однако особую популярность он приобрел во Франции, а затем распространился по всему миру.",
+      "collections_line": "В подборках Вид муки: ПшеничнаяВид упаковки: ПакетВид теста: ДрожжевоеВес, гр: 101 - 200Форма хлеба: БагетСемечки/хлопья: НетБренд: Без брендаТип продукта: ХлебКалорийность на 100 гр, ккал: 301 - 400",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2025-05-14",
+          "text": "В упаковке должно быть 3 шт.Мне привезли 1 шт,но сам хлебушек мягкий,свежий.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Людмила",
+          "date": "2024-10-03",
+          "text": "Хлеб чудесный, вкусный, мягкий, давно такого хлеба не ела!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Галина",
+          "date": "2023-09-08",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5MzA5MDExL29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTQ5JTNBMzIuOTIxODcxJTJCMDAlM0EwMC8xOTMwOTAxMV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Собственное производство"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

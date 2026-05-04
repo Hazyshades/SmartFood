@@ -1,0 +1,62 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "section": "Колбасы, сосиски, деликатесы",
+    "fetched_at": "2026-05-02T09:55:00.767480+00:00"
+  },
+  "summary": {
+    "categories": 6,
+    "items_by_category_sum": 47,
+    "unique_product_urls": 47
+  },
+  "categories": [
+    {
+      "name": "Колбасы",
+      "slug": "kolbasi",
+      "url": "https://kuper.ru/categories/kolbasi",
+      "file": "C:/github/0. Main/SmartFood/kuper_kolbasi-sosiski-delikatesi_section_details/kolbasi.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Сосиски, сардельки",
+      "slug": "sosiski-sardelki",
+      "url": "https://kuper.ru/categories/sosiski-sardelki",
+      "file": "C:/github/0. Main/SmartFood/kuper_kolbasi-sosiski-delikatesi_section_details/sosiski-sardelki.json",
+      "items": 47,
+      "done": true
+    },
+    {
+      "name": "Деликатесы, ветчина",
+      "slug": "vetchina-delikatesi",
+      "url": "https://kuper.ru/categories/vetchina-delikatesi",
+      "file": "C:/github/0. Main/SmartFood/kuper_kolbasi-sosiski-delikatesi_section_details/vetchina-delikatesi.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Паштеты, холодцы",
+      "slug": "pashteti-kholodtsi",
+      "url": "https://kuper.ru/categories/pashteti-kholodtsi",
+      "file": "C:/github/0. Main/SmartFood/kuper_kolbasi-sosiski-delikatesi_section_details/pashteti-kholodtsi.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Мясные снеки",
+      "slug": "sneki-myasnie",
+      "url": "https://kuper.ru/categories/sneki-myasnie",
+      "file": "C:/github/0. Main/SmartFood/kuper_kolbasi-sosiski-delikatesi_section_details/sneki-myasnie.json",
+      "items": 0,
+      "done": false
+    },
+    {
+      "name": "Собственное производство",
+      "slug": "sobstvennoe-proizvodstvo",
+      "url": "https://kuper.ru/categories/sobstvennoe-proizvodstvo",
+      "file": "C:/github/0. Main/SmartFood/kuper_kolbasi-sosiski-delikatesi_section_details/sobstvennoe-proizvodstvo.json",
+      "items": 0,
+      "done": false
+    }
+  ]
+}

@@ -1,0 +1,2000 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/fruktovie-yagodnie-konservi",
+    "fetched_at": "2026-05-02T21:10:46.831090+00:00"
+  },
+  "section": {
+    "slug": "ovoshchi-frukti",
+    "name": "Овощи, фрукты"
+  },
+  "category": {
+    "slug": "fruktovie-yagodnie-konservi",
+    "name": "Фруктовые, ягодные консервы",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Фруктовые, ягодные консервы"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/16068783-ananas-metro-chef-v-sirope-kol-tsami-560-g-bd5b4d4",
+      "external_id": "16068783",
+      "name": "Ананас Metro Chef в сиропе кольцами 560 г",
+      "price_text": "Цена за 1 шт.191,00 ₽",
+      "old_price_text": "Цена за 1 шт.191,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MDY4NzgzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0E1Ni44NDA2NDYlMkIwMCUzQTAwLzE2MDY4NzgzXzEuanBn.avif",
+      "card_text": "4,9\n29\nАнанас Metro Chef в сиропе кольцами 560 г\n560 г\nЦена за 1 шт.\n191,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/244866-limon-imbir-egorievskie-traditsii-droblenyy-s-saharom-200-g-7746405",
+      "external_id": "244866",
+      "name": "Лимон-имбирь Егорьевские традиции дробленый с сахаром 200 г",
+      "price_text": "Цена за 1 шт.88,90 ₽",
+      "old_price_text": "Цена за 1 шт.88,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NDg2Ni9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E0OCUzQTAxLjEyNjQwMiUyQjAwJTNBMDAvMjQ0ODY2XzEuanBn.avif",
+      "card_text": "5\nЛимон-имбирь Егорьевские традиции дробленый с сахаром 200 г\n200 г\nЦена за 1 шт.\n88,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/127178-persiki-metro-chef-polovinki-ochischennye-v-sirope-2-5-kg-eb5d41a",
+      "external_id": "127178",
+      "name": "Персики Metro Chef половинки очищенные в сиропе 2,5 кг",
+      "price_text": "Цена за 1 шт.719,00 ₽",
+      "old_price_text": "Цена за 1 шт.719,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNzE3OC9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTExJTNBMzAuMTg3Njk5JTJCMDAlM0EwMC8xMjcxNzhfMS5qcGc=.avif",
+      "card_text": "5\n10\nПерсики Metro Chef половинки очищенные в сиропе 2,5 кг\n2,5 кг\nЦена за 1 шт.\n719,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/270506-persiki-aro-polovinki-v-sirope-420-g-9f56c85",
+      "external_id": "270506",
+      "name": "Персики Aro половинки в сиропе 420 г",
+      "price_text": "Цена за 1 шт.125,00 ₽",
+      "old_price_text": "Цена за 1 шт.125,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MDUwNi9vcmlnaW5hbC8xLzIwMjUtMDItMjclMjAwOCUzQTU3JTNBMDguODEzMjc2JTJCMDAlM0EwMC8yNzA1MDZfMS5qcGc=.avif",
+      "card_text": "3,8\n10\nBMPL 10% от 3 шт\nПерсики Aro половинки в сиропе 420 г\n420 г\nЦена за 1 шт.\n125,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/270326-persiki-aro-polovinki-v-sirope-820-g-31ce975",
+      "external_id": "270326",
+      "name": "Персики Aro половинки в сиропе 820 г",
+      "price_text": "Цена за 1 шт.256,00 ₽",
+      "old_price_text": "Цена за 1 шт.256,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MDMyNi9vcmlnaW5hbC8xLzIwMjUtMDItMjclMjAxMCUzQTExJTNBNTYuODk0ODYyJTJCMDAlM0EwMC8yNzAzMjZfMS5qcGc=.avif",
+      "card_text": "4,3\n11\nBMPL 10% от 3 шт\nПерсики Aro половинки в сиропе 820 г\n820 г\nЦена за 1 шт.\n256,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24008939-lichi-metro-chef-tselye-v-legkom-sirope-580-ml-a57475c",
+      "external_id": "24008939",
+      "name": "Личи Metro Chef целые в легком сиропе 580 мл",
+      "price_text": "Цена за 1 шт.285,00 ₽",
+      "old_price_text": "Цена за 1 шт.285,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MDA4OTM5L29yaWdpbmFsLzEvMjAyNS0wMi0yNyUyMDA4JTNBNTUlM0EzNC40MzMwOTklMkIwMCUzQTAwLzI0MDA4OTM5XzEuanBn.avif",
+      "card_text": "мало оценок\n1\nЛичи Metro Chef целые в легком сиропе 580 мл\n580 г\nЦена за 1 шт.\n285,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1377751-mango-lyublyu-zhizn-pyure-430-g-306d88a",
+      "external_id": "1377751",
+      "name": "Манго Люблю жизнь пюре 430 г",
+      "price_text": "Цена за 1 шт.369,00 ₽",
+      "old_price_text": "Цена за 1 шт.369,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNzc3NTEvb3JpZ2luYWwvMS8yMDI0LTExLTEzJTIwMTUlM0E1MSUzQTA1LjU3ODM3MSUyQjAwJTNBMDAvMTM3Nzc1MV8xLmpwZw==.avif",
+      "card_text": "5\n12\nМанго Люблю жизнь пюре 430 г\n430 г\nЦена за 1 шт.\n369,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20512574-mandariny-metro-chef-tselye-pasterizovannye-v-sirope-425-g-9e5f0af",
+      "external_id": "20512574",
+      "name": "Мандарины Metro Chef целые пастеризованные в сиропе 425 г",
+      "price_text": "Цена за 1 шт.138,00 ₽",
+      "old_price_text": "Цена за 1 шт.138,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNTEyNTc0L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0EyNC45MjM2NzQlMkIwMCUzQTAwLzIwNTEyNTc0XzEuanBn.avif",
+      "card_text": "мало оценок\n2\nBMPL 10% от 3 шт\nМандарины Metro Chef целые пастеризованные в сиропе 425 г\n425 г\nЦена за 1 шт.\n138,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19561747-mango-metro-chef-lomtiki-v-sirope-425-ml-ed6bc16",
+      "external_id": "19561747",
+      "name": "Манго Metro Chef ломтики в сиропе 425 мл",
+      "price_text": "Цена за 1 шт.204,00 ₽",
+      "old_price_text": "Цена за 1 шт.204,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NTYxNzQ3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDYlM0E0Mi4xMTEyMDglMkIwMCUzQTAwLzE5NTYxNzQ3XzEuanBn.avif",
+      "card_text": "3\n6\nBMPL 10% от 3 шт\nМанго Metro Chef ломтики в сиропе 425 мл\n425 г\nЦена за 1 шт.\n204,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24298-persiki-green-ray-grecheskie-polovinki-v-legkom-sirope-850-g-a642fde",
+      "external_id": "24298",
+      "name": "Персики Green Ray греческие половинки в легком сиропе 850 г",
+      "price_text": "Цена за 1 шт.569,00 ₽",
+      "old_price_text": "Цена за 1 шт.569,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0Mjk4L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTMxJTNBNDQuNzExMTA1JTJCMDAlM0EwMC8yNDI5OF8xLmpwZw==.avif",
+      "card_text": "4,4\n4\nBMPL 11% от 3 шт\nПерсики Green Ray греческие половинки в легком сиропе 850 г\n850 г\nЦена за 1 шт.\n569,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/30275-ananasy-aro-kusochki-v-legkom-sirope-560-g-85d245d",
+      "external_id": "30275",
+      "name": "Ананасы ARO кусочки в легком сиропе 560 г",
+      "price_text": "Цена за 1 шт.189,00 ₽",
+      "old_price_text": "Цена за 1 шт.189,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwMjc1L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTIlM0EyNy43OTEzMzYlMkIwMCUzQTAwLzMwMjc1XzEuanBn.avif",
+      "card_text": "4,6\n8\nАнанасы ARO кусочки в легком сиропе 560 г\n560 г\nЦена за 1 шт.\n189,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/110852-persiki-lutik-polovinki-ochischennye-v-sirope-425-ml-b7f0d5e",
+      "external_id": "110852",
+      "name": "Персики Lutik половинки очищенные в сиропе 425 мл",
+      "price_text": "Цена без скидки за 1 шт.242,00 ₽Цена со скидкой за 1 шт.159,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.159,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMDg1Mi9vcmlnaW5hbC8xLzIwMjYtMDQtMTclMjAxOCUzQTE0JTNBMDEuMzkwNDUyJTJCMDAlM0EwMC8xMTA4NTJfMS5qcGc=.avif",
+      "card_text": "3,4\n9\nСкидка\n-34%\nПерсики Lutik половинки очищенные в сиропе 425 мл\n410 г\nЦена без скидки за 1 шт.\n242,00 ₽\nЦена со скидкой за 1 шт.\n159,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24289-vishnya-rioba-kokteyl-naya-v-sirope-560-g-84c2a86",
+      "external_id": "24289",
+      "name": "Вишня Rioba коктейльная в сиропе 560 г",
+      "price_text": "Цена за 1 шт.689,00 ₽",
+      "old_price_text": "Цена за 1 шт.689,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0Mjg5L29yaWdpbmFsLzEvMjAyNS0wMi0yNyUyMDA4JTNBNTclM0E1My41OTk5MzclMkIwMCUzQTAwLzI0Mjg5XzEuanBn.avif",
+      "card_text": "4,1\n6\nBMPL 10% от 3 шт\nВишня Rioba коктейльная в сиропе 560 г\n560 г\nЦена за 1 шт.\n689,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1521928-grushi-metro-chef-polovinki-v-sirope-410-g-73f0cec",
+      "external_id": "1521928",
+      "name": "Груши Metro Chef половинки в сиропе 410 г",
+      "price_text": "Цена за 1 шт.134,00 ₽",
+      "old_price_text": "Цена за 1 шт.134,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjE5Mjgvb3JpZ2luYWwvMS8yMDI1LTAyLTI1JTIwMTMlM0EwNiUzQTQxLjkxNzAyMyUyQjAwJTNBMDAvMTUyMTkyOF8xLmpwZw==.avif",
+      "card_text": "4,4\n4\nBMPL 10% от 3 шт\nГруши Metro Chef половинки в сиропе 410 г\n410 г\nЦена за 1 шт.\n134,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/135643-ananasy-aro-kol-tsa-v-legkom-sirope-3-1-kg-08f5e72",
+      "external_id": "135643",
+      "name": "Ананасы Aro кольца в легком сиропе 3,1 кг",
+      "price_text": "Цена за 1 шт.979,00 ₽",
+      "old_price_text": "Цена за 1 шт.979,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNTY0My9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTEwJTNBNDAuMTkzMjc0JTJCMDAlM0EwMC8xMzU2NDNfMS5qcGc=.avif",
+      "card_text": "мало оценок\n2\nАнанасы Aro кольца в легком сиропе 3,1 кг\n3,1 кг\nЦена за 1 шт.\n979,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1605470-vishnya-skatert-samobranka-s-kostochkoy-v-sladkom-sirope-720-ml-a0ae912",
+      "external_id": "1605470",
+      "name": "Вишня Скатерть-Самобранка с косточкой в сладком сиропе 720...",
+      "price_text": "Цена без скидки за 1 шт.369,00 ₽Цена со скидкой за 1 шт.319,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.319,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MDU0NzAvb3JpZ2luYWwvMS8yMDI2LTAzLTAyJTIwMTIlM0E1MSUzQTM2LjkwNTI2NSUyQjAwJTNBMDAvMTYwNTQ3MF8xLmpwZw==.avif",
+      "card_text": "5\n2\nСкидка\n-14%\nВишня Скатерть-Самобранка с косточкой в сладком сиропе 720...\n720 г\nЦена без скидки за 1 шт.\n369,00 ₽\nЦена со скидкой за 1 шт.\n319,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19523901-abrikosy-metro-chef-polovinki-v-sirope-820-g-69861ca",
+      "external_id": "19523901",
+      "name": "Абрикосы Metro Chef половинки в сиропе 820 г",
+      "price_text": "Цена за 1 шт.319,00 ₽",
+      "old_price_text": "Цена за 1 шт.319,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NTIzOTAxL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0E1OC42NzM1NTAlMkIwMCUzQTAwLzE5NTIzOTAxXzEuanBn.jpg",
+      "card_text": "3,2\n5\nBMPL 10% от 3 шт\nАбрикосы Metro Chef половинки в сиропе 820 г\n820 г\nЦена за 1 шт.\n319,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/244862-klyukva-egorievskie-traditsii-droblenaya-s-saharom-300-g-3332832",
+      "external_id": "244862",
+      "name": "Клюква Егорьевские традиции дробленая с сахаром 300 г",
+      "price_text": "Цена за 1 шт.193,00 ₽",
+      "old_price_text": "Цена за 1 шт.193,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NDg2Mi9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E0NyUzQTU5LjM1ODU0NyUyQjAwJTNBMDAvMjQ0ODYyXzEuanBn.jpg",
+      "card_text": "4,6\n6\nКлюква Егорьевские традиции дробленая с сахаром 300 г\n300 г\nЦена за 1 шт.\n193,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1593770-ananasy-lutik-kol-tsa-v-sirope-580-g-d9a2f8a",
+      "external_id": "1593770",
+      "name": "Ананасы Lutik кольца в сиропе 580 г",
+      "price_text": "Цена без скидки за 1 шт.319,00 ₽Цена со скидкой за 1 шт.249,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.249,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1OTM3NzAvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBNDklM0ExNi43MTM0NDklMkIwMCUzQTAwLzE1OTM3NzBfMS5qcGc=.jpg",
+      "card_text": "мало оценок\n1\nСкидка\n-22%\nАнанасы Lutik кольца в сиропе 580 г\n580 г\nЦена без скидки за 1 шт.\n319,00 ₽\nЦена со скидкой за 1 шт.\n249,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/32334984-mandariny-lutik-dol-kami-v-sirope-314-ml-475a6de",
+      "external_id": "32334984",
+      "name": "Мандарины Lutik дольками в сиропе 314 мл",
+      "price_text": "Цена без скидки за 1 шт.142,00 ₽Цена со скидкой за 1 шт.112,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.112,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMyMzM0OTg0L29yaWdpbmFsLzEvMjAyNC0xMi0wNCUyMDE1JTNBMDglM0E0OC42MDcwNTQlMkIwMCUzQTAwLzMyMzM0OTg0XzEuanBn.jpg",
+      "card_text": "мало оценок\n1\nСкидка\n-21%\nМандарины Lutik дольками в сиропе 314 мл\n314 г\nЦена без скидки за 1 шт.\n142,00 ₽\nЦена со скидкой за 1 шт.\n112,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/27936-ananasy-aro-kol-tsa-v-legkom-sirope-820-g-fdb26f2",
+      "external_id": "27936",
+      "name": "Ананасы ARO кольца в легком сиропе 820 г",
+      "price_text": "Цена за 1 шт.232,00 ₽",
+      "old_price_text": "Цена за 1 шт.232,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3OTM2L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0ExOC4zOTg1MjclMkIwMCUzQTAwLzI3OTM2XzEuanBn.jpg",
+      "card_text": "4,7\n10\nАнанасы ARO кольца в легком сиропе 820 г\n820 г\nЦена за 1 шт.\n232,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19614-ananasy-aro-kusochki-v-legkom-sirope-820-g-9d27b39",
+      "external_id": "19614",
+      "name": "Ананасы ARO кусочки в легком сиропе 820 г",
+      "price_text": "Цена за 1 шт.245,00 ₽",
+      "old_price_text": "Цена за 1 шт.245,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NjE0L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDUlM0E0NC44NTg5MzYlMkIwMCUzQTAwLzE5NjE0XzEuanBn.jpg",
+      "card_text": "4,9\n4\nАнанасы ARO кусочки в легком сиропе 820 г\n820 г\nЦена за 1 шт.\n245,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/16068783-ananas-metro-chef-v-sirope-kol-tsami-560-g-bd5b4d4",
+      "external_id": "16068783",
+      "name": "Ананас Metro Chef в сиропе кольцами 560 г",
+      "price_line": "191,00 ₽ за 560 г",
+      "composition": "Консервированные ананасы, вода, сахар, регуляторы кислотности: лимонная кислота.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Консервированные фрукты",
+        "Вид фруктов/ягод": "Ананас",
+        "Форма выпуска": "Кольца",
+        "Структура": "Без косточки",
+        "Вес": "560.0 г",
+        "Заливка": "Сироп",
+        "Способ консервации": "Стерилизованные",
+        "Объем": "560.0 мл",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от +2°С до +18°С",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: До 99Форма выпуска: КольцаСпособ консервации: СтерилизованныеОсобенности: Без ароматизаторовБренд: METRO ChefВид упаковки: Металлическая банкаВес, гр: 501 - 700Заливка: СиропВид фруктов, ягод: АнанасТип продукта: Консервированные фрукты",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 29,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Екатерина",
+          "date": "2026-02-14",
+          "text": "Самые вкусные ананасы, мягкие сочные и в меру сладкие",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Светлана",
+          "date": "2025-08-17",
+          "text": "Мягкий и в меру сладкий.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Машрабхон",
+          "date": "2024-05-13",
+          "text": "супер",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MDY4NzgzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0E1Ni44NDA2NDYlMkIwMCUzQTAwLzE2MDY4NzgzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Консервированные фрукты, компоты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/244866-limon-imbir-egorievskie-traditsii-droblenyy-s-saharom-200-g-7746405",
+      "external_id": "244866",
+      "name": "Лимон-имбирь Егорьевские традиции дробленый с сахаром 200 г",
+      "price_line": "92,90 ₽ за 200 г",
+      "composition": "Лимон, имбирь, сахар.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Консервированные фрукты",
+        "Вид фруктов/ягод": "Лимон",
+        "Форма выпуска": "Пюре",
+        "Вес": "200.0 г",
+        "Заливка": "Сироп",
+        "Способ консервации": "Стерилизованные",
+        "Объем": "200.0 мл",
+        "Вид упаковки": "Пластиковая банка",
+        "Условия хранения": "При температуре от -1°С до +6°С",
+        "Срок хранения": "2 мес",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре +4(±2)°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Лимон-Имбирь Егорьевские традиции Дробленый с сахаром — это вкусный, полезный продукт, который придется по душе всем. Продукт не подвергается термической обработке и сохраняет в своем составе максимум витаминов и полезных веществ, Ягоды дробленые с сахаром хорошая альтернатива варенью. Продукт можно добавлять в чай, компот, йогурт, творог, каши использовать в качестве начинки для пирожков, пирогов, тортов, блинов, сырников и т.д. Пользу этого продукта трудно переоценить, он благотворно влияет на защитную функцию организма, обладает антивирусным, бактерицидным и противогрибковым свойствами. Вся продукция компании Егорьевские традиции изготавливается из спелых и сочных плодов ягод, без добавления красителей и консервантов и проходит строгий контроль качества на всех этапах производственного цикла.",
+      "collections_line": "В подборках Бренд: Егорьевские традицииВид упаковки: Пластиковая банкаВид фруктов, ягод: ЛимонФорма выпуска: ПюреСпособ консервации: СтерилизованныеТип продукта: Консервированные фруктыКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 101 - 200Заливка: Сироп",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NDg2Ni9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E0OCUzQTAxLjEyNjQwMiUyQjAwJTNBMDAvMjQ0ODY2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Консервированные фрукты, компоты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/127178-persiki-metro-chef-polovinki-ochischennye-v-sirope-2-5-kg-eb5d41a",
+      "external_id": "127178",
+      "name": "Персики Metro Chef половинки очищенные в сиропе 2,5 кг",
+      "price_line": "719,00 ₽ за 2,5 кг",
+      "composition": "Персики, вода питьевая, сахар, регулятор кислотности (лимонная кислота).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Консервированные фрукты",
+        "Вид фруктов/ягод": "Персик",
+        "Форма выпуска": "Половинки",
+        "Структура": "Без косточки",
+        "Вес": "2.5 кг",
+        "Заливка": "Сироп",
+        "Способ консервации": "Стерилизованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре 0°С до +25°С",
+        "Срок хранения": "3 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Вес, гр: 2001 - 3000Вид фруктов, ягод: ПерсикТип продукта: Консервированные фруктыБренд: METRO ChefЗаливка: СиропФорма выпуска: ПоловинкиСпособ консервации: СтерилизованныеВид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: До 99",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 10,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Светлана",
+          "date": "2026-03-04",
+          "text": "Очень вкусные персики и в большом количесве😋",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Михаил",
+          "date": "2026-01-20",
+          "text": "Вкуснейшие персики.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2025-05-24",
+          "text": "Вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNzE3OC9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTExJTNBMzAuMTg3Njk5JTJCMDAlM0EwMC8xMjcxNzhfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Консервированные фрукты, компоты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/270506-persiki-aro-polovinki-v-sirope-420-g-9f56c85",
+      "external_id": "270506",
+      "name": "Персики Aro половинки в сиропе 420 г",
+      "price_line": "125,00 ₽ за 420 г",
+      "composition": "Персики, вода, сахар, регулятор кислотности - лимонная кислота.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Консервированные фрукты",
+        "Вид фруктов/ягод": "Персик",
+        "Форма выпуска": "Резаные",
+        "Структура": "Без косточки",
+        "Вес": "420.0 г",
+        "Заливка": "Сироп",
+        "Способ консервации": "Стерилизованные",
+        "Объем": "420.0 мл",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "2 г",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°C до +6°C",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Сладкие персики в сиропе Aro, нарезанные аккуратными половинками, — вкусное и полезное угощение. Их можно употреблять как самостоятельный десерт либо добавлять в каши, торты и пирожные или другие блюда и подавать к мороженому или сладкому творогу. Сироп тоже пригодится — на его основе можно делать компоты и прочие напитки, он подходит для приготовления десертов, например желе. Насыщенный сладкий вкус и приятный аромат персиков в сиропе не оставит равнодушными ни детей, ни взрослых.",
+      "collections_line": "В подборках Вид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: До 99Вес, гр: 401 - 500Вид фруктов, ягод: ПерсикЗаливка: СиропФорма выпуска: РезаныеСпособ консервации: СтерилизованныеТип продукта: Консервированные фруктыБренд: ARO",
+      "reviews_summary": {
+        "rating_value": 3.9,
+        "review_count": 11,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Светлана",
+          "date": "2026-04-29",
+          "text": "Персики вкусные, сироп не очень сладки",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2024-11-10",
+          "text": "Отличные персики, упругие, вкусные 🔥",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-15",
+          "text": "Неплохие персики. Иногда попадаются вообще классные. Иногда жесткие персики, но тоже не слишком уж плохие",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MDUwNi9vcmlnaW5hbC8xLzIwMjUtMDItMjclMjAwOCUzQTU3JTNBMDguODEzMjc2JTJCMDAlM0EwMC8yNzA1MDZfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Консервированные фрукты, компоты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/270326-persiki-aro-polovinki-v-sirope-820-g-31ce975",
+      "external_id": "270326",
+      "name": "Персики Aro половинки в сиропе 820 г",
+      "price_line": "248,00 ₽ за 820 г",
+      "composition": "Персики, вода, сахар, регулятор кислотности – лимонная кислота.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Консервированные фрукты",
+        "Вид фруктов/ягод": "Персик",
+        "Форма выпуска": "Половинки",
+        "Вес": "820.0 г",
+        "Заливка": "Сироп",
+        "Способ консервации": "Стерилизованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от 0°C до +25°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "3 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре +4(±2)°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Сладкие персики в сиропе Aro, нарезанные аккуратными половинками, — вкусное и полезное угощение. Их можно употреблять как самостоятельный десерт либо добавлять в каши, торты и пирожные или другие блюда и подавать к мороженому или сладкому творогу. Сироп тоже пригодится — на его основе можно делать компоты и прочие напитки, он подходит для приготовления десертов, например желе. Насыщенный сладкий вкус и приятный аромат персиков в сиропе не оставит равнодушными ни детей, ни взрослых.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: До 99Вес, гр: 701 - 1000Способ консервации: СтерилизованныеТип продукта: Консервированные фруктыБренд: AROВид упаковки: Металлическая банкаЗаливка: СиропВид фруктов, ягод: ПерсикФорма выпуска: Половинки",
+      "reviews_summary": {
+        "rating_value": 4.3,
+        "review_count": 11,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2025-01-05",
+          "text": "Вкусные персики, сироп умеренно сладкий.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-07",
+          "text": "Вкусные персики, нам понравились.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2024-05-04",
+          "text": "Вкуснотища! 👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MDMyNi9vcmlnaW5hbC8xLzIwMjUtMDItMjclMjAxMCUzQTExJTNBNTYuODk0ODYyJTJCMDAlM0EwMC8yNzAzMjZfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Консервированные фрукты, компоты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24008939-lichi-metro-chef-tselye-v-legkom-sirope-580-ml-a57475c",
+      "external_id": "24008939",
+      "name": "Личи Metro Chef целые в легком сиропе 580 мл",
+      "price_line": "293,00 ₽ за 580 г",
+      "composition": "Личи, вода, сахар, регулятор кислотности: лимонная кислота.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Консервированные ягоды",
+        "Вид фруктов/ягод": "Личи",
+        "Форма выпуска": "Целые",
+        "Вес": "580.0 г",
+        "Заливка": "Сироп",
+        "Способ консервации": "Пастеризованные",
+        "Объем": "580.0 мл",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от +15 до +30",
+        "Срок хранения": "3 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре +4(±2)°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Тип продукта: Консервированные ягодыБренд: METRO ChefВид упаковки: Металлическая банкаЗаливка: СиропФорма выпуска: ЦелыеКалорийность на 100 гр, ккал: До 99Вес, гр: 501 - 700Вид фруктов, ягод: ЛичиСпособ консервации: Пастеризованные",
+      "reviews_summary": {
+        "rating_value": 3,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Денис",
+          "date": "2023-11-23",
+          "text": "Качественный продукт. Личи не потеряли вкус, как это обычно бывает с другими консервированными ягодами и фруктами.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MDA4OTM5L29yaWdpbmFsLzEvMjAyNS0wMi0yNyUyMDA4JTNBNTUlM0EzNC40MzMwOTklMkIwMCUzQTAwLzI0MDA4OTM5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Консервированные фрукты, компоты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1377751-mango-lyublyu-zhizn-pyure-430-g-306d88a",
+      "external_id": "1377751",
+      "name": "Манго Люблю жизнь пюре 430 г",
+      "price_line": "359,00 ₽ за 430 г",
+      "composition": "100% натуральное спелое манго.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Консервированные фрукты",
+        "Вид фруктов/ягод": "Манго",
+        "Форма выпуска": "Пюре",
+        "Структура": "Без косточки",
+        "Вес": "430.0 г",
+        "Заливка": "В собственном соку",
+        "Способ консервации": "Стерилизованные",
+        "Объем": "430.0 мл",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от + 5 °С до + 30 °С и относительной влажности воздуха не более 75%.",
+        "Срок хранения": "3 г",
+        "Условия хранения 2": "После вскрытия переложить в закрытую тару и хранить в холодильнике.",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Основной деятельностью компании «ЭксИм Пасифик» является импорт в Российскую Федерацию продуктов и напитков из стран Юго-Восточной Азии, Китая и Японии, с последующей поставкой в рестораны, гостиницы, магазины.",
+      "collections_line": "В подборках Способ консервации: СтерилизованныеТип продукта: Консервированные фруктыВид упаковки: Металлическая банкаВес, гр: 401 - 500Заливка: В собственном сокуФорма выпуска: ПюреБренд: Люблю ЖизньКалорийность на 100 гр, ккал: До 99Вид фруктов, ягод: Манго",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 12,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2025-05-02",
+          "text": "Рецепт, для которого это манго подходит: банку манго смешать с 400 мл молока жирности больше 3% и с 2 граммами соли. Подавать выше комнатной температуры. Это получится одна или две порции в качестве ланча.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Максим",
+          "date": "2025-04-03",
+          "text": "Очень вкусное пюре. В один присест слопал пол банки.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Зоя",
+          "date": "2025-03-22",
+          "text": "Отличное пюре, очень ароматное и сладкое, без волокон",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNzc3NTEvb3JpZ2luYWwvMS8yMDI0LTExLTEzJTIwMTUlM0E1MSUzQTA1LjU3ODM3MSUyQjAwJTNBMDAvMTM3Nzc1MV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Консервированные фрукты, компоты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20512574-mandariny-metro-chef-tselye-pasterizovannye-v-sirope-425-g-9e5f0af",
+      "external_id": "20512574",
+      "name": "Мандарины Metro Chef целые пастеризованные в сиропе 425 г",
+      "price_line": "147,00 ₽ за 425 г",
+      "composition": "Вода, лимонная кислота, сахар, мандарин.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Консервированные фрукты",
+        "Вид фруктов/ягод": "Мандарин",
+        "Форма выпуска": "Целые",
+        "Структура": "Без косточки",
+        "Вес": "425.0 г",
+        "Заливка": "Сироп",
+        "Способ консервации": "Пастеризованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от +5°С до +20°С",
+        "Срок хранения": "3,0 г",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре 0°С до +6°С",
+        "Срок хранения 2": "2 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Заливка: СиропВид фруктов, ягод: МандаринБренд: METRO ChefВид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: До 99Вес, гр: 401 - 500Форма выпуска: ЦелыеСпособ консервации: ПастеризованныеТип продукта: Консервированные фрукты",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2024-11-10",
+          "text": "Отличная консервация, плотненькие дольки, не сильно сладкий сироп, лучше сразу брать большую банку т. к. в этой быстро заканчиваются 👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "ВЕРА",
+          "date": "2024-03-17",
+          "text": "Супер,жду когда появится,чтобы доставку сделать",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNTEyNTc0L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0EyNC45MjM2NzQlMkIwMCUzQTAwLzIwNTEyNTc0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Консервированные фрукты, компоты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19561747-mango-metro-chef-lomtiki-v-sirope-425-ml-ed6bc16",
+      "external_id": "19561747",
+      "name": "Манго Metro Chef ломтики в сиропе 425 мл",
+      "price_line": "208,00 ₽ за 425 г",
+      "composition": "Манго, вода питьевая, сахар, регулятор кислотности: лимонная кислота.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Консервированные фрукты",
+        "Вид фруктов/ягод": "Манго",
+        "Форма выпуска": "Резаные",
+        "Вес": "425.0 г",
+        "Заливка": "Сироп",
+        "Способ консервации": "Стерилизованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от +2°C до +6°C",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре 0°С до +6°С",
+        "Срок хранения 2": "2 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefКалорийность на 100 гр, ккал: До 99Вес, гр: 401 - 500Вид фруктов, ягод: МангоФорма выпуска: РезаныеСпособ консервации: СтерилизованныеВид упаковки: Металлическая банкаЗаливка: СиропТип продукта: Консервированные фрукты",
+      "reviews_summary": {
+        "rating_value": 3,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Сергей",
+          "date": "2025-09-20",
+          "text": "Вкус манго слабый",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Самойленко",
+          "date": "2023-12-29",
+          "text": "Очень кисло, текстура как пюре. Вкус никакой",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2023-05-25",
+          "text": "Отличный вкусный манго, длинными половинками, сладкий. Супер!!!!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NTYxNzQ3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDYlM0E0Mi4xMTEyMDglMkIwMCUzQTAwLzE5NTYxNzQ3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Консервированные фрукты, компоты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24298-persiki-green-ray-grecheskie-polovinki-v-legkom-sirope-850-g-a642fde",
+      "external_id": "24298",
+      "name": "Персики Green Ray греческие половинки в легком сиропе 850 г",
+      "price_line": "539,00 ₽ за 850 г",
+      "composition": "Персики свежие, вода питьевая, сахар.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Консервированные фрукты",
+        "Вид фруктов/ягод": "Персик",
+        "Форма выпуска": "Половинки",
+        "Структура": "Без косточки",
+        "Вес": "850.0 г",
+        "Заливка": "Сироп",
+        "Способ консервации": "Пастеризованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре 0°C до +25°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "3 г",
+        "Условия хранения 2": "После вскрытия хранить в холодильнике"
+      },
+      "description": "Сочные персики в сиропе Green Ray. Готовится продукт путем щадящей пастеризации. Такое решение позволяет по максимуму сохранить все полезные вещества и донести их до вашего стола. В его составе нет консервантов, красителей и ГМО продуктов. Упакован продукт в герметично закрытую металлическую банку, которая отлично справляется с защитой его вкусовых качеств и значительно продляет срок хранения. Персики одинаковы вкусны, как самостоятельный продукт и как компонент в составе десертов. Каждое блюдо с ним приобретает неповторимый южный колорит. С ним готовят не только сладкие десерты, но включают и в состав мясных блюд.",
+      "collections_line": "В подборках Вид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: До 99Заливка: СиропТип продукта: Консервированные фруктыБренд: Green RayВес, гр: 701 - 1000Вид фруктов, ягод: ПерсикФорма выпуска: ПоловинкиСпособ консервации: ПастеризованныеОсобенности: Без искусственных консервантов",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Софья",
+          "date": "2026-03-15",
+          "text": "На вкус совсем ничего общего с персиками, на аромат еще хуже. Пахнет забродившим морсом…",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-02-16",
+          "text": "Вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2024-12-21",
+          "text": "Вкус детства",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0Mjk4L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTMxJTNBNDQuNzExMTA1JTJCMDAlM0EwMC8yNDI5OF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Консервированные фрукты, компоты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/30275-ananasy-aro-kusochki-v-legkom-sirope-560-g-85d245d",
+      "external_id": "30275",
+      "name": "Ананасы ARO кусочки в легком сиропе 560 г",
+      "price_line": "182,00 ₽ за 560 г",
+      "composition": "Aнанас, вода, сахар, лимонная кислота.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Консервированные фрукты",
+        "Вид фруктов/ягод": "Ананас",
+        "Форма выпуска": "Резаные",
+        "Вес": "560.0 г",
+        "Заливка": "Сироп",
+        "Способ консервации": "Пастеризованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от +2°C до +25°C",
+        "Срок хранения": "2 г"
+      },
+      "description": "Aro Ананасы кусочки в легком сиропе 560г представляет собой натуральный продукт, который производится из свежих фруктов и концентрированного сахарного сиропа. Он отличается мягкостью, сочностью, ярко-выраженным вкусом с легкой кислинкой и приятным ароматом. В составе отсутствуют сахар, сахарозаменитель, фруктоза и глюкоза. Лакомство содержит большое количество витаминов, кальций и железо, полезных для организма человека. Его можно употреблять в натуральном виде или добавлять в разные блюда — салаты, холодные и горячие закуски. Консервированные ананасы могут выступать в качестве украшения к тортам, пирожным и другим кондитерским и хлебобулочным изделиям. Удобная форма нарезки экономит время и делает любое блюдо не только вкусным, но и аппетитным. Лакомство может прийтись по вкусу взрослым и детям. Выпускается в жестяной банке с ярким дизайном. ARO — это широкий ассортимент продовольственных и непродовольственных товаров базовой потребительской корзины. Продукция выпускается упаковке, удобной для конечного потребителя, а также в больших еще более экономных фасовках для профессиональных клиентов. В некоторых категориях непродовольственных товаров используется бренд Fairline.",
+      "collections_line": "В подборках Бренд: AROВид упаковки: Металлическая банкаФорма выпуска: РезаныеКалорийность на 100 гр, ккал: До 99Вес, гр: 501 - 700Заливка: СиропВид фруктов, ягод: АнанасСпособ консервации: ПастеризованныеТип продукта: Консервированные фрукты",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 8,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Дмитрий",
+          "date": "2026-01-06",
+          "text": "Не знаю что значит лёгкий сироп, но довольно сладкий. Сам ананас хороший, спелый",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Светлана",
+          "date": "2024-04-09",
+          "text": "Довольно мелко порезаны, но не в кашу, а как для салата. На вкус понравились. Банка полная. Понравились больше, чем кольцами. Потому, что здесь ананасов больше)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2024-03-28",
+          "text": "Отличные кусочки ананаса, ничем не отличается от более дорогого производителя. Кусочки в меру сладкие, и ни какого постороннего привкуса нет.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwMjc1L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTIlM0EyNy43OTEzMzYlMkIwMCUzQTAwLzMwMjc1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Консервированные фрукты, компоты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/110852-persiki-lutik-polovinki-ochischennye-v-sirope-425-ml-b7f0d5e",
+      "external_id": "110852",
+      "name": "Персики Lutik половинки очищенные в сиропе 425 мл",
+      "price_line": "159,00 ₽ за 410 г",
+      "composition": "Персики очищенные, сахарный сироп, регулятор кислотности – лимонная кислота.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Консервированные фрукты",
+        "Вид фруктов/ягод": "Персик",
+        "Форма выпуска": "Половинки",
+        "Структура": "Без косточки",
+        "Вес": "410.0 г",
+        "Заливка": "Сироп",
+        "Способ консервации": "Стерилизованные",
+        "Объем": "425.0 мл",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от 0°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "3 г"
+      },
+      "description": "Персики Lutik — это сочные половинки персиков очищенные от кожуры. Персики имеют сладко-кислый вкус. Они идеально подойдут для тех, кто хочет насладиться вкусом свежих фруктов в любое время года. Эти персики подойдут для десертов, например, для различных фруктовых салатов, сладких пирогов, коктейлей и других десертов.",
+      "collections_line": "В подборках Тип продукта: Консервированные фруктыВид упаковки: Металлическая банкаВес, гр: 401 - 500Бренд: LutikКалорийность на 100 гр, ккал: До 99Заливка: СиропВид фруктов, ягод: ПерсикФорма выпуска: ПоловинкиСпособ консервации: Стерилизованные",
+      "reviews_summary": {
+        "rating_value": 3.4,
+        "review_count": 9,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Александр",
+          "date": "2026-03-08",
+          "text": "В отличие от ананасов этого же производителя, практически не съедобны",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2025-04-12",
+          "text": "ОЧЕНЬ вкусные персики. Сочные, плотные, в банке не разваливаются, в меру сладкие, с кислинкой. В общем: то, что надо",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2023-11-30",
+          "text": "Боже, люди что с вами не так. 🥲🐱 хороший продукт, натуральные персики, я беременная и мне прям их и не хватало 😅. Очень вкусно.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMDg1Mi9vcmlnaW5hbC8xLzIwMjYtMDQtMTclMjAxOCUzQTE0JTNBMDEuMzkwNDUyJTJCMDAlM0EwMC8xMTA4NTJfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Консервированные фрукты, компоты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24289-vishnya-rioba-kokteyl-naya-v-sirope-560-g-84c2a86",
+      "external_id": "24289",
+      "name": "Вишня Rioba коктейльная в сиропе 560 г",
+      "price_line": "629,00 ₽ за 560 г",
+      "composition": "Вишня, вода, сахар, регулятор кислотности – лимонная кислота, ароматизатор искусственный вишневый, краситель Е129, консервант Е220.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Консервированные ягоды",
+        "Вид фруктов/ягод": "Вишня",
+        "Форма выпуска": "Целые",
+        "Структура": "С косточкой",
+        "Вес": "560.0 г",
+        "Заливка": "Сироп",
+        "Способ консервации": "Стерилизованные",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "При температуре от 0°C до +25°C",
+        "Срок хранения": "2,0 г"
+      },
+      "description": "Коктейльная вишня RIOBA, 560г — оригинальный консервированный продукт, изготовленный по традиционному рецепту из отборных ягод вишни. Не содержит генно-модифицированных компонентов и усилителей вкуса. Продукт отличается притягательным ароматом и неповторимым вкусом с нотками кислинки. В герметичной стеклянной банке отборные спелые вишенки, которые можно использовать для приготовления коктейлей или десертов, например, тортов и кексов. Они придадут блюду оригинальный и аппетитный вид.",
+      "collections_line": "В подборках Тип продукта: Консервированные ягодыВид упаковки: Стеклянная банкаЗаливка: СиропСпособ консервации: СтерилизованныеБренд: RiobaКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 501 - 700Вид фруктов, ягод: ВишняФорма выпуска: Целые",
+      "reviews_summary": {
+        "rating_value": 4.1,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2024-03-18",
+          "text": "Неплохая вишня для украшения торта или напитков По вкусу вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Альбина",
+          "date": "2023-08-27",
+          "text": "Очень вкусная штука",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2023-08-13",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0Mjg5L29yaWdpbmFsLzEvMjAyNS0wMi0yNyUyMDA4JTNBNTclM0E1My41OTk5MzclMkIwMCUzQTAwLzI0Mjg5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Консервированные фрукты, компоты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1521928-grushi-metro-chef-polovinki-v-sirope-410-g-73f0cec",
+      "external_id": "1521928",
+      "name": "Груши Metro Chef половинки в сиропе 410 г",
+      "price_line": "135,00 ₽ за 410 г",
+      "composition": "Груши, вода, сахар, регулятор кислотности - лимонная кислота.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Консервированные фрукты",
+        "Вид фруктов/ягод": "Груша",
+        "Форма выпуска": "Половинки",
+        "Структура": "Без косточки",
+        "Вес": "410.0 г",
+        "Заливка": "Сироп",
+        "Способ консервации": "Стерилизованные",
+        "Объем": "410.0 мл",
+        "Вид упаковки": "Газонаполненная упаковка",
+        "Условия хранения": "при температуре от 0°С до +25°С",
+        "Срок хранения": "3 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре +4(±2)°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: До 99Вес, гр: 401 - 500Способ консервации: СтерилизованныеБренд: METRO ChefВид упаковки: ГазонаполненнаяЗаливка: СиропВид фруктов, ягод: ГрушаФорма выпуска: ПоловинкиТип продукта: Консервированные фрукты",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Оля",
+          "date": "2025-02-09",
+          "text": "Нам не понравились груши. Какие-то бесвкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2024-11-10",
+          "text": "Отличная консервация, упругие груши, сироп не сильно сладкий, вкусные, всегда беру 👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Жанна",
+          "date": "2024-10-22",
+          "text": "Вкусные. Но мало. И сироп не очень на вкус",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjE5Mjgvb3JpZ2luYWwvMS8yMDI1LTAyLTI1JTIwMTMlM0EwNiUzQTQxLjkxNzAyMyUyQjAwJTNBMDAvMTUyMTkyOF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Консервированные фрукты, компоты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/135643-ananasy-aro-kol-tsa-v-legkom-sirope-3-1-kg-08f5e72",
+      "external_id": "135643",
+      "name": "Ананасы Aro кольца в легком сиропе 3,1 кг",
+      "price_line": "979,00 ₽ за 3,1 кг",
+      "composition": "Ананас, вода питьевая, сахар, регулятор кислотности (лимонная кислота).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Консервированные фрукты",
+        "Вид фруктов/ягод": "Ананас",
+        "Форма выпуска": "Резаные",
+        "Вес": "3.1 кг",
+        "Заливка": "Сироп",
+        "Способ консервации": "Стерилизованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "при температуре от 0°C до +25°С",
+        "Срок хранения": "3 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре +4(±2)°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Aro Ананасы колечки, 3100мл обладают ярко-выраженным вкусом с легкой кислинкой и приятным ароматом. Тропический фрукт содержит хорошо сбалансированный комплекс полезных веществ. Благодаря высокому содержанию витамина С в ярких плодах продукт при регулярном употреблении помогает лучше справляться с простудными заболеваниями. Присутствующий в составе фрукта калий улучшает доставку кислорода к клеткам мозга, что благотворно сказывается на состоянии нервной системы. Ананас способствует улучшению процесса пищеварения, что, в свою очередь, дает импульс метаболизму. Продукт продается в железной банке. Срок годности указан на упаковке. ARO — это широкий ассортимент продовольственных и непродовольственных товаров базовой потребительской корзины. Продукция выпускается упаковке, удобной для конечного потребителя, а также в больших еще более экономных фасовках для профессиональных клиентов.",
+      "collections_line": "В подборках Вид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: До 99Вес, гр: 3001 - 5000Заливка: СиропФорма выпуска: РезаныеВид фруктов, ягод: АнанасСпособ консервации: СтерилизованныеТип продукта: Консервированные фруктыБренд: ARO",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2024-02-09",
+          "text": "Вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александр",
+          "date": "2023-10-18",
+          "text": "Мне понравились, не слишком сладкие, в самы раз)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNTY0My9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTEwJTNBNDAuMTkzMjc0JTJCMDAlM0EwMC8xMzU2NDNfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Консервированные фрукты, компоты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1605470-vishnya-skatert-samobranka-s-kostochkoy-v-sladkom-sirope-720-ml-a0ae912",
+      "external_id": "1605470",
+      "name": "Вишня Скатерть-Самобранка с косточкой в сладком сиропе 720 мл",
+      "price_line": "359,00 ₽ за 720 г",
+      "composition": "вишня свежая, вода питьевая, сахар-песок",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Консервированные ягоды",
+        "Вид фруктов/ягод": "Вишня",
+        "Форма выпуска": "Целые",
+        "Структура": "С косточкой",
+        "Вес": "720.0 г",
+        "Заливка": "Сироп",
+        "Способ консервации": "Стерилизованные",
+        "Объем": "720.0 мл",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "При температуре от 0°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "2 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре +4 ±2 °С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Вишня в сладком сиропе в баночке — это вкусное и полезное лакомство, которое может использоваться как начинка для торта, съедобное украшение для десертов или просто как вкусная закуска. Все ягоды имеют нежную и вместе с тем упругую консистенцию, что говорит о высоком качестве исходного сырья и тщательном соблюдении технологий приготовления. Очень яркий, богатый аромат спелой вишни, слегка оттененный легкой кислинкой. В выразительном букете гармонично сочетаются сладость и свежесть. Вкус десерта яркий, натуральный, сбалансированный. У товара несколько производителей и стран производства.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: До 99Заливка: СиропВид фруктов, ягод: ВишняСпособ консервации: СтерилизованныеТип продукта: Консервированные ягодыБренд: Скатерть-СамобранкаВид упаковки: Стеклянная банкаВес, гр: 701 - 1000Форма выпуска: Целые",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Евгения",
+          "date": "2025-11-14",
+          "text": "Это вкусно, она как свежая только в прям как в собственном соке 😁обожаю",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Валерий",
+          "date": "2025-03-07",
+          "text": "Очень вкусная вишня в сиропе",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MDU0NzAvb3JpZ2luYWwvMS8yMDI2LTAzLTAyJTIwMTIlM0E1MSUzQTM2LjkwNTI2NSUyQjAwJTNBMDAvMTYwNTQ3MF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Консервированные фрукты, компоты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19523901-abrikosy-metro-chef-polovinki-v-sirope-820-g-69861ca",
+      "external_id": "19523901",
+      "name": "Абрикосы Metro Chef половинки в сиропе 820 г",
+      "price_line": "319,00 ₽ за 820 г",
+      "composition": "Вода, сахар, абрикос, регулятор кислотности лимонная кислота.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Консервированные фрукты",
+        "Вид фруктов/ягод": "Абрикос",
+        "Форма выпуска": "Половинки",
+        "Вес": "820.0 г",
+        "Заливка": "Сироп",
+        "Способ консервации": "Стерилизованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "3 мес"
+      },
+      "description": "Половинки свежих абрикосов от Metro Chef в сладком сиропе подходят для десертов, выпечки, а также в качестве самостоятельного блюда. Ароматные абрикосы подарят вам незабываемый вкус и частичку лета в любую погоду.",
+      "collections_line": "В подборках Вид упаковки: Металлическая банкаВес, гр: 701 - 1000Вид фруктов, ягод: АбрикосФорма выпуска: ПоловинкиСпособ консервации: СтерилизованныеТип продукта: Консервированные фруктыБренд: METRO ChefКалорийность на 100 гр, ккал: До 99Заливка: Сироп",
+      "reviews_summary": {
+        "rating_value": 3.2,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Екатерина",
+          "date": "2025-04-27",
+          "text": "Кислые, совершенно невкусные. А еще сделаны в Китае(((",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-02-24",
+          "text": "Невкусно. Как будто маринованные помидоры без кожицы. Уксус сильно чувствуется.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2024-11-10",
+          "text": "Абрикосы 🔥🔥🔥 Хрустящие с кислинкой, прям половинки одна к одной, без кожуры. Очень вкусные, удивлена прям таким отличным качеством 👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NTIzOTAxL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0E1OC42NzM1NTAlMkIwMCUzQTAwLzE5NTIzOTAxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Консервированные фрукты, компоты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/244862-klyukva-egorievskie-traditsii-droblenaya-s-saharom-300-g-3332832",
+      "external_id": "244862",
+      "name": "Клюква Егорьевские традиции дробленая с сахаром 300 г",
+      "price_line": "198,00 ₽ за 300 г",
+      "composition": "Клюква, саха.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Консервированные ягоды",
+        "Вид фруктов/ягод": "Клюква",
+        "Форма выпуска": "Пюре",
+        "Вес": "300.0 г",
+        "Заливка": "Сироп",
+        "Способ консервации": "Стерилизованные",
+        "Объем": "300.0 мл",
+        "Вид упаковки": "Пластиковая банка",
+        "Условия хранения": "При температуре от -1°С до +6°С",
+        "Срок хранения": "2 мес",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре +4(±2)°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Клюква Егорьевские традиции Дробленая с сахаром — это вкусный, полезный продукт, который придется по душе всем, кто любит сладкое и без ума от малины. Продукт не подвергается термической обработке и сохраняет в своем составе максимум витаминов и полезных веществ, Ягоды дробленые с сахаром хорошая альтернатива варенью. Продукт можно добавлять в чай, компот, йогурт, творог, каши использовать в качестве начинки для пирожков, пирогов, тортов, блинов, сырников и т.д. Пользу клюквы трудно переоценить: благодаря высокому содержанию витамина С, — отличное профилактическое средство, укрепляющее иммунитет и повышающее защитные функции организма. Вся продукция компании Егорьевские традиции изготавливается из спелых и сочных плодов ягод, без добавления красителей и консервантов и проходит строгий контроль качества на всех этапах производственного цикла.",
+      "collections_line": "В подборках Форма выпуска: ПюреВид фруктов, ягод: КлюкваСпособ консервации: СтерилизованныеТип продукта: Консервированные ягодыБренд: Егорьевские традицииВид упаковки: Пластиковая банкаКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 201 - 300Заливка: Сироп",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2025-01-14",
+          "text": "Вкусно. Можно было чуть меньше сахара добавить , но с творогом или мороженым очень вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Светлана",
+          "date": "2023-12-30",
+          "text": "Очень вкусная клюква, беру постоянно.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ростислав",
+          "date": "2023-12-27",
+          "text": "Ягоды свежие и вкусные, заказали ещё",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NDg2Mi9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E0NyUzQTU5LjM1ODU0NyUyQjAwJTNBMDAvMjQ0ODYyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Консервированные фрукты, компоты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1593770-ananasy-lutik-kol-tsa-v-sirope-580-g-d9a2f8a",
+      "external_id": "1593770",
+      "name": "Ананасы Lutik кольца в сиропе 580 г",
+      "price_line": "249,00 ₽ за 580 г",
+      "composition": "Ананас, сахарный сироп, регулятор кислотности – лимонная кислота.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Консервированные фрукты",
+        "Вид фруктов/ягод": "Ананас",
+        "Форма выпуска": "Резаные",
+        "Структура": "Без косточки",
+        "Вес": "580.0 г",
+        "Заливка": "Сироп",
+        "Способ консервации": "Стерилизованные",
+        "Объем": "580.0 мл",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре 0°C до +25°C",
+        "Срок хранения": "36 мес"
+      },
+      "description": "Использование самых современных технологий консервирования позволяет сохранить натуральный вкус продуктов и делает продукцию «Lutik» уникальным достоянием вашего домашнего погребка. Одна из основных задач бренда — продукция должна быть вкусной, питательной, полезной и экологически чистой.",
+      "collections_line": "В подборках Вес, гр: 501 - 700Заливка: СиропФорма выпуска: РезаныеСпособ консервации: СтерилизованныеВид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: До 99Вид фруктов, ягод: АнанасТип продукта: Консервированные фруктыБренд: Lutik",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Светлана",
+          "date": "2024-01-14",
+          "text": "Вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1OTM3NzAvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBNDklM0ExNi43MTM0NDklMkIwMCUzQTAwLzE1OTM3NzBfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Консервированные фрукты, компоты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/32334984-mandariny-lutik-dol-kami-v-sirope-314-ml-475a6de",
+      "external_id": "32334984",
+      "name": "Мандарины Lutik дольками в сиропе 314 мл",
+      "price_line": "112,00 ₽ за 314 г",
+      "composition": "Мандарины, вода, сахарный сироп, регулятор кислотности – лимонная кислота.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Консервированные фрукты",
+        "Вид фруктов/ягод": "Мандарин",
+        "Форма выпуска": "Половинки",
+        "Структура": "Без косточки",
+        "Вес": "314.0 г",
+        "Заливка": "Сироп",
+        "Способ консервации": "Стерилизованные",
+        "Объем": "314.0 мл",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от 0°C до +25°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "3 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре +4(±2)°С",
+        "Срок хранения 2": "5 сут"
+      },
+      "description": "Сочный и сладкие кусочки мандарина можно использовать круглый год для приготовления десертов или экзотических салатов. Каждая долька наполнена солнечным и сладким вкусом вечного лета. Консервированные мандарины богаты минералами, такими как витамин С, углеводы, каротин, белок, витамин В, витамин Е, кислоты, пищевые волокна, кальций, железо и цинк. Консервированные мандарины полезны для человека, так как содержат кислоты, которые могут повышать аппетит и способствовать усвоению организмом питательных веществ; содержат витамин С, который обладает антиоксидантной активностью, может замедлить старение кожи; содержат пектин и пищевые волокна, которые могут способствовать работе желудка. Мандарины дольки в сиропе станут идеальным дополнением широкого ассортимента блюд: фруктовые салаты и десерты, выпечка, горячие и холодные салаты, горячие блюда, коктейли. Прекрасно подходят людям соблюдающим правильное и здоровое питание, веганам, вегетарианцам, а также подходит для постных рецептов. Это спелые, тщательно отобранные фрукты, очищенные от кожуры, нарезанные и залитые концентрированным сахарным сиропом. Их можно использовать круглый год для приготовления десертов или экзотических салатов или как самостоятельное блюдо.",
+      "collections_line": "В подборках Бренд: LutikКалорийность на 100 гр, ккал: До 99Заливка: СиропФорма выпуска: ПоловинкиТип продукта: Консервированные фруктыВид упаковки: Металлическая банкаВес, гр: 301 - 400Вид фруктов, ягод: МандаринСпособ консервации: Стерилизованные",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMyMzM0OTg0L29yaWdpbmFsLzEvMjAyNC0xMi0wNCUyMDE1JTNBMDglM0E0OC42MDcwNTQlMkIwMCUzQTAwLzMyMzM0OTg0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Консервированные фрукты, компоты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/27936-ananasy-aro-kol-tsa-v-legkom-sirope-820-g-fdb26f2",
+      "external_id": "27936",
+      "name": "Ананасы ARO кольца в легком сиропе 820 г",
+      "price_line": "237,00 ₽ за 820 г",
+      "composition": "Aнанас, вода, сахар, регулятор кислотности, лимонная кислота.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Консервированные фрукты",
+        "Вид фруктов/ягод": "Ананас",
+        "Форма выпуска": "Резаные",
+        "Вес": "820.0 г",
+        "Заливка": "Сироп",
+        "Способ консервации": "Пастеризованные",
+        "Объем": "850.0 мл",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре 0°C до +25°C",
+        "Срок хранения": "3 г"
+      },
+      "description": "Aro Ананасы кольца в легком сиропе, 820 г представляет собой натуральный продукт, который производится из свежих фруктов и концентрированного сахарного сиропа. Он отличается мягкостью, сочностью, ярко-выраженным вкусом с легкой кислинкой и приятным ароматом. В составе отсутствуют сахар, сахарозаменитель, фруктоза и глюкоза. Лакомство содержит большое количество витаминов, кальций и железо, полезных для организма человека. Его можно употреблять в натуральном виде или добавлять в разные блюда — салаты, холодные и горячие закуски. Консервированные ананасы могут выступать в качестве украшения к тортам, пирожным и другим кондитерским и хлебобулочным изделиям. Удобная форма нарезки экономит время и делает любое блюдо не только вкусным, но и аппетитным. Лакомство может прийтись по вкусу взрослым и детям. Выпускается в жестяной банке с ярким дизайном. ARO — это широкий ассортимент продовольственных и непродовольственных товаров базовой потребительской корзины. Продукция выпускается упаковке, удобной для конечного потребителя, а также в больших еще более экономных фасовках для профессиональных клиентов. В некоторых категориях непродовольственных товаров используется бренд Fairline.",
+      "collections_line": "В подборках Бренд: AROВид фруктов, ягод: АнанасФорма выпуска: РезаныеСпособ консервации: ПастеризованныеТип продукта: Консервированные фруктыВид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: До 99Вес, гр: 701 - 1000Заливка: Сироп",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 10,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2026-01-01",
+          "text": "Вкусняшка",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Давид",
+          "date": "2024-04-14",
+          "text": "Вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2024-01-07",
+          "text": "Мне ананасы понравились, в меру сладкие, все ровные красивые кружочки, никаких сердцевин, как писали, нет",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3OTM2L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0ExOC4zOTg1MjclMkIwMCUzQTAwLzI3OTM2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Консервированные фрукты, компоты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19614-ananasy-aro-kusochki-v-legkom-sirope-820-g-9d27b39",
+      "external_id": "19614",
+      "name": "Ананасы ARO кусочки в легком сиропе 820 г",
+      "price_line": "252,00 ₽ за 820 г",
+      "composition": "Ананас, вода, сахар, лимонная кислота.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Консервированные фрукты",
+        "Вид фруктов/ягод": "Ананас",
+        "Форма выпуска": "Резаные",
+        "Вес": "820.0 г",
+        "Заливка": "Сироп",
+        "Способ консервации": "Моченые",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от +2°C до +25°C",
+        "Срок хранения": "3 г"
+      },
+      "description": "Aro Ананасы кусочки в сиропе, 820 г представляет собой натуральный продукт, который производится из свежих фруктов и концентрированного сахарного сиропа. Он отличается мягкостью, сочностью, ярко-выраженным вкусом с легкой кислинкой и приятным ароматом. В составе отсутствуют сахар, сахарозаменитель, фруктоза и глюкоза. Лакомство содержит большое количество витаминов, кальций и железо, полезных для организма человека. Его можно употреблять в натуральном виде или добавлять в разные блюда — салаты, холодные и горячие закуски. Консервированные ананасы могут выступать в качестве украшения к тортам, пирожным и другим кондитерским и хлебобулочным изделиям. Удобная форма нарезки экономит время и делает любое блюдо не только вкусным, но и аппетитным. Лакомство может прийтись по вкусу взрослым и детям. Выпускается в жестяной банке с ярким дизайном. ARO — это широкий ассортимент продовольственных и непродовольственных товаров базовой потребительской корзины. Продукция выпускается упаковке, удобной для конечного потребителя, а также в больших еще более экономных фасовках для профессиональных клиентов. В некоторых категориях непродовольственных товаров используется бренд Fairline.",
+      "collections_line": "В подборках Форма выпуска: РезаныеСпособ консервации: МоченыеКалорийность на 100 гр, ккал: До 99Заливка: СиропВид фруктов, ягод: АнанасТип продукта: Консервированные фруктыБренд: AROВид упаковки: Металлическая банкаВес, гр: 701 - 1000",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2024-06-21",
+          "text": "Ананасы вкусные , только вот до конца срока годности осталось три недели, поэтому и скидка 50%, впрок не купишь.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2024-01-27",
+          "text": "Хороши в блюдах, где не нужны красивые куски, в этой банке периодически попадаются какие-то ошметки не симпатичные. На вкус отличные, рекомендую.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2023-10-29",
+          "text": "Вкусные кумочки ананаса, сироп не приторный.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NjE0L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDUlM0E0NC44NTg5MzYlMkIwMCUzQTAwLzE5NjE0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Консервированные фрукты, компоты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

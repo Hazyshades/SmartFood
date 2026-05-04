@@ -1,0 +1,46 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "manifest": "C:/github/0. Main/SmartFood/kuper_section_jobs/manifest.json",
+    "fetched_at": "2026-05-02T11:59:23.119681+00:00"
+  },
+  "summary": {
+    "sections": 3,
+    "done_sections": 2,
+    "categories_total": 21,
+    "done_categories": 19,
+    "unique_product_urls_sum": 1424
+  },
+  "sections": [
+    {
+      "section_name": "Овощи, фрукты",
+      "section_slug": "ovoshchi-frukti",
+      "categories_count": 8,
+      "done_categories": 8,
+      "done": true,
+      "output_dir": "C:/github/0. Main/SmartFood/kuper_ovoshchi-frukti_section_details",
+      "progress_md": "C:/github/0. Main/SmartFood/kuper_ovoshchi-frukti_section_details_progress.md",
+      "unique_product_urls": 159
+    },
+    {
+      "section_name": "Орехи, сухофрукты, семечки",
+      "section_slug": "orekhi-sukhofrukti-semechki",
+      "categories_count": 4,
+      "done_categories": 4,
+      "done": true,
+      "output_dir": "C:/github/0. Main/SmartFood/kuper_orekhi-sukhofrukti-semechki_section_details",
+      "progress_md": "C:/github/0. Main/SmartFood/kuper_orekhi-sukhofrukti-semechki_section_details_progress.md",
+      "unique_product_urls": 73
+    },
+    {
+      "section_name": "Сладости",
+      "section_slug": "sladosti",
+      "categories_count": 9,
+      "done_categories": 7,
+      "done": false,
+      "output_dir": "C:/github/0. Main/SmartFood/kuper_sladosti_section_details",
+      "progress_md": "C:/github/0. Main/SmartFood/kuper_sladosti_section_details_progress.md",
+      "unique_product_urls": 1192
+    }
+  ]
+}

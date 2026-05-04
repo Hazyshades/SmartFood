@@ -1,0 +1,1857 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/khlopya-myusli-kashi",
+    "fetched_at": "2026-05-04T10:11:58.434869+00:00"
+  },
+  "section": {
+    "slug": "bakaleya",
+    "name": "Макароны, крупы, мука"
+  },
+  "category": {
+    "slug": "khlopya-myusli-kashi",
+    "name": "Хлопья, мюсли, каши",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Макароны, крупы, мука",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Хлопья, мюсли, каши"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/26316388-hlop-ya-russkiy-produkt-gerkules-traditsionnyy-ovsyanye-500-g-bb2901b",
+      "external_id": "26316388",
+      "name": "Хлопья Русский Продукт Геркулес традиционный овсяные 500 г",
+      "price_text": "Цена за 1 шт.90,90 ₽",
+      "old_price_text": "Цена за 1 шт.90,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2MzE2Mzg4L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNSUzQTQyJTNBNDEuMzg5MzMzJTJCMDAlM0EwMC8yNjMxNjM4OF8xLmpwZw==.avif",
+      "card_text": "4,9\n8\nХлопья Русский Продукт Геркулес традиционный овсяные 500 г\n500 г\nЦена за 1 шт.\n90,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/59635-kasha-russkiy-produkt-monastyrskiy-gerkules-500-g-83455e9",
+      "external_id": "59635",
+      "name": "Каша Русский Продукт Монастырский геркулес 500 гБез сахара",
+      "price_text": "Цена за 1 шт.90,90 ₽",
+      "old_price_text": "Цена за 1 шт.90,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU5NjM1L29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDE1JTNBNTMlM0EwOC41OTQ1MTMlMkIwMCUzQTAwLzU5NjM1XzEuanBn.avif",
+      "card_text": "4,8\n25\nКаша Русский Продукт Монастырский геркулес 500 г\nБез сахара\n500 г\nЦена за 1 шт.\n90,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/11042-hlop-ya-nordic-grechnevye-550-g-3f890e0",
+      "external_id": "11042",
+      "name": "Хлопья Nordic гречневые 550 гБез сахара",
+      "price_text": "Цена за 1 шт.205,00 ₽",
+      "old_price_text": "Цена за 1 шт.205,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMDQyL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA4JTNBNTAlM0ExMy44MDIxMjIlMkIwMCUzQTAwLzExMDQyXzEuanBn.avif",
+      "card_text": "4,7\n5\nХлопья Nordic гречневые 550 г\nБез сахара\n550 г\nЦена за 1 шт.\n205,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/11040-kasha-nordic-ovsyanaya-500-g-7af81fe",
+      "external_id": "11040",
+      "name": "Каша Nordic овсяная 500 гБез сахара",
+      "price_text": "Цена за 1 шт.262,00 ₽",
+      "old_price_text": "Цена за 1 шт.262,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMDQwL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA4JTNBNTUlM0EwMy4yNjEwNjYlMkIwMCUzQTAwLzExMDQwXzEuanBn.avif",
+      "card_text": "4,3\n13\nBMPL 5% от 3 шт\nКаша Nordic овсяная 500 г\nБез сахара\n500 г\nЦена за 1 шт.\n262,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/89220-hlop-ya-mistral-gerkules-altayskiy-400-g",
+      "external_id": "89220",
+      "name": "Хлопья Мистраль Геркулес Алтайский 400 г",
+      "price_text": "Цена без скидки за 1 шт.105,00 ₽Цена со скидкой за 1 шт.80,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.80,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg5MjIwL29yaWdpbmFsLzEvMjAyNi0wNC0yNyUyMDE4JTNBMTIlM0EwMS44MjIwNDIlMkIwMCUzQTAwLzg5MjIwXzEuanBn.avif",
+      "card_text": "Скидка\n-23%\nХлопья Мистраль Геркулес Алтайский 400 г\n400 г\nЦена без скидки за 1 шт.\n105,00 ₽\nЦена со скидкой за 1 шт.\n80,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1387650-hlop-ya-nordic-pshennye-500-g-4a91cdd",
+      "external_id": "1387650",
+      "name": "Хлопья Nordic пшенные 500 г",
+      "price_text": "Цена за 1 шт.189,00 ₽",
+      "old_price_text": "Цена за 1 шт.189,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzODc2NTAvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBMzQlM0EzMy4yNjc3MTIlMkIwMCUzQTAwLzEzODc2NTBfMS5qcGc=.avif",
+      "card_text": "4,2\n7\nХлопья Nordic пшенные 500 г\n500 г\nЦена за 1 шт.\n189,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1399081-hlop-ya-russkiy-produkt-gerkules-ovsyanye-bystrogo-prigotovleniya-420-g",
+      "external_id": "1399081",
+      "name": "Хлопья Русский Продукт Геркулес овсяные быстрого...",
+      "price_text": "Цена за 1 шт.107,00 ₽",
+      "old_price_text": "Цена за 1 шт.107,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzOTkwODEvb3JpZ2luYWwvMS8yMDI2LTA0LTE3JTIwMTglM0ExMyUzQTE1LjYyNjAwNSUyQjAwJTNBMDAvMTM5OTA4MV8xLmpwZw==.avif",
+      "card_text": "5\nХлопья Русский Продукт Геркулес овсяные быстрого...\n420 г\nЦена за 1 шт.\n107,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/62621-hlop-ya-russkiy-produkt-gerkules-nezhnyy-ovsyanye-450-g",
+      "external_id": "62621",
+      "name": "Хлопья Русский Продукт Геркулес Нежный овсяные 450 гБез сахара",
+      "price_text": "Цена за 1 шт.105,00 ₽",
+      "old_price_text": "Цена за 1 шт.105,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzYyNjIxL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTMyJTNBNDQuNTY3NjEzJTJCMDAlM0EwMC82MjYyMV8xLmpwZw==.avif",
+      "card_text": "4,5\n6\nХлопья Русский Продукт Геркулес Нежный овсяные 450 г\nБез сахара\n450 г\nЦена за 1 шт.\n105,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20561299-hlop-ya-nordic-gerkules-ovsyanye-500-g",
+      "external_id": "20561299",
+      "name": "Хлопья Nordic Геркулес овсяные 500 г",
+      "price_text": "Цена за 1 шт.262,00 ₽",
+      "old_price_text": "Цена за 1 шт.262,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNTYxMjk5L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTU0JTNBMDIuMTI4NzY2JTJCMDAlM0EwMC8yMDU2MTI5OV8xLmpwZw==.avif",
+      "card_text": "4,4\n5\nBMPL 5% от 3 шт\nХлопья Nordic Геркулес овсяные 500 г\n500 г\nЦена за 1 шт.\n262,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/47574385-hlop-ya-extrasi-kukuruznye-s-myodom-i-koritsey-250-g-a1c3576",
+      "external_id": "47574385",
+      "name": "Хлопья ExtraSi кукурузные с мёдом и корицей 250 г",
+      "price_text": "Цена без скидки за 1 шт.389,00 ₽Цена со скидкой за 1 шт.225,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.225,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3NTc0Mzg1L29yaWdpbmFsLzEvMjAyNS0wOC0yMCUyMDEwJTNBMjklM0EwMS43MzIyODglMkIwMCUzQTAwLzQ3NTc0Mzg1XzEuanBn.avif",
+      "card_text": "мало оценок\nСкидка\n-42%\nХлопья ExtraSi кукурузные с мёдом и корицей 250 г\n250 г\nЦена без скидки за 1 шт.\n389,00 ₽\nЦена со скидкой за 1 шт.\n225,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/34456861-hlop-ya-nordic-kukuruznye-400-g",
+      "external_id": "34456861",
+      "name": "Хлопья Nordic кукурузные 400 г",
+      "price_text": "Цена за 1 шт.142,00 ₽",
+      "old_price_text": "Цена за 1 шт.142,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0NDU2ODYxL29yaWdpbmFsLzEvMjAyNS0wOS0yMiUyMDA5JTNBMDQlM0ExMC44MTk5NjIlMkIwMCUzQTAwLzM0NDU2ODYxXzEuanBn.avif",
+      "card_text": "мало оценок\n1\nХлопья Nordic кукурузные 400 г\n400 г\nЦена за 1 шт.\n142,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/43032-hlop-ya-klinskie-ekstra-ovsyanye-bystrogo-prigotovleniya-1-kg",
+      "external_id": "43032",
+      "name": "Хлопья Клинские Экстра овсяные быстрого приготовления 1 кгБез сахара",
+      "price_text": "Цена за 1 шт.212,00 ₽",
+      "old_price_text": "Цена за 1 шт.212,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQzMDMyL29yaWdpbmFsLzEvMjAyNS0wNC0xMCUyMDE1JTNBMzElM0EwNi4zNzg3NzAlMkIwMCUzQTAwLzQzMDMyXzEuanBn.avif",
+      "card_text": "5\n9\nХлопья Клинские Экстра овсяные быстрого приготовления 1 кг\nБез сахара\n1 кг\nЦена за 1 шт.\n212,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/26711-myusli-ogo-zapechennye-s-orehom-350-g",
+      "external_id": "26711",
+      "name": "Мюсли Ого! запеченные с орехом 350 г",
+      "price_text": "Цена за 1 шт.167,00 ₽",
+      "old_price_text": "Цена за 1 шт.167,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2NzExL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDklM0ExNS4wMDg2NjQlMkIwMCUzQTAwLzI2NzExXzEuanBn.jpg",
+      "card_text": "5\n4\nМюсли Ого! запеченные с орехом 350 г\n350 г\nЦена за 1 шт.\n167,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/89820-hlop-ya-mistral-grechnevye-400-g-34f1385",
+      "external_id": "89820",
+      "name": "Хлопья Мистраль гречневые 400 гБез сахара",
+      "price_text": "Цена без скидки за 1 шт.158,00 ₽Цена со скидкой за 1 шт.114,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.114,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg5ODIwL29yaWdpbmFsLzEvMjAyNi0wNC0yNyUyMDE4JTNBMTElM0ExOC4zNDgwNDUlMkIwMCUzQTAwLzg5ODIwXzEuanBn.jpg",
+      "card_text": "5\n5\nСкидка\n-28%\nХлопья Мистраль гречневые 400 г\nБез сахара\n400 г\nЦена без скидки за 1 шт.\n158,00 ₽\nЦена со скидкой за 1 шт.\n114,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/321426-myusli-matti-mul-tizlakovye-hrustyaschie-granola-s-ezhevikoy-i-malinoy-250-g-dd098d4",
+      "external_id": "321426",
+      "name": "Мюсли Matti мультизлаковые хрустящие гранола с ежевикой и...",
+      "price_text": "Цена за 1 шт.131,00 ₽",
+      "old_price_text": "Цена за 1 шт.131,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMyMTQyNi9vcmlnaW5hbC8xLzIwMjUtMDktMTAlMjAxNSUzQTE1JTNBNDguODA5ODcxJTJCMDAlM0EwMC8zMjE0MjZfMS5qcGc=.jpg",
+      "card_text": "5\nМюсли Matti мультизлаковые хрустящие гранола с ежевикой и...\n250 г\nЦена за 1 шт.\n131,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/34598550-hlop-ya-aro-gerkules-ovsyanye-400-g",
+      "external_id": "34598550",
+      "name": "Хлопья ARO Геркулес овсяные 400 г",
+      "price_text": "Цена за 1 шт.27,90 ₽",
+      "old_price_text": "Цена за 1 шт.27,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0NTk4NTUwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0EzMC45MTMyMzklMkIwMCUzQTAwLzM0NTk4NTUwXzEuanBn.jpg",
+      "card_text": "2,3\n3\nХлопья ARO Геркулес овсяные 400 г\n400 г\nЦена за 1 шт.\n27,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20269360-suhoy-zavtrak-shariki-hrutka-mul-tizlakovyy-s-shokoladom-650-g-c47c50d",
+      "external_id": "20269360",
+      "name": "Сухой завтрак шарики Хрутка мультизлаковый с шоколадом 650 г",
+      "price_text": "Цена без скидки за 1 шт.339,00 ₽Цена со скидкой за 1 шт.264,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.264,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMjY5MzYwL29yaWdpbmFsLzEvMjAyNS0xMi0xOSUyMDA3JTNBNDIlM0EwMS43MDU1ODUlMkIwMCUzQTAwLzIwMjY5MzYwXzEuanBn.jpg",
+      "card_text": "мало оценок\n1\nСкидка\n-22%\nСухой завтрак шарики Хрутка мультизлаковый с шоколадом 650 г\n650 г\nЦена без скидки за 1 шт.\n339,00 ₽\nЦена со скидкой за 1 шт.\n264,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/258305-hlop-ya-ovsyanye-myllyn-paras-bystrogo-prigotovleniya-500-g",
+      "external_id": "258305",
+      "name": "Хлопья овсяные Myllyn Paras быстрого приготовления 500 г",
+      "price_text": "Цена без скидки за 1 шт.125,00 ₽Цена со скидкой за 1 шт.109,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.109,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1ODMwNS9vcmlnaW5hbC8xLzIwMjUtMDYtMDMlMjAwOCUzQTI3JTNBMDYuNzY2ODk3JTJCMDAlM0EwMC8yNTgzMDVfMS5qcGc=.jpg",
+      "card_text": "5\n3\nСкидка\n-13%\nХлопья овсяные Myllyn Paras быстрого приготовления 500 г\n500 г\nЦена без скидки за 1 шт.\n125,00 ₽\nЦена со скидкой за 1 шт.\n109,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/23016164-hlop-ya-nordic-ovsyanye-krupnye-bez-glyutena-500-g",
+      "external_id": "23016164",
+      "name": "Хлопья Nordic овсяные крупные без глютена 500 гБез глютена",
+      "price_text": "Цена за 1 шт.293,00 ₽",
+      "old_price_text": "Цена за 1 шт.293,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzMDE2MTY0L29yaWdpbmFsLzEvMjAyNS0xMC0zMCUyMDE0JTNBNDQlM0E0OC4wNjc3NDElMkIwMCUzQTAwLzIzMDE2MTY0XzEuanBn.jpg",
+      "card_text": "4,5\n6\nХлопья Nordic овсяные крупные без глютена 500 г\nБез глютена\n500 г\nЦена за 1 шт.\n293,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/11038-kasha-nestle-bystrov-ovsyanaya-assorti-klubnika-persik-chernika-40-g-h-6-sht-61ac641",
+      "external_id": "11038",
+      "name": "Каша Nestle Быстров овсяная ассорти клубника-персик-черника...",
+      "price_text": "Цена без скидки за 1 шт.197,00 ₽Цена со скидкой за 1 шт.169,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.169,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMDM4L29yaWdpbmFsLzEvMjAyNi0wNC0yNCUyMDExJTNBMTAlM0EwNi4yMzczNTYlMkIwMCUzQTAwLzExMDM4XzEuanBn.jpg",
+      "card_text": "5\n1\nСкидка\n-14%\nКаша Nestle Быстров овсяная ассорти клубника-персик-черника...\n240 г\nЦена без скидки за 1 шт.\n197,00 ₽\nЦена со скидкой за 1 шт.\n169,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1390779-hlop-ya-yasno-solnyshko-ovsyanye-3-350-g",
+      "external_id": "1390779",
+      "name": "Хлопья Ясно Солнышко овсяные № 3 350 г",
+      "price_text": "Цена за 1 шт.114,00 ₽",
+      "old_price_text": "Цена за 1 шт.114,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzOTA3Nzkvb3JpZ2luYWwvMS8yMDI1LTEwLTMxJTIwMTAlM0E1MSUzQTQ4LjU0NTgzNCUyQjAwJTNBMDAvMTM5MDc3OV8xLmpwZw==.jpg",
+      "card_text": "4,8\n4\nХлопья Ясно Солнышко овсяные № 3 350 г\n350 г\nЦена за 1 шт.\n114,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1101047-kasha-myllyn-paras-tigrenok-ovsyanaya-bystrogo-prigotovleniya-500-g",
+      "external_id": "1101047",
+      "name": "Каша Myllyn Paras Тигренок овсяная быстрого приготовления...",
+      "price_text": "Цена без скидки за 1 шт.141,00 ₽Цена со скидкой за 1 шт.114,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.114,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMDEwNDcvb3JpZ2luYWwvMS8yMDI2LTAyLTExJTIwMTIlM0EzMyUzQTQxLjA2NjAxMyUyQjAwJTNBMDAvMTEwMTA0N18xLmpwZw==.jpg",
+      "card_text": "мало оценок\n1\nСкидка\n-19%\nКаша Myllyn Paras Тигренок овсяная быстрого приготовления...\n500 г\nЦена без скидки за 1 шт.\n141,00 ₽\nЦена со скидкой за 1 шт.\n114,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/50567152-hlop-ya-myllyn-paras-gerkules-ovsyanye-krupnye-500-g",
+      "external_id": "50567152",
+      "name": "Хлопья Myllyn Paras Геркулес овсяные крупные 500 г",
+      "price_text": "Цена без скидки за 1 шт.146,00 ₽Цена со скидкой за 1 шт.99,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.99,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUwNTY3MTUyL29yaWdpbmFsLzEvMjAyNi0wMy0xMCUyMDE1JTNBNTglM0EwMS4wODkwMTAlMkIwMCUzQTAwLzUwNTY3MTUyXzEuanBn.jpg",
+      "card_text": "мало оценок\n1\nСкидка\n-32%\nХлопья Myllyn Paras Геркулес овсяные крупные 500 г\n500 г\nЦена без скидки за 1 шт.\n146,00 ₽\nЦена со скидкой за 1 шт.\n99,90 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/26316388-hlop-ya-russkiy-produkt-gerkules-traditsionnyy-ovsyanye-500-g-bb2901b",
+      "external_id": "26316388",
+      "name": "Хлопья Русский Продукт Геркулес традиционный овсяные 500 г",
+      "price_line": "89,90 ₽ за 500 г",
+      "composition": "Овсяные хлопья.",
+      "general_info": {
+        "Сырье": "Овсяное",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма сухого завтрака": "Хлопья",
+        "Добавки": "Без добавок",
+        "Вес": "500.0 г",
+        "Способ приготовления": "Варить",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "При температуре до +25°C",
+        "Срок хранения": "1 г"
+      },
+      "description": "Хлопья Геркулес Традиционные овсяные – легкий и питательный завтрак для всей семьи. В нем соблюден баланс полезных веществ, микроэлементов и витаминов. Особенно ценится клетчатка, которая способствует нормализации работы желудочно-кишечного тракта и выведению токсинов и шлаков. На протяжении многих лет овсяные хлопья считаются базовым продуктом для регулярного употребления среди россиян. Они не содержат ГМО и опасных для здоровья добавок. Варить кашу Геркулес рекомендует в течение 15-20 минут, пока она не приобретет вязкую консистенцию. В нее можно добавить сливочное масло, сахар, мед, изюм или варенье.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 301 - 400Вес, гр: 401 - 500Основа: ОвсянаяФорма сухого завтрака: ХлопьяБренд: Русский ПродуктВид упаковки: КартоннаяТип продукта: КашаСпособ приготовления: Требует варкиС добавлением молока: Нет",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 8,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2025-05-21",
+          "text": "Всегда хорошее качество. Рекомендую.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2025-05-15",
+          "text": "Вкусно и полезно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-01-25",
+          "text": "Всегда с этими хлопьями варим кашу на завтрак.То, что нужно!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2MzE2Mzg4L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNSUzQTQyJTNBNDEuMzg5MzMzJTJCMDAlM0EwMC8yNjMxNjM4OF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлопья, мюсли, каши"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/59635-kasha-russkiy-produkt-monastyrskiy-gerkules-500-g-83455e9",
+      "external_id": "59635",
+      "name": "Каша Русский Продукт Монастырский геркулес 500 г",
+      "price_line": "89,90 ₽ за 500 г · Без сахара",
+      "composition": "Овес.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Овсяное",
+        "Добавки": "Без добавок",
+        "Вес": "500.0 г",
+        "Способ приготовления": "Варить",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "При температуре не выше +20°C",
+        "Срок хранения": "1,0 г"
+      },
+      "description": "Самой полезной для здоровья заслуженно считается овсяная каша из цельных зерен. Овсяные хлопья минимального плющения. После варки в них удается сохранить максимум полезных микроэлементов и витаминов. Эту кашу очень ценят сторонники здорового образа жизни и правильного питания.",
+      "collections_line": "В подборках Бренд: Русский ПродуктВид упаковки: КартоннаяКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 401 - 500Основа: ОвсянаяТип продукта: КашаСпособ приготовления: Требует варкиС добавлением молока: НетОсобенности: Без сахара",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 25,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2025-11-30",
+          "text": "Самый вкусный и чистый, полезный, так как варится 25 минут.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2025-08-03",
+          "text": "Замечательный. Не превращается в непонятно что. Каша и молочный суп из него очень вкусные.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2025-06-20",
+          "text": "Самый лучший из геркулесов,поскольку самый долгоразваривающийся,а значит,самый полезный🙂",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU5NjM1L29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDE1JTNBNTMlM0EwOC41OTQ1MTMlMkIwMCUzQTAwLzU5NjM1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлопья, мюсли, каши"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/11042-hlop-ya-nordic-grechnevye-550-g-3f890e0",
+      "external_id": "11042",
+      "name": "Хлопья Nordic гречневые 550 г",
+      "price_line": "215,00 ₽ за 550 г · Без сахара",
+      "composition": "Гречневые хлопья.",
+      "general_info": {
+        "Сырье": "Гречневое",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Добавки": "Без добавок",
+        "Вес": "550.0 г",
+        "Способ приготовления": "Быстрого приготовления",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "При температуре не выше +20°С",
+        "Срок хранения": "10 мес"
+      },
+      "description": "Каша Nordic из гречневых хлопьев — это сочетание традиционного вкуса, легкости и быстроты приготовления. Хлопья изготовлены из высококачественной гречихи и не требуют дополнительной очистки. Гречневая каша отличается высоким содержанием полноценного белка, витаминов группы В и пищевых волокон, а также всех минеральных веществ, за исключением кальция. Гречка также содержит железо, калий, фосфор, цинк, йод, бор, никель, кобальт, органические кислоты, витамин Р. В гречихе содержится много фолиевой кислоты, повышающей выносливость и сопротивляемость организма многим болезням, она также помогает в лечении многих желудочных и кишечных болезней, полезна для печени и при сахарном диабете.",
+      "collections_line": "В подборках Особенности: Без сахараВид упаковки: КартоннаяКалорийность на 100 гр, ккал: 301 - 400Бренд: NordicВес, гр: 501 - 700Основа: ГречневаяТип продукта: КашаСпособ приготовления: Быстрого приготовленияС добавлением молока: Нет",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Зоя",
+          "date": "2025-11-18",
+          "text": "Удобно сварить и себе и детям",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Оксана",
+          "date": "2024-01-12",
+          "text": "Беру по акции",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2023-04-06",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMDQyL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA4JTNBNTAlM0ExMy44MDIxMjIlMkIwMCUzQTAwLzExMDQyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлопья, мюсли, каши"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/11040-kasha-nordic-ovsyanaya-500-g-7af81fe",
+      "external_id": "11040",
+      "name": "Каша Nordic овсяная 500 г",
+      "price_line": "268,00 ₽ за 500 г · Без сахара",
+      "composition": "Овсяные хлопья из цельного зерна.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Овсяное",
+        "Добавки": "Без добавок",
+        "Вес": "500.0 г",
+        "Способ приготовления": "Варить",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "При температуре от +5°С до +25°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Овсяные хлопья для каши — вкусный продукт для всей семьи! Уникальная технология производства хлопьев позволяет сохранить полезные свойства цельного зерна. Продукт не содержит консервантов, ароматизаторов и красителей. Высокое содержание клетчатки.",
+      "collections_line": "В подборках Вид упаковки: КартоннаяКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 401 - 500Основа: ОвсянаяСпособ приготовления: Требует варкиОсобенности: Без сахараБренд: NordicТип продукта: КашаС добавлением молока: Нет",
+      "reviews_summary": {
+        "rating_value": 4.3,
+        "review_count": 13,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Людмила",
+          "date": "2025-08-13",
+          "text": "Каша получается вкусная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Максим",
+          "date": "2025-06-14",
+          "text": "быстро. вкусно.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2024-11-12",
+          "text": "Удобно, полезно, вкусно.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMDQwL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA4JTNBNTUlM0EwMy4yNjEwNjYlMkIwMCUzQTAwLzExMDQwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлопья, мюсли, каши"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/89220-hlop-ya-mistral-gerkules-altayskiy-400-g",
+      "external_id": "89220",
+      "name": "Хлопья Мистраль Геркулес Алтайский 400 г",
+      "price_line": "74,99 ₽ за 400 г",
+      "composition": "Хлопья овсяные.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Овсяное",
+        "Форма сухого завтрака": "Хлопья",
+        "Добавки": "Без добавок",
+        "Вес": "400.0 г",
+        "Способ приготовления": "Быстрого приготовления",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "В сухом месте",
+        "Срок хранения": "1 г"
+      },
+      "description": "Секрет натуральности хлопьев Мистраль прост: наши хлопья — это то же зерно, только плоское. Мы закупаем злаки в оптимальных для них климатических зонах России, очищаем от шелухи, не затрагивая отрубевую оболочку, пропариваем под давлением и расплющиваем. Зерно остается цельным и сохраняет свои природные свойства. Теперь можно приготовить полезный горячий завтрак, потратив лишь несколько минут.",
+      "collections_line": "В подборках Форма сухого завтрака: ХлопьяСпособ приготовления: Быстрого приготовленияКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 301 - 400Основа: ОвсянаяС добавлением молока: НетБренд: МистральВид упаковки: КартоннаяТип продукта: Каша",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg5MjIwL29yaWdpbmFsLzEvMjAyNi0wNC0yNyUyMDE4JTNBMTIlM0EwMS44MjIwNDIlMkIwMCUzQTAwLzg5MjIwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлопья, мюсли, каши"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1387650-hlop-ya-nordic-pshennye-500-g-4a91cdd",
+      "external_id": "1387650",
+      "name": "Хлопья Nordic пшенные 500 г",
+      "price_line": "179,00 ₽ за 500 г",
+      "composition": "Пшенные хлопья из цельного зерна.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Пшенное",
+        "Добавки": "Без добавок",
+        "Вес": "500.0 г",
+        "Способ приготовления": "Варить",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "При температуре от +5°С до +20°С",
+        "Срок хранения": "9 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: NordicВид упаковки: КартоннаяВес, гр: 401 - 500Способ приготовления: Требует варкиС добавлением молока: НетКалорийность на 100 гр, ккал: 301 - 400Основа: ПшеннаяТип продукта: Каша",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Людмила",
+          "date": "2024-05-11",
+          "text": "Отличное качество.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дарья",
+          "date": "2024-02-20",
+          "text": "Хорошие хлопья, варю ребенку. После прочтения отзывов, сразу вскрвла упаковку и проверила на налмчие инородных объектов- все чисто.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Резеда",
+          "date": "2023-12-09",
+          "text": "Купила первый раз. Покупала ребенку безглютеновую крупу. В коробке написано: следы глютена! Варится долго, дольше чем написано в коробке. На вкус, если заправить сливочным маслом, в качестве гарнира к котлетке вкусно.Если там еще присутствует растительный источник минерального вещества- магний, то э",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzODc2NTAvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBMzQlM0EzMy4yNjc3MTIlMkIwMCUzQTAwLzEzODc2NTBfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлопья, мюсли, каши"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1399081-hlop-ya-russkiy-produkt-gerkules-ovsyanye-bystrogo-prigotovleniya-420-g",
+      "external_id": "1399081",
+      "name": "Хлопья Русский Продукт Геркулес овсяные быстрого приготовления 420 г",
+      "price_line": "96,90 ₽ за 420 г",
+      "composition": "Овсяные хлопья.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Овсяное",
+        "Добавки": "Без добавок",
+        "Вес": "420.0 г",
+        "Способ приготовления": "Быстрого приготовления",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "В сухом прохладном месте",
+        "Срок хранения": "1 г"
+      },
+      "description": "Завтракайте здорово и с пользой для организма с овсяными хлопьями Русский Продукт Геркулес. Эта упаковка весом 420 г идеально подходит для приготовления быстрых и сытных завтраков.",
+      "collections_line": "В подборках Бренд: Русский ПродуктВес, гр: 401 - 500Тип продукта: КашаС добавлением молока: НетВид упаковки: КартоннаяКалорийность на 100 гр, ккал: 301 - 400Основа: ОвсянаяСпособ приготовления: Быстрого приготовления",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzOTkwODEvb3JpZ2luYWwvMS8yMDI2LTA0LTE3JTIwMTglM0ExMyUzQTE1LjYyNjAwNSUyQjAwJTNBMDAvMTM5OTA4MV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлопья, мюсли, каши"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/62621-hlop-ya-russkiy-produkt-gerkules-nezhnyy-ovsyanye-450-g",
+      "external_id": "62621",
+      "name": "Хлопья Русский Продукт Геркулес Нежный овсяные 450 г",
+      "price_line": "108,00 ₽ за 450 г · Без сахара",
+      "composition": "Овсяные хлопья",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Овсяное",
+        "Добавки": "Без добавок",
+        "Вес": "450.0 г",
+        "Способ приготовления": "Варить",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "При температуре до +25°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "1 г"
+      },
+      "description": "Геркулес Нежный — продукт, созданный для всей семьи и отлично подходящий для завтрака. Эти деликатно измельченные хлопья сохраняют полезные свойства цельного овса и готовятся всего 2-3 минуты. Нежная консистенция, приятный вкус и максимум пользы для здоровья!",
+      "collections_line": "В подборках Тип продукта: КашаБренд: Русский ПродуктВес, гр: 401 - 500Способ приготовления: Требует варкиС добавлением молока: НетОсобенности: Без сахараВид упаковки: КартоннаяКалорийность на 100 гр, ккал: 301 - 400Основа: Овсяная",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2025-06-18",
+          "text": "Вкусно, удобно и быстро готовится.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Светлана",
+          "date": "2023-04-24",
+          "text": "Каша получается самая вкусная! Быстро, вкусно, супер.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2023-04-24",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzYyNjIxL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTMyJTNBNDQuNTY3NjEzJTJCMDAlM0EwMC82MjYyMV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлопья, мюсли, каши"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20561299-hlop-ya-nordic-gerkules-ovsyanye-500-g",
+      "external_id": "20561299",
+      "name": "Хлопья Nordic Геркулес овсяные 500 г",
+      "price_line": "268,00 ₽ за 500 г",
+      "composition": "Хлопья овсяные из цельного зерна.",
+      "general_info": {
+        "Сырье": "Овсяное",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Добавки": "Без добавок",
+        "Вес": "500.0 г",
+        "Способ приготовления": "Варить",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "При температуре не выше +25°С",
+        "Срок хранения": "10 мес"
+      },
+      "description": "Изготовлены из отборного овса, отличаются высоким процентом содержания витаминов, клетчатки и минеральных веществ. Их включают в рацион для профилактики заболеваний ЖКТ, восполнения энергетических запасов организма. В составе отсутствуют ГМО компоненты и химические добавки. Натуральный продукт готовят в течение 10-20 минут на воде, молоке или сливках. Его подают на завтрак или в качестве питательного перекуса на обед. Овсяные хлопья сочетаются с фруктами и свежими ягодами, орехами и медом. Из них получается полезная каша или мюсли. Регулярное их употребление улучшает работу сердца и стабилизирует вес.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 301 - 400Вес, гр: 401 - 500Тип продукта: КашаС добавлением молока: НетОсобенности: Без ароматизаторовБренд: NordicВид упаковки: КартоннаяОснова: ОвсянаяСпособ приготовления: Требует варки",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2024-04-25",
+          "text": "Отличные хлопья. Главное, полезные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Андрей",
+          "date": "2024-03-20",
+          "text": "Если вам нужны нормальные длинные углеводы, то не берите, это не оно. Взял вместо обычной за 30 рублей и пожалел",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2023-05-12",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNTYxMjk5L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTU0JTNBMDIuMTI4NzY2JTJCMDAlM0EwMC8yMDU2MTI5OV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлопья, мюсли, каши"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/47574385-hlop-ya-extrasi-kukuruznye-s-myodom-i-koritsey-250-g-a1c3576",
+      "external_id": "47574385",
+      "name": "Хлопья ExtraSi кукурузные с мёдом и корицей 250 г",
+      "price_line": "225,00 ₽ за 250 г",
+      "composition": "крупа кукурузная, сахар, патока, экстракт ячменно-солодовый, мёд натуральный, соль, корица молотая, ароматизатор натуральный.",
+      "general_info": {
+        "Сырье": "Кукурузное",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма сухого завтрака": "Хлопья",
+        "Добавки": "Мёд, Корица",
+        "Вес": "250.0 г",
+        "Способ приготовления": "Готовый к употреблению",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "при температуре от +5°С до +20°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Побалуйте себя вкусными хрустящими кукурузными хлопьями EXTRASI! В их составе только 100% натуральные ингредиенты: нежный мед и ароматная корица. В этом невероятном сочетании вкусов рождается настоящее удовольствие. Хлопья EXTRASI с молоком прекрасно подойдут для вкусного и быстрого завтрака или неповторимого перекуса в течение дня. Скажи удовольствию ДА!",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3NTc0Mzg1L29yaWdpbmFsLzEvMjAyNS0wOC0yMCUyMDEwJTNBMjklM0EwMS43MzIyODglMkIwMCUzQTAwLzQ3NTc0Mzg1XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/34456861-hlop-ya-nordic-kukuruznye-400-g",
+      "external_id": "34456861",
+      "name": "Хлопья Nordic кукурузные 400 г",
+      "price_line": "134,99 ₽ за 400 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Кукурузное",
+        "Добавки": "Без добавок",
+        "Вес": "400.0 г",
+        "Способ приготовления": "Варить",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "при температуре от 0°С до +25°С",
+        "Срок хранения": "2 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: NordicКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 301 - 400Основа: КукурузнаяСпособ приготовления: Требует варкиВид упаковки: КартоннаяТип продукта: КашаС добавлением молока: НетОсобенности: Без ароматизаторов",
+      "reviews_summary": {
+        "rating_value": null,
+        "review_count": null,
+        "best_rating": 4,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Владислав",
+          "date": "2025-02-11",
+          "text": "Из всех хлопьев Nordic эти ребенку понравились меньше всего. Мне по вкусу - норм.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0NDU2ODYxL29yaWdpbmFsLzEvMjAyNS0wOS0yMiUyMDA5JTNBMDQlM0ExMC44MTk5NjIlMkIwMCUzQTAwLzM0NDU2ODYxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлопья, мюсли, каши"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/43032-hlop-ya-klinskie-ekstra-ovsyanye-bystrogo-prigotovleniya-1-kg",
+      "external_id": "43032",
+      "name": "Хлопья Клинские Экстра овсяные быстрого приготовления 1 кг",
+      "price_line": "191,00 ₽ за 1 кг · Без сахара",
+      "composition": "Овсяные хлопья.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Овсяное",
+        "Добавки": "Без добавок",
+        "Вес": "1.0 кг",
+        "Способ приготовления": "Быстрого приготовления",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "при температуре от 0°C до +25°C и относительной влажности воздуха 75%",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "После вскрытия упаковки хранить в сухом прохладном месте",
+        "Срок хранения 2": "3 мес"
+      },
+      "description": "Вкусный и одновременно полезный геркулес можно есть в любом виде. Особенно удобно заваривать хлопья Экстра кипятком, чтобы сэкономить время утром. Клинские овсяные хлопья славятся невысокой ценой и отличным составом. Геркулес положительно влияет на здоровье. В нем много клетчатки, которая помогает организму очиститься. Хлопья не очень большие, нежные и ароматные. Они размягчаются до состояния каши, поэтому хороши для приготовления овсяного печенья. В овсянке содержится полезный для кожи лица биотин, цинк и витамины. С помощью геркулеса можно похудеть, при этом не нужно голодать и урезать себя в сладостях, ведь существуют способы приготовить хлопья вкусно. Например, попробуйте сделать ленивую овсянку в банке. На ночь залейте геркулес йогуртом, добавьте любимые фрукты и орешки. За ночь хлопья напитаются соком и йогуртом. Утром у вас будет умопомрачительный завтрак.",
+      "collections_line": "В подборках Вес, гр: 701 - 1000Тип продукта: КашаС добавлением молока: НетБренд: КлинскиеВид упаковки: КартоннаяКалорийность на 100 гр, ккал: 301 - 400Основа: ОвсянаяСпособ приготовления: Быстрого приготовленияОсобенности: Без сахара",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 9,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2026-02-15",
+          "text": "Всей семье нравится ))",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2025-05-15",
+          "text": "Отличные хлопья. Быстро развариваются.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Оксана",
+          "date": "2024-08-20",
+          "text": "Купила больше двух лет назад на пробу по отзывам, с тех пор только их и покупаю. Быстро и хорошо развариваются, чистые, очень вкусные.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQzMDMyL29yaWdpbmFsLzEvMjAyNS0wNC0xMCUyMDE1JTNBMzElM0EwNi4zNzg3NzAlMkIwMCUzQTAwLzQzMDMyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлопья, мюсли, каши"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/26711-myusli-ogo-zapechennye-s-orehom-350-g",
+      "external_id": "26711",
+      "name": "Мюсли Ого! запеченные с орехом 350 г",
+      "price_line": "169,00 ₽ за 350 г",
+      "composition": "Хлопья овсяные, хлопья пшеничные, олеин пальмовый, сахар, изюм, арахис бланшированный половинки, семена подсолнечника, мука пшеничная, патока, рис экструдированный крупа рисовая, соль, цукаты кокоса кокос, сахар, регулятор кислотности лимонная кислота, кокосовая стружка, ядра ореха миндаля дробленые, ядра ореха фундука дробленые, соль, ароматизатор лесной орех.",
+      "general_info": {
+        "Сырье": "Пшеничное",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Добавки": "Орехи",
+        "Вес": "350.0 г",
+        "Способ приготовления": "Готовый к употреблению",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше +25°C",
+        "Срок хранения": "1 г"
+      },
+      "description": "Запеченные мюсли ОГО! созданы по уникальной технологии запекания специально для любителей полакомиться с утра. Они подарят вам незабываемый вкус и максимум энергии, чтобы день был легким и позитивным!",
+      "collections_line": "В подборках Вид упаковки: ПакетОснова: ПшеничнаяСпособ приготовления: Готовые к употреблениюБренд: Ого!Калорийность на 100 гр, ккал: 401 - 500Вес, гр: 301 - 400Тип продукта: Мюсли",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2NzExL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDklM0ExNS4wMDg2NjQlMkIwMCUzQTAwLzI2NzExXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлопья, мюсли, каши"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/89820-hlop-ya-mistral-grechnevye-400-g-34f1385",
+      "external_id": "89820",
+      "name": "Хлопья Мистраль гречневые 400 г",
+      "price_line": "114,00 ₽ за 400 г · Без сахара",
+      "composition": "Хлопья гречневые.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Гречневое",
+        "Форма сухого завтрака": "Хлопья",
+        "Добавки": "Без добавок",
+        "Вес": "400.0 г",
+        "Способ приготовления": "Быстрого приготовления",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Аннотация к содержанию углеводов": "Из них клетчатка 7,8г.",
+        "Условия хранения": "В сухом месте",
+        "Срок хранения": "1 г"
+      },
+      "description": "Хлопья Мистраль - это полезный завтрак, энергия и чувство сытости надолго. Полезные сложные углеводы и ценная клетчатка способствуют улучшению пищеварения. Витамины и микроэлементы заряжают бодростью и хорошим настроением на целый день. Мы используем уникальную технологию bio steam, понимая, как мало времени с утра для приготовления быстрого и вкусного завтрака с пользой для всей семьи.Хлопья Мистраль bio steam - это то же зерно, только плоское!",
+      "collections_line": "В подборках Вид упаковки: КартоннаяВес, гр: 301 - 400Основа: ГречневаяТип продукта: КашаФорма сухого завтрака: ХлопьяБренд: МистральКалорийность на 100 гр, ккал: 301 - 400Способ приготовления: Быстрого приготовленияС добавлением молока: НетОсобенности: Без сахара",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2023-11-10",
+          "text": "Самые вкусные гречневые хлопья",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2023-09-03",
+          "text": "Из них получается очень вкусный завтрак",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Эрика",
+          "date": "2023-04-18",
+          "text": "Когда бывает акция всегда берем МНОГО",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg5ODIwL29yaWdpbmFsLzEvMjAyNi0wNC0yNyUyMDE4JTNBMTElM0ExOC4zNDgwNDUlMkIwMCUzQTAwLzg5ODIwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлопья, мюсли, каши"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/321426-myusli-matti-mul-tizlakovye-hrustyaschie-granola-s-ezhevikoy-i-malinoy-250-g-dd098d4",
+      "external_id": "321426",
+      "name": "Мюсли Matti мультизлаковые хрустящие гранола с ежевикой и малиной 250 г",
+      "price_line": "143,00 ₽ за 250 г",
+      "composition": "хлопья овсяные, патока, сахар, масло растительное, мука пшеничная, пшеница воздушная (мука пшеничная, мука рисовая, сахар, соль), смесь сушёных ягод (ежевика, малина, клубника), краситель красный свекольный, ароматизаторы",
+      "general_info": {
+        "Сырье": "Овсяное",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Добавки": "Малина, Ежевика",
+        "Вес": "250.0 г",
+        "Способ приготовления": "Готовый к употреблению",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Флоу-пак",
+        "Условия хранения": "при температуре от +10°С до +20°С",
+        "Срок хранения": "9,0 мес"
+      },
+      "description": "Утолите свой голод и получите заряд энергии с мюсли Matti мультизлаковыми хрустящими гранола с ежевикой и малиной! Сбалансированный состав злаков и свежих ягод придаст вам сил для активного дня и принесет удовольствие и насыщенный вкус.",
+      "collections_line": "В подборках Вид упаковки: Флоу-пакКалорийность на 100 гр, ккал: 301 - 400Основа: ОвсянаяТип продукта: МюслиСпособ приготовления: Готовые к употреблениюБренд: MattiВес, гр: 201 - 300",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMyMTQyNi9vcmlnaW5hbC8xLzIwMjUtMDktMTAlMjAxNSUzQTE1JTNBNDguODA5ODcxJTJCMDAlM0EwMC8zMjE0MjZfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлопья, мюсли, каши"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/34598550-hlop-ya-aro-gerkules-ovsyanye-400-g",
+      "external_id": "34598550",
+      "name": "Хлопья ARO Геркулес овсяные 400 г",
+      "price_line": "27,90 ₽ за 400 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Овсяное",
+        "Добавки": "Без добавок",
+        "Вес": "400.0 г",
+        "Способ приготовления": "Быстрого приготовления",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "при температуре от 0°С до +25°С",
+        "Срок хранения": "4 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Тип продукта: КашаСпособ приготовления: Быстрого приготовленияБренд: AROКалорийность на 100 гр, ккал: 301 - 400Основа: ОвсянаяС добавлением молока: НетВид упаковки: КартоннаяВес, гр: 301 - 400",
+      "reviews_summary": {
+        "rating_value": 2.3,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Михаил",
+          "date": "2026-04-19",
+          "text": "Нормальные хлопья! И упаковка у этого производителя хорошая.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2025-08-31",
+          "text": "Ужасная крупа. Один мусор. Ну что и ожидать за такие деньги 🤷",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алсу",
+          "date": "2025-01-04",
+          "text": "Раньше любила эти хлопья, но сейчас их совсем испортили. Очень много мелкого мусора, замучаешься промывать. Ни одной целой геркулесины. Ощущение, что сделано из каких-то отходов. Полное разочарование. Хорошо, что взяла всего одну пачку",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0NTk4NTUwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0EzMC45MTMyMzklMkIwMCUzQTAwLzM0NTk4NTUwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлопья, мюсли, каши"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20269360-suhoy-zavtrak-shariki-hrutka-mul-tizlakovyy-s-shokoladom-650-g-c47c50d",
+      "external_id": "20269360",
+      "name": "Сухой завтрак шарики Хрутка мультизлаковый с шоколадом 650 г",
+      "price_line": "264,00 ₽ за 650 г",
+      "composition": "пшеница (содержит глютен), кукуруза, сахар, патока, какао-порошок, карбонат кальция, соль, масло подсолнечное, шоколад в порошке, ароматизатор натуральный (ваниль). продукт может содержать молоко",
+      "general_info": {
+        "Сырье": "Мультизлаковое",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма сухого завтрака": "Шарики",
+        "Добавки": "Шоколад",
+        "Вес": "650.0 г",
+        "Способ приготовления": "Готовый к употреблению",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Примечание к составу": "продукт может содержать молоко",
+        "Условия хранения": "при температуре от +6°С до +20°C",
+        "Срок хранения": "1 г"
+      },
+      "description": "Хрустящие шоколадные шарики Хрутка - вкусный и полезный завтрак для всей семьи. Вам не придется тратить ценное утреннее время на долгое приготовление завтрака и уговаривать домочадцев съесть еще ложечку, ведь тарелка аппетитных воздушных шоколадных шариков, залитых молоком или йогуртом, будет съедена на раз. При этом экономичной упаковки Хрутка хватит на всю семью и надолго. Утром готовый завтрак с шоколадными шариками подарит всем полезную энергию благодаря цельным злакам пшеницы и кукурузы, богатым клетчаткой. А кальций важен для поддержания здоровья костей и зубов.",
+      "collections_line": "В подборках Вес, гр: 501 - 700Форма сухого завтрака: ШарикиТип продукта: Сухой завтракВкус/добавки: ШоколадБренд: ХруткаВид упаковки: КартоннаяОсобенности состава: Без консервантов",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юлия",
+          "date": "2024-05-30",
+          "text": "удобный обьем упаковки, детям нравится",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMjY5MzYwL29yaWdpbmFsLzEvMjAyNS0xMi0xOSUyMDA3JTNBNDIlM0EwMS43MDU1ODUlMkIwMCUzQTAwLzIwMjY5MzYwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Товары для детей",
+        "Детское питание",
+        "Товары для кормления",
+        "Гигиена, уход за малышом",
+        "Игрушки, игры",
+        "Товары для детского творчества",
+        "Товары для школы",
+        "Товары для детской комнаты",
+        "Товары для мам",
+        "Коляски, автокресла",
+        "Детские спортивные товары",
+        "Сладости, сухие завтраки для детей"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/258305-hlop-ya-ovsyanye-myllyn-paras-bystrogo-prigotovleniya-500-g",
+      "external_id": "258305",
+      "name": "Хлопья овсяные Myllyn Paras быстрого приготовления 500 г",
+      "price_line": "109,00 ₽ за 500 г",
+      "composition": "Овсяные хлопья.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Овсяное",
+        "Форма сухого завтрака": "Хлопья",
+        "Добавки": "Без добавок",
+        "Вес": "500.0 г",
+        "Способ приготовления": "Быстрого приготовления",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре до +20°C",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "В сухом месте"
+      },
+      "description": "Мюллюн Парас производит и поставляет хлопья, крупу и муку на российский рынок и стран СНГ. Производительная мощность предприятия — 40 000 тонн сырья в год. Более того, компания систематически развивает и модифицирует ассортимент продукции, а также ищет новые способы использования различного вида зерна.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 301 - 400Вес, гр: 401 - 500Основа: ОвсянаяФорма сухого завтрака: ХлопьяТип продукта: КашаСпособ приготовления: Быстрого приготовленияС добавлением молока: НетБренд: Myllyn ParasВид упаковки: Пакет",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2025-12-29",
+          "text": "Отличное качество. Чистые, без мусора",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-01-03",
+          "text": "Решили поробовать этого производителя овсянки, не разочаровались. Практически нет шелухи, овсянка чистая. Единственное что не понравилось - не очень насыщенный вкус. Все же овсянка другого производителя у нас в приоритете.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Людмила",
+          "date": "2024-05-04",
+          "text": "Очень понравилась каша, вкусная, буду покупать постоянно нежная, хорошо разваривается",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1ODMwNS9vcmlnaW5hbC8xLzIwMjUtMDYtMDMlMjAwOCUzQTI3JTNBMDYuNzY2ODk3JTJCMDAlM0EwMC8yNTgzMDVfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлопья, мюсли, каши"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/23016164-hlop-ya-nordic-ovsyanye-krupnye-bez-glyutena-500-g",
+      "external_id": "23016164",
+      "name": "Хлопья Nordic овсяные крупные без глютена 500 г",
+      "price_line": "309,00 ₽ за 500 г · Без глютена",
+      "composition": "Овсяные хлопья из органически выращенного цельного зерна.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Овсяное",
+        "Добавки": "Без добавок",
+        "Вес": "500.0 г",
+        "Способ приготовления": "Варить",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "При температуре от +2°С до +25°С",
+        "Срок хранения": "15 мес"
+      },
+      "description": "Хлопья овсяные Nordic из цельного зерна, не содержащие глютен, обладают нежным сливочным вкусом привычной овсянки без дополнительной нагрузки на организм. Подходят для людей с чувствительной пищеварительной системой и чувствительностью к глютену.",
+      "collections_line": "В подборках Вид упаковки: КартоннаяКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 401 - 500Способ приготовления: Требует варкиС добавлением молока: НетБренд: NordicОснова: ОвсянаяТип продукта: КашаОсобенности: Без глютена",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Инна",
+          "date": "2025-02-23",
+          "text": "Лучшая овсянка которую можно купить в мас маркете.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Мария",
+          "date": "2024-10-16",
+          "text": "Отличные хлопья, всегда беру только их.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2024-04-03",
+          "text": "Мне нравится эта каша. За 189 руб отлично, сейчас дороже, дороже не стоит я думаю",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzMDE2MTY0L29yaWdpbmFsLzEvMjAyNS0xMC0zMCUyMDE0JTNBNDQlM0E0OC4wNjc3NDElMkIwMCUzQTAwLzIzMDE2MTY0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлопья, мюсли, каши"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/11038-kasha-nestle-bystrov-ovsyanaya-assorti-klubnika-persik-chernika-40-g-h-6-sht-61ac641",
+      "external_id": "11038",
+      "name": "Каша Nestle Быстров овсяная ассорти клубника-персик-черника 40 г х 6 шт",
+      "price_line": "169,00 ₽ за 240 г",
+      "composition": "клубника без молока: хлопья овсяные из цельных злаков (77,2%) (содержат глютен (клейковину)), сахар, клубника (1,9%), соль, натуральный ароматизатор. Продукт может содержать орехи, арахис и кунжут; персик без молока: хлопья овсяные из цельных злаков (79%) (содержат глютен (клейковину)), сахар, персик (1,5%), соль, натуральный ароматизатор. Продукт может содержать орехи, арахис и кунжут; черника без молока: хлопья овсяные из цельных злаков (76,6%) (содержат глютен (клейковину)), сахар, черника (2%), соль, натуральный ароматизатор. Продукт может содержать орехи, арахис и кунжут",
+      "general_info": {
+        "Сырье": "Овсяное",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Добавки": "Клубника, Персик, Черника",
+        "Вес": "240.0 г",
+        "Способ приготовления": "Быстрого приготовления",
+        "Количество в упаковке": "6 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Примечание к составу": "Продукт может содержать орехи и молоко.",
+        "Условия хранения": "При температуре не выше +25°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Овсяная каша, не требующая варки: с черникой, с клубникой, с персиком.",
+      "collections_line": "В подборках Вид упаковки: КартоннаяВес, гр: 201 - 300С добавлением молока: НетОсобенности: Для детейБренд: БыстровКалорийность на 100 гр, ккал: 301 - 400Основа: ОвсянаяТип продукта: КашаСпособ приготовления: Быстрого приготовления",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2024-09-08",
+          "text": "Вкусно, удобно, быстро. Хорошо брать в дорогу.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMDM4L29yaWdpbmFsLzEvMjAyNi0wNC0yNCUyMDExJTNBMTAlM0EwNi4yMzczNTYlMkIwMCUzQTAwLzExMDM4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлопья, мюсли, каши"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1390779-hlop-ya-yasno-solnyshko-ovsyanye-3-350-g",
+      "external_id": "1390779",
+      "name": "Хлопья Ясно Солнышко овсяные № 3 350 г",
+      "price_line": "114,00 ₽ за 350 г",
+      "composition": "хлопья овсяные, требующие варки",
+      "general_info": {
+        "Сырье": "Овсяное",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма сухого завтрака": "Хлопья",
+        "Добавки": "Без добавок",
+        "Вес": "350.0 г",
+        "Способ приготовления": "Быстрого приготовления",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "при температуре не выше +25°С и относительной влажности воздуха не выше 70%",
+        "Срок хранения": "1 г"
+      },
+      "description": "Овсяные хлопья №3 ТМ Ясно Солнышко изготавливаются по особой технологии и сохраняют максимум пользы цельного зерна овса! Их особая структура позволяет тратить на приготовление всего 3 минуты, что является большим плюсом и поможет сэкономить ваше время! Дети предпочитают есть нашу овсяную кашу с орехами, шоколадом, клубникой или яблоками, взрослые — с медом или модными суперфудами. Главная причина такой популярности — бесспорная польза овсянки для здоровья, а также простота приготовления. Удобный формат небольшой упаковки овсяных хлопьев маленького размера отлично подойдет для домашнего использования и легко уместится на кухонной полке.",
+      "collections_line": "В подборках С добавлением молока: НетБренд: Ясно СолнышкоВид упаковки: КартоннаяКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 301 - 400Основа: ОвсянаяТип продукта: КашаФорма сухого завтрака: ХлопьяСпособ приготовления: Быстрого приготовления",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Александр",
+          "date": "2024-03-02",
+          "text": "Вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2023-10-11",
+          "text": "Вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2023-04-03",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzOTA3Nzkvb3JpZ2luYWwvMS8yMDI1LTEwLTMxJTIwMTAlM0E1MSUzQTQ4LjU0NTgzNCUyQjAwJTNBMDAvMTM5MDc3OV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлопья, мюсли, каши"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1101047-kasha-myllyn-paras-tigrenok-ovsyanaya-bystrogo-prigotovleniya-500-g",
+      "external_id": "1101047",
+      "name": "Каша Myllyn Paras Тигренок овсяная быстрого приготовления 500 г",
+      "price_line": "114,00 ₽ за 500 г",
+      "composition": "Овсяные хлопья.",
+      "general_info": {
+        "Сырье": "Овсяное",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Добавки": "Без добавок",
+        "Вес": "500.0 г",
+        "Способ приготовления": "Быстрого приготовления",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Примечание к составу": "Продукт содержит глютен, может содержать следы лактозы.",
+        "Условия хранения": "При температуре не выше +20°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "16 г"
+      },
+      "description": "Овсяная каша изготовлена из высококачественных цельных зерен овса, расплющенных в тонкие хлопья. Консистенция нежная и мягкая, благодаря бережно обработанным хлопьям. Высокое содержание пищевых волокон (β-глюкан) способствует правильному пищеварению и хорошему настроению, дает энергию и чувство сытости надолго.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 301 - 400Вес, гр: 401 - 500Основа: ОвсянаяТип продукта: КашаСпособ приготовления: Быстрого приготовленияБренд: Myllyn ParasВид упаковки: КартоннаяС добавлением молока: НетОсобенности: Для детей",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Олег",
+          "date": "2025-02-28",
+          "text": "Очень вкусная каша",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMDEwNDcvb3JpZ2luYWwvMS8yMDI2LTAyLTExJTIwMTIlM0EzMyUzQTQxLjA2NjAxMyUyQjAwJTNBMDAvMTEwMTA0N18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Макароны, крупы, мука",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлопья, мюсли, каши"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/50567152-hlop-ya-myllyn-paras-gerkules-ovsyanye-krupnye-500-g",
+      "external_id": "50567152",
+      "name": "Хлопья Myllyn Paras Геркулес овсяные крупные 500 г",
+      "price_line": "99,90 ₽ за 500 г",
+      "composition": null,
+      "general_info": {
+        "Сырье": "Овсяное",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма сухого завтрака": "Хлопья",
+        "Добавки": "Без добавок",
+        "Вес": "500.0 г",
+        "Способ приготовления": "Варить",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "при температуре не выше +20°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "1 г"
+      },
+      "description": "Хлопья изготовлены из высококачественных цельных зерен ржи, пшеницы, овса и ячменя по специальной технологии, бережно сохраняющей структуру продукта. Ржаные хлопья, преобладающие в составе продукта, обеспечивают высокое содержание пищевых волокон.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUwNTY3MTUyL29yaWdpbmFsLzEvMjAyNi0wMy0xMCUyMDE1JTNBNTglM0EwMS4wODkwMTAlMkIwMCUzQTAwLzUwNTY3MTUyXzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

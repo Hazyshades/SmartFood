@@ -1,0 +1,1148 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/yagodi",
+    "fetched_at": "2026-05-02T20:20:25.434821+00:00"
+  },
+  "section": {
+    "slug": "ovoshchi-frukti",
+    "name": "Овощи, фрукты"
+  },
+  "category": {
+    "slug": "yagodi",
+    "name": "Ягоды",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Ягоды"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/82906-vinograd-belyy-bez-kostochek-7594f1e",
+      "external_id": "82906",
+      "name": "Виноград белый без косточек",
+      "price_text": "Цена за 1 кг140,70 ₽",
+      "old_price_text": "Цена за 1 кг140,70 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzgyOTA2L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTM5JTNBMTUuODg1MjE5JTJCMDAlM0EwMC84MjkwNl8xLmpwZw==.avif",
+      "card_text": "3,7\n66\nВиноград белый без косточек\n469,00 ₽ за 1 кг\nЦена за 1 кг\n140,70 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/130082-klubnika-0442110",
+      "external_id": "130082",
+      "name": "Клубника",
+      "price_text": "Цена за 1 кг308,70 ₽",
+      "old_price_text": "Цена за 1 кг308,70 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzMDA4Mi9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1MyUzQTU1LjQ1MzU2OSUyQjAwJTNBMDAvMTMwMDgyXzEuanBn.avif",
+      "card_text": "2,8\n15\nКлубника\n1 029,00 ₽ за 1 кг\nЦена за 1 кг\n308,70 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/134821-klubnika-250-g-d1b4a8b",
+      "external_id": "134821",
+      "name": "Клубника 250 г",
+      "price_text": "Цена за 1 шт.349,00 ₽",
+      "old_price_text": "Цена за 1 шт.349,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNDgyMS9vcmlnaW5hbC8xLzIwMjItMDgtMjNUMDQlM0E1NyUzQTM1LjU1MTAwMCUyQjAwJTNBMDAvMTM0ODIxXzEuanBn.avif",
+      "card_text": "Клубника 250 г\n250 г\nЦена за 1 шт.\n349,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/98380-vinograd-chernyy-bez-kostochek-211fdb8",
+      "external_id": "98380",
+      "name": "Виноград черный без косточек",
+      "price_text": "Цена за 1 кг289,50 ₽",
+      "old_price_text": "Цена за 1 кг289,50 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzk4MzgwL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTI3JTNBMDkuNjk1OTgwJTJCMDAlM0EwMC85ODM4MF8xLmpwZw==.avif",
+      "card_text": "4,1\n30\nВиноград черный без косточек\n579,00 ₽ за 1 кг\nЦена за 1 кг\n289,50 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/268076-golubika-125-g-de3c138",
+      "external_id": "268076",
+      "name": "Голубика 125 г",
+      "price_text": "Цена за 1 шт.319,00 ₽",
+      "old_price_text": "Цена за 1 шт.319,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2ODA3Ni9vcmlnaW5hbC8xLzIwMjItMDgtMjJUMjIlM0EwMyUzQTQyLjY2MjAwMCUyQjAwJTNBMDAvMjY4MDc2XzEuanBn.avif",
+      "card_text": "5\n2\nГолубика 125 г\n125 г\nЦена за 1 шт.\n319,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/45607-ezhevika-125-g-aeb52ce",
+      "external_id": "45607",
+      "name": "Ежевика 125 г",
+      "price_text": "Цена за 1 шт.529,00 ₽",
+      "old_price_text": "Цена за 1 шт.529,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ1NjA3L29yaWdpbmFsLzEvMjAyMi0wOC0yM1QwNCUzQTQwJTNBMDAuMzUwMDAwJTJCMDAlM0EwMC80NTYwN18xLmpwZw==.avif",
+      "card_text": "мало оценок\n1\nЕжевика 125 г\n125 г\nЦена за 1 шт.\n529,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/27381795-golubika-artfruit-125-g-4ee7357",
+      "external_id": "27381795",
+      "name": "Голубика Artfruit 125 г",
+      "price_text": "Цена за 1 шт.399,00 ₽",
+      "old_price_text": "Цена за 1 шт.399,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MzgxNzk1L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNSUzQTMxJTNBNDQuNjM2NzAxJTJCMDAlM0EwMC8yNzM4MTc5NV8xLmpwZw==.avif",
+      "card_text": "4,4\n4\nГолубика Artfruit 125 г\n125 г\nЦена за 1 шт.\n399,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/10786-fizalis-v-lotke-100-g",
+      "external_id": "10786",
+      "name": "Физалис в лотке 100 г",
+      "price_text": "Цена за 1 шт.166,00 ₽",
+      "old_price_text": "Цена за 1 шт.166,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwNzg2L29yaWdpbmFsLzEvMjAyMi0wOC0yM1QxNyUzQTQ0JTNBMDEuMzEzMDAwJTJCMDAlM0EwMC8xMDc4Nl8xLmpwZw==.avif",
+      "card_text": "мало оценок\nФизалис в лотке 100 г\n100 г\nЦена за 1 шт.\n166,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1662945-malina-artfruit-250-g",
+      "external_id": "1662945",
+      "name": "Малина Artfruit 250 г",
+      "price_text": "Цена за 1 шт.1 069,00 ₽",
+      "old_price_text": "Цена за 1 шт.1 069,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NjI5NDUvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBNDklM0EyNS44MDgzOTUlMkIwMCUzQTAwLzE2NjI5NDVfMS5qcGc=.avif",
+      "card_text": "мало оценок\nМалина Artfruit 250 г\n250 г\nЦена за 1 шт.\n1 069,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/27381798-malina-artfruit-125-g-fe02fa3",
+      "external_id": "27381798",
+      "name": "Малина Artfruit 125 г",
+      "price_text": "Цена за 1 шт.629,00 ₽",
+      "old_price_text": "Цена за 1 шт.629,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MzgxNzk4L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNSUzQTMxJTNBNDUuNDk0ODcyJTJCMDAlM0EwMC8yNzM4MTc5OF8xLmpwZw==.avif",
+      "card_text": "3,7\n3\nМалина Artfruit 125 г\n125 г\nЦена за 1 шт.\n629,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/89854-vinograd-krasnyy-bez-kostochek-2aa3da7",
+      "external_id": "89854",
+      "name": "Виноград красный без косточек",
+      "price_text": "Цена за 1 кг149,70 ₽",
+      "old_price_text": "Цена за 1 кг149,70 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg5ODU0L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTI0JTNBMzIuMDA5MTc4JTJCMDAlM0EwMC84OTg1NF8xLmpwZw==.avif",
+      "card_text": "4,4\n33\nВиноград красный без косточек\n499,00 ₽ за 1 кг\nЦена за 1 кг\n149,70 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/89659-vinograd-krasnyy-s-kostochkoy-4de88a4",
+      "external_id": "89659",
+      "name": "Виноград красный с косточкой",
+      "price_text": "Цена за 1 кг164,70 ₽",
+      "old_price_text": "Цена за 1 кг164,70 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg5NjU5L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUxJTNBNTAuMjE4NTg3JTJCMDAlM0EwMC84OTY1OV8xLmpwZw==.avif",
+      "card_text": "3,5\n18\nВиноград красный с косточкой\n549,00 ₽ за 1 кг\nЦена за 1 кг\n164,70 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20512707-golubika-250-g-7b4e719",
+      "external_id": "20512707",
+      "name": "Голубика 250 г",
+      "price_text": "Цена за 1 шт.629,00 ₽",
+      "old_price_text": "Цена за 1 шт.629,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNTEyNzA3L29yaWdpbmFsLzEvMjAyMi0wOC0yOVQxMiUzQTAwJTNBNDkuNjg2MDAwJTJCMDAlM0EwMC8yMDUxMjcwN18xLmpwZw==.avif",
+      "card_text": "мало оценок\n2\nГолубика 250 г\n250 г\nЦена за 1 шт.\n629,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/48873990-golubika-puro-delicio-200-g",
+      "external_id": "48873990",
+      "name": "Голубика Puro Delicio 200 г",
+      "price_text": "Цена за 1 шт.579,00 ₽",
+      "old_price_text": "Цена за 1 шт.579,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4ODczOTkwL29yaWdpbmFsLzEvMjAyNS0xMS0wMSUyMDE1JTNBMjYlM0E0Ni4zMDY4ODclMkIwMCUzQTAwLzQ4ODczOTkwXzEuanBn.avif",
+      "card_text": "мало оценок\n1\nГолубика Puro Delicio 200 г\n200 г\nЦена за 1 шт.\n579,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/82906-vinograd-belyy-bez-kostochek-7594f1e",
+      "external_id": "82906",
+      "name": "Виноград белый без косточек",
+      "price_line": "137,70 ₽ за 300 г",
+      "composition": null,
+      "general_info": {
+        "Особенности": "Без косточек",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид ягод": "Виноград",
+        "Сорт": "Без сорта",
+        "Разновидность": "Белый",
+        "Вид упаковки": "Полиэтиленовый пакет",
+        "Условия хранения": "При температуре от +1°С до +3°С",
+        "Срок хранения": "7 сут"
+      },
+      "description": "Сладкий белый виноград без косточек — это вкусные и сочные ягоды, которые станут отличным десертом. Виноград стали выращивать еще 8 000 лет назад для получения вина и в качестве фрукта. Современные же сорта без косточек очень удобно есть! Виноград содержит много витаминов и минералов и очень полезен для здоровья: так, существует даже направление, специализирующееся на лечении виноградом: апмелотерапия.",
+      "collections_line": "В подборках Вид упаковки: ПакетВид: ВиноградБренд: Без бренда",
+      "reviews_summary": {
+        "rating_value": 3.7,
+        "review_count": 66,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ангелина",
+          "date": "2026-03-27",
+          "text": "Вкусные, хороший внешний вид",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2026-03-08",
+          "text": "Кислятина невозможная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Гузель",
+          "date": "2026-02-09",
+          "text": "Очень вкусный, спасибо!😍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzgyOTA2L29yaWdpbmFsLzEvMjAyNi0wNC0yNyUyMDE4JTNBMTIlM0EzNS42MzM1MjAlMkIwMCUzQTAwLzgyOTA2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ягоды"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/130082-klubnika-0442110",
+      "external_id": "130082",
+      "name": "Клубника",
+      "price_line": "308,70 ₽ за 300 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид ягод": "Клубника",
+        "Сорт": "Без сорта",
+        "Вид упаковки": "Полиэтиленовый пакет",
+        "Условия хранения": "При температуре от +2°С до +8°С",
+        "Срок хранения": "15 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид: КлубникаБренд: Без брендаВид упаковки: Пакет",
+      "reviews_summary": {
+        "rating_value": 2.8,
+        "review_count": 15,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2025-06-05",
+          "text": "Абсолютно безвкусная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2025-03-08",
+          "text": "Пришла побитая , но вкусная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ксения",
+          "date": "2024-05-11",
+          "text": "Никакая. Безвкусная совсем. Не советую",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzMDA4Mi9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1MyUzQTU1LjQ1MzU2OSUyQjAwJTNBMDAvMTMwMDgyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ягоды"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/134821-klubnika-250-g-d1b4a8b",
+      "external_id": "134821",
+      "name": "Клубника 250 г",
+      "price_line": "459,00 ₽ за 1 кг",
+      "composition": "клубника",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид ягод": "Клубника",
+        "Сорт": "Без сорта",
+        "Вес": "250.0 г",
+        "Страна происхождения": "Марокко",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "при температуре от +2°С до +6°С",
+        "Срок хранения": "14 сут"
+      },
+      "description": "Ароматные, спелые и яркие ягоды клубники - идеальное угощение и ингредиент для фруктовых лакомств! Из клубники получаются самые романтичные и нежные десерты: попробуйте приготовить клубнику со сливками или же окунуть крупные ягоды в растопленный шоколад, чтобы порадовать свою вторую половинку.",
+      "collections_line": "В подборках Вид: КлубникаСтрана происхождения: МароккоБренд: Без брендаВид упаковки: КонтейнерВес, гр: 201 - 300",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNDgyMS9vcmlnaW5hbC8xLzIwMjItMDgtMjNUMDQlM0E1NyUzQTM1LjU1MTAwMCUyQjAwJTNBMDAvMTM0ODIxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ягоды"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/98380-vinograd-chernyy-bez-kostochek-211fdb8",
+      "external_id": "98380",
+      "name": "Виноград черный без косточек",
+      "price_line": "289,50 ₽ за 500 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Особенности": "Без косточек",
+        "Вид ягод": "Виноград",
+        "Сорт": "Без сорта",
+        "Разновидность": "Чёрный",
+        "Вид упаковки": "Полиэтиленовый пакет",
+        "Условия хранения": "При температуре не выше +23°C",
+        "Срок хранения": "15 сут"
+      },
+      "description": "Черный виноград, а особенно его кожура и косточки содержат большое количество очень мощных природных антиоксидантов, которые намного сильнее витамина Е. Пигменты, которыми обладает черный виноград, способствуют повышению иммунитета организма. Употребление черного винограда благоприятно влияет на пищеварительные процессы, оказывает мягкое мочегонное и желчегонное действие.",
+      "collections_line": "В подборках Бренд: Без брендаВид упаковки: ПакетВид: Виноград",
+      "reviews_summary": {
+        "rating_value": 4.1,
+        "review_count": 30,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юлия",
+          "date": "2025-03-12",
+          "text": "В этот раз привезли отличный!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Людмила",
+          "date": "2024-10-15",
+          "text": "Вкусный,но помятый немного.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Лилия",
+          "date": "2024-10-15",
+          "text": "С косточками он",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzk4MzgwL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTI3JTNBMDkuNjk1OTgwJTJCMDAlM0EwMC85ODM4MF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ягоды"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/268076-golubika-125-g-de3c138",
+      "external_id": "268076",
+      "name": "Голубика 125 г",
+      "price_line": "459,00 ₽ за 1 кг",
+      "composition": "Голубика, черника.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Особенности": "Набор",
+        "Вид ягод": "Голубика, Черника",
+        "Сорт": "Без сорта",
+        "Вес": "125.0 г",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "При температуре от +4°C до +6°C",
+        "Срок хранения": "6 сут"
+      },
+      "description": "Наша миссия - каждый день радовать наших покупателей отличным сервисом и по-настоящему вкусными и свежими продуктами по справедливой цене.",
+      "collections_line": "В подборках Вид: ГолубикаБренд: Без брендаВид упаковки: КонтейнерВес, гр: 101 - 200",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Виктория",
+          "date": "2024-05-09",
+          "text": "Вкусная и сладкая",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "олег",
+          "date": "2024-05-01",
+          "text": "Замечаний нет",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2ODA3Ni9vcmlnaW5hbC8xLzIwMjItMDgtMjJUMjIlM0EwMyUzQTQyLjY2MjAwMCUyQjAwJTNBMDAvMjY4MDc2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ягоды"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/45607-ezhevika-125-g-aeb52ce",
+      "external_id": "45607",
+      "name": "Ежевика 125 г",
+      "price_line": "559,00 ₽ за 125 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид ягод": "Ежевика",
+        "Сорт": "Без сорта",
+        "Вес": "125.0 г",
+        "Условия хранения": "При температуре от 0°С до +5°С",
+        "Срок хранения": "14 сут"
+      },
+      "description": "В плодах ежевики содержится глюкоза, фруктоза, сахароза, каротин, тиамин, аскорбиновая кислота. По содержанию витаминов группы Р ежевика значительно превосходит малину. Кроме того, ежевика содержит токоферол, пектиновые вещества, органические кислоты (яблочную, лимонную, винную, салициловую), биофлавоноиды, никотиновую кислоту. В ежевике также обнаружено довольно большое количество микроэлементов (железо, калий, магний, фосфор, медь, марганец и другие). Ежевика богата органическими кислотами, содержит дубильные вещества, а также витамины A, C и K. Благодаря насыщенному витаминному составу ежевика с давних времён применяется в медицине. Ежевика в кулинарии используется при приготовлении джема, варенья, мармелада, сиропа, компота, её добавляют в выпечку, фруктовые салаты и т.д.",
+      "collections_line": "В подборках Бренд: Без брендаВес, гр: 101 - 200Вид: Ежевика",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Галина",
+          "date": "2023-04-01",
+          "text": "Спасибо. Ежевика и клубника очень ссвежие",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ1NjA3L29yaWdpbmFsLzEvMjAyMi0wOC0yM1QwNCUzQTQwJTNBMDAuMzUwMDAwJTJCMDAlM0EwMC80NTYwN18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ягоды"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/27381795-golubika-artfruit-125-g-4ee7357",
+      "external_id": "27381795",
+      "name": "Голубика Artfruit 125 г",
+      "price_line": "459,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид ягод": "Голубика",
+        "Вес": "125.0 г",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "При температуре от +3°С до +6°С",
+        "Срок хранения": "14 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: КонтейнерВес, гр: 101 - 200Вид: ГолубикаБренд: Artfruit",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2025-01-23",
+          "text": "Крупная вкусная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Лариса",
+          "date": "2024-11-03",
+          "text": "Не спелые, кислые аж зубы сводит",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2024-07-11",
+          "text": "Четверть ягод была не пригодна к употреблению",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MzgxNzk1L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNSUzQTMxJTNBNDQuNjM2NzAxJTJCMDAlM0EwMC8yNzM4MTc5NV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ягоды"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/10786-fizalis-v-lotke-100-g",
+      "external_id": "10786",
+      "name": "Физалис в лотке 100 г",
+      "price_line": "177,00 ₽ за 100 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид ягод": "Физалис",
+        "Сорт": "Без сорта",
+        "Вес": "100.0 г",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "При температуре 0°С до +5°С",
+        "Срок хранения": "15 сут"
+      },
+      "description": "Свежий и сочный физалис дополнит первые и вторые блюда, станет украшением десертов. Оранжевые плоды используют при приготовлении овощной икры, консервировании огурцов и томатов. Физалис — низкокалорийный продукт. В 100 граммах ягоды содержится 32 ккал. Из-за таких свойств плоды растения включают в диетические рецепты. Аппетитный оранжевый физалис добавит пикантные нотки овощному салату. На 500 грамм ингредиентов — свежих огурцов, помидоров, моркови и зелени — будет достаточно 3–4 сочных плодов. Их разрезают на дольки или кладут в блюдо целиком.",
+      "collections_line": "В подборках Бренд: Без брендаВид упаковки: ЛотокВес, гр: 51 - 100Вид: Физалис",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwNzg2L29yaWdpbmFsLzEvMjAyMi0wOC0yM1QxNyUzQTQ0JTNBMDEuMzEzMDAwJTJCMDAlM0EwMC8xMDc4Nl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ягоды"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1662945-malina-artfruit-250-g",
+      "external_id": "1662945",
+      "name": "Малина Artfruit 250 г",
+      "price_line": "459,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид ягод": "Малина",
+        "Сорт": "Без сорта",
+        "Разновидность": "Красный",
+        "Вес": "250.0 г",
+        "Страна происхождения": "Россия",
+        "Вид упаковки": "Полиэтиленовый пакет",
+        "Условия хранения": "При температуре от +1°С до +4°С",
+        "Срок хранения": "14 сут"
+      },
+      "description": "Artfruit – это ягоды уникальных сортов, созданных, чтобы дарить удовольствие. Натуральная сладость наших ягод – альтернатива любому десерту. Artfruit – ягоды вместо конфет. Малина Artfruit идеально сбалансирована по вкусу. Она всегда крупная и ароматная. Мы отбираем и бережно упаковываем самые сочные и аппетитные ягоды от проверенных поставщиков, чтобы вы каждый день, независимо от сезона, могли наслаждаться настоящей малиной.",
+      "collections_line": "В подборках Вид упаковки: ПакетВид: МалинаБренд: ArtfruitВес, гр: 201 - 300Страна происхождения: Россия",
+      "reviews_summary": {
+        "rating_value": 2.3,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2024-08-03",
+          "text": "Очень кислая!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Пикулева",
+          "date": "2023-09-13",
+          "text": "Малина очень вкусная, ягоды крупные, чистые, не одной испорченной",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Мария",
+          "date": "2023-07-24",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NjI5NDUvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBNDklM0EyNS44MDgzOTUlMkIwMCUzQTAwLzE2NjI5NDVfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ягоды"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/27381798-malina-artfruit-125-g-fe02fa3",
+      "external_id": "27381798",
+      "name": "Малина Artfruit 125 г",
+      "price_line": "639,00 ₽ за 125 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид ягод": "Малина",
+        "Вес": "125.0 г",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "При температуре от +3°С до +6°С",
+        "Срок хранения": "7 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид: МалинаБренд: ArtfruitВид упаковки: КонтейнерВес, гр: 101 - 200",
+      "reviews_summary": {
+        "rating_value": 3.7,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Полина",
+          "date": "2024-03-29",
+          "text": "Крупная и сладкая ягода) рекомендую!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2024-02-02",
+          "text": "Сладкая, сочная, напоминает дачную, но без червяков",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2023-11-19",
+          "text": "Кислятина, денег жалко",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MzgxNzk4L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNSUzQTMxJTNBNDUuNDk0ODcyJTJCMDAlM0EwMC8yNzM4MTc5OF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ягоды"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/89854-vinograd-krasnyy-bez-kostochek-2aa3da7",
+      "external_id": "89854",
+      "name": "Виноград красный без косточек",
+      "price_line": "459,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Особенности": "Без косточек",
+        "Вид ягод": "Виноград",
+        "Сорт": "Без сорта",
+        "Разновидность": "Красный",
+        "Вид упаковки": "Полиэтиленовый пакет",
+        "Условия хранения": "В сухом прохладном месте",
+        "Срок хранения": "15 сут"
+      },
+      "description": "Представляет собой сочетание сладости и кислоты в различных соотношениях, без каких-либо других отличительных особенностей.",
+      "collections_line": "В подборках Вид: ВиноградБренд: Без брендаВид упаковки: Пакет",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 33,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2025-02-14",
+          "text": "С косточками.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-01-28",
+          "text": "Виноград очень вкусный, сочный. Без косточек. Не разочаровал.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Светлана",
+          "date": "2024-11-10",
+          "text": "Сладкий, вкусный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg5ODU0L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTI0JTNBMzIuMDA5MTc4JTJCMDAlM0EwMC84OTg1NF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ягоды"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/89659-vinograd-krasnyy-s-kostochkoy-4de88a4",
+      "external_id": "89659",
+      "name": "Виноград красный с косточкой",
+      "price_line": "137,70 ₽ за 300 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид ягод": "Виноград",
+        "Сорт": "Без сорта",
+        "Разновидность": "Красный",
+        "Вид упаковки": "Полиэтиленовый пакет",
+        "Условия хранения": "При температуре от +1°C до +8 °C",
+        "Срок хранения": "15 сут"
+      },
+      "description": "Полезные свойства красного винограда распространяются на весь человеческий организм в целом. Однако, наибольшую пользу красный виноград приносит почкам, сосудам, печени и суставам человека.",
+      "collections_line": "В подборках Бренд: Без брендаВид упаковки: ПакетВид: Виноград",
+      "reviews_summary": {
+        "rating_value": 3.5,
+        "review_count": 18,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Матвей",
+          "date": "2025-09-26",
+          "text": "Не понравился от слова совсем",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Маргарита",
+          "date": "2025-08-12",
+          "text": "Очень вкусный, не приторный, постоянно покупаю виноград сорта Ред Глоб..",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2025-02-03",
+          "text": "Виноград крупный, в меру сладкий, но не на отлично.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg5NjU5L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUxJTNBNTAuMjE4NTg3JTJCMDAlM0EwMC84OTY1OV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ягоды"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20512707-golubika-250-g-7b4e719",
+      "external_id": "20512707",
+      "name": "Голубика 250 г",
+      "price_line": "609,00 ₽ за 250 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид ягод": "Голубика",
+        "Сорт": "Без сорта",
+        "Вес": "250.0 г",
+        "Вид упаковки": "Пластиковый контейнер",
+        "Условия хранения": "При температуре от +2°C до +6°C",
+        "Срок хранения": "7 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: КонтейнерВес, гр: 201 - 300Вид: ГолубикаБренд: Без бренда",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Виктория",
+          "date": "2023-08-31",
+          "text": "Краснодар 31.08.23",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Антонина",
+          "date": "2023-07-09",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNTEyNzA3L29yaWdpbmFsLzEvMjAyMi0wOC0yOVQxMiUzQTAwJTNBNDkuNjg2MDAwJTJCMDAlM0EwMC8yMDUxMjcwN18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Ягоды"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/48873990-golubika-puro-delicio-200-g",
+      "external_id": "48873990",
+      "name": "Голубика Puro Delicio 200 г",
+      "price_line": "649,00 ₽ за 200 г",
+      "composition": "голубика",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид ягод": "Голубика",
+        "Вес": "200.0 г",
+        "Вид упаковки": "Пластиковый стакан",
+        "Условия хранения": "при температуре от +2°С до +6°С",
+        "Срок хранения": "1 мес"
+      },
+      "description": "Вкусные, сочные и хрустящие ягоды, выращенные в экологичных условиях. Голубика очень популярна среди приверженцев здорового питания. А все потому, что в ее составе много витаминов и мало сахара. Эта сине-голубая ягодка является самым настоящим природным антиоксидантом, способствующим выведению токсинов из организма. При регулярном употреблении она помогает нормализовать работу нервной системы, укрепить память, повысить настроение, наладить сон. Ее можно кушать в самостоятельном виде, а также добавлять в кашу, йогурт, творог, смузи.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4ODczOTkwL29yaWdpbmFsLzEvMjAyNS0xMS0wMSUyMDE1JTNBMjYlM0E0Ni4zMDY4ODclMkIwMCUzQTAwLzQ4ODczOTkwXzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1774 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/jogurti",
+    "fetched_at": "2026-05-04T00:54:30.762030+00:00"
+  },
+  "section": {
+    "slug": "moloko-sir-yajtsa-rastitelnie-produkti",
+    "name": "Молоко, сыр, яйца, растительные продукты"
+  },
+  "category": {
+    "slug": "jogurti",
+    "name": "Йогурты",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Йогурты"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/59431-yogurt-teos-grecheskiy-gustoy-natural-nyy-bez-dobavleniya-sahara-2-belarus-140-g",
+      "external_id": "59431",
+      "name": "Йогурт Teos Греческий густой натуральный без добавления...",
+      "price_text": "Цена за 1 шт.64,90 ₽",
+      "old_price_text": "Цена за 1 шт.64,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU5NDMxL29yaWdpbmFsLzEvMjAyNi0wNC0yNCUyMDExJTNBMTAlM0EyMS4xMDI2MTUlMkIwMCUzQTAwLzU5NDMxXzEuanBn.avif",
+      "card_text": "5\n17\nЙогурт Teos Греческий густой натуральный без добавления...\n140 г\nЦена за 1 шт.\n64,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/18519914-yogurt-kolomenskiy-chernika-malina-mango-5-170-g-04a10eb",
+      "external_id": "18519914",
+      "name": "Йогурт Коломенский черника-малина-манго 5% 170 г",
+      "price_text": "Цена за 1 шт.96,90 ₽",
+      "old_price_text": "Цена за 1 шт.96,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4NTE5OTE0L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTQ2JTNBMjUuMDEwMTQ3JTJCMDAlM0EwMC8xODUxOTkxNF8xLmpwZw==.avif",
+      "card_text": "5\n1\nЙогурт Коломенский черника-малина-манго 5% 170 г\n170 г\nЦена за 1 шт.\n96,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/835924-yogurt-epica-s-klubnikoy-4-8-130-g",
+      "external_id": "835924",
+      "name": "Йогурт Epica с клубникой 4,8% 130 г",
+      "price_text": "Цена за 1 шт.59,90 ₽",
+      "old_price_text": "Цена за 1 шт.59,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzgzNTkyNC9vcmlnaW5hbC8xLzIwMjUtMTAtMzElMjAwOSUzQTM2JTNBNTQuMTgzMjQ3JTJCMDAlM0EwMC84MzU5MjRfMS5qcGc=.avif",
+      "card_text": "4,4\n3\nЙогурт Epica с клубникой 4,8% 130 г\n130 г\nЦена за 1 шт.\n59,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/44586062-yogurt-metro-chef-grecheskiy-7-1-kg-ee99d6e",
+      "external_id": "44586062",
+      "name": "Йогурт METRO Chef Греческий 7% 1 кг",
+      "price_text": "Цена за 1 шт.309,00 ₽",
+      "old_price_text": "Цена за 1 шт.309,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ0NTg2MDYyL29yaWdpbmFsLzEvMjAyNi0wMi0wMiUyMDEzJTNBNDAlM0ExNy4wNzAyMTclMkIwMCUzQTAwLzQ0NTg2MDYyXzEuanBn.avif",
+      "card_text": "4,3\n7\nЙогурт METRO Chef Греческий 7% 1 кг\n1 кг\nЦена за 1 шт.\n309,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/29133-yogurt-lactica-grecheskiy-4-bzmzh-120-g-85e4134",
+      "external_id": "29133",
+      "name": "Йогурт Lactica Греческий 4% БЗМЖ 120 гБез сахара",
+      "price_text": "Цена за 1 шт.67,90 ₽",
+      "old_price_text": "Цена за 1 шт.67,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI5MTMzL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA4JTNBNDUlM0EwNy4wNzM5NTclMkIwMCUzQTAwLzI5MTMzXzEuanBn.avif",
+      "card_text": "5\n3\nЙогурт Lactica Греческий 4% БЗМЖ 120 г\nБез сахара\n120 г\nЦена за 1 шт.\n67,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/30702262-yogurt-neo-grecheskiy-klassicheskiy-2-230-g-4063b45",
+      "external_id": "30702262",
+      "name": "Йогурт Neo Греческий классический 2% 230 г",
+      "price_text": "Цена за 1 шт.86,90 ₽",
+      "old_price_text": "Цена за 1 шт.86,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwNzAyMjYyL29yaWdpbmFsLzEvMjAyNi0wMy0zMSUyMDE1JTNBNTElM0ExNy4xNzUyNDQlMkIwMCUzQTAwLzMwNzAyMjYyXzEuanBn.avif",
+      "card_text": "5\n2\nЙогурт Neo Греческий классический 2% 230 г\n230 г\nЦена за 1 шт.\n86,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22006152-yogurt-metro-chef-klassicheskiy-3-2-bzmzh-1-kg-1ff5d74",
+      "external_id": "22006152",
+      "name": "Йогурт METRO Chef классический 3,2% БЗМЖ 1 кг",
+      "price_text": "Цена за 1 шт.229,00 ₽",
+      "old_price_text": "Цена за 1 шт.229,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyMDA2MTUyL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0EyNC45OTI4ODElMkIwMCUzQTAwLzIyMDA2MTUyXzEuanBn.avif",
+      "card_text": "4,4\n21\nЙогурт METRO Chef классический 3,2% БЗМЖ 1 кг\n1 кг\nЦена за 1 шт.\n229,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20866189-yogurt-laplandia-malina-syr-maskarpone-7-2-bzmzh-180-g-9cca18e",
+      "external_id": "20866189",
+      "name": "Йогурт Laplandia малина-сыр маскарпоне 7,2% БЗМЖ 180 г",
+      "price_text": "Цена без скидки за 1 шт.103,00 ₽Цена со скидкой за 1 шт.84,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.84,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwODY2MTg5L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTU3JTNBNDcuMjI1Mzk0JTJCMDAlM0EwMC8yMDg2NjE4OV8xLmpwZw==.avif",
+      "card_text": "4,9\n5\nСкидка\n-18%\nЙогурт Laplandia малина-сыр маскарпоне 7,2% БЗМЖ 180 г\n180 г\nЦена без скидки за 1 шт.\n103,00 ₽\nЦена со скидкой за 1 шт.\n84,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1128264-yogurt-valio-viola-laplandia-slivochnyy-so-vkusom-krem-bryule-7-bzmzh-180-g-6332477",
+      "external_id": "1128264",
+      "name": "Йогурт Valio Viola Laplandia сливочный со вкусом крем-брюле...",
+      "price_text": "Цена без скидки за 1 шт.103,00 ₽Цена со скидкой за 1 шт.84,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.84,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMjgyNjQvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBMzYlM0EzOS4wMjQ0MjUlMkIwMCUzQTAwLzExMjgyNjRfMS5qcGc=.avif",
+      "card_text": "5\n4\nСкидка\n-18%\nЙогурт Valio Viola Laplandia сливочный со вкусом крем-брюле...\n180 г\nЦена без скидки за 1 шт.\n103,00 ₽\nЦена со скидкой за 1 шт.\n84,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/36270107-yogurt-savushkin-lesnaya-yagoda-2-bzmzh-120-g",
+      "external_id": "36270107",
+      "name": "Йогурт Савушкин лесная ягода 2% БЗМЖ 120 г",
+      "price_text": "Цена за 1 шт.34,90 ₽",
+      "old_price_text": "Цена за 1 шт.34,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2MjcwMTA3L29yaWdpbmFsLzEvMjAyNC0wOC0xNVQxNiUzQTA2JTNBNDIuODM4MjI1JTJCMDAlM0EwMC8zNjI3MDEwN18xLmpwZw==.avif",
+      "card_text": "Йогурт Савушкин лесная ягода 2% БЗМЖ 120 г\n120 г\nЦена за 1 шт.\n34,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/31009902-yogurt-grecheskiy-prostokvashino-bzmzh-2-235-g-d6f6e09",
+      "external_id": "31009902",
+      "name": "Йогурт Греческий Простоквашино БЗМЖ 2% 235 г",
+      "price_text": "Цена за 1 шт.87,90 ₽",
+      "old_price_text": "Цена за 1 шт.87,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxMDA5OTAyL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDUlM0E0NC4wNDQ5NzYlMkIwMCUzQTAwLzMxMDA5OTAyXzEuanBn.avif",
+      "card_text": "5\n3\nЙогурт Греческий Простоквашино БЗМЖ 2% 235 г\n235 г\nЦена за 1 шт.\n87,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1128263-yogurt-laplandia-s-klubnikoy-pecheniem-7-bzmzh-180-g-0d2164d",
+      "external_id": "1128263",
+      "name": "Йогурт Laplandia с клубникой-печеньем 7% БЗМЖ 180 г",
+      "price_text": "Цена без скидки за 1 шт.103,00 ₽Цена со скидкой за 1 шт.84,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.84,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMjgyNjMvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBMzYlM0EzOC40MTI4NjUlMkIwMCUzQTAwLzExMjgyNjNfMS5qcGc=.avif",
+      "card_text": "5\n3\nСкидка\n-18%\nЙогурт Laplandia с клубникой-печеньем 7% БЗМЖ 180 г\n180 г\nЦена без скидки за 1 шт.\n103,00 ₽\nЦена со скидкой за 1 шт.\n84,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20717482-yogurt-pitievoy-teos-active-grecheskiy-natural-nyy-bez-dobavleniya-sahara-2-belarus-260-ml",
+      "external_id": "20717482",
+      "name": "Йогурт питьевой Teos Active Греческий натуральный без...",
+      "price_text": "Цена без скидки за 1 шт.79,90 ₽Цена со скидкой за 1 шт.72,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.72,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNzE3NDgyL29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDIwJTNBNDQlM0EwNS40NzQyNjYlMkIwMCUzQTAwLzIwNzE3NDgyXzEuanBn.avif",
+      "card_text": "5\n3\nСкидка\n-9%\nЙогурт питьевой Teos Active Греческий натуральный без...\n260 г\nЦена без скидки за 1 шт.\n79,90 ₽\nЦена со скидкой за 1 шт.\n72,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/25230184-yogurt-pitievoy-aktibio-1-8-bzmzh-870-ml-426e130",
+      "external_id": "25230184",
+      "name": "Йогурт питьевой Актибио 1,8% БЗМЖ 870 мл",
+      "price_text": "Цена без скидки за 1 шт.184,00 ₽Цена со скидкой за 1 шт.159,01 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.159,01 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1MjMwMTg0L29yaWdpbmFsLzEvMjAyNi0wNC0wOCUyMDA5JTNBMDglM0EzMy4zODI3MDAlMkIwMCUzQTAwLzI1MjMwMTg0XzEuanBn.avif",
+      "card_text": "5\n3\nСкидка\n-14%\nЙогурт питьевой Актибио 1,8% БЗМЖ 870 мл\n870 мл\nЦена без скидки за 1 шт.\n184,00 ₽\nЦена со скидкой за 1 шт.\n159,01 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/101900-yogurt-epica-bouquet-s-golubikoy-i-lavandoy-4-8-130-g",
+      "external_id": "101900",
+      "name": "Йогурт Epica Bouquet с голубикой и лавандой 4,8% 130 г",
+      "price_text": "Цена за 1 шт.59,90 ₽",
+      "old_price_text": "Цена за 1 шт.59,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwMTkwMC9vcmlnaW5hbC8xLzIwMjUtMDMtMTclMjAxMyUzQTE4JTNBNTQuMDE3Mjk4JTJCMDAlM0EwMC8xMDE5MDBfMS5qcGc=.avif",
+      "card_text": "5\n2\nЙогурт Epica Bouquet с голубикой и лавандой 4,8% 130 г\n130 г\nЦена за 1 шт.\n59,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/46090093-yogurt-pitievoy-aktibio-bez-sahara-s-klubnikoy-i-chernikoy-bez-sahara-1-5-bzmzh-260-ml",
+      "external_id": "46090093",
+      "name": "Йогурт питьевой Актибио без сахара с клубникой и черникой...Без сахара",
+      "price_text": "Цена без скидки за 1 шт.79,90 ₽Цена со скидкой за 1 шт.74,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.74,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2MDkwMDkzL29yaWdpbmFsLzEvMjAyNS0wNC0wOSUyMDEyJTNBMzMlM0EyNy4wOTU0MzElMkIwMCUzQTAwLzQ2MDkwMDkzXzEuanBn.avif",
+      "card_text": "мало оценок\n1\nСкидка\n-6%\nЙогурт питьевой Актибио без сахара с клубникой и черникой...\nБез сахара\n260 мл\nЦена без скидки за 1 шт.\n79,90 ₽\nЦена со скидкой за 1 шт.\n74,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/48038310-yogurt-pitievoy-teos-kivi-i-yabloko-1-8-bzmzh-260-g",
+      "external_id": "48038310",
+      "name": "Йогурт питьевой Teos киви и яблоко 1,8% БЗМЖ 260 г",
+      "price_text": "Цена без скидки за 1 шт.79,90 ₽Цена со скидкой за 1 шт.72,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.72,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4MDM4MzEwL29yaWdpbmFsLzEvMjAyNS0wOS0wMSUyMDE0JTNBNDYlM0ExMC4zNzI3MTYlMkIwMCUzQTAwLzQ4MDM4MzEwXzEuanBn.jpg",
+      "card_text": "мало оценок\nСкидка\n-9%\nЙогурт питьевой Teos киви и яблоко 1,8% БЗМЖ 260 г\n260 г\nЦена без скидки за 1 шт.\n79,90 ₽\nЦена со скидкой за 1 шт.\n72,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20717481-yogurt-pitievoy-teos-active-grecheskiy-so-vkusom-vishni-i-granata-1-8-belarus-260-ml",
+      "external_id": "20717481",
+      "name": "Йогурт питьевой Teos Active Греческий со вкусом вишни и...",
+      "price_text": "Цена без скидки за 1 шт.79,90 ₽Цена со скидкой за 1 шт.72,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.72,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNzE3NDgxL29yaWdpbmFsLzEvMjAyNS0xMS0wMSUyMDA4JTNBMTUlM0E1OS43OTMxODUlMkIwMCUzQTAwLzIwNzE3NDgxXzEuanBn.jpg",
+      "card_text": "Скидка\n-9%\nЙогурт питьевой Teos Active Греческий со вкусом вишни и...\n260 г\nЦена без скидки за 1 шт.\n79,90 ₽\nЦена со скидкой за 1 шт.\n72,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/35702847-yogurt-viola-laplandia-slivochnyy-desert-so-vkusom-fistashki-7-1-bzmzh-180-g",
+      "external_id": "35702847",
+      "name": "Йогурт Viola Laplandia сливочный десерт со вкусом фисташки...",
+      "price_text": "Цена без скидки за 1 шт.105,00 ₽Цена со скидкой за 1 шт.84,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.84,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM1NzAyODQ3L29yaWdpbmFsLzEvMjAyNi0wNS0wMSUyMDA3JTNBMTklM0ExMi4zNTYzMzYlMkIwMCUzQTAwLzM1NzAyODQ3XzEuanBn.jpg",
+      "card_text": "Скидка\n-19%\nЙогурт Viola Laplandia сливочный десерт со вкусом фисташки...\n180 г\nЦена без скидки за 1 шт.\n105,00 ₽\nЦена со скидкой за 1 шт.\n84,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19266881-yogurt-kolomenskiy-malina-grusha-5-170-g-20b3352",
+      "external_id": "19266881",
+      "name": "Йогурт Коломенский Малина-груша 5% 170 г",
+      "price_text": "Цена за 1 шт.96,90 ₽",
+      "old_price_text": "Цена за 1 шт.96,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5MjY2ODgxL29yaWdpbmFsLzEvMjAyNS0wNC0xMSUyMDE0JTNBMzIlM0EyOC40ODIzMDUlMkIwMCUzQTAwLzE5MjY2ODgxXzEuanBn.jpg",
+      "card_text": "мало оценок\n2\nЙогурт Коломенский Малина-груша 5% 170 г\n170 г\nЦена за 1 шт.\n96,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/46172608-yogurt-pitievoy-frugurt-chernika-1-930-g-1f5bb61",
+      "external_id": "46172608",
+      "name": "Йогурт питьевой Фругурт Черника 1% 930 г",
+      "price_text": "Цена без скидки за 1 шт.131,00 ₽Цена со скидкой за 1 шт.109,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.109,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2MTcyNjA4L29yaWdpbmFsLzEvMjAyNi0wMy0zMSUyMDE1JTNBNTElM0E1NC45NTQ0MzIlMkIwMCUzQTAwLzQ2MTcyNjA4XzEuanBn.jpg",
+      "card_text": "Скидка\n-17%\nЙогурт питьевой Фругурт Черника 1% 930 г\n930 г\nЦена без скидки за 1 шт.\n131,00 ₽\nЦена со скидкой за 1 шт.\n109,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/18519912-yogurt-kolomenskoe-klubnika-banan-5-170-g-c98b6fe",
+      "external_id": "18519912",
+      "name": "Йогурт Коломенское клубника-банан 5% 170 г",
+      "price_text": "Цена за 1 шт.96,90 ₽",
+      "old_price_text": "Цена за 1 шт.96,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4NTE5OTEyL29yaWdpbmFsLzEvMjAyNC0xMS0xNSUyMDE0JTNBMDIlM0EwNS41NTc2NjklMkIwMCUzQTAwLzE4NTE5OTEyXzEuanBn.jpg",
+      "card_text": "4,8\n5\nЙогурт Коломенское клубника-банан 5% 170 г\n170 г\nЦена за 1 шт.\n96,90 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/59431-yogurt-teos-grecheskiy-gustoy-natural-nyy-bez-dobavleniya-sahara-2-belarus-140-g",
+      "external_id": "59431",
+      "name": "Йогурт Teos Греческий густой натуральный без добавления сахара 2% Беларусь 140 г",
+      "price_line": "63,90 ₽ за 140 г",
+      "composition": "Изготовлен из молока нормализованного пастеризованного с использованием закваски, состоящей из термофильных молочнокислых стрептококков и болгарской молочнокислой палочки. Может содержать следы глютена, ореха. Количество молочнокислых микроорганизмов, КОЕ в 1 г продукта, не менее 1х10(7). Допускается отделение сыворотки.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Йогурт",
+        "Вид йогурта": "Ложковый",
+        "Вкус/Добавки": "Без добавок",
+        "Жирность": "2 %",
+        "Вес": "140.0 г",
+        "Тип сырья": "Коровье",
+        "Способ изготовления": "Резервуарный",
+        "Вид упаковки": "Пластиковый стакан",
+        "Условия хранения": "При температуре от +2ºС до +6ºС",
+        "Срок хранения": "35 сут",
+        "Условия хранения 2": "После вскрытия упаковки продукт не хранить"
+      },
+      "description": "Греческий йогурт «Teos » на 100% натуральный продукт, так как мы его производим только из натурального свежего молока, сквашивая его специально подобранной закваской. Поэтому у него исключительные диетические свойства и замечательный вкус. Белка в нем вдвое больше, чем в классическом йогурте – на 100 граммов продукта - 7 граммов белка. Греческий йогурт является также источником кальция, магния и натрия. Кроме того, греческий йогурт стабилизирует уровень глюкозы в крови. Полезные бактерии в его составе благотворно влияют на иммунную систему, способствуют лучшему усвоению пищи, нормализуют работу желудка и кишечника. Маленькая порция в 140г идеально подойдет для здорового перекуса.",
+      "collections_line": "В подборках Жирность, %: 1,6 - 2,5Особенности: БЗМЖДобавки: Без добавокВид йогурта: ЛожковыйВид упаковки: Пластиковый стаканТип сырья: Коровье молокоСпособ изготовления: РезервуарныйБренд: TeosВес, гр: 101 - 200Для детей: ДаКалорийность на 100 гр, ккал: До 99",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 17,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Людмила",
+          "date": "2024-12-28",
+          "text": "Самый вкусный йогурт, рекомендую 👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Вероника",
+          "date": "2024-05-06",
+          "text": "Восхитительный йогурт. Ещё им идеально можно заменить жирную сметану",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Борис",
+          "date": "2024-03-05",
+          "text": "Хороший йогурт",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU5NDMxL29yaWdpbmFsLzEvMjAyNi0wNC0yNCUyMDExJTNBMTAlM0EyMS4xMDI2MTUlMkIwMCUzQTAwLzU5NDMxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Йогурты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/18519914-yogurt-kolomenskiy-chernika-malina-mango-5-170-g-04a10eb",
+      "external_id": "18519914",
+      "name": "Йогурт Коломенский черника-малина-манго 5% 170 г",
+      "price_line": "96,90 ₽ за 170 г",
+      "composition": "Сливки, молоко обезжиренное, фруктово-ягодный наполнитель для молочных продуктов черника-малина (сахар, черника, малина, загуститель-пектин, регуляторы кислотности - лимонная кислота, цитрат натрия) манго (сахар, манго, вода, стабилизатор - крахмал модифицированный кукурузный, ароматизатор, краситель - каротин) йогуртная закваска.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Йогурт",
+        "Вид йогурта": "Ложковый",
+        "Вкус/Добавки": "Манго, Малина, Черника",
+        "Жирность": "5 %",
+        "Вес": "170.0 г",
+        "Тип сырья": "Коровье",
+        "Способ изготовления": "Термостатный",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "При температуре от +2°C до +6°C",
+        "Срок хранения": "14 сут"
+      },
+      "description": "Ложковый йогурт, упакованный в стеклянную баночку, выпускается под торговой маркой Коломенское. Он прекрасно утоляет голод, поэтому подойдет для употребления в завтрак или полдник, а также в качестве полезного десерта. Нежное лакомство на основе натуральных ингредиентов, в том числе обезжиренного молока, сливок и закваски, дополнено фруктово-ягодным наполнителем со вкусом черники, малины и манго. Три слоя йогурта можно предварительно смешать для получения однородной ароматной массы.",
+      "collections_line": "В подборках Вид упаковки: Стеклянная банкаКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 101 - 200Особенности: БЗМЖДобавки: МангоВид йогурта: ЛожковыйБренд: КоломенскоеЖирность, %: 5 - 6,99Тип сырья: Коровье молокоСпособ изготовления: Термостатный",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Оксана",
+          "date": "2025-05-18",
+          "text": "Очеень вкусно и натурально",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4NTE5OTE0L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTQ2JTNBMjUuMDEwMTQ3JTJCMDAlM0EwMC8xODUxOTkxNF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Йогурты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/835924-yogurt-epica-s-klubnikoy-4-8-130-g",
+      "external_id": "835924",
+      "name": "Йогурт Epica с клубникой 4,8% 130 г",
+      "price_line": "57,90 ₽ за 130 г",
+      "composition": "Обезжиренное молоко, наполнитель Клубника (сахар, клубника, вода, крахмал кукурузный, сок лимона концентрированный, ароматизаторы натуральные, концентрат из моркови, загуститель — камедь рожкового дерева), сливки, йогуртовая закваска.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Йогурт",
+        "Вид йогурта": "Ложковый",
+        "Вкус/Добавки": "Клубника",
+        "Жирность": "4,8 %",
+        "Вес": "130.0 г",
+        "Тип сырья": "Коровье",
+        "Способ изготовления": "Резервуарный",
+        "Вид упаковки": "Пластиковый стакан",
+        "Примечание к составу": "Продукт может содержать следы яиц, глютена, сои, арахиса и других орехов.",
+        "Аннотация к содержанию углеводов": "в том числе сахарозы 8,8 г",
+        "Условия хранения": "При температуре от +2°C до +6°C",
+        "Срок хранения": "40 сут"
+      },
+      "description": "Мы вдохновляемся природой, нашей командой и вами. Стараемся замечать необычное в привычном и превращать это в новую Epica. Изобретать йогурт заново и всегда делать его по-своему. Для изготовления йогурта Epica используется в три раза больше молока, чем для изготовления обычного йогурта. После сквашивания лишняя сыворотка отделяется от густого йогурта с помощью технологии сепарации так Epica приобретает вашу любимую кремовую консистенцию, а содержание белка в ней увеличивается. Все и так знают, что белок нужен каждому, кто хочет иметь классную форму. Но аминокислоты белка отвечают еще и за концентрацию, обмен веществ и просто хорошее настроение. В каждой баночке Epica минимум 6 граммов белка, а в бутылочках до 13,6. В свежий йогурт мы добавляем фрукты, ягоды, орехи, злаки и даже цветы. И стараемся смешивать их так, как до нас никто не смешивал. Поэтому Epica такая разная и всегда необычная. Мы контролируем все этапы производства - от закупки молока и фруктов до хранения продукции на складе. Поэтому йогурты Epica отличаются не только вкусом и пользой, но и соответствуют международному стандарту Ifs Food.",
+      "collections_line": "В подборках Жирность, %: 3,6 - 4,9Тип сырья: Коровье молокоОсобенности: БЗМЖСпособ изготовления: РезервуарныйДобавки: КлубникаВид йогурта: ЛожковыйБренд: EpicaВид упаковки: Пластиковый стаканКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 101 - 200",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2023-02-01",
+          "text": "Химический вкус",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александр",
+          "date": "2023-01-03",
+          "text": "Самый любимый вкус",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2022-09-24",
+          "text": "Отлично для завтрака)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzgzNTkyNC9vcmlnaW5hbC8xLzIwMjUtMTAtMzElMjAwOSUzQTM2JTNBNTQuMTgzMjQ3JTJCMDAlM0EwMC84MzU5MjRfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Йогурты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/44586062-yogurt-metro-chef-grecheskiy-7-1-kg-ee99d6e",
+      "external_id": "44586062",
+      "name": "Йогурт METRO Chef Греческий 7% 1 кг",
+      "price_line": "309,00 ₽ за 1 кг",
+      "composition": "молоко нормализованное, молочный белок, закваска молочных культур",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Йогурт",
+        "Вид йогурта": "Ложковый",
+        "Вкус/Добавки": "Без добавок",
+        "Жирность": "7 %",
+        "Вес": "1.0 кг",
+        "Тип сырья": "Коровье",
+        "Способ изготовления": "Термостатный",
+        "Вид упаковки": "Дой-пак с дозатором",
+        "Объем": "1.0 л",
+        "Условия хранения": "при температуре от 0°С до +6°С",
+        "Срок хранения": "7 сут"
+      },
+      "description": "Греческий йогурт METRO Chef изготовлен по традиционному греческому рецепту, имеет более плотную консистенцию, чем обычные, без растительных жиров и консервантов.",
+      "collections_line": "В подборках Бренд: METRO ChefВид упаковки: Дой-пак с дозаторомТип сырья: Коровье молокоСпособ изготовления: ТермостатныйДобавки: Без добавокКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 701 - 1000Жирность, %: 5 - 6,99Вид йогурта: Ложковый",
+      "reviews_summary": {
+        "rating_value": 4.3,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Антон",
+          "date": "2026-04-16",
+          "text": "Йогурт не греческий, на самом деле питьевой с низким содержанием белка.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2026-03-17",
+          "text": "Самый вкусный йогурт из всех в магазинов сейчас.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2026-02-16",
+          "text": "Очень вкусно, спасибо",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ0NTg2MDYyL29yaWdpbmFsLzEvMjAyNi0wMi0wMiUyMDEzJTNBNDAlM0ExNy4wNzAyMTclMkIwMCUzQTAwLzQ0NTg2MDYyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Йогурты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/29133-yogurt-lactica-grecheskiy-4-bzmzh-120-g-85e4134",
+      "external_id": "29133",
+      "name": "Йогурт Lactica Греческий 4% БЗМЖ 120 г",
+      "price_line": "73,90 ₽ за 120 г · Без сахара",
+      "composition": "молоко обезжиренное, молоко цельное с использованием йогуртовой закваски",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Йогурт",
+        "Вид йогурта": "Ложковый",
+        "Вкус/Добавки": "Без добавок",
+        "Жирность": "4 %",
+        "Вес": "120.0 г",
+        "Тип сырья": "Коровье",
+        "Способ изготовления": "Резервуарный",
+        "Вид упаковки": "Пластиковый стакан",
+        "Условия хранения": "При температуре от +2°С до +6°C",
+        "Срок хранения": "29 сут",
+        "Условия хранения 2": "После вскрытия упаковки продукт хранить при температуре от +2°С до +6°C",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Йогурт Lactica сделан из обезжиренного и цельного молока, йогуртовой закваски. В натуральном продукте нет сахара. Благодаря двойной дозе белка, йогурт подходит людям, которые сидят на диете и приводят фигуру в форму. Из-за отсутствия консервантов кисломолочный продукт хранится не дольше месяца. После вскрытия упаковки йогурт нужно употребить в течение суток. Натуральный кисломолочный продукт станет легким и сытным перекусом. По желанию в стаканчик с йогуртом добавляют свежие ягоды или кусочки фруктов.",
+      "collections_line": "В подборках Способ изготовления: РезервуарныйВес, гр: 101 - 200Бренд: LacticaКалорийность на 100 гр, ккал: До 99Тип сырья: Коровье молокоДобавки: Без добавокВид упаковки: Пластиковый стаканЖирность, %: 3,6 - 4,9Без сахара: ДаВид йогурта: ЛожковыйОсобенности: БЗМЖ",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Нонна",
+          "date": "2025-06-10",
+          "text": "Без сахара, натуральный состав",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Виктория",
+          "date": "2023-11-13",
+          "text": "Беру для салатов , когда на диете . Очкнь вкусно и полезно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI5MTMzL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA4JTNBNDUlM0EwNy4wNzM5NTclMkIwMCUzQTAwLzI5MTMzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Йогурты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/30702262-yogurt-neo-grecheskiy-klassicheskiy-2-230-g-4063b45",
+      "external_id": "30702262",
+      "name": "Йогурт Neo Греческий классический 2% 230 г",
+      "price_line": "85,90 ₽ за 230 г",
+      "composition": "молоко обезжиренное, сливки нормализованные, закваска",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Йогурт",
+        "Вид йогурта": "Ложковый",
+        "Вкус/Добавки": "Без добавок",
+        "Жирность": "2 %",
+        "Вес": "230.0 г",
+        "Тип сырья": "Коровье",
+        "Способ изготовления": "Резервуарный",
+        "Вид упаковки": "Пластиковый стакан",
+        "Условия хранения": "при температуре от +2°С до +6°С",
+        "Срок хранения": "1 мес",
+        "Условия хранения 2": "после вскрытия хранить при температуре от +2°С до +6°С"
+      },
+      "description": "Греческий йогурт Neo – полезный йогурт без сахара, содержит много белка, производится из натуральных ингредиентов: молоко и закваска. 100% натуральный йогурт содержит больше белка: 18,4г белка на порцию. Густой йогурт может стать высокобелковым полезным перекусом. Классический вкус йогурта сочетается с другими продуктами питания и подойдет в качестве заправки для салата. Можно добавить гранолу, ягоды и фрукты для создания десерта.",
+      "collections_line": "В подборках Вес, гр: 201 - 300Жирность, %: 1,6 - 2,5Тип сырья: Коровье молокоОсобенности: БЗМЖВид йогурта: ЛожковыйВид упаковки: Пластиковый стаканСпособ изготовления: РезервуарныйДобавки: Без добавокБренд: НеоКалорийность на 100 гр, ккал: До 99",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Валерий",
+          "date": "2025-01-19",
+          "text": "Один из лучших йогуртов,вкус нежный,натуральный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алла",
+          "date": "2024-08-30",
+          "text": "Очень вкусный йогурт. Сбалансированный вкус, нет такого, что чувствуется белок. Раньге всегда брала Teos, но Нео нравится большк. Сбалансированнее что ли.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwNzAyMjYyL29yaWdpbmFsLzEvMjAyNi0wMy0zMSUyMDE1JTNBNTElM0ExNy4xNzUyNDQlMkIwMCUzQTAwLzMwNzAyMjYyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Йогурты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22006152-yogurt-metro-chef-klassicheskiy-3-2-bzmzh-1-kg-1ff5d74",
+      "external_id": "22006152",
+      "name": "Йогурт METRO Chef классический 3,2% БЗМЖ 1 кг",
+      "price_line": "228,00 ₽ за 1 кг",
+      "composition": "Молоко коровье нормализованное пастеризованное,сливки пастеризованные, кисломолочная закваска природного происхождения.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Йогурт",
+        "Вид йогурта": "Ложковый",
+        "Вкус/Добавки": "Без добавок",
+        "Жирность": "3,2 %",
+        "Вес": "1.0 кг",
+        "Тип сырья": "Коровье",
+        "Способ изготовления": "Резервуарный",
+        "Вид упаковки": "Пластиковое ведро",
+        "Условия хранения": "При температуре от +2°С до +4°С",
+        "Срок хранения": "5 сут"
+      },
+      "description": "METRO Chef Йогурт натуральный классический 3.2%, 1 кг – удачный выбор на завтрак для всей семьи. Он вкусный, полезный и натуральный. Продукт станет оптимальным вариантом для тех, кто перекусывает на бегу, большая упаковка поможет устранить чувство голода, но не оставит тяжести. Йогурт прекрасно разнообразит и сбалансирует любой рацион, а также поднимет настроение и подарит заряд бодрости и энергии. Употребление кисломолочных продуктов приносит большую пользу организму. Они нормализуют работу органов желудочно-кишечного тракта, улучшают пищеварение, укрепляют иммунитет. Йогурт богат калием, кальцием, другими ценными микроэлементами. Он помогает укрепить костную и мышечную ткань, положительно влияет на состояние кожи, волос и ногтей, снижает риск развития заболеваний сердца и сосудов, активизирует метаболизм. Продукт содержит небольшое количество жира, сахара и имеет невысокую калорийность, а потому может употребляться даже теми, кто придерживается принципов диетического питания. Йогурт можно употреблять самостоятельно или использовать как заправку для салатов, мюсли. Он хорошо сочетается с сырниками, оладьями, блинами.",
+      "collections_line": "В подборках Бренд: METRO ChefВид упаковки: Пластиковое ведроКалорийность на 100 гр, ккал: До 99Вес, гр: 701 - 1000Жирность, %: 2,6 - 3,5Добавки: Без добавокТип сырья: Коровье молокоОсобенности: БЗМЖСпособ изготовления: РезервуарныйВид йогурта: Ложковый",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 21,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Г",
+          "date": "2025-06-07",
+          "text": "Жидкий как вода. Читал по отзывам, что такое иногда бывает. Грустно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2025-04-01",
+          "text": "Всё устроило консистенция сливочные вкус срок годности",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2024-10-25",
+          "text": "Отличный йогурт, но обычно плотный и густой, а последнее время через раз приходит жидкий. Жаль 👎",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyMDA2MTUyL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0EyNC45OTI4ODElMkIwMCUzQTAwLzIyMDA2MTUyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Йогурты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20866189-yogurt-laplandia-malina-syr-maskarpone-7-2-bzmzh-180-g-9cca18e",
+      "external_id": "20866189",
+      "name": "Йогурт Laplandia малина-сыр маскарпоне 7,2% БЗМЖ 180 г",
+      "price_line": "79,99 ₽ за 180 г",
+      "composition": "Цельное молоко, наполнитель (сахар, малина, малиновый сок восстановленный, вода питьевая, загустители (Е1442, пектины, гуаровая камедь), сливки, концентрированный морковный сок, концентрат из моркови, сырный порошок «Маскарпоне» (сыр «Маскарпоне», молочный белок, обезжиренное сухое молоко, стабилизатор (пирофосфат натрия)), ароматизатор, регуляторы кислотности (лимонная кислота, Е331 (iii), цитраты кальция)), сливки, сухое обезжиренное молоко, молочный белок, йогуртовая закваска.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Йогурт",
+        "Вид йогурта": "Ложковый",
+        "Вкус/Добавки": "Малина",
+        "Жирность": "7,2 %",
+        "Вес": "180.0 г",
+        "Тип сырья": "Коровье",
+        "Способ изготовления": "Резервуарный",
+        "Вид упаковки": "Пластиковый стакан",
+        "Условия хранения": "При температуре не выше +5°С",
+        "Срок хранения": "35 сут"
+      },
+      "description": "Йогурты Laplandia – продукт, вдохновленный сказочной Лапландией, краем снежных просторов, чистой природы и счастливых людей, где знают толк в сытных и вкусных продуктах. Йогурты производятся из натуральных сливок и молока высочайшего качества сорта Elite, собранного на российских молочных хозяйствах, прошедших обязательную аттестацию компании. Йогурты обладают высокой жирностью от 7 до 8,5 %, благодаря чему они получились такими сливочными, нежными и питательными. Каждый вкус — это неповторимый десерт, который буквально тает во рту и переносит вас в северную сказку. Попробуйте Лапландию на вкус! И поверьте, он вам понравится.",
+      "collections_line": "В подборках Особенности: БЗМЖСпособ изготовления: РезервуарныйБренд: ViolaВид упаковки: Пластиковый стаканКалорийность на 100 гр, ккал: 100 - 200Жирность, %: 7 - 9,99Тип сырья: Коровье молокоДобавки: МалинаВид йогурта: ЛожковыйВес, гр: 101 - 200",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юлия",
+          "date": "2024-11-06",
+          "text": "Один из лучших йогуртов сейчас на рынке",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2024-01-28",
+          "text": "Вкусный.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Катя",
+          "date": "2023-10-27",
+          "text": "Приятный на вкус, много мякоти ягод, не жидкий, но ароматищатор перебивает натуральный вкус ягод. Он там лишний. Ягоды сами по себе пахнут естественно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwODY2MTg5L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTU3JTNBNDcuMjI1Mzk0JTJCMDAlM0EwMC8yMDg2NjE4OV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Йогурты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1128264-yogurt-valio-viola-laplandia-slivochnyy-so-vkusom-krem-bryule-7-bzmzh-180-g-6332477",
+      "external_id": "1128264",
+      "name": "Йогурт Valio Viola Laplandia сливочный со вкусом крем-брюле 7% БЗМЖ 180 г",
+      "price_line": "79,99 ₽ за 180 г",
+      "composition": "Цельное молоко, наполнитель (сахар, вода питьевая, загустители (Е1442, гуаровая камедь), ароматизатор, регуляторы кислотности (лимонная кислота, Е331(iii)), краситель (каротины)), сливки, сухое обезжиренное молоко, молочный белок, йогуртовая закваска",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Йогурт",
+        "Вид йогурта": "Ложковый",
+        "Вкус/Добавки": "Крем-брюле",
+        "Жирность": "7 %",
+        "Вес": "180.0 г",
+        "Тип сырья": "Коровье",
+        "Способ изготовления": "Резервуарный",
+        "Вид упаковки": "Пластиковая банка",
+        "Примечание к составу": "Количество молочнокислых микроорганизмов не менее 1х10 КОЕ.",
+        "Условия хранения": "При температуре от +2°C до +6°C",
+        "Срок хранения": "14 сут"
+      },
+      "description": "Йогурты Laplandia продукт, вдохновленный сказочной Лапландией, краем снежных просторов, невероятной чистой природы и счастливых людей, где знают толк в сытных и вкусных продуктах. Viola Laplandia производятся из настоящих сливок и молока высочайшего качества сорта Elite, собранного на российских молочных хозяйствах, прошедших обязательную аттестацию на соответствие стандартам компании в вопросах качества молока и содержания животных. Йогурты обладают высокой жирностью от 7 до 8,5 %, благодаря чему они получились такими сливочными, нежными и питательными. Каждый вкус — это неповторимый десерт, который буквально тает во рту и переносит вас в северную сказку: Натуральный сливочный йогурт специально создан для настоящих экспериментаторов. Например, его можно использовать в качестве заправки для салата, основы для десерта, крема для торта или полезного завтрака. Экспериментируйте! Крем Брюле станет отличным выбором для тех, кто любит настоящую классику. А для полноты вкуса сливочного йогурта с корицей мы щедро сдобрили его крошкой ржаного хлеба, чтобы придать особый северный характер. Любовь с первой ложки! Яркий вкус малины и нежный маскарпоне — утонченное сочетание, перед которым просто невозможно устоять. Простое, но в тоже время вкусное сочетание спелой клубники с кусочками печенья — максимум удовольствия! Вкус, который круглый год будет напоминать вам о солнечном лете. Вкус только что испеченного маффина с ягодами северной черники непременно задаст обычному завтраку или перекусу праздничное настроение и ощущение домашнего уюта.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 100 - 200Жирность, %: 5 - 6,99Вид йогурта: ЛожковыйБренд: ViolaВес, гр: 101 - 200Тип сырья: Коровье молокоОсобенности: БЗМЖСпособ изготовления: РезервуарныйДобавки: Крем-брюлеВид упаковки: Пластиковая банка",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2024-03-15",
+          "text": "Самый вкусный и качественный йогурт на рынке. Вся линейка вкусов хороша, но крем брюле просто топовый",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-03-10",
+          "text": "Вкусный, рекомендую!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Чапкина",
+          "date": "2023-04-23",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMjgyNjQvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBMzYlM0EzOS4wMjQ0MjUlMkIwMCUzQTAwLzExMjgyNjRfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Йогурты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/36270107-yogurt-savushkin-lesnaya-yagoda-2-bzmzh-120-g",
+      "external_id": "36270107",
+      "name": "Йогурт Савушкин лесная ягода 2% БЗМЖ 120 г",
+      "price_line": "34,90 ₽ за 120 г",
+      "composition": "изготовлен из молока нормализованного постеризованного, фруктового наполнителя лесная ягода (сахар; вода; ежевика, малина, клубника, черника, черная смородина; стабилизатор- дикрахмалфосфат оксипропилированный; красители - антоциан, кармины; ароматизатор - клубника; регуляторы кислотности - цитраты натрия, лимонная кислота), сахара, стабилизатора (дикрахмалфосфат оксипропилированный), комплексной пищевой добавки (стабилизатор - дикрахмаладипат ацетилированный, желатин; молочный белок) с использованием закваски",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Йогурт",
+        "Вид йогурта": "Ложковый",
+        "Вкус/Добавки": "Лесные ягоды",
+        "Жирность": "2 %",
+        "Вес": "120.0 г",
+        "Тип сырья": "Коровье",
+        "Способ изготовления": "Резервуарный",
+        "Вид упаковки": "Пластиковый стакан",
+        "Условия хранения": "при температуре от +2°С до +6°С",
+        "Срок хранения": "50 сут"
+      },
+      "description": "Полезные молочные десерты, изготовленные из натурального коровьего молока. Широкий ассортимент вкусов позволит с легкостью выбрать любимый йогурт для вашего ежедневного рациона. Лесные ягоды - кладезь витаминов и полезных веществ. Спелые ягоды: сладкая черника, нежная малина и сочная клубника - придают йогурту нежный розовый оттенок и заманчивый аромат. Маленькую баночку удобно взять с собой на перекус, а можно просто побаловать себя на завтрак.",
+      "collections_line": "В подборках Тип сырья: Коровье молокоСпособ изготовления: РезервуарныйДобавки: Лесные ягодыБренд: Савушкин продуктВид упаковки: Пластиковый стаканКалорийность на 100 гр, ккал: До 99Вес, гр: 101 - 200Жирность, %: 1,6 - 2,5Особенности: БЗМЖВид йогурта: Ложковый",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2MjcwMTA3L29yaWdpbmFsLzEvMjAyNC0wOC0xNVQxNiUzQTA2JTNBNDIuODM4MjI1JTJCMDAlM0EwMC8zNjI3MDEwN18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Йогурты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/31009902-yogurt-grecheskiy-prostokvashino-bzmzh-2-235-g-d6f6e09",
+      "external_id": "31009902",
+      "name": "Йогурт Греческий Простоквашино БЗМЖ 2% 235 г",
+      "price_line": "89,99 ₽ за 235 г",
+      "composition": "Нормализованное молоко, нормализованные сливки, закваска.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Йогурт",
+        "Вид йогурта": "Ложковый",
+        "Вкус/Добавки": "Без добавок",
+        "Жирность": "2 %",
+        "Вес": "235.0 г",
+        "Тип сырья": "Коровье",
+        "Способ изготовления": "Резервуарный",
+        "Вид упаковки": "Пластиковый стакан",
+        "Условия хранения": "при температуре от +2°С до +6°С",
+        "Срок хранения": "30 сут"
+      },
+      "description": "Греческий йогурт Простоквашино обладает нежным вкусом и густой текстурой благодаря добавлению свежих сливок. Он 100% натуральный и состоит всего из 3х ингредиентов – молока, сливок и закваски. Йогурт вкусный как сам по себе, так и в качестве ингредиента для соуса или заправки к салату. Попробуйте греческий йогурт Простоквашино на завтрак или в качестве перекуса.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxMDA5OTAyL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDUlM0E0NC4wNDQ5NzYlMkIwMCUzQTAwLzMxMDA5OTAyXzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1128263-yogurt-laplandia-s-klubnikoy-pecheniem-7-bzmzh-180-g-0d2164d",
+      "external_id": "1128263",
+      "name": "Йогурт Laplandia с клубникой-печеньем 7% БЗМЖ 180 г",
+      "price_line": "83,99 ₽ за 180 г",
+      "composition": "Цельное молоко, наполнитель (сахар, клубника, вода питьевая, кусочки печенья (сахар, пшеничная мука, рисовая мука, белок куриного яйца, мука из белой фасоли, пшеничный крахмал, картофельный крахмал, подсолнечное масло, ароматизатор, загуститель (aльгинат натрия), соль), загустители (Е1442, пектины, гуаровая камедь), ароматизатор, регуляторы кислотности (лимонная кислота, Е331(iii), цитраты кальция), краситель (кармины, каротины)), сливки, сухое обезжиренное молоко, молочный белок, йогуртовая закваска.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Йогурт",
+        "Вид йогурта": "Ложковый",
+        "Вкус/Добавки": "Печенье, Клубника",
+        "Жирность": "7 %",
+        "Вес": "180.0 г",
+        "Тип сырья": "Коровье",
+        "Способ изготовления": "Резервуарный",
+        "Вид упаковки": "Пластиковая банка",
+        "Условия хранения": "При температуре не выше +5°С",
+        "Срок хранения": "35 сут"
+      },
+      "description": "Йогурты Laplandia – продукт, вдохновленный сказочной Лапландией, краем снежных просторов, чистой природы и счастливых людей, где знают толк в сытных и вкусных продуктах. Йогурты производятся из натуральных сливок и молока высочайшего качества сорта Elite, собранного на российских молочных хозяйствах, прошедших обязательную аттестацию компании. Йогурты обладают высокой жирностью от 7 до 8,5 %, благодаря чему они получились такими сливочными, нежными и питательными. Каждый вкус — это неповторимый десерт, который буквально тает во рту и переносит вас в северную сказку. Попробуйте Лапландию на вкус! И поверьте, он вам понравится.",
+      "collections_line": "В подборках Тип сырья: Коровье молокоОсобенности: БЗМЖКалорийность на 100 гр, ккал: 100 - 200Жирность, %: 5 - 6,99Способ изготовления: РезервуарныйДобавки: КлубникаВид йогурта: ЛожковыйБренд: ViolaВид упаковки: Пластиковая банкаВес, гр: 101 - 200",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2025-05-20",
+          "text": "Понравился. На завтрак самое то",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2024-01-06",
+          "text": "Самая любимая серия в последнее время. Большой объем.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2023-10-09",
+          "text": "Очень вкусный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMjgyNjMvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBMzYlM0EzOC40MTI4NjUlMkIwMCUzQTAwLzExMjgyNjNfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Йогурты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20717482-yogurt-pitievoy-teos-active-grecheskiy-natural-nyy-bez-dobavleniya-sahara-2-belarus-260-ml",
+      "external_id": "20717482",
+      "name": "Йогурт питьевой Teos Active Греческий натуральный без добавления сахара 2% Беларусь 260 мл",
+      "price_line": "84,99 ₽ за 260 г",
+      "composition": "Изготовлен из молока нормализованного пастеризованного с использованием закваски, состоящей из термофильных молочнокислых стрептококков и болгарской молочнокислой палочки.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Йогурт",
+        "Вид йогурта": "Питьевой",
+        "Вкус/Добавки": "Без добавок",
+        "Жирность": "2 %",
+        "Вес": "260.0 г",
+        "Тип сырья": "Коровье",
+        "Способ изготовления": "Резервуарный",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Примечание к составу": "Может содержать следы глютена.",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "1 мес"
+      },
+      "description": "Греческий йогурт Teos Active – это отличный вариант перекуса. Удобная бутылочка с отвинчивающейся крышкой, а внутри белоснежный питьевой йогурт с классическим вкусом, без добавления сахара и ароматизаторов. В нем в два раза больше белка, чем в других питьевых йогуртах и рецептура приготовления схожа с традиционной технологией изготовления греческого йогурта, который широко распространен в средиземноморской кухне.",
+      "collections_line": "В подборках Вид упаковки: Пластиковая бутылкаКалорийность на 100 гр, ккал: До 99Особенности: БЗМЖСпособ изготовления: РезервуарныйВес, гр: 201 - 300Жирность, %: 1,6 - 2,5Тип сырья: Коровье молокоДобавки: Без добавокВид йогурта: ПитьевойБренд: Teos",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2024-12-25",
+          "text": "Вкусненький нежный свежий",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-08-17",
+          "text": "Самый вкусный из питьевых",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Андрей",
+          "date": "2024-05-08",
+          "text": "Вкусно и много белка",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNzE3NDgyL29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDIwJTNBNDQlM0EwNS40NzQyNjYlMkIwMCUzQTAwLzIwNzE3NDgyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Йогурты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/25230184-yogurt-pitievoy-aktibio-1-8-bzmzh-870-ml-426e130",
+      "external_id": "25230184",
+      "name": "Йогурт питьевой Актибио 1,8% БЗМЖ 870 мл",
+      "price_line": "139,99 ₽ за 870 мл",
+      "composition": "Нормализованное молоко, восстановленное молоко из сухого молока, йогуртовая закваска, бифидобактерии B. Lactis.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Йогурт",
+        "Вид йогурта": "Питьевой",
+        "Вкус/Добавки": "Без добавок",
+        "Жирность": "1,8 %",
+        "Тип сырья": "Коровье",
+        "Способ изготовления": "Резервуарный",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Объем": "870.0 мл",
+        "Примечание к составу": "Содержит сахара природного (естественного) происхождения.",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "35 сут"
+      },
+      "description": "Забота о здоровье начинается с комфортного пищеварения.",
+      "collections_line": "В подборках Вид упаковки: Пластиковая бутылкаКалорийность на 100 гр, ккал: До 99Особенности: БЗМЖЖирность, %: 1,6 - 2,5Тип сырья: Коровье молокоСпособ изготовления: РезервуарныйДобавки: Без добавокВид йогурта: ПитьевойБренд: Актибио",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1MjMwMTg0L29yaWdpbmFsLzEvMjAyNi0wNC0wOCUyMDA5JTNBMDglM0EzMy4zODI3MDAlMkIwMCUzQTAwLzI1MjMwMTg0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Йогурты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/101900-yogurt-epica-bouquet-s-golubikoy-i-lavandoy-4-8-130-g",
+      "external_id": "101900",
+      "name": "Йогурт Epica Bouquet с голубикой и лавандой 4,8% 130 г",
+      "price_line": "65,99 ₽ за 130 г",
+      "composition": "Молоко обезжиренное, наполнитель Голубика - лаванда (сахар, голубика, вода, крахмал кукурузный, загуститель – гуаровая камедь, ароматизаторы натуральные, лаванда, экстракт лаванды), сливки, йогуртовая закваска.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Йогурт",
+        "Вид йогурта": "Ложковый",
+        "Вкус/Добавки": "Лаванда, Голубика",
+        "Жирность": "4,8 %",
+        "Вес": "130.0 г",
+        "Тип сырья": "Коровье",
+        "Способ изготовления": "Резервуарный",
+        "Возраст ребенка": "С 3 лет",
+        "Вид упаковки": "Пластиковый стакан",
+        "Примечание к составу": "Продукт может содержать следы глютена, яиц, сои, арахиса и орехов.",
+        "Аннотация к содержанию углеводов": "В том числе сахароза 8,7 г",
+        "Условия хранения": "При температуре от +2°С до +6°C",
+        "Срок хранения": "40 сут",
+        "Условия хранения 2": "После вскрытия упаковки продукт не хранить"
+      },
+      "description": "Еpica — это йогурты с высоким содержанием белка и 100% натуральным составом. Белок является строительным материалом для организма. Благодаря высокому содержанию белка йогурты Еpica отлично и надолго насыщают.",
+      "collections_line": "В подборках Способ изготовления: РезервуарныйКалорийность на 100 гр, ккал: 100 - 200Тип сырья: Коровье молокоДля детей: ДаОсобенности: БЗМЖДобавки: ГолубикаВид йогурта: ЛожковыйБренд: EpicaВид упаковки: Пластиковый стаканВес, гр: 101 - 200Жирность, %: 3,6 - 4,9",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Nana",
+          "date": "2024-09-01",
+          "text": "Вкусный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Светлана",
+          "date": "2022-10-09",
+          "text": "На счет лаванды не понятно, но вкусный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwMTkwMC9vcmlnaW5hbC8xLzIwMjUtMDMtMTclMjAxMyUzQTE4JTNBNTQuMDE3Mjk4JTJCMDAlM0EwMC8xMDE5MDBfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Йогурты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/46090093-yogurt-pitievoy-aktibio-bez-sahara-s-klubnikoy-i-chernikoy-bez-sahara-1-5-bzmzh-260-ml",
+      "external_id": "46090093",
+      "name": "Йогурт питьевой Актибио без сахара с клубникой и черникой без сахара 1,5% БЗМЖ 260 мл",
+      "price_line": "74,90 ₽ за 260 мл · Без сахара",
+      "composition": "нормализованное молоко, восстановленное молоко из сухого молока, наполнитель (концентрированный яблочный сок, вода, клубника, черника, кукурузный крахмал, подсластитель, натуральные ароматизаторы, загуститель-пектины, концентрированный лимонный сок, концентрированный сок чёрной моркови), йогуртовая закваска, бифидобактерии Bioregularis",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Йогурт",
+        "Вид йогурта": "Питьевой",
+        "Вкус/Добавки": "Клубника, Черника",
+        "Жирность": "1,5 %",
+        "Тип сырья": "Коровье",
+        "Способ изготовления": "Резервуарный",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Объем": "260.0 мл",
+        "Условия хранения": "при температуре от +2°C до +6°C",
+        "Срок хранения": "35 сут"
+      },
+      "description": "В новом йогурте много сочных ягод, фруктов и миллиарды пробиотиков. Он получился таким вкусным и фруктовым, что мы не стали добавлять сахар.Забота о здоровье еще никогда не была такой лёгкой. Это освежающий и вкусный выбор для тех, кто ищет лёгкий и приятный способ насладиться молочными продуктами. Продукт сочетает чистый и натуральный вкус молока с ароматами сладких ягод. Благодаря нежной текстуре и утончённому вкусу, этот биойогурт идеально подходит как утренний напиток и освежающий перекус.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: До 99Жирность, %: 0,9 - 1,5Вид упаковки: Пластиковая бутылкаТип сырья: Коровье молокоОсобенности: БЗМЖСпособ изготовления: РезервуарныйДобавки: КлубникаБез сахара: ДаВид йогурта: ПитьевойБренд: Актибио",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Галина",
+          "date": "2026-01-17",
+          "text": "Ребенок 7лет любит этот йогурт, рекомендую",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2MDkwMDkzL29yaWdpbmFsLzEvMjAyNS0wNC0wOSUyMDEyJTNBMzMlM0EyNy4wOTU0MzElMkIwMCUzQTAwLzQ2MDkwMDkzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Йогурты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/48038310-yogurt-pitievoy-teos-kivi-i-yabloko-1-8-bzmzh-260-g",
+      "external_id": "48038310",
+      "name": "Йогурт питьевой Teos киви и яблоко 1,8% БЗМЖ 260 г",
+      "price_line": "0,00 ₽ за 260 г",
+      "composition": "молоко нормализованное пастеризованное, фруктовый наполнитель «Киви-Крыжовник» (сахар, вода, яблочное пюре, киви, крахмал кукурузный, ароматизаторы натуральные, сок лимона концентрированный, экстракты генипы, сафлора), закваска, состоящая из термофильных молочнокислых стрептококков и болгарской молочнокислой палочки",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Йогурт",
+        "Вид йогурта": "Питьевой",
+        "Вкус/Добавки": "Яблоко, Киви",
+        "Жирность": "1,8 %",
+        "Вес": "260.0 г",
+        "Тип сырья": "Коровье",
+        "Способ изготовления": "Резервуарный",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "при температуре от +2°С до +6°С",
+        "Срок хранения": "1 мес"
+      },
+      "description": "Йогурт питьевой «Teos» киви-яблоко обладает свежим, фруктовым вкусом с легкой кислинкой киви и сладостью яблока. Он освежающий и приятный на вкус, идеально подходит для перекуса. Продукт, произведённый из свежего молока на специально подобранной закваске без использования искусственных наполнителей и консервантов. Это самый простой и быстрый перекус, который можно выпить прямо на ходу во время прогулки с друзьями, в офисе или на отдыхе за городом. И при этом чувствовать себя отлично - йогурт нормализует обмен веществ и благотворно влияет на пищеварение.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4MDM4MzEwL29yaWdpbmFsLzEvMjAyNS0wOS0wMSUyMDE0JTNBNDYlM0ExMC4zNzI3MTYlMkIwMCUzQTAwLzQ4MDM4MzEwXzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20717481-yogurt-pitievoy-teos-active-grecheskiy-so-vkusom-vishni-i-granata-1-8-belarus-260-ml",
+      "external_id": "20717481",
+      "name": "Йогурт питьевой Teos Active Греческий со вкусом вишни и граната 1,8% Беларусь 260 мл",
+      "price_line": "94,99 ₽ за 260 г",
+      "composition": "Молоко нормализованное пастеризованное, фруктовый наполнитель Вишня-гранат (сахар, вода, соки концентрированные (вишневый, гранатовый), крахмал кукурузный, натуральные ароматизаторы - Гранат, Вишня, концентрированные соки (черной моркови, черной смородины) с использованием закваски состоящей из термофильных молочнокислых стрептококков и болгарской молочнокислой палочки.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Йогурт",
+        "Вид йогурта": "Питьевой",
+        "Вкус/Добавки": "Гранат, Вишня",
+        "Жирность": "1,8 %",
+        "Вес": "260.0 г",
+        "Тип сырья": "Коровье",
+        "Способ изготовления": "Резервуарный",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Примечание к составу": "Может содержать следы глютена.",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "1 мес"
+      },
+      "description": "Греческий йогурт «Teos Active» на 100% натуральный продукт, так как мы его производим только из натурального свежего молока, сквашивая его специально подобранной закваской. Поэтому у него исключительные диетические свойства и замечательный вкус. Белка в нем вдвое больше, чем в классическом йогурте. Уникальное сочетание пользы греческого йогурта и фруктов. Удобную упаковку легко взять с собой, чтобы перекусить на ходу. Этот питьевой йогурт может стать основой для гранолы или мюсли, сделав завтрак еще более полезным и питательным.",
+      "collections_line": "В подборках Вид упаковки: Пластиковая бутылкаВес, гр: 201 - 300Жирность, %: 1,6 - 2,5Добавки: ГранатВид йогурта: ПитьевойКалорийность на 100 гр, ккал: До 99Тип сырья: Коровье молокоОсобенности: БЗМЖСпособ изготовления: РезервуарныйБренд: Teos",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNzE3NDgxL29yaWdpbmFsLzEvMjAyNS0xMS0wMSUyMDA4JTNBMTUlM0E1OS43OTMxODUlMkIwMCUzQTAwLzIwNzE3NDgxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Йогурты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/35702847-yogurt-viola-laplandia-slivochnyy-desert-so-vkusom-fistashki-7-1-bzmzh-180-g",
+      "external_id": "35702847",
+      "name": "Йогурт Viola Laplandia сливочный десерт со вкусом фисташки 7,1% БЗМЖ 180 г",
+      "price_line": "89,90 ₽ за 180 г",
+      "composition": "цельное молоко, наполнитель Десерт со вкусом фисташки (сахар, вода питьевая, коржи бисквитные (меланж яичный, мука пшеничная высший сорт, крахмал картофельный, вода питьевая, разрыхлители (Е450, Е500), крахмал кукурузный, соль), цельное сгущенное молоко с сахаром (молоко нормализованное, сахар, лактоза), стабилизаторы (Е1442, пектины), регуляторы кислотности (лимонная кислота, Е331), ароматизатор натуральный Со вкусом фисташки, ароматизатор, красители (Е141, куркумин)), сливки, сухое обезжиренное молоко, молочный белок, йогуртовая закваска",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Йогурт",
+        "Вид йогурта": "Ложковый",
+        "Вкус/Добавки": "Фисташки",
+        "Жирность": "7,1 %",
+        "Вес": "180.0 г",
+        "Тип сырья": "Коровье",
+        "Способ изготовления": "Резервуарный",
+        "Вид упаковки": "Пластиковый стакан",
+        "Примечание к составу": "количество молочнокислых микроорганизмов не менее 1х107 КОЕ/г",
+        "Условия хранения": "при температуре от +2°С до +6°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "40 сут",
+        "Условия хранения 2": "после вскрытия упаковки не хранить",
+        "Условия хранения 3": "избегать прямых солнечных лучей"
+      },
+      "description": "Йогурты Viola Laplandia производятся из настоящих сливок и молока высочайшего качества сорта Elite, собранного на российских молочных хозяйствах, прошедших обязательную аттестацию на соответствие стандартам компании в вопросах качества молока и содержания животных.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM1NzAyODQ3L29yaWdpbmFsLzEvMjAyNi0wNS0wMSUyMDA3JTNBMTklM0ExMi4zNTYzMzYlMkIwMCUzQTAwLzM1NzAyODQ3XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19266881-yogurt-kolomenskiy-malina-grusha-5-170-g-20b3352",
+      "external_id": "19266881",
+      "name": "Йогурт Коломенский Малина-груша 5% 170 г",
+      "price_line": "96,90 ₽ за 170 г",
+      "composition": "Сливки, молоко обезжиренное, фруктово-ягодный наполнитель для молочных продуктов малина (сахар, малина, вода, стабилизатор - пектин, ароматизатор, краситель - кармин), «груша»(сахар, груша, вода, стабилизатор – пектин цитрусовый, регулятор кислотности – лимонная кислота,цитрат натрия, ароматизатор) йогуртная закваска.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Йогурт",
+        "Вид йогурта": "Ложковый",
+        "Вкус/Добавки": "Малина, Груша",
+        "Жирность": "5 %",
+        "Вес": "170.0 г",
+        "Тип сырья": "Коровье",
+        "Способ изготовления": "Резервуарный",
+        "Вид упаковки": "Пластиковая банка",
+        "Условия хранения": "При температуре от +4°С до +6°С",
+        "Срок хранения": "14 сут"
+      },
+      "description": "Новинка — трехслойный Коломенский йогурт в удобной стеклянной баночке. Верхний слой -фруктово-ягодный наполнитель, средний слой — нежнейший йогурт из сливок и молока, нижний слой- фруктово-ягодный наполнитель. Можно употребить не перемешивая или перемешать слои для получения однородной массы. Еще больше пользы и удовольствия. Продукт полезен для здоровья, так как отличается богатым содержанием белка и кальция. Все прозрачно: натуральность,многослойность и качество.",
+      "collections_line": "В подборках Вес, гр: 101 - 200Жирность, %: 5 - 6,99Тип сырья: Коровье молокоОсобенности: БЗМЖДобавки: МалинаВид йогурта: ЛожковыйБренд: КоломенскоеСпособ изготовления: РезервуарныйВид упаковки: Пластиковая банкаКалорийность на 100 гр, ккал: 100 - 200",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юлия",
+          "date": "2026-02-25",
+          "text": "Беру только йогурт коломенское,все вкусы отличные! Жалко потом баночки выкидывать)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Варвара",
+          "date": "2023-11-21",
+          "text": "Очень вкусно! Прекрасный десерт: не приторный, хорошее сочетание вкусов.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5MjY2ODgxL29yaWdpbmFsLzEvMjAyNS0wNC0xMSUyMDE0JTNBMzIlM0EyOC40ODIzMDUlMkIwMCUzQTAwLzE5MjY2ODgxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Йогурты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/46172608-yogurt-pitievoy-frugurt-chernika-1-930-g-1f5bb61",
+      "external_id": "46172608",
+      "name": "Йогурт питьевой Фругурт Черника 1% 930 г",
+      "price_line": "122,00 ₽ за 930 г",
+      "composition": "молоко нормализованное, молоко восстановленное (В)**, сыворотка молочная восстановленная, сахар, стабилизатор – модифицированный крахмал, краситель – кармины, ароматизатор, йогуртовая закваска. **- при использовании молока восстановленного в маркировке указывается буква",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Йогурт",
+        "Вид йогурта": "Питьевой",
+        "Вкус/Добавки": "Черника",
+        "Жирность": "1 %",
+        "Вес": "930.0 г",
+        "Тип сырья": "Коровье",
+        "Способ изготовления": "Резервуарный",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "при температуре от +2°С до +6°С, беречь от солнечных лучей.",
+        "Срок хранения": "35 сут",
+        "Условия хранения 2": "при температуре от +2°С до +6°С"
+      },
+      "description": "Питьевой йогуртный Фругурт со вкусом Черника - кисломолочный напиток, который изготавливается на основе натурального молока и йогуртовой закваски, без добавления консервантов. Упаковки 930 грамм может хватить на несколько приемов.",
+      "collections_line": "В подборках Вид упаковки: Пластиковая бутылкаВес, гр: 701 - 1000Жирность, %: 0,9 - 1,5Тип сырья: Коровье молокоОсобенности: БЗМЖКалорийность на 100 гр, ккал: До 99Способ изготовления: РезервуарныйДобавки: ЧерникаВид йогурта: ПитьевойБренд: Фругурт",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2MTcyNjA4L29yaWdpbmFsLzEvMjAyNi0wMy0zMSUyMDE1JTNBNTElM0E1NC45NTQ0MzIlMkIwMCUzQTAwLzQ2MTcyNjA4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Йогурты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/18519912-yogurt-kolomenskoe-klubnika-banan-5-170-g-c98b6fe",
+      "external_id": "18519912",
+      "name": "Йогурт Коломенское клубника-банан 5% 170 г",
+      "price_line": "96,90 ₽ за 170 г",
+      "composition": "Сливки, молоко обезжиренное, фруктово-ягодный наполнитель для молочных продуктов клубника (сахар, клубника, вода, стабилизатор — крахмал кукурузный модифицированный, ароматизатор, краситель — кармин, регулятор кислотности — лимонная кислота), «банан» (сахар, банан, вода, стабилизатор — пектин, ароматизатор, регулятор кислотности — лимонная кислота, ароматизатор, краситель — каротин) йогуртная закваска.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Йогурт",
+        "Вид йогурта": "Ложковый",
+        "Вкус/Добавки": "Клубника, Банан",
+        "Жирность": "5 %",
+        "Вес": "170.0 г",
+        "Тип сырья": "Коровье",
+        "Способ изготовления": "Резервуарный",
+        "Вид упаковки": "Стеклянная банка",
+        "Аннотация к содержанию углеводов": "в том числе сахарозы 8 г",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "14 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "12 ч"
+      },
+      "description": "Йогурт Коломенский приготовлен из молока и сливок, упакован в удобную стеклянную баночку . Верхний и нижний слои- фруктово- ягодные наполнители клубника-банан, средний слой -нежнейший йогурт. Можно употребить не перемешивая или перемешать слои для получения однородной массы. Продукт полезен для здоровья, так как отличается богатым содержанием белка и кальция. Все прозрачно: натуральность, многогослойность и качество.",
+      "collections_line": "В подборках Бренд: КоломенскоеКалорийность на 100 гр, ккал: 100 - 200Жирность, %: 5 - 6,99Тип сырья: Коровье молокоСпособ изготовления: РезервуарныйВид йогурта: ЛожковыйВид упаковки: Стеклянная банкаВес, гр: 101 - 200Особенности: БЗМЖДобавки: Банан",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2024-06-29",
+          "text": "Вкусный и нежный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Владимир",
+          "date": "2024-02-11",
+          "text": "Вкусный, но дорогой.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2023-11-25",
+          "text": "Очень вкусные йогурты! Брала разные варианты наполнителей! В меру сладкие,нежные и быстро заканчиваются!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4NTE5OTEyL29yaWdpbmFsLzEvMjAyNC0xMS0xNSUyMDE0JTNBMDIlM0EwNS41NTc2NjklMkIwMCUzQTAwLzE4NTE5OTEyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Йогурты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Птица",
+    "slug": "ptitsa"
+  },
+  {
+    "name": "Мясо",
+    "slug": "myaso"
+  },
+  {
+    "name": "Фарш, полуфабрикаты",
+    "slug": "polufabrikati-iz-myasa-ptitsi"
+  },
+  {
+    "name": "Субпродукты",
+    "slug": "subprodukti"
+  },
+  {
+    "name": "Пельмени, манты",
+    "slug": "pelmeni-manti"
+  },
+  {
+    "name": "Консервы из мяса",
+    "slug": "konservi-iz-myasa"
+  },
+  {
+    "name": "Собственное производство",
+    "slug": "svezhee-myaso"
+  },
+  {
+    "name": "Растительное мясо",
+    "slug": "rastitelnoe-myaso"
+  },
+  {
+    "name": "Шашлык, купаты",
+    "slug": "shashlik-kupati"
+  }
+]

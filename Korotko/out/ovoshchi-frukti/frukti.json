@@ -1,0 +1,1783 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/frukti",
+    "fetched_at": "2026-05-02T20:11:29.196759+00:00"
+  },
+  "section": {
+    "slug": "ovoshchi-frukti",
+    "name": "Овощи, фрукты"
+  },
+  "category": {
+    "slug": "frukti",
+    "name": "Фрукты",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Фрукты"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/15014517-apel-siny-metro-chef-7ef454c",
+      "external_id": "15014517",
+      "name": "Апельсины Metro Chef",
+      "price_text": "Цена за 1 кг42,95 ₽",
+      "old_price_text": "Цена за 1 кг42,95 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDE0NTE3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDglM0EwMy4xMzg2MjclMkIwMCUzQTAwLzE1MDE0NTE3XzEuanBn.avif",
+      "card_text": "4,2\n173\nАпельсины Metro Chef\n85,90 ₽ за 1 кг\nЦена за 1 кг\n42,95 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15241901-banany-metro-chef-e7f83e0",
+      "external_id": "15241901",
+      "name": "Бананы Metro Chef",
+      "price_text": "Цена за 1 кг101,40 ₽",
+      "old_price_text": "Цена за 1 кг101,40 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjQxOTAxL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0E1Ni42NTkyNzclMkIwMCUzQTAwLzE1MjQxOTAxXzEuanBn.avif",
+      "card_text": "2,9\n396\nБананы Metro Chef\n169,00 ₽ за 1 кг\nЦена за 1 кг\n101,40 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/97847-limony-278381a",
+      "external_id": "97847",
+      "name": "Лимоны",
+      "price_text": "Цена за 1 кг74,70 ₽",
+      "old_price_text": "Цена за 1 кг74,70 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzk3ODQ3L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUyJTNBMDAuODY0MjYyJTJCMDAlM0EwMC85Nzg0N18xLmpwZw==.avif",
+      "card_text": "4,4\n84\nЛимоны\n249,00 ₽ за 1 кг\nЦена за 1 кг\n74,70 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/134676-laym-46eb10a",
+      "external_id": "134676",
+      "name": "Лайм",
+      "price_text": "Цена за 1 кг170,70 ₽",
+      "old_price_text": "Цена за 1 кг170,70 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNDY3Ni9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0EzNyUzQTEyLjY3MDk2MCUyQjAwJTNBMDAvMTM0Njc2XzEuanBn.avif",
+      "card_text": "4,6\n18\nЛайм\n569,00 ₽ за 1 кг\nЦена за 1 кг\n170,70 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/97871-kivi-bd25212",
+      "external_id": "97871",
+      "name": "Киви",
+      "price_text": "Цена за 1 кг104,50 ₽",
+      "old_price_text": "Цена за 1 кг104,50 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzk3ODcxL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUyJTNBMDEuNjIyNDY4JTJCMDAlM0EwMC85Nzg3MV8xLmpwZw==.avif",
+      "card_text": "3,3\n80\nКиви\n209,00 ₽ за 1 кг\nЦена за 1 кг\n104,50 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/88268-grushi-konferens-77e2d73",
+      "external_id": "88268",
+      "name": "Груши Конференс",
+      "price_text": "Цена за 1 кг169,50 ₽",
+      "old_price_text": "Цена за 1 кг169,50 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg4MjY4L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUxJTNBNDYuNjMxNzc2JTJCMDAlM0EwMC84ODI2OF8xLmpwZw==.avif",
+      "card_text": "4,4\n54\nГруши Конференс\n339,00 ₽ за 1 кг\nЦена за 1 кг\n169,50 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/89505-apel-siny-krasnye-90a144c",
+      "external_id": "89505",
+      "name": "Апельсины красные",
+      "price_text": "Цена за 1 кг99,50 ₽",
+      "old_price_text": "Цена за 1 кг99,50 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg5NTA1L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUxJTNBNDcuOTgyMzkxJTJCMDAlM0EwMC84OTUwNV8xLmpwZw==.avif",
+      "card_text": "3,4\n48\nАпельсины красные\n199,00 ₽ за 1 кг\nЦена за 1 кг\n99,50 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1505018-apel-siny-metro-chef-dlya-soka-2836510",
+      "external_id": "1505018",
+      "name": "Апельсины METRO Chef для сока",
+      "price_text": "Цена за 1 кг52,50 ₽",
+      "old_price_text": "Цена за 1 кг52,50 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDUwMTgvb3JpZ2luYWwvMS8yMDI1LTAyLTI1JTIwMTMlM0EwNCUzQTQyLjQ5NzM1NiUyQjAwJTNBMDAvMTUwNTAxOF8xLmpwZw==.avif",
+      "card_text": "4,6\n39\nАпельсины METRO Chef для сока\n105,00 ₽ за 1 кг\nЦена за 1 кг\n52,50 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/134249-grushi-pakham-1bff01c",
+      "external_id": "134249",
+      "name": "Груши Пакхам",
+      "price_text": "Цена за 1 кг84,50 ₽",
+      "old_price_text": "Цена за 1 кг84,50 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNDI0OS9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E0MSUzQTE3LjQ1MTAzNCUyQjAwJTNBMDAvMTM0MjQ5XzEuanBn.avif",
+      "card_text": "4\n65\nГруши Пакхам\n169,00 ₽ за 1 кг\nЦена за 1 кг\n84,50 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/147160-avokado-ready-to-eat-hass-300-g-2-sht",
+      "external_id": "147160",
+      "name": "Авокадо Ready to Eat Хасс 300 г 2 шт",
+      "price_text": "Цена за 1 шт.222,00 ₽",
+      "old_price_text": "Цена за 1 шт.222,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0NzE2MC9vcmlnaW5hbC8xLzIwMjUtMDItMDYlMjAwOSUzQTE1JTNBMTkuNzQxMzA1JTJCMDAlM0EwMC8xNDcxNjBfMS5qcGc=.avif",
+      "card_text": "3,3\n16\nАвокадо Ready to Eat Хасс 300 г 2 шт\n200 г\nЦена за 1 шт.\n222,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/89970-mandariny-94964bb",
+      "external_id": "89970",
+      "name": "Мандарины",
+      "price_text": "Цена за 1 кг62,50 ₽",
+      "old_price_text": "Цена за 1 кг62,50 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg5OTcwL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUxJTNBNTEuNDU2NDgwJTJCMDAlM0EwMC84OTk3MF8xLmpwZw==.avif",
+      "card_text": "4\n395\nМандарины\n125,00 ₽ за 1 кг\nЦена за 1 кг\n62,50 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/49064955-yabloki-medovyy-hrust-9dfda2f",
+      "external_id": "49064955",
+      "name": "Яблоки Медовый хруст",
+      "price_text": "Цена за 1 кг124,50 ₽",
+      "old_price_text": "Цена за 1 кг124,50 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ5MDY0OTU1L29yaWdpbmFsLzEvMjAyNS0xMi0xNiUyMDEzJTNBMzMlM0EwNi45ODk3MDYlMkIwMCUzQTAwLzQ5MDY0OTU1XzEuanBn.avif",
+      "card_text": "4,2\n5\nЯблоки Медовый хруст\n249,00 ₽ за 1 кг\nЦена за 1 кг\n124,50 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/125550-yabloki-pink-ledi-33e91b6",
+      "external_id": "125550",
+      "name": "Яблоки Пинк Леди",
+      "price_text": "Цена за 1 кг99,50 ₽",
+      "old_price_text": "Цена за 1 кг99,50 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNTU1MC9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E0OCUzQTI4LjQ0NjAwNSUyQjAwJTNBMDAvMTI1NTUwXzEuanBn.avif",
+      "card_text": "4,4\n20\nЯблоки Пинк Леди\n199,00 ₽ за 1 кг\nЦена за 1 кг\n99,50 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22371417-mandariny-nadorkott-7613837",
+      "external_id": "22371417",
+      "name": "Мандарины Надоркотт",
+      "price_text": "Цена без скидки за 1 кг99,50 ₽Цена со скидкой за 1 кг94,50 ₽",
+      "old_price_text": "Цена со скидкой за 1 кг94,50 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyMzcxNDE3L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxOCUzQTAxJTNBMTkuOTE1MjQ5JTJCMDAlM0EwMC8yMjM3MTQxN18xLmpwZw==.avif",
+      "card_text": "3,9\n76\nСкидка\n-5%\nМандарины Надоркотт\n189,00 ₽ за 1 кг\nЦена без скидки за 1 кг\n99,50 ₽\nЦена со скидкой за 1 кг\n94,50 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/97870-yabloki-grenni-smit-3b5c605",
+      "external_id": "97870",
+      "name": "Яблоки Гренни Смит",
+      "price_text": "Цена за 1 кг194,00 ₽",
+      "old_price_text": "Цена за 1 кг194,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzk3ODcwL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUyJTNBMDEuNDQ0NjA3JTJCMDAlM0EwMC85Nzg3MF8xLmpwZw==.avif",
+      "card_text": "4,3\n72\nЯблоки Гренни Смит\n194,00 ₽ за 1 кг\nЦена за 1 кг\n194,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/89509-grushi-vil-yams-44804ad",
+      "external_id": "89509",
+      "name": "Груши Вильямс",
+      "price_text": "Цена за 1 кг87,00 ₽",
+      "old_price_text": "Цена за 1 кг87,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg5NTA5L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUxJTNBNDguNTUwMjE1JTJCMDAlM0EwMC84OTUwOV8xLmpwZw==.avif",
+      "card_text": "4,2\n12\nГруши Вильямс\n174,00 ₽ за 1 кг\nЦена за 1 кг\n87,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/121717-yabloki-red-delishes-82a29b9",
+      "external_id": "121717",
+      "name": "Яблоки Ред Делишес",
+      "price_text": "Цена за 1 кг282,00 ₽",
+      "old_price_text": "Цена за 1 кг282,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMTcxNy9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E0MCUzQTU1LjM5NjA0OCUyQjAwJTNBMDAvMTIxNzE3XzEuanBn.jpg",
+      "card_text": "3,7\n88\nЯблоки Ред Делишес\n188,00 ₽ за 1 кг\nЦена за 1 кг\n282,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/60900-yabloki-2795118",
+      "external_id": "60900",
+      "name": "Яблоки",
+      "price_text": "Цена за 1 кг66,00 ₽",
+      "old_price_text": "Цена за 1 кг66,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzYwOTAwL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUwJTNBNDkuOTk5Nzc3JTJCMDAlM0EwMC82MDkwMF8xLmpwZw==.jpg",
+      "card_text": "4,2\n250\nЯблоки\n132,00 ₽ за 1 кг\nЦена за 1 кг\n66,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/17308462-avokado-5cfcb08",
+      "external_id": "17308462",
+      "name": "Авокадо",
+      "price_text": "Цена за 1 кг179,50 ₽",
+      "old_price_text": "Цена за 1 кг179,50 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3MzA4NDYyL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDUlM0EyNi45NzQ3MDUlMkIwMCUzQTAwLzE3MzA4NDYyXzEuanBn.jpg",
+      "card_text": "3,5\n226\nАвокадо\n359,00 ₽ за 1 кг\nЦена за 1 кг\n179,50 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/121707-grushi-abbat-f3c1156",
+      "external_id": "121707",
+      "name": "Груши Аббат",
+      "price_text": "Цена за 1 кг110,50 ₽",
+      "old_price_text": "Цена за 1 кг110,50 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMTcwNy9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E0NCUzQTE0LjU5NDY4NSUyQjAwJTNBMDAvMTIxNzA3XzEuanBn.jpg",
+      "card_text": "3,5\n27\nГруши Аббат\n221,00 ₽ за 1 кг\nЦена за 1 кг\n110,50 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/15014517-apel-siny-metro-chef-7ef454c",
+      "external_id": "15014517",
+      "name": "Апельсины Metro Chef",
+      "price_line": "94,90 ₽ за 1 кг",
+      "composition": "Апельсин.",
+      "general_info": {
+        "Способ обработки": "Без обработки",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид фруктов": "Апельсин",
+        "Сорт": "Без сорта",
+        "Вес": "500.0 г",
+        "Особенности": "Без косточек",
+        "Вид упаковки": "Подложка",
+        "Примечание к составу": "Без ГМО.",
+        "Условия хранения": "При температуре от +5°С до +20°С",
+        "Срок хранения": "7 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: ПодложкаВес, гр: 401 - 500Способ обработки: Без обработкиБренд: METRO ChefОсобенности: Без косточекВид: Апельсин",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 173,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2026-03-28",
+          "text": "Сладкие апельсины, сочные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2026-03-24",
+          "text": "Сладкие, сочные, однозначно рекомендую",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2026-03-04",
+          "text": "Обожаю апельсины Метро",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDE0NTE3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDglM0EwMy4xMzg2MjclMkIwMCUzQTAwLzE1MDE0NTE3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15241901-banany-metro-chef-e7f83e0",
+      "external_id": "15241901",
+      "name": "Бананы Metro Chef",
+      "price_line": "139,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Способ обработки": "Без обработки",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид фруктов": "Банан",
+        "Сорт": "Без сорта",
+        "Вид упаковки": "Полиэтиленовый пакет",
+        "Условия хранения": "При температуре от +2°С до +10°",
+        "Срок хранения": "7 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид: БананБренд: METRO ChefВид упаковки: ПакетСпособ обработки: Без обработки",
+      "reviews_summary": {
+        "rating_value": 3,
+        "review_count": 396,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Куринова",
+          "date": "2026-04-24",
+          "text": "Крупные бананы темно зелёного цвета. Такой зрелости бананы первый раз вижу!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2026-04-14",
+          "text": "Зеленые бананы",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Екатерина",
+          "date": "2026-04-11",
+          "text": "Привезли три зелёных банана",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjQxOTAxL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0E1Ni42NTkyNzclMkIwMCUzQTAwLzE1MjQxOTAxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/97847-limony-278381a",
+      "external_id": "97847",
+      "name": "Лимоны",
+      "price_line": "268,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Без обработки",
+        "Вид фруктов": "Лимон",
+        "Сорт": "Без сорта",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +2°С до +8°С",
+        "Срок хранения": "14 сут"
+      },
+      "description": "Лимоны - цитрус с ярко-выраженным кислым вкусом и терпким ароматом. За счет большого содержания витаминов, микро- и макроэлементов, они славятся своими полезными свойствами и положительным воздействием на организм человека. Дольки лимона добавляют в чаи и травяные смеси; цедру - в маринады, соусы, выпечку, джемы. Сбрызните лимонным соком порезанные яблоки или авокадо - и они не потемнеют. Добавьте немного выжатого лимона на свеклу для борща - и ваш суп будет иметь яркий аппетитный цвет. А горячий напиток из лимона, имбиря и меда укрепит ваш иммунитет и поможет выздороветь быстрее.",
+      "collections_line": "В подборках Бренд: Без брендаВид упаковки: ПакетСпособ обработки: Без обработкиВид: Лимон",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 84,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Руслан",
+          "date": "2025-12-29",
+          "text": "Приехали какие-то захудалые, почти не пахнут, кожурка тонкая.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Светлана",
+          "date": "2025-11-26",
+          "text": "Сочные,мало косточек,кодура тонкая. Срнднего размера",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2025-11-07",
+          "text": "Пахнут химией",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzk3ODQ3L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUyJTNBMDAuODY0MjYyJTJCMDAlM0EwMC85Nzg0N18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/134676-laym-46eb10a",
+      "external_id": "134676",
+      "name": "Лайм",
+      "price_line": "349,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Способ обработки": "Без обработки",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид фруктов": "Лайм",
+        "Сорт": "Без сорта",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +2°С до +8°С",
+        "Срок хранения": "3 мес"
+      },
+      "description": "Лайм – близкий родственник лимона. И хотя они очень похожи, этот маленький зелёный цитрус просто незаменим в некоторых салатах и коктейлях. И что немаловажно – во многом он полезнее, чем лимон. Лайм часто называют маленьким лимоном, но это не совсем верно. Лайм, в отличие от субтропических лимонов, требует тропического климата. Лайм содержит в большом количестве витамин С, также витамины В, витамин А, калий, кальций, фосфор, железо, тиамин, рибофлавин, пектин. Благодаря содержанию аскорбиновой кислоты и калия, лайм способен укреплять стенки кровеносных сосудов. Лайм защищает зубы от кариеса и вредных отложений, предотвращает кровоточивость десен, благодаря фосфору и кальцию. Лайм содержит пектин, который способствует выводу токсичных веществ из нашего организма. Эфирные масла лайма нормализуют процесс пищеварения и повышают аппетит. Лайм рекомендуют для профилактики болезней сердца и сосудов. Кроме того, лайм является отличным транквилизатором, действует успокаивающе на нервную систему, поднимает настроение. В кулинарии лайм используют в основном для придания кислоты и освежающего аромата блюдам и напиткам. Небольшой зелёный цитрус в некоторых салатах и коктейлях просто незаменим.",
+      "collections_line": "В подборках Вид упаковки: ПакетСпособ обработки: Без обработкиВид: ЛаймБренд: Без бренда",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 18,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Анна",
+          "date": "2025-07-21",
+          "text": "Сочный,свежий Лайма.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Маргарита",
+          "date": "2024-05-12",
+          "text": "Вообще не привезли лайм",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Оксана",
+          "date": "2024-01-27",
+          "text": "Отличные лаймы по хорошей цене. Дешевле, чем в других супермаркетах",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNDY3Ni9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0EzNyUzQTEyLjY3MDk2MCUyQjAwJTNBMDAvMTM0Njc2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/97871-kivi-bd25212",
+      "external_id": "97871",
+      "name": "Киви",
+      "price_line": "139,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Способ обработки": "Без обработки",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид фруктов": "Киви",
+        "Сорт": "Без сорта",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от 0°С до +6°С",
+        "Срок хранения": "14 сут"
+      },
+      "description": "В киви содержатся: витамины А, В1, В2, В6, В9, РР, а также минеральные вещества, необходимые организму человека, такие, как: калий, кальций, магний, цинк, марганец, хлор и сера, фтор, фосфор и натрий. Ягоды содержат клетчатку, благотворно влияющую на деятельность желудочно-кишечного тракта, антиоксиданты и крахмалы, ненасыщенные кислоты. Употребление в пищу киви способствует укреплению иммунитету, является профилактикой возникновения простудных заболеваний, благодаря высокому содержанию витамина С. Киви способствуют улучшению пищеварительных процессов, в частности, снятию тяжести в желудке, понижению уровня холестерина крови, выведению камней из почек, укреплению стенок сосудов. Киви полезен при бронхитах, он смягчает кашель, также оказывает укрепляющее действие на зубы и кости, улучшает состояние ногтей, кожи и волос. Часто можно услышать о пользе кожуры киви, в которой содержится большое количество антиоксидантов, но следует помнить, что употреблять плоды целиком можно только после тщательной очистке и удалении пушка.",
+      "collections_line": "В подборках Вид: КивиБренд: Без брендаВид упаковки: ПакетСпособ обработки: Без обработки",
+      "reviews_summary": {
+        "rating_value": 3.3,
+        "review_count": 80,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ци",
+          "date": "2026-01-03",
+          "text": "Вообще не вкусно.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2025-12-08",
+          "text": "Все устроило. Есть и мягкие и те что полежат немного.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александра",
+          "date": "2025-12-01",
+          "text": "Очень мягкие",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzk3ODcxL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUyJTNBMDEuNjIyNDY4JTJCMDAlM0EwMC85Nzg3MV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/88268-grushi-konferens-77e2d73",
+      "external_id": "88268",
+      "name": "Груши Конференс",
+      "price_line": "329,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Способ обработки": "Без обработки",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид фруктов": "Груша",
+        "Сорт": "Конференция",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +2°С до +8°С",
+        "Срок хранения": "14 сут"
+      },
+      "description": "Плоды вытянутой формы имеют зеленую кожицу, покрытую матово-коричневым напылением и плотную, сочную, сладкую мякоть.",
+      "collections_line": "В подборках Способ обработки: Без обработкиВид: ГрушаБренд: Без брендаВид упаковки: Пакет",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 54,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Светлана",
+          "date": "2026-03-07",
+          "text": "Груши отличные !",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2026-02-02",
+          "text": "Очень вкусные. Особенно, если 1-2 полежать им дать.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2026-02-01",
+          "text": "Купленные 1 февраля 26 года груши - несладкие и твердые.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg4MjY4L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUxJTNBNDYuNjMxNzc2JTJCMDAlM0EwMC84ODI2OF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/89505-apel-siny-krasnye-90a144c",
+      "external_id": "89505",
+      "name": "Апельсины красные",
+      "price_line": "219,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Без обработки",
+        "Вид фруктов": "Апельсин",
+        "Разновидность": "Красный",
+        "Сорт": "Без сорта",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +2°С до +8°С",
+        "Срок хранения": "14 сут"
+      },
+      "description": "Красные апельсины - это сицилийский сорт цитрусовых, мякоть которых обладает характерным насыщенным красным цветом и практически не содержит косточек. Апельсины этого сорта имеют сильный аромат и необычный вкус, не похожий на традиционные апельсины. Как и другие виды цитрусовых, они содержат большое количество витамина C, природных антиоксидантов и ценных минеральных веществ - кальция и железа. В кулинарии красные апельсины часто используют для приготовления экзотических коктейлей, соусов, сладостей и просто для украшения готовых блюд.",
+      "collections_line": "В подборках Вид упаковки: ПакетСпособ обработки: Без обработкиВид: АпельсинБренд: Без бренда",
+      "reviews_summary": {
+        "rating_value": 3.4,
+        "review_count": 48,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2026-04-18",
+          "text": "Апельсины мелковаты, но очень вкусные, сочные, не приторные, жалею, что мало купила👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Светлана",
+          "date": "2026-03-27",
+          "text": "совсем мягкие, пленка даже отошла от мякоти. По вкусу сладкие",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2026-02-16",
+          "text": "Апельсины мелкие. 35-40 мм в диаметре. Кисловаты, но сочные. На любителя.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg5NTA1L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUxJTNBNDcuOTgyMzkxJTJCMDAlM0EwMC84OTUwNV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1505018-apel-siny-metro-chef-dlya-soka-2836510",
+      "external_id": "1505018",
+      "name": "Апельсины METRO Chef для сока",
+      "price_line": "99,90 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Без обработки",
+        "Вид фруктов": "Апельсин",
+        "Сорт": "Без сорта",
+        "Вес": "500.0 г",
+        "Особенности": "Без косточек, На сок",
+        "Вид упаковки": "Полиэтиленовый пакет",
+        "Условия хранения": "При температуре от +2°С до +10°С",
+        "Срок хранения": "1 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefВид упаковки: ПакетВид: АпельсинВес, гр: 401 - 500Способ обработки: Без обработкиОсобенности: Без косточек",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 39,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Екатерина",
+          "date": "2026-04-08",
+          "text": "Очень сочные, вкусные и сладкие апельсины. Детям понравились! Спасибо",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2026-02-13",
+          "text": "Супервкусные апельсины, прям нереально сладкие и сочные, таких вкусных апельсин я давненько не ела! Рекомендую!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дмитрий",
+          "date": "2025-05-17",
+          "text": "Очень вкусные апельсины",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDUwMTgvb3JpZ2luYWwvMS8yMDI1LTAyLTI1JTIwMTMlM0EwNCUzQTQyLjQ5NzM1NiUyQjAwJTNBMDAvMTUwNTAxOF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/134249-grushi-pakham-1bff01c",
+      "external_id": "134249",
+      "name": "Груши Пакхам",
+      "price_line": "119,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Способ обработки": "Без обработки",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид фруктов": "Груша",
+        "Сорт": "Пакхам",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +2°C до +5°C и относительной влажности воздуха 85-90%",
+        "Срок хранения": "30 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид: ГрушаБренд: Без брендаВид упаковки: ПакетСпособ обработки: Без обработки",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 66,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2026-04-28",
+          "text": "Очень мелкие!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2026-04-03",
+          "text": "Груши очень мелкие (в два раза мельче обычного для этого сорта) и просто деревянные. Может и станут съедобные, то очень не скоро и если не сгниют....",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2026-03-28",
+          "text": "Вкусные, сочные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNDI0OS9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E0MSUzQTE3LjQ1MTAzNCUyQjAwJTNBMDAvMTM0MjQ5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/147160-avokado-ready-to-eat-hass-300-g-2-sht",
+      "external_id": "147160",
+      "name": "Авокадо Ready to Eat Хасс 300 г 2 шт",
+      "price_line": "249,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Способ обработки": "Без обработки",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид овощей": "Авокадо",
+        "Сорт": "Хасс",
+        "Вес": "200.0 г",
+        "Вид упаковки": "Картонная коробка",
+        "Количество в упаковке": "2 шт",
+        "Условия хранения": "При температуре от +2°С до +7°С",
+        "Срок хранения": "10,0 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: Без брендаСпособ обработки: Без обработкиВид овощей: АвокадоВид упаковки: КартоннаяВес, гр: 101 - 200Тип продукта: Свежие овощи",
+      "reviews_summary": {
+        "rating_value": 3.3,
+        "review_count": 16,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Петр",
+          "date": "2023-10-19",
+          "text": "Ни разу не привозили плохого, заказываю их часто. Всегда спелое, готово к употреблению сразу. Лучше авокадо в своем городе не нашла",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Вартаньян",
+          "date": "2023-10-13",
+          "text": "Доставили твердый безвкусный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2023-08-31",
+          "text": "Очень вкусный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0NzE2MC9vcmlnaW5hbC8xLzIwMjUtMDItMDYlMjAwOSUzQTE1JTNBMTkuNzQxMzA1JTJCMDAlM0EwMC8xNDcxNjBfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Овощи"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/89970-mandariny-94964bb",
+      "external_id": "89970",
+      "name": "Мандарины",
+      "price_line": "99,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Способ обработки": "Без обработки",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид фруктов": "Мандарин",
+        "Сорт": "Без сорта",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +2°С до +8°С",
+        "Срок хранения": "14 сут"
+      },
+      "description": "В своем составе мандарины содержат пектины, лимонную кислоту, витамины А, В1, В2, В6, С, D, К, РР, а также необходимые организму минеральные вещества калий, кальций, магний, железо, фосфор и натрий, сахара и пищевые волокна. Мандарины не накапливают нитраты, поэтому подходят для диетического и лечебного питания. Плоды являются мощной «витаминной бомбой», способной восполнить утраченные за осенне-зимний период витамины, они могут выступать в качестве противовоспалительного и жаропонижающего средства, антимикробным действием обладают фитонциды, которыми богаты мандарины.",
+      "collections_line": "В подборках Бренд: Без брендаВид упаковки: ПакетСпособ обработки: Без обработкиВид: Мандарин",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 396,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Марина",
+          "date": "2026-05-01",
+          "text": "Мандарины отличные.Крупные,сладкие,тонкокорые",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2026-04-16",
+          "text": "Очень вкусные сладкие без косточек",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Жанна",
+          "date": "2026-04-05",
+          "text": "Сухие, безвкусные. Как будто дегратированы",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg5OTcwL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUxJTNBNTEuNDU2NDgwJTJCMDAlM0EwMC84OTk3MF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/49064955-yabloki-medovyy-hrust-9dfda2f",
+      "external_id": "49064955",
+      "name": "Яблоки Медовый хруст",
+      "price_line": "0,00 ₽ за 500 г",
+      "composition": "яблоки",
+      "general_info": {
+        "Способ обработки": "Без обработки",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид фруктов": "Яблоко",
+        "Сорт": "Медовый хруст",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "при температуре от +2°С до +6°С",
+        "Срок хранения": "1 мес"
+      },
+      "description": "Яблоки Крипс Пинк — это крест сортов Golden Delicious и Lady William. Его также иногда называют королевой яблок. Мякоть плотная, хрустящая, шипучая, желто-белая, с острым и сладким вкусом. Некоторые считают, что в Крипс Пинк есть ноты меда.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ5MDY0OTU1L29yaWdpbmFsLzEvMjAyNS0xMi0xNiUyMDEzJTNBMzMlM0EwNi45ODk3MDYlMkIwMCUzQTAwLzQ5MDY0OTU1XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/125550-yabloki-pink-ledi-33e91b6",
+      "external_id": "125550",
+      "name": "Яблоки Пинк Леди",
+      "price_line": "89,50 ₽ за 500 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Без обработки",
+        "Вид фруктов": "Яблоко",
+        "Сорт": "Пинк Леди",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +2°C до +4°C",
+        "Срок хранения": "2 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: ПакетСпособ обработки: Без обработкиВид: ЯблокоБренд: Без бренда",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 21,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Александр",
+          "date": "2026-04-29",
+          "text": "Яблоки мелкие",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2026-03-11",
+          "text": "Совсем не пинк леди,мягкие мелкие и невкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александр",
+          "date": "2026-03-02",
+          "text": "Вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNTU1MC9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E0OCUzQTI4LjQ0NjAwNSUyQjAwJTNBMDAvMTI1NTUwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22371417-mandariny-nadorkott-7613837",
+      "external_id": "22371417",
+      "name": "Мандарины Надоркотт",
+      "price_line": "99,50 ₽ за 500 г",
+      "composition": null,
+      "general_info": {
+        "Способ обработки": "Без обработки",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид фруктов": "Мандарин",
+        "Сорт": "Надоркотт",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "При температуре от +2°С до +21°С",
+        "Срок хранения": "15 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: Без упаковкиСпособ обработки: Без обработкиВид: МандаринБренд: Без бренда",
+      "reviews_summary": {
+        "rating_value": 3.9,
+        "review_count": 76,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2026-04-24",
+          "text": "Суховаты , есть можно , но не то.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2026-03-06",
+          "text": "Очень понравились мандарины! Сладкие, сочные, чистятся хорошо, косточек мало(1-2 косточки в одном мандарине!), рекомендую к покупке!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2025-04-24",
+          "text": "Хорошие, кисловатые, косточек почти нет. Звезду сняла потому что немного вялые.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyMzcxNDE3L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxOCUzQTAxJTNBMTkuOTE1MjQ5JTJCMDAlM0EwMC8yMjM3MTQxN18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/97870-yabloki-grenni-smit-3b5c605",
+      "external_id": "97870",
+      "name": "Яблоки Гренни Смит",
+      "price_line": "169,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Способ обработки": "Без обработки",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид фруктов": "Яблоко",
+        "Разновидность": "Зелёный",
+        "Сорт": "Гренни Смит",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +3°С до +5°С",
+        "Срок хранения": "1 мес"
+      },
+      "description": "В составе яблока Гренни Смит имеются: пектин, витамины группы В (В1, В2, В5, В6, В9), С, Н и РР, а также минеральные вещества: калий, кальций, магний, цинк, железо, фосфор и натрий. Благодаря тому, что яблоко больше, чем наполовину состоит из воды, содержит мало сахара и практически не содержит жиров, его рекомендуют включать в рацион всем, кто следит за весом. Яблоко Гренни Смит – отличное профилактическое средство от возникновения запоров, помогает наладить перистальтику кишечника, выводит токсины и соли тяжелых металлов. Яблоко Гренни Смит практически не вызывает аллергических реакций, поэтому его можно предлагать деткам с раннего возраста.",
+      "collections_line": "В подборках Способ обработки: Без обработкиВид: ЯблокоБренд: Без брендаВид упаковки: Пакет",
+      "reviews_summary": {
+        "rating_value": 4.3,
+        "review_count": 72,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Жанна",
+          "date": "2026-04-05",
+          "text": "Хорошие, не дряблые, упругие. На вкус как Семеринка. Кто любит кисло-сладкие яблоки, тому понравятся",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2026-03-25",
+          "text": "Твердые, сочные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2026-01-14",
+          "text": "Отличные яблоки, заказываем регулярно в офис, разлетаются мигом.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzk3ODcwL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUyJTNBMDEuNDQ0NjA3JTJCMDAlM0EwMC85Nzg3MF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/89509-grushi-vil-yams-44804ad",
+      "external_id": "89509",
+      "name": "Груши Вильямс",
+      "price_line": "142,50 ₽ за 500 г",
+      "composition": null,
+      "general_info": {
+        "Способ обработки": "Без обработки",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид фруктов": "Груша",
+        "Сорт": "Вильямс",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +2°С до +8°С",
+        "Срок хранения": "14 сут"
+      },
+      "description": "Груша богата полезными веществами, она содержит арбутин и пектин, фолиевую кислоту, бета-каротин, витамины А, В1, В2, В5, В6, В9, С, Е, К, Н и РР, а также нужные организму человека минералы: калий, кальций, магний, цинк, селен, медь и марганец, железо, сера, йод, фтор, фосфор и натрий.",
+      "collections_line": "В подборках Способ обработки: Без обработкиВид: ГрушаБренд: Без брендаВид упаковки: Пакет",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 12,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Константин",
+          "date": "2026-03-12",
+          "text": "Спелые вмеру и очень вкусные были",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2026-03-07",
+          "text": "Спелые груши, достаточно мягкие, что редкость, сладкие. Не поставила пять звёзд, поскольку мелкие, не очень сочные. Для этой цены в 150 руб нормально",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-07-25",
+          "text": "Привезли почти кг переспелых груш( хотя заказывала 0.5 кг), которые внутри уже коричневые были, не вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg5NTA5L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUxJTNBNDguNTUwMjE1JTJCMDAlM0EwMC84OTUwOV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/121717-yabloki-red-delishes-82a29b9",
+      "external_id": "121717",
+      "name": "Яблоки Ред Делишес",
+      "price_line": "193,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Без обработки",
+        "Вид фруктов": "Яблоко",
+        "Разновидность": "Красный",
+        "Сорт": "Ред Делишес",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +2°C до +4°C",
+        "Срок хранения": "2 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: ПакетСпособ обработки: Без обработкиВид: ЯблокоБренд: Без бренда",
+      "reviews_summary": {
+        "rating_value": 3.7,
+        "review_count": 88,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2025-10-12",
+          "text": "Очень вкусный яблоки, всегда их заказываю.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2025-07-18",
+          "text": "Яблоки другого",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-03-29",
+          "text": "Осень вкусные яблоки. Сочные , сладкие, не рыхлые.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMTcxNy9vcmlnaW5hbC8xLzIwMjQtMDQtMDJUMDglM0E0MCUzQTU1LjM5NjA0OCUyQjAwJTNBMDAvMTIxNzE3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/60900-yabloki-2795118",
+      "external_id": "60900",
+      "name": "Яблоки",
+      "price_line": "139,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Без обработки",
+        "Вид фруктов": "Яблоко",
+        "Сорт": "Без сорта",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре +3°C",
+        "Срок хранения": "1 мес"
+      },
+      "description": "Они прекрасно подходят для приготовления салатов, мясных блюд и легких десертов. Яблоки содержат мало калорий, но при этом славятся за счет своих полезных свойств. Мякоть плотная, чуть терпковатая, вяжущая на вкус. В упаковке допускается попадание плодов с дефектом формы, окраски, небольшими механическими повреждениями.",
+      "collections_line": "В подборках Вид упаковки: ПакетСпособ обработки: Без обработкиВид: ЯблокоБренд: Без бренда",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 250,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Евгения",
+          "date": "2026-04-25",
+          "text": "Очень - очень сочные ,кисло-сладкие,умеренно твердые",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Мария",
+          "date": "2026-03-14",
+          "text": "Очень вкусные в меру твёрдые сладкие и сочные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Галина",
+          "date": "2026-03-11",
+          "text": "Твёрдые но вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzYwOTAwL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUwJTNBNDkuOTk5Nzc3JTJCMDAlM0EwMC82MDkwMF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/17308462-avokado-5cfcb08",
+      "external_id": "17308462",
+      "name": "Авокадо",
+      "price_line": "339,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Без обработки",
+        "Вид овощей": "Авокадо",
+        "Сорт": "Без сорта",
+        "Вес": "300.0 г",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "При температуре от +2°С до +16°С и относительной влажности воздуха 80-90%",
+        "Срок хранения": "1 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Вес, гр: 201 - 300Способ обработки: Без обработкиВид овощей: АвокадоВид упаковки: Без упаковкиТип продукта: Свежие овощиБренд: Без бренда",
+      "reviews_summary": {
+        "rating_value": 3.5,
+        "review_count": 226,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Дарья",
+          "date": "2026-03-30",
+          "text": "Авокадо замечательный! Покупатели, снижающие рейтинг! Когда вам привозят жесткий авокадо - нужно завернуть его в бумажный пакет и положить в темное место! Он дозреет из любой недозрелости!! Всегда заказываем, часть кладем в холодильник на дальнейшее, часть в пакет. Вкус сочный и нежный получается",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Галина",
+          "date": "2026-03-28",
+          "text": "Может кому-то и нравиться, но нам нет, спасибо",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Оксана",
+          "date": "2026-01-27",
+          "text": "Купили второй раз и второй раз попадаются горькие плоды, больше рисковать не будем. Жаль потраченных денег.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3MzA4NDYyL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDUlM0EyNi45NzQ3MDUlMkIwMCUzQTAwLzE3MzA4NDYyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Овощи"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/121707-grushi-abbat-f3c1156",
+      "external_id": "121707",
+      "name": "Груши Аббат",
+      "price_line": "139,00 ₽ за 1 кг",
+      "composition": null,
+      "general_info": {
+        "Способ обработки": "Без обработки",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид фруктов": "Груша",
+        "Сорт": "Аббат",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +1°C до +3°C",
+        "Срок хранения": "30 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: Без брендаВид упаковки: ПакетСпособ обработки: Без обработкиВид: Груша",
+      "reviews_summary": {
+        "rating_value": 3.5,
+        "review_count": 27,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юлия",
+          "date": "2025-06-12",
+          "text": "Безвкусные и жесткие",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Маргарита",
+          "date": "2025-05-14",
+          "text": "Привезли сочную, сладкую грушу! 👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Зинаида",
+          "date": "2024-07-11",
+          "text": "Груша ужасная, сухая, жёсткая. Хорошо купила мало.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMTcwNy9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E0NCUzQTE0LjU5NDY4NSUyQjAwJTNBMDAvMTIxNzA3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Фрукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}
