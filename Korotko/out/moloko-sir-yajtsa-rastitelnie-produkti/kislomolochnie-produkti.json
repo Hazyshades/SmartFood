@@ -277,7 +277,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 3.2,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/10061-kefir-prostokvashino-2-5-bzmzh-930-ml",
@@ -331,7 +337,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 2.5,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/22307202-kefir-moloko-nashey-doyki-3-2-4-bzmzh-900-ml",
@@ -387,7 +399,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 3.2,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/210235-napitok-kislomolochnyy-ayran-dolgoletie-turetskiy-bzmzh-ohlazhdennyy-500-g",
@@ -470,7 +488,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 1.8,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/34923910-produkt-kislomolochnyy-exponenta-vishnya-plombir-bez-dobavleniya-sahara-0-bzmzh-belarus-ohlazhdennyy-160-g",
@@ -504,7 +528,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 0.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/15107574-kefir-ekoniva-3-2-bzmzh-1-l-03dca4b",
@@ -589,7 +619,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 3.2,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/15211811-ryazhenka-nashey-doyki-4-bzmzh-930-ml",
@@ -629,7 +665,13 @@
         "М.Косметик",
         "КОМУС express",
         "Аптека Эконом"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/15292998-kefirnyy-produkt-bio-balans-1-bzmzh-930-ml-b9ad076",
@@ -662,7 +704,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 1.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/28424017-ryazhenka-moloko-nashey-doyki-4-bzmzh-430-ml",
@@ -715,7 +763,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 4.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/23082712-ayran-dolgoletie-turetskiy-1-8-bzmzh-180-g",
@@ -798,7 +852,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 1.8,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/25814224-napitok-kislomolochnyy-exponenta-high-pro-malina-banan-bez-dobavleniya-sahara-0-bzmzh-belarus-ohlazhdennyy-250-ml",
@@ -832,7 +892,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 0.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/28424014-kefir-moloko-nashey-doyki-3-2-4-bzmzh-430-ml",
@@ -885,7 +951,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 3.2,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/64670-matsoni-rostagroeksport-3-2-bzmzh-300-ml",
@@ -919,7 +991,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 3.2,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/951324-kislomolochnyy-napitok-exponenta-high-pro-klubnika-arbuz-obezzhirennyy-bzmzh-250-ml-50fc7f0",
@@ -997,7 +1075,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 0.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/19834-kefir-detskiy-agusha-s-8-mes-3-2-ohlazhdennyy-204-g-760e21e",
@@ -1083,7 +1167,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 3.2,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/10051-ryazhenka-domik-v-derevne-3-2-900-g",
@@ -1168,7 +1258,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 3.2,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/46354247-kefir-ekomilk-1-bzmzh-900-ml-6ec9c32",
@@ -1221,7 +1317,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 1.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/28161577-napitok-kislomolochnyy-exponenta-high-pro-klubnika-zemlyanika-bez-laktozy-bez-dobavleniya-sahara-0-bzmzh-belarus-ohlazhdennyy-250-ml",
@@ -1255,7 +1357,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": 8.0,
+        "fat_g": 0.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/47821628-napitok-kislomolochnyy-exponenta-bio-skyr-klubnika-kivi-bez-dobavleniya-sahara-0-bzmzh-belarus-ohlazhdennyy-500-g",
@@ -1306,7 +1414,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 0.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/33326-kefir-prostokvashino-1-bzmzh-930-ml-4aa2946",
@@ -1361,7 +1475,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 1.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/446380-napitok-kislomolochnyy-exponenta-high-pro-chernika-zemlyanika-bez-dobavleniya-sahara-0-bzmzh-belarus-ohlazhdennyy-250-ml",
@@ -1396,7 +1516,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 0.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/26104479-kislomolochnyy-napitok-exponenta-high-pro-solenaya-karamel-obezzhirennyy-bzmzh-250-ml-c799c2c",
@@ -1471,7 +1597,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 0.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/951353-napitok-kislomolochnyy-exponenta-high-pro-kokos-mindal-bzmzh-250-g",
@@ -1526,7 +1658,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 0.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     }
   ]
 }

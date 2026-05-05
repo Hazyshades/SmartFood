@@ -14,6 +14,107 @@ def _norm(s: str | None) -> str:
     return re.sub(r"\s+", " ", str(s)).strip()
 
 
+def _to_float(text: str | None) -> float | None:
+    if not text:
+        return None
+    m = re.search(r"-?\d+(?:[.,]\d+)?", text)
+    if not m:
+        return None
+    try:
+        return float(m.group(0).replace(",", "."))
+    except ValueError:
+        return None
+
+
+def _pick_value(general_info: dict[str, Any], patterns: list[str]) -> float | None:
+    for key, val in general_info.items():
+        k = str(key).strip().lower()
+        if any(re.search(p, k, flags=re.IGNORECASE) for p in patterns):
+            parsed = _to_float(str(val))
+            if parsed is not None:
+                return parsed
+    return None
+
+
+def _parse_from_text_block(text: str | None) -> dict[str, float | None]:
+    src = (text or "").lower()
+    out: dict[str, float | None] = {
+        "protein_g": None,
+        "fat_g": None,
+        "carb_g": None,
+        "kcal_per_100g": None,
+    }
+    if not src:
+        return out
+
+    patterns = {
+        "protein_g": [
+            r"белк[аиов]*\s*[:\-]?\s*(\d+(?:[.,]\d+)?)\s*г",
+            r"protein[s]?\s*[:\-]?\s*(\d+(?:[.,]\d+)?)\s*g",
+        ],
+        "fat_g": [
+            r"жир[аыов]*\s*[:\-]?\s*(\d+(?:[.,]\d+)?)\s*г",
+            r"fat[s]?\s*[:\-]?\s*(\d+(?:[.,]\d+)?)\s*g",
+        ],
+        "carb_g": [
+            r"углевод[аыов]*\s*[:\-]?\s*(\d+(?:[.,]\d+)?)\s*г",
+            r"carb(?:ohydrate)?s?\s*[:\-]?\s*(\d+(?:[.,]\d+)?)\s*g",
+        ],
+        "kcal_per_100g": [
+            r"энергетическ[^\n\r:]*[:\-]?\s*(\d+(?:[.,]\d+)?)\s*ккал",
+            r"калорийн[^\n\r:]*[:\-]?\s*(\d+(?:[.,]\d+)?)\s*ккал",
+            r"(\d+(?:[.,]\d+)?)\s*ккал",
+        ],
+    }
+    for field, regs in patterns.items():
+        for reg in regs:
+            m = re.search(reg, src, flags=re.IGNORECASE)
+            if not m:
+                continue
+            try:
+                out[field] = float(m.group(1).replace(",", "."))
+                break
+            except ValueError:
+                continue
+    return out
+
+
+def _extract_nutrition(general_info: dict[str, Any], description: str | None) -> dict[str, Any]:
+    protein = _pick_value(
+        general_info,
+        [r"\bбелк", r"\bбжу.*бел", r"\bprotein"],
+    )
+    fat = _pick_value(
+        general_info,
+        [r"\bжир", r"\bбжу.*жир", r"\bfat"],
+    )
+    carb = _pick_value(
+        general_info,
+        [r"\bуглев", r"содержани[ея]\s+углев", r"\bcarb"],
+    )
+    kcal = _pick_value(
+        general_info,
+        [r"энергетическ", r"калорийност", r"\bkcal", r"\bккал"],
+    )
+
+    from_text = _parse_from_text_block(description)
+    if protein is None:
+        protein = from_text["protein_g"]
+    if fat is None:
+        fat = from_text["fat_g"]
+    if carb is None:
+        carb = from_text["carb_g"]
+    if kcal is None:
+        kcal = from_text["kcal_per_100g"]
+
+    return {
+        "protein_g": protein,
+        "fat_g": fat,
+        "carb_g": carb,
+        "kcal_per_100g": kcal,
+    }
+
+
 EXTRACT_KOROTKO_JS = r"""() => {
     const norm = (s) => {
         if (s == null) return "";
@@ -266,14 +367,18 @@ async def extract_korotko_compact(page: Page, product_url: str) -> dict[str, Any
     if not isinstance(data, dict):
         data = {}
     ext = _extract_external_id(product_url)
+    general_info = data.get("general_info") if isinstance(data.get("general_info"), dict) else {}
+    description = data.get("description")
+    nutrition = _extract_nutrition(general_info, description if isinstance(description, str) else None)
     return {
         "product_url": product_url,
         "external_id": ext,
         "name": data.get("name"),
         "price_line": data.get("price_line"),
         "composition": data.get("composition"),
-        "general_info": data.get("general_info") if isinstance(data.get("general_info"), dict) else {},
-        "description": data.get("description"),
+        "general_info": general_info,
+        "description": description,
+        "nutrition": nutrition,
         "collections_line": data.get("collections_line"),
         "reviews_summary": data.get("reviews_summary"),
         "reviews_caption": data.get("reviews_caption"),

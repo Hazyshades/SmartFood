@@ -320,7 +320,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 5.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/1504522-tvorog-rassypchatyy-metro-chef-5-bzmzh-1-kg-ac7c843",
@@ -405,7 +411,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 5.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/125950-tvorog-rassypchatyy-metro-chef-9-1-kg-949bf84",
@@ -491,7 +503,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 9.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/16107597-tvorog-rassypchatyy-iskrenne-vash-9-bzmzh-500-g-a98a460",
@@ -568,7 +586,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 9.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/16111353-tvorog-metro-chef-9-bzmzh-200-g-ea172dd",
@@ -653,7 +677,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 9.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/1151915-tvorog-rassypchatyy-vkusnoteevo-9-bzmzh-350-g-24c3775",
@@ -740,7 +770,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 9.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/20143182-tvorog-rassypchatyy-vkusnoteevo-9-bzmzh-750-g-e70cbe0",
@@ -825,7 +861,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 9.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/15293732-tvorog-zernenyy-karat-4-bzmzh-200-g-3a25e3c",
@@ -904,7 +946,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 4.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/1520411-tvorog-myagkiy-baltkom-obezzhirennyy-180-g-3575b32",
@@ -973,7 +1021,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 1.8,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/16363580-tvorog-rassypchatyy-iskrenne-vash-5-bzmzh-500-g-138aab0",
@@ -1058,7 +1112,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 5.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/31319261-tvorog-zernenyy-savushkin-5-bzmzh-300-g-15ac5ea",
@@ -1135,7 +1195,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 5.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/1505163-tvorog-rassypchatyy-dmitrovskiy-molochnyy-zavod-9-bzmzh-180-g-eeb59d9",
@@ -1212,7 +1278,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 9.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/22463-syrok-tvorozhnyy-rostagroeksport-s-saharom-izyumom-16-5-bzmzh-90-g",
@@ -1244,7 +1316,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 16.5,
+        "carb_g": 23.0,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/32733896-tvorog-myagkiy-domik-v-derevne-5-bzmzh-150-g-4cec9aa",
@@ -1278,7 +1356,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 5.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/20052772-tvorozhnaya-massa-a-rostagrokompleks-s-kuragoy-20-180-g-064a11f",
@@ -1365,7 +1449,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 20.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/22462-syrok-tvorozhnyy-rostagroeksport-s-saharom-vanil-yu-16-5-bzmzh-90-g",
@@ -1397,7 +1487,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 16.5,
+        "carb_g": 26.0,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/272298-tvorog-dmitrovskiy-molochnyy-zavod-5-bzmzh-180-g-f2446cf",
@@ -1468,7 +1564,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 5.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/28359104-tvorog-rassypchatyy-parmalat-comfort-bezlaktoznyy-5-bzmzh-260-g-b468357",
@@ -1523,7 +1625,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 5.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/19937655-tvorozhnaya-massa-a-rostagrokompleks-s-izyumom-20-bzmzh-180-g-8972ff9",
@@ -1556,7 +1664,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 20.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/20029091-tvorozhnaya-massa-rostagroeksport-osobaya-s-izyumom-23-bzmzh-180-g-19d2796",
@@ -1641,7 +1755,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 23.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/15241769-tvorog-rassypchatyy-prostokvashino-2-bzmzh-200-g-1930de0",
@@ -1726,7 +1846,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 2.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/108630-tvorog-myagkiy-baltkom-5-180-g-bdd597b",
@@ -1813,7 +1939,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 5.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     }
   ]
 }

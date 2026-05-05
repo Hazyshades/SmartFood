@@ -331,7 +331,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/1338819-ris-mistral-basmati-500-g-8c3873c",
@@ -416,7 +422,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/33427224-grechka-uvelka-ekstra-yadritsa-800-g",
@@ -493,7 +505,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/44757-krupa-grechnevaya-uvelka-v-varochnyh-paketikah-80-g-h-5-sht-9bd391c",
@@ -579,7 +597,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/33251710-kinoa-metro-chef-500-g",
@@ -653,7 +677,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/138397-ris-mistral-krasnodar-kruglozernyy-900-g-fe7d3cd",
@@ -738,7 +768,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/24834-ris-sen-soy-dlya-sushi-250-g-13aba18",
@@ -816,7 +852,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/15291624-krupa-grechnevaya-agro-al-yans-yadritsa-elitnaya-ekstra-proparennaya-bystrorazvarivayuschayasya-900-g",
@@ -874,7 +916,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/125581-krupa-grechnevaya-mistral-fermerskaya-900-g-401b841",
@@ -909,7 +957,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/1464608-ris-agro-al-yans-ekstra-dlya-plova-900-g-dc50090",
@@ -987,7 +1041,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/15833474-ris-miadi-tamashae-basmati-proparennyy-1-kg",
@@ -1073,7 +1133,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/44648-polenta-bravolli-300-g-49c1628",
@@ -1159,7 +1225,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/134642-krupa-mannaya-aro-800-g-658f5e6",
@@ -1242,7 +1314,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": 326.0
+      }
     },
     {
       "product_url": "https://kuper.ru/products/44672-kuskus-bravolli-450-g-1298f1d",
@@ -1319,7 +1397,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/33497072-ris-mistral-osman-kruglozernyy-shlifovannyy-dlya-plova-po-vostochnomu-500-g-83359a7",
@@ -1377,7 +1461,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/266084-oves-myllyn-paras-steel-cut-oats-rezanyy-500-g-eeed46c",
@@ -1461,7 +1551,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/34663895-krupa-grechnevaya-prosto-62-5-g-x-8-sht",
@@ -1527,7 +1623,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/55495-goroh-mistral-zheltyy-kolotyy-900-g-6f1af14",
@@ -1612,7 +1714,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/34666-ris-mistral-dlya-plova-traditsionnogo-kruglozernyy-900-g-6e65771",
@@ -1701,7 +1809,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": 0.3,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/34667-ris-mistral-samarkand-kruglozernyy-krasnyy-500-g-64b2df9",
@@ -1790,7 +1904,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": 0.3,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/129352-krupa-grechnevaya-aro-1-kg-390bf34",
@@ -1873,7 +1993,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": 308.0
+      }
     },
     {
       "product_url": "https://kuper.ru/products/134383-ris-aro-kruglozernyy-900-g-b52cec0",
@@ -1958,7 +2084,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": 356.0
+      }
     },
     {
       "product_url": "https://kuper.ru/products/129350-krupa-pshennaya-aro-1-kg-411728a",
@@ -2040,7 +2172,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     }
   ]
 }

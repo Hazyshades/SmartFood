@@ -301,7 +301,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/48723194-kotlety-kartofel-nye-metro-chef-zamorozhennye-1-kg",
@@ -382,7 +388,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/15744153-fasol-struchkovaya-metro-chef-rezanaya-bystrozamorozhennaya-400-g-9deddc5",
@@ -464,7 +476,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/16518885-kapusta-brokkoli-metro-chef-sotsvetiya-bystrozamorozhennaya-400-g-a83867d",
@@ -546,7 +564,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/16518894-kapusta-bryussel-skaya-metro-chef-zamorozhennaya-400-g-8bf632d",
@@ -628,7 +652,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/16518888-goroshek-zelenyy-aro-zamorozhennyy-1-kg-f7b84e4",
@@ -710,7 +740,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/32819334-ovoschnaya-smes-metro-chef-ovoschnoe-trio-zamorozhennaya-400-g",
@@ -777,7 +813,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/17281465-zamorozhennaya-smes-metro-chef-meksikanskaya-400-g-0d8dfca",
@@ -859,7 +901,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/21002777-ovoschnaya-smes-bondyuel-zavtrak-s-tomatami-zamorozhennaya-200-g-ced88cf",
@@ -941,7 +989,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/16518890-fasol-struchkovaya-aro-rezanaya-zamorozhennaya-1-kg-42e927f",
@@ -1023,7 +1077,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/48173808-ovoschnoe-assorti-bonduelle-shakshuka-po-turetski-s-nutom-zamorozhennoe-200-g",
@@ -1089,7 +1149,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/17281466-zamorozhennaya-smes-metro-chef-gavayskaya-400-g-1914d13",
@@ -1171,7 +1237,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/21542401-ovoschnaya-smes-bondyuel-krem-sup-s-shampin-onami-zamorozhennaya-350-g-94379ad",
@@ -1254,7 +1326,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/15149547-ovoschnaya-smes-hortex-brokkoli-s-tsvetnoy-kapustoy-zamorozhennaya-400-g-5c747b3",
@@ -1328,7 +1406,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/1278820-ovoschnaya-smes-bonduelle-vok-po-aziatski-zamorozhennaya-400-g",
@@ -1380,7 +1464,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/44234022-tsvetnaya-kapusta-agama-zamorozhennaya-400-g-8ac0b56",
@@ -1432,7 +1522,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/21542422-ovoschnaya-smes-bonduelle-krem-sup-s-tsvetnoy-kapustoy-zamorozhennaya-350-g",
@@ -1514,7 +1610,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/44420846-kartofel-fri-we-fry-zamorozhennyy-s-panirovkoy-sladkiy-batat-9-x-9-sm-2-5-kg",
@@ -1596,7 +1698,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/16518891-kapusta-brokkoli-aro-zamorozhennaya-1-kg-f995318",
@@ -1678,7 +1786,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/1596006-ovoschnaya-smes-bondyuel-fasulie-po-turetski-zamorozhennaya-400-g",
@@ -1745,7 +1859,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/15716786-kartofel-nye-dol-ki-metro-chef-s-kozhuroy-zamorozhennye-2-5-kg-4ba02f0",
@@ -1827,7 +1947,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/15160939-kartofel-nye-dol-ki-metro-chef-spicy-wedges-bystrozamorozhennye-so-spetsiyami-2-5-kg-e8c837c",
@@ -1909,7 +2035,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     }
   ]
 }

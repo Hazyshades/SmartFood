@@ -315,7 +315,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/47584739-chay-chyornyy-greenfield-s-aromatom-vishni-i-myatoy-1-5-g-h-20-sht-3e63aa6",
@@ -369,7 +375,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/48645005-chay-travyanoy-herbarus-spokoystvie-balans-v-paketikah-1-8-g-h-24-sht-cbb570a",
@@ -425,7 +437,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/27649-chay-travyanoy-master-team-karkade-sudanskaya-roza-listovoy-250-g-daa5e45",
@@ -481,7 +499,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/30341-chay-zelenyy-ahmad-tea-jasmine-green-s-zhasminom-v-paketikah-2-g-h-25-sht-5c0e98a",
@@ -560,7 +584,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/16593-chay-chernyy-greenfield-earl-grey-fantasy-bergamot-v-paketikah-2-g-h-100-sht-3f0867d",
@@ -618,7 +648,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/16563-chay-chernyy-greenfield-golden-ceylon-v-paketikah-2-g-h-100-sht",
@@ -705,7 +741,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/27641-chay-zelenyy-greenfield-green-melissa-v-paketikah-1-5-g-h-100-sht-c7c0e39",
@@ -792,7 +834,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/16594-chay-chernyy-greenfield-earl-grey-fantasy-listovoy-s-aromatom-bergamota-200-g",
@@ -870,7 +918,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/36191-chay-chernyy-basilur-list-tseylona-uva-v-paketikah-2-g-100-sht-e4a3d0a",
@@ -957,7 +1011,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/16564-chay-chernyy-greenfield-golden-ceylon-listovoy-200-g",
@@ -1034,7 +1094,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/17457180-chay-chernyy-ahmad-tea-earl-grey-s-aromatom-bergamota-v-paketikah-2-g-h-25-sht-afff4e3",
@@ -1106,7 +1172,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/1572999-chay-greenfield-green-melissa-zelenyy-v-paketikah-25-sht-h-1-5-g",
@@ -1185,7 +1257,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/34458-chay-chernyy-ahmad-tea-earl-grey-s-aromatom-bergamota-listovoy-200-g-e3bd2f2",
@@ -1271,7 +1349,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/1288129-chay-travyanoy-greenfield-rich-camomile-v-paketikah-1-5-g-h-25-sht-631e27c",
@@ -1343,7 +1427,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/34412-chay-chernyy-basilur-chaynyy-ostrov-tseylon-gold-listovoy-100-g",
@@ -1428,7 +1518,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/47584738-chay-chyornyy-greenfield-s-aromatom-yudzu-ananasa-i-lemongrassa-1-5-g-h-20-sht-b6a6979",
@@ -1496,7 +1592,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/15294661-chay-chernyy-ahmad-tea-classic-black-tea-klassicheskiy-v-paketikah-2-g-h-100-sht-fef5d81",
@@ -1554,7 +1656,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/22083303-chay-zelenyy-richard-klubnika-aloe-v-paketikah-1-5-g-x-25-sht-f2f0e2d",
@@ -1642,7 +1750,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/60123-chay-chernyy-greenfield-earl-grey-fantasy-v-paketikah-2-g-h-25-sht",
@@ -1700,7 +1814,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/16562-chay-zelenyy-greenfield-flying-dragon-listovoy-200-g-b914a3e",
@@ -1777,7 +1897,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/1152843-chay-chernyy-mayskiy-korona-rossiyskoy-imperii-listovoy-200-g-7a83d85",
@@ -1811,7 +1937,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/16628589-chay-zelenyy-greenfield-jasmine-dream-v-paketikah-2-g-h-100-sht-c3bea22",
@@ -1891,7 +2023,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     }
   ]
 }
