@@ -146,7 +146,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/21619510-golubtsy-bat-kin-rezerv-farshirovannye-myasom-i-risom-540-g-d925a9d",
@@ -230,7 +236,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/21619509-perets-bat-kin-rezerv-farshirovannyy-myasom-i-risom-540-g-ac313d5",
@@ -316,7 +328,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     }
   ]
 }

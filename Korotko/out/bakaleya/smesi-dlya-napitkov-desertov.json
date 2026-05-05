@@ -308,7 +308,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/15261781-smes-dlya-prigotovleniya-deserta-dr-oetker-happy-nature-zhele-so-vkusom-mango-i-marakuyi-41-g",
@@ -390,7 +396,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/18519828-smes-dlya-prigotovleniya-napitka-russkiy-produkt-kisel-klyukvennyy-190-g",
@@ -470,7 +482,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/97389-smes-dlya-prigotovleniya-deserta-drbakers-zhele-so-vkusom-lesnyh-yagod-45-g-1c270ef",
@@ -552,7 +570,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/38907141-smes-dlya-prigotovleniya-napitka-russkiy-produkt-kisel-vishnevyy-500-g",
@@ -632,7 +656,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/15098087-gotovaya-smes-dlya-morozhenogo-s-pudov-morozhenoe-domashnee-klubnichnoe-70-g",
@@ -705,7 +735,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/47173523-smes-dlya-prigotovleniya-napitka-almafood-raf-dolce-karamel-1-kg-4a10791",
@@ -734,7 +770,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/20325057-smes-dlya-prigotovleniya-deserta-s-pudov-domashnee-morozhenoe-shokoladnoe-70-g",
@@ -799,7 +841,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/20964684-smes-dlya-prigotovleniya-napitka-leovit-leo-kids-obscheukreplyayuschiy-s-12-mesyatsev-5-sht-h-12-g",
@@ -873,7 +921,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/106095-kisel-leovit-ochischayuschiy-400-g",
@@ -953,7 +1007,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/20964685-smes-dlya-prigotovleniya-napitka-leovit-leo-kids-kisel-uspokaivayuschiy-s-12-mesyatsev-5-sht-h-12-g",
@@ -1035,7 +1095,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/36149-kontsentrat-kvasnogo-susla-rada-650-g",
@@ -1116,7 +1182,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/234735-nabor-glintmeyster-dlya-glintveyna-skandinavskiy-glegg-44-g",
@@ -1165,7 +1237,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/47156804-smes-dlya-prigotovleniya-napitka-almafood-vanil-rastitel-nyy-1-kg-7f92aa7",
@@ -1194,7 +1272,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/43876190-smes-dlya-prigotovleniya-napitka-almafood-topping-creamy-rich-rastitel-nyy-1kg-7e0b05e",
@@ -1243,7 +1327,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/49039484-smes-dlya-prigotovleniya-deserta-dr-bakers-fruktovaya-i-yagodnaya-nachinka-38-g",
@@ -1271,7 +1361,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/272607-smes-dlya-glintveyna-glintmeyster-al-piyskiy-44-g",
@@ -1320,7 +1416,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/47173524-smes-dlya-prigotovleniya-napitka-almafood-raf-dolce-banan-1-kg-189e709",
@@ -1349,7 +1451,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/51059879-smes-dlya-prigotovleniya-kokteylya-magic-sip-forrest-berries-bezalkogol-naya-700-ml",
@@ -1380,7 +1488,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/51059878-smes-dlya-prigotovleniya-kokteylya-magic-sip-mint-ant-pomegranate-bezalkogol-naya-700-ml",
@@ -1411,7 +1525,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/51059875-smes-dlya-prigotovleniya-kokteylya-magic-sip-tropical-mix-bezalkogol-naya-700-ml",
@@ -1442,7 +1562,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/51059877-smes-dlya-prigotovleniya-kokteylya-magic-sip-strawberry-cake-and-tonka-bezalkogol-naya-700-ml",
@@ -1473,7 +1599,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     }
   ]
 }

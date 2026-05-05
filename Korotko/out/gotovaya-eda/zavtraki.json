@@ -173,7 +173,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/1279921-zapekanka-president-tvorozhnaya-s-vanil-yu-150-g",
@@ -259,7 +265,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/149627-syrniki-creative-kitchen-tvorozhnye-140-g",
@@ -347,7 +359,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/17835441-bliny-naturbufet-s-myasom-180-g",
@@ -400,7 +418,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/28506939-olad-i-creative-kitchen-tykvennye-so-smetannym-sousom-135-g",
@@ -432,7 +456,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/18519424-bliny-creative-kitchen-rumyanye-s-myasnoy-nachinkoy-iz-otbornoy-govyadiny-150-g",
@@ -508,7 +538,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/49771609-bliny-miratorg-s-varyonoy-sguschyonkoy-ohlazhdyonnye-280-g-1d4d965",
@@ -542,7 +578,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     }
   ]
 }

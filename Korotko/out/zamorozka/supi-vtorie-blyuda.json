@@ -311,7 +311,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/108634-kartofel-fri-metro-chef-obzharennyy-zamorozhennyy-6-h-6-mm-2-5-kg",
@@ -396,7 +402,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/19523601-palochki-syrnye-metro-chef-v-panirovke-zamorozhennye-300-g",
@@ -478,7 +490,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/138862-lukovye-kol-tsa-metro-chef-v-panirovke-zamorozhennye-1-kg",
@@ -563,7 +581,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/16519207-shariki-metro-chef-syrnye-v-panirovke-zamorozhennye-500-g-46a9256",
@@ -649,7 +673,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/43968566-draniki-metro-chef-kartofel-nye-zamorozhennye-1-kg-5fd6580",
@@ -730,7 +760,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/16518905-lazan-ya-metro-chef-bolonieze-zamorozhennaya-370-g",
@@ -816,7 +852,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/247084-sup-glavsup-solyanka-po-domashnemu-zamorozhennyy-250-g",
@@ -902,7 +944,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/53064-zhyulien-sytoedov-iz-kuritsy-s-gribami-zamorozhennyy-270-g-85b66d4",
@@ -987,7 +1035,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": 1.0
+      }
     },
     {
       "product_url": "https://kuper.ru/products/139760-sup-glavsup-gorohovyy-s-kopchenostyami-zamorozhennyy-250-g-e452d61",
@@ -1043,7 +1097,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/270527-palochki-metro-chef-motsarella-syrnye-zamorozhennye-1-5-kg",
@@ -1129,7 +1189,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/42359-borsch-sytoedov-chernigovskiy-zamorozhennyy-300-g-6eb922b",
@@ -1215,7 +1281,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/1524165-bul-on-miratorg-kurinyy-zamorozhennyy-500-g-4e02e36",
@@ -1302,7 +1374,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/210710-lapsha-glavobed-s-kuritsey-v-souse-hoysin-zamorozhennaya-300-g-086afaf",
@@ -1357,7 +1435,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/128706-monetki-metro-chef-syrnye-s-halapen-o-zamorozhennye-1-5-kg",
@@ -1376,7 +1460,13 @@
       ],
       "categories": [],
       "store_name": null,
-      "store_names": []
+      "store_names": [],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/42458-bifshteks-sytoedov-iz-govyadiny-s-kartofel-nym-pyure-zamorozhennyy-350-g-3e61a23",
@@ -1461,7 +1551,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/44777824-lapsha-miratorg-vok-po-aziatski-zamorozhennaya-400-g",
@@ -1527,7 +1623,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/72222-sup-glavsup-harcho-s-kuritsey-zamorozhennoe-250-g-189ed1e",
@@ -1597,7 +1699,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/25923591-draniki-ot-il-inoy-240-g",
@@ -1616,7 +1724,13 @@
       ],
       "categories": [],
       "store_name": null,
-      "store_names": []
+      "store_names": [],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/193890-ugor-taishan-v-souse-unagi-zharenyy-zamorozhennyy-900-g",
@@ -1701,7 +1815,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/193889-ugor-taishan-v-souse-unagi-zharenyy-zamorozhennyy-1-kg-9b0e137",
@@ -1786,7 +1906,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     }
   ]
 }

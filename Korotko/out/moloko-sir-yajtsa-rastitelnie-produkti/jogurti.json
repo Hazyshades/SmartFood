@@ -320,7 +320,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 2.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/18519914-yogurt-kolomenskiy-chernika-malina-mango-5-170-g-04a10eb",
@@ -388,7 +394,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 5.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/835924-yogurt-epica-s-klubnikoy-4-8-130-g",
@@ -474,7 +486,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 4.8,
+        "carb_g": 8.8,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/44586062-yogurt-metro-chef-grecheskiy-7-1-kg-ee99d6e",
@@ -559,7 +577,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 7.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/29133-yogurt-lactica-grecheskiy-4-bzmzh-120-g-85e4134",
@@ -637,7 +661,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 4.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/30702262-yogurt-neo-grecheskiy-klassicheskiy-2-230-g-4063b45",
@@ -714,7 +744,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": 18.4,
+        "fat_g": 2.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/22006152-yogurt-metro-chef-klassicheskiy-3-2-bzmzh-1-kg-1ff5d74",
@@ -798,7 +834,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 3.2,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/20866189-yogurt-laplandia-malina-syr-maskarpone-7-2-bzmzh-180-g-9cca18e",
@@ -882,7 +924,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 7.2,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/1128264-yogurt-valio-viola-laplandia-slivochnyy-so-vkusom-krem-bryule-7-bzmzh-180-g-6332477",
@@ -967,7 +1015,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 7.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/36270107-yogurt-savushkin-lesnaya-yagoda-2-bzmzh-120-g",
@@ -1021,7 +1075,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 2.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/31009902-yogurt-grecheskiy-prostokvashino-bzmzh-2-235-g-d6f6e09",
@@ -1054,7 +1114,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 2.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/1128263-yogurt-laplandia-s-klubnikoy-pecheniem-7-bzmzh-180-g-0d2164d",
@@ -1138,7 +1204,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 7.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/20717482-yogurt-pitievoy-teos-active-grecheskiy-natural-nyy-bez-dobavleniya-sahara-2-belarus-260-ml",
@@ -1223,7 +1295,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 2.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/25230184-yogurt-pitievoy-aktibio-1-8-bzmzh-870-ml-426e130",
@@ -1278,7 +1356,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 1.8,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/101900-yogurt-epica-bouquet-s-golubikoy-i-lavandoy-4-8-130-g",
@@ -1358,7 +1442,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 4.8,
+        "carb_g": 8.7,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/46090093-yogurt-pitievoy-aktibio-bez-sahara-s-klubnikoy-i-chernikoy-bez-sahara-1-5-bzmzh-260-ml",
@@ -1426,7 +1516,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 1.5,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/48038310-yogurt-pitievoy-teos-kivi-i-yabloko-1-8-bzmzh-260-g",
@@ -1459,7 +1555,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 1.8,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/20717481-yogurt-pitievoy-teos-active-grecheskiy-so-vkusom-vishni-i-granata-1-8-belarus-260-ml",
@@ -1514,7 +1616,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 1.8,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/35702847-yogurt-viola-laplandia-slivochnyy-desert-so-vkusom-fistashki-7-1-bzmzh-180-g",
@@ -1550,7 +1658,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 7.1,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/19266881-yogurt-kolomenskiy-malina-grusha-5-170-g-20b3352",
@@ -1626,7 +1740,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 5.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/46172608-yogurt-pitievoy-frugurt-chernika-1-930-g-1f5bb61",
@@ -1681,7 +1801,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 1.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/18519912-yogurt-kolomenskoe-klubnika-banan-5-170-g-c98b6fe",
@@ -1768,7 +1894,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 5.0,
+        "carb_g": 8.0,
+        "kcal_per_100g": null
+      }
     }
   ]
 }

@@ -273,7 +273,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": 3.0,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/15295648-chipsy-kartofel-nye-lorenz-pomsticks-s-sol-yu-100-g-c26e0c7",
@@ -343,7 +349,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/55252-nachos-kukuruznye-delicados-nachos-s-kusochkami-olivok-i-paprikoy-150-g-c6294e2",
@@ -427,7 +439,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/19995766-chipsy-kukuruznye-delicados-nachos-so-vkusom-smetannogo-sousa-ranch-150-g-1c14201",
@@ -509,7 +527,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/101654-chipsy-kartofel-nye-mega-chips-smetana-syr-100-g-dda4c56",
@@ -577,7 +601,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/19228892-chipsy-kartofel-nye-lay-s-sol-140-g-ea7f033",
@@ -631,7 +661,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/247003-chipsy-kartofel-nye-lorenz-naturals-klassicheskie-s-sol-yu-100-g-bd751ab",
@@ -686,7 +722,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/48376746-chipsy-kartofel-nye-lay-s-maxxx-pitstsa-4-syra-100-g-b8a4a64",
@@ -717,7 +759,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/73404-chipsy-kartofel-nye-naturals-lorenz-parmezan-100-g",
@@ -803,7 +851,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": 2.3,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/22864780-chipsy-kartofel-nye-lay-s-riflyonye-so-vkusom-papriki-140-g",
@@ -870,7 +924,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/247002-chipsy-kartofel-nye-naturals-lorenz-paprika-100-g",
@@ -956,7 +1016,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": 2.3,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/19919772-chipsy-kartofel-nye-lorenz-naturals-s-morskoy-sol-yu-i-pertsem-100-g-c5372ae",
@@ -1040,7 +1106,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": 1.9,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/19670691-chipsy-kartofel-nye-lay-s-syr-140-g-1668c3c",
@@ -1094,7 +1166,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/19599860-chipsy-kartofel-nye-lay-s-krab-225-g-763334a",
@@ -1168,7 +1246,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/74817-chipsy-kartofel-nye-hrustyaschiy-kartofel-smetana-i-luk-160-g-81fd7b4",
@@ -1250,7 +1334,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/34381-chipsy-kartofel-nye-lay-s-smetana-i-zelen-225-g-b4ded3c",
@@ -1305,7 +1395,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/15714950-chipsy-kartofel-nye-lay-s-kurinye-krylyshki-barbekyu-100-g-573ef70",
@@ -1357,7 +1453,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/17282216-chipsy-kartofel-nye-naturals-lorenz-chesnok-zelen-100-g",
@@ -1432,7 +1534,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/74797-chipsy-kartofel-nye-hrustyaschiy-kartofel-smetana-i-luk-70-g-03cd08d",
@@ -1463,7 +1571,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/74793-chipsy-kartofel-nye-hrustyaschiy-kartofel-syr-160-g-e26aef0",
@@ -1545,7 +1659,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     }
   ]
 }

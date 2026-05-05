@@ -322,7 +322,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/21085550-krabovye-palochki-russkoe-more-snezhnyy-krab-ohlazhdennye-150-g-1e4ba3e",
@@ -409,7 +415,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/33797906-krabovye-palochki-vici-snezhnyy-krab-250-g-e5562df",
@@ -466,7 +478,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/202142-krabovye-palochki-russkoe-more-korolevskiy-krab-250-g-de0ce42",
@@ -552,7 +570,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/61371-krabovoe-myaso-russkoe-more-200-g-4cd71d6",
@@ -639,7 +663,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/32432-krabovye-palochki-russkoe-more-ohlazhdennye-200-g-e8a8e1c",
@@ -725,7 +755,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/27078673-zakuska-meridian-surimi-shariki-s-myagkim-syrom-i-lesnymi-gribami-100-g",
@@ -744,7 +780,13 @@
       ],
       "categories": [],
       "store_name": null,
-      "store_names": []
+      "store_names": [],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/19858652-krabovye-palochki-russkoe-more-salatnye-ohlazhdennye-400-g",
@@ -763,7 +805,13 @@
       ],
       "categories": [],
       "store_name": null,
-      "store_names": []
+      "store_names": [],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/27078711-zakuska-meridian-surimi-shariki-s-myagkim-syrom-tomatami-bazilikom-100-g",
@@ -847,7 +895,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/139468-krabovye-palochki-vici-snezhnyy-krab-500-g-e0177e5",
@@ -934,7 +988,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/24998397-krabovye-palochki-meridian-snezhnyy-krab-ohlazhdennye-200-g-dd53230",
@@ -1019,7 +1079,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/42403-krabovoe-myaso-aro-zamorozhennoe-500-g",
@@ -1105,7 +1171,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/42404-krabovye-palochki-aro-zamorozhennye-500-g",
@@ -1191,7 +1263,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/18118134-krabovye-palochki-santa-bremor-horeca-500-g-9cab28a",
@@ -1278,7 +1356,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/52911-krabovye-palochki-aro-zamorozhennye-100-g",
@@ -1364,7 +1448,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/15282381-krabovye-palochki-russkoe-more-krab-roll-s-tvorozhnym-syrom-ohlazhdennye-180-g",
@@ -1383,7 +1473,13 @@
       ],
       "categories": [],
       "store_name": null,
-      "store_names": []
+      "store_names": [],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/15242253-krabovyy-rulet-russkoe-more-roll-s-tvorozhnym-syrom-zelen-yu-180-g",
@@ -1468,7 +1564,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/15149952-roll-russkoe-more-lososevyy-s-syrom-180-g",
@@ -1502,7 +1604,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/17115-krabovoe-myaso-vici-zamorozhennoe-1-kg",
@@ -1588,7 +1696,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/52796-krabovoe-myaso-metro-chef-zamorozhennoe-1-kg",
@@ -1675,7 +1789,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/52827-krabovye-palochki-metro-chef-zamorozhennye-1-kg",
@@ -1762,7 +1882,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/21085748-krabovoe-myaso-vici-zamorozhennoe-220-g",
@@ -1816,7 +1942,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     }
   ]
 }

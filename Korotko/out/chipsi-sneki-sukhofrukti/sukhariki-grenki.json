@@ -275,7 +275,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/75675-suhariki-rzhano-pshenichnye-3-korochki-tomat-s-zelen-yu-100-g-155ca34",
@@ -330,7 +336,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/75677-suhariki-rzhano-pshenichnye-3-korochki-holodets-s-hrenom-100-g-41dca4e",
@@ -385,7 +397,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/230116-grenki-rzhano-pshenichnye-fishka-holodets-hren-120-g-11924e1",
@@ -470,7 +488,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/18599702-suhariki-rzhano-pshenichnye-kirieshki-salyami-40-g-6e44fe3",
@@ -522,7 +546,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/41102-suhariki-pshenichnye-hrusteam-syr-60-g-5fb4e06",
@@ -606,7 +636,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/74843-suhariki-rzhano-pshenichnye-kirieshki-holodets-s-hrenom-s-sousom-heinz-gorchichnyy-85-g-24250f2",
@@ -638,7 +674,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/433250-suhariki-rzhanye-3-korochki-bekon-100-g-ad4ec93",
@@ -691,7 +733,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/73448-suhariki-rzhano-pshenichnye-kirieshki-chesnok-s-syrnym-sousom-85-g-d693577",
@@ -745,7 +793,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/41097-suhariki-pshenichnye-hrusteam-baget-korolevskiy-krab-60-g-e06ff8b",
@@ -800,7 +854,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": 6.5,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/33405050-suhariki-rzhano-pshenichnye-3-korochki-tomat-s-zelen-yu-40-g-20a5afe",
@@ -853,7 +913,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/34182287-suhariki-rzhano-pshenichnye-hrusteam-barnaya-kollektsiya-syrnye-palochki-70-g-2253e8d",
@@ -907,7 +973,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/15260008-suhariki-rzhano-pshenichnye-kirieshki-shashlyk-s-ketchupom-heinz-85-g-9c69a61",
@@ -938,7 +1010,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/126742-grenki-rzhano-pshenichnye-fishka-smetana-luk-120-g-a1be416",
@@ -1023,7 +1101,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/34252763-suhariki-rzhano-pshenichnye-hrusteam-barnaya-kollektsiya-steyk-i-chernyy-perets-70-g",
@@ -1078,7 +1162,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/46796398-suhariki-pshenichnye-hrusteam-baget-telyatina-so-spetsiyami-60-g-6e98c4b",
@@ -1146,7 +1236,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/33405013-suhariki-rzhano-pshenichnye-3-korochki-semga-i-syr-40-g-a3b9a3f",
@@ -1199,7 +1295,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     }
   ]
 }

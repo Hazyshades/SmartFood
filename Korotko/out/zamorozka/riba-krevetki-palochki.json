@@ -699,7 +699,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 19.8,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/42077-morozhenoe-plombir-aro-vanil-szmzh-1-kg-773d241",
@@ -784,7 +790,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 6.0,
+        "carb_g": null,
+        "kcal_per_100g": 7.0
+      }
     },
     {
       "product_url": "https://kuper.ru/products/42120-morozhenoe-plombir-metro-chef-vanil-noe-bzmzh-2-5-kg-af9e8cb",
@@ -870,7 +882,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 15.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/101127-morozhenoe-slivochnoe-filevskoe-lakomka-v-shokoladnoy-glazuri-bzmzh-90-g-bbc715f",
@@ -957,7 +975,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 25.6,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/1514638-led-pischevoy-ledocool-kubiki-1-kg-41a523e",
@@ -1041,7 +1065,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 0.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/1504490-morozhenoe-plombir-metro-chef-vanil-noe-so-vkusom-solenoy-karameli-12-bzmzh-1-5-kg-75c5bd8",
@@ -1126,7 +1156,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 12.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/47590526-morozhenoe-slivochnoe-brandice-praline-s-orehami-pekan-bzmzh-500-g",
@@ -1159,7 +1195,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/289066-morozhenoe-48-kopeek-plombir-bzmzh-210-g",
@@ -1238,7 +1280,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 12.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/42119-morozhenoe-plombir-metro-chef-klubnichnoe-bzmzh-2-5-kg-788835e",
@@ -1324,7 +1372,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 10.4,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/49301912-morozhenoe-plombir-metro-chef-klenovyy-sirop-i-gretskiy-oreh-1-5-kg-bfd739d",
@@ -1408,7 +1462,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 12.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/33106343-morozhenoe-zolotoy-standart-plombir-krem-bryule-stakanchik-bzmzh-90-g",
@@ -1477,7 +1537,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/48173667-morozhenoe-slivochnoe-brandice-volshebnye-ledentsy-bzmzh-500-g-42573db",
@@ -1530,7 +1596,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/289067-fruktovyy-led-bon-pari-vzryvnoy-uragan-60-g-3680c72",
@@ -1617,7 +1689,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 2.9,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/53002-morozhenoe-korovka-iz-korenovki-plombir-stakanchik-bzmzh-100-g",
@@ -1703,7 +1781,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 15.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/1631480-morozhenoe-plombir-korovka-iz-korenovki-vanil-noe-s-shokoladnoy-kroshkoy-bzmzh-80-g",
@@ -1790,7 +1874,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 15.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/127140-morozhenoe-plombir-metro-chef-krem-bryule-15-bzmzh-2-5-kg-6825a3d",
@@ -1875,7 +1965,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 15.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/327621-morozhenoe-korovka-iz-korenovki-plombir-sendvich-bzmzh-70-g",
@@ -1910,7 +2006,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 14.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/53001-morozhenoe-korovka-iz-korenovki-plombir-krem-bryule-stakanchik-bzmzh-100-g",
@@ -1995,7 +2097,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 15.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/24877117-morozhenoe-48-kopeek-mango-so-slivkami-241-g",
@@ -2080,7 +2188,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 7.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/20562048-morozhenoe-monterra-slivochnoe-s-bel-giyskim-shokoladom-bzmzh-480-ml",
@@ -2168,7 +2282,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 17.3,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/21351140-morozhenoe-monterra-shokoladnoe-so-slivkami-vishney-i-kusochkami-pechen-ya-bzmzh-480-ml",
@@ -2255,7 +2375,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 10.4,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/48401348-morozhenoe-slivochnoe-brandice-slivki-s-pecheniem-500-g-62bb5a7",
@@ -2323,7 +2449,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 10.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/374407-pasta-korovka-iz-korenovki-molochno-shokoladnaya-330-g-cb2c846",
@@ -2402,7 +2534,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/346819-batonchik-toblerone-molochnyy-s-medovo-mindal-noy-nugoy-35-g-7a90ae0",
@@ -2457,7 +2595,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/25229-slivki-parmalat-chef-ul-trapasterizovannye-dlya-vzbivaniya-35-200-ml-1c89184",
@@ -2548,7 +2692,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 35.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/331672-pasta-korovka-iz-korenovki-myagkiy-molochnyy-shokolad-s-fundukom-330-g",
@@ -2620,7 +2770,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": 40.5,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/50781246-moloko-bezlaktoznoe-proteinovoe-0-8-sterilizovannoe-950-g-neo-bzmzh",
@@ -2653,7 +2809,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 0.8,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/31980405-pasta-rioba-shokoladno-orehovaya-1-kg-8628066",
@@ -2735,7 +2897,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/207756-slivki-dlya-vzbivaniya-bmk-ul-trapasterizovannye-33-500-ml-c5116f3",
@@ -2826,7 +2994,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 33.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/48723256-shokolad-majani-gor-kiy-s-fistashkoy-100-g",
@@ -2855,7 +3029,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/10127-slivki-parmalat-chef-dlya-vzbivaniya-ul-trapasterizovannye-35-bzmzh-500-ml-4ec6b3c",
@@ -2946,7 +3126,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 35.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/26053421-spred-rastitel-no-zhirovoy-aro-gost-zamorozhennyy-82-5-5-kg",
@@ -2997,7 +3183,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 82.5,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/26474465-spred-rastitel-no-zhirovoy-aro-gost-zamorozhennyy-72-5-5-kg-540a636",
@@ -3048,7 +3240,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 72.5,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/48797735-morozhenoe-plombir-zolotoy-standart-sufle-s-shokoladnym-napolnitelem-bzmzh-445-g-fd49226",
@@ -3080,7 +3278,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/42117-scherbet-metro-chef-chernosmorodinovyy-bzmzh-1-5-kg-e992620",
@@ -3166,7 +3370,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 9.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/20030232-morozhenoe-plombir-milka-s-vanil-yu-v-molochnom-shokolade-bzmzh-62-g-9fc3149",
@@ -3224,7 +3434,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 22.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/48038308-morozhenoe-plombir-metro-chef-maskarpone-1-5-kg-f718f4d",
@@ -3300,7 +3516,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 12.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/42113-scherbet-metro-chef-klyukvennyy-bzmzh-1-5-kg-b8d675a",
@@ -3385,7 +3607,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 1.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/46008512-morozhenoe-korovka-iz-korenovki-plombir-v-bel-giyskom-shokolade-eskimo-bzmzh-70-g",
@@ -3439,7 +3667,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/22348525-sorbet-metro-chef-laymovyy-1-5-kg-297acc9",
@@ -3524,7 +3758,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 0.1,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/727765-morskoy-grebeshok-metro-chef-zamorozhennyy-file-1-kg-2d83001",
@@ -3612,7 +3852,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/342648-krevetki-novomar-ochischennye-svezhemorozhenye-21-25-800-g-9bec2e2",
@@ -3698,7 +3944,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/727764-kal-mar-metro-chef-ochischennyy-zamorozhennyy-600-g-ee76d62",
@@ -3786,7 +4038,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/17913705-midii-metro-chef-varenye-v-sobstvennom-soku-zamorozhennye-450-g-1b3b723",
@@ -3872,7 +4130,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/47313-krevetki-metro-chef-16-20-korolevskie-zamorozhennye-860-g-174129d",
@@ -3960,7 +4224,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/18248253-midii-metro-chef-300-500-ochischennye-zamorozhennye-500-g-be24e46",
@@ -4044,7 +4314,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/47336-krevetki-metro-chef-31-40-ochischennye-svezhemorozhenye-860-g-cc74bcb",
@@ -4132,7 +4408,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/42550479-krevetki-novomar-ochischennye-41-50-s-hvostom-zamorozhennye-860-g",
@@ -4216,7 +4498,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/266331-mintay-borealis-tihookeanskiy-file-blochnoe-bez-kozhi-bez-kosti-750-g-4981fb7",
@@ -4301,7 +4589,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/21752435-krab-opilio-konechnosti-novaya-alyaska-vareno-morozhenyy-400-g-fdb5a04",
@@ -4385,7 +4679,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/46549-krevetki-metro-chef-16-20-korolevskie-ochischennye-na-hvoste-svezhemorozhenye-860-g-572c2db",
@@ -4472,7 +4772,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/18836782-midii-polar-30-40-na-polustvorkah-varenye-zamorozhennye",
@@ -4558,7 +4864,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/122174-treska-borealis-zamorozhennaya-file-750-g-bf45530",
@@ -4646,7 +4958,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/122085-krevetki-metro-chef-51-60-ochischennye-svezhemorozhenye-860-g-53190e9",
@@ -4733,7 +5051,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/17562343-rybnye-palochki-metro-chef-iz-mintaya-v-panirovke-zamorozhennye-1-kg-372aa99",
@@ -4817,7 +5141,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/25450024-krevetki-vkusart-ochischennye-bez-hvosta-zamorozhennye-500-g",
@@ -4851,7 +5181,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/844344-os-minog-1-2-svezhemorozhenyy-1-5-kg",
@@ -4935,7 +5271,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/184319-kal-mar-okeanrybflot-komandorskiy-file-zamorozhennyy-600-g",
@@ -5022,7 +5364,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/128878-krevetki-metro-shef-korolevskie-s-hvostami-26-30-zamorozhennye-860-g",
@@ -5110,7 +5458,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/41891-tilapiya-agama-zamorozhennaya-file-400-g-d9c529f",
@@ -5197,7 +5551,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/15975689-krevetki-metro-chef-tigrovye-26-30-ochischennye-varenye-zamorozhennye-850-g-bf85c34",
@@ -5283,7 +5643,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/342645-morskoy-kokteyl-metro-chef-svezhemorozhenyy-1-kg-8db3ce0",
@@ -5370,7 +5736,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/1395216-mintay-okeanrybflot-zamorozhennyy-file-bez-kozhi-600-g-178fde3",
@@ -5455,7 +5827,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/1477894-mintay-aro-zamorozhennyy-bez-golovy-1-1-kg-6c5bc8f",
@@ -5542,7 +5920,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     }
   ]
 }

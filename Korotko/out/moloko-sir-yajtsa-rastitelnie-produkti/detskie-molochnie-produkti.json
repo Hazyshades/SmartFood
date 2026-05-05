@@ -312,7 +312,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 3.2,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/297573-napitok-kislomolochnyy-ryazhenka-detskaya-agusha-3-2-s-12-mes-ohlazhdennyy-180-g-b136b58",
@@ -380,7 +386,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 3.2,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/50274588-bioyogurt-pitievoy-detskiy-tema-malina-s-8-mesyatsev-2-5-bzmzh-210-g-b3e7f24",
@@ -414,7 +426,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 2.5,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/23700399-tvorog-myagkiy-detskiy-tema-s-6-mesyatsev-5-bzmzh-95-g-105ab1f",
@@ -501,7 +519,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 5.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/50021979-biotvorog-tyoma-zemlyanika-4-bzmzh-95-g-7bbd3d6",
@@ -534,7 +558,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 4.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/35134466-kefirnyy-produkt-detskiy-agusha-s-8-mesyatsev-3-1-bzmzh-180-ml-169e79a",
@@ -592,7 +622,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 3.1,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/21315867-yogurt-pitievoy-detskiy-agusha-klubnika-zemlyanika-s-3-let-2-7-bzmzh-180-ml",
@@ -649,7 +685,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 2.7,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/86400-napitok-kislomolochnyy-ryazhenka-detskaya-agusha-klubnika-2-9-s-12-mes-ohlazhdennyy-180-g-1a82f1f",
@@ -717,7 +759,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 2.9,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/15076960-napitok-kislomolochnyy-imunele-for-kids-klubnichnoe-morozhenoe-1-5-ohlazhdennyy-100-g-aa380ea",
@@ -787,7 +835,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 1.5,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/24913720-napitok-kislomolochnyy-imunele-for-kids-malinovyy-plombir-1-5-ohlazhdennyy-100-g-bb9ce0e",
@@ -820,7 +874,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 1.5,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/46090095-kislomolochnyy-napitok-actimuno-kids-klubnika-1-5-bzmzh-95-ml-63d9331",
@@ -873,7 +933,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 1.5,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/19812-moloko-detskoe-2-5-sterilizovannoe-s-vitaminami-i-yodom-200-ml-agusha-s-8-mesyatsev-bzmzh-13889dd",
@@ -941,7 +1007,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 2.5,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/18550-tvorog-myagkiy-detskiy-agusha-pervaya-lozhka-klassicheskiy-s-6-mesyatsev-4-5-100-g-313bf5c",
@@ -1030,7 +1102,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 4.5,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/21707048-yogurt-pitievoy-detskiy-agusha-yabloko-grusha-s-8-mesyatsev-2-7-bzmzh-180-ml-6253a89",
@@ -1087,7 +1165,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 2.7,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/46090101-kislomolochnyy-napitok-actimuno-kids-persik-malina-1-5-bzmzh-95-ml-48ecc1c",
@@ -1140,7 +1224,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 1.5,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/23732930-yogurt-pitievoy-detskiy-agusha-klubnika-banan-2-7-s-8-mesyatsev-180-ml-4bcee54",
@@ -1211,7 +1301,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 2.7,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/19414067-biolakt-tema-s-yablokom-i-grushey-s-8-mes-bzmzh-ohlazhdennyy-206-g",
@@ -1283,7 +1379,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 3.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/18948025-yogurt-detskiy-rastishka-klubnika-drazhe-s-3-let-3-bzmzh-115-g",
@@ -1339,7 +1441,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 3.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/18824678-tvorog-detskiy-agusha-klassicheskiy-s-6-mesyatsev-4-5-bzmzh-50-g-9fe274d",
@@ -1417,7 +1525,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 4.5,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/22804-yogurt-detskiy-rastishka-yabloko-grusha-pechenie-shokolad-s-3-let-3-bzmzh-118-g-06d26e9",
@@ -1488,7 +1602,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 3.0,
+        "carb_g": null,
+        "kcal_per_100g": null
+      }
     },
     {
       "product_url": "https://kuper.ru/products/15250487-yogurt-pitievoy-frutonyanya-malina-s-8-mesyatsev-2-5-bzmzh-200-g-669aebe",
@@ -1544,7 +1664,13 @@
       "store_name": "METRO",
       "store_names": [
         "METRO"
-      ]
+      ],
+      "nutrition": {
+        "protein_g": null,
+        "fat_g": 2.5,
+        "carb_g": 5.5,
+        "kcal_per_100g": null
+      }
     }
   ]
 }
