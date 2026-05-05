@@ -1,0 +1,1915 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/ketchup-tomatnaya-pasta",
+    "fetched_at": "2026-05-04T16:39:33.292921+00:00"
+  },
+  "section": {
+    "slug": "sousi-spetsii-masla",
+    "name": "Соусы, специи, масла"
+  },
+  "category": {
+    "slug": "ketchup-tomatnaya-pasta",
+    "name": "Кетчуп, томатная паста",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Соусы, специи, масла",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Кетчуп, томатная паста"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/101369-tomatnoe-pyure-pikanta-passata-di-pomodoro-protyortaya-myakot-500-g-fa3ae8e",
+      "external_id": "101369",
+      "name": "Томатное пюре Пиканта Passata di pomodoro протёртая мякоть...",
+      "price_text": "Цена за 1 шт.189,00 ₽",
+      "old_price_text": "Цена за 1 шт.189,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwMTM2OS9vcmlnaW5hbC8xLzIwMjYtMDQtMDElMjAxNCUzQTEyJTNBNTMuNjQwMzU2JTJCMDAlM0EwMC8xMDEzNjlfMS5qcGc=.avif",
+      "card_text": "мало оценок\n1\nТоматное пюре Пиканта Passata di pomodoro протёртая мякоть...\n500 г\nЦена за 1 шт.\n189,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/845342-tomatnaya-pasta-aro-gost-65-g",
+      "external_id": "845342",
+      "name": "Томатная паста Aro ГОСТ 65 г",
+      "price_text": "Цена за 1 шт.23,90 ₽",
+      "old_price_text": "Цена за 1 шт.23,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg0NTM0Mi9vcmlnaW5hbC8xLzIwMjUtMDItMjclMjAwOCUzQTU4JTNBMDMuMzQyMjAwJTJCMDAlM0EwMC84NDUzNDJfMS5qcGc=.avif",
+      "card_text": "4,9\n46\nТоматная паста Aro ГОСТ 65 г\n65 г\nЦена за 1 шт.\n23,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/61054-tomatnaya-pasta-pomidorka-270-g-5d35300",
+      "external_id": "61054",
+      "name": "Томатная паста Помидорка 270 г",
+      "price_text": "Цена за 1 шт.149,00 ₽",
+      "old_price_text": "Цена за 1 шт.149,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzYxMDU0L29yaWdpbmFsLzEvMjAyNS0xMS0wMSUyMDA4JTNBMzglM0EzNy40NDgyMTAlMkIwMCUzQTAwLzYxMDU0XzEuanBn.avif",
+      "card_text": "5\n8\nТоматная паста Помидорка 270 г\n270 г\nЦена за 1 шт.\n149,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/837492-tomatnaya-pasta-pomidorka-30-g",
+      "external_id": "837492",
+      "name": "Томатная паста Помидорка 30 г",
+      "price_text": "Цена без скидки за 1 шт.41,90 ₽Цена со скидкой за 1 шт.39,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.39,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzgzNzQ5Mi9vcmlnaW5hbC8xLzIwMjUtMDgtMjAlMjAxNCUzQTQyJTNBMzYuOTc1NzI3JTJCMDAlM0EwMC84Mzc0OTJfMS5qcGc=.avif",
+      "card_text": "мало оценок\nСкидка\n-5%\nТоматная паста Помидорка 30 г\n30 г\nЦена без скидки за 1 шт.\n41,90 ₽\nЦена со скидкой за 1 шт.\n39,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/38744805-ketchup-baltimor-admiral-gost-260-g",
+      "external_id": "38744805",
+      "name": "Кетчуп Балтимор Адмирал ГОСТ 260 г",
+      "price_text": "Цена за 1 шт.72,90 ₽",
+      "old_price_text": "Цена за 1 шт.72,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM4NzQ0ODA1L29yaWdpbmFsLzEvMjAyNC0xMC0wMSUyMDEwJTNBMzUlM0EyOC4xOTU1NTUlMkIwMCUzQTAwLzM4NzQ0ODA1XzEuanBn.avif",
+      "card_text": "мало оценок\n1\nBMPL 10% от 3 шт\nКетчуп Балтимор Адмирал ГОСТ 260 г\n260 г\nЦена за 1 шт.\n72,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/18316918-tomatnaya-pasta-metro-chef-380-g-3026177",
+      "external_id": "18316918",
+      "name": "Томатная паста METRO Chef 380 г",
+      "price_text": "Цена за 1 шт.155,00 ₽",
+      "old_price_text": "Цена за 1 шт.155,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4MzE2OTE4L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0EyOC4zMDE5MzMlMkIwMCUzQTAwLzE4MzE2OTE4XzEuanBn.avif",
+      "card_text": "4,6\n8\nТоматная паста METRO Chef 380 г\n380 г\nЦена за 1 шт.\n155,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/38744806-ketchup-baltimor-tatarskiy-gost-260-g",
+      "external_id": "38744806",
+      "name": "Кетчуп Балтимор Татарский ГОСТ 260 г",
+      "price_text": "Цена за 1 шт.68,90 ₽",
+      "old_price_text": "Цена за 1 шт.68,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM4NzQ0ODA2L29yaWdpbmFsLzEvMjAyNC0xMC0wMSUyMDEwJTNBMzUlM0EzMS40MjU2MDElMkIwMCUzQTAwLzM4NzQ0ODA2XzEuanBn.avif",
+      "card_text": "мало оценок\nBMPL 10% от 3 шт\nКетчуп Балтимор Татарский ГОСТ 260 г\n260 г\nЦена за 1 шт.\n68,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20432809-ketchup-heinz-tomatnyy-550-g-2c32257",
+      "external_id": "20432809",
+      "name": "Кетчуп Heinz Томатный 550 г",
+      "price_text": "Цена без скидки за 1 шт.272,00 ₽Цена со скидкой за 1 шт.189,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.189,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNDMyODA5L29yaWdpbmFsLzEvMjAyNS0wOS0wOCUyMDE2JTNBMDklM0EwMS4xNjAzNTglMkIwMCUzQTAwLzIwNDMyODA5XzEuanBn.avif",
+      "card_text": "Скидка\n-31%\nКетчуп Heinz Томатный 550 г\n550 г\nЦена без скидки за 1 шт.\n272,00 ₽\nЦена со скидкой за 1 шт.\n189,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/100762-tomatnaya-pasta-pomidorka-70-g-e75e279",
+      "external_id": "100762",
+      "name": "Томатная паста Помидорка 70 г",
+      "price_text": "Цена без скидки за 1 шт.85,90 ₽Цена со скидкой за 1 шт.72,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.72,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwMDc2Mi9vcmlnaW5hbC8xLzIwMjUtMTAtMzElMjAwOCUzQTU3JTNBMDkuODAyMTAwJTJCMDAlM0EwMC8xMDA3NjJfMS5qcGc=.avif",
+      "card_text": "5\n6\nСкидка\n-15%\nТоматная паста Помидорка 70 г\n70 г\nЦена без скидки за 1 шт.\n85,90 ₽\nЦена со скидкой за 1 шт.\n72,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15145806-ketchup-heinz-tomatnyy-460-g-96611ed",
+      "external_id": "15145806",
+      "name": "Кетчуп Heinz Томатный 460 г",
+      "price_text": "Цена за 1 шт.219,00 ₽",
+      "old_price_text": "Цена за 1 шт.219,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MTQ1ODA2L29yaWdpbmFsLzEvMjAyNi0wNC0yNyUyMDE0JTNBMDIlM0EyMC43NDMzNDUlMkIwMCUzQTAwLzE1MTQ1ODA2XzEuanBn.avif",
+      "card_text": "4,8\n3\nКетчуп Heinz Томатный 460 г\n460 г\nЦена за 1 шт.\n219,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16295947-ketchup-heinz-tomatnyy-320-g-7ed63c1",
+      "external_id": "16295947",
+      "name": "Кетчуп Heinz Томатный 320 г",
+      "price_text": "Цена без скидки за 1 шт.136,00 ₽Цена со скидкой за 1 шт.129,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2Mjk1OTQ3L29yaWdpbmFsLzEvMjAyNi0wNC0wOCUyMDA5JTNBNTElM0E0OC43OTgxOTElMkIwMCUzQTAwLzE2Mjk1OTQ3XzEuanBn.avif",
+      "card_text": "4,7\n9\nСкидка\n-5%\nКетчуп Heinz Томатный 320 г\n320 г\nЦена без скидки за 1 шт.\n136,00 ₽\nЦена со скидкой за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/48967846-ketchup-sloboda-tomatnyy-300-g-3c733f6",
+      "external_id": "48967846",
+      "name": "Кетчуп Слобода Томатный 300 г",
+      "price_text": "Цена без скидки за 1 шт.136,00 ₽Цена со скидкой за 1 шт.99,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.99,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4OTY3ODQ2L29yaWdpbmFsLzEvMjAyNi0wMy0xMiUyMDE4JTNBMzUlM0EzOC4zNzU0NDQlMkIwMCUzQTAwLzQ4OTY3ODQ2XzEuanBn.avif",
+      "card_text": "Скидка\n-27%\nКетчуп Слобода Томатный 300 г\n300 г\nЦена без скидки за 1 шт.\n136,00 ₽\nЦена со скидкой за 1 шт.\n99,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24428721-ketchup-metro-chef-tomatnyy-1-kg-cac37dd",
+      "external_id": "24428721",
+      "name": "Кетчуп Metro Chef томатный 1 кг",
+      "price_text": "Цена за 1 шт.309,00 ₽",
+      "old_price_text": "Цена за 1 шт.309,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NDI4NzIxL29yaWdpbmFsLzEvMjAyNS0wMi0yNyUyMDA4JTNBNTklM0EzNC4xOTk0NzYlMkIwMCUzQTAwLzI0NDI4NzIxXzEuanBn.avif",
+      "card_text": "4,8\n6\nBMPL 10% от 3 шт\nКетчуп Metro Chef томатный 1 кг\n1 кг\nЦена за 1 шт.\n309,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15147969-sous-mutti-tomatnyy-dlya-pitstsy-aromatizirovannyy-400-g",
+      "external_id": "15147969",
+      "name": "Соус Mutti томатный для пиццы ароматизированный 400 г",
+      "price_text": "Цена без скидки за 1 шт.339,00 ₽Цена со скидкой за 1 шт.314,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.314,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MTQ3OTY5L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA4JTNBNTYlM0EzMC43ODE1NDElMkIwMCUzQTAwLzE1MTQ3OTY5XzEuanBn.avif",
+      "card_text": "5\n2\nСкидка\n-7%\nСоус Mutti томатный для пиццы ароматизированный 400 г\n400 г\nЦена без скидки за 1 шт.\n339,00 ₽\nЦена со скидкой за 1 шт.\n314,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/120988-tomatnaya-pasta-metro-chef-800-g-4a91ee3",
+      "external_id": "120988",
+      "name": "Томатная паста METRO Chef 800 гВыгодная упаковка",
+      "price_text": "Цена за 1 шт.229,00 ₽",
+      "old_price_text": "Цена за 1 шт.229,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMDk4OC9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTA5JTNBMTUuOTIzMTMzJTJCMDAlM0EwMC8xMjA5ODhfMS5qcGc=.avif",
+      "card_text": "4,2\n11\nBMPL 10% от 3 шт\nТоматная паста METRO Chef 800 г\nВыгодная упаковка\n800 г\nЦена за 1 шт.\n229,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1573144-sous-barilla-baziliko-tomatnyy-s-bazilikom-400-g-italiya",
+      "external_id": "1573144",
+      "name": "Соус Barilla Базилико Томатный с базиликом 400 г Италия",
+      "price_text": "Цена за 1 шт.399,00 ₽",
+      "old_price_text": "Цена за 1 шт.399,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NzMxNDQvb3JpZ2luYWwvMS8yMDI2LTA1LTAxJTIwMDYlM0E0MSUzQTA0Ljk5Mzk2MiUyQjAwJTNBMDAvMTU3MzE0NF8xLmpwZw==.avif",
+      "card_text": "5\n9\nСоус Barilla Базилико Томатный с базиликом 400 г Италия\n400 г\nЦена за 1 шт.\n399,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/55368-tomatnoe-pyure-pomi-pomidory-protertye-500-g-27ebc01",
+      "external_id": "55368",
+      "name": "Томатное пюре Pomi Помидоры протертые 500 г",
+      "price_text": "Цена без скидки за 1 шт.339,00 ₽Цена со скидкой за 1 шт.262,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.262,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU1MzY4L29yaWdpbmFsLzEvMjAyNS0xMS0yMiUyMDEwJTNBMDMlM0EyOC45NjgzMjAlMkIwMCUzQTAwLzU1MzY4XzEuanBn.jpg",
+      "card_text": "5\n8\nСкидка\n-23%\nТоматное пюре Pomi Помидоры протертые 500 г\n500 г\nЦена без скидки за 1 шт.\n339,00 ₽\nЦена со скидкой за 1 шт.\n262,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22558326-ketchup-heinz-tomatnyy-800-g-e9a6821",
+      "external_id": "22558326",
+      "name": "Кетчуп Heinz Томатный 800 г",
+      "price_text": "Цена без скидки за 1 шт.309,00 ₽Цена со скидкой за 1 шт.279,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.279,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyNTU4MzI2L29yaWdpbmFsLzEvMjAyNi0wNC0xNyUyMDE0JTNBNDIlM0EzOC45ODQ0MzAlMkIwMCUzQTAwLzIyNTU4MzI2XzEuanBn.jpg",
+      "card_text": "4,9\n8\nСкидка\n-10%\nКетчуп Heinz Томатный 800 г\n800 г\nЦена без скидки за 1 шт.\n309,00 ₽\nЦена со скидкой за 1 шт.\n279,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/55366-pomidory-pomi-protertye-1-kg",
+      "external_id": "55366",
+      "name": "Помидоры Pomi протертые 1 кгВыгодная упаковка",
+      "price_text": "Цена без скидки за 1 шт.469,00 ₽Цена со скидкой за 1 шт.359,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.359,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU1MzY2L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTM3JTNBNDkuMTc5NzM5JTJCMDAlM0EwMC81NTM2Nl8xLmpwZw==.jpg",
+      "card_text": "5\n5\nСкидка\n-23%\nПомидоры Pomi протертые 1 кг\nВыгодная упаковка\n1 кг\nЦена без скидки за 1 шт.\n469,00 ₽\nЦена со скидкой за 1 шт.\n359,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19440-tomatnaya-pasta-metro-chef-3-kg-698ced4",
+      "external_id": "19440",
+      "name": "Томатная паста METRO Chef 3 кгВыгодная упаковка",
+      "price_text": "Цена за 1 шт.659,00 ₽",
+      "old_price_text": "Цена за 1 шт.659,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NDQwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0EyMy4xMDYxMjQlMkIwMCUzQTAwLzE5NDQwXzEuanBn.jpg",
+      "card_text": "4,9\n5\nТоматная паста METRO Chef 3 кг\nВыгодная упаковка\n3 кг\nЦена за 1 шт.\n659,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/45726-tomatnaya-pasta-pomidorka-500-g-60a1238",
+      "external_id": "45726",
+      "name": "Томатная паста Помидорка 500 г",
+      "price_text": "Цена без скидки за 1 шт.281,00 ₽Цена со скидкой за 1 шт.266,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.266,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ1NzI2L29yaWdpbmFsLzEvMjAyNi0wMy0yNSUyMDE2JTNBMjIlM0EyNS44NjYxNDglMkIwMCUzQTAwLzQ1NzI2XzEuanBn.jpg",
+      "card_text": "5\n5\nСкидка\n-5%\nТоматная паста Помидорка 500 г\n500 г\nЦена без скидки за 1 шт.\n281,00 ₽\nЦена со скидкой за 1 шт.\n266,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/55369-tomatnoe-pyure-pomito-myakot-500-g-089e28d",
+      "external_id": "55369",
+      "name": "Томатное пюре Pomito мякоть 500 г",
+      "price_text": "Цена без скидки за 1 шт.339,00 ₽Цена со скидкой за 1 шт.262,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.262,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU1MzY5L29yaWdpbmFsLzEvMjAyNS0xMC0wNFQxNyUzQTIwJTNBMDUuMjMwOTIyJTJCMDAlM0EwMC81NTM2OV8xLmpwZw==.jpg",
+      "card_text": "4,8\n9\nСкидка\n-23%\nТоматное пюре Pomito мякоть 500 г\n500 г\nЦена без скидки за 1 шт.\n339,00 ₽\nЦена со скидкой за 1 шт.\n262,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16272479-ketchup-heinz-tomatnyy-super-ostryy-320-g-a91a772",
+      "external_id": "16272479",
+      "name": "Кетчуп Heinz Томатный Супер острый 320 г",
+      "price_text": "Цена без скидки за 1 шт.136,00 ₽Цена со скидкой за 1 шт.129,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MjcyNDc5L29yaWdpbmFsLzEvMjAyNi0wMy0zMCUyMDA4JTNBMTIlM0E0MC41NTA2NzYlMkIwMCUzQTAwLzE2MjcyNDc5XzEuanBn.jpg",
+      "card_text": "4,9\n6\nСкидка\n-5%\nКетчуп Heinz Томатный Супер острый 320 г\n320 г\nЦена без скидки за 1 шт.\n136,00 ₽\nЦена со скидкой за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/21584216-ketchup-metro-chef-tomatnyy-2-kg-6842fc2",
+      "external_id": "21584216",
+      "name": "Кетчуп Metro Chef томатный 2 кг",
+      "price_text": "Цена за 1 шт.419,00 ₽",
+      "old_price_text": "Цена за 1 шт.419,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxNTg0MjE2L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0E0Ni45OTA4OTUlMkIwMCUzQTAwLzIxNTg0MjE2XzEuanBn.jpg",
+      "card_text": "Кетчуп Metro Chef томатный 2 кг\n2 кг\nЦена за 1 шт.\n419,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/101369-tomatnoe-pyure-pikanta-passata-di-pomodoro-protyortaya-myakot-500-g-fa3ae8e",
+      "external_id": "101369",
+      "name": "Томатное пюре Пиканта Passata di pomodoro протёртая мякоть 500 г",
+      "price_line": "182,00 ₽ за 500 г",
+      "composition": "Протертая мякоть томатов, соль",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вес": "500.0 г",
+        "Вид упаковки": "Тетрапак",
+        "Количество в упаковке": "1 шт",
+        "Условия хранения": "при температуре от 0°С до +25°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "После вскрытия хранить в холодильнике",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Пассата (Passata) - это измельчённая мякоть томатов, которая служит основой для соусов и супов-пюре. При изготовлении пассаты используют отборные спелые томаты. Это делает соус густым, с ярким насыщенным вкусом и ароматом. По желанию в соус можно добавить лук, чеснок, базилик, соль, перец и другие специи и пряности. Идеально подходит для пиццы, пасты, лазаньи, супов Минестроне и томатных супов-пюре. Протёртая мякоть томатов Пиканта - вкусная и полезная замена томатной пасте. Изготовлена из протёртых астраханских томатов. Идеальна для приготовления супов, вторых блюд, закусок, соусов, десертов и коктейлей.",
+      "collections_line": "В подборках Вес, гр: 401 - 500Без сахара: ДаТип продукта: Томатное пюреБренд: ПикантаВид упаковки: Тетрапак",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwMTM2OS9vcmlnaW5hbC8xLzIwMjYtMDQtMDElMjAxNCUzQTEyJTNBNTMuNjQwMzU2JTJCMDAlM0EwMC8xMDEzNjlfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кетчуп, томатная паста"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/845342-tomatnaya-pasta-aro-gost-65-g",
+      "external_id": "845342",
+      "name": "Томатная паста Aro ГОСТ 65 г",
+      "price_line": "23,90 ₽ за 65 г",
+      "composition": "Томаты, соль.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вес": "65.0 г",
+        "Вид упаковки": "Тетрапак",
+        "Количество в упаковке": "1 шт",
+        "Условия хранения": "При температуре 0°С до +20°С",
+        "Срок хранения": "5 мес"
+      },
+      "description": "Томатная паста ARO 25% ГОСТ, 65 г — важный компонент первых блюд, соусов, заправок, оригинальных напитков. Она изготовлена из томатов по классической рецептуре с соблюдением всех требований государственного стандарта. Продукт обладает сбалансированным кисло-сладким вкусом, однородной консистенцией, насыщенным аппетитным цветом. Он отличается высоким содержанием витамина С, бета-каротина, тиамина и ликопина, благодаря чему оказывает общеукрепляющее и антиоксидантное действие на организм. Пищевая ценность на 100 г: белки 2,5 г, жиры 0,3 г, углеводы 16,7 г. Калорийность: 80 ккал. Бренд: Aro. Производитель: Metro C&amp;C. Страна: Россия. Тип продукта: томатная паста. Массовая доля сухих веществ: 25%. Особенности состава: без ГМО. Особенности упаковки: тетра пак. Вес: 65 г. Состав: томаты, соль. Условия хранения: при температуре 0 °С до +20 °С срок хранения — 24 мес. ARO — это широкий ассортимент продовольственных и непродовольственных товаров базовой потребительской корзины. Продукция выпускается упаковке, удобной для конечного потребителя, а также в больших еще более экономных фасовках для профессиональных клиентов. В некоторых категориях непродовольственных товаров используется бренд Fairline.",
+      "collections_line": "В подборках Без сахара: ДаТип продукта: Томатная пастаБренд: AROВид упаковки: ТетрапакВес, гр: 51 - 100",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 46,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Артём",
+          "date": "2026-03-29",
+          "text": "Отличная паста!!! Очень удобная фасовка! 👍👍👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Мария",
+          "date": "2026-03-04",
+          "text": "Отличная!Яркая,вкусная,свежая.В удобной упаковке.Будем брать.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Андрей",
+          "date": "2025-07-06",
+          "text": "Весьма неплохая по вкусу и консистенции томатная паста в упаковке удобного размера. Обычно томатная паста у нас открывается ради одного блюда, а все, что остается в банке, лежит и, не дождавшись своего часа, портится. Тут же упаковки хватает аккурат на одну готовку.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg0NTM0Mi9vcmlnaW5hbC8xLzIwMjUtMDItMjclMjAwOCUzQTU4JTNBMDMuMzQyMjAwJTJCMDAlM0EwMC84NDUzNDJfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кетчуп, томатная паста"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/61054-tomatnaya-pasta-pomidorka-270-g-5d35300",
+      "external_id": "61054",
+      "name": "Томатная паста Помидорка 270 г",
+      "price_line": "149,00 ₽ за 270 г",
+      "composition": "Томатная паста.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вес": "270.0 г",
+        "Вид упаковки": "Стеклянная банка",
+        "Количество в упаковке": "1 шт",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "3 г",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от 0°С до +6°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Классическая томатная паста от «Помидорки» — звучит как залог великолепного ужина. Настоящий вкус: продукт 100% натуральный, без красителей и консервантов. А что насчет пользы? Томатная паста содержит даже больше ликопина (природный антиоксидант, полезен для сердца, снижает холестерин), чем сами томаты благодаря термообработке. И раз уж польза томатной пасты не становится меньше на кухне, давайте вспомним, что можно с ней приготовить. Макароны с томатной пастой — беспроигрышный и милый сердцу вариант. Усложним задачу! Макароны с томатной пастой и сыром. Или даже — болоньезе. Любите рецепты посложнее? Голубцы или фаршированный перец в томатной пасте. Скажем, не тая: почти во всех наших любимых с детства рецептах встречается либо томатная паста либо сами томаты. Так что банка томатной пасты — мастхэв на кухне. И если выбирать, то пусть это будет томатная паста №1 в России!",
+      "collections_line": "В подборках Вид упаковки: Стеклянная банкаВес, гр: 201 - 300Бренд: ПомидоркаБез сахара: ДаТип продукта: Томатная паста",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 8,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2026-02-04",
+          "text": "Томатная паста Хорошая*",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2025-04-14",
+          "text": "любимая паста и отменное качество",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2024-08-29",
+          "text": "Отличная паста, лучшая из всех",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzYxMDU0L29yaWdpbmFsLzEvMjAyNS0xMS0wMSUyMDA4JTNBMzglM0EzNy40NDgyMTAlMkIwMCUzQTAwLzYxMDU0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кетчуп, томатная паста"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/837492-tomatnaya-pasta-pomidorka-30-g",
+      "external_id": "837492",
+      "name": "Томатная паста Помидорка 30 г",
+      "price_line": "39,90 ₽ за 30 г",
+      "composition": "Томатная паста.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вес": "30.0 г",
+        "Вид упаковки": "Саше",
+        "Количество в упаковке": "1 шт",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "3,0 г",
+        "Условия хранения 2": "После вскрытия упаковки хранить в холодильнике при температуре 4±2°С.",
+        "Срок хранения 2": "30 сут"
+      },
+      "description": "Благодаря яркому вкусу, насыщенному цвету и густой консистенции томатная паста нашла широкое применение в кулинарии. Блюда с таким соусом получаются ароматными и пикантными. Продукт представлен в удобном мини-формате.",
+      "collections_line": "В подборках Бренд: ПомидоркаВид упаковки: СашеТип продукта: Томатная пастаВес, гр: До 50Без сахара: Да",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzgzNzQ5Mi9vcmlnaW5hbC8xLzIwMjUtMDgtMjAlMjAxNCUzQTQyJTNBMzYuOTc1NzI3JTJCMDAlM0EwMC84Mzc0OTJfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кетчуп, томатная паста"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/38744805-ketchup-baltimor-admiral-gost-260-g",
+      "external_id": "38744805",
+      "name": "Кетчуп Балтимор Адмирал ГОСТ 260 г",
+      "price_line": "68,90 ₽ за 260 г",
+      "composition": "вода питьевая, томатная паста, сироп глюкозно-фруктозный, уксус столовый, загуститель E1442, соль, чеснок, перец сладкий, перец чили, подсластитель сахарин (натриевая соль). Массовая доля растворимых сухих веществ не менее 18 %",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Добавки": "Чеснок, Специи и пряности",
+        "Особый вкус": "Неострый",
+        "Назначение": "Шашлык и гриль",
+        "Вес": "260.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "при температуре от +5°С до +25°С",
+        "Срок хранения": "9 мес"
+      },
+      "description": "Густой кетчуп со 100% натуральными овощами и специями.",
+      "collections_line": "В подборках Вес, гр: 201 - 300Назначение: Шашлык и грильБренд: БалтиморВид упаковки: Дой-пакДобавки: Специи и пряностиТип продукта: КетчупОстрый: Нет",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2026-01-07",
+          "text": "Хорошо",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM4NzQ0ODA1L29yaWdpbmFsLzEvMjAyNC0xMC0wMSUyMDEwJTNBMzUlM0EyOC4xOTU1NTUlMkIwMCUzQTAwLzM4NzQ0ODA1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кетчуп, томатная паста"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/18316918-tomatnaya-pasta-metro-chef-380-g-3026177",
+      "external_id": "18316918",
+      "name": "Томатная паста METRO Chef 380 г",
+      "price_line": "165,00 ₽ за 380 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вес": "380.0 г",
+        "Вид упаковки": "Жестяная банка",
+        "Количество в упаковке": "1 шт",
+        "Примечание к составу": "На предприятии производится продукция с использованием горчицы, сельдерея, продуктов переработки орехов, молока и яиц.",
+        "Условия хранения": "при температуре от 0°С до +25°С",
+        "Срок хранения": "1,0 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Тип продукта: Томатная пастаБренд: METRO ChefВид упаковки: Металлическая банкаВес, гр: 301 - 400",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 8,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2025-07-04",
+          "text": "Хорошее качество.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Оксана",
+          "date": "2025-06-15",
+          "text": "В этой пасте устроило всё. Вкус, цвет и как хранится тоже, стоит в холодильнике и нет плесени, как бывает с другими пастами.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Екатерина",
+          "date": "2024-03-15",
+          "text": "Это не томатная паста, скорее томатный соус по типу краснодарского. На пиццу борщ сойдет но насыщенности не хватает, зато сахара не пожалели! Больше не возьму",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4MzE2OTE4L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0EyOC4zMDE5MzMlMkIwMCUzQTAwLzE4MzE2OTE4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кетчуп, томатная паста"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/38744806-ketchup-baltimor-tatarskiy-gost-260-g",
+      "external_id": "38744806",
+      "name": "Кетчуп Балтимор Татарский ГОСТ 260 г",
+      "price_line": "63,90 ₽ за 260 г",
+      "composition": "вода питьевая, томатная паста, сироп глюкозно-фруктозный, уксус столовый, загуститель E1442, соль, укроп, кориандр, перец чили, подсластитель сахарин (натриевая соль). Массовая доля растворимых сухих веществ не менее 18 %",
+      "general_info": {
+        "Особый вкус": "Неострый",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Добавки": "Специи и пряности",
+        "Назначение": "Для мяса",
+        "Вес": "260.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "при температуре от +5°С до +25°С",
+        "Срок хранения": "9 мес"
+      },
+      "description": "Густой островатый кетчуп со 100% натуральными овощами и специями.",
+      "collections_line": "В подборках Вес, гр: 201 - 300Добавки: Специи и пряностиНазначение: Для мясаТип продукта: КетчупОстрый: НетБренд: БалтиморВид упаковки: Дой-пак",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM4NzQ0ODA2L29yaWdpbmFsLzEvMjAyNC0xMC0wMSUyMDEwJTNBMzUlM0EzMS40MjU2MDElMkIwMCUzQTAwLzM4NzQ0ODA2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кетчуп, томатная паста"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20432809-ketchup-heinz-tomatnyy-550-g-2c32257",
+      "external_id": "20432809",
+      "name": "Кетчуп Heinz Томатный 550 г",
+      "price_line": "189,00 ₽ за 550 г",
+      "composition": "Вода, паста томатная, сахар, уксус натуральный,соль, экстракты специй.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Особый вкус": "Неострый",
+        "Добавки": "Ароматизатор, Специи и пряности",
+        "Назначение": "Для овощей, Для мяса, Птиц, Спагетти и паста",
+        "Вес": "550.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Томатный кетчуп Heinz — это классика для миллионов потребителей. Его вкус уникален и хорошо узнаваем во всем мире. Кетчуп Heinz сохраняет все свойства спелых томатов особого сорта, выращенных на солнце в открытом грунте. Мы бережно перерабатываем плоды в томатную пасту, добавляем авторскую смесь специй Heinz и пару дополнительных натуральных ингредиентов. Наш многолетний опыт, экспертиза и любовь к своему делу позволяют получить неповторимый, ароматный и невероятно вкусный томатный кетчуп Heinz. Heinz — все дело в томатах. - 100% натуральные ингредиенты; - Без крахмала; - Без искусственных ароматизаторов и красителей; - Без консервантов и ГМО. Томатный кетчуп Heinz идеально дополнит любимое блюдо и сделает его еще вкуснее. Кетчуп подойдет как для шашлыка, хот-догов, бургеров или других мясных блюд, так и для гарниров, например, макарон или жареного картофеля. Кетчуп Heinz упакован в герметичные и удобные пакеты дой-пак весом 550 г. Такая упаковка будет очень кстати для большой компании или многолюдных дачных вечеринок с мясом на мангале. Упаковка дой-пак надолго сохраняет вкус и свежесть продукта. Кетчупы Heinz представлены в широком ассортименте: итальянский, чесночный, острый, шашлычный и другие вкусы.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNDMyODA5L29yaWdpbmFsLzEvMjAyNS0wOS0wOCUyMDE2JTNBMDklM0EwMS4xNjAzNTglMkIwMCUzQTAwLzIwNDMyODA5XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/100762-tomatnaya-pasta-pomidorka-70-g-e75e279",
+      "external_id": "100762",
+      "name": "Томатная паста Помидорка 70 г",
+      "price_line": "72,90 ₽ за 70 г",
+      "composition": "Томатная паста.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вес": "70.0 г",
+        "Вид упаковки": "С ключом, Жестяная банка",
+        "Количество в упаковке": "1 шт",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "3 г",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°C до +6°C"
+      },
+      "description": "Классическая томатная паста от «Помидорки» — звучит как залог великолепного ужина. Настоящий вкус: продукт 100% натуральный, без красителей и консервантов. А что насчет пользы? Томатная паста содержит даже больше ликопина (природный антиоксидант, полезен для сердца, снижает холестерин), чем сами томаты благодаря термообработке. И раз уж польза томатной пасты не становится меньше на кухне, давайте вспомним, что можно с ней приготовить. Макароны с томатной пастой — беспроигрышный и милый сердцу вариант. Усложним задачу! Макароны с томатной пастой и сыром. Или даже — болоньезе. Любите рецепты посложнее? Голубцы или фаршированный перец в томатной пасте. Скажем, не тая: почти во всех наших любимых с детства рецептах встречается либо томатная паста либо сами томаты. Так что банка томатной пасты — мастхэв на кухне. И если выбирать, то пусть это будет томатная паста №1 в России!",
+      "collections_line": "В подборках Без сахара: ДаБренд: ПомидоркаТип продукта: Томатная пастаВид упаковки: Металлическая банкаВес, гр: 51 - 100",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Дилара",
+          "date": "2025-10-14",
+          "text": "Отличная томатная паста",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-15",
+          "text": "Много лет покупаю только «помидорку»",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-01-11",
+          "text": "Лучшая из томатных паст на полке.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwMDc2Mi9vcmlnaW5hbC8xLzIwMjUtMTAtMzElMjAwOCUzQTU3JTNBMDkuODAyMTAwJTJCMDAlM0EwMC8xMDA3NjJfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кетчуп, томатная паста"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15145806-ketchup-heinz-tomatnyy-460-g-96611ed",
+      "external_id": "15145806",
+      "name": "Кетчуп Heinz Томатный 460 г",
+      "price_line": "219,00 ₽ за 460 г",
+      "composition": "вода, паста томатная, сахар, уксус натуральный, соль, экстракты специй (содержат сельдерей)",
+      "general_info": {
+        "Добавки": "Специи и пряности",
+        "Особый вкус": "Неострый",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Назначение": "Для овощей, Для мяса, Птиц, Спагетти и паста",
+        "Вес": "460.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Примечание к составу": "Содержит сельдерей.",
+        "Условия хранения": "при температуре от 0°C до +25°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "15 мес"
+      },
+      "description": "Томатный кетчуп Heinz — это классика для миллионов потребителей. Его вкус уникален и хорошо узнаваем во всем мире. Кетчуп Heinz сохраняет все свойства спелых томатов особого сорта, выращенных на солнце в открытом грунте. Мы бережно перерабатываем плоды в томатную пасту, добавляем авторскую смесь специй Heinz и пару дополнительных натуральных ингредиентов. Наш многолетний опыт, экспертиза и любовь к своему делу позволяют получить неповторимый, ароматный и невероятно вкусный томатный кетчуп Heinz.Heinz — все дело в томатах.- 100% натуральные ингредиенты;- Без крахмала;- Без искусственных ароматизаторов и красителей;- Без консервантов и ГМО.Томатный кетчуп Heinz идеально дополнит любимое блюдо и сделает его еще вкуснее. Кетчуп подойдет как для шашлыка, хот-догов, бургеров или других мясных блюд, так и для гарниров, например, макарон или жареного картофеля.Специально для больших компаний и семей Heinz предлагает увеличенный формат упаковки: 800 г томатного кетчупа в очень удобной пластиковой бутылке с крышкой флип-топ. Бутылки закрыты крышками с колпачками, что позволяет легко и аккуратно хранить и дозировать продукт.Кетчупы Heinz представлены в широком ассортименте: томатный, острый, чесночный, шашлычный и другие вкусы.",
+      "collections_line": "В подборках Вес, гр: 401 - 500Назначение: Для мясаБренд: HeinzВид упаковки: Пластиковая бутылкаДобавки: Специи и пряностиТип продукта: КетчупОстрый: Нет",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MTQ1ODA2L29yaWdpbmFsLzEvMjAyNi0wNC0yNyUyMDE0JTNBMDIlM0EyMC43NDMzNDUlMkIwMCUzQTAwLzE1MTQ1ODA2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кетчуп, томатная паста"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16295947-ketchup-heinz-tomatnyy-320-g-7ed63c1",
+      "external_id": "16295947",
+      "name": "Кетчуп Heinz Томатный 320 г",
+      "price_line": "129,00 ₽ за 320 г",
+      "composition": "вода, паста томатная, сахар, уксус спиртовой, соль, экстракты специй (содержат сельдерей). Продукт может содержать следы горчицы, злаков, содержащих глютен, молока (в том числе лактозы), сои, яиц и продуктов их переработки",
+      "general_info": {
+        "Особый вкус": "Неострый",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Добавки": "Ароматизатор, Специи и пряности",
+        "Назначение": "Для овощей, Для мяса, Птиц, Спагетти и паста",
+        "Вес": "320.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "при температуре от 0°C до +25°C",
+        "Срок хранения": "1 г"
+      },
+      "description": "Томатный кетчуп Heinz — это классика для миллионов потребителей. Его вкус уникален и хорошо узнаваем во всем мире. Кетчуп Heinz сохраняет все свойства спелых томатов особого сорта, выращенных на солнце в открытом грунте. Мы бережно перерабатываем плоды в томатную пасту, добавляем авторскую смесь специй Heinz и пару дополнительных натуральных ингредиентов. Наш многолетний опыт, экспертиза и любовь к своему делу позволяют получить неповторимый, ароматный и невероятно вкусный томатный кетчуп Heinz.Heinz — все дело в томатах.- 100% натуральные ингредиенты;- Без крахмала;- Без искусственных ароматизаторов и красителей;- Без консервантов и ГМО.Томатный кетчуп Heinz идеально дополнит любимое блюдо и сделает его еще вкуснее. Кетчуп подойдет как для шашлыка, хот-догов, бургеров или других мясных блюд, так и для гарниров, например, макарон или жареного картофеля.Компактные упаковки дой-пак весом 320 г с завинчивающимися крышками удобно хранить в холодильнике или брать с собой в поездку и на пикник. Упаковка дой-пак надолго сохраняет вкус и свежесть продукта.Кетчупы Heinz представлены в широком ассортименте: итальянский, чесночный, острый, шашлычный и другие вкусы.",
+      "collections_line": "В подборках Бренд: HeinzВес, гр: 301 - 400Назначение: Для мясаТип продукта: КетчупОстрый: НетВид упаковки: Дой-пакДобавки: Ароматизатор",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2Mjk1OTQ3L29yaWdpbmFsLzEvMjAyNi0wNC0wOCUyMDA5JTNBNTElM0E0OC43OTgxOTElMkIwMCUzQTAwLzE2Mjk1OTQ3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кетчуп, томатная паста"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/48967846-ketchup-sloboda-tomatnyy-300-g-3c733f6",
+      "external_id": "48967846",
+      "name": "Кетчуп Слобода Томатный 300 г",
+      "price_line": "99,90 ₽ за 300 г",
+      "composition": "вода, томатная паста, сахар, соль поваренная, уксус, специи (гвоздика, корица)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Добавки": "Специи и пряности",
+        "Особый вкус": "Неострый",
+        "Назначение": "Для мяса, Спагетти и паста",
+        "Вес": "300.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "при температуре от 0°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "6 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: СлободаВид упаковки: Дой-пакДобавки: Специи и пряностиТип продукта: КетчупОстрый: НетВес, гр: 201 - 300Назначение: Для мяса",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4OTY3ODQ2L29yaWdpbmFsLzEvMjAyNi0wMy0xMiUyMDE4JTNBMzUlM0EzOC4zNzU0NDQlMkIwMCUzQTAwLzQ4OTY3ODQ2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кетчуп, томатная паста"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24428721-ketchup-metro-chef-tomatnyy-1-kg-cac37dd",
+      "external_id": "24428721",
+      "name": "Кетчуп Metro Chef томатный 1 кг",
+      "price_line": "309,00 ₽ за 1 кг",
+      "composition": "Вода питьевая, томатная паста, сахар, глюкозный сироп, загуститель: крахмал тапиоковый модифицированный, соль поваренная, регулятор кислотности: уксусная кислота, специи, загуститель: ксантановая камедь, консерванты: сорбат калия, бензоат натрия, антиоксидант - кислота аскорбиновая, краситель пищевой Понсо 4R.",
+      "general_info": {
+        "Добавки": "Специи и пряности",
+        "Особый вкус": "Неострый",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Назначение": "Для овощей, Для мяса, Птиц, Спагетти и паста",
+        "Вес": "1.0 кг",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: Пластиковая бутылкаВес, гр: 701 - 1000Бренд: METRO ChefДобавки: Специи и пряностиНазначение: Для овощейТип продукта: КетчупОстрый: Нет",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Евгения",
+          "date": "2024-11-09",
+          "text": "Отличный кетчуп. В меру острый со сбалансированным вкусом максимально подходящих специй! Теперь только его берём!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александра",
+          "date": "2024-05-12",
+          "text": "Очень вкусный кетчуп!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александр",
+          "date": "2024-05-03",
+          "text": "Много лет предпочитал heinz, но этот кетчуп понравился больше.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NDI4NzIxL29yaWdpbmFsLzEvMjAyNS0wMi0yNyUyMDA4JTNBNTklM0EzNC4xOTk0NzYlMkIwMCUzQTAwLzI0NDI4NzIxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кетчуп, томатная паста"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15147969-sous-mutti-tomatnyy-dlya-pitstsy-aromatizirovannyy-400-g",
+      "external_id": "15147969",
+      "name": "Соус Mutti томатный для пиццы ароматизированный 400 г",
+      "price_line": "314,00 ₽ за 400 г",
+      "composition": "Томаты (99,2%), соль, базилик (0,05%), орегано (0,04%), лук (0,03%), специи.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Особый вкус": "Неострый",
+        "Вид соуса": "Томатный",
+        "Назначение": "Для пиццы",
+        "Вес": "400.0 г",
+        "Объем": "400.0 мл",
+        "Кухни мира": "Итальянская",
+        "Вид упаковки": "Жестяная банка",
+        "Количество в упаковке": "1 шт",
+        "Условия хранения": "При температуре от 0°C до +25°C",
+        "Срок хранения": "2 г"
+      },
+      "description": "Томатный соус для пиццы ароматизированный Mutti — это богатое сочетание 100% итальянских созревших на солнце томатов и традиционных ингредиентов — ароматного базилика, орегано и лука. Он равномерно распределяется по всей пицце, придавая ей соблазнительный аромат, яркий цвет и насыщенный вкус. При концентрации 30% он имеет плотную текстуру и может быть разбавлен водой, не теряя своей богатой консистенции. Этот высокоэффективный продукт создает большую производительность и выход готового продукта на производствах. Рестораторы, ищущие постоянного качества, используют соус для пиццы ароматизированный Mutti, чтобы каждый раз неизменно радовать своих гостей.",
+      "collections_line": "В подборках Вид упаковки: Металлическая банкаВес, гр: 301 - 400Тип продукта: СоусБез глютена: ДаОстрый: НетБренд: MuttiНазначение: Для пиццы",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MTQ3OTY5L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA4JTNBNTYlM0EzMC43ODE1NDElMkIwMCUzQTAwLzE1MTQ3OTY5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кетчуп, томатная паста"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/120988-tomatnaya-pasta-metro-chef-800-g-4a91ee3",
+      "external_id": "120988",
+      "name": "Томатная паста METRO Chef 800 г",
+      "price_line": "229,00 ₽ за 800 г · Выгодная упаковка",
+      "composition": "Томаты,томатный сок,соль",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Массовая доля сухих веществ": "30.0 %",
+        "Вес": "800.0 г",
+        "Вид упаковки": "Жестяная банка",
+        "Количество в упаковке": "1 шт",
+        "Примечание к составу": "Без ГМО.",
+        "Условия хранения": "При температуре 0°С до +6°С",
+        "Срок хранения": "3 г",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре 0°С до +6°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefВид упаковки: Металлическая банкаВес, гр: 701 - 1000Без сахара: ДаТип продукта: Томатная паста",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 11,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2026-03-31",
+          "text": "Приятная паста. Минусов не нашла.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Светлана",
+          "date": "2025-07-10",
+          "text": "Вкусная томатная паста, сладкая, насыщенная.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Виктор",
+          "date": "2024-02-27",
+          "text": "Ужас, состав:томатная паста?), на вкус крахмал картофельный (((",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMDk4OC9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTA5JTNBMTUuOTIzMTMzJTJCMDAlM0EwMC8xMjA5ODhfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кетчуп, томатная паста"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1573144-sous-barilla-baziliko-tomatnyy-s-bazilikom-400-g-italiya",
+      "external_id": "1573144",
+      "name": "Соус Barilla Базилико Томатный с базиликом 400 г Италия",
+      "price_line": "409,00 ₽ за 400 г",
+      "composition": "Томаты измельченные 72%, концентрат томатный 14%, лук, масло подсолнечное рафинированное, базилик 2%, сахар, соль, натуральный ароматизатор (базилик)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Особый вкус": "Неострый",
+        "Вид соуса": "Томатный",
+        "Назначение": "Для овощей, Для рыбы, Для мяса, Для пиццы, Морепродукты, Птиц, Спагетти и паста",
+        "Вес": "400.0 г",
+        "Объем": "400.0 мл",
+        "Кухни мира": "Европейская",
+        "Вид упаковки": "Стеклянная банка",
+        "Количество в упаковке": "1 шт",
+        "Условия хранения": "при температуре от +3°C до +24°C",
+        "Срок хранения": "21 мес",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре +4(±2)°С",
+        "Срок хранения 2": "5 сут"
+      },
+      "description": "Соус Barilla Базилико приготовлен по лучшим рецептам итальянской кухни. Спелые томаты, ароматные травы и подсолнечное масло в тщательно выверенных пропорциях томятся на медленном огне, чтобы достичь нежной однородной текстуры и богатого вкуса, который оценят самые требовательные гурманы. Barilla Basilico (Базилико) традиционно используют как соус для пасты, однако он гармонично сочетается и с мясом, овощами, рисом и пиццей. Соус готовится исключительно из свежих натуральных ингредиентов без использования консервантов, красителей и других искусственных добавок. Кроме того, соус не содержит глютен.",
+      "collections_line": "В подборках Вид упаковки: Стеклянная банкаБренд: BarillaВес, гр: 301 - 400Назначение: Для мясаТип продукта: СоусОстрый: Нет",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 9,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2025-01-12",
+          "text": "Хорошее качество и очень вкусно.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-08-21",
+          "text": "Дикая вкуснятина!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-23",
+          "text": "Отличное качество, натуральный, насыщенный вкус, универсальный; высокая цена.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NzMxNDQvb3JpZ2luYWwvMS8yMDI2LTA1LTAxJTIwMDYlM0E0MSUzQTA0Ljk5Mzk2MiUyQjAwJTNBMDAvMTU3MzE0NF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кетчуп, томатная паста"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/55368-tomatnoe-pyure-pomi-pomidory-protertye-500-g-27ebc01",
+      "external_id": "55368",
+      "name": "Томатное пюре Pomi Помидоры протертые 500 г",
+      "price_line": "262,00 ₽ за 500 г",
+      "composition": "Помидоры, соль 0,4%.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вес": "500.0 г",
+        "Вид упаковки": "Тетрапак",
+        "Количество в упаковке": "1 шт",
+        "Условия хранения": "при температуре от 0°С до +25°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "Открытую упаковку хранить в холодильнике",
+        "Срок хранения 2": "7 сут"
+      },
+      "description": "Pomi и Pomito — это натуральные итальянские помидоры, они имеют отличный вкус и удобную форму: протертые или нарезанные кубиками. Только отборные помидоры, созревшие на итальянском солнце, бережно нарезают и упаковывают в течение нескольких часов после сбора. Томаты Pomi и Pomito полностью готовы к употреблению, это идеальная база для изысканных соусов и блюд.",
+      "collections_line": "В подборках Без сахара: ДаБренд: PomiВид упаковки: ТетрапакВес, гр: 401 - 500Тип продукта: Томатное пюре",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 8,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Владислав",
+          "date": "2025-01-15",
+          "text": "Покупаю не 1 раз. Вкус, качество на высоте.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Екатерина",
+          "date": "2024-10-15",
+          "text": "Отличная паста. Беру не первый год. На пиццу отлично.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2024-03-28",
+          "text": "Хорошие томаты. Очень нравится.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU1MzY4L29yaWdpbmFsLzEvMjAyNS0xMS0yMiUyMDEwJTNBMDMlM0EyOC45NjgzMjAlMkIwMCUzQTAwLzU1MzY4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кетчуп, томатная паста"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22558326-ketchup-heinz-tomatnyy-800-g-e9a6821",
+      "external_id": "22558326",
+      "name": "Кетчуп Heinz Томатный 800 г",
+      "price_line": "279,00 ₽ за 800 г",
+      "composition": "вода, паста томатная, сахар, уксус натуральный, соль, экстракты специй (содержат сельдерей)",
+      "general_info": {
+        "Добавки": "Специи и пряности",
+        "Особый вкус": "Неострый",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Назначение": "Для овощей, Для мяса, Птиц, Спагетти и паста",
+        "Вес": "800.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Примечание к составу": "Продукт может содержать сельдерей.",
+        "Условия хранения": "при температуре от 0°C до +25°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "15 мес"
+      },
+      "description": "Томатный кетчуп Heinz — это классика для миллионов потребителей. Его вкус уникален и хорошо узнаваем во всем мире. Кетчуп Heinz сохраняет все свойства спелых томатов особого сорта, выращенных на солнце в открытом грунте. Мы бережно перерабатываем плоды в томатную пасту, добавляем авторскую смесь специй Heinz и пару дополнительных натуральных ингредиентов. Наш многолетний опыт, экспертиза и любовь к своему делу позволяют получить неповторимый, ароматный и невероятно вкусный томатный кетчуп Heinz.Heinz — все дело в томатах.- 100% натуральные ингредиенты;- Без крахмала;- Без искусственных ароматизаторов и красителей;- Без консервантов и ГМО.Томатный кетчуп Heinz идеально дополнит любимое блюдо и сделает его еще вкуснее. Кетчуп подойдет как для шашлыка, хот-догов, бургеров или других мясных блюд, так и для гарниров, например, макарон или жареного картофеля.Специально для больших компаний и семей Heinz предлагает увеличенный формат упаковки: 800 г томатного кетчупа в очень удобной пластиковой бутылке с крышкой флип-топ. Бутылки закрыты крышками с колпачками, что позволяет легко и аккуратно хранить и дозировать продукт.Кетчупы Heinz представлены в широком ассортименте: томатный, острый, чесночный, шашлычный и другие вкусы.",
+      "collections_line": "В подборках Добавки: Специи и пряностиТип продукта: КетчупНазначение: Для мясаОстрый: НетБренд: HeinzВид упаковки: Пластиковая бутылкаВес, гр: 701 - 1000",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 8,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2024-04-23",
+          "text": "Кетчут неплохой, но ужасный привкус уксуса",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Андрей",
+          "date": "2024-02-11",
+          "text": "Регулярно покупаем томатный кетчуп торговой марки Heinz, так как с ним мясные блюда становятся ещё вкуснее.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Амир",
+          "date": "2023-11-07",
+          "text": "Это лучший классический кетчуп",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyNTU4MzI2L29yaWdpbmFsLzEvMjAyNi0wNC0xNyUyMDE0JTNBNDIlM0EzOC45ODQ0MzAlMkIwMCUzQTAwLzIyNTU4MzI2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кетчуп, томатная паста"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/55366-pomidory-pomi-protertye-1-kg",
+      "external_id": "55366",
+      "name": "Помидоры Pomi протертые 1 кг",
+      "price_line": "359,00 ₽ за 1 кг · Выгодная упаковка",
+      "composition": "Помидоры, соль 0,4%.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вес": "1.0 кг",
+        "Вид упаковки": "Тетрапак",
+        "Количество в упаковке": "1 шт",
+        "Условия хранения": "При температуре от +5°С до +25°С.",
+        "Срок хранения": "929 сут",
+        "Условия хранения 2": "Открытую упаковку хранить в холодильнике",
+        "Срок хранения 2": "7 сут"
+      },
+      "description": "Приготовлено только из свежих помидоров. Продукт идеально подходит для приготовления соусов, разнообразных блюд из макарон, пиццы, мясных и рыбных блюд.",
+      "collections_line": "В подборках Бренд: PomiВес, гр: 701 - 1000Без сахара: ДаТип продукта: Томатное пюреВид упаковки: Тетрапак",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Людмила",
+          "date": "2026-02-18",
+          "text": "Вкусный, ароматный томатный сок и все блюда с добавлением этих помидор",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2024-04-25",
+          "text": "Отличный товар",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2024-02-25",
+          "text": "Шикарный состав, натуральный продукт, вкусный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU1MzY2L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTM3JTNBNDkuMTc5NzM5JTJCMDAlM0EwMC81NTM2Nl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кетчуп, томатная паста"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19440-tomatnaya-pasta-metro-chef-3-kg-698ced4",
+      "external_id": "19440",
+      "name": "Томатная паста METRO Chef 3 кг",
+      "price_line": "659,00 ₽ за 3 кг · Выгодная упаковка",
+      "composition": "Вода питьевая, томатная паста",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Массовая доля сухих веществ": "25.0 %",
+        "Вес": "3.0 кг",
+        "Вид упаковки": "Пластиковое ведро",
+        "Количество в упаковке": "1 шт",
+        "Примечание к составу": "Без ГМО.",
+        "Условия хранения": "При температуре 0°С до +6°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре 0°С до +6°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefВид упаковки: Пластиковое ведроБез сахара: ДаТип продукта: Томатная пастаВес, гр: 2001 - 3000",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Денис",
+          "date": "2025-10-25",
+          "text": "Не раз брал ранее было отличное качество. Как сейчас н езнаю",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2025-08-17",
+          "text": "Покупаю не первый раз, мне нравится..густая и вкусная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2024-12-26",
+          "text": "Сладкая, густая, много лет беру только ее",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NDQwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0EyMy4xMDYxMjQlMkIwMCUzQTAwLzE5NDQwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кетчуп, томатная паста"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/45726-tomatnaya-pasta-pomidorka-500-g-60a1238",
+      "external_id": "45726",
+      "name": "Томатная паста Помидорка 500 г",
+      "price_line": "273,00 ₽ за 500 г",
+      "composition": "Томатная паста.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Массовая доля сухих веществ": "25.0 %",
+        "Вес": "500.0 г",
+        "Вид упаковки": "Стеклянная банка",
+        "Количество в упаковке": "1 шт",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "3 г"
+      },
+      "description": "Классическая томатная паста от «Помидорки» — звучит как залог великолепного ужина. Настоящий вкус: продукт 100% натуральный, без красителей и консервантов. А что насчет пользы? Томатная паста содержит даже больше ликопина (природный антиоксидант, полезен для сердца, снижает холестерин), чем сами томаты благодаря термообработке. И раз уж польза томатной пасты не становится меньше на кухне, давайте вспомним, что можно с ней приготовить. Макароны с томатной пастой — беспроигрышный и милый сердцу вариант. Усложним задачу! Макароны с томатной пастой и сыром. Или даже — болоньезе. Любите рецепты посложнее? Голубцы или фаршированный перец в томатной пасте. Скажем, не тая: почти во всех наших любимых с детства рецептах встречается либо томатная паста либо сами томаты. Так что банка томатной пасты — мастхэв на кухне. И если выбирать, то пусть это будет томатная паста №1 в России!",
+      "collections_line": "В подборках Бренд: ПомидоркаВид упаковки: Стеклянная банкаБез сахара: ДаВес, гр: 401 - 500Тип продукта: Томатная паста",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Качество",
+          "date": "2026-04-15",
+          "text": "Густая, сладкая. В спегетти - очень хорошо закрашивает. Без крахмала. Что бы не портилась том.паста, ловите лайфхак: помажте крышку с внутренней стороны горчицей, это очень дёшево - и не увидите никакой плесени",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Галина",
+          "date": "2026-02-05",
+          "text": "Хорошая паста",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алвард",
+          "date": "2024-03-11",
+          "text": "Хорошая томатная паста, яркий цвет , густое консистенция и очень вкусный.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ1NzI2L29yaWdpbmFsLzEvMjAyNi0wMy0yNSUyMDE2JTNBMjIlM0EyNS44NjYxNDglMkIwMCUzQTAwLzQ1NzI2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кетчуп, томатная паста"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/55369-tomatnoe-pyure-pomito-myakot-500-g-089e28d",
+      "external_id": "55369",
+      "name": "Томатное пюре Pomito мякоть 500 г",
+      "price_line": "262,00 ₽ за 500 г",
+      "composition": "Помидоры.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вес": "500.0 г",
+        "Вид упаковки": "Тетрапак",
+        "Количество в упаковке": "1 шт",
+        "Условия хранения": "при температуре от 0°С до +25°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "Открытую упаковку хранить в холодильнике",
+        "Срок хранения 2": "7 сут"
+      },
+      "description": "Pomi и Pomito — это натуральные итальянские помидоры, они имеют отличный вкус и удобную форму: протертые или нарезанные кубиками. Только отборные помидоры, созревшие на итальянском солнце, бережно нарезают и упаковывают в течение нескольких часов после сбора. Томаты Pomi и Pomito полностью готовы к употреблению, это идеальная база для изысканных соусов и блюд.",
+      "collections_line": "В подборках Без сахара: ДаВид упаковки: ТетрапакВес, гр: 401 - 500Тип продукта: Томатное пюреБренд: Pomi",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 9,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2025-02-20",
+          "text": "Использую вместо томатной пасты и для приготовления соусов. Прекрасный продукт.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-05",
+          "text": "Не знаю, где теперь изготавливается пюре, но качество очень испортилось. Такое впечатление, что в пакеты скидывают одни плодоножки, то есть отходы. Приходится перебирать и срезать с них хоть что то. И это за такую цену.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2024-05-08",
+          "text": "Бомба просто. Делала с ним дазанью, безумно вкусно и сочно.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU1MzY5L29yaWdpbmFsLzEvMjAyNS0xMC0wNFQxNyUzQTIwJTNBMDUuMjMwOTIyJTJCMDAlM0EwMC81NTM2OV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кетчуп, томатная паста"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16272479-ketchup-heinz-tomatnyy-super-ostryy-320-g-a91a772",
+      "external_id": "16272479",
+      "name": "Кетчуп Heinz Томатный Супер острый 320 г",
+      "price_line": "129,00 ₽ за 320 г",
+      "composition": "вода, паста томатная, сахар, уксус спиртовой, соль, перец халапеньо зеленый, перец кайенский, ароматизатор натуральный (содержит сельдерей). Продукт может содержать следы горчицы, злаков, содержащих глютен, молока (в том числе лактозы), сои, яиц и продуктов их переработки",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Особый вкус": "Острый",
+        "Добавки": "Ароматизатор",
+        "Назначение": "Для овощей, Для мяса, Птиц, Спагетти и паста",
+        "Вес": "320.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Дой-пак",
+        "Условия хранения": "при температуре от 0°C до +25°C",
+        "Срок хранения": "1 г"
+      },
+      "description": "Томатный Кетчуп Heinz Супер острый — это самый острый из кетчупов Heinz, классический кетчуп с добавлением кайенского перца и перца халапеньо.Супер острый вкус любимого томатного кетчупа создан специально для тех, кто не прочь добавить жгучих акцентов к обычным блюдам. В основе кетчупа — фирменные специи и натуральная томатная паста, произведенная из созревших на солнце отборных плодов. Все это делает вкус кетчупа Heinz ароматным и невероятно вкусным.- 100% натуральные ингредиенты;- Без крахмала;- Без искусственных ароматизаторов и красителей;- Без консервантов и ГМО.Как соус для мяса и птицы - супер острый томатный кетчуп Heinz идеально дополнит любимое блюдо и добавит ему пикантности. Попробуйте шашлыки, стейки, куриные крылья и многое другое вместе с томатными кетчупами Heinz.Небольшие упаковки в 320 г позволяют попробовать все многообразие кетчупов Heinz. Кетчупы в легких и прочных пакетах дой-пак с завинчивающимися крышками будет удобно хранить дома или брать с собой на пикник.Кетчупы Heinz представлены в широком ассортименте: томатный, чесночный, для шашлыка и другие вкусы.",
+      "collections_line": "В подборках Вид упаковки: Дой-пакВес, гр: 301 - 400Назначение: Для мясаТип продукта: КетчупДобавки: АроматизаторОстрый: ДаБренд: Heinz",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Вячеслав",
+          "date": "2026-01-16",
+          "text": "Называя, что то супер острым, необходимо, что бы это было таким. Кетчуп с остринкой но совсем не острый.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ася",
+          "date": "2023-10-16",
+          "text": "Единственный острый в линейке Хайнц! Вкусный и состав хороший !",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2023-06-30",
+          "text": "Почаще бы скидки :)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MjcyNDc5L29yaWdpbmFsLzEvMjAyNi0wMy0zMCUyMDA4JTNBMTIlM0E0MC41NTA2NzYlMkIwMCUzQTAwLzE2MjcyNDc5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кетчуп, томатная паста"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/21584216-ketchup-metro-chef-tomatnyy-2-kg-6842fc2",
+      "external_id": "21584216",
+      "name": "Кетчуп Metro Chef томатный 2 кг",
+      "price_line": "419,00 ₽ за 2 кг",
+      "composition": "Вода питьевая, томатная паста, сахар, глюкозный сироп, загуститель: крахмал тапиоковый модифицированный, соль поваренная, регулятор кислотности: уксусная кислота, специи, загуститель: ксантановая камедь, консерванты: сорбат калия, бензоат натрия, антикосидант-кислота аскорбиновая, краситель пищевой Понсо 4R",
+      "general_info": {
+        "Добавки": "Специи и пряности",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Особый вкус": "Неострый",
+        "Назначение": "Для овощей, Для мяса, Птиц, Спагетти и паста",
+        "Вес": "2.0 кг",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefВид упаковки: ПакетНазначение: Для овощейОстрый: НетВес, гр: 1501 - 2000Добавки: Специи и пряностиТип продукта: Кетчуп",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxNTg0MjE2L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0E0Ni45OTA4OTUlMkIwMCUzQTAwLzIxNTg0MjE2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кетчуп, томатная паста"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

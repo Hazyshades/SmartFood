@@ -1,0 +1,1700 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/rastitelnie-napitki",
+    "fetched_at": "2026-05-04T15:01:44.033615+00:00"
+  },
+  "section": {
+    "slug": "voda-soki-napitki",
+    "name": "Вода, соки, напитки"
+  },
+  "category": {
+    "slug": "rastitelnie-napitki",
+    "name": "Растительные напитки",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Вода, соки, напитки",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Растительные напитки"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/34441841-napitok-mindal-nyy-green-milk-barista-2-1-l-f767a74",
+      "external_id": "34441841",
+      "name": "Напиток миндальный Green Milk Barista 2% 1 лБез лактозы",
+      "price_text": "Цена без скидки за 1 шт.237,00 ₽Цена со скидкой за 1 шт.149,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.149,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0NDQxODQxL29yaWdpbmFsLzEvMjAyNS0xMi0xNiUyMDEwJTNBMDglM0EyOS42MDMxNDAlMkIwMCUzQTAwLzM0NDQxODQxXzEuanBn.avif",
+      "card_text": "мало оценок\n1\nСкидка\n-37%\nНапиток миндальный Green Milk Barista 2% 1 л\nБез лактозы\n1 л\nЦена без скидки за 1 шт.\n237,00 ₽\nЦена со скидкой за 1 шт.\n149,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/26786285-napitok-mindal-nyy-planto-barista-1-2-1-l-3333ebb",
+      "external_id": "26786285",
+      "name": "Напиток миндальный Planto Barista 1,2% 1 лБез лактозы",
+      "price_text": "Цена без скидки за 1 шт.213,00 ₽Цена со скидкой за 1 шт.199,01 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.199,01 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2Nzg2Mjg1L29yaWdpbmFsLzEvMjAyNS0xMi0xNiUyMDEwJTNBMDglM0EzNC40MzczMDQlMkIwMCUzQTAwLzI2Nzg2Mjg1XzEuanBn.avif",
+      "card_text": "4,9\n4\nСкидка\n-7%\nНапиток миндальный Planto Barista 1,2% 1 л\nБез лактозы\n1 л\nЦена без скидки за 1 шт.\n213,00 ₽\nЦена со скидкой за 1 шт.\n199,01 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1661555-napitok-kokosovyy-metro-chef-400-ml-e2ab936",
+      "external_id": "1661555",
+      "name": "Напиток кокосовый Metro Chef 400 млБез лактозы",
+      "price_text": "Цена за 1 шт.186,00 ₽",
+      "old_price_text": "Цена за 1 шт.186,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NjE1NTUvb3JpZ2luYWwvMS8yMDI2LTA0LTA4JTIwMTQlM0E1MSUzQTE5LjM2NzQwNSUyQjAwJTNBMDAvMTY2MTU1NV8xLmpwZw==.avif",
+      "card_text": "3,3\n20\nНапиток кокосовый Metro Chef 400 мл\nБез лактозы\n400 мл\nЦена за 1 шт.\n186,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/27043316-napitok-kokosovyy-planto-barista-s-soey-1-3-1-l",
+      "external_id": "27043316",
+      "name": "Напиток кокосовый Planto Barista с соей 1,3% 1 л",
+      "price_text": "Цена без скидки за 1 шт.213,00 ₽Цена со скидкой за 1 шт.199,01 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.199,01 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MDQzMzE2L29yaWdpbmFsLzEvMjAyNS0xMi0xNiUyMDEwJTNBMDglM0EyNy44MzkyMzclMkIwMCUzQTAwLzI3MDQzMzE2XzEuanBn.avif",
+      "card_text": "5\n4\nСкидка\n-7%\nНапиток кокосовый Planto Barista с соей 1,3% 1 л\n1 л\nЦена без скидки за 1 шт.\n213,00 ₽\nЦена со скидкой за 1 шт.\n199,01 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/59291-napitok-kokosovyy-aroy-d-coconut-milk-18-5-400-ml",
+      "external_id": "59291",
+      "name": "Напиток кокосовый Aroy-D Coconut Milk 18,5% 400 млБез лактозы",
+      "price_text": "Цена без скидки за 1 шт.241,00 ₽Цена со скидкой за 1 шт.214,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.214,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU5MjkxL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBMzUlM0EzNy4xMTM3MjQlMkIwMCUzQTAwLzU5MjkxXzEuanBn.avif",
+      "card_text": "4,4\n15\nСкидка\n-11%\nНапиток кокосовый Aroy-D Coconut Milk 18,5% 400 мл\nБез лактозы\n400 мл\nЦена без скидки за 1 шт.\n241,00 ₽\nЦена со скидкой за 1 шт.\n214,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/27043318-rastitel-nyy-napitok-planto-barista-soevo-bananovyy-0-7-1l",
+      "external_id": "27043318",
+      "name": "Растительный напиток Planto Barista соево-банановый 0,7% 1лБез лактозы",
+      "price_text": "Цена без скидки за 1 шт.213,00 ₽Цена со скидкой за 1 шт.199,01 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.199,01 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MDQzMzE4L29yaWdpbmFsLzEvMjAyNi0wMy0xNCUyMDA4JTNBMTElM0E0OS43NDQzMzklMkIwMCUzQTAwLzI3MDQzMzE4XzEuanBn.avif",
+      "card_text": "5\n4\nСкидка\n-7%\nРастительный напиток Planto Barista соево-банановый 0,7% 1л\nБез лактозы\n1 л\nЦена без скидки за 1 шт.\n213,00 ₽\nЦена со скидкой за 1 шт.\n199,01 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/34441840-napitok-funduchnyy-green-milk-barista-2-1-l",
+      "external_id": "34441840",
+      "name": "Напиток фундучный Green Milk Barista 2% 1 л",
+      "price_text": "Цена без скидки за 1 шт.237,00 ₽Цена со скидкой за 1 шт.149,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.149,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0NDQxODQwL29yaWdpbmFsLzEvMjAyNS0xMi0xNiUyMDEwJTNBMDglM0EyOC45NTE5OTglMkIwMCUzQTAwLzM0NDQxODQwXzEuanBn.avif",
+      "card_text": "5\n1\nСкидка\n-37%\nНапиток фундучный Green Milk Barista 2% 1 л\n1 л\nЦена без скидки за 1 шт.\n237,00 ₽\nЦена со скидкой за 1 шт.\n149,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/103215-napitok-ovsyanyy-nemoloko-klassicheskiy-obogaschennyy-vitaminami-i-mineral-nymi-veschestvami-3-2-1-l-9809c4e",
+      "external_id": "103215",
+      "name": "Напиток овсяный Nemoloko Классический обогащенный...Без лактозы",
+      "price_text": "Цена без скидки за 1 шт.136,00 ₽Цена со скидкой за 1 шт.129,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwMzIxNS9vcmlnaW5hbC8xLzIwMjUtMTItMTYlMjAxMCUzQTA4JTNBMjkuNDYxMTk3JTJCMDAlM0EwMC8xMDMyMTVfMS5qcGc=.avif",
+      "card_text": "4,7\n11\nСкидка\n-5%\nНапиток овсяный Nemoloko Классический обогащенный...\nБез лактозы\n1 л\nЦена без скидки за 1 шт.\n136,00 ₽\nЦена со скидкой за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/59331-napitok-kokosovyy-aroy-d-coconut-milk-17-19-500-ml-6fee253",
+      "external_id": "59331",
+      "name": "Напиток кокосовый Aroy-D Coconut Milk 17-19% 500 млБез лактозы",
+      "price_text": "Цена за 1 шт.299,00 ₽",
+      "old_price_text": "Цена за 1 шт.299,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU5MzMxL29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDE1JTNBNTIlM0E1OS43OTQ3MjclMkIwMCUzQTAwLzU5MzMxXzEuanBn.avif",
+      "card_text": "3,9\n27\nBMPL 10% от 3 шт\nНапиток кокосовый Aroy-D Coconut Milk 17-19% 500 мл\nБез лактозы\n500 мл\nЦена за 1 шт.\n299,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/80184-napitok-kokosovyy-aroy-d-coconut-milk-17-19-1-l-e07f680",
+      "external_id": "80184",
+      "name": "Напиток кокосовый Aroy-D Coconut Milk 17-19% 1 лБез лактозы",
+      "price_text": "Цена без скидки за 1 шт.569,00 ₽Цена со скидкой за 1 шт.509,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.509,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzgwMTg0L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTM4JTNBNTMuMDQ5NTE5JTJCMDAlM0EwMC84MDE4NF8xLmpwZw==.avif",
+      "card_text": "4,8\n24\nСкидка\n-11%\nНапиток кокосовый Aroy-D Coconut Milk 17-19% 1 л\nБез лактозы\n1 л\nЦена без скидки за 1 шт.\n569,00 ₽\nЦена со скидкой за 1 шт.\n509,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19500191-napitok-soevyy-nemoloko-barista-banan-1-l",
+      "external_id": "19500191",
+      "name": "Напиток соевый Nemoloko Barista Банан 1 лБез лактозы",
+      "price_text": "Цена без скидки за 1 шт.151,00 ₽Цена со скидкой за 1 шт.139,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.139,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NTAwMTkxL29yaWdpbmFsLzEvMjAyNi0wMy0yNSUyMDE0JTNBMTUlM0E1Mi4yMDIyOTIlMkIwMCUzQTAwLzE5NTAwMTkxXzEuanBn.avif",
+      "card_text": "4,1\n12\nСкидка\n-8%\nНапиток соевый Nemoloko Barista Банан 1 л\nБез лактозы\n1 л\nЦена без скидки за 1 шт.\n151,00 ₽\nЦена со скидкой за 1 шт.\n139,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/23300192-napitok-soevyy-green-milk-barista-for-professional-banan-1-l",
+      "external_id": "23300192",
+      "name": "Напиток соевый Green Milk Barista for Professional банан 1 лБез лактозы",
+      "price_text": "Цена без скидки за 1 шт.226,00 ₽Цена со скидкой за 1 шт.149,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.149,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzMzAwMTkyL29yaWdpbmFsLzEvMjAyNS0wOS0zMCUyMDA5JTNBMDglM0E0OC4xNDc5MjMlMkIwMCUzQTAwLzIzMzAwMTkyXzEuanBn.avif",
+      "card_text": "мало оценок\n1\nСкидка\n-34%\nНапиток соевый Green Milk Barista for Professional банан 1 л\nБез лактозы\n1 л\nЦена без скидки за 1 шт.\n226,00 ₽\nЦена со скидкой за 1 шт.\n149,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16193745-napitok-kokosovyy-rioba-2-1-l-76413b1",
+      "external_id": "16193745",
+      "name": "Напиток кокосовый Rioba 2% 1 лБез лактозы",
+      "price_text": "Цена за 1 шт.172,00 ₽",
+      "old_price_text": "Цена за 1 шт.172,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MTkzNzQ1L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0E0Ni41NjgzNDUlMkIwMCUzQTAwLzE2MTkzNzQ1XzEuanBn.avif",
+      "card_text": "4,9\n31\nНапиток кокосовый Rioba 2% 1 л\nБез лактозы\n1 л\nЦена за 1 шт.\n172,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/26786295-napitok-kokosovyy-planto-0-9-1-l-ef7e87a",
+      "external_id": "26786295",
+      "name": "Напиток кокосовый Planto 0,9% 1 лБез лактозы",
+      "price_text": "Цена без скидки за 1 шт.229,00 ₽Цена со скидкой за 1 шт.179,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.179,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2Nzg2Mjk1L29yaWdpbmFsLzEvMjAyNi0wMy0wNSUyMDA5JTNBNTQlM0E0Mi4xMDIyODMlMkIwMCUzQTAwLzI2Nzg2Mjk1XzEuanBn.avif",
+      "card_text": "мало оценок\n1\nСкидка\n-22%\nНапиток кокосовый Planto 0,9% 1 л\nБез лактозы\n1 л\nЦена без скидки за 1 шт.\n229,00 ₽\nЦена со скидкой за 1 шт.\n179,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/49726342-napitok-kokosovyy-nemoloko-200-ml-49283bb",
+      "external_id": "49726342",
+      "name": "Напиток кокосовый Nemoloko 200 мл",
+      "price_text": "Цена без скидки за 1 шт.38,90 ₽Цена со скидкой за 1 шт.29,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.29,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ5NzI2MzQyL29yaWdpbmFsLzEvMjAyNi0wMS0yMCUyMDE0JTNBNTIlM0EyMS42ODU1MTMlMkIwMCUzQTAwLzQ5NzI2MzQyXzEuanBn.avif",
+      "card_text": "Скидка\n-23%\nНапиток кокосовый Nemoloko 200 мл\n200 г\nЦена без скидки за 1 шт.\n38,90 ₽\nЦена со скидкой за 1 шт.\n29,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16193743-napitok-mindal-nyy-rioba-s-3-let-2-1-l-77e04f4",
+      "external_id": "16193743",
+      "name": "Напиток миндальный Rioba с 3 лет 2% 1 лБез лактозы",
+      "price_text": "Цена за 1 шт.172,00 ₽",
+      "old_price_text": "Цена за 1 шт.172,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MTkzNzQzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0ExMS4zMDQ1NDclMkIwMCUzQTAwLzE2MTkzNzQzXzEuanBn.avif",
+      "card_text": "4,5\n25\nНапиток миндальный Rioba с 3 лет 2% 1 л\nБез лактозы\n1 л\nЦена за 1 шт.\n172,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/26786286-napitok-mindal-nyy-planto-1-2-1-l-38f7622",
+      "external_id": "26786286",
+      "name": "Напиток миндальный Planto 1,2% 1 лБез лактозы",
+      "price_text": "Цена без скидки за 1 шт.229,00 ₽Цена со скидкой за 1 шт.179,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.179,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2Nzg2Mjg2L29yaWdpbmFsLzEvMjAyNi0wMS0yMSUyMDA5JTNBMzIlM0EzMS40OTA4MTAlMkIwMCUzQTAwLzI2Nzg2Mjg2XzEuanBn.jpg",
+      "card_text": "4,2\n2\nСкидка\n-22%\nНапиток миндальный Planto 1,2% 1 л\nБез лактозы\n1 л\nЦена без скидки за 1 шт.\n229,00 ₽\nЦена со скидкой за 1 шт.\n179,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/80183-napitok-kokosovyy-aroy-d-coconut-milk-18-5-250-ml-399e3fe",
+      "external_id": "80183",
+      "name": "Напиток кокосовый Aroy-D Coconut Milk 18,5% 250 млБез лактозы",
+      "price_text": "Цена за 1 шт.199,00 ₽",
+      "old_price_text": "Цена за 1 шт.199,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzgwMTgzL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBMzclM0ExOC41Mjc4MjclMkIwMCUzQTAwLzgwMTgzXzEuanBn.jpg",
+      "card_text": "4,4\n28\nBMPL 5% от 3 шт\nНапиток кокосовый Aroy-D Coconut Milk 18,5% 250 мл\nБез лактозы\n250 мл\nЦена за 1 шт.\n199,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20561296-napitok-ovsyanyy-rioba-1-8-1-l-291a75e",
+      "external_id": "20561296",
+      "name": "Напиток овсяный Rioba 1,8% 1 лБез лактозы",
+      "price_text": "Цена за 1 шт.117,00 ₽",
+      "old_price_text": "Цена за 1 шт.117,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNTYxMjk2L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0E1MS42ODE1NjclMkIwMCUzQTAwLzIwNTYxMjk2XzEuanBn.jpg",
+      "card_text": "4,2\n4\nНапиток овсяный Rioba 1,8% 1 л\nБез лактозы\n1 л\nЦена за 1 шт.\n117,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/31417172-rastitel-noe-moloko-hi-barista-s-mindalem-1-l",
+      "external_id": "31417172",
+      "name": "Растительное молоко Hi Barista с миндалем 1 лБез лактозы",
+      "price_text": "Цена за 1 шт.161,00 ₽",
+      "old_price_text": "Цена за 1 шт.161,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxNDE3MTcyL29yaWdpbmFsLzEvMjAyNS0wMi0yNCUyMDExJTNBMzElM0ExNS4xOTYyODMlMkIwMCUzQTAwLzMxNDE3MTcyXzEuanBn.jpg",
+      "card_text": "5\n2\nРастительное молоко Hi Barista с миндалем 1 л\nБез лактозы\n1 л\nЦена за 1 шт.\n161,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/34441841-napitok-mindal-nyy-green-milk-barista-2-1-l-f767a74",
+      "external_id": "34441841",
+      "name": "Напиток миндальный Green Milk Barista 2% 1 л",
+      "price_line": "149,00 ₽ за 1 л · Без лактозы",
+      "composition": "вода питьевая, крупа рисовая, ядра миндаля обжаренные, масло подсолнечное, регулятор кислотности E340ii, соль поваренная пищевая, стабилизаторы (геллановая камедь, каррагинан, гуаровая камедь), ароматизатор миндаль",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Ультрапастеризованное",
+        "Тип продукта": "Растительный напиток",
+        "Тип сырья": "Миндальное",
+        "Жирность": "2 %",
+        "Объем": "1.0 л",
+        "Возраст ребенка": "С 3 лет",
+        "Вид упаковки": "Картонная упаковка",
+        "Примечание к составу": "возможно наличие остаточного содержания злаков, содержащих глютен, сои и продуктов их переработки",
+        "Условия хранения": "при температуре от +2°С до +6°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "4 сут"
+      },
+      "description": "Миндаль - яркий вкус и аромат жареного миндаля, белоснежная воздушная пенка для наслаждения. Представляет собой альтернативу животному молоку. Напиток обладает приятным вкусом, его можно добавлять в каши, десерты, выпечку или употреблять самостоятельно. Рекомендован для детского питания.",
+      "collections_line": "В подборках Вид упаковки: КартоннаяОбъём, л: 0,51 - 1Бренд: Green MilkКалорийность на 100 гр, ккал: До 99Тип продукта: Растительный напитокТип сырья: МиндальноеБез сахара: Да",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2025-08-23",
+          "text": "Вкус, консистенция все на высоте. И цена приятная.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0NDQxODQxL29yaWdpbmFsLzEvMjAyNS0xMi0xNiUyMDEwJTNBMDglM0EyOS42MDMxNDAlMkIwMCUzQTAwLzM0NDQxODQxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Растительные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/26786285-napitok-mindal-nyy-planto-barista-1-2-1-l-3333ebb",
+      "external_id": "26786285",
+      "name": "Напиток миндальный Planto Barista 1,2% 1 л",
+      "price_line": "194,00 ₽ за 1 л · Без лактозы",
+      "composition": "Миндальная основа (вода, миндальная паста (из обжаренного миндаля (100%))), сахар, регуляторы кислотности (орто-Фосфат калия 2-замещенный, орто-Фосфат калия 1-замещенный), карбонат кальция (источник кальция), натуральные ароматизаторы, стабилизаторы (геллановая камедь, гуаровая камедь), соль, эмульгатор (лецитины (подсолнечный).",
+      "general_info": {
+        "Способ обработки": "Ультрапастеризованное",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Растительный напиток",
+        "Тип сырья": "Миндальное",
+        "Жирность": "1,2 %",
+        "Объем": "1.0 л",
+        "Вид упаковки": "Картонная упаковка",
+        "Условия хранения": "При температуре от +2°С до +25°С",
+        "Срок хранения": "9 мес"
+      },
+      "description": "Planto Barista - это напиток на 100% растительной основе, разработанный совместно с бариста специально для профессионалов и истинных кофеманов. Наш напиток отлично сочетается с кофе, легко взбивается в нежную пенку и идеально подходит для латте-арта. Попробуй миндалиозный капучино с Planto! Дизайн может отличаться от представленного на фото.",
+      "collections_line": "В подборках Бренд: PlantoВид упаковки: КартоннаяКалорийность на 100 гр, ккал: До 99Объём, л: 0,51 - 1Тип продукта: Растительный напитокТип сырья: Миндальное",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2026-02-11",
+          "text": "Нежный, приятный вкус! кофе получился вкусным! добавила в кашу, тоже очень вкусно получилось!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Людмила",
+          "date": "2024-08-07",
+          "text": "Очень вкусно с кофе только цена все выше",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Кристина",
+          "date": "2024-04-10",
+          "text": "Взяла на пробу - не зашло постное для кофе, не хватает мне жирности)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2Nzg2Mjg1L29yaWdpbmFsLzEvMjAyNS0xMi0xNiUyMDEwJTNBMDglM0EzNC40MzczMDQlMkIwMCUzQTAwLzI2Nzg2Mjg1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Растительные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1661555-napitok-kokosovyy-metro-chef-400-ml-e2ab936",
+      "external_id": "1661555",
+      "name": "Напиток кокосовый Metro Chef 400 мл",
+      "price_line": "186,00 ₽ за 400 мл · Без лактозы",
+      "composition": "Экстракт кокоса (81%), вода, стабилизатор Е466, эмульгатор Е435.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Стерилизованное",
+        "Тип продукта": "Растительный напиток",
+        "Тип сырья": "Кокосовое",
+        "Жирность": "19 %",
+        "Объем": "400.0 мл",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "2,0 г",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "2 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Тип сырья: КокосовоеБез сахара: ДаБренд: METRO ChefВид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: 100 - 200Объём, л: 0,331 - 0,5Тип продукта: Растительный напиток",
+      "reviews_summary": {
+        "rating_value": 3.3,
+        "review_count": 20,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Лариса",
+          "date": "2024-11-11",
+          "text": "Это кокосовое молоко отлично подходит для супов и соусов в азиатском (тайском стиле). В этом смысле оно вполне аутентичное. В Тае именно такое добавляют в блюда. Кому надо для рафов, кофе и т.п. может не зайти, т.к. в кофейнях чаще используют соевые напитки типа \"кокос\" и они кажутся привычнее.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Вячеслав",
+          "date": "2024-10-18",
+          "text": "Используем для приготовления Том Ям. На 4,5 л. кастрюлю выливаем в конце приготовления такую целую банку. Перед выливанием ставим банку на горячую крышку, чтобы загустевшая часть содержимого банки растаяла. Вкус Том Ям получается как нам нравилось в кафе Тайланда и Вьетнама.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дарья",
+          "date": "2024-05-17",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NjE1NTUvb3JpZ2luYWwvMS8yMDI2LTA0LTA4JTIwMTQlM0E1MSUzQTE5LjM2NzQwNSUyQjAwJTNBMDAvMTY2MTU1NV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Растительные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/27043316-napitok-kokosovyy-planto-barista-s-soey-1-3-1-l",
+      "external_id": "27043316",
+      "name": "Напиток кокосовый Planto Barista с соей 1,3% 1 л",
+      "price_line": "194,00 ₽ за 1 л",
+      "composition": "Вода, кокосовые сливки (мякоть кокоса, вода), сахар, сухая соевая основа, гороховый белок, карбонат кальция (источник кальция), соль, стабилизатор (геллановая камедь), регуляторы кислотности (орто-Фосфат калия 2-замещенный, орто-Фосфат калия 1-замещенный),ароматизаторы.",
+      "general_info": {
+        "Способ обработки": "Пастеризованное",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Растительный напиток",
+        "Тип сырья": "Кокосовое",
+        "Жирность": "1,3 %",
+        "Объем": "1.0 л",
+        "Вид упаковки": "Картонная упаковка",
+        "Примечание к составу": "Может содержать следы глютена и орехов.",
+        "Условия хранения": "При температуре от +2°С до +25°С",
+        "Срок хранения": "9 мес"
+      },
+      "description": "Дизайн может отличаться от представленного на фото.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: До 99Объём, л: 0,51 - 1Без сахара: ДаБренд: PlantoТип продукта: Растительный напитокТип сырья: КокосовоеВид упаковки: Картонная",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юлия",
+          "date": "2025-04-22",
+          "text": "Вкусное",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2024-02-04",
+          "text": "Очень вкусный напиток. Идеально для приготовления капучино, получается пышная пенка",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Евгения",
+          "date": "2024-01-07",
+          "text": "Мне его положили вместо другого молока, не очень люблю кокосовое, а это просто замечательное - в меру сладкое, идеальная констистенция и жирность для кофе, аромат не приторный. Рекомендую👌🏻",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MDQzMzE2L29yaWdpbmFsLzEvMjAyNS0xMi0xNiUyMDEwJTNBMDglM0EyNy44MzkyMzclMkIwMCUzQTAwLzI3MDQzMzE2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Растительные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/59291-napitok-kokosovyy-aroy-d-coconut-milk-18-5-400-ml",
+      "external_id": "59291",
+      "name": "Напиток кокосовый Aroy-D Coconut Milk 18,5% 400 мл",
+      "price_line": "214,00 ₽ за 400 мл · Без лактозы",
+      "composition": "переработанная мякоть кокосового ореха 70%, вода, эмульгатор Е435 = 0,05%",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Пастеризованное",
+        "Тип продукта": "Растительный напиток",
+        "Тип сырья": "Кокосовое",
+        "Жирность": "18,5 %",
+        "Объем": "400.0 мл",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "при температуре oт +2°С до +25°С",
+        "Срок хранения": "3,0 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от 0°С до +6°С",
+        "Срок хранения 2": "2 сут"
+      },
+      "description": "Кокосовое молоко - это натуральный продукт, который можно использовать для приготовления тайских карри-супов, освежающих напитков, добавлять в кашу для придания ей чудесного аромата кокоса и использовать как подливу при жарке мяса и курицы. В составе кокосового молока присутствуют жирные кислоты, которые не ведут к набору лишнего веса и оказывают благоприятное воздействие на здоровье сердечно-сосудистой системы. Также можно использовать, как альтернативу коровьему молоку.",
+      "collections_line": "В подборках Вид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: 100 - 200Объём, л: 0,331 - 0,5Бренд: AROY-DТип продукта: Растительный напитокТип сырья: Кокосовое",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 15,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2026-03-04",
+          "text": "Жирно, вкусно - похоже на мороженое, но производитель не отказывается от вредной добавки, которой раньше не было в нём - думаю поэтому плохо растворяется в кофе...",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Светлана",
+          "date": "2024-05-05",
+          "text": "Отличное кокосовое молоко. Брала для Том Яма",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Инна",
+          "date": "2024-02-03",
+          "text": "Имеется горьковатый привкус",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU5MjkxL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBMzUlM0EzNy4xMTM3MjQlMkIwMCUzQTAwLzU5MjkxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Растительные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/27043318-rastitel-nyy-napitok-planto-barista-soevo-bananovyy-0-7-1l",
+      "external_id": "27043318",
+      "name": "Растительный напиток Planto Barista соево-банановый 0,7% 1л",
+      "price_line": "194,00 ₽ за 1 л · Без лактозы",
+      "composition": "Вода, сахар, сухая соевая основа, концентрированный банановый сок, регуляторы кислотности (орто-Фосфат калия 2-замещенный, орто-Фосфат калия 1-замещенный), трикальций фосфат (источник кальция),стабилизаторы (гуаровая камедь, геллановая камедь), соль, ароматизатор.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Пастеризованное",
+        "Тип продукта": "Растительный напиток",
+        "Тип сырья": "Банановое",
+        "Жирность": "0,7 %",
+        "Объем": "1.0 л",
+        "Вид упаковки": "Картонная упаковка",
+        "Условия хранения": "При температуре от +2°С до +25°С",
+        "Срок хранения": "9 мес"
+      },
+      "description": "Planto Barista - это напиток на 100% растительной основе, разработанный совместно с бариста специально для профессионалов и истинных кофеманов. Наш напиток отлично сочетается с кофе, легко взбивается в нежную пенку и идеально подходит для латте-арта. Попробуй ококсенный капучино с Planto! Дизайн может отличаться от представленного на фото.",
+      "collections_line": "В подборках Вид упаковки: КартоннаяОбъём, л: 0,51 - 1Тип продукта: Растительный напитокТип сырья: БанановоеБренд: PlantoКалорийность на 100 гр, ккал: До 99",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Марина",
+          "date": "2025-08-27",
+          "text": "Нормуль",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алёна",
+          "date": "2024-03-26",
+          "text": "вкусный. и кофе с ним вкусно пить, и вместо обычного молока вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алена",
+          "date": "2024-01-27",
+          "text": "Вкусный напиток, вспениваю вместо молока к кофе.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MDQzMzE4L29yaWdpbmFsLzEvMjAyNi0wMy0xNCUyMDA4JTNBMTElM0E0OS43NDQzMzklMkIwMCUzQTAwLzI3MDQzMzE4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Растительные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/34441840-napitok-funduchnyy-green-milk-barista-2-1-l",
+      "external_id": "34441840",
+      "name": "Напиток фундучный Green Milk Barista 2% 1 л",
+      "price_line": "149,00 ₽ за 1 л",
+      "composition": "вода питьевая, крупа рисовая, ядра фундука обжаренные, масло подсолнечное, регулятор кислотности (E340ii), соль поваренная пищевая, стабилизаторы (геллановая камедь, каррагинан, гуаровая камедь), ароматизатор Фундук без добавления сахара содержит сахара природного (естественного) происхождения",
+      "general_info": {
+        "Способ обработки": "Ультрапастеризованное",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Растительный напиток",
+        "Тип сырья": "Фундучное",
+        "Жирность": "2 %",
+        "Объем": "1.0 л",
+        "Возраст ребенка": "С 3 лет",
+        "Вид упаковки": "Картонная упаковка",
+        "Примечание к составу": "возможно наличие остаточного содержания злаков, содержащих глютен, сои и продуктов их переработки",
+        "Условия хранения": "при температуре от +2°С до +6°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "4 сут"
+      },
+      "description": "Фундук - яркий вкус, восхитительный аромат лесного ореха. Прекрасен для кофе, какао и горячего шоколада. Разработан специально для удобства работы бариста. Пенка глянцевая, гарантировано взбивается даже в теплом виде. Яркий вкус фундука великолепно сочетается с кофе. Возможно использовать для латте-арт. В составе натуральная паста лесного ореха (фундук). Без добавленного сахара.",
+      "collections_line": "В подборках Бренд: Green MilkКалорийность на 100 гр, ккал: До 99Объём, л: 0,51 - 1Тип продукта: Растительный напитокВид упаковки: КартоннаяТип сырья: ФундучноеБез сахара: Да",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Яна",
+          "date": "2024-07-31",
+          "text": "Хорошее молоко без добавоения сахара. Взбивается капучинатопом отлично.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0NDQxODQwL29yaWdpbmFsLzEvMjAyNS0xMi0xNiUyMDEwJTNBMDglM0EyOC45NTE5OTglMkIwMCUzQTAwLzM0NDQxODQwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Растительные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/103215-napitok-ovsyanyy-nemoloko-klassicheskiy-obogaschennyy-vitaminami-i-mineral-nymi-veschestvami-3-2-1-l-9809c4e",
+      "external_id": "103215",
+      "name": "Напиток овсяный Nemoloko Классический обогащенный витаминами и минеральными веществами 3,2% 1 л",
+      "price_line": "129,00 ₽ за 1 л · Без лактозы",
+      "composition": "Вода, овсяная мука, рапсовое масло, карбонат кальция, фосфат кальция, витамин В2 (рибофлавин), соль йодированная.",
+      "general_info": {
+        "Способ обработки": "Стерилизованное",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Растительный напиток",
+        "Тип сырья": "Овсяное",
+        "Жирность": "3,2 %",
+        "Объем": "1.0 л",
+        "Вид упаковки": "Картонная упаковка",
+        "Условия хранения": "при температуре не выше +5°С",
+        "Срок хранения": "1,0 г",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Классический овсяный напиток — замена обычному коровьему молоку. У него приятный сливочный вкус с тонким ароматом овсянки. Молоко довольно насыщенное и хорошо взбивается.",
+      "collections_line": "В подборках Тип сырья: ОвсяноеОбъём, л: 0,51 - 1Тип продукта: Растительный напитокБренд: NemolokoВид упаковки: КартоннаяКалорийность на 100 гр, ккал: До 99",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 11,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2024-05-05",
+          "text": "Молоко было бы хорошее, если бы не довало восполения из-за рапсого масла в составе",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Андрей",
+          "date": "2024-04-16",
+          "text": "Вместо молока очень хорошо. Стал покупать чаще этот овсяный настой",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александра",
+          "date": "2024-04-10",
+          "text": "Вкуснр, но иногда свертывается в кофе",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwMzIxNS9vcmlnaW5hbC8xLzIwMjUtMTItMTYlMjAxMCUzQTA4JTNBMjkuNDYxMTk3JTJCMDAlM0EwMC8xMDMyMTVfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Растительные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/59331-napitok-kokosovyy-aroy-d-coconut-milk-17-19-500-ml-6fee253",
+      "external_id": "59331",
+      "name": "Напиток кокосовый Aroy-D Coconut Milk 17-19% 500 мл",
+      "price_line": "299,00 ₽ за 500 мл · Без лактозы",
+      "composition": "переработанная мякоть кокосового ореха 70%, вода, эмульгатор Е435 = 0,05%",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Стерилизованное",
+        "Тип продукта": "Растительный напиток",
+        "Тип сырья": "Кокосовое",
+        "Жирность": "17-19 %",
+        "Объем": "500.0 мл",
+        "Вид упаковки": "Картонная упаковка",
+        "Условия хранения": "при температуре от 0°С до +25°С",
+        "Срок хранения": "9,0 мес",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от 0°С до +6°С",
+        "Срок хранения 2": "2 сут"
+      },
+      "description": "Кокосовое молоко - это натуральный продукт, который можно использовать для приготовления тайских карри-супов, освежающих напитков, добавлять в кашу для придания ей чудесного аромата кокоса и использовать как подливу при жарке мяса и курицы. В составе кокосового молока присутствуют жирные кислоты, которые не ведут к набору лишнего веса и оказывают благоприятное воздействие на здоровье сердечно-сосудистой системы. Также можно использовать, как альтернативу коровьему молоку. Перед употреблением взболтать. После вскрытия хранить в холодильнике не более 3-х дней. Важно! Хранение молока в холодильнике при температуре от +2 до +4 способствует загустению и неоднородности его костистенции. Данное свойство является естественным для данного продукта, т.к. при охлаждении происходит отделение мякоти кокоса от воды и образование сгустков. Для того, чтобы восстановить оригинальную текстуру после охлаждения, поместите банку с продуктом в емкость с горячей водой на 5-10 минут, а затем хорошо взболтайте или перемешайте.",
+      "collections_line": "В подборках Объём, л: 0,331 - 0,5Вид упаковки: КартоннаяКалорийность на 100 гр, ккал: До 99Тип продукта: Растительный напитокТип сырья: КокосовоеБренд: AROY-D",
+      "reviews_summary": {
+        "rating_value": 3.9,
+        "review_count": 27,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Максим",
+          "date": "2026-01-29",
+          "text": "Отличное кокосовое молоко. Те кто пишут, что отслоилось не понимают, что это нормально для кокосового молока в нашем климате. У него точка застывания всего лишь около 14 градусов. На вкус и прочее не влияет никак. Там даже на пачке написано, что если хотите однородную массу подогрейте пачку и взболтайте. Я же просто так вываливаю содержимое пакета в кастрюлю Том Яма и перемешиваю уже в ней. Получается очень вкусно. Могу рекомендовать. Перепробовал всё кокосовое молоко, что есть в продаже у нас и это мне понравилось больше всего.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Михаил",
+          "date": "2025-10-20",
+          "text": "Не советую , это не молрко, а не понятная субстанция, открыли коробку, т к она была каменная, а там сплошные хлопья",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-08-13",
+          "text": "По составу не однородный, плавают куски кокосовой массы, жирность не соответствует(по моему мнению) . Сверху плавает масло. Жуть просто. Совсем отличается от упаковки 1л.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU5MzMxL29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDE1JTNBNTIlM0E1OS43OTQ3MjclMkIwMCUzQTAwLzU5MzMxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Растительные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/80184-napitok-kokosovyy-aroy-d-coconut-milk-17-19-1-l-e07f680",
+      "external_id": "80184",
+      "name": "Напиток кокосовый Aroy-D Coconut Milk 17-19% 1 л",
+      "price_line": "504,00 ₽ за 1 л · Без лактозы",
+      "composition": "переработанная мякоть кокосового ореха 70%, вода, эмульгатор Е435 = 0,05%",
+      "general_info": {
+        "Способ обработки": "Стерилизованное",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Растительный напиток",
+        "Тип сырья": "Кокосовое",
+        "Жирность": "17-19 %",
+        "Объем": "1.0 л",
+        "Вид упаковки": "Картонная упаковка",
+        "Условия хранения": "при температуре oт +2°С до +25°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от 0°С до +6°С",
+        "Срок хранения 2": "2 сут"
+      },
+      "description": "Кокосовое молоко - это натуральный продукт, который можно использовать для приготовления тайских карри-супов, освежающих напитков, добавлять в кашу для придания ей чудесного аромата кокоса и использовать как подливу при жарке мяса и курицы. В составе кокосового молока присутствуют жирные кислоты, которые не ведут к набору лишнего веса и оказывают благоприятное воздействие на здоровье сердечно-сосудистой системы. Также можно использовать, как альтернативу коровьему молоку.",
+      "collections_line": "В подборках Вид упаковки: КартоннаяКалорийность на 100 гр, ккал: 100 - 200Тип продукта: Растительный напитокБренд: AROY-DОбъём, л: 0,51 - 1Тип сырья: Кокосовое",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 24,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2025-07-26",
+          "text": "Очень нравится,беру регулярно,качество сборки товара не всегда добросовестное",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2025-01-18",
+          "text": "Лучшее в своей категории,но упаковки привезли открытой.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2024-09-22",
+          "text": "Лучшее кокосовое молоко. Удобно его использовать, в холодильнике не застывает, вкус приятный, можно пить как обычное молоко)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzgwMTg0L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTM4JTNBNTMuMDQ5NTE5JTJCMDAlM0EwMC84MDE4NF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Растительные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19500191-napitok-soevyy-nemoloko-barista-banan-1-l",
+      "external_id": "19500191",
+      "name": "Ничего не нашлось",
+      "price_line": null,
+      "composition": null,
+      "general_info": {},
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://kuper.ru/_next/static/media/logo_share_kuper.48436a09.png"
+      ],
+      "categories": [],
+      "store_name": null,
+      "store_names": []
+    },
+    {
+      "product_url": "https://kuper.ru/products/23300192-napitok-soevyy-green-milk-barista-for-professional-banan-1-l",
+      "external_id": "23300192",
+      "name": "Напиток соевый Green Milk Barista for Professional банан 1 л",
+      "price_line": "149,00 ₽ за 1 л · Без лактозы",
+      "composition": "Вода питьевая, крупа соевая, сахар, источник пребиотических пищевых волокон (инулин), регуляторы кислотности (калий фосфорнокислый двузамещенный, калий фосфорнокислый однозамещенный), банановый порошок, соль, стабилизаторы (геллановая камедь, гуаровая камедь), ароматизатор пищевой натуральный \"Банан\", краситель (бета-каротин).",
+      "general_info": {
+        "Способ обработки": "Стерилизованное",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Растительный напиток",
+        "Тип сырья": "Банановое",
+        "Объем": "1.0 л",
+        "Вид упаковки": "Pure-pak",
+        "Примечание к составу": "Возможно наличие остаточного содержания злаков, содержащих глютен, фундука и продуктов их переработки. Возможно отслоение жировой фракции, обусловленное натуральностью сырья.",
+        "Условия хранения": "При температуре не выше +25°С",
+        "Срок хранения": "1,0 г"
+      },
+      "description": "Специальная серия растительного молока для бариста, в составе натуральная мякоть банана. Без лактозы. Выразительный вкус, нежность банана – прекрасное дополнение к завтраку. В основе напитка выверенное сочетание соевой основы, создающей необходимую плотность, и нежной мякоти банана. 100% растительные компоненты. Прекрасно сочетается с кофе: нейтральный рН напитка раскрывает всю арома-гамму кофейного зерна. Подходит для капучино и латте. Гарантия пышной и устойчивой пенки.",
+      "collections_line": "В подборках Тип сырья: БанановоеБез сахара: ДаЭкомаркировка: FSC MIXКалорийность на 100 гр, ккал: До 99Тип продукта: Растительный напитокБренд: Green MilkВид упаковки: Pure-pakОбъём, л: 0,51 - 1",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 1,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2024-03-14",
+          "text": "Ужасный на вкус",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzMzAwMTkyL29yaWdpbmFsLzEvMjAyNS0wOS0zMCUyMDA5JTNBMDglM0E0OC4xNDc5MjMlMkIwMCUzQTAwLzIzMzAwMTkyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Растительные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16193745-napitok-kokosovyy-rioba-2-1-l-76413b1",
+      "external_id": "16193745",
+      "name": "Напиток кокосовый Rioba 2% 1 л",
+      "price_line": "163,00 ₽ за 1 л · Без лактозы",
+      "composition": "Орехово-зерновая смесь (вода питьевая, рисовая крупка, переработанная мякоть кокосовых орехов, соевый белок), подсолнечное масло, кокосовое масло, регулятор кислотности – фосфат калия; эмульгатор – лецитин соевый, источник кальция – карбонат кальция, стабилизатор – геллановая камедь, каррагинан; соль морская пищевая, натуральный ароматизатор, витамины (В6, В12).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Ультрапастеризованное",
+        "Тип продукта": "Растительный напиток",
+        "Тип сырья": "Кокосовое, Рисовое",
+        "Жирность": "2 %",
+        "Объем": "1.0 л",
+        "Вид упаковки": "Картонная упаковка",
+        "Условия хранения": "При температуре от 0°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "1 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре 0°С до +6°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Тип продукта: Растительный напитокВид упаковки: КартоннаяТип сырья: КокосовоеБренд: RiobaКалорийность на 100 гр, ккал: До 99Объём, л: 0,51 - 1",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 31,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Джамиля",
+          "date": "2026-03-23",
+          "text": "Мне привозили натуральные хлопья из кокоса,так что знаю его натуральный вкус Здесь я больше почувствовала рисовую крупку. Но за хороший состав,с Вит.B и без тоифосфата кальция,звезду прибавила.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Альма",
+          "date": "2025-05-29",
+          "text": "На данный момент вкуснейшее кокосовое молоко из всех фирм , что его предлагают",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Оксана",
+          "date": "2025-04-27",
+          "text": "Беру на постоянной основе 3 вида: кокосовое, миндальное, фундуковое, очень насыщенные и вкусные получаются пенки в капучино, в кофемашине. Нет химозного привкуса, довольна RIOBA! Цвет не белый молока, а ближе к карамельному.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MTkzNzQ1L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0E0Ni41NjgzNDUlMkIwMCUzQTAwLzE2MTkzNzQ1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Растительные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/26786295-napitok-kokosovyy-planto-0-9-1-l-ef7e87a",
+      "external_id": "26786295",
+      "name": "Напиток кокосовый Planto 0,9% 1 л",
+      "price_line": "179,00 ₽ за 1 л · Без лактозы",
+      "composition": "Вода, кокосовые сливки (мякоть кокоса, вода), сахар, рисовая мука, трикальций фосфат (источник кальция), стабилизаторы (гуаровая камедь, геллановая камедь),соль, ароматизаторы.",
+      "general_info": {
+        "Способ обработки": "Ультрапастеризованное",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Растительный напиток",
+        "Тип сырья": "Кокосовое",
+        "Жирность": "0,9 %",
+        "Объем": "1.0 л",
+        "Вид упаковки": "Картонная упаковка",
+        "Условия хранения": "При температуре от +2°С до +25°С",
+        "Срок хранения": "9 мес"
+      },
+      "description": "Кокосовый Planto - это напиток на 100% растительной основе. В нем ты не найдешь красителей и консервантов, только нежный вкус кокосовых сливок из Таиланда, полезные пищевые волокна и 30% дневной нормы кальция. Добавить в любимую кашу или хлопья или насладиться вкусом прямо из стаканчика? А зачем выбирать? От средней суточной потребности в 250 г напитка. Дизайн может отличаться от представленного на фото.",
+      "collections_line": "В подборках Объём, л: 0,51 - 1Тип продукта: Растительный напитокБренд: PlantoВид упаковки: КартоннаяКалорийность на 100 гр, ккал: До 99Тип сырья: Кокосовое",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Максим",
+          "date": "2026-02-17",
+          "text": "Лучшее кокосовое молоко из того что есть в магазинах.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2Nzg2Mjk1L29yaWdpbmFsLzEvMjAyNi0wMy0wNSUyMDA5JTNBNTQlM0E0Mi4xMDIyODMlMkIwMCUzQTAwLzI2Nzg2Mjk1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Растительные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/49726342-napitok-kokosovyy-nemoloko-200-ml-49283bb",
+      "external_id": "49726342",
+      "name": "Напиток кокосовый Nemoloko 200 мл",
+      "price_line": "29,90 ₽ за 200 г",
+      "composition": "Вода, мука рисовая, сливки кокосовые, масло рапсовое, сахар, соль, натуральный ароматизатор, стабилизаторы –каррагинан, геллановая камедь",
+      "general_info": {
+        "Способ обработки": "Пастеризованное",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Растительный напиток",
+        "Тип сырья": "Коровье",
+        "Жирность": "0 %",
+        "Вес": "200.0 г",
+        "Объем": "200.0 мл",
+        "Вид упаковки": "Картонная упаковка",
+        "Условия хранения": "При температуре от +1°С до +4°С",
+        "Срок хранения": "15 сут",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +1°С до +4°С",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ5NzI2MzQyL29yaWdpbmFsLzEvMjAyNi0wMS0yMCUyMDE0JTNBNTIlM0EyMS42ODU1MTMlMkIwMCUzQTAwLzQ5NzI2MzQyXzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16193743-napitok-mindal-nyy-rioba-s-3-let-2-1-l-77e04f4",
+      "external_id": "16193743",
+      "name": "Напиток миндальный Rioba с 3 лет 2% 1 л",
+      "price_line": "163,00 ₽ за 1 л · Без лактозы",
+      "composition": "Вода, рисовая мука, миндаль (3%), соевая мука, кокосовое масло, морская соль, стабилизаторы: фосфат кальция, геллановая камедь; эмульгатор: лецитин подсолнечный; натуральный ароматизатор, витамины: В2, В6, В12.",
+      "general_info": {
+        "Способ обработки": "Ультрапастеризованное",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Растительный напиток",
+        "Тип сырья": "Миндальное",
+        "Жирность": "2 %",
+        "Объем": "1.0 л",
+        "Возраст ребенка": "С 3 лет",
+        "Вид упаковки": "Картонная упаковка",
+        "Условия хранения": "При температуре от 0°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "1,0 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: До 99Объём, л: 0,51 - 1Тип продукта: Растительный напитокТип сырья: МиндальноеБренд: RiobaВид упаковки: Картонная",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 25,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Любовь",
+          "date": "2025-05-09",
+          "text": "Очень вкусный, нежный, часто его беру",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Оксана",
+          "date": "2025-04-27",
+          "text": "Очень вкусное миндальное молоко для взбивания в кофемашине. Нет абсолютно химического привкуса и запаха, пенка воздушная, легкая, держит форму \"шапочки\". Всегда покупаем, т.к.у меня аллергия на лактозу, а от этого молока- нет.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Оксана",
+          "date": "2024-09-24",
+          "text": "Прекрасно пенится, капучино очень вкусное получается. Люблю эту марку. Миндальное, кокосовое, фундуковое молоко- шикарное.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MTkzNzQzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0ExMS4zMDQ1NDclMkIwMCUzQTAwLzE2MTkzNzQzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Растительные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/26786286-napitok-mindal-nyy-planto-1-2-1-l-38f7622",
+      "external_id": "26786286",
+      "name": "Напиток миндальный Planto 1,2% 1 л",
+      "price_line": "179,00 ₽ за 1 л · Без лактозы",
+      "composition": "Миндальная основа (вода, миндальная паста (из обжаренного миндаля (100%), сахар, трикальций фосфат (источник кальция), соль, стабилизатор (геллановая камедь).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Способ обработки": "Ультрапастеризованное",
+        "Тип продукта": "Растительный напиток",
+        "Тип сырья": "Миндальное",
+        "Жирность": "1,2 %",
+        "Объем": "1.0 л",
+        "Вид упаковки": "Картонная упаковка",
+        "Условия хранения": "При температуре от +2°С до +25°С",
+        "Срок хранения": "9 мес"
+      },
+      "description": "Миндальный Planto - это напиток на 100% растительной основе. В нем ты не найдешь красителей и консервантов, только нежный вкус миндаля из Испании и Турции, полезные ненасыщенные жиры и пищевые волокна, а также 30% дневной нормы кальция. Добавить в любимую кашу или хлопья или насладиться вкусом прямо из стаканчика? А зачем выбирать? От средней суточной потребности в 250 г напитка. Дизайн может отличаться от представленного на фото.",
+      "collections_line": "В подборках Бренд: PlantoКалорийность на 100 гр, ккал: До 99Объём, л: 0,51 - 1Тип продукта: Растительный напитокВид упаковки: КартоннаяТип сырья: Миндальное",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Лидия",
+          "date": "2024-09-26",
+          "text": "Прекрасное молоко и для каши и для кофе и для блинов. Спасение для лбдей с непереносимостью лактозы. По сравнению с другими миндальными самое лучшее.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Екатерина",
+          "date": "2024-02-19",
+          "text": "Отдаленный запах миндаля вперемешку с самым незатейлевым молоком. Если бы я не знала что наливаю из пакета «миндального» напитка- подумала бы что обычное))",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2Nzg2Mjg2L29yaWdpbmFsLzEvMjAyNi0wMS0yMSUyMDA5JTNBMzIlM0EzMS40OTA4MTAlMkIwMCUzQTAwLzI2Nzg2Mjg2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Растительные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/80183-napitok-kokosovyy-aroy-d-coconut-milk-18-5-250-ml-399e3fe",
+      "external_id": "80183",
+      "name": "Напиток кокосовый Aroy-D Coconut Milk 18,5% 250 мл",
+      "price_line": "199,00 ₽ за 250 мл · Без лактозы",
+      "composition": "переработанная мякоть кокосового ореха 70%, вода, эмульгатор Е435 = 0,05%",
+      "general_info": {
+        "Способ обработки": "Стерилизованное",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Растительный напиток",
+        "Тип сырья": "Кокосовое",
+        "Жирность": "18,5 %",
+        "Объем": "250.0 мл",
+        "Вид упаковки": "Картонная упаковка",
+        "Условия хранения": "при температуре oт +15°С до +30°С",
+        "Срок хранения": "2 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от 0°С до +6°С",
+        "Срок хранения 2": "2 сут"
+      },
+      "description": "Кокосовое молоко - это натуральный продукт, который можно использовать для приготовления тайских карри-супов, освежающих напитков, добавлять в кашу для придания ей чудесного аромата кокоса и использовать как подливу при жарке мяса и курицы. В составе кокосового молока присутствуют жирные кислоты, которые не ведут к набору лишнего веса и оказывают благоприятное воздействие на здоровье сердечно-сосудистой системы. Также можно использовать, как альтернативу коровьему молоку.",
+      "collections_line": "В подборках Вид упаковки: КартоннаяКалорийность на 100 гр, ккал: 100 - 200Объём, л: До 0,33Тип продукта: Растительный напитокТип сырья: КокосовоеБренд: AROY-D",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 28,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Максим",
+          "date": "2026-01-29",
+          "text": "Отличное кокосовое молоко. Те кто пишут, что отслоилось не понимают, что это нормально для кокосового молока в нашем климате. У него точка застывания всего лишь около 14 градусов. На вкус и прочее не влияет никак. Там даже на пачке написано, что если хотите однородную массу подогрейте пачку и взболтайте. Я же просто так вываливаю содержимое пакета в кастрюлю Том Яма и перемешиваю уже в ней. Получается очень вкусно. Могу рекомендовать. Перепробовал всё кокосовое молоко, что есть в продаже у нас и это мне понравилось больше всего.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2025-06-24",
+          "text": "Замечательное молочко,беру часто",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-19",
+          "text": "В Метро Екатеринбург брала дважды, всегда замороженное, даже после нагрева оставался нерастворимый комок.После долгого перерыва рискнула взять снова. Вся пачка как кирпич.Ау, этот продукт так не хранят.При всем желании, его не вернуть в прежнее состояние после заморозки,по вкусу будет совсем не то",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzgwMTgzL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBMzclM0ExOC41Mjc4MjclMkIwMCUzQTAwLzgwMTgzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Растительные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20561296-napitok-ovsyanyy-rioba-1-8-1-l-291a75e",
+      "external_id": "20561296",
+      "name": "Напиток овсяный Rioba 1,8% 1 л",
+      "price_line": "134,00 ₽ за 1 л · Без лактозы",
+      "composition": "Овсяная основа (вода питьевая, овсяная мука); подсолнечное масле, регулятор кислотности - фосфат калия, эмульгатор - лецитин соевый; источник кальция - карбонат кальция, стабилизатор - геллановая камедь; морская соль пищевая, витамины (В6,В12).",
+      "general_info": {
+        "Способ обработки": "Ультрапастеризованное",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Растительный напиток",
+        "Тип сырья": "Овсяное",
+        "Жирность": "1,8 %",
+        "Объем": "1.0 л",
+        "Вид упаковки": "Картонная упаковка",
+        "Условия хранения": "При температуре от 0°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "1,0 г"
+      },
+      "description": "Растительная альтернатива традиционному цельному молоку. Сочетается с кофе любых сортов, оно хорошо взбивается и придает приятный вкус кофейному напитку.",
+      "collections_line": "В подборках Объём, л: 0,51 - 1Тип продукта: Растительный напитокТип сырья: ОвсяноеБренд: RiobaВид упаковки: КартоннаяКалорийность на 100 гр, ккал: До 99",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2024-05-05",
+          "text": "Нейтральный вкус относительно других растительных. Не водянистое, мне понравилось.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-03-29",
+          "text": "Легкий и жиденький, не приторный вкус. Утром или вместо перекуса самое то. Желательно чтобы на пакете была крышечка.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2023-05-17",
+          "text": "Самое вкусное растительное молоко, которое я пила в своей жизни! Идеальное,насыщенное, консистенция прямо молочная, ненавязчивое овсяное послевкусие",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNTYxMjk2L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0E1MS42ODE1NjclMkIwMCUzQTAwLzIwNTYxMjk2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Растительные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/31417172-rastitel-noe-moloko-hi-barista-s-mindalem-1-l",
+      "external_id": "31417172",
+      "name": "Растительное молоко Hi Barista с миндалем 1 л",
+      "price_line": "161,00 ₽ за 1 л · Без лактозы",
+      "composition": "вода, сахар, паста ядер орехов миндаля обжаренных, соевый белок, подсолнечное масло, кальций (трикальций фосфат), стабилизаторы (геллановая камедь, гуаровая камедь, камедь рожкового дерева), соль, натуральные ароматизаторы, регуляторы кислотности (калий фосфорнокислый двузамещенный, монофосфат калия), витамины D₃,В₁₂. Может содержать следы других орехов, глютена.",
+      "general_info": {
+        "Способ обработки": "Пастеризованное",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Растительный напиток",
+        "Тип сырья": "Миндальное, Соевое",
+        "Жирность": "1,8 %",
+        "Объем": "1.0 л",
+        "Вид упаковки": "Картонная упаковка",
+        "Условия хранения": "при температуре от 0°С до +25°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от 0°С до +6°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Напиток «Hi» Бариста миндаль — это растительное молоко с добавлением ароматного миндаля, обогащенное витаминами D3, B12 и кальцием. Молоко идеально подойдет для приготовления капучино и придаст кофе благородную миндальную нотку. Сбалансированная рецептура растительного напитка позволяет сделать пышную и устойчивую пену даже новичкам кофейного ремесла. Попробуйте молоко растительное «Hi» Бариста и откройте в себе новые таланты! Hi — линейка растительной еды нового поколения, которая разработана с заботой о здоровье человека.",
+      "collections_line": "В подборках Бренд: HiВид упаковки: КартоннаяТип сырья: МиндальноеЭкомаркировка: V-LabelКалорийность на 100 гр, ккал: До 99Объём, л: 0,51 - 1Тип продукта: Растительный напиток",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Сергей",
+          "date": "2025-08-06",
+          "text": "Часто беру этот напиток, пью и просто так, и в кофе добавляю, мне нравится))",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2025-07-29",
+          "text": "Мягкий и ореховый вкус, а аромат миндаля очень приятный.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxNDE3MTcyL29yaWdpbmFsLzEvMjAyNS0wMi0yNCUyMDExJTNBMzElM0ExNS4xOTYyODMlMkIwMCUzQTAwLzMxNDE3MTcyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Растительные продукты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

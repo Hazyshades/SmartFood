@@ -1,0 +1,2064 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/sol-sakhar",
+    "fetched_at": "2026-05-04T17:35:25.622811+00:00"
+  },
+  "section": {
+    "slug": "sousi-spetsii-masla",
+    "name": "Соусы, специи, масла"
+  },
+  "category": {
+    "slug": "sol-sakhar",
+    "name": "Сахар, соль",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Соусы, специи, масла",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Сахар, соль"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/17281463-sahar-aro-sveklovichnyy-belyy-pesok-1-kg",
+      "external_id": "17281463",
+      "name": "Сахар Aro свекловичный белый песок 1 кг",
+      "price_text": "Цена за 1 шт.65,90 ₽",
+      "old_price_text": "Цена за 1 шт.65,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3MjgxNDYzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0ExNi45MTIxODYlMkIwMCUzQTAwLzE3MjgxNDYzXzEuanBn.avif",
+      "card_text": "3,2\n498\nСахар Aro свекловичный белый песок 1 кг\n1 000 г\nЦена за 1 шт.\n65,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/23762940-sahar-aro-belyy-pesok-5-kg",
+      "external_id": "23762940",
+      "name": "Сахар ARO белый песок 5 кгВыгодная упаковка",
+      "price_text": "Цена за 1 шт.329,00 ₽",
+      "old_price_text": "Цена за 1 шт.329,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzNzYyOTQwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTIlM0EzNi44NDYyODclMkIwMCUzQTAwLzIzNzYyOTQwXzEuanBn.avif",
+      "card_text": "3,8\n63\nСахар ARO белый песок 5 кг\nВыгодная упаковка\n5 000 г\nЦена за 1 шт.\n329,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/285924-sol-povarennaya-aro-samosadochnaya-melkogo-pomola-1-kg",
+      "external_id": "285924",
+      "name": "Соль поваренная ARO самосадочная мелкого помола 1 кг",
+      "price_text": "Цена за 1 шт.13,90 ₽",
+      "old_price_text": "Цена за 1 шт.13,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4NTkyNC9vcmlnaW5hbC8xLzIwMjUtMDItMjclMjAwOCUzQTU3JTNBMTAuNzEzNTkxJTJCMDAlM0EwMC8yODU5MjRfMS5qcGc=.avif",
+      "card_text": "3\n36\nСоль поваренная ARO самосадочная мелкого помола 1 кг\n1 000 г\nЦена за 1 шт.\n13,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/26475-sol-morskaya-4life-natural-naya-yodirovannaya-melkaya-1-kg",
+      "external_id": "26475",
+      "name": "Соль морская 4Life натуральная йодированная мелкая 1 кг",
+      "price_text": "Цена за 1 шт.124,00 ₽",
+      "old_price_text": "Цена за 1 шт.124,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2NDc1L29yaWdpbmFsLzEvMjAyNS0xMS0yNCUyMDExJTNBNTglM0EyOS4wOTQ4MDklMkIwMCUzQTAwLzI2NDc1XzEuanBn.avif",
+      "card_text": "4,8\n7\nBMPL 10% от 3 шт\nСоль морская 4Life натуральная йодированная мелкая 1 кг\n1 000 г\nЦена за 1 шт.\n124,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/286150-sol-povarennaya-aro-kamennaya-yodirovannaya-krupnogo-pomola-1-kg",
+      "external_id": "286150",
+      "name": "Соль поваренная ARO каменная йодированная крупного помола 1...",
+      "price_text": "Цена за 1 шт.26,90 ₽",
+      "old_price_text": "Цена за 1 шт.26,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4NjE1MC9vcmlnaW5hbC8xLzIwMjUtMDItMjclMjAwOCUzQTU5JTNBMDguOTMyODExJTJCMDAlM0EwMC8yODYxNTBfMS5qcGc=.avif",
+      "card_text": "3,7\n13\nСоль поваренная ARO каменная йодированная крупного помола 1...\n1 000 г\nЦена за 1 шт.\n26,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/18108064-sahar-rioba-sveklovichnyy-belyy-pesok-900-g",
+      "external_id": "18108064",
+      "name": "Сахар Rioba свекловичный белый песок 900 г",
+      "price_text": "Цена за 1 шт.129,00 ₽",
+      "old_price_text": "Цена за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4MTA4MDY0L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0ExNi4wNDEzNTUlMkIwMCUzQTAwLzE4MTA4MDY0XzEuanBn.avif",
+      "card_text": "4,8\n6\nСахар Rioba свекловичный белый песок 900 г\n900 г\nЦена за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22843035-sahar-rioba-belyy-v-stikah-5-g-x-500-sht",
+      "external_id": "22843035",
+      "name": "Сахар Rioba белый в стиках 5 г x 500 шт",
+      "price_text": "Цена за 1 шт.589,00 ₽",
+      "old_price_text": "Цена за 1 шт.589,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyODQzMDM1L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0E1MC4xOTgyNjclMkIwMCUzQTAwLzIyODQzMDM1XzEuanBn.avif",
+      "card_text": "5\n2\nСахар Rioba белый в стиках 5 г x 500 шт\n2 500 г\nЦена за 1 шт.\n589,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1144224-sol-morskaya-setra-pischevaya-yodirovannaya-melkaya-500-g-92bdd30",
+      "external_id": "1144224",
+      "name": "Соль морская Setra пищевая йодированная мелкая 500 г",
+      "price_text": "Цена за 1 шт.102,00 ₽",
+      "old_price_text": "Цена за 1 шт.102,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExNDQyMjQvb3JpZ2luYWwvMS8yMDIyLTA4LTIzVDA0JTNBNDUlM0ExMS43ODcwMDAlMkIwMCUzQTAwLzExNDQyMjRfMS5qcGc=.avif",
+      "card_text": "мало оценок\nСоль морская Setra пищевая йодированная мелкая 500 г\n500 г\nЦена за 1 шт.\n102,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/55818-sahar-uslad-pesok-1-kg-a984a37",
+      "external_id": "55818",
+      "name": "Сахар Услад песок 1 кг",
+      "price_text": "Цена за 1 шт.154,00 ₽",
+      "old_price_text": "Цена за 1 шт.154,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU1ODE4L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTM4JTNBMDguNTU0MjM5JTJCMDAlM0EwMC81NTgxOF8xLmpwZw==.avif",
+      "card_text": "4,5\n12\nСахар Услад песок 1 кг\n1 000 г\nЦена за 1 шт.\n154,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/150457-sol-morskaya-metro-chef-melkaya-1-kg",
+      "external_id": "150457",
+      "name": "Соль морская Metro Chef мелкая 1 кг",
+      "price_text": "Цена за 1 шт.123,00 ₽",
+      "old_price_text": "Цена за 1 шт.123,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDQ1Ny9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTA3JTNBMTguMDEyOTE1JTJCMDAlM0EwMC8xNTA0NTdfMS5qcGc=.avif",
+      "card_text": "4,3\n4\nСоль морская Metro Chef мелкая 1 кг\n1 000 г\nЦена за 1 шт.\n123,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/28904973-sol-morskaya-metro-chef-3-krupnaya-1-kg",
+      "external_id": "28904973",
+      "name": "Соль морская Metro Chef № 3 крупная 1 кг",
+      "price_text": "Цена за 1 шт.123,00 ₽",
+      "old_price_text": "Цена за 1 шт.123,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4OTA0OTczL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0EwMi43Mjg2OTglMkIwMCUzQTAwLzI4OTA0OTczXzEuanBn.avif",
+      "card_text": "4,6\n3\nСоль морская Metro Chef № 3 крупная 1 кг\n1 000 г\nЦена за 1 шт.\n123,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20240438-sol-aro-pomol-1-1-kg",
+      "external_id": "20240438",
+      "name": "Соль ARO помол № 1 1 кг",
+      "price_text": "Цена за 1 шт.47,90 ₽",
+      "old_price_text": "Цена за 1 шт.47,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMjQwNDM4L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDglM0EwNC4wNDYyMjAlMkIwMCUzQTAwLzIwMjQwNDM4XzEuanBn.avif",
+      "card_text": "4,6\n12\nСоль ARO помол № 1 1 кг\n1 000 г\nЦена за 1 шт.\n47,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/55919-sol-pischevaya-gimalayskaya-rozovaya-4life-melkaya-500-g-b1aa095",
+      "external_id": "55919",
+      "name": "Соль пищевая гималайская розовая 4Life мелкая 500 г",
+      "price_text": "Цена без скидки за 1 шт.114,00 ₽Цена со скидкой за 1 шт.96,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.96,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU1OTE5L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDIlM0EwMy4xMTEzMDglMkIwMCUzQTAwLzU1OTE5XzEuanBn.jpg",
+      "card_text": "4,2\n13\nСкидка\n-15%\nСоль пищевая гималайская розовая 4Life мелкая 500 г\n500 г\nЦена без скидки за 1 шт.\n114,00 ₽\nЦена со скидкой за 1 шт.\n96,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/26910998-sol-gimalayskaya-metro-chef-rozovaya-krupnaya-500-g",
+      "external_id": "26910998",
+      "name": "Соль гималайская METRO Chef розовая крупная 500 г",
+      "price_text": "Цена за 1 шт.107,00 ₽",
+      "old_price_text": "Цена за 1 шт.107,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2OTEwOTk4L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTMlM0EyMS40ODE2NjAlMkIwMCUzQTAwLzI2OTEwOTk4XzEuanBn.jpg",
+      "card_text": "2\n3\nСоль гималайская METRO Chef розовая крупная 500 г\n500 г\nЦена за 1 шт.\n107,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22862-sol-morskaya-4life-yodirovannaya-melkaya-250-g",
+      "external_id": "22862",
+      "name": "Соль морская 4Life йодированная мелкая 250 г",
+      "price_text": "Цена за 1 шт.127,00 ₽",
+      "old_price_text": "Цена за 1 шт.127,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyODYyL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTMwJTNBNDUuNDUyNTcyJTJCMDAlM0EwMC8yMjg2Ml8xLmpwZw==.jpg",
+      "card_text": "мало оценок\nСоль морская 4Life йодированная мелкая 250 г\n250 г\nЦена за 1 шт.\n127,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20201363-sol-pischevaya-aro-ekstra-1-kg-850d3ba",
+      "external_id": "20201363",
+      "name": "Соль пищевая ARO Экстра 1 кг",
+      "price_text": "Цена за 1 шт.49,90 ₽",
+      "old_price_text": "Цена за 1 шт.49,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMjAxMzYzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDYlM0E1Ny43NjAzNjklMkIwMCUzQTAwLzIwMjAxMzYzXzEuanBn.jpg",
+      "card_text": "4,9\n9\nСоль пищевая ARO Экстра 1 кг\n1 000 г\nЦена за 1 шт.\n49,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22107702-sol-pischevaya-salina-ekstra-yodirovannaya-500-g",
+      "external_id": "22107702",
+      "name": "Соль пищевая Salina Экстра йодированная 500 г",
+      "price_text": "Цена за 1 шт.81,90 ₽",
+      "old_price_text": "Цена за 1 шт.81,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyMTA3NzAyL29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDE2JTNBMjklM0E1Mi41NDE5ODglMkIwMCUzQTAwLzIyMTA3NzAyXzEuanBn.jpg",
+      "card_text": "4,4\n4\nBMPL 5% от 3 шт\nСоль пищевая Salina Экстра йодированная 500 г\n500 г\nЦена за 1 шт.\n81,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/33149585-sahar-aro-belyy-kuskovoy-1-kg",
+      "external_id": "33149585",
+      "name": "Сахар Aro белый кусковой 1 кг",
+      "price_text": "Цена за 1 шт.107,00 ₽",
+      "old_price_text": "Цена за 1 шт.107,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzMTQ5NTg1L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTMlM0EzOC44NzEwODAlMkIwMCUzQTAwLzMzMTQ5NTg1XzEuanBn.jpg",
+      "card_text": "5\nСахар Aro белый кусковой 1 кг\n1 000 г\nЦена за 1 шт.\n107,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/98053-sol-morskaya-4life-melkaya-yodirovannaya-500-g",
+      "external_id": "98053",
+      "name": "Соль морская 4Life мелкая йодированная 500 г",
+      "price_text": "Цена без скидки за 1 шт.183,00 ₽Цена со скидкой за 1 шт.145,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.145,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzk4MDUzL29yaWdpbmFsLzEvMjAyNS0xMi0wNiUyMDA5JTNBMDAlM0EyNy44NDU2MTUlMkIwMCUzQTAwLzk4MDUzXzEuanBn.jpg",
+      "card_text": "мало оценок\nСкидка\n-21%\nСоль морская 4Life мелкая йодированная 500 г\n500 г\nЦена без скидки за 1 шт.\n183,00 ₽\nЦена со скидкой за 1 шт.\n145,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/282967-sahar-russkiy-sahar-rafinad-500-g-12d17a6",
+      "external_id": "282967",
+      "name": "Сахар Русский сахар рафинад 500 г",
+      "price_text": "Цена без скидки за 1 шт.79,90 ₽Цена со скидкой за 1 шт.69,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.69,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4Mjk2Ny9vcmlnaW5hbC8xLzIwMjYtMDUtMDQlMjAxNiUzQTMzJTNBMzUuNzQ2Mzc3JTJCMDAlM0EwMC8yODI5NjdfMS5qcGc=.jpg",
+      "card_text": "4,9\n2\nСкидка\n-13%\nСахар Русский сахар рафинад 500 г\n500 г\nЦена без скидки за 1 шт.\n79,90 ₽\nЦена со скидкой за 1 шт.\n69,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/17281506-sol-pischevaya-aro-ekstra-melkaya-250-g-b548e6e",
+      "external_id": "17281506",
+      "name": "Соль пищевая ARO Экстра мелкая 250 г",
+      "price_text": "Цена за 1 шт.55,90 ₽",
+      "old_price_text": "Цена за 1 шт.55,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3MjgxNTA2L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDYlM0EzOS42ODg0NjMlMkIwMCUzQTAwLzE3MjgxNTA2XzEuanBn.jpg",
+      "card_text": "4,4\n5\nСоль пищевая ARO Экстра мелкая 250 г\n250 г\nЦена за 1 шт.\n55,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/17857026-sol-povarennaya-adygeyskaya-abadzehskaya-300-g-e940abf",
+      "external_id": "17857026",
+      "name": "Соль поваренная Адыгейская Абадзехская 300 г",
+      "price_text": "Цена за 1 шт.94,90 ₽",
+      "old_price_text": "Цена за 1 шт.94,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3ODU3MDI2L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTQxJTNBNDIuMjMyMjM5JTJCMDAlM0EwMC8xNzg1NzAyNl8xLmpwZw==.jpg",
+      "card_text": "4,6\n7\nBMPL 5% от 3 шт\nСоль поваренная Адыгейская Абадзехская 300 г\n300 г\nЦена за 1 шт.\n94,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/246500-sol-morskaya-4life-yodirovannaya-krupnaya-500-g-546c94a",
+      "external_id": "246500",
+      "name": "Соль морская 4Life йодированная крупная 500 г",
+      "price_text": "Цена без скидки за 1 шт.84,90 ₽Цена со скидкой за 1 шт.65,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.65,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NjUwMC9vcmlnaW5hbC8xLzIwMjUtMDEtMjIlMjAwOSUzQTM1JTNBMDEuODQ5Mzg1JTJCMDAlM0EwMC8yNDY1MDBfMS5qcGc=.jpg",
+      "card_text": "4,5\n5\nСкидка\n-22%\nСоль морская 4Life йодированная крупная 500 г\n500 г\nЦена без скидки за 1 шт.\n84,90 ₽\nЦена со скидкой за 1 шт.\n65,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/26396368-sahar-russkiy-sahar-belyy-pressovannyy-kuskovoy-1-kg",
+      "external_id": "26396368",
+      "name": "Сахар Русский сахар белый прессованный кусковой 1 кг",
+      "price_text": "Цена без скидки за 1 шт.149,00 ₽Цена со скидкой за 1 шт.129,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2Mzk2MzY4L29yaWdpbmFsLzEvMjAyMy0wOS0yN1QxNSUzQTU1JTNBMjMuMDQ0NTcyJTJCMDAlM0EwMC8yNjM5NjM2OF8xLmpwZw==.jpg",
+      "card_text": "5\n2\nСкидка\n-13%\nСахар Русский сахар белый прессованный кусковой 1 кг\n1 000 г\nЦена без скидки за 1 шт.\n149,00 ₽\nЦена со скидкой за 1 шт.\n129,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/17281463-sahar-aro-sveklovichnyy-belyy-pesok-1-kg",
+      "external_id": "17281463",
+      "name": "Сахар Aro свекловичный белый песок 1 кг",
+      "price_line": "66,90 ₽ за 1 000 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид сахара": "Свекловичный",
+        "Форма выпуска": "Песок",
+        "Способ очистки": "Рафинированный",
+        "Вес": "1000.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре от +5°С до +25°С",
+        "Срок хранения": "4 г"
+      },
+      "description": "Каждое из наших предложений под собственной торговой маркой является результатом совместной работы с нашими клиентами и призвано максимально удовлетворять профессиональные и личные потребности за минимально возможную цену. Условия хранения: в сухом прохладном месте, при температуре от +18`С до +30`С, с относительной влажностью воздуха не более 70%.",
+      "collections_line": "В подборках Степень очистки сахара: РафинированныйФорма сахара, заменителя: ПесокБренд: AROВид упаковки: ПакетВес, гр: 701 - 1000Тип продукта: СахарВид сахара: Свекловичный",
+      "reviews_summary": {
+        "rating_value": 3.2,
+        "review_count": 498,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Иван",
+          "date": "2026-04-17",
+          "text": "Кусок камня",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "егорова",
+          "date": "2026-03-20",
+          "text": "Если нужны камни покупайте",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Галина",
+          "date": "2026-03-20",
+          "text": "Хороший рассыпчатый сахар",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3MjgxNDYzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0ExNi45MTIxODYlMkIwMCUzQTAwLzE3MjgxNDYzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сахар, соль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/23762940-sahar-aro-belyy-pesok-5-kg",
+      "external_id": "23762940",
+      "name": "Сахар ARO белый песок 5 кг",
+      "price_line": "334,00 ₽ за 5 000 г · Выгодная упаковка",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид сахара": "Свекловичный",
+        "Форма выпуска": "Песок",
+        "Способ очистки": "Рафинированный",
+        "Вес": "5000.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Мешок",
+        "Условия хранения": "при температуре не выше +40°С и относительной влажности воздуха не более 70%",
+        "Срок хранения": "5 лет"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: AROВес, гр: 3001 - 5000Вид упаковки: МешокТип продукта: СахарФорма сахара, заменителя: ПесокВид сахара: СвекловичныйСтепень очистки сахара: Рафинированный",
+      "reviews_summary": {
+        "rating_value": 3.8,
+        "review_count": 63,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2026-04-25",
+          "text": "Очень грязный захар, много мусора",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александр",
+          "date": "2026-02-24",
+          "text": "Хороший сахар, беру и буду брать, рассыпчатый, сладкий мало мусора почти нет",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Сергей",
+          "date": "2026-02-23",
+          "text": "Пришел единым комом.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzNzYyOTQwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTIlM0EzNi44NDYyODclMkIwMCUzQTAwLzIzNzYyOTQwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сахар, соль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/285924-sol-povarennaya-aro-samosadochnaya-melkogo-pomola-1-kg",
+      "external_id": "285924",
+      "name": "Ничего не нашлось",
+      "price_line": null,
+      "composition": null,
+      "general_info": {},
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://kuper.ru/_next/static/media/logo_share_kuper.48436a09.png"
+      ],
+      "categories": [],
+      "store_name": null,
+      "store_names": []
+    },
+    {
+      "product_url": "https://kuper.ru/products/26475-sol-morskaya-4life-natural-naya-yodirovannaya-melkaya-1-kg",
+      "external_id": "26475",
+      "name": "Соль морская 4Life натуральная йодированная мелкая 1 кг",
+      "price_line": "123,00 ₽ за 1 000 г",
+      "composition": "Морская соль пищевая садочная",
+      "general_info": {
+        "Количество в упаковке": "1 шт",
+        "Цвет": "Белая",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Соль морская",
+        "Вид соли": "Йодированная",
+        "Вид помола": "Мелкий",
+        "Сорт": "Высший",
+        "Вес": "1000.0 г",
+        "Добавки": "Йод",
+        "Выработка": "Садочная",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "В сухом прохладном месте",
+        "Срок хранения": "2 г"
+      },
+      "description": "Морская соль — это 100% натуральный продукт. В отличие от обычной поваренной соли она содержит множество необходимых человеку минералов и микроэлементов и оказывает благотворное влияние на работу организма.",
+      "collections_line": "В подборках Цвет: БелыйСтепень помола: МелкийБренд: 4LifeВид упаковки: КартоннаяВес, гр: 701 - 1000Тип продукта: Соль морскаяВид соли: ЙодированнаяВыработка соли: Садочная",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2024-06-22",
+          "text": "Обычная соль. Не прям мелкая, среднего помола, скорее.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2024-05-30",
+          "text": "Качество устраивает, рекомендую!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Леночка",
+          "date": "2023-09-01",
+          "text": "Да-да, мы купили килограмм соли за стольник)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2NDc1L29yaWdpbmFsLzEvMjAyNS0xMS0yNCUyMDExJTNBNTglM0EyOS4wOTQ4MDklMkIwMCUzQTAwLzI2NDc1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сахар, соль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/286150-sol-povarennaya-aro-kamennaya-yodirovannaya-krupnogo-pomola-1-kg",
+      "external_id": "286150",
+      "name": "Соль поваренная ARO каменная йодированная крупного помола 1 кг",
+      "price_line": "24,90 ₽ за 1 000 г",
+      "composition": null,
+      "general_info": {
+        "Цвет": "Белая",
+        "Количество в упаковке": "1 шт",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Соль поваренная",
+        "Вид помола": "Крупный",
+        "Сорт": "Первый",
+        "Вес": "1000.0 г",
+        "Добавки": "Без добавок",
+        "Выработка": "Самосадочная",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "В сухом прохладном месте",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Кухонная соль с добавлением строго определенного количества иодсодержащих солей: иодида или иодата калия. При приеме внутрь способствует профилактике развития йододефицитных заболеваний в географических местностях с природным дефицитом йода.",
+      "collections_line": "В подборках Вес, гр: 701 - 1000Тип продукта: Соль повареннаяВид соли: Соль пищеваяСтепень помола: КрупныйБренд: AROЦвет: БелыйВид упаковки: ПакетВыработка соли: Самосадочная",
+      "reviews_summary": {
+        "rating_value": 3.7,
+        "review_count": 13,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Павел",
+          "date": "2025-06-11",
+          "text": "Вкусная крупная не хрустит",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталия",
+          "date": "2025-03-07",
+          "text": "Хорошая соль с йодированная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Владимир",
+          "date": "2024-05-25",
+          "text": "Остается безвкусный осадок из комочков!Что это такое!?Может что-то вредное? Замариновала курицу на шашлык, и когда доставала почувствовала какие-то камушки мелкие(как соль)на пальцах. Потом провела эксперимент, растворила эту соль в воде И ОСТАЛся осадок!Надеюсь производитель пояснит,что это такое!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4NjE1MC9vcmlnaW5hbC8xLzIwMjUtMDItMjclMjAwOCUzQTU5JTNBMDguOTMyODExJTJCMDAlM0EwMC8yODYxNTBfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сахар, соль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/18108064-sahar-rioba-sveklovichnyy-belyy-pesok-900-g",
+      "external_id": "18108064",
+      "name": "Сахар Rioba свекловичный белый песок 900 г",
+      "price_line": "132,00 ₽ за 900 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид сахара": "Свекловичный",
+        "Форма выпуска": "Песок",
+        "Способ очистки": "Рафинированный",
+        "Вес": "900.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "при температуре от +5°С до +25°С",
+        "Срок хранения": "5 лет"
+      },
+      "description": "Быстрорастворимый белый сахар категории Экстра, который производится по ГОСТ из сахарной свеклы. Сырье проходит многоступенчатую очистку, не содержит посторонних примесей. Цвет продукта белоснежный, однородный. Уровень природной сахарозы высокий. Быстро растворяется в горячей жидкости.",
+      "collections_line": "В подборках Тип продукта: СахарВид сахара: СвекловичныйФорма сахара, заменителя: ПесокСтепень очистки сахара: РафинированныйБренд: RiobaВид упаковки: КартоннаяВес, гр: 701 - 1000",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Евгений",
+          "date": "2025-03-28",
+          "text": "Белоснежный...т.е. очень много химозы при очистке. Очень рассыпчатый, т.е. много неуказанного антислёживающего агента.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2024-03-20",
+          "text": "Хороший, не пахнет, но дороговат(",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-03-11",
+          "text": "Единственный сахар без запаха.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4MTA4MDY0L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0ExNi4wNDEzNTUlMkIwMCUzQTAwLzE4MTA4MDY0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сахар, соль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22843035-sahar-rioba-belyy-v-stikah-5-g-x-500-sht",
+      "external_id": "22843035",
+      "name": "Сахар Rioba белый в стиках 5 г x 500 шт",
+      "price_line": "589,00 ₽ за 2 500 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид сахара": "Свекловичный",
+        "Форма выпуска": "Песок",
+        "Способ очистки": "Рафинированный",
+        "Вес": "2500.0 г",
+        "Количество в упаковке": "500 шт",
+        "Вид упаковки": "Порционная, Картонная коробка",
+        "Условия хранения": "при температуре от +3°С до +25°С",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Вес, гр: 2001 - 3000Тип продукта: СахарВид сахара: СвекловичныйСтепень очистки сахара: РафинированныйБренд: RiobaВид упаковки: КартоннаяФорма сахара, заменителя: Песок",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Константин",
+          "date": "2025-04-16",
+          "text": "Хороший сахар, удобная упаковка и фасовка оптимальна.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "МАРИЯ",
+          "date": "2025-02-24",
+          "text": "Удобные стики, сделаны качественно, швы не расходятся, сахара, рассыпанного по коробке, минимум.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyODQzMDM1L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0E1MC4xOTgyNjclMkIwMCUzQTAwLzIyODQzMDM1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сахар, соль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1144224-sol-morskaya-setra-pischevaya-yodirovannaya-melkaya-500-g-92bdd30",
+      "external_id": "1144224",
+      "name": "Соль морская Setra пищевая йодированная мелкая 500 г",
+      "price_line": "105,00 ₽ за 500 г",
+      "composition": "Морская соль садочная, йодит калия.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Цвет": "Белая",
+        "Количество в упаковке": "1 шт",
+        "Тип продукта": "Соль морская",
+        "Вид соли": "Йодированная",
+        "Вид помола": "Мелкий",
+        "Вес": "500.0 г",
+        "Добавки": "Йод",
+        "Выработка": "Садочная",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "При температуре от 0°С до +20°С и относительной влажности не более 75%",
+        "Срок хранения": "2 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Вес, гр: 401 - 500Тип продукта: Соль морскаяВид соли: ЙодированнаяСтепень помола: МелкийБренд: SetraЦвет: БелыйВид упаковки: КартоннаяВыработка соли: Садочная",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExNDQyMjQvb3JpZ2luYWwvMS8yMDIyLTA4LTIzVDA0JTNBNDUlM0ExMS43ODcwMDAlMkIwMCUzQTAwLzExNDQyMjRfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сахар, соль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/55818-sahar-uslad-pesok-1-kg-a984a37",
+      "external_id": "55818",
+      "name": "Сахар Услад песок 1 кг",
+      "price_line": "154,00 ₽ за 1 000 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид сахара": "Свекловичный",
+        "Форма выпуска": "Песок",
+        "Способ очистки": "Рафинированный",
+        "Вес": "1000.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Бумажный пакет",
+        "Условия хранения": "при температуре не выше +40°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "4 г"
+      },
+      "description": "Это мелкозернистый быстрорастворимый сахар наилучшим образом дополнит вкус напитков, приготовленных в кофе-машинах Он не впитывает влагу и не теряет сыпучести даже при высоких температурах Идеален для применения в итальянских моделях кофейных автоматов",
+      "collections_line": "В подборках Вид упаковки: Бумажный пакетВес, гр: 701 - 1000Форма сахара, заменителя: ПесокВид сахара: СвекловичныйБренд: УсладТип продукта: СахарСтепень очистки сахара: Рафинированный",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 12,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ксения",
+          "date": "2024-05-13",
+          "text": "Хороший сладкий сахар. Кристалики в меру крупные.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Кристина",
+          "date": "2024-05-08",
+          "text": "Самый любимый сахар",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Евгений",
+          "date": "2024-04-03",
+          "text": "Сахар как сахар, нормальный)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU1ODE4L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTM4JTNBMDguNTU0MjM5JTJCMDAlM0EwMC81NTgxOF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сахар, соль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/150457-sol-morskaya-metro-chef-melkaya-1-kg",
+      "external_id": "150457",
+      "name": "Соль морская Metro Chef мелкая 1 кг",
+      "price_line": "123,00 ₽ за 1 000 г",
+      "composition": "Соль морская, антислеживающий агент Е535.",
+      "general_info": {
+        "Цвет": "Белая",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Количество в упаковке": "1 шт",
+        "Тип продукта": "Соль морская",
+        "Вид помола": "Мелкий",
+        "Вес": "1000.0 г",
+        "Добавки": "Без добавок",
+        "Выработка": "Садочная",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "В сухом прохладном месте при относительной влажности воздуха не более 75%",
+        "Срок хранения": "3 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefВид соли: Соль морскаяСтепень помола: МелкийЦвет: БелыйВид упаковки: КартоннаяВес, гр: 701 - 1000Тип продукта: Соль морскаяВыработка соли: Садочная",
+      "reviews_summary": {
+        "rating_value": 4.3,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Светлана",
+          "date": "2025-07-07",
+          "text": "Соль мокрая и с комками",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Екатерина",
+          "date": "2024-05-01",
+          "text": "Отличная соль, перешли на нее уже 2 года как пользуемся только ею.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2023-04-03",
+          "text": "Нужна была именно мелкая, но увы..",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDQ1Ny9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTA3JTNBMTguMDEyOTE1JTJCMDAlM0EwMC8xNTA0NTdfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сахар, соль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/28904973-sol-morskaya-metro-chef-3-krupnaya-1-kg",
+      "external_id": "28904973",
+      "name": "Соль морская Metro Chef № 3 крупная 1 кг",
+      "price_line": "123,00 ₽ за 1 000 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Цвет": "Белая",
+        "Количество в упаковке": "1 шт",
+        "Тип продукта": "Соль морская",
+        "Вид помола": "Крупный",
+        "Вес": "1000.0 г",
+        "Добавки": "Без добавок",
+        "Выработка": "Садочная",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "В сухом месте",
+        "Срок хранения": "3 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefЦвет: БелыйВид упаковки: КартоннаяВид соли: Соль морскаяВыработка соли: СадочнаяВес, гр: 701 - 1000Тип продукта: Соль морскаяСтепень помола: Крупный",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2025-11-06",
+          "text": "Мне очень понравилась соль, после нее никакая другая соль не идет в сравнение , возвращаюсь всегда к ней",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Андрей",
+          "date": "2024-08-31",
+          "text": "Помол часто не соответствует заявленному",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2024-03-08",
+          "text": "Хорошее качество, кристал к кристалу , крупная. Использую для приготовления горячих блюд,чтобы кристалы растворились.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4OTA0OTczL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0EwMi43Mjg2OTglMkIwMCUzQTAwLzI4OTA0OTczXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сахар, соль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20240438-sol-aro-pomol-1-1-kg",
+      "external_id": "20240438",
+      "name": "Соль ARO помол № 1 1 кг",
+      "price_line": "43,90 ₽ за 1 000 г",
+      "composition": null,
+      "general_info": {
+        "Цвет": "Белая",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Количество в упаковке": "1 шт",
+        "Тип продукта": "Соль поваренная",
+        "Вид помола": "Средний",
+        "Сорт": "Первый",
+        "Вес": "1000.0 г",
+        "Добавки": "Без добавок",
+        "Выработка": "Каменная",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "При температуре от +5°C до +25°C",
+        "Срок хранения": "5 лет"
+      },
+      "description": null,
+      "collections_line": "В подборках Тип продукта: Соль повареннаяВыработка соли: КаменнаяСтепень помола: СреднийБренд: AROЦвет: БелыйВид упаковки: КартоннаяВес, гр: 701 - 1000Вид соли: Соль пищевая",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 12,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ксения",
+          "date": "2026-05-04",
+          "text": "Супер для засолки",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2026-03-25",
+          "text": "Замечательная соль: основательная упаковка, не просыпается, чистая, крупная. Солёная или нет - пока не знаю 😂",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дмитрий",
+          "date": "2026-01-11",
+          "text": "Соль. Соленая. Соль не сахар. Это соль.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMjQwNDM4L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDglM0EwNC4wNDYyMjAlMkIwMCUzQTAwLzIwMjQwNDM4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сахар, соль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/55919-sol-pischevaya-gimalayskaya-rozovaya-4life-melkaya-500-g-b1aa095",
+      "external_id": "55919",
+      "name": "Соль пищевая гималайская розовая 4Life мелкая 500 г",
+      "price_line": "96,90 ₽ за 500 г",
+      "composition": "Соль пищевая гималайская розовая мелкая",
+      "general_info": {
+        "Количество в упаковке": "1 шт",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Цвет": "Розовая",
+        "Тип продукта": "Соль поваренная",
+        "Вид соли": "Гималайская",
+        "Вид помола": "Мелкий",
+        "Вес": "500.0 г",
+        "Добавки": "Без добавок",
+        "Выработка": "Каменная",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "При температуре от +15°C до +21°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "3,0 г"
+      },
+      "description": "Чистейшая, натуральная розовая гималайская соль 4LIFE - полностью натуральный продукт. Добывается в горных соляных шахтах Гималаев. Изысканная замена обычной пищевой поваренной соли и широко используется в приготовлении различных блюд. Содержит обширный спектр полезных миктроэлементов, благоприятно действующих на наш организм.",
+      "collections_line": "В подборках Вид упаковки: КартоннаяВыработка соли: КаменнаяСтепень помола: МелкийВес, гр: 401 - 500Тип продукта: Соль повареннаяВид соли: ГималайскаяБренд: 4LifeЦвет: Розовый",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 13,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Александра",
+          "date": "2025-01-22",
+          "text": "Соль крупнее и есть камни(крошатся на зубах)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2023-10-16",
+          "text": "Хорошая",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Лариса",
+          "date": "2023-06-25",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU1OTE5L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDIlM0EwMy4xMTEzMDglMkIwMCUzQTAwLzU1OTE5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сахар, соль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/26910998-sol-gimalayskaya-metro-chef-rozovaya-krupnaya-500-g",
+      "external_id": "26910998",
+      "name": "Соль гималайская METRO Chef розовая крупная 500 г",
+      "price_line": "114,00 ₽ за 500 г",
+      "composition": "Хлористый натрий массовая доля не менее 97%.",
+      "general_info": {
+        "Цвет": "Розовая",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Количество в упаковке": "1 шт",
+        "Тип продукта": "Соль поваренная",
+        "Вид соли": "Гималайская",
+        "Вид помола": "Крупный",
+        "Вес": "500.0 г",
+        "Добавки": "Без добавок",
+        "Выработка": "Каменная",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "При температуре от 0°С до +25°С. Хранить в сухом помещении. Беречь от прямых солнечных лучей.",
+        "Срок хранения": "2 г"
+      },
+      "description": "Соль имеет естественный неравномерный розовый оттенок благодаря натуральной магме, входящей в состав соли. Натуральная гималайская розовая соль не содержит красители и искусственные добавки. Розовая гималайская соль не имеет специфического вкуса и точно также, как и обычная поваренная, подходит для приготовления любых блюд.",
+      "collections_line": "В подборках Бренд: METRO ChefВид упаковки: КартоннаяВес, гр: 401 - 500Тип продукта: Соль повареннаяВид соли: ГималайскаяСтепень помола: КрупныйЦвет: РозовыйВыработка соли: Каменная",
+      "reviews_summary": {
+        "rating_value": 2,
+        "review_count": 3,
+        "best_rating": 1,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Александр",
+          "date": "2025-01-11",
+          "text": "Обычная соль.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Даниил",
+          "date": "2024-10-16",
+          "text": "Не солёная, очень крупная, соотношение розовой соли к обычной 1 к 100 соответственно, так ещё и камни попадаются, короче я пожалел что взял её 👎",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Андрей",
+          "date": "2024-02-10",
+          "text": "Соотношение обычной соли к розовой 1 к 100",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2OTEwOTk4L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTMlM0EyMS40ODE2NjAlMkIwMCUzQTAwLzI2OTEwOTk4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сахар, соль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22862-sol-morskaya-4life-yodirovannaya-melkaya-250-g",
+      "external_id": "22862",
+      "name": "Соль морская 4Life йодированная мелкая 250 г",
+      "price_line": "139,00 ₽ за 250 г",
+      "composition": "Морская соль, йода калия.",
+      "general_info": {
+        "Цвет": "Белая",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Количество в упаковке": "1 шт",
+        "Тип продукта": "Соль морская",
+        "Вид соли": "Йодированная",
+        "Вид помола": "Мелкий",
+        "Сорт": "Высший",
+        "Вес": "250.0 г",
+        "Добавки": "Йод",
+        "Выработка": "Садочная",
+        "Вид упаковки": "Солонка",
+        "Условия хранения": "При температуре от +15°С до +21°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "3 г"
+      },
+      "description": "Морская соль 4Life — это 100% натуральный продукт. Добывается путем выпаривания чистейшей морской воды под солнечными лучами — естественный, экологичный метод производства позволяет получить максимально чистую соль природного состава. Содержит широкую палитру необходимых человеку минералов и микроэлементов (медь, цинк, марганец, йод, фосфор, калий). Оказывает благотворное влияние на работу организма.",
+      "collections_line": "В подборках Выработка соли: СадочнаяЦвет: БелыйВес, гр: 201 - 300Тип продукта: Соль морскаяСтепень помола: МелкийБренд: 4LifeВид упаковки: СолонкаВид соли: Йодированная",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyODYyL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTMwJTNBNDUuNDUyNTcyJTJCMDAlM0EwMC8yMjg2Ml8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сахар, соль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20201363-sol-pischevaya-aro-ekstra-1-kg-850d3ba",
+      "external_id": "20201363",
+      "name": "Соль пищевая ARO Экстра 1 кг",
+      "price_line": "49,90 ₽ за 1 000 г",
+      "composition": null,
+      "general_info": {
+        "Цвет": "Белая",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Количество в упаковке": "1 шт",
+        "Тип продукта": "Соль поваренная",
+        "Вид помола": "Мелкий",
+        "Сорт": "Экстра",
+        "Вес": "1000.0 г",
+        "Добавки": "Без добавок",
+        "Выработка": "Выварочная",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "При температуре от +5°C до +25°C",
+        "Срок хранения": "5,0 лет"
+      },
+      "description": "Соль Aro Экстра производится методом химической очистки и выпаривания рассола, добываемого из скважин. Она характеризуется наивысшей химической чистотой (содержание NaCl не менее 99,8%), почти не содержит примесей других солей (чем их меньше, тем выше сорт соли). Сорт Экстра отличается чисто-белым цветом и равномерным мелким помолом (легко высыпатся из солонки).",
+      "collections_line": "В подборках Вес, гр: 701 - 1000Вид соли: Соль пищеваяСтепень помола: МелкийБренд: AROЦвет: БелыйВид упаковки: КартоннаяТип продукта: Соль повареннаяВыработка соли: Выварочная",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 9,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2025-08-02",
+          "text": "Нормальная мелкая соль. Без примесей. Берем постоянно.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Галина",
+          "date": "2025-07-11",
+          "text": "Соль как соль солёная🤣🤣😍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2025-06-20",
+          "text": "Что можно написать про соль ? Чистая , мелкая, солёная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMjAxMzYzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDYlM0E1Ny43NjAzNjklMkIwMCUzQTAwLzIwMjAxMzYzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сахар, соль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22107702-sol-pischevaya-salina-ekstra-yodirovannaya-500-g",
+      "external_id": "22107702",
+      "name": "Соль пищевая Salina Экстра йодированная 500 г",
+      "price_line": "86,90 ₽ за 500 г",
+      "composition": "Хлорид натрия (NaCl не менее 99,7%), йодат калия KlO3 (массовая доля йода составляет от 11,25 до 40 мкгг), антислеживающий агент – ферроцианид калия Е536.",
+      "general_info": {
+        "Цвет": "Белая",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Соль поваренная",
+        "Вид соли": "Йодированная",
+        "Вид помола": "Мелкий",
+        "Сорт": "Экстра",
+        "Вес": "500.0 г",
+        "Добавки": "Йод",
+        "Выработка": "Выварочная",
+        "Вид упаковки": "Солонка",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "1,0 г"
+      },
+      "description": "Йодированная соль — это неотъемлемая часть вашей кулинарной коллекции. Эта 500-граммовая упаковка обеспечивает вас чистой отборной солью, богатой йодом. Добавьте эту соль в ваши блюда, чтобы подчеркнуть их вкус и обогатить питательными элементами.",
+      "collections_line": "В подборках Цвет: БелыйВес, гр: 401 - 500Вид соли: ЙодированнаяСтепень помола: МелкийБренд: Без брендаВид упаковки: СолонкаТип продукта: Соль повареннаяВыработка соли: Выварочная",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2025-09-08",
+          "text": "Сыпется, просто ужасная упаковка, всё в соли",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Иван",
+          "date": "2025-03-03",
+          "text": "Как бы странно не звучал комментарий,но соленая соль.Пробовал других производителей,посалить что то удается с трудом.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2023-12-23",
+          "text": "Мелкий помол",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyMTA3NzAyL29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDE2JTNBMjklM0E1Mi41NDE5ODglMkIwMCUzQTAwLzIyMTA3NzAyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сахар, соль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/33149585-sahar-aro-belyy-kuskovoy-1-kg",
+      "external_id": "33149585",
+      "name": "Сахар Aro белый кусковой 1 кг",
+      "price_line": "105,00 ₽ за 1 000 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид сахара": "Свекловичный",
+        "Форма выпуска": "Кусковая",
+        "Вес": "1000.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "при температуре от +5℃ до +25℃",
+        "Срок хранения": "2 г"
+      },
+      "description": "Сахар белый свекловичный кусковой категории ТС2. Срок годности 5 лет с даты изготовления. Сахар прессованный изготавливается на современном оборудовании по классической технологии посредством отжима патоки из свеклы. Готовый продукт можно использовать для приготовления множества блюд, а также в качестве подсластителя. Благодаря удобной кубической форме небольших размеров, кусочки сахара мгновенно впитывают жидкость и быстро растворяются в любых горячих или холодных напитках: кофе, чае, какао или простой воде. В составе содержится глюкоза, насыщенная углеводами, которые на 100% усваиваются организмом и обеспечивают правильное протекание метаболических процессов, улучшают работу нервной системы и дарят заряд энергии и бодрости. Сахар кусковой быстро растворяется в воде любой температуры. Готов к употреблению. Не оставляет осадка, легко усваивается, быстро растворяется.",
+      "collections_line": "В подборках Вид упаковки: КартоннаяВес, гр: 701 - 1000Тип продукта: СахарВид сахара: СвекловичныйБренд: AROФорма сахара, заменителя: Кусковый",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzMTQ5NTg1L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTMlM0EzOC44NzEwODAlMkIwMCUzQTAwLzMzMTQ5NTg1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сахар, соль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/98053-sol-morskaya-4life-melkaya-yodirovannaya-500-g",
+      "external_id": "98053",
+      "name": "Соль морская 4Life мелкая йодированная 500 г",
+      "price_line": "145,00 ₽ за 500 г",
+      "composition": "Морская соль, йодат калия",
+      "general_info": {
+        "Количество в упаковке": "1 шт",
+        "Цвет": "Белая",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Соль морская",
+        "Вид соли": "Йодированная",
+        "Вид помола": "Мелкий",
+        "Вес": "500.0 г",
+        "Добавки": "Йод",
+        "Выработка": "Садочная",
+        "Вид упаковки": "Солонка",
+        "Условия хранения": "При температуре от +15°С до +21°С и относительной влажности воздуха не менее 75%",
+        "Срок хранения": "22 мес"
+      },
+      "description": "Морская соль — это 100% натуральный продукт. В отличие от обычной поваренной соли она содержит множество необходимых человеку минералов и микроэлементов и оказывает благотворное влияние на работу организма.",
+      "collections_line": "В подборках Бренд: 4LifeЦвет: БелыйВид упаковки: СолонкаВес, гр: 401 - 500Тип продукта: Соль морскаяВыработка соли: СадочнаяВид соли: ЙодированнаяСтепень помола: Мелкий",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzk4MDUzL29yaWdpbmFsLzEvMjAyNS0xMi0wNiUyMDA5JTNBMDAlM0EyNy44NDU2MTUlMkIwMCUzQTAwLzk4MDUzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сахар, соль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/282967-sahar-russkiy-sahar-rafinad-500-g-12d17a6",
+      "external_id": "282967",
+      "name": "Сахар Русский сахар рафинад 500 г",
+      "price_line": "69,90 ₽ за 500 г",
+      "composition": "сахар белый свекловичный категории ТС 2",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид сахара": "Свекловичный",
+        "Форма выпуска": "Кусковая",
+        "Способ очистки": "Рафинированный",
+        "Вес": "500.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "при температуре не выше +40°С",
+        "Срок хранения": "5 лет"
+      },
+      "description": "Сахар кусковой быстрорастворимый",
+      "collections_line": "В подборках Степень очистки сахара: РафинированныйВид упаковки: КартоннаяФорма сахара, заменителя: КусковыйВид сахара: СвекловичныйБренд: Русский сахарВес, гр: 401 - 500Тип продукта: Сахар",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Владислав",
+          "date": "2023-12-10",
+          "text": "Хороший продукт.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Павлова",
+          "date": "2023-12-09",
+          "text": "Хороший сахар, а главное сладкий.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4Mjk2Ny9vcmlnaW5hbC8xLzIwMjYtMDUtMDQlMjAxNiUzQTMzJTNBMzUuNzQ2Mzc3JTJCMDAlM0EwMC8yODI5NjdfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сахар, соль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/17281506-sol-pischevaya-aro-ekstra-melkaya-250-g-b548e6e",
+      "external_id": "17281506",
+      "name": "Соль пищевая ARO Экстра мелкая 250 г",
+      "price_line": "55,90 ₽ за 250 г",
+      "composition": "Хлорид натрия, агент антислеживающий.",
+      "general_info": {
+        "Цвет": "Белая",
+        "Количество в упаковке": "1 шт",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Соль поваренная",
+        "Вид помола": "Мелкий",
+        "Сорт": "Экстра",
+        "Вес": "250.0 г",
+        "Добавки": "Без добавок",
+        "Выработка": "Выварочная",
+        "Вид упаковки": "Солонка",
+        "Условия хранения": "В сухом прохладном месте",
+        "Срок хранения": "2,0 г"
+      },
+      "description": "Соль поваренная пищевая ТМ ARO, Сорт Экстра – это соль высшего качества, равномерного мелкого помола, без примесей и запаха. Она отличается белым цветом, идеальной чистотой и самым мелким помолом. Применение соли Экстра достаточно широко в домашних условиях – для приготовления пищи, консервирования и досаливания.",
+      "collections_line": "В подборках Выработка соли: ВыварочнаяБренд: AROВид упаковки: СолонкаВид соли: Соль пищеваяСтепень помола: МелкийЦвет: БелыйВес, гр: 201 - 300Тип продукта: Соль поваренная",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Виталий",
+          "date": "2024-08-14",
+          "text": "Хорошая соль. Пользуемся не один год уже.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2024-05-05",
+          "text": "Для мелкой соли, крупновата. Больше брать не буду.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2023-07-18",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3MjgxNTA2L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDYlM0EzOS42ODg0NjMlMkIwMCUzQTAwLzE3MjgxNTA2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сахар, соль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/17857026-sol-povarennaya-adygeyskaya-abadzehskaya-300-g-e940abf",
+      "external_id": "17857026",
+      "name": "Соль поваренная Адыгейская Абадзехская 300 г",
+      "price_line": "97,90 ₽ за 300 г",
+      "composition": "Соль пищевая, чеснок, кориандр, перец черный, укроп, петрушка, чабер.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Количество в упаковке": "1 шт",
+        "Тип продукта": "Соль приправленная",
+        "Вид соли": "Адыгейская",
+        "Вид помола": "Средний",
+        "Вес": "300.0 г",
+        "Добавки": "Специи и пряности",
+        "Выработка": "Каменная",
+        "Вид упаковки": "Солонка",
+        "Условия хранения": "При температуре не выше +30°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "1 г"
+      },
+      "description": "Абадзехская соль — это продукт, рецепт приготовления которого своими корнями уходит в древние традиции Адыгской национальной кухни, особенностью этой соли является то, что приправы в ней не в молотом, а сушенном, нарезанном виде. Технология изготовления адыгейской соли построена не на простом перемешивании приправ, специй и соли, а на впитывании в кристаллы соли полезных свойств чеснока, приправ и специй таких, как кориандр, чаман, джата, чабер, укроп, петрушка, красный сладкий перец, черный перец и др. Пищевая соль, насыщенная полезными свойствами вышеперечисленных компонентов, глубоко проникает в приготавливаемое блюдо, обогащая его витаминами, придавая восхитительный вкус и приятный аппетитный аромат. Адыгейскую соль используют вместо обычной соли при приготовлении первых блюд, вторых блюд, салатов, солений, закруток, рассолов, при мариновании овощных, мясных продуктов, рыбы и др. Вся наша продукция только из экологически чистых натуральных компонентов! Страна-производитель Россия.",
+      "collections_line": "В подборках Бренд: Адыгейская сольВид упаковки: СолонкаВес, гр: 201 - 300Тип продукта: Соль приправленнаяВид соли: АдыгейскаяВыработка соли: КаменнаяСтепень помола: Средний",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Галина",
+          "date": "2025-02-12",
+          "text": "Соль отличная, пользуюсь всегда, но привезли без дозатора, сняла за это 2 звезды",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Павел",
+          "date": "2025-02-06",
+          "text": "Отличная соль со всеми уже готовыми приправами",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Виталий",
+          "date": "2025-01-25",
+          "text": "Отличная вкусная соль",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3ODU3MDI2L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTQxJTNBNDIuMjMyMjM5JTJCMDAlM0EwMC8xNzg1NzAyNl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сахар, соль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/246500-sol-morskaya-4life-yodirovannaya-krupnaya-500-g-546c94a",
+      "external_id": "246500",
+      "name": "Соль морская 4Life йодированная крупная 500 г",
+      "price_line": "65,90 ₽ за 500 г",
+      "composition": "Морская соль, йодат калия",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Цвет": "Белая",
+        "Количество в упаковке": "1 шт",
+        "Тип продукта": "Соль морская",
+        "Вид соли": "Йодированная",
+        "Вид помола": "Крупный",
+        "Сорт": "Высший",
+        "Вес": "500.0 г",
+        "Добавки": "Йод",
+        "Выработка": "Садочная",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "При температуре от +15°C до +21°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "3 г"
+      },
+      "description": "Компания Инагро работает на российском рынке с 1997 года и является одним из крупнейших импортеров продуктов питания. В нашем портфеле присутствуют такие известные отечественные и европейские бренды, как Nordic, 4Life, Bahlsen, AXA, DanSukker, Ryvita, Burton`s, Manner, Dorset, Полет и многие другие.",
+      "collections_line": "В подборках Бренд: 4LifeВид упаковки: КартоннаяВыработка соли: СадочнаяЦвет: БелыйВес, гр: 401 - 500Тип продукта: Соль морскаяВид соли: ЙодированнаяСтепень помола: Крупный",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Алексей",
+          "date": "2025-04-15",
+          "text": "Очень крупная соль, слишком крупная для мяса. Отлично подходит для наполнения гриндера для специй и для украшения блюд.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-05",
+          "text": "Понравилось",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Кристина",
+          "date": "2023-12-29",
+          "text": "Вместо крупной доставили мелкую, а хотелось именно крупную. Мелкая соль хорошая 😅",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NjUwMC9vcmlnaW5hbC8xLzIwMjUtMDEtMjIlMjAwOSUzQTM1JTNBMDEuODQ5Mzg1JTJCMDAlM0EwMC8yNDY1MDBfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сахар, соль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/26396368-sahar-russkiy-sahar-belyy-pressovannyy-kuskovoy-1-kg",
+      "external_id": "26396368",
+      "name": "Сахар Русский сахар белый прессованный кусковой 1 кг",
+      "price_line": "129,00 ₽ за 1 000 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид сахара": "Свекловичный",
+        "Форма выпуска": "Кусковая",
+        "Способ очистки": "Рафинированный",
+        "Вес": "1000.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "при температуре не выше +40°С",
+        "Срок хранения": "5 лет"
+      },
+      "description": null,
+      "collections_line": "В подборках Вес, гр: 701 - 1000Тип продукта: СахарФорма сахара, заменителя: КусковыйСтепень очистки сахара: РафинированныйВид сахара: СвекловичныйБренд: Русский сахарВид упаковки: Картонная",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Дмитрий",
+          "date": "2026-02-24",
+          "text": "Сладкий",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-11",
+          "text": "Очень удобно, спасибо большое 👍🏻👍🏻",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2Mzk2MzY4L29yaWdpbmFsLzEvMjAyMy0wOS0yN1QxNSUzQTU1JTNBMjMuMDQ0NTcyJTJCMDAlM0EwMC8yNjM5NjM2OF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Сахар, соль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

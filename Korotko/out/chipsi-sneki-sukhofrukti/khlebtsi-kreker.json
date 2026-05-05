@@ -1,0 +1,1700 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/khlebtsi-kreker",
+    "fetched_at": "2026-05-04T18:33:17.442325+00:00"
+  },
+  "section": {
+    "slug": "chipsi-sneki-sukhofrukti",
+    "name": "Чипсы, снеки, сухофрукты"
+  },
+  "category": {
+    "slug": "khlebtsi-kreker",
+    "name": "Хлебцы, крекер",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Чипсы, снеки, сухофрукты",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Хлебцы, крекер"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/272038-hlebtsy-rzhanye-croisette-tonkie-200-g-9789217",
+      "external_id": "272038",
+      "name": "Хлебцы ржаные Croisette тонкие 200 г",
+      "price_text": "Цена за 1 шт.222,00 ₽",
+      "old_price_text": "Цена за 1 шт.222,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MjAzOC9vcmlnaW5hbC8xLzIwMjYtMDUtMDQlMjAxNiUzQTIzJTNBMDYuMTA1OTI0JTJCMDAlM0EwMC8yNzIwMzhfMS5qcGc=.avif",
+      "card_text": "4,6\n4\nХлебцы ржаные Croisette тонкие 200 г\n200 г\nЦена за 1 шт.\n222,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/39621905-hlebtsy-risovye-dr-korner-s-pesto-i-parmezanom-80-g",
+      "external_id": "39621905",
+      "name": "Хлебцы рисовые Dr.Korner с песто и пармезаном 80 г",
+      "price_text": "Цена за 1 шт.125,00 ₽",
+      "old_price_text": "Цена за 1 шт.125,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5NjIxOTA1L29yaWdpbmFsLzEvMjAyNi0wNC0yMyUyMDExJTNBMzglM0EyNy43NDQxNjclMkIwMCUzQTAwLzM5NjIxOTA1XzEuanBn.avif",
+      "card_text": "мало оценок\n1\nХлебцы рисовые Dr.Korner с песто и пармезаном 80 г\n80 г\nЦена за 1 шт.\n125,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/47981-hlebtsy-rzhanye-schedrye-tonkie-170-g-6e8dafa",
+      "external_id": "47981",
+      "name": "Хлебцы ржаные Щедрые тонкие 170 г",
+      "price_text": "Цена без скидки за 1 шт.127,00 ₽Цена со скидкой за 1 шт.109,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.109,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3OTgxL29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDE3JTNBMDMlM0EyMy4xNTI3MzElMkIwMCUzQTAwLzQ3OTgxXzEuanBn.avif",
+      "card_text": "5\n6\nСкидка\n-14%\nХлебцы ржаные Щедрые тонкие 170 г\n170 г\nЦена без скидки за 1 шт.\n127,00 ₽\nЦена со скидкой за 1 шт.\n109,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1461772-kreker-yashkino-frantsuzskiy-hrustyaschiy-s-kunzhutom-185-g",
+      "external_id": "1461772",
+      "name": "Крекер Яшкино Французский хрустящий с кунжутом 185 г",
+      "price_text": "Цена за 1 шт.59,90 ₽",
+      "old_price_text": "Цена за 1 шт.59,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0NjE3NzIvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBNDAlM0ExNy4xODcyNTMlMkIwMCUzQTAwLzE0NjE3NzJfMS5qcGc=.avif",
+      "card_text": "5\n5\nКрекер Яшкино Французский хрустящий с кунжутом 185 г\n185 г\nЦена за 1 шт.\n59,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24940933-hlebtsy-risovye-dr-korner-so-smetanoy-i-zelen-yu-80-g-64b7af9",
+      "external_id": "24940933",
+      "name": "Хлебцы рисовые Dr.Korner со сметаной и зеленью 80 г",
+      "price_text": "Цена за 1 шт.123,00 ₽",
+      "old_price_text": "Цена за 1 шт.123,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0OTQwOTMzL29yaWdpbmFsLzEvMjAyNi0wNC0yOCUyMDE4JTNBMjAlM0EzOC4yNDEzOTAlMkIwMCUzQTAwLzI0OTQwOTMzXzEuanBn.avif",
+      "card_text": "5\n6\nХлебцы рисовые Dr.Korner со сметаной и зеленью 80 г\n80 г\nЦена за 1 шт.\n123,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/73713-hlebtsy-kukuruzno-risovye-dr-korner-karamel-nye-90-g-a3c0823",
+      "external_id": "73713",
+      "name": "Хлебцы кукурузно-рисовые Dr.Korner карамельные 90 гБез глютена",
+      "price_text": "Цена за 1 шт.116,00 ₽",
+      "old_price_text": "Цена за 1 шт.116,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzczNzEzL29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDE1JTNBNTMlM0EwOC40NjE4MjElMkIwMCUzQTAwLzczNzEzXzEuanBn.avif",
+      "card_text": "4,8\n12\nХлебцы кукурузно-рисовые Dr.Korner карамельные 90 г\nБез глютена\n90 г\nЦена за 1 шт.\n116,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/846786-hlebtsy-grechnevye-dr-korner-s-vitaminami-100-g-9ddbfcf",
+      "external_id": "846786",
+      "name": "Хлебцы гречневые Dr.Korner с витаминами 100 гБез глютена",
+      "price_text": "Цена за 1 шт.119,00 ₽",
+      "old_price_text": "Цена за 1 шт.119,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg0Njc4Ni9vcmlnaW5hbC8xLzIwMjYtMDQtMjklMjAxNSUzQTUyJTNBMzUuMjg2NzM3JTJCMDAlM0EwMC84NDY3ODZfMS5qcGc=.avif",
+      "card_text": "5\n7\nХлебцы гречневые Dr.Korner с витаминами 100 г\nБез глютена\n100 г\nЦена за 1 шт.\n119,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/26803618-hlebtsy-mul-tizernovye-dr-korner-sem-zlakov-100-g-54ebf89",
+      "external_id": "26803618",
+      "name": "Хлебцы мультизерновые Dr.Korner Семь злаков 100 г",
+      "price_text": "Цена за 1 шт.90,90 ₽",
+      "old_price_text": "Цена за 1 шт.90,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2ODAzNjE4L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA4JTNBNTYlM0EwMS43OTg2ODElMkIwMCUzQTAwLzI2ODAzNjE4XzEuanBn.avif",
+      "card_text": "мало оценок\n1\nХлебцы мультизерновые Dr.Korner Семь злаков 100 г\n100 г\nЦена за 1 шт.\n90,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/859486-hlebtsy-pshenichnye-wasa-tonkie-tsel-nozernovye-s-rozmarinom-i-morskoy-sol-yu-190-g",
+      "external_id": "859486",
+      "name": "Хлебцы пшеничные Wasa тонкие цельнозерновые с розмарином и...",
+      "price_text": "Цена без скидки за 1 шт.309,00 ₽Цена со скидкой за 1 шт.239,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.239,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg1OTQ4Ni9vcmlnaW5hbC8xLzIwMjYtMDMtMDUlMjAwOSUzQTM5JTNBNTMuMTAzMDc3JTJCMDAlM0EwMC84NTk0ODZfMS5qcGc=.avif",
+      "card_text": "4,9\n11\nСкидка\n-23%\nХлебцы пшеничные Wasa тонкие цельнозерновые с розмарином и...\n190 г\nЦена без скидки за 1 шт.\n309,00 ₽\nЦена со скидкой за 1 шт.\n239,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/50056365-hlebtsy-rzhanye-wasa-original-tsel-nozernovye-205-g-647c715",
+      "external_id": "50056365",
+      "name": "Хлебцы ржаные Wasa Original цельнозерновые 205 г",
+      "price_text": "Цена без скидки за 1 шт.251,00 ₽Цена со скидкой за 1 шт.199,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.199,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUwMDU2MzY1L29yaWdpbmFsLzEvMjAyNi0wMi0xNiUyMDA5JTNBMTklM0EwNS4wMjkwNjQlMkIwMCUzQTAwLzUwMDU2MzY1XzEuanBn.avif",
+      "card_text": "мало оценок\n1\nСкидка\n-21%\nХлебцы ржаные Wasa Original цельнозерновые 205 г\n205 г\nЦена без скидки за 1 шт.\n251,00 ₽\nЦена со скидкой за 1 шт.\n199,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/270493-hlebtsy-rzhanye-wasa-tsel-nozernovye-s-pshenichnymi-otrubyami-kunzhutom-ovsyanymi-hlop-yami-230-g",
+      "external_id": "270493",
+      "name": "Хлебцы ржаные Wasa цельнозерновые с пшеничными...",
+      "price_text": "Цена без скидки за 1 шт.283,00 ₽Цена со скидкой за 1 шт.219,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.219,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MDQ5My9vcmlnaW5hbC8xLzIwMjYtMDMtMDUlMjAwOSUzQTM3JTNBNDguMTU3Nzg3JTJCMDAlM0EwMC8yNzA0OTNfMS5qcGc=.avif",
+      "card_text": "5\n12\nСкидка\n-23%\nХлебцы ржаные Wasa цельнозерновые с пшеничными...\n230 г\nЦена без скидки за 1 шт.\n283,00 ₽\nЦена со скидкой за 1 шт.\n219,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/316774-hlebtsy-pshenichnye-wasa-tonkie-tsel-nozernovye-s-kunzhutom-i-morskoy-sol-yu-190-g",
+      "external_id": "316774",
+      "name": "Хлебцы пшеничные Wasa тонкие цельнозерновые с кунжутом и...",
+      "price_text": "Цена без скидки за 1 шт.309,00 ₽Цена со скидкой за 1 шт.239,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.239,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxNjc3NC9vcmlnaW5hbC8xLzIwMjYtMDMtMDUlMjAwOSUzQTM4JTNBMDAuNTAxMDA4JTJCMDAlM0EwMC8zMTY3NzRfMS5qcGc=.avif",
+      "card_text": "5\n11\nСкидка\n-23%\nХлебцы пшеничные Wasa тонкие цельнозерновые с кунжутом и...\n190 г\nЦена без скидки за 1 шт.\n309,00 ₽\nЦена со скидкой за 1 шт.\n239,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/21445363-hlebtsy-rzhanye-dr-korner-s-semenami-l-na-100-g-89b80a9",
+      "external_id": "21445363",
+      "name": "Хлебцы ржаные Dr.Korner с семенами льна 100 г",
+      "price_text": "Цена за 1 шт.133,00 ₽",
+      "old_price_text": "Цена за 1 шт.133,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxNDQ1MzYzL29yaWdpbmFsLzEvMjAyNS0wOS0xNiUyMDA2JTNBMDUlM0EwMS41OTA2MDYlMkIwMCUzQTAwLzIxNDQ1MzYzXzEuanBn.jpg",
+      "card_text": "мало оценок\nХлебцы ржаные Dr.Korner с семенами льна 100 г\n100 г\nЦена за 1 шт.\n133,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/655739-hlebtsy-pshenichnye-wasa-s-posypkoy-iz-zharenogo-kunzhuta-200-g",
+      "external_id": "655739",
+      "name": "Хлебцы пшеничные Wasa с посыпкой из жареного кунжута 200 г",
+      "price_text": "Цена без скидки за 1 шт.283,00 ₽Цена со скидкой за 1 шт.219,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.219,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY1NTczOS9vcmlnaW5hbC8xLzIwMjYtMDMtMDUlMjAwOSUzQTQwJTNBMDEuMjU4NDg5JTJCMDAlM0EwMC82NTU3MzlfMS5qcGc=.jpg",
+      "card_text": "5\n1\nСкидка\n-23%\nХлебцы пшеничные Wasa с посыпкой из жареного кунжута 200 г\n200 г\nЦена без скидки за 1 шт.\n283,00 ₽\nЦена со скидкой за 1 шт.\n219,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/35066723-snek-tuc-mini-kreker-so-vkusom-smetany-i-luka-110-g",
+      "external_id": "35066723",
+      "name": "Снек Tuc mini крекер со вкусом сметаны и лука 110 г",
+      "price_text": "Цена без скидки за 1 шт.119,00 ₽Цена со скидкой за 1 шт.109,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.109,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM1MDY2NzIzL29yaWdpbmFsLzEvMjAyNi0wNC0wMyUyMDEzJTNBMDUlM0ExMS4xODQwODQlMkIwMCUzQTAwLzM1MDY2NzIzXzEuanBn.jpg",
+      "card_text": "мало оценок\nСкидка\n-8%\nСнек Tuc mini крекер со вкусом сметаны и лука 110 г\n110 г\nЦена без скидки за 1 шт.\n119,00 ₽\nЦена со скидкой за 1 шт.\n109,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16108037-pechenie-yashkino-zatyazhnoe-s-klubnichnym-kremom-190-g-a751f8d",
+      "external_id": "16108037",
+      "name": "Печенье Яшкино затяжное с клубничным кремом 190 г",
+      "price_text": "Цена за 1 шт.67,90 ₽",
+      "old_price_text": "Цена за 1 шт.67,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MTA4MDM3L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDclM0E0OS42Mzg0OTclMkIwMCUzQTAwLzE2MTA4MDM3XzEuanBn.jpg",
+      "card_text": "4,5\n2\nПеченье Яшкино затяжное с клубничным кремом 190 г\n190 г\nЦена за 1 шт.\n67,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/47658-hlebtsy-kukuruzno-risovye-dr-korner-s-provanskimi-travami-100-g-5571adb",
+      "external_id": "47658",
+      "name": "Хлебцы кукурузно-рисовые Dr.Korner с прованскими травами...Без глютена",
+      "price_text": "Цена за 1 шт.135,00 ₽",
+      "old_price_text": "Цена за 1 шт.135,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3NjU4L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDElM0EzMy4zMTc3MjclMkIwMCUzQTAwLzQ3NjU4XzEuanBn.jpg",
+      "card_text": "4,9\n6\nBMPL 5% от 3 шт\nХлебцы кукурузно-рисовые Dr.Korner с прованскими травами...\nБез глютена\n100 г\nЦена за 1 шт.\n135,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/34780138-pechenie-delser-kreker-s-olivkovym-maslom-i-rozmarinom-250-g",
+      "external_id": "34780138",
+      "name": "Печенье Delser крекер с оливковым маслом и розмарином 250 г",
+      "price_text": "Цена без скидки за 1 шт.409,00 ₽Цена со скидкой за 1 шт.309,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.309,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0NzgwMTM4L29yaWdpbmFsLzEvMjAyNS0wNC0xMCUyMDE1JTNBMjklM0E1MS4yNDg4MDYlMkIwMCUzQTAwLzM0NzgwMTM4XzEuanBn.jpg",
+      "card_text": "мало оценок\nСкидка\n-24%\nПеченье Delser крекер с оливковым маслом и розмарином 250 г\n250 г\nЦена без скидки за 1 шт.\n409,00 ₽\nЦена со скидкой за 1 шт.\n309,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15296164-hlebtsy-pshenichnye-baker-house-ital-yanskie-s-rozmarinom-chesnokom-olivkovym-maslom-i-morskoy-sol-yu-250-g-dfe4326",
+      "external_id": "15296164",
+      "name": "Хлебцы пшеничные Baker House Итальянские с розмарином,...",
+      "price_text": "Цена за 1 шт.177,00 ₽",
+      "old_price_text": "Цена за 1 шт.177,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1Mjk2MTY0L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBMzklM0EwMS44NDc3OTElMkIwMCUzQTAwLzE1Mjk2MTY0XzEuanBn.jpg",
+      "card_text": "4,5\n1\nХлебцы пшеничные Baker House Итальянские с розмарином,...\n250 г\nЦена за 1 шт.\n177,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19727-kreker-tuc-s-sol-yu-100-g-d3ce5f2",
+      "external_id": "19727",
+      "name": "Крекер Tuc с солью 100 г",
+      "price_text": "Цена без скидки за 1 шт.103,00 ₽Цена со скидкой за 1 шт.89,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.89,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NzI3L29yaWdpbmFsLzEvMjAyNi0wMi0xMSUyMDEyJTNBMzMlM0EyNC41Mjg3MzIlMkIwMCUzQTAwLzE5NzI3XzEuanBn.jpg",
+      "card_text": "мало оценок\n1\nСкидка\n-13%\nКрекер Tuc с солью 100 г\n100 г\nЦена без скидки за 1 шт.\n103,00 ₽\nЦена со скидкой за 1 шт.\n89,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/66483-hlebtsy-pshenichnye-baker-house-ital-yanskie-s-semenami-podsolnechnika-olivkovym-maslom-i-morskoy-sol-yu-250-g-75403cb",
+      "external_id": "66483",
+      "name": "Хлебцы пшеничные Baker House Итальянские с семенами...",
+      "price_text": "Цена за 1 шт.177,00 ₽",
+      "old_price_text": "Цена за 1 шт.177,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY2NDgzL29yaWdpbmFsLzEvMjAyNC0wNC0wOVQxMyUzQTE0JTNBMjQuMDkzMTU5JTJCMDAlM0EwMC82NjQ4M18xLmpwZw==.jpg",
+      "card_text": "4,8\n6\nХлебцы пшеничные Baker House Итальянские с семенами...\n250 г\nЦена за 1 шт.\n177,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/112012-hlebtsy-rzhanye-schedrye-borodinskie-tonkie-170-g-0a10c9f",
+      "external_id": "112012",
+      "name": "Хлебцы ржаные Щедрые Бородинские тонкие 170 г",
+      "price_text": "Цена без скидки за 1 шт.127,00 ₽Цена со скидкой за 1 шт.109,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.109,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMjAxMi9vcmlnaW5hbC8xLzIwMjYtMDEtMjAlMjAxMCUzQTAyJTNBNTMuNDMwMzIzJTJCMDAlM0EwMC8xMTIwMTJfMS5qcGc=.jpg",
+      "card_text": "5\n1\nСкидка\n-14%\nХлебцы ржаные Щедрые Бородинские тонкие 170 г\n170 г\nЦена без скидки за 1 шт.\n127,00 ₽\nЦена со скидкой за 1 шт.\n109,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/272038-hlebtsy-rzhanye-croisette-tonkie-200-g-9789217",
+      "external_id": "272038",
+      "name": "Хлебцы ржаные Croisette тонкие 200 г",
+      "price_line": "209,00 ₽ за 200 г",
+      "composition": "Мука ржаная обдирная, отруби пшеничные, вода питьевая, мука пшеничная хлебопекарная второго сорта, мука из пшеницы спельта, соль морская, солод ржаной, дрожжи хлебопекарные.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Ржаное",
+        "Добавки": "Без добавок",
+        "Вес": "200.0 г",
+        "Структура": "Вафельная",
+        "Вид упаковки": "Бумажный пакет",
+        "Условия хранения": "При температуре от +5°С до +20°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Тонкие хлебцы на основе цельнозерновой муки с приятной едва уловимой кислинкой. С ними так легко создать завтрак во французском стиле с сыром и чашечкой кофе или перекусить с пользой на бегу. Легкость, элегантный вид и способность понравится даже гурману — отличительная черта этих хлебцев.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 401 - 500Вес, гр: 101 - 200Структура: ВафельнаяВкус: НатуральныйВид хлебцев: РжаныеВид упаковки: Бумажный пакетТип продукта: ХлебцыДобавки: Без добавокБренд: Круазетт",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Яна",
+          "date": "2025-07-27",
+          "text": "Офигенные! Очень вкусные!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Владислав",
+          "date": "2024-12-25",
+          "text": "Вкусные, рекомендую.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Галина",
+          "date": "2023-08-11",
+          "text": "Очень понравились хлебцы",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MjAzOC9vcmlnaW5hbC8xLzIwMjYtMDUtMDQlMjAxNiUzQTIzJTNBMDYuMTA1OTI0JTJCMDAlM0EwMC8yNzIwMzhfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлебцы, тарталетки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/39621905-hlebtsy-risovye-dr-korner-s-pesto-i-parmezanom-80-g",
+      "external_id": "39621905",
+      "name": "Хлебцы рисовые Dr.Korner с песто и пармезаном 80 г",
+      "price_line": "123,00 ₽ за 80 г",
+      "composition": "крупа рисовая: рис шлифованный, масло подсолнечное высокоолеиновое, приправа «Песто» (сыворотка молочная сухая, сырный порошок (сыр, сыворотка молочная сухая, эмульгирующая соль Е 339ii), соль, пряности и травы сушеные",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Рисовое",
+        "Добавки": "Травы",
+        "Вес": "80.0 г",
+        "Структура": "Воздушно-пористая",
+        "Вид упаковки": "Пластиковая обёртка",
+        "Условия хранения": "при температуре от -5°С до +25°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5NjIxOTA1L29yaWdpbmFsLzEvMjAyNi0wNC0yMyUyMDExJTNBMzglM0EyNy43NDQxNjclMkIwMCUzQTAwLzM5NjIxOTA1XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/47981-hlebtsy-rzhanye-schedrye-tonkie-170-g-6e8dafa",
+      "external_id": "47981",
+      "name": "Хлебцы ржаные Щедрые тонкие 170 г",
+      "price_line": "109,00 ₽ за 170 г",
+      "composition": "Мука ржаная хлебопекарная обдирная, вода питьевая, отруби пшеничные, соль, дрожжи хлебопекарные, солод ржаной, эмульгатор соевый лецитин.",
+      "general_info": {
+        "Сырье": "Ржаное",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Добавки": "Отруби",
+        "Вес": "170.0 г",
+        "Структура": "Вафельная",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Может содержать следы кунжута, молока.",
+        "Условия хранения": "При температуре от +13°С до +23°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Любимый ржаной вкус, приятная кислинка и тонкий хруст вот что сделало эти хлебцы самыми популярными. Всегда свежие, всегда хрустящие, они просто идеальны в сочетаниях с томатными, творожными и овощными соусами, а также сами по себе к кофе, чаю или кисломолочным продуктам.",
+      "collections_line": "В подборках Тип продукта: ХлебцыОсобенности: Без сахараВкус: НатуральныйВид хлебцев: РжаныеБренд: ЩедрыеВид упаковки: ПакетКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 101 - 200Структура: ВафельнаяДобавки: Отруби",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Нора",
+          "date": "2024-03-19",
+          "text": "Мои любимые хлебцы. Лусшее соотношение цена-качество",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Светлана",
+          "date": "2024-03-10",
+          "text": "Очень вкусные тонкие ржаные хлебцы, особенно рекомендую с творожным сыром,я остановится не могу,так вкусно,вмеру соли",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2024-01-04",
+          "text": "Отличный продукт для контроля калорий в питании. Вкусные хлебцы, качественные.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3OTgxL29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDE3JTNBMDMlM0EyMy4xNTI3MzElMkIwMCUzQTAwLzQ3OTgxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлебцы, тарталетки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1461772-kreker-yashkino-frantsuzskiy-hrustyaschiy-s-kunzhutom-185-g",
+      "external_id": "1461772",
+      "name": "Крекер Яшкино Французский хрустящий с кунжутом 185 г",
+      "price_line": "59,90 ₽ за 185 г",
+      "composition": "Мука пшеничная высший сорт, вода, жир кондитерский (рафинированные дезодорированные растительные масла в натуральном и модифицированном виде, в том числе соевое; эмульгаторы: моно и диглицериды жирных кислот,соевый лецитин; ароматизатор,краситель бета-каротин, антиокислители: аскорбиновая кислота, альфа- токоферол), сахар, крахмал кукурузный ,масло подсолнечное рафинированное дезодорированное, кокосовая стружка ( кокосовая стружка, диоксид серы(Е220)), сыворотка молочная сухая, кунжут жареный, разрыхлители (гидрокарбонат аммония,гидрокарбонат натрия), соль, регулятор кислотности: кислота лимонная,дрожжи хлебопекарные прессованные,антиокислитель пиросульфит натрия.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Пшеничное",
+        "Тип продукта": "Печенье",
+        "Вид печенья": "Крекер",
+        "Вес": "185.0 г",
+        "Начинка и добавки": "Кунжут",
+        "Вкус": "Натуральный",
+        "Вид упаковки": "Бумажный пакет",
+        "Примечание к составу": "Без ГМО.",
+        "Условия хранения": "При температуре от +15°С до + 21°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Французский - с неповторимым вкусом - хрустящий, рассыпчатый, посыпанный кокосовой стружкой и жареным кунжутом, что придает печенью оригинальную текстуру и незабываемый вкус.",
+      "collections_line": "В подборках Бренд: ЯшкиноВид упаковки: Бумажный пакетКалорийность на 100 гр, ккал: 401 - 500Вес, гр: 101 - 200Вкус: НатуральныйВид хлебцев: ПшеничныеТип продукта: Печенье",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2025-04-10",
+          "text": "Хороший крекер. Нейтральный вкус сочетается с другими продуктами.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2024-11-08",
+          "text": "Вкусный, но ломкий.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Разорвина",
+          "date": "2023-12-05",
+          "text": "Очень часто беру этот крекер - приятный и необычный вкус, можно как просто крекер есть так и что то на негт намазывать , как сладкое так и соленое так как вкус нейтральный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0NjE3NzIvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBNDAlM0ExNy4xODcyNTMlMkIwMCUzQTAwLzE0NjE3NzJfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлебцы, крекер"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24940933-hlebtsy-risovye-dr-korner-so-smetanoy-i-zelen-yu-80-g-64b7af9",
+      "external_id": "24940933",
+      "name": "Хлебцы рисовые Dr.Korner со сметаной и зеленью 80 г",
+      "price_line": "131,00 ₽ за 80 г",
+      "composition": "Крупа рисовая, масло подсолнечное высокоолеиновое, ароматизатор пищевой натуральный Сметана с зеленью (мальтодекстрин, соль, ароматические компоненты, сыворотка молочная сухая, сахар, лук, крахмал картофельный, сметана сублимационной сушки с массовой долей жира 74%, петрушка сушеная, чеснок сушеный, сыр сухой, регулятор кислотности: лимонная кислота, укроп сушеный, сухое молоко с массовой долей жира 25%), соль йодированная, эмульгатор: лецитин подсолнечный, антиокислитель: экстракт розмарина, сметана сухая с массовой долей жира 15%, петрушка сушеная.",
+      "general_info": {
+        "Сырье": "Рисовое",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Добавки": "Петрушка",
+        "Вес": "80.0 г",
+        "Структура": "Цельнозерновая",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковая обёртка",
+        "Условия хранения": "При температуре от -5С° до +25С°",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Цельнозерновые воздушные хлебцы Dr.Korner с насыщенными и популярными вкусами. Цельные злаки, без глютена, хрустящие и невероятно вкусные. Без консервантов, искусственных красителей или ароматизаторов. Это сенсация из риса и натуральных приправ, которая вам понравится!",
+      "collections_line": "В подборках Структура: ЦельнозерноваяВид хлебцев: РисовыеТип продукта: ХлебцыКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 51 - 100Добавки: ПетрушкаВкус: ПряныйБренд: Dr.KornerВид упаковки: Обёртка",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Анжела",
+          "date": "2025-01-19",
+          "text": "Вкусно, для перекуса когда хочется что то типо чипсов. Вкус приправы не такой яркий, но не плохо",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2025-01-14",
+          "text": "Очень вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ксюша",
+          "date": "2024-04-10",
+          "text": "Очень вкусные! На вкус как чипсы, а главное всего 30ккал в одном хлебце)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0OTQwOTMzL29yaWdpbmFsLzEvMjAyNi0wNC0yOCUyMDE4JTNBMjAlM0EzOC4yNDEzOTAlMkIwMCUzQTAwLzI0OTQwOTMzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлебцы, тарталетки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/73713-hlebtsy-kukuruzno-risovye-dr-korner-karamel-nye-90-g-a3c0823",
+      "external_id": "73713",
+      "name": "Хлебцы кукурузно-рисовые Dr.Korner карамельные 90 г",
+      "price_line": "117,00 ₽ за 90 г · Без глютена",
+      "composition": "Кукуруза лопающаяся желтая для приготовления попкорна, крупа кукурузная, крупа рисовая: рис шлифованный, фруктоза, ароматизатор натуральный Карамель, соль йодированная, подсластитель сукралоза, краситель: каротины, концентрированный свекольный сок.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Кукурузно-рисовое",
+        "Добавки": "Без добавок",
+        "Вес": "90.0 г",
+        "Структура": "Цельнозерновая",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "При температуре от -5°C до +25°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Хлебцы Dr. Korner хрустящие кукурузно-рисовые карамельные без глютена.",
+      "collections_line": "В подборках Вид упаковки: КартоннаяТип продукта: ХлебцыКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 51 - 100Добавки: Без добавокВид хлебцев: Кукурузно-рисовыеБренд: Dr.KornerОсобенности: Без глютенаСтруктура: ЦельнозерноваяВкус: Натуральный",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzczNzEzL29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDE1JTNBNTMlM0EwOC40NjE4MjElMkIwMCUzQTAwLzczNzEzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлебцы, тарталетки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/846786-hlebtsy-grechnevye-dr-korner-s-vitaminami-100-g-9ddbfcf",
+      "external_id": "846786",
+      "name": "Хлебцы гречневые Dr.Korner с витаминами 100 г",
+      "price_line": "123,00 ₽ за 100 г · Без глютена",
+      "composition": "Крупа гречневая ядрица, смесь витаминно-минеральная Колосок-1 (В1, В2, В6, РР, фолиевая кислота, железо).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Гречневое",
+        "Добавки": "Без добавок",
+        "Вес": "100.0 г",
+        "Структура": "Цельнозерновая",
+        "Вид упаковки": "Термоусадочная плёнка",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Хлебцы Dr.Korner Гречневые с витаминами 100 г это диетический безглютеновый продукт, приготовленный из цельных злаков (гречневая крупа) с добавлением витаминно-минерального комплекса. Он не только является полноценной альтернативой обычному хлебу, но и гораздо полезнее его. Благодаря особой технологии обработки зерна, в хлебцах сохраняются все важные витамины, микроэлементы и аминокислоты. В них нет дрожжей и других продуктов, вызывающих брожение. Большое содержание пищевых волокон (клетчатки) способствует очищению организма от токсинов, препятствует накоплению жира и набору веса, нормализует работу кишечника и пищеварительной системы.",
+      "collections_line": "В подборках Вид хлебцев: ГречневыеОсобенности: Без глютенаВес, гр: 51 - 100Добавки: Без добавокВкус: НатуральныйБренд: Dr.KornerВид упаковки: Плёнка термоусадочнаяТип продукта: ХлебцыКалорийность на 100 гр, ккал: 301 - 400Структура: Цельнозерновая",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Светлана",
+          "date": "2025-11-19",
+          "text": "Полезные. Очень уж крошатся",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Лариса",
+          "date": "2024-04-21",
+          "text": "Вкусные, хороший состав, беру на работу для перекуса, главное - знать меру!😁",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Светлана",
+          "date": "2024-03-10",
+          "text": "Очень вкусные хлебцы, рекомендую, особенно тем кто худеет! покупайте,не пожалеете!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg0Njc4Ni9vcmlnaW5hbC8xLzIwMjYtMDQtMjklMjAxNSUzQTUyJTNBMzUuMjg2NzM3JTJCMDAlM0EwMC84NDY3ODZfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлебцы, тарталетки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/26803618-hlebtsy-mul-tizernovye-dr-korner-sem-zlakov-100-g-54ebf89",
+      "external_id": "26803618",
+      "name": "Хлебцы мультизерновые Dr.Korner Семь злаков 100 г",
+      "price_line": "78,90 ₽ за 100 г",
+      "composition": "Пшеница, крупа гречневая ядрица, крупа рисовая, крупа пшенная, крупа кукурузная, крупа овсяная, крупа перловая.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Мультизерновое",
+        "Добавки": "Без добавок",
+        "Глазурь": "Без глазури",
+        "Вес": "100.0 г",
+        "Структура": "Воздушно-пористая",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Бумажный пакет",
+        "Условия хранения": "При температуре от -5°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "18 мес"
+      },
+      "description": "Хрустящие хлебцы Dr. Korner Семь злаков – отличный выбор для тех, кто ценит качество и пользу продукта. Содержат в себе богатство ценных компонентов зерен пшеницы, риса, овсяной, ячменной и кукурузной крупы, пшена и гречки. Цельнозерновые хлебцы станут отличным выбором для полезного завтрака или здорового перекуса. Можно использовать в качестве основы для бутербродов с творожным сыром, салатом и любым соусом. Подойдут как желающим снизить вес, так и тем, кто просто заботится о своем здоровье. Хлебцы содержат большое количество клетчатки, которая полезна для пищеварения. Имеют нежную текстуру и приятно хрустят. Хлебцы в удобной упаковке можно взять с собой на работу, учебу или на прогулку. Состав: пшеница, крупа гречневая ядрица, крупа рисовая, крупа пшенная, крупа кукурузная, крупа овсяная, крупа перловая. Хранить при относительной влажности воздуха не более 75% и температуре от -5 °С до +25 °С. Хлебцы Dr. Korner – продукт для сознательных людей, которые ценят высокое качество и заботятся о своем здоровье!",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 201 - 300Вес, гр: 51 - 100Структура: Воздушно-пористаяДобавки: Без добавокВкус: НатуральныйВид хлебцев: МультизерновыеБренд: Dr.KornerВид упаковки: Бумажный пакетТип продукта: Хлебцы",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Алексей",
+          "date": "2025-06-21",
+          "text": "Очень вкусные!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2ODAzNjE4L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA4JTNBNTYlM0EwMS43OTg2ODElMkIwMCUzQTAwLzI2ODAzNjE4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлебцы, тарталетки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/859486-hlebtsy-pshenichnye-wasa-tonkie-tsel-nozernovye-s-rozmarinom-i-morskoy-sol-yu-190-g",
+      "external_id": "859486",
+      "name": "Хлебцы пшеничные Wasa тонкие цельнозерновые с розмарином и морской солью 190 г",
+      "price_line": "239,00 ₽ за 190 г",
+      "composition": "мука пшеничная цельнозерновая, мука пшеничная, масло подсолнечное рафинированное, розмарин, вода, соль, соль морская, солодовый экстракт из ячменя, дрожжи, антиокислитель: экстракты розмарина. Может содержать следы молока и кунжута",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Пшеничное",
+        "Добавки": "Розмарин, Морская соль",
+        "Глазурь": "Без глазури",
+        "Вес": "190.0 г",
+        "Структура": "Цельнозерновая",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Примечание к составу": "Может содержать следы молока и кунжута.",
+        "Условия хранения": "При температуре от +4°С до +25°С",
+        "Срок хранения": "14 мес"
+      },
+      "description": "Хлебцы Wasa Delicate Crisp Rosemary &amp; Sea Salt (Тонкие Хрустящие Розмарин и Морская соль) – отличная основа для полезного и изысканного перекуса. Супертонкие хлебцы из пшеничной цельнозерновой муки с добавлением натурального экстракта розмарина и посыпкой из морской соли станут идеальным питательным и изысканным перекусом. Экстракт розмарина придаёт им пикантную остроту, что делает их вкусными как сами по себе, так и с разнообразными топингами: мясными деликатесами, сырами или свежими овощами. В пачке 2 индивидуальные упаковки по 95 г, которые удобно взять с собой.",
+      "collections_line": "В подборках Вкус: СолёныйВид хлебцев: ПшеничныеБренд: WasaТип продукта: ХлебцыКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 101 - 200Структура: ЦельнозерноваяДобавки: РозмаринВид упаковки: Картонная",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 11,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2025-06-04",
+          "text": "С кунжутом понравились больше, ооочень вкусные! Эти тоже неплохие, но розмарин даёт привкус , на любителя.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "АннА",
+          "date": "2025-01-11",
+          "text": "Очень вкусные, идеальное сочетание ингредиентов. Супер 👍 но кусаются )",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2024-04-13",
+          "text": "Ну очень вкусные, тонкие и хрустящие",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg1OTQ4Ni9vcmlnaW5hbC8xLzIwMjYtMDMtMDUlMjAwOSUzQTM5JTNBNTMuMTAzMDc3JTJCMDAlM0EwMC84NTk0ODZfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлебцы, тарталетки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/50056365-hlebtsy-rzhanye-wasa-original-tsel-nozernovye-205-g-647c715",
+      "external_id": "50056365",
+      "name": "Хлебцы ржаные Wasa Original цельнозерновые 205 г",
+      "price_line": "199,00 ₽ за 205 г",
+      "composition": "вода, мука ржаная цельнозерновая, мука ржаная, дрожжи, соль. Может содержать следы люпина, молока, горчицы, семян кунжута и сои",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Ржаное",
+        "Добавки": "Без добавок",
+        "Вес": "205.0 г",
+        "Структура": "Цельнозерновая",
+        "Вид упаковки": "Бумажный пакет",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "14 мес"
+      },
+      "description": "Ржаные цельнозерновые хлебцы Wasa Original (Оригинальные) с высоким содержанием клетчатки – вкусный продукт, идеальный для полезного и питательного перекуса или завтрака. У хлебцев простой и натуральный состав всего из четырёх ингредиентов: цельнозерновой ржаной муки, соли, воды и дрожжей. Их насыщенный ржаной вкус и хрустящая текстура гармонично сочетаются с различными ингредиентами. Хлебцы станут прекрасной альтернативой для полезного завтрака или перекуса как сами по себе, так и с разными топингами.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUwMDU2MzY1L29yaWdpbmFsLzEvMjAyNi0wMi0xNiUyMDA5JTNBMTklM0EwNS4wMjkwNjQlMkIwMCUzQTAwLzUwMDU2MzY1XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/270493-hlebtsy-rzhanye-wasa-tsel-nozernovye-s-pshenichnymi-otrubyami-kunzhutom-ovsyanymi-hlop-yami-230-g",
+      "external_id": "270493",
+      "name": "Хлебцы ржаные Wasa цельнозерновые с пшеничными отрубями-кунжутом-овсяными хлопьями 230 г",
+      "price_line": "219,00 ₽ за 230 г",
+      "composition": "мука ржаная цельнозерновая, отруби пшеничные, хлопья овсяные, семена кунжута, вода, зародыши пшеничные, соль. Может содержать следы молока",
+      "general_info": {
+        "Сырье": "Ржаное",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Добавки": "Кунжут, Отруби",
+        "Глазурь": "Без глазури",
+        "Вес": "230.0 г",
+        "Структура": "Вафельная",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Бумажный пакет",
+        "Примечание к составу": "Может содержать следы молока.",
+        "Условия хранения": "При температуре от +4°С до +25°С",
+        "Срок хранения": "14 мес"
+      },
+      "description": "Ржаные цельнозерновые хлебцы Wasa Fiber (Клетчатка) идеальны для полезного и питательного перекуса. Хлебцы с высоким содержанием клетчатки и низким содержанием жиров – прекрасная альтернатива для полезного завтрака или лёгкого перекуса. Посыпка из кунжута и овсяных хлопьев придаёт хлебцам оригинальный насыщенный вкус. В качестве дополнения можно использовать различные топинги. Лёгкая текстура и нежный вкус этих бездрожжевых хлебцев идеально сочетаются с различными ингредиентами, будь то сливочный сыр, фруктовый джем или мясные деликатесы.",
+      "collections_line": "В подборках Бренд: WasaКалорийность на 100 гр, ккал: 301 - 400Вкус: НатуральныйВид хлебцев: РжаныеВид упаковки: Бумажный пакетТип продукта: ХлебцыВес, гр: 201 - 300Структура: ВафельнаяДобавки: Кунжут",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 12,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2025-06-05",
+          "text": "Очень вкусные! Использую вместо хлеба и для бутербродов. Супер!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Шухрат",
+          "date": "2025-03-06",
+          "text": "Самые лучшие хлебцы. Беру очень часто именно эти Fiber и иногда беру original. От белого хлеба отказался.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Андрей",
+          "date": "2025-02-17",
+          "text": "Любимые хлебцы, посмотрите состав именно версии Fiber, просто отличный состав и вкусные Странно что такой простой состав, а аналоги найти из наших не получается, все не то.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MDQ5My9vcmlnaW5hbC8xLzIwMjYtMDMtMDUlMjAwOSUzQTM3JTNBNDguMTU3Nzg3JTJCMDAlM0EwMC8yNzA0OTNfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлебцы, тарталетки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/316774-hlebtsy-pshenichnye-wasa-tonkie-tsel-nozernovye-s-kunzhutom-i-morskoy-sol-yu-190-g",
+      "external_id": "316774",
+      "name": "Хлебцы пшеничные Wasa тонкие цельнозерновые с кунжутом и морской солью 190 г",
+      "price_line": "239,00 ₽ за 190 г",
+      "composition": "мука пшеничная цельнозерновая, мука пшеничная, семена кунжута, масло подсолнечное рафинированное, вода, соль морская, солодовый экстракт из ячменя, соль, дрожжи, антиокислитель: экстракты розмарина. Может содержать следы молока",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Пшеничное",
+        "Добавки": "Кунжут, Морская соль",
+        "Глазурь": "Без глазури",
+        "Вес": "190.0 г",
+        "Структура": "Цельнозерновая",
+        "Количество в упаковке": "2 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Примечание к составу": "Может содержать следы молока.",
+        "Условия хранения": "При температуре от +4°С до +25°С",
+        "Срок хранения": "14 мес"
+      },
+      "description": "Хлебцы Wasa Delicate Crisp Sesame &amp; Sea Salt (Тонкие Хрустящие Кунжут и Морская соль) – отличная основа для полезного и изысканного перекуса. Супертонкие хлебцы из пшеничной цельнозерновой муки с посыпкой из кунжута и морской соли станут идеальным питательным и изысканным перекусом. Семена кунжута обогащают хлебцы витаминами и полезными минералами, а также придают им пикантность, что делает хлебцы вкусными как сами по себе, так и с разнообразными топингами: мясными деликатесами, сырами или свежими овощами. В пачке 2 индивидуальные упаковки по 95 г, которые удобно взять с собой.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 401 - 500Структура: ЦельнозерноваяДобавки: КунжутВкус: СолёныйТип продукта: ХлебцыВес, гр: 101 - 200Вид хлебцев: ПшеничныеБренд: WasaВид упаковки: Картонная",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 11,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Мария",
+          "date": "2025-08-21",
+          "text": "Вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2025-06-05",
+          "text": "Хлебцы тоненькие, хрустящие и очень вкусные. С творожным сыром, да и просто так👍 Эти понравились больше, чем с розмарином.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Кристина",
+          "date": "2025-01-19",
+          "text": "Тонкие, вкусные, волшебные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxNjc3NC9vcmlnaW5hbC8xLzIwMjYtMDMtMDUlMjAwOSUzQTM4JTNBMDAuNTAxMDA4JTJCMDAlM0EwMC8zMTY3NzRfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлебцы, тарталетки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/21445363-hlebtsy-rzhanye-dr-korner-s-semenami-l-na-100-g-89b80a9",
+      "external_id": "21445363",
+      "name": "Хлебцы ржаные Dr.Korner с семенами льна 100 г",
+      "price_line": "144,00 ₽ за 100 г",
+      "composition": "Мука ржаная, соль поваренная пищевая йодированная, солод ржаной сухой, масло подсолнечное, семена льна масличного.",
+      "general_info": {
+        "Сырье": "Ржаное",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Добавки": "Семена льна",
+        "Вес": "100.0 г",
+        "Структура": "Воздушно-пористая",
+        "Количество в упаковке": "1 шт",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "9 мес"
+      },
+      "description": "Тонкие квадратные воздушные хлебцы Dr.Körner с насыщенным ржаным вкусом для тех, кто ищет альтернативу традиционному хлебу. Воздушная текстура с приятным характерным хрустом хлебцев. Квадратная форма хлебца идеальна в качестве основы под полезный бутерброд.",
+      "collections_line": "В подборках Тип продукта: ХлебцыДобавки: Семена льнаВид хлебцев: РжаныеКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 51 - 100Структура: Воздушно-пористаяВкус: ПряныйБренд: Dr.Korner",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxNDQ1MzYzL29yaWdpbmFsLzEvMjAyNS0wOS0xNiUyMDA2JTNBMDUlM0EwMS41OTA2MDYlMkIwMCUzQTAwLzIxNDQ1MzYzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлебцы, тарталетки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/655739-hlebtsy-pshenichnye-wasa-s-posypkoy-iz-zharenogo-kunzhuta-200-g",
+      "external_id": "655739",
+      "name": "Хлебцы пшеничные Wasa с посыпкой из жареного кунжута 200 г",
+      "price_line": "219,00 ₽ за 200 г",
+      "composition": "мука пшеничная, семена кунжута, вода, дрожжи, масло подсолнечное рафинированное, сахар, соль. Может содержать следы молока",
+      "general_info": {
+        "Сырье": "Пшеничное",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Добавки": "Кунжут",
+        "Вес": "200.0 г",
+        "Структура": "Цельнозерновая",
+        "Вид упаковки": "Пластиковая обёртка",
+        "Примечание к составу": "Может содержать следы молока. Высокое содержание клетчатки.",
+        "Аннотация к содержанию жиров": "Насыщенные жирные кислоты – 1,2 г",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "14 мес"
+      },
+      "description": "Пшеничные хлебцы Wasa Sesame (Кунжут) с высоким содержанием клетчатки – идеальный вариант для полезных и питательных завтраков и перекусов. Хрустящие хлебцы гармонично сочетаются с красной рыбой, мягкими и твёрдыми сырами, овощами, свежим салатом, а также вкусны сами по себе. У хлебцев простой и натуральный состав. Они посыпаны семенами жареного кунжута, которые придают им лёгкую пикантность и обогащают витаминами группы B и полезными минералами. Пшеничные хлебцы с кунжутом содержат сложные углеводы, утоляющие голод и заряжающие энергией надолго.",
+      "collections_line": "В подборках Добавки: КунжутВкус: СладкийВид упаковки: ОбёрткаТип продукта: ХлебцыВес, гр: 101 - 200Структура: ЦельнозерноваяВид хлебцев: ПшеничныеБренд: WasaКалорийность на 100 гр, ккал: 401 - 500",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Евгения",
+          "date": "2024-08-27",
+          "text": "Обожаю эти хлебцы, очень вкусные. Вместо хлеба с рикоттой, помидоркой и базиликом 🤌 Манифик!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY1NTczOS9vcmlnaW5hbC8xLzIwMjYtMDMtMDUlMjAwOSUzQTQwJTNBMDEuMjU4NDg5JTJCMDAlM0EwMC82NTU3MzlfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлебцы, тарталетки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/35066723-snek-tuc-mini-kreker-so-vkusom-smetany-i-luka-110-g",
+      "external_id": "35066723",
+      "name": "Снек Tuc mini крекер со вкусом сметаны и лука 110 г",
+      "price_line": "109,00 ₽ за 110 г",
+      "composition": "мука пшеничная, масло пальмовое, вода, сахар, комплексная пищевая добавка (сахар, соль, порошок лука, сыворотка сухая молочная, регуляторы кислотности (кислота лимонная, лактат кальция, кислота молочная, E262(ii)), сметана сухая, порошок петрушки, ароматизатор, усилитель вкуса и аромата (E635)), разрыхлители (гидрокарбонат аммония, гидрокарбонат натрия), соль, порошок яичный, регулятор кислотности (кислота лимонная), консервант (пиросульфит натрия)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Пшеничное",
+        "Тип продукта": "Печенье",
+        "Вид печенья": "Крекер",
+        "Вес": "110.0 г",
+        "Начинка и добавки": "Сметана, Лук",
+        "Вкус": "Лук, Сметана",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Флоу-пак",
+        "Примечание к составу": "может содержать злаки, содержащие глютен, и продукты их переработки.",
+        "Условия хранения": "при температуре не выше +25°С и относительной влажности воздуха не более 65%",
+        "Срок хранения": "275 сут"
+      },
+      "description": "TUC Мини тот самый соленый крекер с фирменной хрустающей текстурой в мини-формате. Крекер с нежным, мягким вкусом сметаны и яркими нотками зеленого лука выпекается, а не обжаривается. Благодаря этому ТУК остается хрустящим, но при этом тает во рту, раскрывая всю полноту вкуса! Крекер соленый TUC идеально подойдет для быстрого перекуса и поможет зарядиться энергией. Берите TUC крекеры как перекус в дорогу, в путешествие, в школу или хрустайте дома с любимым холодным напитком, чашкой бодрящего кофе или чая. Также крекеры ТУК это прекрасный снек для вечеринки, праздника или просмотра фильма. Наслаждайтесь любимым вкусом ТУК крекеров и разделите удовольствие с близкими! Крекеры с сыром сочетаются с лимонадами, соком, коктейлями и станут прекрасной альтернативой привычным снекам, сухарикам, печенью к чаю. Или приготовьте простые закуски с крекерами TUC &amp;mdash; с сыром, соусом, овощами! ЗасТУКайте веселье в МИНИ-формате!",
+      "collections_line": "В подборках Бренд: TucВес, гр: 101 - 200Вкус: СметанаВид хлебцев: ПшеничныеТип продукта: ПеченьеВид упаковки: Флоу-пакКалорийность на 100 гр, ккал: 401 - 500",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM1MDY2NzIzL29yaWdpbmFsLzEvMjAyNi0wNC0wMyUyMDEzJTNBMDUlM0ExMS4xODQwODQlMkIwMCUzQTAwLzM1MDY2NzIzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлебцы, крекер"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16108037-pechenie-yashkino-zatyazhnoe-s-klubnichnym-kremom-190-g-a751f8d",
+      "external_id": "16108037",
+      "name": "Печенье Яшкино затяжное с клубничным кремом 190 г",
+      "price_line": "64,90 ₽ за 190 г",
+      "composition": "Мука пшеничная, масла растительные, сахар, глюкозно-фруктозный сироп, сыворотка молочная сухая деминерализованная, разрыхлители: гидрокарбонат аммония, гидрокарбонат натрия; соль, эмульгаторы: соевый лецитин, моно- и диглицериды жирных кислот; ароматизаторы, антиокислители: пиросульфит натрия, аскорбиновая кислота, концентрат смеси токоферолов, красители: кармины, каротины; концентрированный клубничный сок, регулятор кислотности: лимонная кислота. Может содержать следы арахиса, орехов, яичных продуктов, диоксида серы.",
+      "general_info": {
+        "Сырье": "Пшеничное",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Печенье",
+        "Вид печенья": "Затяжное",
+        "Вес": "190.0 г",
+        "Начинка и добавки": "Клубника",
+        "Вкус": "Клубника",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +5°С до +23°C",
+        "Срок хранения": "2 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить в сухом прохладном месте",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Рассыпчатое затяжное печенье с нежной кремово-клубничной прослойкой.",
+      "collections_line": "В подборках Вид упаковки: ПакетТип продукта: ПеченьеБренд: ЯшкиноКалорийность на 100 гр, ккал: 401 - 500Вес, гр: 101 - 200Вкус: КлубникаВид хлебцев: Пшеничные",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2024-02-18",
+          "text": "Не вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2024-01-28",
+          "text": "Вкусное, не приторное",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MTA4MDM3L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDclM0E0OS42Mzg0OTclMkIwMCUzQTAwLzE2MTA4MDM3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлебцы, крекер"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/47658-hlebtsy-kukuruzno-risovye-dr-korner-s-provanskimi-travami-100-g-5571adb",
+      "external_id": "47658",
+      "name": "Хлебцы кукурузно-рисовые Dr.Korner с прованскими травами 100 г",
+      "price_line": "139,00 ₽ за 100 г · Без глютена",
+      "composition": "Кукуруза, крупа рисовая, пряности \"Прованские травы\", соль йодированная.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Кукурузно-рисовое",
+        "Добавки": "Травы",
+        "Вес": "100.0 г",
+        "Структура": "Цельнозерновая",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от -5°C до +25°C",
+        "Срок хранения": "18 мес"
+      },
+      "description": "Кукурузно-рисовые хлебцы с прованскими травами доставят истинное наслаждение приверженцам здорового питания и гурманам. Цельные злаки и натуральные ингредиенты помогают улучшить пищеварение и очистить организм. Изысканное сочетание кукурузы, риса и прованских трав придают хлебцам Dr.Korner необыкновенный вкус!",
+      "collections_line": "В подборках Вкус: СолёныйБренд: Dr.KornerОсобенности: Без глютенаВес, гр: 51 - 100Структура: ЦельнозерноваяВид хлебцев: Кукурузно-рисовыеВид упаковки: ПакетТип продукта: ХлебцыКалорийность на 100 гр, ккал: 201 - 300Добавки: Травы",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Анастасия",
+          "date": "2026-01-14",
+          "text": "Очень вкусные и ароматные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Екатерина",
+          "date": "2024-01-26",
+          "text": "Очень вкусный хлеб, можно с сыром. Но, кому как по вкусу придётся.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Светлана",
+          "date": "2023-12-18",
+          "text": "Однозначно рекомендую, одни из самых лучших.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3NjU4L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDElM0EzMy4zMTc3MjclMkIwMCUzQTAwLzQ3NjU4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлебцы, тарталетки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/34780138-pechenie-delser-kreker-s-olivkovym-maslom-i-rozmarinom-250-g",
+      "external_id": "34780138",
+      "name": "Печенье Delser крекер с оливковым маслом и розмарином 250 г",
+      "price_line": "309,00 ₽ за 250 г",
+      "composition": "пшеничная мука высший сорт, оливковое масло нерафинированное высшего качества (10, 4%), соль, розмарин (1, 1%), регулятор кислотности: гидрокарбонат натрия;солодовая ячменная мука, солодовый экстракт (пшеница и ячмень), пивные дрожжи",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Пшеничное",
+        "Тип продукта": "Печенье",
+        "Вид печенья": "Крекер",
+        "Вес": "250.0 г",
+        "Начинка и добавки": "Розмарин",
+        "Вкус": "Натуральный",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре от +5°С до +25°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: ПакетВкус: НатуральныйВес, гр: 201 - 300Вид хлебцев: ПшеничныеТип продукта: ПеченьеБренд: Delser",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0NzgwMTM4L29yaWdpbmFsLzEvMjAyNS0wNC0xMCUyMDE1JTNBMjklM0E1MS4yNDg4MDYlMkIwMCUzQTAwLzM0NzgwMTM4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлебцы, крекер"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15296164-hlebtsy-pshenichnye-baker-house-ital-yanskie-s-rozmarinom-chesnokom-olivkovym-maslom-i-morskoy-sol-yu-250-g-dfe4326",
+      "external_id": "15296164",
+      "name": "Хлебцы пшеничные Baker House Итальянские с розмарином, чесноком, оливковым маслом и морской солью 250 г",
+      "price_line": "179,00 ₽ за 250 г",
+      "composition": "Мука пшеничная высшего сорта, вода, розмарин, масло оливковое, масло подсолнечное, морская соль, дрожжи хлебопекарные, сахар, сушеный чеснок.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Пшеничное",
+        "Добавки": "Розмарин, Чеснок",
+        "Вес": "250.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +16°C до +21°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "4 мес"
+      },
+      "description": "Итальянские хлебцы с семенами подсолнечника. Согласно классической итальянской рецептуре хлебцы Baker House выпекаются из дрожжевого теста в специальной печи туннельного типа на открытом огне.",
+      "collections_line": "В подборках Добавки: РозмаринВкус: СолёныйВид хлебцев: ПшеничныеБренд: Baker HouseВид упаковки: ПакетТип продукта: ХлебцыВес, гр: 201 - 300Калорийность на 100 гр, ккал: 301 - 400",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 1,
+        "best_rating": 3,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Снежана",
+          "date": "2024-05-18",
+          "text": "Для закусок неплохо, но как галеты могут стоить чуть не по цене креветок, я никогда не пойму",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1Mjk2MTY0L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBMzklM0EwMS44NDc3OTElMkIwMCUzQTAwLzE1Mjk2MTY0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлебцы, тарталетки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19727-kreker-tuc-s-sol-yu-100-g-d3ce5f2",
+      "external_id": "19727",
+      "name": "Крекер Tuc с солью 100 г",
+      "price_line": "79,99 ₽ за 100 г",
+      "composition": "мука пшеничная, масла растительные, вода, сироп глюкозно-фруктозный, разрыхлители (карбонат аммония, гидрокарбонат натрия), соль, продукт яичный, консервант (пиросульфит натрия)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Пшеничное",
+        "Тип продукта": "Печенье",
+        "Вид печенья": "Крекер",
+        "Вес": "100.0 г",
+        "Начинка и добавки": "Соль",
+        "Вкус": "Натуральный",
+        "Вид упаковки": "Флоу-пак",
+        "Условия хранения": "при температуре не выше +25°С и относительной влажности воздуха не более 65%",
+        "Срок хранения": "275 сут"
+      },
+      "description": "Крекеры Tuc с солью — это снеки с уникальной хрустающей текстурой и ярким оригинальным вкусом, который хорош как раз своей лаконичностью! Крекеры Tuc изготавливаются по оригинальному рецепту: они выпекаются, а не обжариваются, поэтому так нежно хрустят, тают во рту и раскрывают свой вкус плавно, но ярко! Соленый крекер Tuc — это отличный вариант перекуса на учебу, работу или в дорогу. Крекер в компактной упаковке не занимает много места, поэтому его можно взять с собой куда угодно, или с удовольствием похрустеть им дома за просмотром любимого сериала. Крекер с солью Tuc — удачная альтернатива печенью, чипсам или выпечке: они сочетаются с соком, газированными напитками, водой, подходят к чаю или кофе. А если проявить немного кулинарной фантазии и добавить к этим крекерам немного соуса, паштета, зелени, кусочек сыра или ветчины — из них получатся отличные мини-закуски, которыми можно удивить друзей на вечеринке. Ищете вкусный, легкий и быстрый перекус для себя и близких? Тогда крекеры Tuc с солью — именно то, что вам нужно! Попробуй Tuc — расхрусти веселье!",
+      "collections_line": "В подборках Вкус: НатуральныйВид упаковки: Флоу-пакКалорийность на 100 гр, ккал: 401 - 500Вид хлебцев: ПшеничныеТип продукта: ПеченьеБренд: TucВес, гр: 51 - 100",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Алла",
+          "date": "2024-10-10",
+          "text": "Вкусное! Пожалуй из этой линейки крекеров, буду покупать только этот и еще со сметаной и луком, и со вкусом краба.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NzI3L29yaWdpbmFsLzEvMjAyNi0wMi0xMSUyMDEyJTNBMzMlM0EyNC41Mjg3MzIlMkIwMCUzQTAwLzE5NzI3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлебцы, крекер"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/66483-hlebtsy-pshenichnye-baker-house-ital-yanskie-s-semenami-podsolnechnika-olivkovym-maslom-i-morskoy-sol-yu-250-g-75403cb",
+      "external_id": "66483",
+      "name": "Хлебцы пшеничные Baker House Итальянские с семенами подсолнечника оливковым маслом и морской солью 250 г",
+      "price_line": "179,00 ₽ за 250 г",
+      "composition": "Мука пшеничная высший сорт, вода, семена подсолнечника, масло оливковое, масло подсолнечное, морская соль, дрожжи хлебопекарные, сахар, семена кунжута.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Пшеничное",
+        "Добавки": "Семена подсолнечника",
+        "Вес": "250.0 г",
+        "Структура": "Цельнозерновая",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +16°C до +21°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "4 мес"
+      },
+      "description": "Итальянские хлебцы с семенами подсолнечника. Согласно классической итальянской рецептуре хлебцы Baker House выпекаются из дрожжевого теста в специальной печи туннельного типа на открытом огне. При производстве продукта используются только натуральные ингредиенты, в том числе отборные семена тыквы, подсолнечника и кунжута. Хлебцы Baker House богаты кальцием, йодом и железом, содержат витамины группы A, D и E, растительные жиры и полиненасыщенные жирные кислоты. Кроме того, хлебцы с отрубями и черным кунжутом положительно влияют на организм человека, выводят холестерин, токсины, соединения тяжелых металлов, нормализуют уровень сахара, а также весьма полезны для тех, кто старается похудеть. Итальянские хлебцы Baker House прекрасно подойдут к супам, бульонам, салатам, паштетам и т.д., а также в качестве самостоятельной вкусной и полезной закуски.",
+      "collections_line": "В подборках Бренд: Baker HouseВид упаковки: ПакетТип продукта: ХлебцыКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 201 - 300Добавки: Семена подсолнечникаВкус: СолёныйВид хлебцев: ПшеничныеСтруктура: Цельнозерновая",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY2NDgzL29yaWdpbmFsLzEvMjAyNC0wNC0wOVQxMyUzQTE0JTNBMjQuMDkzMTU5JTJCMDAlM0EwMC82NjQ4M18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлебцы, тарталетки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/112012-hlebtsy-rzhanye-schedrye-borodinskie-tonkie-170-g-0a10c9f",
+      "external_id": "112012",
+      "name": "Хлебцы ржаные Щедрые Бородинские тонкие 170 г",
+      "price_line": "109,00 ₽ за 170 г",
+      "composition": "Мука ржаная хлебопекарная обдирная, мука пшеничная хлебопекарная второго сорта, солод ржаной, отруби пшеничные, вода питьевая, сахар, кориандр, дрожжи хлебопекарные, соль, эмульгатор соевый лецитин.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Ржаное",
+        "Добавки": "Без добавок",
+        "Вес": "170.0 г",
+        "Структура": "Вафельная",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре +18(±5)°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Хрустящие выпечные хлебцы со сладковатой солодовой нотой и кориандровым послевкусием - новая тонкая классика, которая вам точно понравится. Такие хлебцы идеальны для замены хлеба и сами по себе в качестве основы для бутербродов и дополнения к первым и вторым блюдам.",
+      "collections_line": "В подборках Вид хлебцев: РжаныеБренд: ЩедрыеВид упаковки: ПакетКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 101 - 200Вкус: НатуральныйТип продукта: ХлебцыСтруктура: ВафельнаяДобавки: Без добавок",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMjAxMi9vcmlnaW5hbC8xLzIwMjYtMDEtMjAlMjAxMCUzQTAyJTNBNTMuNDMwMzIzJTJCMDAlM0EwMC8xMTIwMTJfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Хлеб, хлебцы, выпечка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Хлебцы, тарталетки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

@@ -15,3 +15,5 @@
 [2026-05-04T12:21:25.901901+00:00] run=4 exit_code=1
 [2026-05-04T12:21:25.907460+00:00] restart 4/300 after 45s
 [2026-05-04T12:22:10.908656+00:00] run=5 restart=4 runner=C:\github\0. Main\SmartFood\Korotko\fetch_all.py
+[2026-05-04T20:48:11.606706+00:00] run=5 exit_code=0
+[2026-05-04T20:48:11.623709+00:00] korotko catalog complete: C:\github\0. Main\SmartFood\Korotko\catalog.json

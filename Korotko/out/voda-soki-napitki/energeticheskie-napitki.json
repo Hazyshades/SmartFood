@@ -1,0 +1,977 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/energeticheskie-napitki",
+    "fetched_at": "2026-05-04T14:30:14.317674+00:00"
+  },
+  "section": {
+    "slug": "voda-soki-napitki",
+    "name": "Вода, соки, напитки"
+  },
+  "category": {
+    "slug": "energeticheskie-napitki",
+    "name": "Энергетические напитки",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Вода, соки, напитки",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Энергетические напитки"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/50774047-energeticheskiy-napitok-volt-energy-pomelo-i-myata-450-ml",
+      "external_id": "50774047",
+      "name": "Энергетический напиток Volt Energy Помело и мята 450 мл",
+      "price_text": "Цена без скидки за 1 шт.111,00 ₽Цена со скидкой за 1 шт.92,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.92,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x-blur/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUwNzc0MDQ3L29yaWdpbmFsLzEvMjAyNi0wNC0yNCUyMDE1JTNBMTYlM0EzMi4yMDYyMjAlMkIwMCUzQTAwLzUwNzc0MDQ3XzEuanBn.avif",
+      "card_text": "Скидка\n-16%\nЭнергетический напиток Volt Energy Помело и мята 450 мл\n450 мл\nЦена без скидки за 1 шт.\n111,00 ₽\nЦена со скидкой за 1 шт.\n92,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/50923655-energeticheskiy-napitok-volt-energy-sakura-i-persik-gazirovannyy-450-ml",
+      "external_id": "50923655",
+      "name": "Энергетический напиток Volt Energy сакура и персик...",
+      "price_text": "Цена без скидки за 1 шт.111,00 ₽Цена со скидкой за 1 шт.92,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.92,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x-blur/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUwOTIzNjU1L29yaWdpbmFsLzEvMjAyNi0wNC0yNCUyMDE1JTNBMTYlM0EyNS40Njc2NjklMkIwMCUzQTAwLzUwOTIzNjU1XzEuanBn.avif",
+      "card_text": "Скидка\n-16%\nЭнергетический напиток Volt Energy сакура и персик...\n450 мл\nЦена без скидки за 1 шт.\n111,00 ₽\nЦена со скидкой за 1 шт.\n92,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/258403-energeticheskiy-napitok-burn-original-nyy-gazirovannyy-449-ml-75fed67",
+      "external_id": "258403",
+      "name": "Энергетический напиток Burn Оригинальный газированный 449 мл",
+      "price_text": "Цена без скидки за 1 шт.155,00 ₽Цена со скидкой за 1 шт.129,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x-blur/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1ODQwMy9vcmlnaW5hbC8xLzIwMjYtMDQtMTclMjAxNCUzQTQyJTNBNTcuMDk4NDc4JTJCMDAlM0EwMC8yNTg0MDNfMS5qcGc=.avif",
+      "card_text": "мало оценок\nСкидка\n-17%\nЭнергетический напиток Burn Оригинальный газированный 449 мл\n449 мл\nЦена без скидки за 1 шт.\n155,00 ₽\nЦена со скидкой за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/36539195-energeticheskiy-napitok-burn-guava-gazirovannyy-449-ml-60cbf0e",
+      "external_id": "36539195",
+      "name": "Энергетический напиток Burn гуава газированный 449 мл",
+      "price_text": "Цена без скидки за 1 шт.155,00 ₽Цена со скидкой за 1 шт.119,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.119,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x-blur/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2NTM5MTk1L29yaWdpbmFsLzEvMjAyNS0xMC0zMCUyMDE0JTNBNDUlM0EzNS4yMDcyNDglMkIwMCUzQTAwLzM2NTM5MTk1XzEuanBn.avif",
+      "card_text": "Скидка\n-23%\nЭнергетический напиток Burn гуава газированный 449 мл\n449 мл\nЦена без скидки за 1 шт.\n155,00 ₽\nЦена со скидкой за 1 шт.\n119,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24159913-energeticheskiy-napitok-volt-energy-gazirovannyy-450-ml",
+      "external_id": "24159913",
+      "name": "Энергетический напиток Volt Energy газированный 450 мл",
+      "price_text": "Цена без скидки за 1 шт.111,00 ₽Цена со скидкой за 1 шт.92,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.92,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x-blur/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MTU5OTEzL29yaWdpbmFsLzEvMjAyNS0wMi0xNyUyMDA4JTNBNDAlM0EyMy43NDc5MjElMkIwMCUzQTAwLzI0MTU5OTEzXzEuanBn.avif",
+      "card_text": "мало оценок\n2\nСкидка\n-16%\nЭнергетический напиток Volt Energy газированный 450 мл\n450 мл\nЦена без скидки за 1 шт.\n111,00 ₽\nЦена со скидкой за 1 шт.\n92,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/23268932-energeticheskiy-napitok-volt-energy-golubika-granat-gazirovannyy-450-ml",
+      "external_id": "23268932",
+      "name": "Энергетический напиток Volt Energy голубика-гранат...",
+      "price_text": "Цена без скидки за 1 шт.111,00 ₽Цена со скидкой за 1 шт.92,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.92,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x-blur/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzMjY4OTMyL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNSUzQTI5JTNBMzYuNDM0MTM5JTJCMDAlM0EwMC8yMzI2ODkzMl8xLmpwZw==.avif",
+      "card_text": "5\n2\nСкидка\n-16%\nЭнергетический напиток Volt Energy голубика-гранат...\n450 мл\nЦена без скидки за 1 шт.\n111,00 ₽\nЦена со скидкой за 1 шт.\n92,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16942854-energeticheskiy-napitok-burn-zero-persik-mango-bez-sahara-gazirovannyy-449-ml-851c913",
+      "external_id": "16942854",
+      "name": "Энергетический напиток Burn Zero персик-манго без сахара...Без сахара",
+      "price_text": "Цена без скидки за 1 шт.155,00 ₽Цена со скидкой за 1 шт.119,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.119,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x-blur/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2OTQyODU0L29yaWdpbmFsLzEvMjAyNi0wNC0yMSUyMDE1JTNBMjklM0EyOC4wOTYyMzYlMkIwMCUzQTAwLzE2OTQyODU0XzEuanBn.avif",
+      "card_text": "5\n3\nСкидка\n-23%\nЭнергетический напиток Burn Zero персик-манго без сахара...\nБез сахара\n449 мл\nЦена без скидки за 1 шт.\n155,00 ₽\nЦена со скидкой за 1 шт.\n119,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/47084308-energeticheskiy-napitok-burn-tsitrusovaya-energiya-gazirovannyy-449-ml",
+      "external_id": "47084308",
+      "name": "Энергетический напиток Burn Цитрусовая энергия газированный...Без сахара",
+      "price_text": "Цена без скидки за 1 шт.155,00 ₽Цена со скидкой за 1 шт.119,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.119,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x-blur/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3MDg0MzA4L29yaWdpbmFsLzEvMjAyNS0xMC0zMCUyMDE4JTNBMDMlM0EzOC4xMDY3NjUlMkIwMCUzQTAwLzQ3MDg0MzA4XzEuanBn.avif",
+      "card_text": "Скидка\n-23%\nЭнергетический напиток Burn Цитрусовая энергия газированный...\nБез сахара\n449 мл\nЦена без скидки за 1 шт.\n155,00 ₽\nЦена со скидкой за 1 шт.\n119,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/46430562-energeticheskiy-napitok-burn-apel-sinovyy-miks-sil-nogazirovannyy-449-ml",
+      "external_id": "46430562",
+      "name": "Энергетический напиток Burn Апельсиновый микс...",
+      "price_text": "Цена без скидки за 1 шт.155,00 ₽Цена со скидкой за 1 шт.119,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.119,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x-blur/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2NDMwNTYyL29yaWdpbmFsLzEvMjAyNi0wNC0xNyUyMDE0JTNBNDQlM0ExMC43ODk2MTclMkIwMCUzQTAwLzQ2NDMwNTYyXzEuanBn.avif",
+      "card_text": "Скидка\n-23%\nЭнергетический напиток Burn Апельсиновый микс...\n449 мл\nЦена без скидки за 1 шт.\n155,00 ₽\nЦена со скидкой за 1 шт.\n119,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19691131-energeticheskiy-napitok-burn-gold-rush-gazirovannyy-449-ml-f608c72",
+      "external_id": "19691131",
+      "name": "Энергетический напиток Burn Gold Rush газированный 449 мл",
+      "price_text": "Цена без скидки за 1 шт.155,00 ₽Цена со скидкой за 1 шт.119,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.119,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x-blur/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NjkxMTMxL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNTIlM0EwNC45Mzg1NjglMkIwMCUzQTAwLzE5NjkxMTMxXzEuanBn.avif",
+      "card_text": "Скидка\n-23%\nЭнергетический напиток Burn Gold Rush газированный 449 мл\n449 мл\nЦена без скидки за 1 шт.\n155,00 ₽\nЦена со скидкой за 1 шт.\n119,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/46270582-energeticheskiy-napitok-gorilla-green-boost-toniziruyuschiy-gazirovannyy-450-ml",
+      "external_id": "46270582",
+      "name": "Энергетический напиток Gorilla Green Boost тонизирующий...",
+      "price_text": "Цена за 1 шт.94,90 ₽",
+      "old_price_text": "Цена за 1 шт.94,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x-blur/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2MjcwNTgyL29yaWdpbmFsLzEvMjAyNi0wNC0yNCUyMDExJTNBMTAlM0ExMC4zNDIzNDklMkIwMCUzQTAwLzQ2MjcwNTgyXzEuanBn.avif",
+      "card_text": "Энергетический напиток Gorilla Green Boost тонизирующий...\n450 мл\nЦена за 1 шт.\n94,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/23890058-energeticheskiy-napitok-volt-energy-mango-laym-gazirovannyy-450-ml-233df7f",
+      "external_id": "23890058",
+      "name": "Энергетический напиток Volt Energy манго-лайм газированный...",
+      "price_text": "Цена без скидки за 1 шт.111,00 ₽Цена со скидкой за 1 шт.92,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.92,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x-blur/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzODkwMDU4L29yaWdpbmFsLzEvMjAyNC0wNC0yN1QxNiUzQTU2JTNBMDUuNDk4MTM3JTJCMDAlM0EwMC8yMzg5MDA1OF8xLmpwZw==.avif",
+      "card_text": "4,7\n2\nСкидка\n-16%\nЭнергетический напиток Volt Energy манго-лайм газированный...\n450 мл\nЦена без скидки за 1 шт.\n111,00 ₽\nЦена со скидкой за 1 шт.\n92,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/258399-energeticheskiy-napitok-burn-yabloko-kivi-gazirovannnyy-449-ml-8ce4cd3",
+      "external_id": "258399",
+      "name": "Энергетический напиток Burn яблоко-киви газированнный 449 мл",
+      "price_text": "Цена без скидки за 1 шт.155,00 ₽Цена со скидкой за 1 шт.119,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.119,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x-blur/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1ODM5OS9vcmlnaW5hbC8xLzIwMjYtMDQtMTclMjAxNCUzQTQyJTNBNDkuMDMxMTUzJTJCMDAlM0EwMC8yNTgzOTlfMS5qcGc=.avif",
+      "card_text": "Скидка\n-23%\nЭнергетический напиток Burn яблоко-киви газированнный 449 мл\n449 мл\nЦена без скидки за 1 шт.\n155,00 ₽\nЦена со скидкой за 1 шт.\n119,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/137279-energeticheskiy-napitok-adrenaline-rush-gazirovannyy-449-ml-27b6237",
+      "external_id": "137279",
+      "name": "Энергетический напиток Adrenaline Rush газированный 449 мл",
+      "price_text": "Цена без скидки за 1 шт.149,00 ₽Цена со скидкой за 1 шт.139,99 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.139,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x-blur/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNzI3OS9vcmlnaW5hbC8xLzIwMjYtMDQtMjQlMjAxMSUzQTA5JTNBMzIuOTE0NDcxJTJCMDAlM0EwMC8xMzcyNzlfMS5qcGc=.avif",
+      "card_text": "4,6\n4\nСкидка\n-6%\nЭнергетический напиток Adrenaline Rush газированный 449 мл\n449 мл\nЦена без скидки за 1 шт.\n149,00 ₽\nЦена со скидкой за 1 шт.\n139,99 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/137277-energeticheskiy-napitok-adrenaline-vitamin-power-so-vkusom-apel-sina-gazirovannyy-449-ml-6b8393c",
+      "external_id": "137277",
+      "name": "Энергетический напиток Adrenaline Vitamin Power со вкусом...",
+      "price_text": "Цена без скидки за 1 шт.132,00 ₽Цена со скидкой за 1 шт.119,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.119,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x-blur/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNzI3Ny9vcmlnaW5hbC8xLzIwMjYtMDQtMjglMjAxOCUzQTI2JTNBNTIuNDgzNDYyJTJCMDAlM0EwMC8xMzcyNzdfMS5qcGc=.avif",
+      "card_text": "4,1\n5\nСкидка\n-10%\nЭнергетический напиток Adrenaline Vitamin Power со вкусом...\n449 мл\nЦена без скидки за 1 шт.\n132,00 ₽\nЦена со скидкой за 1 шт.\n119,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/60008-energeticheskiy-napitok-adrenaline-rush-gazirovannyy-250-ml-7f6c0c7",
+      "external_id": "60008",
+      "name": "Энергетический напиток Adrenaline Rush газированный 250 мл",
+      "price_text": "Цена за 1 шт.105,00 ₽",
+      "old_price_text": "Цена за 1 шт.105,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x-blur/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzYwMDA4L29yaWdpbmFsLzEvMjAyNi0wNC0yNCUyMDExJTNBMDklM0E1MS41NTU4MTUlMkIwMCUzQTAwLzYwMDA4XzEuanBn.avif",
+      "card_text": "4,8\n4\nЭнергетический напиток Adrenaline Rush газированный 250 мл\n250 мл\nЦена за 1 шт.\n105,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/47422098-energeticheskiy-napitok-bombbar-toniziruyuschiy-l-karnitin-gazirovannyy-guarana-laym-myata-450-ml",
+      "external_id": "47422098",
+      "name": "Энергетический напиток BombBar тонизирующий L-Карнитин...Без сахара",
+      "price_text": "Цена без скидки за 1 шт.202,00 ₽Цена со скидкой за 1 шт.169,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.169,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-blur/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3NDIyMDk4L29yaWdpbmFsLzEvMjAyNi0wNC0yNCUyMDA4JTNBMjYlM0EyMi45NTkxMTclMkIwMCUzQTAwLzQ3NDIyMDk4XzEuanBn.jpg",
+      "card_text": "Скидка\n-16%\nЭнергетический напиток BombBar тонизирующий L-Карнитин...\nБез сахара\n450 мл\nЦена без скидки за 1 шт.\n202,00 ₽\nЦена со скидкой за 1 шт.\n169,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15149654-energeticheskiy-napitok-gorilla-pure-energy-gazirovannyy-450-ml-d7be229",
+      "external_id": "15149654",
+      "name": "Энергетический напиток Gorilla Pure Energy газированный 450...",
+      "price_text": "Цена без скидки за 1 шт.122,00 ₽Цена со скидкой за 1 шт.99,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.99,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-blur/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MTQ5NjU0L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDglM0E0Ny44MDI3NzMlMkIwMCUzQTAwLzE1MTQ5NjU0XzEuanBn.jpg",
+      "card_text": "мало оценок\n1\nСкидка\n-18%\nЭнергетический напиток Gorilla Pure Energy газированный 450...\n450 мл\nЦена без скидки за 1 шт.\n122,00 ₽\nЦена со скидкой за 1 шт.\n99,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15654737-energeticheskiy-napitok-adrenaline-rush-igrovaya-energiya-mango-gazirovannyy-449-ml-3bac9a8",
+      "external_id": "15654737",
+      "name": "Энергетический напиток Adrenaline Rush Игровая энергия...",
+      "price_text": "Цена без скидки за 1 шт.132,00 ₽Цена со скидкой за 1 шт.119,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.119,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-blur/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NjU0NzM3L29yaWdpbmFsLzEvMjAyNS0xMC0wMiUyMDA5JTNBNDElM0ExNS4yNjczOTglMkIwMCUzQTAwLzE1NjU0NzM3XzEuanBn.jpg",
+      "card_text": "Скидка\n-10%\nЭнергетический напиток Adrenaline Rush Игровая энергия...\n449 мл\nЦена без скидки за 1 шт.\n132,00 ₽\nЦена со скидкой за 1 шт.\n119,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/62317-energeticheskiy-napitok-red-bull-gazirovannyy-355-ml-3d8f841",
+      "external_id": "62317",
+      "name": "Энергетический напиток Red Bull газированный 355 мл",
+      "price_text": "Цена без скидки за 1 шт.228,00 ₽Цена со скидкой за 1 шт.169,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.169,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-blur/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzYyMzE3L29yaWdpbmFsLzEvMjAyNi0wNC0yMSUyMDIwJTNBMDMlM0E1MS43MDgzNzElMkIwMCUzQTAwLzYyMzE3XzEuanBn.jpg",
+      "card_text": "Скидка\n-25%\nЭнергетический напиток Red Bull газированный 355 мл\n355 мл\nЦена без скидки за 1 шт.\n228,00 ₽\nЦена со скидкой за 1 шт.\n169,90 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/50774047-energeticheskiy-napitok-volt-energy-pomelo-i-myata-450-ml",
+      "external_id": "50774047",
+      "name": "Ничего не нашлось",
+      "price_line": null,
+      "composition": null,
+      "general_info": {},
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-210-210/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUwNzc0MDQ3L29yaWdpbmFsLzEvMjAyNi0wNC0yNCUyMDE1JTNBMTYlM0EzMi4yMDYyMjAlMkIwMCUzQTAwLzUwNzc0MDQ3XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/50923655-energeticheskiy-napitok-volt-energy-sakura-i-persik-gazirovannyy-450-ml",
+      "external_id": "50923655",
+      "name": "Ничего не нашлось",
+      "price_line": null,
+      "composition": null,
+      "general_info": {},
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-210-210/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUwOTIzNjU1L29yaWdpbmFsLzEvMjAyNi0wNC0yNCUyMDE1JTNBMTYlM0EyNS40Njc2NjklMkIwMCUzQTAwLzUwOTIzNjU1XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/258403-energeticheskiy-napitok-burn-original-nyy-gazirovannyy-449-ml-75fed67",
+      "external_id": "258403",
+      "name": null,
+      "price_line": null,
+      "composition": null,
+      "general_info": {},
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-210-210/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1ODQwMy9vcmlnaW5hbC8xLzIwMjYtMDQtMTclMjAxNCUzQTQyJTNBNTcuMDk4NDc4JTJCMDAlM0EwMC8yNTg0MDNfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Энергетические напитки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/36539195-energeticheskiy-napitok-burn-guava-gazirovannyy-449-ml-60cbf0e",
+      "external_id": "36539195",
+      "name": null,
+      "price_line": null,
+      "composition": null,
+      "general_info": {},
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-210-210/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2NTM5MTk1L29yaWdpbmFsLzEvMjAyNS0xMC0zMCUyMDE0JTNBNDUlM0EzNS4yMDcyNDglMkIwMCUzQTAwLzM2NTM5MTk1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Энергетические напитки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24159913-energeticheskiy-napitok-volt-energy-gazirovannyy-450-ml",
+      "external_id": "24159913",
+      "name": null,
+      "price_line": null,
+      "composition": null,
+      "general_info": {},
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-210-210/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MTU5OTEzL29yaWdpbmFsLzEvMjAyNS0wMi0xNyUyMDA4JTNBNDAlM0EyMy43NDc5MjElMkIwMCUzQTAwLzI0MTU5OTEzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Энергетические напитки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/23268932-energeticheskiy-napitok-volt-energy-golubika-granat-gazirovannyy-450-ml",
+      "external_id": "23268932",
+      "name": "Ничего не нашлось",
+      "price_line": null,
+      "composition": null,
+      "general_info": {},
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://kuper.ru/_next/static/media/logo_share_kuper.48436a09.png"
+      ],
+      "categories": [],
+      "store_name": null,
+      "store_names": []
+    },
+    {
+      "product_url": "https://kuper.ru/products/16942854-energeticheskiy-napitok-burn-zero-persik-mango-bez-sahara-gazirovannyy-449-ml-851c913",
+      "external_id": "16942854",
+      "name": null,
+      "price_line": null,
+      "composition": null,
+      "general_info": {},
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-210-210/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2OTQyODU0L29yaWdpbmFsLzEvMjAyNi0wNC0yMSUyMDE1JTNBMjklM0EyOC4wOTYyMzYlMkIwMCUzQTAwLzE2OTQyODU0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Энергетические напитки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/47084308-energeticheskiy-napitok-burn-tsitrusovaya-energiya-gazirovannyy-449-ml",
+      "external_id": "47084308",
+      "name": null,
+      "price_line": null,
+      "composition": null,
+      "general_info": {},
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-210-210/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3MDg0MzA4L29yaWdpbmFsLzEvMjAyNS0xMC0zMCUyMDE4JTNBMDMlM0EzOC4xMDY3NjUlMkIwMCUzQTAwLzQ3MDg0MzA4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Энергетические напитки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/46430562-energeticheskiy-napitok-burn-apel-sinovyy-miks-sil-nogazirovannyy-449-ml",
+      "external_id": "46430562",
+      "name": null,
+      "price_line": null,
+      "composition": null,
+      "general_info": {},
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-210-210/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2NDMwNTYyL29yaWdpbmFsLzEvMjAyNi0wNC0xNyUyMDE0JTNBNDQlM0ExMC43ODk2MTclMkIwMCUzQTAwLzQ2NDMwNTYyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Энергетические напитки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19691131-energeticheskiy-napitok-burn-gold-rush-gazirovannyy-449-ml-f608c72",
+      "external_id": "19691131",
+      "name": null,
+      "price_line": null,
+      "composition": null,
+      "general_info": {},
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-210-210/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NjkxMTMxL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNTIlM0EwNC45Mzg1NjglMkIwMCUzQTAwLzE5NjkxMTMxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Энергетические напитки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/46270582-energeticheskiy-napitok-gorilla-green-boost-toniziruyuschiy-gazirovannyy-450-ml",
+      "external_id": "46270582",
+      "name": null,
+      "price_line": null,
+      "composition": null,
+      "general_info": {},
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-210-210/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2MjcwNTgyL29yaWdpbmFsLzEvMjAyNi0wNC0yNCUyMDExJTNBMTAlM0ExMC4zNDIzNDklMkIwMCUzQTAwLzQ2MjcwNTgyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Энергетические напитки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/23890058-energeticheskiy-napitok-volt-energy-mango-laym-gazirovannyy-450-ml-233df7f",
+      "external_id": "23890058",
+      "name": null,
+      "price_line": null,
+      "composition": null,
+      "general_info": {},
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-210-210/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzODkwMDU4L29yaWdpbmFsLzEvMjAyNC0wNC0yN1QxNiUzQTU2JTNBMDUuNDk4MTM3JTJCMDAlM0EwMC8yMzg5MDA1OF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Энергетические напитки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/258399-energeticheskiy-napitok-burn-yabloko-kivi-gazirovannnyy-449-ml-8ce4cd3",
+      "external_id": "258399",
+      "name": null,
+      "price_line": null,
+      "composition": null,
+      "general_info": {},
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-210-210/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1ODM5OS9vcmlnaW5hbC8xLzIwMjYtMDQtMTclMjAxNCUzQTQyJTNBNDkuMDMxMTUzJTJCMDAlM0EwMC8yNTgzOTlfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Энергетические напитки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/137279-energeticheskiy-napitok-adrenaline-rush-gazirovannyy-449-ml-27b6237",
+      "external_id": "137279",
+      "name": null,
+      "price_line": null,
+      "composition": null,
+      "general_info": {},
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-210-210/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNzI3OS9vcmlnaW5hbC8xLzIwMjYtMDQtMjQlMjAxMSUzQTA5JTNBMzIuOTE0NDcxJTJCMDAlM0EwMC8xMzcyNzlfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Энергетические напитки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/137277-energeticheskiy-napitok-adrenaline-vitamin-power-so-vkusom-apel-sina-gazirovannyy-449-ml-6b8393c",
+      "external_id": "137277",
+      "name": null,
+      "price_line": null,
+      "composition": null,
+      "general_info": {},
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-210-210/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNzI3Ny9vcmlnaW5hbC8xLzIwMjYtMDQtMjglMjAxOCUzQTI2JTNBNTIuNDgzNDYyJTJCMDAlM0EwMC8xMzcyNzdfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Энергетические напитки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/60008-energeticheskiy-napitok-adrenaline-rush-gazirovannyy-250-ml-7f6c0c7",
+      "external_id": "60008",
+      "name": null,
+      "price_line": null,
+      "composition": null,
+      "general_info": {},
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-210-210/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzYwMDA4L29yaWdpbmFsLzEvMjAyNi0wNC0yNCUyMDExJTNBMDklM0E1MS41NTU4MTUlMkIwMCUzQTAwLzYwMDA4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Энергетические напитки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/47422098-energeticheskiy-napitok-bombbar-toniziruyuschiy-l-karnitin-gazirovannyy-guarana-laym-myata-450-ml",
+      "external_id": "47422098",
+      "name": "Ничего не нашлось",
+      "price_line": null,
+      "composition": null,
+      "general_info": {},
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-210-210/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3NDIyMDk4L29yaWdpbmFsLzEvMjAyNi0wNC0yNCUyMDA4JTNBMjYlM0EyMi45NTkxMTclMkIwMCUzQTAwLzQ3NDIyMDk4XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15149654-energeticheskiy-napitok-gorilla-pure-energy-gazirovannyy-450-ml-d7be229",
+      "external_id": "15149654",
+      "name": null,
+      "price_line": null,
+      "composition": null,
+      "general_info": {},
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-210-210/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MTQ5NjU0L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDglM0E0Ny44MDI3NzMlMkIwMCUzQTAwLzE1MTQ5NjU0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Энергетические напитки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15654737-energeticheskiy-napitok-adrenaline-rush-igrovaya-energiya-mango-gazirovannyy-449-ml-3bac9a8",
+      "external_id": "15654737",
+      "name": null,
+      "price_line": null,
+      "composition": null,
+      "general_info": {},
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-210-210/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NjU0NzM3L29yaWdpbmFsLzEvMjAyNS0xMC0wMiUyMDA5JTNBNDElM0ExNS4yNjczOTglMkIwMCUzQTAwLzE1NjU0NzM3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Энергетические напитки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/62317-energeticheskiy-napitok-red-bull-gazirovannyy-355-ml-3d8f841",
+      "external_id": "62317",
+      "name": null,
+      "price_line": null,
+      "composition": null,
+      "general_info": {},
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-210-210/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzYyMzE3L29yaWdpbmFsLzEvMjAyNi0wNC0yMSUyMDIwJTNBMDMlM0E1MS43MDgzNzElMkIwMCUzQTAwLzYyMzE3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Энергетические напитки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

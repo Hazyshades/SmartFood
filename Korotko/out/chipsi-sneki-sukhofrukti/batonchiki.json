@@ -1,0 +1,1219 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/batonchiki",
+    "fetched_at": "2026-05-04T18:47:51.872295+00:00"
+  },
+  "section": {
+    "slug": "chipsi-sneki-sukhofrukti",
+    "name": "Чипсы, снеки, сухофрукты"
+  },
+  "category": {
+    "slug": "batonchiki",
+    "name": "Батончики",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Чипсы, снеки, сухофрукты",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Батончики"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/48038367-batonchik-must-have-banan-proteinovyy-50-g-b5654c6",
+      "external_id": "48038367",
+      "name": "Батончик Must Have банан протеиновый 50 г",
+      "price_text": "Цена без скидки за 1 шт.33,90 ₽Цена со скидкой за 1 шт.29,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.29,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4MDM4MzY3L29yaWdpbmFsLzEvMjAyNS0wOS0wMSUyMDE0JTNBNDYlM0EyNS40Njc0NjQlMkIwMCUzQTAwLzQ4MDM4MzY3XzEuanBn.avif",
+      "card_text": "Скидка\n-12%\nБатончик Must Have банан протеиновый 50 г\n50 г\nЦена без скидки за 1 шт.\n33,90 ₽\nЦена со скидкой за 1 шт.\n29,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15826510-batonchik-must-have-ovsyanyy-lesnye-yagody-i-med-25-g",
+      "external_id": "15826510",
+      "name": "Батончик Must Have овсяный лесные ягоды и мед 25 г",
+      "price_text": "Цена без скидки за 1 шт.15,79 ₽Цена со скидкой за 1 шт.14,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.14,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1ODI2NTEwL29yaWdpbmFsLzEvMjAyMi0wOC0yMlQxNyUzQTAxJTNBMzYuODg4MDAwJTJCMDAlM0EwMC8xNTgyNjUxMF8xLmpwZw==.avif",
+      "card_text": "мало оценок\n1\nСкидка\n-6%\nБатончик Must Have овсяный лесные ягоды и мед 25 г\n25 г\nЦена без скидки за 1 шт.\n15,79 ₽\nЦена со скидкой за 1 шт.\n14,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/398285-batonchik-ol-layt-fruktovo-orehovyy-abrikos-30-g-6784f60",
+      "external_id": "398285",
+      "name": "Батончик Ол'Лайт фруктово-ореховый абрикос 30 гБез глютена",
+      "price_text": "Цена без скидки за 1 шт.52,90 ₽Цена со скидкой за 1 шт.39,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.39,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5ODI4NS9vcmlnaW5hbC8xLzIwMjYtMDQtMTclMjAwOCUzQTE5JTNBMDguODQyODkwJTJCMDAlM0EwMC8zOTgyODVfMS5qcGc=.avif",
+      "card_text": "Скидка\n-25%\nБатончик Ол'Лайт фруктово-ореховый абрикос 30 г\nБез глютена\n30 г\nЦена без скидки за 1 шт.\n52,90 ₽\nЦена со скидкой за 1 шт.\n39,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/43754239-batonchik-nattys-go-proteinovyy-mini-mix-peanut-brownie-coconattys-bez-sahara-20-g-d979d79",
+      "external_id": "43754239",
+      "name": "Батончик Nattys&Go протеиновый Mini Mix Peanut Brownie...Без сахара",
+      "price_text": "Цена без скидки за 1 шт.93,90 ₽Цена со скидкой за 1 шт.64,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.64,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQzNzU0MjM5L29yaWdpbmFsLzEvMjAyNC0xMi0xOCUyMDExJTNBMjYlM0E1Ny40ODE3NDglMkIwMCUzQTAwLzQzNzU0MjM5XzEuanBn.avif",
+      "card_text": "3,7\n3\nСкидка\n-31%\nБатончик Nattys&Go протеиновый Mini Mix Peanut Brownie...\nБез сахара\n20 г\nЦена без скидки за 1 шт.\n93,90 ₽\nЦена со скидкой за 1 шт.\n64,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/398280-batonchik-ol-layt-fruktovo-orehovyy-inzhir-30-g",
+      "external_id": "398280",
+      "name": "Батончик Ол'Лайт фруктово-ореховый инжир 30 гБез глютена",
+      "price_text": "Цена без скидки за 1 шт.52,90 ₽Цена со скидкой за 1 шт.39,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.39,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5ODI4MC9vcmlnaW5hbC8xLzIwMjYtMDQtMTclMjAwOCUzQTE5JTNBMDkuNzE1MzEyJTJCMDAlM0EwMC8zOTgyODBfMS5qcGc=.avif",
+      "card_text": "Скидка\n-25%\nБатончик Ол'Лайт фруктово-ореховый инжир 30 г\nБез глютена\n30 г\nЦена без скидки за 1 шт.\n52,90 ₽\nЦена со скидкой за 1 шт.\n39,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/247230-batonchik-ol-layt-klubnika-30-g",
+      "external_id": "247230",
+      "name": "Батончик Ол'Лайт клубника 30 гБез глютена",
+      "price_text": "Цена без скидки за 1 шт.52,90 ₽Цена со скидкой за 1 шт.39,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.39,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NzIzMC9vcmlnaW5hbC8xLzIwMjYtMDQtMTclMjAwOCUzQTE5JTNBMTIuMDk0NzQzJTJCMDAlM0EwMC8yNDcyMzBfMS5qcGc=.avif",
+      "card_text": "Скидка\n-25%\nБатончик Ол'Лайт клубника 30 г\nБез глютена\n30 г\nЦена без скидки за 1 шт.\n52,90 ₽\nЦена со скидкой за 1 шт.\n39,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/44141451-batonchik-fitnesshock-mul-tizlakovyy-solenyy-arahis-glazirovannyy-50-g",
+      "external_id": "44141451",
+      "name": "Батончик FitnesShock мультизлаковый соленый арахис...",
+      "price_text": "Цена без скидки за 1 шт.157,00 ₽Цена со скидкой за 1 шт.99,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.99,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ0MTQxNDUxL29yaWdpbmFsLzEvMjAyNS0wNy0zMVQxMyUzQTQzJTNBMzQuMjk0MzM5JTJCMDAlM0EwMC80NDE0MTQ1MV8xLmpwZw==.avif",
+      "card_text": "Скидка\n-36%\nБатончик FitnesShock мультизлаковый соленый арахис...\n50 г\nЦена без скидки за 1 шт.\n157,00 ₽\nЦена со скидкой за 1 шт.\n99,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1546416-batonchik-myusli-ovsyanyy-klyukva-vishnya-med-25-g-b1e1500",
+      "external_id": "1546416",
+      "name": "Батончик мюсли овсяный клюква-вишня-мед 25 г",
+      "price_text": "Цена без скидки за 1 шт.15,79 ₽Цена со скидкой за 1 шт.14,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.14,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NDY0MTYvb3JpZ2luYWwvMS8yMDIyLTA4LTIzVDA4JTNBMDUlM0EzNC41ODUwMDAlMkIwMCUzQTAwLzE1NDY0MTZfMS5qcGc=.avif",
+      "card_text": "Скидка\n-6%\nБатончик мюсли овсяный клюква-вишня-мед 25 г\n25 г\nЦена без скидки за 1 шт.\n15,79 ₽\nЦена со скидкой за 1 шт.\n14,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15008612-batonchik-musler-myusli-yabloko-30-g",
+      "external_id": "15008612",
+      "name": "Батончик Musler мюсли-яблоко 30 г",
+      "price_text": "Цена без скидки за 1 шт.42,90 ₽Цена со скидкой за 1 шт.29,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.29,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDA4NjEyL29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDEyJTNBMDUlM0ExOC4zMTk2MTIlMkIwMCUzQTAwLzE1MDA4NjEyXzEuanBn.avif",
+      "card_text": "5\nСкидка\n-30%\nБатончик Musler мюсли-яблоко 30 г\n30 г\nЦена без скидки за 1 шт.\n42,90 ₽\nЦена со скидкой за 1 шт.\n29,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/23559302-batonchik-myusli-diyes-mul-tizlakovyy-kokos-25-g-647f279",
+      "external_id": "23559302",
+      "name": "Батончик мюсли DiYes мультизлаковый кокос 25 г",
+      "price_text": "Цена за 1 шт.40,90 ₽",
+      "old_price_text": "Цена за 1 шт.40,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzNTU5MzAyL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNSUzQTMxJTNBMjAuMjAzNTU3JTJCMDAlM0EwMC8yMzU1OTMwMl8xLmpwZw==.avif",
+      "card_text": "5\n1\nБатончик мюсли DiYes мультизлаковый кокос 25 г\n25 г\nЦена за 1 шт.\n40,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/44691750-batonchik-bombbar-proteinovyy-krasnyy-barhat-60-g-4782a35",
+      "external_id": "44691750",
+      "name": "Батончик BombBar протеиновый красный бархат 60 г",
+      "price_text": "Цена без скидки за 1 шт.171,00 ₽Цена со скидкой за 1 шт.149,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.149,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ0NjkxNzUwL29yaWdpbmFsLzEvMjAyNS0xMC0yNCUyMDE1JTNBMTglM0EzNC43NTk0NDUlMkIwMCUzQTAwLzQ0NjkxNzUwXzEuanBn.avif",
+      "card_text": "Скидка\n-13%\nБатончик BombBar протеиновый красный бархат 60 г\n60 г\nЦена без скидки за 1 шт.\n171,00 ₽\nЦена со скидкой за 1 шт.\n149,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/21549250-batonchik-diyes-ovsyanyy-fruktovyy-25-g-567e681",
+      "external_id": "21549250",
+      "name": "Батончик DiYes овсяный фруктовый 25 г",
+      "price_text": "Цена за 1 шт.40,90 ₽",
+      "old_price_text": "Цена за 1 шт.40,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxNTQ5MjUwL29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxOCUzQTAwJTNBMjguMDE0NjgzJTJCMDAlM0EwMC8yMTU0OTI1MF8xLmpwZw==.avif",
+      "card_text": "мало оценок\nБатончик DiYes овсяный фруктовый 25 г\n25 г\nЦена за 1 шт.\n40,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20240435-batonchik-r-a-w-life-orehovo-fruktovyy-makadamiya-47-g",
+      "external_id": "20240435",
+      "name": "Батончик R.A.W. Life орехово-фруктовый макадамия 47 гБез глютена",
+      "price_text": "Цена без скидки за 1 шт.199,00 ₽Цена со скидкой за 1 шт.139,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.139,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMjQwNDM1L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTUyJTNBNDMuMzQzNzkyJTJCMDAlM0EwMC8yMDI0MDQzNV8xLmpwZw==.avif",
+      "card_text": "4,8\n8\nСкидка\n-30%\nБатончик R.A.W. Life орехово-фруктовый макадамия 47 г\nБез глютена\n47 г\nЦена без скидки за 1 шт.\n199,00 ₽\nЦена со скидкой за 1 шт.\n139,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/17775750-batonchik-bombbar-snaq-fabriq-snaqer-proteinovyy-arahis-karamel-50-g-33aafbb",
+      "external_id": "17775750",
+      "name": "Батончик BombBar Snaq Fabriq Snaqer протеиновый...Без сахара",
+      "price_text": "Цена без скидки за 1 шт.111,00 ₽Цена со скидкой за 1 шт.99,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.99,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3Nzc1NzUwL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBMzclM0E1NS4xODYwNTclMkIwMCUzQTAwLzE3Nzc1NzUwXzEuanBn.avif",
+      "card_text": "4,9\n15\nСкидка\n-10%\nБатончик BombBar Snaq Fabriq Snaqer протеиновый...\nБез сахара\n50 г\nЦена без скидки за 1 шт.\n111,00 ₽\nЦена со скидкой за 1 шт.\n99,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22714-batonchik-gerber-fruktovo-zlakovyy-yabloko-banan-25-g",
+      "external_id": "22714",
+      "name": "Батончик Gerber фруктово-злаковый яблоко-банан 25 гБез сахара",
+      "price_text": "Цена без скидки за 1 шт.106,00 ₽Цена со скидкой за 1 шт.79,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.79,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyNzE0L29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDE2JTNBMzMlM0ExOC4yNzc5NTglMkIwMCUzQTAwLzIyNzE0XzEuanBn.avif",
+      "card_text": "Скидка\n-25%\nБатончик Gerber фруктово-злаковый яблоко-банан 25 г\nБез сахара\n25 г\nЦена без скидки за 1 шт.\n106,00 ₽\nЦена со скидкой за 1 шт.\n79,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/939525-batonchik-bombbar-proteinovyy-malinovyy-chizkeyk-60-g-9f38d09",
+      "external_id": "939525",
+      "name": "Батончик BombBar протеиновый Малиновый чизкейк 60 гБез глютена",
+      "price_text": "Цена без скидки за 1 шт.152,00 ₽Цена со скидкой за 1 шт.129,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzkzOTUyNS9vcmlnaW5hbC8xLzIwMjUtMTAtMzElMjAwOSUzQTM3JTNBMDkuNjkxNjMyJTJCMDAlM0EwMC85Mzk1MjVfMS5qcGc=.avif",
+      "card_text": "4,7\n1\nСкидка\n-15%\nБатончик BombBar протеиновый Малиновый чизкейк 60 г\nБез глютена\n60 г\nЦена без скидки за 1 шт.\n152,00 ₽\nЦена со скидкой за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22713-batonchik-gerber-zlakovyy-yabloko-vinograd-25-g",
+      "external_id": "22713",
+      "name": "Батончик Gerber Злаковый яблоко-виноград 25 гБез сахара",
+      "price_text": "Цена без скидки за 1 шт.106,00 ₽Цена со скидкой за 1 шт.79,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.79,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyNzEzL29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDE2JTNBMzMlM0EwMS4yNTAzNzklMkIwMCUzQTAwLzIyNzEzXzEuanBn.jpg",
+      "card_text": "Скидка\n-25%\nБатончик Gerber Злаковый яблоко-виноград 25 г\nБез сахара\n25 г\nЦена без скидки за 1 шт.\n106,00 ₽\nЦена со скидкой за 1 шт.\n79,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/843388-batonchik-frutonyanya-yabloko-banan-klubnika-zlakovo-fruktovyy-s-12-mesyatsev-25-g",
+      "external_id": "843388",
+      "name": "Батончик ФрутоНяня Яблоко-банан-клубника злаково-фруктовый...Без сахара",
+      "price_text": "Цена за 1 шт.53,90 ₽",
+      "old_price_text": "Цена за 1 шт.53,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg0MzM4OC9vcmlnaW5hbC8xLzIwMjUtMTAtMzElMjAwOSUzQTQ4JTNBNDcuNDUwNDk5JTJCMDAlM0EwMC84NDMzODhfMS5qcGc=.jpg",
+      "card_text": "4,3\nБатончик ФрутоНяня Яблоко-банан-клубника злаково-фруктовый...\nБез сахара\n25 г\nЦена за 1 шт.\n53,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/675948-batonchik-frutonyanya-zlakovo-fruktovyy-yabloko-banan-grusha-25-g",
+      "external_id": "675948",
+      "name": "Батончик ФрутоНяня злаково-фруктовый яблоко-банан-груша 25 гБез сахара",
+      "price_text": "Цена за 1 шт.53,90 ₽",
+      "old_price_text": "Цена за 1 шт.53,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY3NTk0OC9vcmlnaW5hbC8xLzIwMjYtMDUtMDQlMjAxNyUzQTA0JTNBMjIuMzQ3NDYxJTJCMDAlM0EwMC82NzU5NDhfMS5qcGc=.jpg",
+      "card_text": "Батончик ФрутоНяня злаково-фруктовый яблоко-банан-груша 25 г\nБез сахара\n25 г\nЦена за 1 шт.\n53,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1523936-batonchik-agusha-poleznyy-perekus-fruktovyy-yabloko-banan-s-12-mesyatsev-15-g-ef54788",
+      "external_id": "1523936",
+      "name": "Батончик Агуша Полезный перекус фруктовый яблоко-банан с 12...",
+      "price_text": "Цена без скидки за 1 шт.60,90 ₽Цена со скидкой за 1 шт.49,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.49,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjM5MzYvb3JpZ2luYWwvMS8yMDI1LTA4LTAxJTIwMTMlM0EzNCUzQTM4LjMxMDMwOSUyQjAwJTNBMDAvMTUyMzkzNl8xLmpwZw==.jpg",
+      "card_text": "мало оценок\nСкидка\n-18%\nБатончик Агуша Полезный перекус фруктовый яблоко-банан с 12...\n15 г\nЦена без скидки за 1 шт.\n60,90 ₽\nЦена со скидкой за 1 шт.\n49,90 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/48038367-batonchik-must-have-banan-proteinovyy-50-g-b5654c6",
+      "external_id": "48038367",
+      "name": "Батончик Must Have банан протеиновый 50 г",
+      "price_line": "29,90 ₽ за 50 г",
+      "composition": "сироп глюкозно-фруктозный, глазурь кондитерская (сахар-песок, заменитель какао-масла лауринового типа, какао-порошок, эмульгатор лецитин соевый, ароматизатор ванилин), концентрат сывороточного белка, мука рисовая, хлопья кукурузные (крупа кукурузная, сахар, соль), изолят соевого белка, хлопья овсяные, льняная мука, банан (банан сушёный, рисовая мука), патока крахмальная, масло кокосовое, изюм (виноград сушёный, рисовая мука), загуститель глицерин, ароматизатор «Банан», эмульгатор - лецитин соевый, подсластитель - сорбит, гидролизованный коллаген, антиокислитель - аскорбиновая кислота",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Кукурузное, Рисовое",
+        "Добавки": "Банан",
+        "Вес": "50.0 г",
+        "Способ приготовления": "Готовый к употреблению",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре не выше +25°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Специальная линейка батончиков, обогащенных коллагеном и содержанием протеина 15% и 18% – это вкусный перекус и польза в одном батончике по самой привлекательной цене. Протеиновые батончики - актуальный презент в любое время года. Такой подарок выручит вас на любой праздник: станет прекрасным дополнением к подарку на день рождения, а также будет сюрприз для коллег к чаю или кофе.",
+      "collections_line": "В подборках Бренд: Must HaveФорма выпуска: Батончик",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4MDM4MzY3L29yaWdpbmFsLzEvMjAyNS0wOS0wMSUyMDE0JTNBNDYlM0EyNS40Njc0NjQlMkIwMCUzQTAwLzQ4MDM4MzY3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Аптека",
+        "Витамины и БАД",
+        "Лекарства",
+        "Аптечная косметика",
+        "Медицинские товары",
+        "Средства для личной гигиены",
+        "Техника для здоровья",
+        "Оптика, линзы",
+        "Витамины для коррекции веса"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15826510-batonchik-must-have-ovsyanyy-lesnye-yagody-i-med-25-g",
+      "external_id": "15826510",
+      "name": "Батончик Must Have овсяный лесные ягоды и мед 25 г",
+      "price_line": "14,90 ₽ за 25 г",
+      "composition": "Сироп глюкозно-фруктозный, хлопья овсяные, рис воздушный, хлопья кукурузные, масло кокосовое, хлопья пшеничные, мед, вишня сушеная, клюква сушеная, эмульгатор - лецитин, смородина сушеная, малина сушеная порошок, регулятор кислотности - кислота лимонная, ароматизатор Лесные фрукты, подсластитель - сорбит.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Овсяное",
+        "Добавки": "Мёд, Лесные ягоды",
+        "Вес": "25.0 г",
+        "Способ приготовления": "Готовый к употреблению",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Флоу-пак",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре 0°С до +6°С",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Батончик мюсли представляет собой аппетитное сочетание вкусов — спелые лесные ягоды и сладкий мед.",
+      "collections_line": "В подборках Бренд: Must HaveФорма выпуска: Батончик",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Светлана",
+          "date": "2026-04-05",
+          "text": "Мне очень понравились. У кого с сахаром в крови проблема это то, что надо! Низкокалорийные и вкусные. Класс👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1ODI2NTEwL29yaWdpbmFsLzEvMjAyMi0wOC0yMlQxNyUzQTAxJTNBMzYuODg4MDAwJTJCMDAlM0EwMC8xNTgyNjUxMF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Аптека",
+        "Витамины и БАД",
+        "Лекарства",
+        "Аптечная косметика",
+        "Медицинские товары",
+        "Средства для личной гигиены",
+        "Техника для здоровья",
+        "Оптика, линзы",
+        "Витамины для коррекции веса"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/398285-batonchik-ol-layt-fruktovo-orehovyy-abrikos-30-g-6784f60",
+      "external_id": "398285",
+      "name": "Батончик Ол'Лайт фруктово-ореховый абрикос 30 г",
+      "price_line": "39,90 ₽ за 30 г · Без глютена",
+      "composition": "Финики сушеные, абрикосы сушеные, изюм, семена тыквы, семена подсолнечника, бразильский орех.",
+      "general_info": {
+        "Сырье": "Ореховое, Фруктовое",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Добавки": "Абрикос",
+        "Вес": "30.0 г",
+        "Способ приготовления": "Готовый к употреблению",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +5°C до +22°C",
+        "Срок хранения": "12 мес",
+        "Условия хранения 2": "При температуре от +5°С до +21°С"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: Ол'ЛайтФорма выпуска: Батончик",
+      "reviews_summary": {
+        "rating_value": null,
+        "review_count": null,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2023-03-18",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5ODI4NS9vcmlnaW5hbC8xLzIwMjYtMDQtMTclMjAwOCUzQTE5JTNBMDguODQyODkwJTJCMDAlM0EwMC8zOTgyODVfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Аптека",
+        "Витамины и БАД",
+        "Лекарства",
+        "Аптечная косметика",
+        "Медицинские товары",
+        "Средства для личной гигиены",
+        "Техника для здоровья",
+        "Оптика, линзы",
+        "Витамины для коррекции веса"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/43754239-batonchik-nattys-go-proteinovyy-mini-mix-peanut-brownie-coconattys-bez-sahara-20-g-d979d79",
+      "external_id": "43754239",
+      "name": "Батончик Nattys&Go протеиновый Mini Mix Peanut Brownie Coconattys без сахара 20 г",
+      "price_line": "93,90 ₽ за 20 г · Без сахара",
+      "composition": "арахисовая паста арахис, морская соль, молочный шоколад без сахара подсластитель мальтит, какао-масло, какао тёртое, сухое цельное молоко, эмульгатор соевый лецитин, экстракт ванили, натуральный мёд, финиковая пудра, кукурузная мука, морская соль; Шоколадный батончик Nattys&Go! MINI Brownie с арахисовой пастой и какао в молочном шоколаде: арахисовая паста арахис, морская соль, молочный шоколад без сахара подсластитель мальтит, какао-масло, какао тёртое, сухое цельное молоко, эмульгатор соевый лецитин, экстракт ванили, натуральный мёд, финиковая пудра, какао-порошок, морская соль; Шоколадный батончик Nattys&Go! MINI Coconattys с мякотью кокоса в молочном шоколаде: кокосовая паста сушёная мякоть кокоса, натуральный мёд, молочный шоколад без сахара подсластитель мальтит, какао-масло, какао тёртое, сухое цельное молоко, эмульгатор соевый лецитин, экстракт ванили, сушёная мякоть кокоса, кокосовая мука, морская соль.",
+      "general_info": {
+        "Сырье": "Ореховое",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Добавки": "Орехи, Кокос, Шоколад",
+        "Вес": "20.0 г",
+        "Способ приготовления": "Готовый к употреблению",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Флоу-пак",
+        "Условия хранения": "при температуре +22°С",
+        "Срок хранения": "9 мес"
+      },
+      "description": "Протеиновые мини батончики Nattys&amp;Go! MINI — это батончики с ореховой пастой внутри, покрытые слоем настоящего молочного шоколада, без добавления сахара, очень вкусный, полезный и абсолютно натуральный перекус, который доставит много удовольствия и зарядит энергией! Теперь та самая ореховая паста Nattys всегда с собой, в удобной форме батончика to go — это вкусное и легкое лакомство, идеально для твоего полезного перекуса, без вреда для фигуры и здоровья, без сахара, создан из премиальных ингредиентов высшего качества, с честным и чистым составом. Nattys&amp;Go — это чистый заряд энергии и насыщение на длительное время. Источник растительного белка и клетчатки.",
+      "collections_line": "В подборках Бренд: Nattys&GoФорма выпуска: Батончик",
+      "reviews_summary": {
+        "rating_value": 3.7,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Виктория",
+          "date": "2026-03-14",
+          "text": "Не вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Мария",
+          "date": "2026-01-29",
+          "text": "очень вкусный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Кирилл",
+          "date": "2025-06-05",
+          "text": "Очень вкусные! Привозите побольше",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQzNzU0MjM5L29yaWdpbmFsLzEvMjAyNC0xMi0xOCUyMDExJTNBMjYlM0E1Ny40ODE3NDglMkIwMCUzQTAwLzQzNzU0MjM5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Аптека",
+        "Витамины и БАД",
+        "Лекарства",
+        "Аптечная косметика",
+        "Медицинские товары",
+        "Средства для личной гигиены",
+        "Техника для здоровья",
+        "Оптика, линзы",
+        "Витамины для коррекции веса"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/398280-batonchik-ol-layt-fruktovo-orehovyy-inzhir-30-g",
+      "external_id": "398280",
+      "name": "Батончик Ол'Лайт фруктово-ореховый инжир 30 г",
+      "price_line": "39,90 ₽ за 30 г · Без глютена",
+      "composition": "Финики сушеные, изюм, инжир сушеный, семена тыквы, семена подсолнечника, арахис жареный.",
+      "general_info": {
+        "Сырье": "Ореховое, Фруктовое",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Добавки": "Инжир",
+        "Вес": "30.0 г",
+        "Способ приготовления": "Готовый к употреблению",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Может содержать незначительное количество различных видов орехов, в том числе арахиса, фрагменты косточек",
+        "Условия хранения": "При температуре от +5°C до +22°C",
+        "Срок хранения": "12 мес",
+        "Условия хранения 2": "При температуре от +5°С до +21°С"
+      },
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5ODI4MC9vcmlnaW5hbC8xLzIwMjYtMDQtMTclMjAwOCUzQTE5JTNBMDkuNzE1MzEyJTJCMDAlM0EwMC8zOTgyODBfMS5qcGc="
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/247230-batonchik-ol-layt-klubnika-30-g",
+      "external_id": "247230",
+      "name": "Батончик Ол'Лайт клубника 30 г",
+      "price_line": "39,90 ₽ за 30 г · Без глютена",
+      "composition": "Финики сушеные, изюм, семена тыквы, семена подсолнечника, кешью, клубника сушеная, ароматизатор натуральный.",
+      "general_info": {
+        "Сырье": "Ореховое, Фруктовое",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Добавки": "Клубника",
+        "Вес": "30.0 г",
+        "Способ приготовления": "Готовый к употреблению",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше +25ºС и относительной влажности воздуха не более 75%",
+        "Срок хранения": "1 г"
+      },
+      "description": "Фруктово-ореховый батончик клубника - 100% натуральный перекус. Всегда читайте состав. Никаких консервантов и красителей. Только натуральные ингредиенты – орехи и сухофрукты.",
+      "collections_line": "В подборках Форма выпуска: БатончикБренд: Ол'Лайт",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NzIzMC9vcmlnaW5hbC8xLzIwMjYtMDQtMTclMjAwOCUzQTE5JTNBMTIuMDk0NzQzJTJCMDAlM0EwMC8yNDcyMzBfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Аптека",
+        "Витамины и БАД",
+        "Лекарства",
+        "Аптечная косметика",
+        "Медицинские товары",
+        "Средства для личной гигиены",
+        "Техника для здоровья",
+        "Оптика, линзы",
+        "Витамины для коррекции веса"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/44141451-batonchik-fitnesshock-mul-tizlakovyy-solenyy-arahis-glazirovannyy-50-g",
+      "external_id": "44141451",
+      "name": "Батончик FitnesShock мультизлаковый соленый арахис глазированный 50 г",
+      "price_line": "99,90 ₽ за 50 г",
+      "composition": "изомальтоолигосахарид, глазурь белая без добавления сахара (мальтит (подсластитель), масло растительное, молоко сухое обезжиренное, глицерин (эмульгатор), лецитин соевый (эмульгатор), ароматизатор), арахис обжаренный, вода питьевая, полидекстрозы (агент влагоудерживающий), концентрат сывороточного белка, концентрат молочного белка, масло кокосовое, глицерин (агент влагоудерживающий), соль морская пищевая, сахарный колер I простой (краситель натуральный), казеинат натрия, сорбит (агент влагоудерживающий) , сорбат калия (консервант), лимонная кислота (регулятор кислотности), ароматизаторы",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Мультизлаковое",
+        "Добавки": "арахис",
+        "Вес": "50.0 г",
+        "Способ приготовления": "Готовый к употреблению",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Флоу-пак",
+        "Условия хранения": "при температуре от +5°С до +20°С"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: FitnesShockФорма выпуска: Батончик",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ0MTQxNDUxL29yaWdpbmFsLzEvMjAyNS0wNy0zMVQxMyUzQTQzJTNBMzQuMjk0MzM5JTJCMDAlM0EwMC80NDE0MTQ1MV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Аптека",
+        "Витамины и БАД",
+        "Лекарства",
+        "Аптечная косметика",
+        "Медицинские товары",
+        "Средства для личной гигиены",
+        "Техника для здоровья",
+        "Оптика, линзы",
+        "Витамины для коррекции веса"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1546416-batonchik-myusli-ovsyanyy-klyukva-vishnya-med-25-g-b1e1500",
+      "external_id": "1546416",
+      "name": "Батончик мюсли овсяный клюква-вишня-мед 25 г",
+      "price_line": "14,90 ₽ за 25 г",
+      "composition": "Хлопья-38%, сухофрукты-5%, экструзия шарики-25%, сиропная закладка-32%.",
+      "general_info": {
+        "Сырье": "Фруктовое",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Добавки": "Сушёные ягоды",
+        "Вес": "25.0 г",
+        "Способ приготовления": "Готовый к употреблению",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше +18°C",
+        "Срок хранения": "1 г"
+      },
+      "description": "ХК Собинский выпускает продукцию высокого качества из натуральных ингредиентов с использованием сырья российского производства. Следуя тенденциям рынка, мы выпускаем продукцию для здорового и правильного питания, доступную каждому покупателю в различных ценовых сегментах. Помимо традиционных рецептур, мы предлагаем продукты полезных и инновационных рецептур.",
+      "collections_line": "В подборках Бренд: Без брендаФорма выпуска: Батончик",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NDY0MTYvb3JpZ2luYWwvMS8yMDIyLTA4LTIzVDA4JTNBMDUlM0EzNC41ODUwMDAlMkIwMCUzQTAwLzE1NDY0MTZfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Аптека",
+        "Витамины и БАД",
+        "Лекарства",
+        "Аптечная косметика",
+        "Медицинские товары",
+        "Средства для личной гигиены",
+        "Техника для здоровья",
+        "Оптика, линзы",
+        "Витамины для коррекции веса"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15008612-batonchik-musler-myusli-yabloko-30-g",
+      "external_id": "15008612",
+      "name": "Батончик Musler мюсли-яблоко 30 г",
+      "price_line": "29,90 ₽ за 30 г",
+      "composition": "Сироп глюкозно-фруктозный, хлопья овсяные, хлопья кукурузные, яблоки сушеные, рис воздушный, ананас сушеный, масло кокосовое, арахис, мед, хлопья пшеничные, эмульгатор – лецитин, регулятор кислотности - кислота лимонная, ароматизатор «Яблоко», подсластитель – сорбит.",
+      "general_info": {
+        "Сырье": "Овсяное",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Добавки": "Яблоко",
+        "Вес": "30.0 г",
+        "Способ приготовления": "Готовый к употреблению",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Без ГМО.",
+        "Условия хранения": "При температуре от +6°С до +15°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Батончик состоит из натуральных ингредиентов: овсяных и пшеничных хлопьев, экструдированной кукурузы и риса, различных фруктов, ягод и орехов, связанных глюкозно-фруктозным сиропом, натуральным медом или глазурью. Не содержит консервантов, красителей и пальмового масла.",
+      "collections_line": "В подборках Форма выпуска: БатончикБренд: Musler",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDA4NjEyL29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDEyJTNBMDUlM0ExOC4zMTk2MTIlMkIwMCUzQTAwLzE1MDA4NjEyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Аптека",
+        "Витамины и БАД",
+        "Лекарства",
+        "Аптечная косметика",
+        "Медицинские товары",
+        "Средства для личной гигиены",
+        "Техника для здоровья",
+        "Оптика, линзы",
+        "Витамины для коррекции веса"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/23559302-batonchik-myusli-diyes-mul-tizlakovyy-kokos-25-g-647f279",
+      "external_id": "23559302",
+      "name": "Батончик мюсли DiYes мультизлаковый кокос 25 г",
+      "price_line": "38,90 ₽ за 25 г",
+      "composition": "Патока, экструдированные злаковые шарики с какао (кукурузная крупа, рисовая и пшеничная мука, какао-порошок, соль), овсяные хлопья, стружка кокосовая, масло подсолнечное, эмульгатор соевый лецитин, ароматизаторы.",
+      "general_info": {
+        "Сырье": "Мультизлаковое",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Добавки": "Кокос",
+        "Вес": "25.0 г",
+        "Способ приготовления": "Готовый к употреблению",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Флоу-пак",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Произведенные на современном оборудовании, из лучших ингредиентов и по европейским рецептурам, батончики мюсли «DiYes» не уступают по качеству любому аналогу и будут по достоинству оценены людьми, ведущими здоровый образ жизни.",
+      "collections_line": "В подборках Форма выпуска: БатончикБренд: DiYes",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Вера",
+          "date": "2024-05-10",
+          "text": "Очень приятный, хрустящий батончик, достаточно сладкий",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzNTU5MzAyL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNSUzQTMxJTNBMjAuMjAzNTU3JTJCMDAlM0EwMC8yMzU1OTMwMl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Аптека",
+        "Витамины и БАД",
+        "Лекарства",
+        "Аптечная косметика",
+        "Медицинские товары",
+        "Средства для личной гигиены",
+        "Техника для здоровья",
+        "Оптика, линзы",
+        "Витамины для коррекции веса"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/44691750-batonchik-bombbar-proteinovyy-krasnyy-barhat-60-g-4782a35",
+      "external_id": "44691750",
+      "name": "Батончик BombBar протеиновый красный бархат 60 г",
+      "price_line": "149,00 ₽ за 60 г",
+      "composition": "белки молочные (концентрат сывороточного белка, концентрат молочного белка), водорастворимые волокна кукурузы, шоколад белый (водорастворимые волокна кукурузы, масло какао, молоко сухое цельное, молоко сухое обезжиренное, эмульгатор (соевый лецитин), ароматизатор натуральный, подсластитель (стевиолгликозиды (экстракт стевии)), вода, кокосовое масло, какао порошок алкализованный, агент влагоудерживающий (глицерин), соль, ароматизаторы натуральные, регулятор кислотности (лимонная кислота), эмульгатор (соевый лецитин), краситель натуральный (V Колор красный, турмерик), антиокислитель (аскорбиновая кислота), подсластитель (стевиолгликозиды). Может содержать незначительное количество арахиса, миндаля, фундука, фисташки, грецкого ореха",
+      "general_info": {
+        "Сырье": "Рисовое",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Добавки": "Ароматизатор",
+        "Вес": "60.0 г",
+        "Способ приготовления": "Готовый к употреблению",
+        "Вид упаковки": "Флоу-пак",
+        "Условия хранения": "при температуре от +5°С до +20°С"
+      },
+      "description": null,
+      "collections_line": "В подборках Форма выпуска: БатончикБренд: BombBar",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ0NjkxNzUwL29yaWdpbmFsLzEvMjAyNS0xMC0yNCUyMDE1JTNBMTglM0EzNC43NTk0NDUlMkIwMCUzQTAwLzQ0NjkxNzUwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Аптека",
+        "Витамины и БАД",
+        "Лекарства",
+        "Аптечная косметика",
+        "Медицинские товары",
+        "Средства для личной гигиены",
+        "Техника для здоровья",
+        "Оптика, линзы",
+        "Витамины для коррекции веса"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/21549250-batonchik-diyes-ovsyanyy-fruktovyy-25-g-567e681",
+      "external_id": "21549250",
+      "name": "Батончик DiYes овсяный фруктовый 25 г",
+      "price_line": "40,90 ₽ за 25 г",
+      "composition": "Патока, экструдированные злаковые шарики, овсяные хлопья, фрукты сушеные, масло подсолнечное, соевый лецитин, лимонная кислота, ароматизаторы.",
+      "general_info": {
+        "Сырье": "Овсяное",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Добавки": "Сухофрукты",
+        "Вес": "25.0 г",
+        "Способ приготовления": "Готовый к употреблению",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше +25°C",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Форма выпуска: БатончикБренд: DiYes",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxNTQ5MjUwL29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxOCUzQTAwJTNBMjguMDE0NjgzJTJCMDAlM0EwMC8yMTU0OTI1MF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Аптека",
+        "Витамины и БАД",
+        "Лекарства",
+        "Аптечная косметика",
+        "Медицинские товары",
+        "Средства для личной гигиены",
+        "Техника для здоровья",
+        "Оптика, линзы",
+        "Витамины для коррекции веса"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20240435-batonchik-r-a-w-life-orehovo-fruktovyy-makadamiya-47-g",
+      "external_id": "20240435",
+      "name": "Батончик R.A.W. Life орехово-фруктовый макадамия 47 г",
+      "price_line": "139,00 ₽ за 47 г · Без глютена",
+      "composition": "Финик, ядро ореха макадамия, ядро кешью.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Ореховое, Фруктовое",
+        "Добавки": "орех макадамия",
+        "Вес": "47.0 г",
+        "Способ приготовления": "Готовый к употреблению",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Флоу-пак",
+        "Примечание к составу": "Не содержит глютен.",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "8 мес"
+      },
+      "description": "Батончик без сахара, без глютена, без красителей, без консервантов и ароматизаторов. Подходит для вегетарианцев и веганов. Батончик Макадамия наполнен природной энергией, не вредит тем, кто бережет форму, наращивает мышцы или снижает вес. Макадамия в сочетании с финиками это незабываемый нежно-сливочный вкус. Мы добавили в состав веганский витамин D3, которого так не хватает жителям городов с дефицитом солнечного света в холодные месяца года. Один батончик закроет 1/3 нормы потребления витамина D3 в день, улучшая самочувствие и настроение.",
+      "collections_line": "В подборках Бренд: R.A.W. LifeФорма выпуска: Батончик",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 8,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2025-11-15",
+          "text": "Вкус детства. Очень вкусный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Екатерина",
+          "date": "2025-07-06",
+          "text": "Самое лучшее что есть на рынке в плане качества, когда скидка цена супер",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Галина",
+          "date": "2025-06-11",
+          "text": "В составе финик и орехи, макадамия присутствует, но совсем чуть - чуть ,очень вкусный не сладко, натурально Но дорого катастрофически, считаю, что цена завышена, покупаю второй раз, стало дороже намного, хотя прошло только пару месяцев с первой покупки. :(",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMjQwNDM1L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTUyJTNBNDMuMzQzNzkyJTJCMDAlM0EwMC8yMDI0MDQzNV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Аптека",
+        "Витамины и БАД",
+        "Лекарства",
+        "Аптечная косметика",
+        "Медицинские товары",
+        "Средства для личной гигиены",
+        "Техника для здоровья",
+        "Оптика, линзы",
+        "Витамины для коррекции веса"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/17775750-batonchik-bombbar-snaq-fabriq-snaqer-proteinovyy-arahis-karamel-50-g-33aafbb",
+      "external_id": "17775750",
+      "name": "Батончик BombBar Snaq Fabriq Snaqer протеиновый арахис-карамель 50 г",
+      "price_line": "99,90 ₽ за 50 г · Без сахара",
+      "composition": "Арахис, водорастворимые волокна кукурузы, олигофруктоза (пищевые волокна), молочный шоколад(водорастворимые волокна кукурузы, какао масло, какао тертое, молоко сухое обезжиренное, эмульгатор (соевый лецитин), ароматизаторы натуральные, подсластитель (сукралоза)), вода, кокосовое масло, агент влагоудерживающий (глицерин), подсластитель(сорбит), соль морская, ароматизаторы натуральные, регулятор кислотности - лимонная кислота, антиокислитель (аскорбиновая кислота), эмульгатор (соевый лецитин) натуральный краситель (сахарный колер), консервант (сорбат калия), натуральный подсластитель (стевия).",
+      "general_info": {
+        "Сырье": "Протеиновое",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Добавки": "Карамель, арахис",
+        "Вес": "50.0 г",
+        "Способ приготовления": "Готовый к употреблению",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Флоу-пак",
+        "Условия хранения": "При температуре от +2°С до +25°С",
+        "Срок хранения": "6,0 мес"
+      },
+      "description": "Вкусный протеиновый батончик, который быстро насыщает и дает заряд энергии на весь день. Насыщенный шоколад покрыт тягучей и умеренно сладкой карамелью, а аппетитного хруста в консистенцию добавляет соленый арахис.",
+      "collections_line": "В подборках Форма выпуска: БатончикБренд: BombBar",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 15,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Марина",
+          "date": "2025-06-15",
+          "text": "Очень вкусный, похож на сниккерс, но менее сладкий. Не люблю слишком сладкое. а тут сладость в меру, в самый раз.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-09",
+          "text": "Вкусный. Похож на сникерс.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-06",
+          "text": "Очень вкусно ! Как сникерс но не приторный и полезный!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3Nzc1NzUwL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBMzclM0E1NS4xODYwNTclMkIwMCUzQTAwLzE3Nzc1NzUwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Аптека",
+        "Витамины и БАД",
+        "Лекарства",
+        "Аптечная косметика",
+        "Медицинские товары",
+        "Средства для личной гигиены",
+        "Техника для здоровья",
+        "Оптика, линзы",
+        "Витамины для коррекции веса"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22714-batonchik-gerber-fruktovo-zlakovyy-yabloko-banan-25-g",
+      "external_id": "22714",
+      "name": "Батончик Gerber фруктово-злаковый яблоко-банан 25 г",
+      "price_line": "79,90 ₽ за 25 г · Без сахара",
+      "composition": "хлопья банана, сок яблочный концентрированный, хлопья овсяные цельнозерновые (содержат глютен), кукуруза, масло рапсовое низкоэруковое, мука рисовая, мальтодекстрин, вафельная бумага (крахмал картофельный, масло подсолнечное высокоолеиновое), масло подсолнечное высокоолеиновое, лимонная кислота. продукт может содержать арахис, молоко, орехи, сою",
+      "general_info": {
+        "Сырье": "Фруктовое, Мультизлаковое",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Добавки": "Яблоко, Банан",
+        "Вес": "25.0 г",
+        "Способ приготовления": "Готовый к употреблению",
+        "Возраст ребенка": "С 12 мес",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Флоу-пак",
+        "Условия хранения": "при температуре от +6°C до +30°C",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "при температуре от +2°С до +4°С",
+        "Срок хранения 2": "24 ч"
+      },
+      "description": "Gerber Фруктово-злаковый батончик с яблоком и бананом для питания детей старше 12 месяцев согласно законодательству РФ. Идеальной пищей для грудного ребенка является молоко матери. Всемирная организация здравоохранения рекомендует исключительно грудное вскармливание в первые шесть месяцев и последующее введение прикорма при продолжении грудного вскармливания. Компания Нестле поддерживает данную рекомендацию. Для принятия решения о сроках и способе введения данного продукта в рацион ребенка необходима консультация специалиста. Изготовлено без использования генетически модифицированных ингредиентов, искусственных консервантов, красителей и ароматизаторов. Подходит для полезного и здорового перекуса между едой. Обогащен кальцием и железом. Без добавления сахара. Натуральная сладость фруктов и злаков. Содержит 75,6% фруктов.",
+      "collections_line": "В подборках Вес, гр: До 50Возраст ребёнка: С 12 месОсобенности состава: Без сахараБренд: GerberВид упаковки: Флоу-пакТип продукта: БатончикВкус/добавки: Банан",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyNzE0L29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDE2JTNBMzMlM0ExOC4yNzc5NTglMkIwMCUzQTAwLzIyNzE0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Товары для детей",
+        "Детское питание",
+        "Товары для кормления",
+        "Гигиена, уход за малышом",
+        "Игрушки, игры",
+        "Товары для детского творчества",
+        "Товары для школы",
+        "Товары для детской комнаты",
+        "Товары для мам",
+        "Коляски, автокресла",
+        "Детские спортивные товары",
+        "Сладости, сухие завтраки для детей"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/939525-batonchik-bombbar-proteinovyy-malinovyy-chizkeyk-60-g-9f38d09",
+      "external_id": "939525",
+      "name": "Батончик BombBar протеиновый Малиновый чизкейк 60 г",
+      "price_line": "129,00 ₽ за 60 г · Без глютена",
+      "composition": "Белковая смесь (концентрат сывороточного белка, концентрат молочного белка), изомальтоолигосахарид, вода, малина, кокосовое масло, агенты влагоудерживающие (глицерин, сорбит), соль, ароматизаторы натуральные, регулятор кислотности (лимонная кислота), эмульгатор (соевый лецитин), антиокислитель (аскорбиновая кислота), консервант (сорбат калия), натуральный подсластитель (стевиозид).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Протеиновое",
+        "Добавки": "Малина",
+        "Вес": "60.0 г",
+        "Способ приготовления": "Готовый к употреблению",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре 0°С до +25°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Bombbar — производитель максимально полезных перекусов и завтраков без сахара. Мы уверены, наши потребители самые счастливые люди — они питаются продуктами из натуральных ингредиентов. Bombbar делает каждый прием пищи полезным и вкусным. Вместе с нами достигать спортивных успехов становится легче — в составе многих продуктов содержатся дополнительные порции протеина.",
+      "collections_line": "В подборках Форма выпуска: БатончикБренд: BombBar",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 1,
+        "best_rating": 4,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Владислав",
+          "date": "2023-09-19",
+          "text": "БЖУ очень хороший, вкус на любителя",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzkzOTUyNS9vcmlnaW5hbC8xLzIwMjUtMTAtMzElMjAwOSUzQTM3JTNBMDkuNjkxNjMyJTJCMDAlM0EwMC85Mzk1MjVfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Аптека",
+        "Витамины и БАД",
+        "Лекарства",
+        "Аптечная косметика",
+        "Медицинские товары",
+        "Средства для личной гигиены",
+        "Техника для здоровья",
+        "Оптика, линзы",
+        "Витамины для коррекции веса"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22713-batonchik-gerber-zlakovyy-yabloko-vinograd-25-g",
+      "external_id": "22713",
+      "name": "Батончик Gerber Злаковый яблоко-виноград 25 г",
+      "price_line": "79,90 ₽ за 25 г · Без сахара",
+      "composition": "сок виноградный концентрированный, хлопья овсяные цельнозерновые (содержат глютен), сок яблочный концентрированный, мальтодекстрин, масло рапсовое низкоэруковое, мука овсяная цельнозерновая (содержит глютен), мука пшеничная (содержит глютен), хлопья банана, хлопья яблока, эмульгатор (лецитины) (содержит сою), крахмал кукурузный, загуститель (пектин), антиокислитель (концентрат смеси токоферолов). Продукт может содержать арахис, молоко, орехи",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Овсяное, Фруктовое",
+        "Добавки": "Яблоко, Виноград",
+        "Вес": "25.0 г",
+        "Способ приготовления": "Готовый к употреблению",
+        "Возраст ребенка": "С 12 мес",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Флоу-пак",
+        "Примечание к составу": "продукт может содержать молоко, орехи",
+        "Условия хранения": "при температуре от 0°C до +35°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре не выше +30°C и относительной влажности воздуха не более 70%",
+        "Срок хранения 2": "5 сут"
+      },
+      "description": "Gerber Злаковый батончик с яблоком и виноградом для питания детей старше 12 месяцев согласно законодательству РФ. Идеальной пищей для грудного ребенка является молоко матери. Всемирная организация здравоохранения рекомендует исключительно грудное вскармливание в первые шесть месяцев и последующее введение прикорма при продолжении грудного вскармливания. Компания Нестле поддерживает данную рекомендацию. Для принятия решения о сроках и способе введения данного продукта в рацион ребенка необходима консультация специалиста. Изготовлено без использования генетически модифицированных ингредиентов, искусственных консервантов, красителей и ароматизаторов. Подходит для полезного и здорового перекуса между едой. Без добавления сахара. Натуральная сладость фруктов и злаков.",
+      "collections_line": "В подборках Особенности состава: Без сахараБренд: GerberВес, гр: До 50Возраст ребёнка: С 12 месТип продукта: БатончикВкус/добавки: ВиноградВид упаковки: Флоу-пак",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyNzEzL29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDE2JTNBMzMlM0EwMS4yNTAzNzklMkIwMCUzQTAwLzIyNzEzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Товары для детей",
+        "Детское питание",
+        "Товары для кормления",
+        "Гигиена, уход за малышом",
+        "Игрушки, игры",
+        "Товары для детского творчества",
+        "Товары для школы",
+        "Товары для детской комнаты",
+        "Товары для мам",
+        "Коляски, автокресла",
+        "Детские спортивные товары",
+        "Сладости, сухие завтраки для детей"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/843388-batonchik-frutonyanya-yabloko-banan-klubnika-zlakovo-fruktovyy-s-12-mesyatsev-25-g",
+      "external_id": "843388",
+      "name": "Батончик ФрутоНяня Яблоко-банан-клубника злаково-фруктовый с 12 месяцев 25 г",
+      "price_line": "67,49 ₽ за 25 г · Без сахара",
+      "composition": "хлопья овсяные, сок яблочный концентрированный, продукт экструдированных круп и зернового сырья - кукурузные шарики (крупа кукурузная, инулин), фруктовый продукт из яблок и бананов (пюре из яблок концентрированное, сок из яблок концентрированный, пюре из бананов, желирующий агент - пектин, цитрусовое пищевое волокно), фруктовый продукт из яблок и клубники (пюре из яблок концентрированное, сок из яблок концентрированный, пюре из клубники, сок из рябины черноплодной концентрированный, желирующий агент - пектин, цитрусовое пищевое волокно, стабилизатор - камедь ксантановая, ароматизатор натуральный), масло кукурузное, загуститель - пектин, ароматизаторы натуральные",
+      "general_info": {
+        "Сырье": "Овсяное, Фруктовое",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Добавки": "Яблоко, Клубника, Банан",
+        "Вес": "25.0 г",
+        "Способ приготовления": "Готовый к употреблению",
+        "Возраст ребенка": "С 12 мес",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Флоу-пак",
+        "Условия хранения": "при температуре от 0°С до +25°С",
+        "Срок хранения": "10 мес"
+      },
+      "description": "Злаково-фруктовый батончик ФрутоНяня — это сытный и вкусный перекус, который сочетает в себе пользу фруктов и питательность злаков! Он приготовлен только из натуральных ингредиентов без добавления сахара — это идеальное решение для перекуса вне дома. С злаково-фруктовым батончиком ФрутоНяня можно смело отправляться на долгие прогулки!",
+      "collections_line": "В подборках Бренд: ФрутоНяняФорма выпуска: Батончик",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg0MzM4OC9vcmlnaW5hbC8xLzIwMjUtMTAtMzElMjAwOSUzQTQ4JTNBNDcuNDUwNDk5JTJCMDAlM0EwMC84NDMzODhfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Аптека",
+        "Витамины и БАД",
+        "Лекарства",
+        "Аптечная косметика",
+        "Медицинские товары",
+        "Средства для личной гигиены",
+        "Техника для здоровья",
+        "Оптика, линзы",
+        "Витамины для коррекции веса"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/675948-batonchik-frutonyanya-zlakovo-fruktovyy-yabloko-banan-grusha-25-g",
+      "external_id": "675948",
+      "name": "Батончик ФрутоНяня злаково-фруктовый яблоко-банан-груша 25 г",
+      "price_line": "52,90 ₽ за 25 г · Без сахара",
+      "composition": "хлопья овсяные, сок яблочный концентрированный, продукт экструдированных круп и зернового сырья - кукурузные шарики (крупа кукурузная, инулин), фруктовый продукт из яблок и бананов (пюре из яблок концентрированное, сок из яблок концентрированный, пюре из бананов, желирующий агент- пектин, цитрусовое пищевое волокно), фруктовый продукт из яблок и груш (пюре из яблок концентрированное, пюре из груш концентрированное, сок из яблок концентрированный, сок из груш концентрированный, желирующий агент - пектин, цитрусовое пищевое волокно, стабилизатор - камедь ксантановая, ароматизатор натуральный), масло кукурузное, загуститель - пектин, ароматизаторы натуральные",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Сырье": "Овсяное, Фруктовое",
+        "Добавки": "Яблоко, Груша, Банан",
+        "Вес": "25.0 г",
+        "Способ приготовления": "Готовый к употреблению",
+        "Возраст ребенка": "С 12 мес",
+        "Вид упаковки": "Флоу-пак",
+        "Условия хранения": "при температуре от 0°С до +25°С",
+        "Срок хранения": "10 мес"
+      },
+      "description": "Злаково-фруктовый батончик ФрутоНяня — это сытный и вкусный перекус, который сочетает в себе пользу фруктов и питательность злаков! Он приготовлен только из натуральных ингредиентов без добавления сахара — это идеальное решение для перекуса вне дома. С злаково-фруктовым батончиком ФрутоНяня можно смело отправляться на долгие прогулки!",
+      "collections_line": "В подборках Форма выпуска: БатончикБренд: ФрутоНяня",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY3NTk0OC9vcmlnaW5hbC8xLzIwMjYtMDUtMDQlMjAxNyUzQTA0JTNBMjIuMzQ3NDYxJTJCMDAlM0EwMC82NzU5NDhfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Аптека",
+        "Витамины и БАД",
+        "Лекарства",
+        "Аптечная косметика",
+        "Медицинские товары",
+        "Средства для личной гигиены",
+        "Техника для здоровья",
+        "Оптика, линзы",
+        "Витамины для коррекции веса"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1523936-batonchik-agusha-poleznyy-perekus-fruktovyy-yabloko-banan-s-12-mesyatsev-15-g-ef54788",
+      "external_id": "1523936",
+      "name": "Батончик Агуша Полезный перекус фруктовый яблоко-банан с 12 месяцев 15 г",
+      "price_line": "49,90 ₽ за 15 г",
+      "composition": "яблоко сушёное, пюре из банана, яблоко быстрозамороженное, концентрированные соки (из белого винограда, яблочный, лимонный), продукт экструдированных круп молотый рисовый, масло подсолнечное, концентрированное яблочное пюре, хлопья банана",
+      "general_info": {
+        "Сырье": "Фруктовое",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Добавки": "Яблоко, Банан",
+        "Вес": "15.0 г",
+        "Способ приготовления": "Готовый к употреблению",
+        "Возраст ребенка": "С 12 мес",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Флоу-пак",
+        "Примечание к составу": "Продукт может содержать незначительное количество глютена.",
+        "Условия хранения": "при температуре от +2°С до +25°С",
+        "Срок хранения": "8 мес",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +25°С",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Фруктовый батончик детский Агуша Яблоко-банан - это снэк для полезного перекуса. 100% натуральные фруктовые батончики для детей без сахара, добавления красителей и искусственных ароматизаторов - это детское питание с 12 месяцев. Благодаря мягкой текстуре этот батончик из фруктов удобно кусать и жевать, он не прилипает к зубам. Возможно появление белого налета из-за фруктовых сахаров естественного происхождения.",
+      "collections_line": "В подборках Бренд: АгушаФорма выпуска: Батончик",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjM5MzYvb3JpZ2luYWwvMS8yMDI1LTA4LTAxJTIwMTMlM0EzNCUzQTM4LjMxMDMwOSUyQjAwJTNBMDAvMTUyMzkzNl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Аптека",
+        "Витамины и БАД",
+        "Лекарства",
+        "Аптечная косметика",
+        "Медицинские товары",
+        "Средства для личной гигиены",
+        "Техника для здоровья",
+        "Оптика, линзы",
+        "Витамины для коррекции веса"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}
