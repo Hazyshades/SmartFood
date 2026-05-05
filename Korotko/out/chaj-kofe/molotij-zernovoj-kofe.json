@@ -1,0 +1,1540 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/molotij-zernovoj-kofe",
+    "fetched_at": "2026-05-04T15:38:49.820211+00:00"
+  },
+  "section": {
+    "slug": "chaj-kofe",
+    "name": "Чай, кофе"
+  },
+  "category": {
+    "slug": "molotij-zernovoj-kofe",
+    "name": "Молотый, зерновой кофе",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Чай, кофе",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Молотый, зерновой кофе"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/123304-kofe-illy-arabica-selection-efiopiya-v-zernah-250-g-84c56af",
+      "external_id": "123304",
+      "name": "Кофе Illy Arabica Selection Эфиопия в зернах 250 г",
+      "price_text": "Цена без скидки за 1 шт.1 929,00 ₽Цена со скидкой за 1 шт.1 299,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.1 299,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMzMwNC9vcmlnaW5hbC8xLzIwMjQtMTEtMTMlMjAxNSUzQTQ3JTNBMDguMTAzMzE4JTJCMDAlM0EwMC8xMjMzMDRfMS5qcGc=.avif",
+      "card_text": "4,9\n5\nСкидка\n-33%\nКофе Illy Arabica Selection Эфиопия в зернах 250 г\n250 г\nЦена без скидки за 1 шт.\n1 929,00 ₽\nЦена со скидкой за 1 шт.\n1 299,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20794582-kofe-poetti-daily-mokka-molotyy-250-g-09a0bcd",
+      "external_id": "20794582",
+      "name": "Кофе Poetti Daily Mokka молотый 250 г",
+      "price_text": "Цена без скидки за 1 шт.549,00 ₽Цена со скидкой за 1 шт.399,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.399,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNzk0NTgyL29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDEwJTNBMDUlM0E0Mi4xODg1OTklMkIwMCUzQTAwLzIwNzk0NTgyXzEuanBn.avif",
+      "card_text": "4,2\nСкидка\n-27%\nКофе Poetti Daily Mokka молотый 250 г\n250 г\nЦена без скидки за 1 шт.\n549,00 ₽\nЦена со скидкой за 1 шт.\n399,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/83189-kofe-illy-espresso-molotyy-250-g",
+      "external_id": "83189",
+      "name": "Кофе Illy Espresso молотый 250 г",
+      "price_text": "Цена без скидки за 1 шт.2 159,00 ₽Цена со скидкой за 1 шт.1 299,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.1 299,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzgzMTg5L29yaWdpbmFsLzEvMjAyNS0wNC0xNiUyMDEyJTNBMzMlM0EyOC4yODkwMzIlMkIwMCUzQTAwLzgzMTg5XzEuanBn.avif",
+      "card_text": "5\n3\nСкидка\n-40%\nКофе Illy Espresso молотый 250 г\n250 г\nЦена без скидки за 1 шт.\n2 159,00 ₽\nЦена со скидкой за 1 шт.\n1 299,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/418404-kofe-piazza-del-caffe-crema-vellutata-v-zernah-1-kg-f370eee",
+      "external_id": "418404",
+      "name": "Кофе Piazza del Caffe Crema Vellutata в зернах 1 кгВыгодная упаковка",
+      "price_text": "Цена без скидки за 1 шт.1 999,00 ₽Цена со скидкой за 1 шт.1 599,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.1 599,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQxODQwNC9vcmlnaW5hbC8xLzIwMjUtMDUtMDYlMjAxNSUzQTUzJTNBNTEuMzM4MjI2JTJCMDAlM0EwMC80MTg0MDRfMS5qcGc=.avif",
+      "card_text": "4,7\n11\nСкидка\n-20%\nКофе Piazza del Caffe Crema Vellutata в зернах 1 кг\nВыгодная упаковка\n1 кг\nЦена без скидки за 1 шт.\n1 999,00 ₽\nЦена со скидкой за 1 шт.\n1 599,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/195438-kofe-rioba-dolce-gusto-grande-v-kapsulah-10-g-h-16-sht",
+      "external_id": "195438",
+      "name": "Кофе Rioba Dolce Gusto Grande в капсулах 10 г х 16 шт",
+      "price_text": "Цена без скидки за 1 шт.499,00 ₽Цена со скидкой за 1 шт.469,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.469,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NTQzOC9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTExJTNBMzkuMTQ0MDE0JTJCMDAlM0EwMC8xOTU0MzhfMS5qcGc=.avif",
+      "card_text": "5\n1\nСкидка\n-6%\nКофе Rioba Dolce Gusto Grande в капсулах 10 г х 16 шт\n160 г\nЦена без скидки за 1 шт.\n499,00 ₽\nЦена со скидкой за 1 шт.\n469,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/195437-kofe-rioba-dolce-gusto-americano-v-kapsulah-10-g-h-16-sht",
+      "external_id": "195437",
+      "name": "Кофе Rioba Dolce Gusto Americano в капсулах 10 г х 16 шт",
+      "price_text": "Цена без скидки за 1 шт.499,00 ₽Цена со скидкой за 1 шт.469,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.469,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NTQzNy9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTA4JTNBMTAuNjI3MTc2JTJCMDAlM0EwMC8xOTU0MzdfMS5qcGc=.avif",
+      "card_text": "3,6\n24\nСкидка\n-6%\nКофе Rioba Dolce Gusto Americano в капсулах 10 г х 16 шт\n160 г\nЦена без скидки за 1 шт.\n499,00 ₽\nЦена со скидкой за 1 шт.\n469,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/21114414-kofe-piazza-del-caffe-gusto-forte-molotyy-250-g-8a55a80",
+      "external_id": "21114414",
+      "name": "Кофе Piazza del Caffe Gusto Forte молотый 250 г",
+      "price_text": "Цена без скидки за 1 шт.659,00 ₽Цена со скидкой за 1 шт.429,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.429,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxMTE0NDE0L29yaWdpbmFsLzEvMjAyNi0wNC0wMyUyMDExJTNBMDAlM0EyNS4zNDcwNzMlMkIwMCUzQTAwLzIxMTE0NDE0XzEuanBn.avif",
+      "card_text": "мало оценок\nСкидка\n-35%\nКофе Piazza del Caffe Gusto Forte молотый 250 г\n250 г\nЦена без скидки за 1 шт.\n659,00 ₽\nЦена со скидкой за 1 шт.\n429,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/29069725-kofe-illy-sredney-obzharki-v-zernah-250-g-dbd5e4a",
+      "external_id": "29069725",
+      "name": "Кофе Illy средней обжарки в зернах 250 г",
+      "price_text": "Цена без скидки за 1 шт.2 159,00 ₽Цена со скидкой за 1 шт.1 299,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.1 299,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI5MDY5NzI1L29yaWdpbmFsLzEvMjAyMy0xMi0xOVQxNCUzQTExJTNBMTIuNjY1NjM5JTJCMDAlM0EwMC8yOTA2OTcyNV8xLmpwZw==.avif",
+      "card_text": "Скидка\n-40%\nКофе Illy средней обжарки в зернах 250 г\n250 г\nЦена без скидки за 1 шт.\n2 159,00 ₽\nЦена со скидкой за 1 шт.\n1 299,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/332776-kofe-jardin-piazza-del-caffe-espresso-forte-v-zernah-1-kg-c6c6075",
+      "external_id": "332776",
+      "name": "Кофе Jardin Piazza del Caffe Espresso Forte в зернах 1 кгВыгодная упаковка",
+      "price_text": "Цена без скидки за 1 шт.1 899,00 ₽Цена со скидкой за 1 шт.1 299,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.1 299,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzMjc3Ni9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTklM0EwMCUzQTIxLjQ5NzE0NCUyQjAwJTNBMDAvMzMyNzc2XzEuanBn.avif",
+      "card_text": "мало оценок\n1\nСкидка\n-32%\nКофе Jardin Piazza del Caffe Espresso Forte в зернах 1 кг\nВыгодная упаковка\n1 кг\nЦена без скидки за 1 шт.\n1 899,00 ₽\nЦена со скидкой за 1 шт.\n1 299,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16733-kofe-kimbo-extra-cream-v-zernah-1-kg-2e6aa13",
+      "external_id": "16733",
+      "name": "Кофе Kimbo Extra Cream в зернах 1 кгВыгодная упаковка",
+      "price_text": "Цена без скидки за 1 шт.3 999,00 ₽Цена со скидкой за 1 шт.2 699,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.2 699,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NzMzL29yaWdpbmFsLzEvMjAyNC0xMS0xMyUyMDE1JTNBNTIlM0E0OC4wMTk5NTAlMkIwMCUzQTAwLzE2NzMzXzEuanBn.avif",
+      "card_text": "4,1\n4\nСкидка\n-33%\nКофе Kimbo Extra Cream в зернах 1 кг\nВыгодная упаковка\n1 кг\nЦена без скидки за 1 шт.\n3 999,00 ₽\nЦена со скидкой за 1 шт.\n2 699,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/47588200-kofe-rioba-cremoso-nespresso-arabika-v-kapsulah-5-2-g-x-10-sht-8683160",
+      "external_id": "47588200",
+      "name": "Кофе Rioba Cremoso Nespresso арабика в капсулах 5,2 г x 10...",
+      "price_text": "Цена без скидки за 1 шт.339,00 ₽Цена со скидкой за 1 шт.249,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.249,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3NTg4MjAwL29yaWdpbmFsLzEvMjAyNS0wNy0yMiUyMDE0JTNBMTQlM0EwNS41Njc4ODklMkIwMCUzQTAwLzQ3NTg4MjAwXzEuanBn.avif",
+      "card_text": "4,8\n1\nСкидка\n-27%\nКофе Rioba Cremoso Nespresso арабика в капсулах 5,2 г x 10...\n52 г\nЦена без скидки за 1 шт.\n339,00 ₽\nЦена со скидкой за 1 шт.\n249,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/33104041-kofe-poetti-professional-aroma-vending-v-zernah-1-kg-88debfc",
+      "external_id": "33104041",
+      "name": "Кофе Poetti Professional Aroma Vending в зернах 1 кгВыгодная упаковка",
+      "price_text": "Цена без скидки за 1 шт.2 219,00 ₽Цена со скидкой за 1 шт.1 499,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.1 499,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzMTA0MDQxL29yaWdpbmFsLzEvMjAyNC0xMi0yNyUyMDE3JTNBMDYlM0E0Ny4yMjYwNjklMkIwMCUzQTAwLzMzMTA0MDQxXzEuanBn.avif",
+      "card_text": "4\n15\nСкидка\n-32%\nКофе Poetti Professional Aroma Vending в зернах 1 кг\nВыгодная упаковка\n1 кг\nЦена без скидки за 1 шт.\n2 219,00 ₽\nЦена со скидкой за 1 шт.\n1 499,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/43809931-kofe-poetti-arabica-molotyy-250-g",
+      "external_id": "43809931",
+      "name": "Кофе Poetti Arabica молотый 250 г",
+      "price_text": "Цена без скидки за 1 шт.649,00 ₽Цена со скидкой за 1 шт.499,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.499,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQzODA5OTMxL29yaWdpbmFsLzEvMjAyNC0xMi0yMyUyMDE1JTNBNDklM0EyNy4yMzU2NTklMkIwMCUzQTAwLzQzODA5OTMxXzEuanBn.jpg",
+      "card_text": "4\n2\nСкидка\n-23%\nКофе Poetti Arabica молотый 250 г\n250 г\nЦена без скидки за 1 шт.\n649,00 ₽\nЦена со скидкой за 1 шт.\n499,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/50024460-kofe-rioba-cremoso-v-kapsulah-5-2-g-h-50-sht",
+      "external_id": "50024460",
+      "name": "Кофе Rioba Cremoso в капсулах 5,2 г х 50 шт",
+      "price_text": "Цена без скидки за 1 шт.1 349,00 ₽Цена со скидкой за 1 шт.1 119,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.1 119,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUwMDI0NDYwL29yaWdpbmFsLzEvMjAyNi0wMi0xMiUyMDExJTNBMzglM0E1OS43NTkyMTIlMkIwMCUzQTAwLzUwMDI0NDYwXzEuanBn.jpg",
+      "card_text": "Скидка\n-17%\nКофе Rioba Cremoso в капсулах 5,2 г х 50 шт\n260 г\nЦена без скидки за 1 шт.\n1 349,00 ₽\nЦена со скидкой за 1 шт.\n1 119,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/39626460-kofe-molinari-tradizione-smes-arabika-i-robusta-v-kapsulah-5-g-x-10-sht-8e35f02",
+      "external_id": "39626460",
+      "name": "Кофе Molinari Tradizione смесь арабика и робуста в капсулах...",
+      "price_text": "Цена без скидки за 1 шт.719,00 ₽Цена со скидкой за 1 шт.489,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.489,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5NjI2NDYwL29yaWdpbmFsLzEvMjAyNC0xMS0wMiUyMDE0JTNBMTYlM0E1Ny43MDQ3NzYlMkIwMCUzQTAwLzM5NjI2NDYwXzEuanBn.jpg",
+      "card_text": "мало оценок\n1\nСкидка\n-32%\nКофе Molinari Tradizione смесь арабика и робуста в капсулах...\n50 г\nЦена без скидки за 1 шт.\n719,00 ₽\nЦена со скидкой за 1 шт.\n489,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/48376605-kofe-rioba-decaff-v-kapsulah-5-2-g-h-10-sht-79db8f4",
+      "external_id": "48376605",
+      "name": "Кофе Rioba Decaff в капсулах 5,2 г х 10 шт",
+      "price_text": "Цена без скидки за 1 шт.339,00 ₽Цена со скидкой за 1 шт.249,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.249,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4Mzc2NjA1L29yaWdpbmFsLzEvMjAyNS0wOS0yN1QwNyUzQTI3JTNBMjUuMzY2NTk4JTJCMDAlM0EwMC80ODM3NjYwNV8xLnBuZw==.jpg",
+      "card_text": "Скидка\n-27%\nКофе Rioba Decaff в капсулах 5,2 г х 10 шт\n52 г\nЦена без скидки за 1 шт.\n339,00 ₽\nЦена со скидкой за 1 шт.\n249,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/48376606-kofe-rioba-armonioso-v-kapsulah-5-2-g-h-10-sht-8aaf2dd",
+      "external_id": "48376606",
+      "name": "Кофе Rioba Armonioso в капсулах 5,2 г х 10 шт",
+      "price_text": "Цена без скидки за 1 шт.339,00 ₽Цена со скидкой за 1 шт.249,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.249,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4Mzc2NjA2L29yaWdpbmFsLzEvMjAyNS0wOS0yN1QwNyUzQTI3JTNBMjUuNjc5ODQyJTJCMDAlM0EwMC80ODM3NjYwNl8xLnBuZw==.jpg",
+      "card_text": "мало оценок\nСкидка\n-27%\nКофе Rioba Armonioso в капсулах 5,2 г х 10 шт\n52 г\nЦена без скидки за 1 шт.\n339,00 ₽\nЦена со скидкой за 1 шт.\n249,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1422522-kofe-lebo-classic-molotyy-100-g-cf1e54f",
+      "external_id": "1422522",
+      "name": "Кофе Lebo Classic молотый 100 г",
+      "price_text": "Цена без скидки за 1 шт.229,00 ₽Цена со скидкой за 1 шт.169,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.169,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0MjI1MjIvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBMzclM0ExOS44MDM0OTUlMkIwMCUzQTAwLzE0MjI1MjJfMS5qcGc=.jpg",
+      "card_text": "Скидка\n-26%\nКофе Lebo Classic молотый 100 г\n100 г\nЦена без скидки за 1 шт.\n229,00 ₽\nЦена со скидкой за 1 шт.\n169,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/36235-kofe-ambassador-nero-v-zernah-1-kg-c2fc73a",
+      "external_id": "36235",
+      "name": "Кофе Ambassador Nero в зернах 1 кгВыгодная упаковка",
+      "price_text": "Цена без скидки за 1 шт.1 589,00 ₽Цена со скидкой за 1 шт.1 399,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.1 399,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2MjM1L29yaWdpbmFsLzEvMjAyNC0xMS0xMiUyMDExJTNBNTElM0EwOS40OTc2MzQlMkIwMCUzQTAwLzM2MjM1XzEuanBn.jpg",
+      "card_text": "3,8\n40\nСкидка\n-12%\nКофе Ambassador Nero в зернах 1 кг\nВыгодная упаковка\n1 кг\nЦена без скидки за 1 шт.\n1 589,00 ₽\nЦена со скидкой за 1 шт.\n1 399,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/49075449-kofe-rioba-arabika-v-zernah-1-kg-48146ab",
+      "external_id": "49075449",
+      "name": "Кофе Rioba арабика в зернах 1 кгВыгодная упаковка",
+      "price_text": "Цена без скидки за 1 шт.2 399,00 ₽Цена со скидкой за 1 шт.1 799,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.1 799,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ5MDc1NDQ5L29yaWdpbmFsLzEvMjAyNS0xMS0xOCUyMDE0JTNBMjElM0E1NC41OTI5MzQlMkIwMCUzQTAwLzQ5MDc1NDQ5XzEuanBn.jpg",
+      "card_text": "мало оценок\nСкидка\n-25%\nКофе Rioba арабика в зернах 1 кг\nВыгодная упаковка\n1 кг\nЦена без скидки за 1 шт.\n2 399,00 ₽\nЦена со скидкой за 1 шт.\n1 799,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/123304-kofe-illy-arabica-selection-efiopiya-v-zernah-250-g-84c56af",
+      "external_id": "123304",
+      "name": "Кофе Illy Arabica Selection Эфиопия в зернах 250 г",
+      "price_line": "1 299,00 ₽ за 250 г",
+      "composition": "100% арабика",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "В зёрнах",
+        "Вид кофе": "Арабика",
+        "Вес": "250.0 г",
+        "Степень обжарки": "Средняя",
+        "Вкус": "Натуральный",
+        "Добавки": "Без добавок",
+        "Способ приготовления": "Кофемашина",
+        "Страна происхождения": "Эфиопия",
+        "Условия хранения": "При температуре не выше +20°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "2 г"
+      },
+      "description": "Средняя обжарка. Кофе Илли Эфиопия обладает великолепным мягким ароматом с нотками жасмина и долгим приятным послевкусием. Кофе упакован в банку под давлением инертного газа, благодаря которой зерна не теряют свои вкусовые свойства на протяжении нескольких лет. Illy - уникальная компания. Восемь десятилетий опыта, непревзойденное знание биологии кофе, особая методика подготовки и обжарки кофе, инновации, перспективные технологии гарантируют высочайшее качество и уникальный вкус кофе Illy.",
+      "collections_line": "В подборках Вид упаковки: Металлическая банкаДобавки: Без добавокСорт кофе: АрабикаСтепень обжарки: СредняяСпособ приготовления: КофемашинаФорма выпуска кофе/какао: В зернахВес, гр: 201 - 300Бренд: Illy",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Мария",
+          "date": "2025-06-23",
+          "text": "Обычный кофе, не поняла почему такая цеха",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Олег",
+          "date": "2025-01-13",
+          "text": "Давно искал кофе в бюджетном сегменте , который не будет ни горчить ни кислить, ни еще чем-то отдавать, а просто аромтный кофе со вкусом кофе. Кофе с правильным вкусом.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2024-09-17",
+          "text": "Хороший кофе с нежным ароматом шоколода. До этого брала классический Илли, он тоже хорош по своему с кислинкой",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMzMwNC9vcmlnaW5hbC8xLzIwMjQtMTEtMTMlMjAxNSUzQTQ3JTNBMDguMTAzMzE4JTJCMDAlM0EwMC8xMjMzMDRfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Молотый, зерновой кофе"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20794582-kofe-poetti-daily-mokka-molotyy-250-g-09a0bcd",
+      "external_id": "20794582",
+      "name": "Кофе Poetti Daily Mokka молотый 250 г",
+      "price_line": "399,99 ₽ за 250 г",
+      "composition": "Натуральный жареный кофе, 100% Арабика.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид помола": "Средний",
+        "Форма": "Молотый",
+        "Вид кофе": "Смесь арабики и робусты",
+        "Вес": "250.0 г",
+        "Степень обжарки": "Тёмная",
+        "Вкус": "Натуральный",
+        "Добавки": "Без добавок",
+        "Способ приготовления": "Турка, Френч-пресс, В чашке",
+        "Условия хранения": "При температуре выше +27°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "17 мес"
+      },
+      "description": "Poetti Daily - это линейка натурального кофе высокого качества на каждый день. Эксперты с многолетним опытом в обжарке кофе и профессиональные бариста разработали бленды, чтобы кофе радовал вкусом и заряжал энергией. Бленд Daily Mokka - это купаж арабики и премиальной робусты средне-темной степени обжарки с насыщенным вкусом и ярким ореховым ароматом. Напиток высокой плотности с нотами горького шоколада и орехов идеально раскрывается при добавлении молока. Для приготовления в чашке, френч-прессе и фильтр-кофеварке.",
+      "collections_line": "В подборках Вид упаковки: ПакетСтепень помола: СреднийСтепень обжарки: ТёмнаяСпособ приготовления: АэропресcБренд: PoettiФорма выпуска кофе/какао: МолотыйВес, гр: 201 - 300Добавки: Без добавокСорт кофе: Смесь арабики и робусты",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNzk0NTgyL29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDEwJTNBMDUlM0E0Mi4xODg1OTklMkIwMCUzQTAwLzIwNzk0NTgyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Молотый, зерновой кофе"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/83189-kofe-illy-espresso-molotyy-250-g",
+      "external_id": "83189",
+      "name": "Кофе Illy Espresso молотый 250 г",
+      "price_line": "1 299,00 ₽ за 250 г",
+      "composition": "100% Арабика.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид помола": "Средний",
+        "Форма": "Молотый",
+        "Вид кофе": "Арабика",
+        "Вес": "250.0 г",
+        "Степень обжарки": "Средняя",
+        "Вкус": "Натуральный",
+        "Вкусовой оттенок": "Крепкий",
+        "Добавки": "Без добавок",
+        "Способ приготовления": "Турка",
+        "Страна происхождения": "Бразилия",
+        "Условия хранения": "В сухом прохладном месте",
+        "Срок хранения": "2 г",
+        "Условия хранения 2": "Избегать прямого попадания солнечных лучей"
+      },
+      "description": "Смесь девяти сортов элитной арабики. Металлическая банка, консервация в среде углекислого газа. Природное содержание кофеина не более 1,5 %. Средняя обжарка. Специальный помол для кофемашин готовящих классический итальянский эспрессо.",
+      "collections_line": "В подборках Бренд: IllyВид упаковки: Металлическая банкаВес, гр: 201 - 300Степень помола: СреднийСорт кофе: АрабикаСпособ приготовления: Френч-пресcФорма выпуска кофе/какао: МолотыйДобавки: Без добавокСтепень обжарки: Средняя",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Доминика",
+          "date": "2025-07-16",
+          "text": "Кофе вкусный, но цена космос. Есть аналоги не хуже и дешевле.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2025-01-03",
+          "text": "Отличная арабика! Пробуйте, не пожалеете!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2024-08-01",
+          "text": "Средней обжарки, ароматный, 100%арабика, насыщенный вкус, подходит для кофеварок и турки. Очень вкусный кофе. Производство Италия.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzgzMTg5L29yaWdpbmFsLzEvMjAyNS0wNC0xNiUyMDEyJTNBMzMlM0EyOC4yODkwMzIlMkIwMCUzQTAwLzgzMTg5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Молотый, зерновой кофе"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/418404-kofe-piazza-del-caffe-crema-vellutata-v-zernah-1-kg-f370eee",
+      "external_id": "418404",
+      "name": "Кофе Piazza del Caffe Crema Vellutata в зернах 1 кг",
+      "price_line": "1 599,00 ₽ за 1 кг · Выгодная упаковка",
+      "composition": "Кофе жареный, упаковочный газ азот.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "В зёрнах",
+        "Вид кофе": "Робуста",
+        "Вес": "1.0 кг",
+        "Степень обжарки": "Средняя",
+        "Вкус": "Натуральный",
+        "Вкусовой оттенок": "Мягкий",
+        "Добавки": "Без добавок",
+        "Способ приготовления": "Кофемашина",
+        "Условия хранения": "при температуре не выше +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "18 мес",
+        "Условия хранения 2": "После вскрытия в плотно закрытой упаковке",
+        "Срок хранения 2": "1 мес"
+      },
+      "description": "Зерна робусты средней обжарки дают мягкий напиток ровного вкуса без кислинки и с коротким приятным послевкусием. Робуста произрастает в странах Азии и Африки и отличается от арабики большей крепостью и высоким содержанием кофеина. Кофе дает отличную густую пенку.",
+      "collections_line": "В подборках Форма выпуска кофе/какао: В зернахДобавки: Без добавокСтепень обжарки: СредняяСпособ приготовления: КофемашинаВид упаковки: ПакетВес, гр: 701 - 1000Сорт кофе: РобустаБренд: Piazza del Caffe",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 11,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Людмила",
+          "date": "2025-12-20",
+          "text": "Отличный кофе",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Соня",
+          "date": "2025-11-13",
+          "text": "Из всей серии этот нравится больше всего",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александра",
+          "date": "2025-07-24",
+          "text": "Люблю за его мягкий вкус, без кислоты",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQxODQwNC9vcmlnaW5hbC8xLzIwMjUtMDUtMDYlMjAxNSUzQTUzJTNBNTEuMzM4MjI2JTJCMDAlM0EwMC80MTg0MDRfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Молотый, зерновой кофе"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/195438-kofe-rioba-dolce-gusto-grande-v-kapsulah-10-g-h-16-sht",
+      "external_id": "195438",
+      "name": "Кофе Rioba Dolce Gusto Grande в капсулах 10 г х 16 шт",
+      "price_line": "469,00 ₽ за 160 г",
+      "composition": "100% Арабика",
+      "general_info": {
+        "Вид помола": "Средний",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "Капсулы",
+        "Вид кофе": "Арабика",
+        "Вес": "160.0 г",
+        "Степень обжарки": "Средняя",
+        "Вкус": "Натуральный",
+        "Добавки": "Без добавок",
+        "Способ приготовления": "Капсульная кофеварка",
+        "Стандарт капсул": "Dolce Gusto",
+        "Вес единицы": "10.0 г",
+        "Количество в упаковке": "16 капс",
+        "Условия хранения": "При температуре не выше +20°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "2 г"
+      },
+      "description": "Metro Cash&amp;Carry - это имя стоит за одной из величайших историй успеха в современной торговле. На протяжении почти более 50 лет компания предлагает профессиональным клиентам широчайший ассортимент товаров, специально подобранных для их нужд.",
+      "collections_line": "В подборках Бренд: RiobaФорма выпуска кофе/какао: В капсулахВид упаковки: КартоннаяСпособ приготовления: Френч-пресcВес, гр: 101 - 200Добавки: Без добавокСтепень помола: СреднийСорт кофе: АрабикаСтепень обжарки: СредняяСтандарт капсул: Dolce Gusto",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Анастасия",
+          "date": "2025-02-22",
+          "text": "Мне нравится очень.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NTQzOC9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTExJTNBMzkuMTQ0MDE0JTJCMDAlM0EwMC8xOTU0MzhfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Молотый, зерновой кофе"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/195437-kofe-rioba-dolce-gusto-americano-v-kapsulah-10-g-h-16-sht",
+      "external_id": "195437",
+      "name": "Кофе Rioba Dolce Gusto Americano в капсулах 10 г х 16 шт",
+      "price_line": "469,00 ₽ за 160 г",
+      "composition": "100% Арабика",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид помола": "Средний",
+        "Форма": "Капсулы",
+        "Вид кофе": "Арабика",
+        "Вес": "160.0 г",
+        "Степень обжарки": "Средняя",
+        "Вкус": "Американо",
+        "Добавки": "Без добавок",
+        "Способ приготовления": "Капсульная кофеварка",
+        "Стандарт капсул": "Dolce Gusto",
+        "Вес единицы": "10.0 г",
+        "Количество в упаковке": "16 капс",
+        "Условия хранения": "При температуре не выше +20°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "2 г"
+      },
+      "description": "Metro Cash&amp;Carry - это имя стоит за одной из величайших историй успеха в современной торговле. На протяжении почти более 50 лет компания предлагает профессиональным клиентам широчайший ассортимент товаров, специально подобранных для их нужд.",
+      "collections_line": "В подборках Бренд: RiobaФорма выпуска кофе/какао: В капсулахВес, гр: 101 - 200Степень помола: СреднийСорт кофе: АрабикаСтепень обжарки: СредняяВид упаковки: КартоннаяДобавки: Без добавокСпособ приготовления: АэропресcСтандарт капсул: Dolce Gusto",
+      "reviews_summary": {
+        "rating_value": 3.6,
+        "review_count": 24,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Алина",
+          "date": "2026-02-16",
+          "text": "Вкусный кофе, но капсулы стали часто протекать!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александра",
+          "date": "2025-09-03",
+          "text": "Очень плохо. Заказывала эти капсулы долгое время. До этого был любимый кофе, вкусом была очень довольна! Последняя партия - каждая капсула лопается и протекает. Кофе сделать невозможно. Видимо в целях экономии удешевляют капсулу, но результат налицо. Не рекомендую.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Екатерина",
+          "date": "2025-08-26",
+          "text": "Не покупайте! Раньше были хорошие капсулы, теперь- кошмарные. 7 из 10 протекают и в мусор! И так уже вторая пачка. Качество кофе- очень хорошее, но капсулы.... Очень обидно, потому что цены немаленькие, а если выкидывать почти все🤦‍♀️",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NTQzNy9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTA4JTNBMTAuNjI3MTc2JTJCMDAlM0EwMC8xOTU0MzdfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Молотый, зерновой кофе"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/21114414-kofe-piazza-del-caffe-gusto-forte-molotyy-250-g-8a55a80",
+      "external_id": "21114414",
+      "name": "Кофе Piazza del Caffe Gusto Forte молотый 250 г",
+      "price_line": "429,00 ₽ за 250 г",
+      "composition": "Кофе жареный молотый.",
+      "general_info": {
+        "Вид помола": "Средний",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "Молотый",
+        "Вес": "250.0 г",
+        "Степень обжарки": "Тёмная",
+        "Вкус": "Натуральный",
+        "Добавки": "Без добавок",
+        "Страна происхождения": "Италия",
+        "Условия хранения": "при температуре от 0°С до +20°С",
+        "Срок хранения": "18 мес"
+      },
+      "description": "Gusto Forte означает «сильный вкус», так что этот бленд рекомендуется любителям крепкого кофе. Это арабика сильной прожарки, помол подходит для любого типа кофемашин и просто кофейников, но особено хорошо раскрывает свой характер в эспрессо.",
+      "collections_line": "В подборках Степень помола: СреднийСтепень обжарки: ТёмнаяБренд: Piazza del CaffeВид упаковки: ПакетДобавки: Без добавокСпособ приготовления: АэропресcФорма выпуска кофе/какао: МолотыйВес, гр: 201 - 300",
+      "reviews_summary": {
+        "rating_value": 1,
+        "review_count": null,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2025-03-12",
+          "text": "Впервые пью такой невкусный кофе. На вкус даже не скажешь что это кофе! Очень горький вкус чего-то жженого.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Надежда",
+          "date": "2025-02-20",
+          "text": "Не понравился, больше брать не буду. Возможно на любителя, но запах не приятный.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алена",
+          "date": "2024-02-20",
+          "text": "Насыщенный,ароматный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxMTE0NDE0L29yaWdpbmFsLzEvMjAyNi0wNC0wMyUyMDExJTNBMDAlM0EyNS4zNDcwNzMlMkIwMCUzQTAwLzIxMTE0NDE0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Молотый, зерновой кофе"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/29069725-kofe-illy-sredney-obzharki-v-zernah-250-g-dbd5e4a",
+      "external_id": "29069725",
+      "name": "Кофе Illy средней обжарки в зернах 250 г",
+      "price_line": "1 299,00 ₽ за 250 г",
+      "composition": "Арабика 100%.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "В зёрнах",
+        "Вид кофе": "Арабика",
+        "Вес": "250.0 г",
+        "Степень обжарки": "Средняя",
+        "Вкус": "Натуральный",
+        "Добавки": "Без добавок",
+        "Способ приготовления": "Кофемашина",
+        "Условия хранения": "При температуре от +10°С до +25°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Смесь девяти арабик дает уникальный вкус кофе Illy.",
+      "collections_line": "В подборках Сорт кофе: АрабикаСпособ приготовления: КофемашинаВид упаковки: ПакетВес, гр: 201 - 300Добавки: Без добавокСтепень обжарки: СредняяБренд: IllyФорма выпуска кофе/какао: В зернах",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI5MDY5NzI1L29yaWdpbmFsLzEvMjAyMy0xMi0xOVQxNCUzQTExJTNBMTIuNjY1NjM5JTJCMDAlM0EwMC8yOTA2OTcyNV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Молотый, зерновой кофе"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/332776-kofe-jardin-piazza-del-caffe-espresso-forte-v-zernah-1-kg-c6c6075",
+      "external_id": "332776",
+      "name": "Кофе Jardin Piazza del Caffe Espresso Forte в зернах 1 кг",
+      "price_line": "1 299,00 ₽ за 1 кг · Выгодная упаковка",
+      "composition": "робуста: 100%",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "В зёрнах",
+        "Вид кофе": "Робуста",
+        "Вес": "1.0 кг",
+        "Степень обжарки": "Тёмная",
+        "Вкус": "Натуральный",
+        "Добавки": "Без добавок",
+        "Способ приготовления": "Кофемашина",
+        "Условия хранения": "В сухом прохладном месте",
+        "Срок хранения": "2 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Форма выпуска кофе/какао: В зернахВид упаковки: ПакетВес, гр: 701 - 1000Сорт кофе: РобустаБренд: JardinДобавки: Без добавокСтепень обжарки: ТёмнаяСпособ приготовления: Кофемашина",
+      "reviews_summary": {
+        "rating_value": 3,
+        "review_count": 1,
+        "best_rating": 1,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Александра",
+          "date": "2023-11-03",
+          "text": "Ужасный кофе(( 100% робуста - иначе наверное быть не может (заказала и не заметила))",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzMjc3Ni9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTklM0EwMCUzQTIxLjQ5NzE0NCUyQjAwJTNBMDAvMzMyNzc2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Молотый, зерновой кофе"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16733-kofe-kimbo-extra-cream-v-zernah-1-kg-2e6aa13",
+      "external_id": "16733",
+      "name": "Кофе Kimbo Extra Cream в зернах 1 кг",
+      "price_line": "2 699,00 ₽ за 1 кг · Выгодная упаковка",
+      "composition": "80% арабики и 20% робусты.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "В зёрнах",
+        "Вид кофе": "Смесь арабики и робусты",
+        "Вес": "1.0 кг",
+        "Степень обжарки": "Средняя",
+        "Вкус": "Натуральный",
+        "Добавки": "Без добавок",
+        "Способ приготовления": "Кофемашина",
+        "Страна происхождения": "Бразилия, Индия, Колумбия",
+        "Условия хранения": "В сухом прохладном месте",
+        "Срок хранения": "2 г",
+        "Условия хранения 2": "Хранить в плотно закрытой упаковке"
+      },
+      "description": "Зерновой кофе из смеси арабики и робусты с насыщенным, гармоничным вкусом и пикантными сладко-кислыми нотками. Готовый напиток заряжает энергией, у него устойчивая пенка и яркий аромат.",
+      "collections_line": "В подборках Вид упаковки: ПакетФорма выпуска кофе/какао: В зернахВес, гр: 701 - 1000Добавки: Без добавокСорт кофе: Смесь арабики и робустыСтепень обжарки: СредняяСпособ приготовления: КофемашинаБренд: Kimbo",
+      "reviews_summary": {
+        "rating_value": 4.1,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2024-06-10",
+          "text": "Отличный кофе, рекомендую. Им реально наслаждаешься ❤️",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Денис",
+          "date": "2023-10-29",
+          "text": "Отличный кофе. Плотная, густая crema. Отлично для каппучино.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Эдуард",
+          "date": "2023-03-31",
+          "text": "Для капучино и американо отлично, горечь не чувствуется.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NzMzL29yaWdpbmFsLzEvMjAyNC0xMS0xMyUyMDE1JTNBNTIlM0E0OC4wMTk5NTAlMkIwMCUzQTAwLzE2NzMzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Молотый, зерновой кофе"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/47588200-kofe-rioba-cremoso-nespresso-arabika-v-kapsulah-5-2-g-x-10-sht-8683160",
+      "external_id": "47588200",
+      "name": "Кофе Rioba Cremoso Nespresso арабика в капсулах 5,2 г x 10 шт",
+      "price_line": "249,00 ₽ за 52 г",
+      "composition": "арабика.",
+      "general_info": {
+        "Вид помола": "Средний",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "Капсулы",
+        "Вид кофе": "Арабика",
+        "Вес": "52.0 г",
+        "Степень обжарки": "Средняя",
+        "Вкус": "Натуральный",
+        "Добавки": "Без добавок",
+        "Стандарт капсул": "Nespresso Original",
+        "Условия хранения": "при температуре от +5°С до +20°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Капсулы для кофемашин Nespresso, 10x5г используются для создания приятного на вкус напитка с тонким шлейфом аромата. Такой неповторимый бленд имеет сливочный вкус. Для его создания используются самые популярные сорта арабики, произрастающей в регионах африканского континента. В качестве добавки также используются Бразильские сорта. Кофе имеет приятный обволакивающий вкус с выраженными нотками тропических фруктов. Капсулы легко вставляются в предназначенный для этого отсек кофемашины, а после активации одной кнопки можно будет наслаждаться насыщенным напитком, который оставит после себя приятное послевкусие.",
+      "collections_line": "В подборках Вес, гр: 51 - 100Добавки: Без добавокСтепень обжарки: СредняяСпособ приготовления: АэропресcБренд: RiobaФорма выпуска кофе/какао: В капсулахВид упаковки: КартоннаяСтепень помола: СреднийСорт кофе: АрабикаСтандарт капсул: Nespresso Original",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Галина",
+          "date": "2025-08-23",
+          "text": "Капсулы алюминиевые, кофе ароматный и с небольшой пенкой, не кислый и не горький. Легкий, приятный и вкусный ♥️",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3NTg4MjAwL29yaWdpbmFsLzEvMjAyNS0wNy0yMiUyMDE0JTNBMTQlM0EwNS41Njc4ODklMkIwMCUzQTAwLzQ3NTg4MjAwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Молотый, зерновой кофе"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/33104041-kofe-poetti-professional-aroma-vending-v-zernah-1-kg-88debfc",
+      "external_id": "33104041",
+      "name": "Кофе Poetti Professional Aroma Vending в зернах 1 кг",
+      "price_line": "1 499,00 ₽ за 1 кг · Выгодная упаковка",
+      "composition": "бленд poetti professional aroma vending - темная степень обжарки формирует сбалансированный вкус с нотками шоколада и чернослива. приятное длительное послевкусие. бленд идеально подходит для вендинг оборудования. способ приготовления: в эспрессо машине и автоматической кофемашине",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "В зёрнах",
+        "Вид кофе": "Смесь арабики и робусты",
+        "Вес": "1.0 кг",
+        "Степень обжарки": "Тёмная",
+        "Вкус": "Натуральный",
+        "Вкусовой оттенок": "Насыщенный",
+        "Добавки": "Без добавок",
+        "Способ приготовления": "Капельная кофеварка",
+        "Особенности состава": "Натуральный",
+        "Условия хранения": "При температуре не выше +27°С",
+        "Срок хранения": "2 г",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре не выше +27°С",
+        "Срок хранения 2": "14 сут"
+      },
+      "description": "Бленд Poetti Professional Aroma Vending - темная степень обжарки формирует сбалансированный вкус с нотками шоколада и чернослива. Приятное длительное послевкусие. Бленд идеально подходит для вендинг оборудования. Способ приготовления: в эспрессо машине и автоматической кофемашине.",
+      "collections_line": "В подборках Вес, гр: 701 - 1000Добавки: Без добавокСпособ приготовления: КофемашинаБренд: PoettiФорма выпуска кофе/какао: В зернахВид упаковки: ПакетСорт кофе: Смесь арабики и робустыСтепень обжарки: Тёмная",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 15,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Михаил",
+          "date": "2026-03-10",
+          "text": "Брали данный товар. коллективу не понравился",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "каринэ",
+          "date": "2025-07-21",
+          "text": "Хороший кофе,покупали не один раз!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Яна",
+          "date": "2025-07-16",
+          "text": "Вкус не кислый, с приятной ноткой. Покупаю уже 6 раз.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzMTA0MDQxL29yaWdpbmFsLzEvMjAyNC0xMi0yNyUyMDE3JTNBMDYlM0E0Ny4yMjYwNjklMkIwMCUzQTAwLzMzMTA0MDQxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Молотый, зерновой кофе"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/43809931-kofe-poetti-arabica-molotyy-250-g",
+      "external_id": "43809931",
+      "name": "Кофе Poetti Arabica молотый 250 г",
+      "price_line": "499,00 ₽ за 250 г",
+      "composition": "арабика 100%",
+      "general_info": {
+        "Вид помола": "Тонкий",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "Молотый",
+        "Вид кофе": "Арабика",
+        "Вес": "250.0 г",
+        "Степень обжарки": "Средняя",
+        "Вкус": "Натуральный",
+        "Добавки": "Без добавок",
+        "Условия хранения": "при температуре от +5°C до +25°C",
+        "Срок хранения": "1 г"
+      },
+      "description": "Daily Arabica - это бленд из зерен 100% отборной арабики средней степени обжарки со сладким сбалансированным вкусом и ореховым ароматом. Напиток средней плотности раскрывается нотами спелых цитрусов и молочного шоколада. Идеален для приготовления в чашке, френч-прессе, автоматической кофемашине, капельной и гейзерной кофеварке.",
+      "collections_line": "В подборках Добавки: Без добавокФорма выпуска кофе/какао: МолотыйВид упаковки: КартоннаяСтепень помола: ТонкийСорт кофе: АрабикаСтепень обжарки: СредняяСпособ приготовления: Гейзерная кофеварка, мокаБренд: PoettiВес, гр: 201 - 300",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Артем",
+          "date": "2026-02-10",
+          "text": "Отвратительный кофе! Вкус никакой, ароматики нет. Ощущение, что 10 раз разбавили нормальный.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2026-01-09",
+          "text": "Отличный кофе, вкус мягкий, не горчит",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQzODA5OTMxL29yaWdpbmFsLzEvMjAyNC0xMi0yMyUyMDE1JTNBNDklM0EyNy4yMzU2NTklMkIwMCUzQTAwLzQzODA5OTMxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Молотый, зерновой кофе"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/50024460-kofe-rioba-cremoso-v-kapsulah-5-2-g-h-50-sht",
+      "external_id": "50024460",
+      "name": "Кофе Rioba Cremoso в капсулах 5,2 г х 50 шт",
+      "price_line": "1 119,00 ₽ за 260 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "Капсулы",
+        "Вид кофе": "Арабика",
+        "Вес": "260.0 г",
+        "Добавки": "Без добавок",
+        "Стандарт капсул": "Nespresso Original, Nespresso Vertuo, Nespresso Professional, Nespresso Carraro",
+        "Условия хранения": "при температуре не выше +10°С и относительной влажности воздуха не более 75%"
+      },
+      "description": "Капсулы для кофемашин Nespresso новый выгодный формат 50x5г неповторимого бленда имеет сливочный вкус. Для его создания используются самые популярные сорта арабики, произрастающей в регионах африканского континента. В качестве добавки также используются Бразильские сорта. Кофе имеет приятный обволакивающий вкус с выраженными нотками тропических фруктов. Капсулы легко вставляются в предназначенный для этого отсек кофемашины, а после активации одной кнопки можно будет наслаждаться насыщенным напитком, который оставит после себя приятное послевкусие.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUwMDI0NDYwL29yaWdpbmFsLzEvMjAyNi0wMi0xMiUyMDExJTNBMzglM0E1OS43NTkyMTIlMkIwMCUzQTAwLzUwMDI0NDYwXzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/39626460-kofe-molinari-tradizione-smes-arabika-i-robusta-v-kapsulah-5-g-x-10-sht-8e35f02",
+      "external_id": "39626460",
+      "name": "Кофе Molinari Tradizione смесь арабика и робуста в капсулах 5 г x 10 шт",
+      "price_line": "489,00 ₽ за 50 г",
+      "composition": "смесь арабики и робусты",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид помола": "Тонкий",
+        "Форма": "Капсулы",
+        "Вид кофе": "Смесь арабики и робусты",
+        "Вес": "50.0 г",
+        "Степень обжарки": "Средняя",
+        "Вкус": "Натуральный",
+        "Добавки": "Без добавок",
+        "Стандарт капсул": "Nespresso Original",
+        "Условия хранения": "при температуре от 0°C до +25°C",
+        "Срок хранения": "2 г"
+      },
+      "description": "Кофе Традиционе является результатом тщательного отбора зерен арабики и робусты. Для тех, кто любит более сильный вкус и темные, плотные крема. Кофе в алюминиевых капсулах для использования в кофемашинах формата Nespresso.",
+      "collections_line": "В подборках Вид упаковки: КартоннаяВес, гр: До 50Добавки: Без добавокСтепень помола: ТонкийСорт кофе: Смесь арабики и робустыСтепень обжарки: СредняяСпособ приготовления: Гейзерная кофеварка, мокаСтандарт капсул: Nespresso OriginalБренд: MolinariФорма выпуска кофе/какао: В капсулах",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Александр",
+          "date": "2025-10-09",
+          "text": "Очень ароматный. Обжарен чуть сильнее чем хотелось бы, но с молоком - весьма.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5NjI2NDYwL29yaWdpbmFsLzEvMjAyNC0xMS0wMiUyMDE0JTNBMTYlM0E1Ny43MDQ3NzYlMkIwMCUzQTAwLzM5NjI2NDYwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Молотый, зерновой кофе"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/48376605-kofe-rioba-decaff-v-kapsulah-5-2-g-h-10-sht-79db8f4",
+      "external_id": "48376605",
+      "name": "Кофе Rioba Decaff в капсулах 5,2 г х 10 шт",
+      "price_line": "249,00 ₽ за 52 г",
+      "composition": "100% обжаренный кофе, смесь арабики и робусты",
+      "general_info": {
+        "Вид помола": "Средний",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "Капсулы",
+        "Вид кофе": "Смесь арабики и робусты",
+        "Вес": "52.0 г",
+        "Степень обжарки": "Средняя",
+        "Вкус": "Натуральный",
+        "Добавки": "Без добавок",
+        "Стандарт капсул": "Nespresso Original",
+        "Условия хранения": "при температуре от +2°С до +25°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить в сухом месте",
+        "Срок хранения 2": "6 мес"
+      },
+      "description": "Rioba Decaff капсулы для кофемашин Nespresso 10 x 5 г позволяют создать ароматный напиток прямо у себя на кухне. Качественный декафинизированный кофе, изготовленный из бленда 90% арабики и 10% робусты методом водяного удаления кофеина. Охраняя богатый аромат и характерный вкус натурального кофе, капсулы обеспечивают минимальное содержание кофеина, делая их идеальным выбором для потребителей, стремящихся сократить потребление кофеина без потери удовольствия от чашечки любимого напитка.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4Mzc2NjA1L29yaWdpbmFsLzEvMjAyNS0wOS0yN1QwNyUzQTI3JTNBMjUuMzY2NTk4JTJCMDAlM0EwMC80ODM3NjYwNV8xLnBuZw=="
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/48376606-kofe-rioba-armonioso-v-kapsulah-5-2-g-h-10-sht-8aaf2dd",
+      "external_id": "48376606",
+      "name": "Кофе Rioba Armonioso в капсулах 5,2 г х 10 шт",
+      "price_line": "249,00 ₽ за 52 г",
+      "composition": null,
+      "general_info": {
+        "Вид помола": "Средний",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "Капсулы",
+        "Вид кофе": "Арабика",
+        "Вес": "52.0 г",
+        "Степень обжарки": "Средняя",
+        "Вкус": "Натуральный",
+        "Добавки": "Без добавок",
+        "Стандарт капсул": "Nespresso Original",
+        "Условия хранения": "при температуре от +2°С до +25°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить в сухом месте",
+        "Срок хранения 2": "6 мес"
+      },
+      "description": "Rioba Armonioso капсулы для кофемашин Nespresso 10 x 5 г созданы специально для приготовления ароматного напитка с глубоким вкусом. Для них использованы зерна 100 % арабики. Идеально подходят для любителей некрепких кофейных напитков, предпочитающих нежный и утончённый вкус без резкости. Капсулы обеспечивают неизменно высокое качество напитка и позволяют насладиться изысканным итальянским кофе прямо дома или в офисе.",
+      "collections_line": "В подборках Форма выпуска кофе/какао: В капсулахВид упаковки: КартоннаяСтепень помола: СреднийСорт кофе: АрабикаСтепень обжарки: СредняяСпособ приготовления: АэропресcБренд: RiobaВес, гр: 51 - 100Добавки: Без добавокСтандарт капсул: Nespresso Original",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4Mzc2NjA2L29yaWdpbmFsLzEvMjAyNS0wOS0yN1QwNyUzQTI3JTNBMjUuNjc5ODQyJTJCMDAlM0EwMC80ODM3NjYwNl8xLnBuZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Молотый, зерновой кофе"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1422522-kofe-lebo-classic-molotyy-100-g-cf1e54f",
+      "external_id": "1422522",
+      "name": "Кофе Lebo Classic молотый 100 г",
+      "price_line": "169,00 ₽ за 100 г",
+      "composition": "Купаж арабики с высокогорных плантаций Америки и Африки.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид помола": "Сверхтонкий",
+        "Форма": "Молотый",
+        "Вид кофе": "Арабика",
+        "Вес": "100.0 г",
+        "Степень обжарки": "Средняя",
+        "Вкус": "Натуральный",
+        "Вкусовой оттенок": "С горчинкой",
+        "Добавки": "Без добавок",
+        "Способ приготовления": "Турка",
+        "Страна происхождения": "Африка",
+        "Условия хранения": "При температуре не выше +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "2 г"
+      },
+      "description": "Превосходно сбалансированный купаж отборных кофейных сортов с высокогорных плантаций Америки и Африки в купаже. Тонкий помол идеально подойдет для приготовления в турке, нотки чернослива, деликатная горчинка и карамельное послевкусие наполнят вашу чашку классикой кофейного звучания.",
+      "collections_line": "В подборках Бренд: LeboВид упаковки: ПакетВес, гр: 51 - 100Сорт кофе: АрабикаСпособ приготовления: ТуркаФорма выпуска кофе/какао: МолотыйДобавки: Без добавокСтепень помола: СверхтонкийСтепень обжарки: Средняя",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0MjI1MjIvb3JpZ2luYWwvMS8yMDIzLTExLTMwVDE4JTNBMzclM0ExOS44MDM0OTUlMkIwMCUzQTAwLzE0MjI1MjJfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Молотый, зерновой кофе"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/36235-kofe-ambassador-nero-v-zernah-1-kg-c2fc73a",
+      "external_id": "36235",
+      "name": "Кофе Ambassador Nero в зернах 1 кг",
+      "price_line": "1 399,00 ₽ за 1 кг · Выгодная упаковка",
+      "composition": "Кофе натуральный зерновой. Смесь арабики и робусты.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "В зёрнах",
+        "Вид кофе": "Смесь арабики и робусты",
+        "Вес": "1.0 кг",
+        "Степень обжарки": "Тёмная",
+        "Вкус": "Натуральный",
+        "Вкусовой оттенок": "Крепкий",
+        "Добавки": "Без добавок",
+        "Способ приготовления": "Кофемашина",
+        "Условия хранения": "при температуре не выше +23°С",
+        "Срок хранения": "18 мес",
+        "Условия хранения 2": "Избегать прямого попадания солнечных лучей"
+      },
+      "description": "Традиционный итальянский эспрессо темной обжарки с насыщенным крепким вкусом и густой кремой.Бодрящий и ароматный, с долгим шоколадным послевкусием, Ambassador Nero не оставит равнодушными настоящих почитателей итальянской классики.",
+      "collections_line": "В подборках Вид упаковки: ПакетВес, гр: 701 - 1000Сорт кофе: Смесь арабики и робустыСтепень обжарки: ТёмнаяСпособ приготовления: КофемашинаДобавки: Без добавокБренд: AmbassadorФорма выпуска кофе/какао: В зернах",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2MjM1L29yaWdpbmFsLzEvMjAyNC0xMS0xMiUyMDExJTNBNTElM0EwOS40OTc2MzQlMkIwMCUzQTAwLzM2MjM1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Молотый, зерновой кофе"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/49075449-kofe-rioba-arabika-v-zernah-1-kg-48146ab",
+      "external_id": "49075449",
+      "name": "Кофе Rioba арабика в зернах 1 кг",
+      "price_line": "1 799,00 ₽ за 1 кг · Выгодная упаковка",
+      "composition": "кофе жареный в зернах 100% Арабика",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "В зёрнах",
+        "Вид кофе": "Арабика",
+        "Вес": "1.0 кг",
+        "Степень обжарки": "Средняя",
+        "Вкус": "Шоколад",
+        "Добавки": "Без добавок",
+        "Условия хранения": "при температуре не выше +27°С",
+        "Срок хранения": "2 г"
+      },
+      "description": "Кофе в зернах высшего качества, состоящий на 100% из отборной арабики. Продукт обладает выраженными оттенками вкуса фундука и темного шоколада, обеспечивая богатое послевкусие. Насыщенность напитка достигает 8 баллов из 10, что гарантирует яркий аромат и глубокую палитру вкусов. Средняя степень обжарки позволяет сохранить натуральный букет ароматов и подчеркнуть индивидуальность каждого кофейного зерна. Идеален для приготовления эспрессо, капучино и американо. Герметичная упаковка способствует длительному сохранению свежих свойств продукта.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ5MDc1NDQ5L29yaWdpbmFsLzEvMjAyNS0xMS0xOCUyMDE0JTNBMjElM0E1NC41OTI5MzQlMkIwMCUzQTAwLzQ5MDc1NDQ5XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

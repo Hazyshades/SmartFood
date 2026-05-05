@@ -1,0 +1,1897 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/chaj",
+    "fetched_at": "2026-05-04T15:14:43.807059+00:00"
+  },
+  "section": {
+    "slug": "chaj-kofe",
+    "name": "Чай, кофе"
+  },
+  "category": {
+    "slug": "chaj",
+    "name": "Чай",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Чай, кофе",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Чай"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/811732-chay-zelenyy-greenfield-flying-dragon-v-paketikah-100-sht",
+      "external_id": "811732",
+      "name": "Чай зеленый Greenfield Flying Dragon в пакетиках 100 шт",
+      "price_text": "Цена без скидки за 1 шт.449,00 ₽Цена со скидкой за 1 шт.309,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.309,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzgxMTczMi9vcmlnaW5hbC8xLzIwMjUtMTAtMzElMjAwOCUzQTQ5JTNBMzguMDMzMDc4JTJCMDAlM0EwMC84MTE3MzJfMS5qcGc=.avif",
+      "card_text": "5\n1\nСкидка\n-31%\nЧай зеленый Greenfield Flying Dragon в пакетиках 100 шт\n200 г\nЦена без скидки за 1 шт.\n449,00 ₽\nЦена со скидкой за 1 шт.\n309,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/47584739-chay-chyornyy-greenfield-s-aromatom-vishni-i-myatoy-1-5-g-h-20-sht-3e63aa6",
+      "external_id": "47584739",
+      "name": "Чай чёрный Greenfield с ароматом вишни и мятой 1,5 г х 20 шт",
+      "price_text": "Цена без скидки за 1 шт.159,00 ₽Цена со скидкой за 1 шт.119,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.119,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3NTg0NzM5L29yaWdpbmFsLzEvMjAyNS0xMS0xMCUyMDEyJTNBMzklM0EwMS4xMzM0NzclMkIwMCUzQTAwLzQ3NTg0NzM5XzEuanBn.avif",
+      "card_text": "мало оценок\nСкидка\n-25%\nЧай чёрный Greenfield с ароматом вишни и мятой 1,5 г х 20 шт\n36 г\nЦена без скидки за 1 шт.\n159,00 ₽\nЦена со скидкой за 1 шт.\n119,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/48645005-chay-travyanoy-herbarus-spokoystvie-balans-v-paketikah-1-8-g-h-24-sht-cbb570a",
+      "external_id": "48645005",
+      "name": "Чай травяной Herbarus Спокойствие-баланс в пакетиках 1,8 г...",
+      "price_text": "Цена без скидки за 1 шт.329,00 ₽Цена со скидкой за 1 шт.229,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.229,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4NjQ1MDA1L29yaWdpbmFsLzEvMjAyNS0xMC0yOCUyMDEzJTNBMjUlM0EzMi4wNDk3NjYlMkIwMCUzQTAwLzQ4NjQ1MDA1XzEuanBn.avif",
+      "card_text": "Скидка\n-30%\nЧай травяной Herbarus Спокойствие-баланс в пакетиках 1,8 г...\n43 г\nЦена без скидки за 1 шт.\n329,00 ₽\nЦена со скидкой за 1 шт.\n229,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/27649-chay-travyanoy-master-team-karkade-sudanskaya-roza-listovoy-250-g-daa5e45",
+      "external_id": "27649",
+      "name": "Чай травяной Master Team Каркаде Суданская роза листовой...",
+      "price_text": "Цена без скидки за 1 шт.369,00 ₽Цена со скидкой за 1 шт.249,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.249,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3NjQ5L29yaWdpbmFsLzEvMjAyNS0wNS0wNlQxNyUzQTUzJTNBMTUuNDA5OTIxJTJCMDAlM0EwMC8yNzY0OV8xLmpwZw==.avif",
+      "card_text": "мало оценок\nСкидка\n-33%\nЧай травяной Master Team Каркаде Суданская роза листовой...\n250 г\nЦена без скидки за 1 шт.\n369,00 ₽\nЦена со скидкой за 1 шт.\n249,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/30341-chay-zelenyy-ahmad-tea-jasmine-green-s-zhasminom-v-paketikah-2-g-h-25-sht-5c0e98a",
+      "external_id": "30341",
+      "name": "Чай зеленый Ahmad Tea Jasmine Green с жасмином в пакетиках...",
+      "price_text": "Цена без скидки за 1 шт.159,00 ₽Цена со скидкой за 1 шт.119,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.119,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwMzQxL29yaWdpbmFsLzEvMjAyNi0wNC0yMSUyMDE3JTNBMTIlM0E1MC4zOTM4NTElMkIwMCUzQTAwLzMwMzQxXzEuanBn.avif",
+      "card_text": "5\n2\nСкидка\n-25%\nЧай зеленый Ahmad Tea Jasmine Green с жасмином в пакетиках...\n50 г\nЦена без скидки за 1 шт.\n159,00 ₽\nЦена со скидкой за 1 шт.\n119,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16593-chay-chernyy-greenfield-earl-grey-fantasy-bergamot-v-paketikah-2-g-h-100-sht-3f0867d",
+      "external_id": "16593",
+      "name": "Чай черный Greenfield Earl Grey Fantasy бергамот в...",
+      "price_text": "Цена без скидки за 1 шт.449,00 ₽Цена со скидкой за 1 шт.309,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.309,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTkzL29yaWdpbmFsLzEvMjAyNS0xMC0yMiUyMDE4JTNBMjQlM0E0OC43MDUxNDglMkIwMCUzQTAwLzE2NTkzXzEuanBn.avif",
+      "card_text": "4,9\n7\nСкидка\n-31%\nЧай черный Greenfield Earl Grey Fantasy бергамот в...\n200 г\nЦена без скидки за 1 шт.\n449,00 ₽\nЦена со скидкой за 1 шт.\n309,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16563-chay-chernyy-greenfield-golden-ceylon-v-paketikah-2-g-h-100-sht",
+      "external_id": "16563",
+      "name": "Чай черный Greenfield Golden Ceylon в пакетиках 2 г х 100 шт",
+      "price_text": "Цена без скидки за 1 шт.449,00 ₽Цена со скидкой за 1 шт.309,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.309,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTYzL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDEzJTNBNTQlM0E1Ni42NjE1OTQlMkIwMCUzQTAwLzE2NTYzXzEuanBn.avif",
+      "card_text": "5\n10\nСкидка\n-31%\nЧай черный Greenfield Golden Ceylon в пакетиках 2 г х 100 шт\n200 г\nЦена без скидки за 1 шт.\n449,00 ₽\nЦена со скидкой за 1 шт.\n309,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/27641-chay-zelenyy-greenfield-green-melissa-v-paketikah-1-5-g-h-100-sht-c7c0e39",
+      "external_id": "27641",
+      "name": "Чай зеленый Greenfield Green Melissa в пакетиках 1,5 г х...",
+      "price_text": "Цена без скидки за 1 шт.449,00 ₽Цена со скидкой за 1 шт.309,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.309,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3NjQxL29yaWdpbmFsLzEvMjAyNS0xMi0yMyUyMDE0JTNBNTYlM0EyOC4zNDM4MjklMkIwMCUzQTAwLzI3NjQxXzEuanBn.avif",
+      "card_text": "4,9\n3\nСкидка\n-31%\nЧай зеленый Greenfield Green Melissa в пакетиках 1,5 г х...\n150 г\nЦена без скидки за 1 шт.\n449,00 ₽\nЦена со скидкой за 1 шт.\n309,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16594-chay-chernyy-greenfield-earl-grey-fantasy-listovoy-s-aromatom-bergamota-200-g",
+      "external_id": "16594",
+      "name": "Чай черный Greenfield Earl Grey Fantasy листовой с ароматом...",
+      "price_text": "Цена без скидки за 1 шт.359,00 ₽Цена со скидкой за 1 шт.279,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.279,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTk0L29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDA4JTNBMzglM0ExNS44ODI1ODYlMkIwMCUzQTAwLzE2NTk0XzEuanBn.avif",
+      "card_text": "5\n2\nСкидка\n-22%\nЧай черный Greenfield Earl Grey Fantasy листовой с ароматом...\n200 г\nЦена без скидки за 1 шт.\n359,00 ₽\nЦена со скидкой за 1 шт.\n279,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/36191-chay-chernyy-basilur-list-tseylona-uva-v-paketikah-2-g-100-sht-e4a3d0a",
+      "external_id": "36191",
+      "name": "Чай черный Basilur Лист Цейлона UVA в пакетиках 2 г 100 шт",
+      "price_text": "Цена без скидки за 1 шт.669,00 ₽Цена со скидкой за 1 шт.449,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.449,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2MTkxL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDklM0ExOC40NTI4NzIlMkIwMCUzQTAwLzM2MTkxXzEuanBn.avif",
+      "card_text": "4,8\n8\nСкидка\n-33%\nЧай черный Basilur Лист Цейлона UVA в пакетиках 2 г 100 шт\n200 г\nЦена без скидки за 1 шт.\n669,00 ₽\nЦена со скидкой за 1 шт.\n449,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16564-chay-chernyy-greenfield-golden-ceylon-listovoy-200-g",
+      "external_id": "16564",
+      "name": "Чай черный Greenfield Golden Ceylon листовой 200 г",
+      "price_text": "Цена без скидки за 1 шт.359,00 ₽Цена со скидкой за 1 шт.279,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.279,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTY0L29yaWdpbmFsLzEvMjAyNS0xMC0yMiUyMDEwJTNBMDYlM0E1NC43OTQ3NDklMkIwMCUzQTAwLzE2NTY0XzEuanBn.avif",
+      "card_text": "5\n2\nСкидка\n-22%\nЧай черный Greenfield Golden Ceylon листовой 200 г\n200 г\nЦена без скидки за 1 шт.\n359,00 ₽\nЦена со скидкой за 1 шт.\n279,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/17457180-chay-chernyy-ahmad-tea-earl-grey-s-aromatom-bergamota-v-paketikah-2-g-h-25-sht-afff4e3",
+      "external_id": "17457180",
+      "name": "Чай черный Ahmad Tea Earl Grey с ароматом бергамота в...",
+      "price_text": "Цена без скидки за 1 шт.161,00 ₽Цена со скидкой за 1 шт.119,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.119,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3NDU3MTgwL29yaWdpbmFsLzEvMjAyNi0wNC0yMyUyMDExJTNBMzglM0ExMS41NjQxOTAlMkIwMCUzQTAwLzE3NDU3MTgwXzEuanBn.avif",
+      "card_text": "5\n1\nСкидка\n-26%\nЧай черный Ahmad Tea Earl Grey с ароматом бергамота в...\n50 г\nЦена без скидки за 1 шт.\n161,00 ₽\nЦена со скидкой за 1 шт.\n119,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1572999-chay-greenfield-green-melissa-zelenyy-v-paketikah-25-sht-h-1-5-g",
+      "external_id": "1572999",
+      "name": "Чай Greenfield Green Melissa зеленый в пакетиках 25 шт х...",
+      "price_text": "Цена без скидки за 1 шт.133,00 ₽Цена со скидкой за 1 шт.94,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.94,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NzI5OTkvb3JpZ2luYWwvMS8yMDI1LTEwLTMxJTIwMDglM0E1MiUzQTAwLjEwNDc5NyUyQjAwJTNBMDAvMTU3Mjk5OV8xLmpwZw==.jpg",
+      "card_text": "5\n2\nСкидка\n-29%\nЧай Greenfield Green Melissa зеленый в пакетиках 25 шт х...\n37,5 г\nЦена без скидки за 1 шт.\n133,00 ₽\nЦена со скидкой за 1 шт.\n94,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/34458-chay-chernyy-ahmad-tea-earl-grey-s-aromatom-bergamota-listovoy-200-g-e3bd2f2",
+      "external_id": "34458",
+      "name": "Чай черный Ahmad Tea Earl Grey с ароматом бергамота...",
+      "price_text": "Цена без скидки за 1 шт.449,00 ₽Цена со скидкой за 1 шт.349,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.349,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0NDU4L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBMzglM0EwMC44NjM0NTYlMkIwMCUzQTAwLzM0NDU4XzEuanBn.jpg",
+      "card_text": "4,6\n6\nСкидка\n-22%\nЧай черный Ahmad Tea Earl Grey с ароматом бергамота...\n200 г\nЦена без скидки за 1 шт.\n449,00 ₽\nЦена со скидкой за 1 шт.\n349,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1288129-chay-travyanoy-greenfield-rich-camomile-v-paketikah-1-5-g-h-25-sht-631e27c",
+      "external_id": "1288129",
+      "name": "Чай травяной Greenfield Rich Camomile в пакетиках 1,5 г х...",
+      "price_text": "Цена без скидки за 1 шт.133,00 ₽Цена со скидкой за 1 шт.94,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.94,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyODgxMjkvb3JpZ2luYWwvMS8yMDI2LTA0LTIyJTIwMTAlM0EwNSUzQTAxLjE5NzkwNSUyQjAwJTNBMDAvMTI4ODEyOV8xLmpwZw==.jpg",
+      "card_text": "4,4\n1\nСкидка\n-29%\nЧай травяной Greenfield Rich Camomile в пакетиках 1,5 г х...\n37,5 г\nЦена без скидки за 1 шт.\n133,00 ₽\nЦена со скидкой за 1 шт.\n94,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/34412-chay-chernyy-basilur-chaynyy-ostrov-tseylon-gold-listovoy-100-g",
+      "external_id": "34412",
+      "name": "Чай черный Basilur Чайный остров Цейлон Gold листовой 100 г",
+      "price_text": "Цена без скидки за 1 шт.389,00 ₽Цена со скидкой за 1 шт.249,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.249,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0NDEyL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDMlM0E0NC4xNDc1MTglMkIwMCUzQTAwLzM0NDEyXzEuanBn.jpg",
+      "card_text": "5\n5\nСкидка\n-36%\nЧай черный Basilur Чайный остров Цейлон Gold листовой 100 г\n100 г\nЦена без скидки за 1 шт.\n389,00 ₽\nЦена со скидкой за 1 шт.\n249,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/47584738-chay-chyornyy-greenfield-s-aromatom-yudzu-ananasa-i-lemongrassa-1-5-g-h-20-sht-b6a6979",
+      "external_id": "47584738",
+      "name": "Чай чёрный Greenfield с ароматом юдзу ананаса и лемонграсса...",
+      "price_text": "Цена без скидки за 1 шт.159,00 ₽Цена со скидкой за 1 шт.119,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.119,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3NTg0NzM4L29yaWdpbmFsLzEvMjAyNS0wOC0xMiUyMDEzJTNBMDElM0ExNC4zMDIxMzQlMkIwMCUzQTAwLzQ3NTg0NzM4XzEuanBn.jpg",
+      "card_text": "мало оценок\n1\nСкидка\n-25%\nЧай чёрный Greenfield с ароматом юдзу ананаса и лемонграсса...\n36 г\nЦена без скидки за 1 шт.\n159,00 ₽\nЦена со скидкой за 1 шт.\n119,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15294661-chay-chernyy-ahmad-tea-classic-black-tea-klassicheskiy-v-paketikah-2-g-h-100-sht-fef5d81",
+      "external_id": "15294661",
+      "name": "Чай черный Ahmad Tea Classic Black Tea классический в...",
+      "price_text": "Цена без скидки за 1 шт.409,00 ₽Цена со скидкой за 1 шт.279,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.279,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1Mjk0NjYxL29yaWdpbmFsLzEvMjAyNi0wNC0wOCUyMDA5JTNBMDklM0E1Ni4yMDU4OTglMkIwMCUzQTAwLzE1Mjk0NjYxXzEuanBn.jpg",
+      "card_text": "мало оценок\nСкидка\n-32%\nЧай черный Ahmad Tea Classic Black Tea классический в...\n200 г\nЦена без скидки за 1 шт.\n409,00 ₽\nЦена со скидкой за 1 шт.\n279,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22083303-chay-zelenyy-richard-klubnika-aloe-v-paketikah-1-5-g-x-25-sht-f2f0e2d",
+      "external_id": "22083303",
+      "name": "Чай зеленый Richard клубника-алоэ в пакетиках 1,5 г x 25 шт",
+      "price_text": "Цена без скидки за 1 шт.119,00 ₽Цена со скидкой за 1 шт.99,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.99,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyMDgzMzAzL29yaWdpbmFsLzEvMjAyNi0wNC0wNyUyMDA2JTNBMDAlM0E1NC4zMDExMzIlMkIwMCUzQTAwLzIyMDgzMzAzXzEuanBn.jpg",
+      "card_text": "4,8\n11\nСкидка\n-16%\nЧай зеленый Richard клубника-алоэ в пакетиках 1,5 г x 25 шт\n37,5 г\nЦена без скидки за 1 шт.\n119,00 ₽\nЦена со скидкой за 1 шт.\n99,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/60123-chay-chernyy-greenfield-earl-grey-fantasy-v-paketikah-2-g-h-25-sht",
+      "external_id": "60123",
+      "name": "Чай черный Greenfield Earl Grey Fantasy в пакетиках 2 г х...",
+      "price_text": "Цена без скидки за 1 шт.133,00 ₽Цена со скидкой за 1 шт.94,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.94,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzYwMTIzL29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDEyJTNBMDYlM0EwMy44OTcwMDIlMkIwMCUzQTAwLzYwMTIzXzEuanBn.jpg",
+      "card_text": "5\nСкидка\n-29%\nЧай черный Greenfield Earl Grey Fantasy в пакетиках 2 г х...\n50 г\nЦена без скидки за 1 шт.\n133,00 ₽\nЦена со скидкой за 1 шт.\n94,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16562-chay-zelenyy-greenfield-flying-dragon-listovoy-200-g-b914a3e",
+      "external_id": "16562",
+      "name": "Чай зеленый Greenfield Flying Dragon листовой 200 г",
+      "price_text": "Цена без скидки за 1 шт.359,00 ₽Цена со скидкой за 1 шт.279,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.279,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTYyL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDElM0E0NS40Mjg3NDAlMkIwMCUzQTAwLzE2NTYyXzEuanBn.jpg",
+      "card_text": "4,3\n2\nСкидка\n-22%\nЧай зеленый Greenfield Flying Dragon листовой 200 г\n200 г\nЦена без скидки за 1 шт.\n359,00 ₽\nЦена со скидкой за 1 шт.\n279,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1152843-chay-chernyy-mayskiy-korona-rossiyskoy-imperii-listovoy-200-g-7a83d85",
+      "external_id": "1152843",
+      "name": "Чай черный Майский Корона Российской Империи листовой 200 г",
+      "price_text": "Цена без скидки за 1 шт.349,00 ₽Цена со скидкой за 1 шт.249,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.249,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExNTI4NDMvb3JpZ2luYWwvMS8yMDI2LTAyLTE0JTIwMDclM0E0NiUzQTA4LjEzMTAwNSUyQjAwJTNBMDAvMTE1Mjg0M18xLnBuZw==.jpg",
+      "card_text": "5\n4\nСкидка\n-29%\nЧай черный Майский Корона Российской Империи листовой 200 г\n200 г\nЦена без скидки за 1 шт.\n349,00 ₽\nЦена со скидкой за 1 шт.\n249,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16628589-chay-zelenyy-greenfield-jasmine-dream-v-paketikah-2-g-h-100-sht-c3bea22",
+      "external_id": "16628589",
+      "name": "Чай зеленый Greenfield Jasmine Dream в пакетиках 2 г х 100...",
+      "price_text": "Цена без скидки за 1 шт.449,00 ₽Цена со скидкой за 1 шт.309,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.309,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NjI4NTg5L29yaWdpbmFsLzEvMjAyMy0xMS0zMFQxOCUzQTQ5JTNBMjQuNjAwNTcyJTJCMDAlM0EwMC8xNjYyODU4OV8xLmpwZw==.jpg",
+      "card_text": "мало оценок\n2\nСкидка\n-31%\nЧай зеленый Greenfield Jasmine Dream в пакетиках 2 г х 100...\n200 г\nЦена без скидки за 1 шт.\n449,00 ₽\nЦена со скидкой за 1 шт.\n309,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/811732-chay-zelenyy-greenfield-flying-dragon-v-paketikah-100-sht",
+      "external_id": "811732",
+      "name": "Чай зеленый Greenfield Flying Dragon в пакетиках 100 шт",
+      "price_line": "309,00 ₽ за 200 г",
+      "composition": "Чай зеленый байховый.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип чая": "Зелёный",
+        "Вкус/Добавки": "Без добавок",
+        "Вес": "200.0 г",
+        "Форма сырья": "Листовой",
+        "Фасовка чая": "В пакетиках, В сашетах",
+        "Размер листа": "Мелколистовой",
+        "Вес единицы": "2.0 г",
+        "Количество в упаковке": "100 шт",
+        "Страна происхождения": "Китай",
+        "Особенности состава": "Ароматизированный",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "Хранить в сухом прохладном месте",
+        "Срок хранения": "2 г"
+      },
+      "description": "Тысячелетняя традиция создания китайского зеленого чая продолжается в благородном плантационном чае Greenfield Flying Dragon. Классический мягкий вкус и тонкий цветочный аромат чая Flying Dragon освежает, придает сил и оказывает благотворное влияние на организм.",
+      "collections_line": "В подборках Бренд: GreenfieldФасовка чая: В сашетахФорма чая: ЛистовойВид упаковки: КартоннаяТип продукта: ЧайВес, гр: 101 - 200Размер листа: МелколистовойКоличество пакетиков: 61 - 100",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Оксана",
+          "date": "2024-01-24",
+          "text": "Хороший чай. На работе нет возможности заваривать рассыпной крупнолистовой, выбрала этот. Без всяких ароматизаторов, крепкий чай с легкой горчинкой",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzgxMTczMi9vcmlnaW5hbC8xLzIwMjUtMTAtMzElMjAwOCUzQTQ5JTNBMzguMDMzMDc4JTJCMDAlM0EwMC84MTE3MzJfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чай"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/47584739-chay-chyornyy-greenfield-s-aromatom-vishni-i-myatoy-1-5-g-h-20-sht-3e63aa6",
+      "external_id": "47584739",
+      "name": "Чай чёрный Greenfield с ароматом вишни и мятой 1,5 г х 20 шт",
+      "price_line": "119,00 ₽ за 36 г",
+      "composition": "чёрный чай с ароматом вишни и мятой",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип чая": "Чёрный",
+        "Вкус/Добавки": "Вишня, Мята",
+        "Вес": "36.0 г",
+        "Форма сырья": "Измельченный",
+        "Фасовка чая": "В пирамидках",
+        "Количество в упаковке": "20 пак",
+        "Особенности состава": "Ароматизированный",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "при температуре от +15°C до +21°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "2 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: GreenfieldВес, гр: До 50Форма чая: ИзмельченныйКоличество пакетиков: до 20Фасовка чая: В пирамидкахВид упаковки: КартоннаяТип продукта: Чай",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3NTg0NzM5L29yaWdpbmFsLzEvMjAyNS0xMS0xMCUyMDEyJTNBMzklM0EwMS4xMzM0NzclMkIwMCUzQTAwLzQ3NTg0NzM5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чай"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/48645005-chay-travyanoy-herbarus-spokoystvie-balans-v-paketikah-1-8-g-h-24-sht-cbb570a",
+      "external_id": "48645005",
+      "name": "Чай травяной Herbarus Спокойствие-баланс в пакетиках 1,8 г х 24 шт",
+      "price_line": "229,00 ₽ за 43 г",
+      "composition": "Мята, шиповник, мелисса, душица, ромашка, гибискус, ежевика лист, смородина ягода.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип чая": "Травяной, цветочный",
+        "Вид чая": "Травяной сбор",
+        "Вкус/Добавки": "Смесь трав",
+        "Вес": "43.0 г",
+        "Форма сырья": "Измельченный",
+        "Фасовка чая": "В пакетиках",
+        "Количество в упаковке": "24 шт",
+        "Страна происхождения": "Россия",
+        "Особенности состава": "Без красителей",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "при температуре от +5°С до +20°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Яркий неповторимый вкус и только натуральные ингредиенты – перед вами чай и чайные напитки HERBARUS. СВЕЖИЙ Мы собираем травы вручную и нарезаем только перед смешиванием – так мы сохраняем их природную пользу и свежесть. ПОЛЕЗНЫЙ Только натуральные травы и ягоды в составе. Без искусственных добавок и ароматизаторов. Без кофеина. ВКУСНЫЙ Удовольствие в каждой чашке благодаря богатому, яркому аромату и вкусу. Авторский купаж от первоклассного титестера и эксперта в травах. Травяной чай в пакетиках &#34;Спокойствие Баланс&#34;, 24 пакетика. Благородное освежающее сочетание трав и ягод на основе композиции из мяты, шиповника и мелиссы с богатым послевкусием. Травы, входящие в купаж, обладают умеренно успокаивающим действием, благотворно влияющим на нервную систему. Как заваривать чай Гербарус? Залейте пакетик водой при температуре 95°C и подождите 7-10 минут.",
+      "collections_line": "В подборках Фасовка чая: В пакетикахВид упаковки: КартоннаяТип продукта: ЧайФорма чая: ИзмельченныйВес, гр: До 50Количество пакетиков: 21 - 30Бренд: Herbarus",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4NjQ1MDA1L29yaWdpbmFsLzEvMjAyNS0xMC0yOCUyMDEzJTNBMjUlM0EzMi4wNDk3NjYlMkIwMCUzQTAwLzQ4NjQ1MDA1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чай"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/27649-chay-travyanoy-master-team-karkade-sudanskaya-roza-listovoy-250-g-daa5e45",
+      "external_id": "27649",
+      "name": "Чай травяной Master Team Каркаде Суданская роза листовой 250 г",
+      "price_line": "249,00 ₽ за 250 г",
+      "composition": "Чашелистики цветков Гибискуса.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип чая": "Травяной, цветочный",
+        "Вид чая": "Каркаде",
+        "Вкус/Добавки": "Гибискус",
+        "Вес": "250.0 г",
+        "Форма сырья": "Измельченный",
+        "Фасовка чая": "В пачке",
+        "Размер листа": "Крупнолистовой",
+        "Страна происхождения": "Россия",
+        "Особенности состава": "Без ароматизаторов",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "В сухом прохладном месте при относительной влажности воздуха не более 70% отдельно от остро пахнущих продуктов",
+        "Срок хранения": "2 г"
+      },
+      "description": "Гибискус, суданская роза, каркаде – названия одного и того же растения, известного на Востоке с древних времен. Благодаря большому содержанию витаминов и антиоксидантов каркаде заслужил титул лекарства от всех болезней. Неудивительно, что напиток из суданской розы был так любим египетскими фараонами, знавшими толк в роскоши.",
+      "collections_line": "В подборках Фасовка чая: В пачкеТип продукта: ЧайВид упаковки: ПакетВес, гр: 201 - 300Форма чая: ИзмельченныйРазмер листа: КрупнолистовойБренд: Master TeamОсобенности: Без ароматизаторов",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3NjQ5L29yaWdpbmFsLzEvMjAyNS0wNS0wNlQxNyUzQTUzJTNBMTUuNDA5OTIxJTJCMDAlM0EwMC8yNzY0OV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чай"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/30341-chay-zelenyy-ahmad-tea-jasmine-green-s-zhasminom-v-paketikah-2-g-h-25-sht-5c0e98a",
+      "external_id": "30341",
+      "name": "Чай зеленый Ahmad Tea Jasmine Green с жасмином в пакетиках 2 г х 25 шт",
+      "price_line": "119,00 ₽ за 50 г",
+      "composition": "чай зеленый байховый листовой мелкий китайский, цветы жасмина",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип чая": "Зелёный",
+        "Вкус/Добавки": "Жасмин",
+        "Вес": "50.0 г",
+        "Форма сырья": "Листовой",
+        "Фасовка чая": "В пакетиках, В сашетах",
+        "Размер листа": "Мелколистовой",
+        "Вес единицы": "2.0 г",
+        "Количество в упаковке": "25 пак",
+        "Страна происхождения": "Китай",
+        "Особенности состава": "Без ГМО",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "в сухом прохладном месте",
+        "Срок хранения": "30 мес"
+      },
+      "description": "Утонченный купаж китайского длиннолистового чая с с бутонами и цветами жасмина. При заваривании дает настой золотисто-зеленого цвета со сладким вкусом, ароматом жасмина и тонким ореховым послевкусием - ярким примером лучшего китайского чая.",
+      "collections_line": "В подборках Фасовка чая: В пакетикахВид упаковки: КартоннаяТип продукта: ЧайФорма чая: ЛистовойКоличество пакетиков: 21 - 30Бренд: Ahmad TeaВес, гр: До 50Размер листа: Мелколистовой",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Анастасия",
+          "date": "2025-04-22",
+          "text": "Мой любимый чай! Лучше пока не нашла!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2022-06-14",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwMzQxL29yaWdpbmFsLzEvMjAyNi0wNC0yMSUyMDE3JTNBMTIlM0E1MC4zOTM4NTElMkIwMCUzQTAwLzMwMzQxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чай"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16593-chay-chernyy-greenfield-earl-grey-fantasy-bergamot-v-paketikah-2-g-h-100-sht-3f0867d",
+      "external_id": "16593",
+      "name": "Чай черный Greenfield Earl Grey Fantasy бергамот в пакетиках 2 г х 100 шт",
+      "price_line": "309,00 ₽ за 200 г",
+      "composition": "Чай черный байховый, натуральный ароматизатор бергамот.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип чая": "Чёрный",
+        "Вид чая": "Эрл Грей",
+        "Вкус/Добавки": "Бергамот",
+        "Вес": "200.0 г",
+        "Форма сырья": "Листовой",
+        "Фасовка чая": "В пакетиках, В сашетах",
+        "Размер листа": "Мелколистовой",
+        "Вес единицы": "2.0 г",
+        "Количество в упаковке": "100 пак",
+        "Страна происхождения": "Шри-Ланка",
+        "Особенности состава": "Ароматизированный",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "В сухом помещении отдельно от сильнопахнущих веществ при относительной влажности не более 70%",
+        "Срок хранения": "3 г"
+      },
+      "description": "Черный цейлонский чай из провинции Ува с цедрой цитрусовых и ароматом бергамота, современная вариация на тему классического рецепта чая Эрл Грей.",
+      "collections_line": "В подборках Бренд: GreenfieldТип продукта: ЧайВес, гр: 101 - 200Форма чая: ЛистовойРазмер листа: МелколистовойКоличество пакетиков: 61 - 100Фасовка чая: В сашетахВид упаковки: Картонная",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTkzL29yaWdpbmFsLzEvMjAyNS0xMC0yMiUyMDE4JTNBMjQlM0E0OC43MDUxNDglMkIwMCUzQTAwLzE2NTkzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чай"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16563-chay-chernyy-greenfield-golden-ceylon-v-paketikah-2-g-h-100-sht",
+      "external_id": "16563",
+      "name": "Чай черный Greenfield Golden Ceylon в пакетиках 2 г х 100 шт",
+      "price_line": "309,00 ₽ за 200 г",
+      "composition": "Чай черный байховый цейлонский.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип чая": "Чёрный",
+        "Вкус/Добавки": "Без добавок",
+        "Вес": "200.0 г",
+        "Форма сырья": "Листовой",
+        "Фасовка чая": "В пакетиках, В сашетах",
+        "Размер листа": "Мелколистовой",
+        "Вес единицы": "2.0 г",
+        "Количество в упаковке": "100 пак",
+        "Страна происхождения": "Шри-Ланка",
+        "Особенности состава": "Без ароматизаторов",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "В чистом, хорошо вентилируемом помещении без посторонних запахов с относительной влажностью воздуха не выше 70%",
+        "Срок хранения": "3 г"
+      },
+      "description": "Крупнолистовой цейлонский чай из провинции Ругуну, расположенной на юге острова Шри-Ланка. Отличается идеально сбалансированным мягким вкусом с тонкими пряными оттенками и ярким свежим ароматом, присущим элитным цейлонским чаям.",
+      "collections_line": "В подборках Бренд: GreenfieldОсобенности: Без ароматизаторовВид упаковки: ПакетТип продукта: ЧайВес, гр: 101 - 200Форма чая: ЛистовойФасовка чая: В сашетахРазмер листа: МелколистовойКоличество пакетиков: 61 - 100",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 10,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Людмила",
+          "date": "2026-01-06",
+          "text": "Отличный !",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Drobotenko",
+          "date": "2025-11-27",
+          "text": "Первый раз такое, пакетики внутри не проклеины, весь чай высыпается.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталия",
+          "date": "2025-11-06",
+          "text": "Лучший чай в пакетиках",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTYzL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDEzJTNBNTQlM0E1Ni42NjE1OTQlMkIwMCUzQTAwLzE2NTYzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чай"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/27641-chay-zelenyy-greenfield-green-melissa-v-paketikah-1-5-g-h-100-sht-c7c0e39",
+      "external_id": "27641",
+      "name": "Чай зеленый Greenfield Green Melissa в пакетиках 1,5 г х 100 шт",
+      "price_line": "309,00 ₽ за 150 г",
+      "composition": "Чай зеленый байховый, листья мелиссы и мяты, ароматизатор лимон идентичный натуральному.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип чая": "Зелёный",
+        "Вкус/Добавки": "Лимон, Мелисса, Мята",
+        "Вес": "150.0 г",
+        "Форма сырья": "Листовой",
+        "Фасовка чая": "В пакетиках, В сашетах",
+        "Размер листа": "Мелколистовой",
+        "Вес единицы": "1.5 г",
+        "Количество в упаковке": "100 пак",
+        "Страна происхождения": "Китай",
+        "Особенности состава": "Ароматизированный",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "В чистом, хорошо вентилируемом помещении без посторонних запахов с относительной влажностью воздуха не выше 70%",
+        "Срок хранения": "2 г"
+      },
+      "description": "Натуральная композиция из зеленого китайского чая и душистых трав - мяты и мелиссы. Green Melissa обладает приятным, нежным вкусом, в котором сочетается легкая терпкость зеленого чая, освежающая пряность мяты и естественный лимонный оттенок мелиссы.",
+      "collections_line": "В подборках Вес, гр: 101 - 200Форма чая: ЛистовойКоличество пакетиков: 61 - 100Бренд: GreenfieldТип продукта: ЧайРазмер листа: МелколистовойФасовка чая: В пакетикахВид упаковки: Картонная",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Светлана",
+          "date": "2023-06-14",
+          "text": "Всегда беру только этот зелёный чай, раньше он был гораздо вкуснее, сейчас не хватает вкуса и аромата",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Маргарита",
+          "date": "2022-11-22",
+          "text": "Хорошего качества зеленый чай, покупаем его часто, вкусом, цветлм при заврке и консистенцией довольны.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Мария",
+          "date": "2022-06-21",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3NjQxL29yaWdpbmFsLzEvMjAyNS0xMi0yMyUyMDE0JTNBNTYlM0EyOC4zNDM4MjklMkIwMCUzQTAwLzI3NjQxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чай"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16594-chay-chernyy-greenfield-earl-grey-fantasy-listovoy-s-aromatom-bergamota-200-g",
+      "external_id": "16594",
+      "name": "Чай черный Greenfield Earl Grey Fantasy листовой с ароматом бергамота 200 г",
+      "price_line": "279,00 ₽ за 200 г",
+      "composition": "Чай черный байховый, цедра цитрусовых, натуральный ароматизатор бергамот, лепестки василька и календулы.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип чая": "Чёрный",
+        "Вид чая": "Эрл Грей",
+        "Вкус/Добавки": "Бергамот",
+        "Вес": "200.0 г",
+        "Форма сырья": "Листовой",
+        "Фасовка чая": "В пачке",
+        "Размер листа": "Среднелистовой",
+        "Страна происхождения": "Шри-Ланка",
+        "Особенности состава": "Ароматизированный",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "в сухом прохладном месте",
+        "Срок хранения": "3 г"
+      },
+      "description": "Воздушный шлейф цитрусовых ароматов подчеркивает выразительный вкус цейлонского чая с плантаций Ува и придает особую утонченность изящной композиции Greenfield Earl Grey Fantasy.",
+      "collections_line": "В подборках Форма чая: ЛистовойРазмер листа: СреднелистовойБренд: GreenfieldТип продукта: ЧайФасовка чая: В пачкеВид упаковки: ПакетВес, гр: 101 - 200",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "ЕЛЕНА",
+          "date": "2022-08-20",
+          "text": "Покупаем только его уже много лет",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2022-05-28",
+          "text": "Этот чай один из любимых",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTk0L29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDA4JTNBMzglM0ExNS44ODI1ODYlMkIwMCUzQTAwLzE2NTk0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чай"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/36191-chay-chernyy-basilur-list-tseylona-uva-v-paketikah-2-g-100-sht-e4a3d0a",
+      "external_id": "36191",
+      "name": "Чай черный Basilur Лист Цейлона UVA в пакетиках 2 г 100 шт",
+      "price_line": "449,00 ₽ за 200 г",
+      "composition": "Чай черный цейлонский байховый мелколистовой.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип чая": "Чёрный",
+        "Вкус/Добавки": "Без добавок",
+        "Вес": "200.0 г",
+        "Форма сырья": "Листовой",
+        "Фасовка чая": "В пакетиках",
+        "Размер листа": "Мелколистовой",
+        "Вес единицы": "2.0 г",
+        "Количество в упаковке": "100 пак",
+        "Страна происхождения": "Шри-Ланка",
+        "Особенности состава": "Без ароматизаторов",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "В сухом прохладном месте, отдельно от сильно пахнущих веществ при относительной влажности воздуха не более 70%",
+        "Срок хранения": "1 г"
+      },
+      "description": "На восточных склонах центральных гор острова Шри-Ланка с его уникальной природой, в живописных районах провинции УВА, произрастает всемирно известный листовой чай, который славится богатым вкусом, насыщенным золотистым цветом и изысканным ароматом.",
+      "collections_line": "В подборках Особенности: Без ароматизаторовФасовка чая: В пакетикахВид упаковки: КартоннаяТип продукта: ЧайВес, гр: 101 - 200Бренд: BasilurФорма чая: ЛистовойРазмер листа: МелколистовойКоличество пакетиков: 61 - 100",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 8,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Любовь",
+          "date": "2025-12-15",
+          "text": "Душистый, крепкий в меру терпкий",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2025-02-01",
+          "text": "Чай высокого качества! В последнее время пью только его!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "ВАСИЛИЙ",
+          "date": "2024-12-12",
+          "text": "Качественный чай.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2MTkxL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDklM0ExOC40NTI4NzIlMkIwMCUzQTAwLzM2MTkxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чай"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16564-chay-chernyy-greenfield-golden-ceylon-listovoy-200-g",
+      "external_id": "16564",
+      "name": "Чай черный Greenfield Golden Ceylon листовой 200 г",
+      "price_line": "279,00 ₽ за 200 г",
+      "composition": "Чай черный байховый.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип чая": "Чёрный",
+        "Вкус/Добавки": "Без добавок",
+        "Вес": "200.0 г",
+        "Форма сырья": "Листовой",
+        "Фасовка чая": "В пачке",
+        "Размер листа": "Среднелистовой",
+        "Страна происхождения": "Шри-Ланка",
+        "Особенности состава": "Без ароматизаторов",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "в сухом прохладном месте",
+        "Срок хранения": "3 г"
+      },
+      "description": "Крупнолистовой цейлонский чай из провинции Ругуну, расположенной на юге острова Шри-Ланка. Отличается идеально сбалансированным мягким вкусом с тонкими пряными оттенками и ярким свежим ароматом, присущим элитным цейлонским чаям.",
+      "collections_line": "В подборках Фасовка чая: В пачкеВес, гр: 101 - 200Форма чая: ЛистовойРазмер листа: СреднелистовойБренд: GreenfieldВид упаковки: КартоннаяТип продукта: ЧайОсобенности: Без ароматизаторов",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2023-09-01",
+          "text": "Любимый чай, всегда покупаем",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2022-12-13",
+          "text": "Рекомендую",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTY0L29yaWdpbmFsLzEvMjAyNS0xMC0yMiUyMDEwJTNBMDYlM0E1NC43OTQ3NDklMkIwMCUzQTAwLzE2NTY0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чай"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/17457180-chay-chernyy-ahmad-tea-earl-grey-s-aromatom-bergamota-v-paketikah-2-g-h-25-sht-afff4e3",
+      "external_id": "17457180",
+      "name": "Чай черный Ahmad Tea Earl Grey с ароматом бергамота в пакетиках 2 г х 25 шт",
+      "price_line": "119,00 ₽ за 50 г",
+      "composition": "чай черный байховый листовой мелкий, пищевой ароматизатор бергамот",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип чая": "Чёрный",
+        "Вид чая": "Эрл Грей",
+        "Вкус/Добавки": "Бергамот",
+        "Вес": "50.0 г",
+        "Форма сырья": "Листовой",
+        "Фасовка чая": "В пакетиках",
+        "Размер листа": "Мелколистовой",
+        "Вес единицы": "2.0 г",
+        "Количество в упаковке": "25 пак",
+        "Страна происхождения": "Россия",
+        "Особенности состава": "Без ГМО",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "в чистом сухом помещении с относительной влажностью воздуха не более 70% отдельно от продуктов и товаров имеющих посторонний запах",
+        "Срок хранения": "30 мес"
+      },
+      "description": "Великолепный купаж черного чая высшего качества, сочетающий экзотические цитрусовые ноты и благородство цейлонского чая. Этот освежающий напиток любим миллионами за неповторимый элегантный аромат бергамота. Удостоенный множества наград купаж Earl Grey – легенда компании Ahmad Tea.",
+      "collections_line": "В подборках Тип продукта: ЧайФорма чая: ЛистовойФасовка чая: В пакетикахВид упаковки: КартоннаяВес, гр: До 50Размер листа: МелколистовойКоличество пакетиков: 21 - 30Бренд: Ahmad Tea",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2024-06-10",
+          "text": "Вкусный!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3NDU3MTgwL29yaWdpbmFsLzEvMjAyNi0wNC0yMyUyMDExJTNBMzglM0ExMS41NjQxOTAlMkIwMCUzQTAwLzE3NDU3MTgwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чай"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1572999-chay-greenfield-green-melissa-zelenyy-v-paketikah-25-sht-h-1-5-g",
+      "external_id": "1572999",
+      "name": "Чай Greenfield Green Melissa зеленый в пакетиках 25 шт х 1,5 г",
+      "price_line": "94,90 ₽ за 37,5 г",
+      "composition": "Чай зеленый байховый, ароматизатор розовый персик, цедра мандарина, кусочки персика, лепестки розы",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип чая": "Зелёный",
+        "Вкус/Добавки": "Мелисса",
+        "Вес": "37.5 г",
+        "Форма сырья": "Листовой",
+        "Фасовка чая": "В пакетиках, В сашетах",
+        "Размер листа": "Среднелистовой",
+        "Вес единицы": "1.5 г",
+        "Количество в упаковке": "25 шт",
+        "Страна происхождения": "Китай",
+        "Особенности состава": "Ароматизированный",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "В сухом прохладном месте",
+        "Срок хранения": "3,0 г"
+      },
+      "description": "Натуральная композиция, в которой легкая терпкость зеленого чая сочетается с освежающей пряностью мяты и лимонным оттенком мелиссы.",
+      "collections_line": "В подборках Вид упаковки: КартоннаяТип продукта: ЧайВес, гр: До 50Размер листа: СреднелистовойБренд: GreenfieldФорма чая: ЛистовойКоличество пакетиков: 21 - 30Фасовка чая: В пакетиках",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Марина",
+          "date": "2025-02-09",
+          "text": "Мне нравится чай",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Евгения",
+          "date": "2023-12-18",
+          "text": "Любимый чай",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NzI5OTkvb3JpZ2luYWwvMS8yMDI1LTEwLTMxJTIwMDglM0E1MiUzQTAwLjEwNDc5NyUyQjAwJTNBMDAvMTU3Mjk5OV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чай"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/34458-chay-chernyy-ahmad-tea-earl-grey-s-aromatom-bergamota-listovoy-200-g-e3bd2f2",
+      "external_id": "34458",
+      "name": "Чай черный Ahmad Tea Earl Grey с ароматом бергамота листовой 200 г",
+      "price_line": "349,00 ₽ за 200 г",
+      "composition": "чай черный байховый среднелистовой, пищевой ароматизатор бергамот",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип чая": "Чёрный",
+        "Вид чая": "Эрл Грей",
+        "Вкус/Добавки": "Бергамот",
+        "Вес": "200.0 г",
+        "Форма сырья": "Листовой",
+        "Фасовка чая": "В пачке",
+        "Размер листа": "Среднелистовой",
+        "Страна происхождения": "Шри-Ланка, Индия",
+        "Особенности состава": "Без ГМО",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "в сухом прохладном месте",
+        "Срок хранения": "3 г"
+      },
+      "description": "Великолепный купаж черного чая высшего качества, сочетающий экзотические цитрусовые ноты и благородство цейлонского чая. Этот освежающий напиток любим миллионами за неповторимый элегантный аромат бергамота. Удостоенный множества наград купаж Earl Grey – легенда компании Ahmad Tea.",
+      "collections_line": "В подборках Бренд: Ahmad TeaФасовка чая: В пачкеВид упаковки: КартоннаяТип продукта: ЧайФорма чая: ЛистовойРазмер листа: СреднелистовойВес, гр: 101 - 200",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Валентина",
+          "date": "2024-08-16",
+          "text": "Мой любимый аромат",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ляля",
+          "date": "2023-12-06",
+          "text": "Самый вкусный чай из всех. 👌",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2023-12-02",
+          "text": "Сначала чай очень вкусный, но!!! Во второй половине пачки оказался совершенно обычный чай, чесно говоря, в шоке.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0NDU4L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBMzglM0EwMC44NjM0NTYlMkIwMCUzQTAwLzM0NDU4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чай"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1288129-chay-travyanoy-greenfield-rich-camomile-v-paketikah-1-5-g-h-25-sht-631e27c",
+      "external_id": "1288129",
+      "name": "Чай травяной Greenfield Rich Camomile в пакетиках 1,5 г х 25 шт",
+      "price_line": "94,90 ₽ за 37,5 г",
+      "composition": "Цветки ромашки, корица, яблоко сушеное, ароматизатор яблоко-корица.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип чая": "Травяной, цветочный",
+        "Вид чая": "Ромашка",
+        "Вкус/Добавки": "Яблоко, Корица",
+        "Вес": "37.5 г",
+        "Форма сырья": "Измельченный",
+        "Фасовка чая": "В пакетиках, В сашетах",
+        "Размер листа": "Мелколистовой",
+        "Вес единицы": "1.5 г",
+        "Количество в упаковке": "25 пак",
+        "Страна происхождения": "Россия",
+        "Особенности состава": "Ароматизированный",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "Хранить в чистом, вентилируемом помещении без посторонних запахов с относительной влажностью воздуха не выше 70%",
+        "Срок хранения": "2,0 г"
+      },
+      "description": "Сладковатый оттенок сушеных яблок дополняет естественный вкус ромашки, а корица вносит приятную остроту в натуральную композицию травяного чая Rich Camomile.",
+      "collections_line": "В подборках Тип продукта: Чайный напитокВес, гр: До 50Форма чая: ИзмельченныйРазмер листа: МелколистовойКоличество пакетиков: 21 - 30Фасовка чая: В сашетахВид упаковки: КартоннаяБренд: Greenfield",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 1,
+        "best_rating": 2,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Константин",
+          "date": "2024-01-27",
+          "text": "Много синтетического ароматизатора. Вкус ромашки не чувствуется совсем.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyODgxMjkvb3JpZ2luYWwvMS8yMDI2LTA0LTIyJTIwMTAlM0EwNSUzQTAxLjE5NzkwNSUyQjAwJTNBMDAvMTI4ODEyOV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чай"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/34412-chay-chernyy-basilur-chaynyy-ostrov-tseylon-gold-listovoy-100-g",
+      "external_id": "34412",
+      "name": "Чай черный Basilur Чайный остров Цейлон Gold листовой 100 г",
+      "price_line": "249,00 ₽ за 100 г",
+      "composition": "Чай черный цейлонский байховый листовой.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип чая": "Чёрный",
+        "Вкус/Добавки": "Без добавок",
+        "Вес": "100.0 г",
+        "Форма сырья": "Листовой",
+        "Фасовка чая": "В пачке",
+        "Размер листа": "Среднелистовой",
+        "Страна происхождения": "Шри-Ланка",
+        "Особенности состава": "Без ароматизаторов",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "В сухом прохладном месте при относительной влажности воздуха не более 70%.",
+        "Срок хранения": "4 г"
+      },
+      "description": "Неотразимое сочетание чистого Цейлонского чая, который устанавливается отдельно с его темными, богатыми, гладкими и шелковистыми листьями из лучших листьев Цейлона. Превосходное сочетание золотой смеси, которая будет питать Ваш вкус и сделает Вас полностью удовлетворенным.",
+      "collections_line": "В подборках Бренд: BasilurФасовка чая: В пачкеВид упаковки: КартоннаяТип продукта: ЧайФорма чая: ЛистовойОсобенности: Без ароматизаторовВес, гр: 51 - 100Размер листа: Среднелистовой",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Анастасия",
+          "date": "2024-12-28",
+          "text": "Добротный хороший",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ксения",
+          "date": "2023-07-16",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2023-04-23",
+          "text": "Заказом довольны, этим чаем пользуемся давно и очень нравится. Вкусный, качественный. Доставка курьера выполнена на отлично",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0NDEyL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDMlM0E0NC4xNDc1MTglMkIwMCUzQTAwLzM0NDEyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чай"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/47584738-chay-chyornyy-greenfield-s-aromatom-yudzu-ananasa-i-lemongrassa-1-5-g-h-20-sht-b6a6979",
+      "external_id": "47584738",
+      "name": "Чай чёрный Greenfield с ароматом юдзу ананаса и лемонграсса 1,5 г х 20 шт",
+      "price_line": "119,00 ₽ за 36 г",
+      "composition": "чёрный чай с ароматом юдзу, ананаса и лемонграсса",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип чая": "Чёрный",
+        "Вкус/Добавки": "Лемонграсс, Ананас",
+        "Вес": "36.0 г",
+        "Форма сырья": "Измельченный",
+        "Фасовка чая": "В пирамидках",
+        "Количество в упаковке": "20 пак",
+        "Особенности состава": "Ароматизированный",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "при температуре от +15°C до +21°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "2 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: КартоннаяВес, гр: До 50Форма чая: ИзмельченныйКоличество пакетиков: до 20Бренд: GreenfieldФасовка чая: В пирамидкахТип продукта: Чай",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 1,
+        "best_rating": 3,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2026-04-13",
+          "text": "Ничего особенного, заваривает плохо, вкус так себе не насыщенный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3NTg0NzM4L29yaWdpbmFsLzEvMjAyNS0wOC0xMiUyMDEzJTNBMDElM0ExNC4zMDIxMzQlMkIwMCUzQTAwLzQ3NTg0NzM4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чай"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15294661-chay-chernyy-ahmad-tea-classic-black-tea-klassicheskiy-v-paketikah-2-g-h-100-sht-fef5d81",
+      "external_id": "15294661",
+      "name": "Чай черный Ahmad Tea Classic Black Tea классический в пакетиках 2 г х 100 шт",
+      "price_line": "279,00 ₽ за 200 г",
+      "composition": "чай черный листовой мелкий",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип чая": "Чёрный",
+        "Вкус/Добавки": "Без добавок",
+        "Вес": "200.0 г",
+        "Форма сырья": "Листовой",
+        "Фасовка чая": "В пакетиках",
+        "Размер листа": "Мелколистовой",
+        "Вес единицы": "2.0 г",
+        "Количество в упаковке": "100 шт",
+        "Страна происхождения": "Шри-Ланка",
+        "Особенности состава": "Без ГМО",
+        "Вид упаковки": "Картонная коробка",
+        "Примечание к составу": "не содержит ГМО",
+        "Условия хранения": "при температуре от +2°С до +25°С и относительной влажности воздуха не более 70%",
+        "Срок хранения": "3 г"
+      },
+      "description": "Два континента и три страны соединились в этом чае. Золотые искры Ассамского, объемный насыщенный вкус Кенийского и крепость Цейлонского чая нашли в нем гармоничное единство и прекрасный баланс. Аромат его свежий и пряный, вызывает воспоминания об ароматах летнего сада. Он украсит чаепитие в любое время, но традиционно считается чаем для завтрака, так как бодрит, освежает и прекрасно сочетается с молоком. В пакетиках Ahmad Tea используется только листовой измельченный чай высшего качества. Истинный ценитель чая знает, что в основе разнообразия вкусов от Ahmad Tea всегда лежит безупречное качество чая.",
+      "collections_line": "В подборках Фасовка чая: В пакетикахФорма чая: ЛистовойКоличество пакетиков: 61 - 100Вид упаковки: КартоннаяТип продукта: ЧайВес, гр: 101 - 200Размер листа: МелколистовойБренд: Ahmad Tea",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1Mjk0NjYxL29yaWdpbmFsLzEvMjAyNi0wNC0wOCUyMDA5JTNBMDklM0E1Ni4yMDU4OTglMkIwMCUzQTAwLzE1Mjk0NjYxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чай"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22083303-chay-zelenyy-richard-klubnika-aloe-v-paketikah-1-5-g-x-25-sht-f2f0e2d",
+      "external_id": "22083303",
+      "name": "Чай зеленый Richard клубника-алоэ в пакетиках 1,5 г x 25 шт",
+      "price_line": "99,90 ₽ за 37,5 г",
+      "composition": "зеленый чай, ароматизатор",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип чая": "Зелёный",
+        "Вид чая": "Сенча",
+        "Вкус/Добавки": "Клубника",
+        "Вес": "37.5 г",
+        "Форма сырья": "Листовой",
+        "Фасовка чая": "В пакетиках, В сашетах",
+        "Размер листа": "Мелколистовой",
+        "Вес единицы": "1.5 г",
+        "Количество в упаковке": "25 шт",
+        "Страна происхождения": "Россия",
+        "Особенности состава": "Без ГМО",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "При температуре +20(±5)°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Китайский зелёный чай с кусочками клубники и алоэ вера — поистине летний напиток, который хорош в горячем виде для прохладного вечера и в холодном — для жаркого дня. Бодрящая терпкость зелёного чая смягчается свежим ароматом клубники и уравновешивается прохладной нотой алоэ.",
+      "collections_line": "В подборках Вес, гр: До 50Вид упаковки: КартоннаяТип продукта: ЧайФорма чая: ЛистовойРазмер листа: МелколистовойКоличество пакетиков: 21 - 30Бренд: RichardФасовка чая: В сашетах",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 11,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2024-07-27",
+          "text": "Приятный вкус",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Арина",
+          "date": "2024-04-01",
+          "text": "вкусный, с сахаром притарный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2023-12-05",
+          "text": "Очень вкусный, ароматный, хорошо ктоляет жажду",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyMDgzMzAzL29yaWdpbmFsLzEvMjAyNi0wNC0wNyUyMDA2JTNBMDAlM0E1NC4zMDExMzIlMkIwMCUzQTAwLzIyMDgzMzAzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чай"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/60123-chay-chernyy-greenfield-earl-grey-fantasy-v-paketikah-2-g-h-25-sht",
+      "external_id": "60123",
+      "name": "Чай черный Greenfield Earl Grey Fantasy в пакетиках 2 г х 25 шт",
+      "price_line": "94,90 ₽ за 50 г",
+      "composition": "Чай черный байховый мелкий, натуральный ароматизатор бергамот.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип чая": "Чёрный",
+        "Вид чая": "Эрл Грей",
+        "Вкус/Добавки": "Бергамот",
+        "Вес": "50.0 г",
+        "Форма сырья": "Листовой",
+        "Фасовка чая": "В пакетиках, В сашетах",
+        "Размер листа": "Мелколистовой",
+        "Вес единицы": "2.0 г",
+        "Количество в упаковке": "25 пак",
+        "Страна происхождения": "Шри-Ланка",
+        "Особенности состава": "Ароматизированный",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "В сухом прохладном месте без посторонних запахов, при относительной влажности не более 70%",
+        "Срок хранения": "3 г"
+      },
+      "description": "Черный цейлонский чай из провинции Ува с ароматом бергамота, современная вариация на тему классического рецепта чая Эрл Грей.",
+      "collections_line": "В подборках Фасовка чая: В сашетахТип продукта: ЧайВес, гр: До 50Форма чая: ЛистовойРазмер листа: МелколистовойБренд: GreenfieldВид упаковки: КартоннаяКоличество пакетиков: 21 - 30",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzYwMTIzL29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDEyJTNBMDYlM0EwMy44OTcwMDIlMkIwMCUzQTAwLzYwMTIzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чай"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16562-chay-zelenyy-greenfield-flying-dragon-listovoy-200-g-b914a3e",
+      "external_id": "16562",
+      "name": "Чай зеленый Greenfield Flying Dragon листовой 200 г",
+      "price_line": "279,00 ₽ за 200 г",
+      "composition": "Китайский зеленый чай байховый.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип чая": "Зелёный",
+        "Вкус/Добавки": "Без добавок",
+        "Вес": "200.0 г",
+        "Форма сырья": "Листовой",
+        "Фасовка чая": "В пачке",
+        "Размер листа": "Среднелистовой",
+        "Страна происхождения": "Китай",
+        "Особенности состава": "Без ароматизаторов",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "в сухом прохладном месте",
+        "Срок хранения": "3 г"
+      },
+      "description": "Тысячелетняя традиция создания китайского зеленого чая продолжается в благородном плантационном чае Greenfield Flying Dragon. Классический мягкий вкус и тонкий цветочный аромат чая Flying Dragon освежает, придает сил и оказывает благотворное влияние на организм.",
+      "collections_line": "В подборках Тип продукта: ЧайВес, гр: 101 - 200Форма чая: ЛистовойРазмер листа: СреднелистовойОсобенности: Без ароматизаторовФасовка чая: В пачкеБренд: GreenfieldВид упаковки: Картонная",
+      "reviews_summary": {
+        "rating_value": 4.3,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "ЮРИЙ",
+          "date": "2024-09-24",
+          "text": "Не ценитель чая, но вкус просто отвратительный. Видимо он настолько химозный что оставляет следы на кружках и привкус бумаги",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2022-11-29",
+          "text": "Лет 10 пью только этот чай . Крупнолистовой , хороший вкус .",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTYyL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDElM0E0NS40Mjg3NDAlMkIwMCUzQTAwLzE2NTYyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чай"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1152843-chay-chernyy-mayskiy-korona-rossiyskoy-imperii-listovoy-200-g-7a83d85",
+      "external_id": "1152843",
+      "name": "Чай черный Майский Корона Российской Империи листовой 200 г",
+      "price_line": "249,00 ₽ за 200 г",
+      "composition": "Цейлонский черный крупнолистовой чай.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип чая": "Чёрный",
+        "Вкус/Добавки": "Без добавок",
+        "Вес": "200.0 г",
+        "Форма сырья": "Листовой",
+        "Фасовка чая": "В пачке",
+        "Размер листа": "Крупнолистовой",
+        "Страна происхождения": "Россия",
+        "Особенности состава": "Без красителей, Без ароматизаторов",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "В сухом прохладном месте",
+        "Срок хранения": "3 г"
+      },
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExNTI4NDMvb3JpZ2luYWwvMS8yMDI2LTAyLTE0JTIwMDclM0E0NiUzQTA4LjEzMTAwNSUyQjAwJTNBMDAvMTE1Mjg0M18xLnBuZw=="
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16628589-chay-zelenyy-greenfield-jasmine-dream-v-paketikah-2-g-h-100-sht-c3bea22",
+      "external_id": "16628589",
+      "name": "Чай зеленый Greenfield Jasmine Dream в пакетиках 2 г х 100 шт",
+      "price_line": "309,00 ₽ за 200 г",
+      "composition": "Чай зеленый байховый, натуральный ароматизатор.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип чая": "Зелёный",
+        "Вкус/Добавки": "Жасмин",
+        "Вес": "200.0 г",
+        "Форма сырья": "Листовой",
+        "Фасовка чая": "В пакетиках, В сашетах",
+        "Размер листа": "Крупнолистовой",
+        "Вес единицы": "2.0 г",
+        "Количество в упаковке": "100 шт",
+        "Страна происхождения": "Китай",
+        "Особенности состава": "Ароматизированный",
+        "Вид упаковки": "Картонная коробка",
+        "Примечание к составу": "Возможно наличие незначительного количества лепестков жасмина.",
+        "Условия хранения": "При температуре +20(±5)°С и относительной влажности воздуха не более 70%",
+        "Срок хранения": "3 г"
+      },
+      "description": "Воздушный аромат жасмина подчеркивает чистый освежающий вкус благородного зеленого чая из провинции Юньнань. Вместе с Greenfield Jasmine Dream приходит весеннее настроение.",
+      "collections_line": "В подборках Размер листа: КрупнолистовойВид упаковки: КартоннаяВес, гр: 101 - 200Количество пакетиков: 61 - 100Бренд: GreenfieldФасовка чая: В сашетахТип продукта: ЧайФорма чая: Листовой",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2024-03-05",
+          "text": "Вкусный чай, аромат чудесный. Беру не в первый раз, всё устраивает",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алина",
+          "date": "2024-01-23",
+          "text": "ООООЧЕНЬ ВКУСНЫЙ!!!! По крепости хватает на 2 чашки (даже для любителей чифира))))",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NjI4NTg5L29yaWdpbmFsLzEvMjAyMy0xMS0zMFQxOCUzQTQ5JTNBMjQuNjAwNTcyJTJCMDAlM0EwMC8xNjYyODU4OV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чай"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

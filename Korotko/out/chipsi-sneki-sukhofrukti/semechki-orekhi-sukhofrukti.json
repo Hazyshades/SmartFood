@@ -1,0 +1,1513 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/semechki-orekhi-sukhofrukti",
+    "fetched_at": "2026-05-04T18:20:56.115696+00:00"
+  },
+  "section": {
+    "slug": "chipsi-sneki-sukhofrukti",
+    "name": "Чипсы, снеки, сухофрукты"
+  },
+  "category": {
+    "slug": "semechki-orekhi-sukhofrukti",
+    "name": "Орехи, сухофрукты, семечки",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Чипсы, снеки, сухофрукты",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Орехи, сухофрукты, семечки"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/27544463-izyum-aro-svetlyy-120-g-5bb007b",
+      "external_id": "27544463",
+      "name": "Изюм ARO светлый 120 г",
+      "price_text": "Цена за 1 шт.107,00 ₽",
+      "old_price_text": "Цена за 1 шт.107,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3NTQ0NDYzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTMlM0E1NC42NTY4NzclMkIwMCUzQTAwLzI3NTQ0NDYzXzEuanBn.avif",
+      "card_text": "5\n2\nИзюм ARO светлый 120 г\n120 г\nЦена за 1 шт.\n107,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19484073-kesh-yu-rioba-zharenyy-50-g-cad4480",
+      "external_id": "19484073",
+      "name": "Кешью Rioba жареный 50 г",
+      "price_text": "Цена без скидки за 1 шт.125,00 ₽Цена со скидкой за 1 шт.99,91 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.99,91 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NDg0MDczL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0EzNC42ODkwNzMlMkIwMCUzQTAwLzE5NDg0MDczXzEuanBn.avif",
+      "card_text": "4,1\n11\nСкидка\n-20%\nКешью Rioba жареный 50 г\n50 г\nЦена без скидки за 1 шт.\n125,00 ₽\nЦена со скидкой за 1 шт.\n99,91 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/26777828-orehovaya-smes-rioba-v-karameli-50-g-b674ee9",
+      "external_id": "26777828",
+      "name": "Ореховая смесь Rioba в карамели 50 г",
+      "price_text": "Цена за 1 шт.62,90 ₽",
+      "old_price_text": "Цена за 1 шт.62,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2Nzc3ODI4L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0E0MC4wNzkxNjYlMkIwMCUzQTAwLzI2Nzc3ODI4XzEuanBn.avif",
+      "card_text": "4,4\n8\nОреховая смесь Rioba в карамели 50 г\n50 г\nЦена за 1 шт.\n62,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/66113-kuraga-sushenaya-semushka-bez-kostochki-150-g-eff1e1f",
+      "external_id": "66113",
+      "name": "Курага сушеная Семушка без косточки 150 гБез сахара",
+      "price_text": "Цена за 1 шт.293,00 ₽",
+      "old_price_text": "Цена за 1 шт.293,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY2MTEzL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDElM0E0OS45ODM3NjUlMkIwMCUzQTAwLzY2MTEzXzEuanBn.avif",
+      "card_text": "5\n2\nBMPL 10% от 4 шт\nКурага сушеная Семушка без косточки 150 г\nБез сахара\n150 г\nЦена за 1 шт.\n293,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/21992462-semena-tykvennye-semushka-ochischennye-300-g",
+      "external_id": "21992462",
+      "name": "Семена тыквенные Семушка очищенные 300 г",
+      "price_text": "Цена за 1 шт.399,00 ₽",
+      "old_price_text": "Цена за 1 шт.399,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxOTkyNDYyL29yaWdpbmFsLzEvMjAyMy0wMS0yNVQxMCUzQTI5JTNBMjEuMzY1OTExJTJCMDAlM0EwMC8yMTk5MjQ2Ml8xLmpwZw==.avif",
+      "card_text": "мало оценок\nСемена тыквенные Семушка очищенные 300 г\n300 г\nЦена за 1 шт.\n399,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/26777840-kesh-yu-aro-zharenyy-s-sol-yu-120-g-1113afa",
+      "external_id": "26777840",
+      "name": "Кешью ARO жареный с солью 120 г",
+      "price_text": "Цена за 1 шт.195,00 ₽",
+      "old_price_text": "Цена за 1 шт.195,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2Nzc3ODQwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0E1Mi44MjAyMDIlMkIwMCUzQTAwLzI2Nzc3ODQwXzEuanBn.avif",
+      "card_text": "5\nКешью ARO жареный с солью 120 г\n120 г\nЦена за 1 шт.\n195,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/17892029-abrikosy-sushenye-metro-chef-bez-kostochki-150-g",
+      "external_id": "17892029",
+      "name": "Абрикосы сушеные METRO Chef без косточки 150 г",
+      "price_text": "Цена за 1 шт.173,00 ₽",
+      "old_price_text": "Цена за 1 шт.173,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3ODkyMDI5L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0EwOC4wNTYyNDglMkIwMCUzQTAwLzE3ODkyMDI5XzEuanBn.avif",
+      "card_text": "4,6\n16\nАбрикосы сушеные METRO Chef без косточки 150 г\n150 г\nЦена за 1 шт.\n173,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/26941589-tsukaty-metro-chef-ananas-papayya-150-g-81e3cc8",
+      "external_id": "26941589",
+      "name": "Цукаты Metro Chef ананас-папайя 150 г",
+      "price_text": "Цена за 1 шт.172,00 ₽",
+      "old_price_text": "Цена за 1 шт.172,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2OTQxNTg5L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0EwMS45MDYzNjIlMkIwMCUzQTAwLzI2OTQxNTg5XzEuanBn.avif",
+      "card_text": "4\n2\nЦукаты Metro Chef ананас-папайя 150 г\n150 г\nЦена за 1 шт.\n172,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22867420-semena-chia-ogo-150-g",
+      "external_id": "22867420",
+      "name": "Семена чиа ОГО! 150 г",
+      "price_text": "Цена за 1 шт.182,00 ₽",
+      "old_price_text": "Цена за 1 шт.182,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyODY3NDIwL29yaWdpbmFsLzEvMjAyMy0wNS0zMFQxMiUzQTU4JTNBMDIuMDcxMjIwJTJCMDAlM0EwMC8yMjg2NzQyMF8xLmpwZw==.avif",
+      "card_text": "мало оценок\n1\nСемена чиа ОГО! 150 г\n150 г\nЦена за 1 шт.\n182,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/235388-chernosliv-dary-prirody-bez-kostochki-150-g-9d078c3",
+      "external_id": "235388",
+      "name": "Чернослив Дары Природы без косточки 150 гБез сахара",
+      "price_text": "Цена за 1 шт.215,00 ₽",
+      "old_price_text": "Цена за 1 шт.215,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzNTM4OC9vcmlnaW5hbC8xLzIwMjUtMTAtMjIlMjAwOSUzQTA5JTNBMDcuODA4MzQ2JTJCMDAlM0EwMC8yMzUzODhfMS5qcGc=.avif",
+      "card_text": "4,6\n6\nBMPL 10% от 3 шт\nЧернослив Дары Природы без косточки 150 г\nБез сахара\n150 г\nЦена за 1 шт.\n215,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/48862948-arahis-metro-chef-zharenyy-ochischennyy-150-g-007e99b",
+      "external_id": "48862948",
+      "name": "Арахис METRO Chef жареный очищенный 150 г",
+      "price_text": "Цена за 1 шт.83,90 ₽",
+      "old_price_text": "Цена за 1 шт.83,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4ODYyOTQ4L29yaWdpbmFsLzEvMjAyNS0xMS0wMSUyMDE1JTNBMjUlM0E0Mi4zOTM0MjIlMkIwMCUzQTAwLzQ4ODYyOTQ4XzEuanBn.avif",
+      "card_text": "Арахис METRO Chef жареный очищенный 150 г\n150 г\nЦена за 1 шт.\n83,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/48214120-klyukva-sushenaya-metro-chef-500-g-d4c1761",
+      "external_id": "48214120",
+      "name": "Клюква сушеная METRO Chef 500 г",
+      "price_text": "Цена за 1 шт.479,00 ₽",
+      "old_price_text": "Цена за 1 шт.479,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4MjE0MTIwL29yaWdpbmFsLzEvMjAyNS0wOS0xNiUyMDEzJTNBNTElM0EyMS41OTk2NzQlMkIwMCUzQTAwLzQ4MjE0MTIwXzEuanBn.avif",
+      "card_text": "мало оценок\n1\nКлюква сушеная METRO Chef 500 г\n500 г\nЦена за 1 шт.\n479,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/241045-tsukaty-metro-chef-natural-nye-500-g-e9655db",
+      "external_id": "241045",
+      "name": "Цукаты Metro Chef натуральные 500 г",
+      "price_text": "Цена за 1 шт.479,00 ₽",
+      "old_price_text": "Цена за 1 шт.479,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MTA0NS9vcmlnaW5hbC8xLzIwMjUtMTItMjMlMjAxMSUzQTQyJTNBNDIuMjM4MjE1JTJCMDAlM0EwMC8yNDEwNDVfMS5qcGc=.jpg",
+      "card_text": "Цукаты Metro Chef натуральные 500 г\n500 г\nЦена за 1 шт.\n479,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/47694342-semechki-podsolnechnye-metro-chef-ochischennye-sushenye-1-kg",
+      "external_id": "47694342",
+      "name": "Семечки подсолнечные METRO Chef очищенные сушеные 1 кг",
+      "price_text": "Цена за 1 шт.211,00 ₽",
+      "old_price_text": "Цена за 1 шт.211,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3Njk0MzQyL29yaWdpbmFsLzEvMjAyNS0wOC0xOCUyMDEyJTNBMjIlM0EwNy43MDc0NjElMkIwMCUzQTAwLzQ3Njk0MzQyXzEuanBn.jpg",
+      "card_text": "мало оценок\nСемечки подсолнечные METRO Chef очищенные сушеные 1 кг\n1 кг\nЦена за 1 шт.\n211,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/645651-semechki-podsolnechnye-metro-chef-ochischennye-500-g-cffe4ca",
+      "external_id": "645651",
+      "name": "Семечки подсолнечные Metro Chef очищенные 500 г",
+      "price_text": "Цена за 1 шт.127,00 ₽",
+      "old_price_text": "Цена за 1 шт.127,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY0NTY1MS9vcmlnaW5hbC8xLzIwMjUtMDItMjclMjAwOCUzQTU3JTNBMTMuOTg4ODU3JTJCMDAlM0EwMC82NDU2NTFfMS5qcGc=.jpg",
+      "card_text": "4,7\n14\nBMPL 10% от 3 шт\nСемечки подсолнечные Metro Chef очищенные 500 г\n500 г\nЦена за 1 шт.\n127,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/122633-fistashki-rioba-zharenye-solenye-50-g-84cdcf6",
+      "external_id": "122633",
+      "name": "Фисташки Rioba жареные соленые 50 г",
+      "price_text": "Цена без скидки за 1 шт.144,00 ₽Цена со скидкой за 1 шт.119,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.119,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMjYzMy9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTA3JTNBNTYuMDM5NTYzJTJCMDAlM0EwMC8xMjI2MzNfMS5qcGc=.jpg",
+      "card_text": "2,8\n7\nСкидка\n-17%\nФисташки Rioba жареные соленые 50 г\n50 г\nЦена без скидки за 1 шт.\n144,00 ₽\nЦена со скидкой за 1 шт.\n119,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/152057-arahis-ot-martina-otbornyy-zharenyy-solenyy-100-g-b24f192",
+      "external_id": "152057",
+      "name": "Арахис От Мартина Отборный жареный соленый 100 г",
+      "price_text": "Цена без скидки за 1 шт.87,90 ₽Цена со скидкой за 1 шт.69,91 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.69,91 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjA1Ny9vcmlnaW5hbC8xLzIwMjYtMDQtMjQlMjAxMSUzQTA5JTNBNDEuMjc2ODUyJTJCMDAlM0EwMC8xNTIwNTdfMS5qcGc=.jpg",
+      "card_text": "4,5\n2\nСкидка\n-20%\nАрахис От Мартина Отборный жареный соленый 100 г\n100 г\nЦена без скидки за 1 шт.\n87,90 ₽\nЦена со скидкой за 1 шт.\n69,91 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24489537-semechki-podsolnechnye-ot-martina-zharenye-polosatye-krupnyy-kalibr-250-g",
+      "external_id": "24489537",
+      "name": "Семечки подсолнечные от Мартина жареные полосатые крупный...",
+      "price_text": "Цена без скидки за 1 шт.228,00 ₽Цена со скидкой за 1 шт.169,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.169,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NDg5NTM3L29yaWdpbmFsLzEvMjAyNC0wOC0xMlQxNSUzQTMyJTNBNTEuMjMxMDM4JTJCMDAlM0EwMC8yNDQ4OTUzN18xLmpwZw==.jpg",
+      "card_text": "мало оценок\nСкидка\n-26%\nСемечки подсолнечные от Мартина жареные полосатые крупный...\n250 г\nЦена без скидки за 1 шт.\n228,00 ₽\nЦена со скидкой за 1 шт.\n169,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/26777827-arahis-metro-chef-zharenyy-neblanshirovannyy-150-g-6f2ea10",
+      "external_id": "26777827",
+      "name": "Арахис METRO Chef жареный небланшированный 150 г",
+      "price_text": "Цена без скидки за 1 шт.87,90 ₽Цена со скидкой за 1 шт.59,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.59,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2Nzc3ODI3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDA4JTNBMDklM0EzOS4xOTc3NjElMkIwMCUzQTAwLzI2Nzc3ODI3XzEuanBn.jpg",
+      "card_text": "5\n4\nСкидка\n-32%\nАрахис METRO Chef жареный небланшированный 150 г\n150 г\nЦена без скидки за 1 шт.\n87,90 ₽\nЦена со скидкой за 1 шт.\n59,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/136547-semechki-podsolnechnye-bogucharskie-zharenye-ochischennye-75-g-5e0421f",
+      "external_id": "136547",
+      "name": "Семечки подсолнечные Богучарские жареные очищенные 75 г",
+      "price_text": "Цена за 1 шт.51,90 ₽",
+      "old_price_text": "Цена за 1 шт.51,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNjU0Ny9vcmlnaW5hbC8xLzIwMjQtMDQtMjdUMTYlM0E1NCUzQTQ4LjIyNDczMCUyQjAwJTNBMDAvMTM2NTQ3XzEuanBn.jpg",
+      "card_text": "5\n3\nBMPL 10% от 3 шт\nСемечки подсолнечные Богучарские жареные очищенные 75 г\n75 г\nЦена за 1 шт.\n51,90 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/27544463-izyum-aro-svetlyy-120-g-5bb007b",
+      "external_id": "27544463",
+      "name": "Изюм ARO светлый 120 г",
+      "price_line": "107,00 ₽ за 120 г",
+      "composition": "Виноград сушеный (изюм), растительное масло, консервант Е220",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Изюм",
+        "Структура": "Без косточки",
+        "Способ обработки": "Сушёные",
+        "Вес": "120.0 г",
+        "Посыпка": "Без посыпки",
+        "Страна происхождения": "Россия",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Продукт может содержать косточки, следы кунжута, арахиса и орехов",
+        "Условия хранения": "при температуре не выше +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: AROКалорийность на 100 гр, ккал: 201 - 300Вес, гр: 101 - 200Посыпка: Без посыпкиВкус: СладкийВид сухофруктов: ИзюмВид упаковки: ПакетТип продукта: Сухофрукты",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2026-02-19",
+          "text": "Вкусненький, сладкий,мелкий, не пересушенный-мягкий",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2024-05-05",
+          "text": "Хороший изюм, без косточек,без запаха, мелкий",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3NTQ0NDYzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTMlM0E1NC42NTY4NzclMkIwMCUzQTAwLzI3NTQ0NDYzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19484073-kesh-yu-rioba-zharenyy-50-g-cad4480",
+      "external_id": "19484073",
+      "name": "Кешью Rioba жареный 50 г",
+      "price_line": "99,91 ₽ за 50 г",
+      "composition": "Ядра кешью жареные.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Кешью",
+        "Обработка": "Жареные",
+        "Измельчение": "Цельные",
+        "Вес": "50.0 г",
+        "Очистка": "Очищенные",
+        "Глазурь": "Без глазури",
+        "Посыпка": "Без посыпки",
+        "Вкус": "Натуральный",
+        "Страна происхождения": "Россия",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +5°С до +20°С и относительной влажности воздуха не более 70%",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид орехов: КешьюЦельность: ЦельныеВид упаковки: ПакетОбработка: ЖареныеГлазурь: Без глазуриПосыпка: Без посыпкиТип продукта: ОрехиВес, гр: До 50Калорийность на 100 гр, ккал: 601 - 700Очистка: ОчищенныеБренд: Rioba",
+      "reviews_summary": {
+        "rating_value": 4.1,
+        "review_count": 11,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Павел",
+          "date": "2025-01-11",
+          "text": "70 процентов ореха в черных точках",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Инна",
+          "date": "2024-04-23",
+          "text": "Хороший товар сухой , чистенький , вкусный . Хватило , чтобы заморить червячка 👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алексей",
+          "date": "2024-03-24",
+          "text": "Много поломанных и грязных.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NDg0MDczL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0EzNC42ODkwNzMlMkIwMCUzQTAwLzE5NDg0MDczXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/26777828-orehovaya-smes-rioba-v-karameli-50-g-b674ee9",
+      "external_id": "26777828",
+      "name": "Ореховая смесь Rioba в карамели 50 г",
+      "price_line": "62,90 ₽ за 50 г",
+      "composition": "Смесь орехов, карамель.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Арахис, Грецкий",
+        "Обработка": "Сырые",
+        "Измельчение": "Цельные",
+        "Вес": "50.0 г",
+        "Очистка": "Очищенные",
+        "Глазурь": "Карамельная",
+        "Посыпка": "Без посыпки",
+        "Вкус": "Карамель",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре не выше +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "1 г"
+      },
+      "description": "Смесь ореховая Rioba в карамели – это популярный продукт, который представляет собой совокупность нескольких разновидностей ореха. В нем содержится большое количество натуральных масел, аминокислот, жирных кислот, необходимых человеческому организму. Несмотря на высокую калорийность орехов, они помогают избавиться от лишнего веса, способствуя жировому обмену. Их рекомендуют есть даже во время диеты. Кроме того, орехи способны укреплять сосуды, снижать уровень холестерина, предотвращать ухудшение памяти. Орехи отлично сочетаются со всеми продуктами. Их можно добавлять в фруктовые, овощные салаты, десерты и различные каши. Карамель добавляет сладости.",
+      "collections_line": "В подборках Вид упаковки: ПакетОбработка: СырыеОчистка: ОчищенныеВкус: СладкийБренд: RiobaВид орехов: АрахисЦельность: ЦельныеГлазурь: КарамельнаяТип продукта: Ореховая смесьКалорийность на 100 гр, ккал: 501 - 600Вес, гр: До 50Посыпка: Без посыпки",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 8,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2025-09-21",
+          "text": "На перекус - настоящая находка!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Галина",
+          "date": "2025-05-18",
+          "text": "Вкусный десерт, не горчат, орехи вкусные, не затхлые. Мне очень нравится в качестве дополнения к чаю, кофе или просто так.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2025-05-14",
+          "text": "Карамель сильно осыпана, а орехи «голые». Но не горчат",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2Nzc3ODI4L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0E0MC4wNzkxNjYlMkIwMCUzQTAwLzI2Nzc3ODI4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/66113-kuraga-sushenaya-semushka-bez-kostochki-150-g-eff1e1f",
+      "external_id": "66113",
+      "name": "Курага сушеная Семушка без косточки 150 г",
+      "price_line": "288,00 ₽ за 150 г · Без сахара",
+      "composition": "Абрикосы сушеные, консервант Е220.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Курага",
+        "Структура": "Без косточки",
+        "Способ обработки": "Сушёные",
+        "Вес": "150.0 г",
+        "Посыпка": "Без посыпки",
+        "Страна происхождения": "Россия",
+        "Вид упаковки": "Бумажный пакет",
+        "Условия хранения": "При температуре от +5°C до +20°C и относительной влажности воздуха не более 70%",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Сухофрукты сохраняют не только первозданный запах и вкус свежих фруктов, но и необходимые человеческому организму полезные свойства. Сухофрукты являются незаменимым источником витаминов и микроэлементов.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 201 - 300Посыпка: Без посыпкиВкус: СладкийТип продукта: СухофруктыВид упаковки: Бумажный пакетВес, гр: 101 - 200Вид сухофруктов: КурагаБренд: Семушка",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2025-01-23",
+          "text": "Вкусная и мягкая курага",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2024-01-12",
+          "text": "Очень вкусная курага!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY2MTEzL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDElM0E0OS45ODM3NjUlMkIwMCUzQTAwLzY2MTEzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/21992462-semena-tykvennye-semushka-ochischennye-300-g",
+      "external_id": "21992462",
+      "name": "Семена тыквенные Семушка очищенные 300 г",
+      "price_line": "459,00 ₽ за 300 г",
+      "composition": "Семена тыквы очищенные.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид семечек": "Тыква",
+        "Обработка": "Необжаренные",
+        "Вес": "300.0 г",
+        "Очистка": "Очищенные",
+        "Глазурь": "Без глазури",
+        "Посыпка": "Без посыпки",
+        "Вкус": "Натуральный",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +5°C до +21°C",
+        "Срок хранения": "6 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: ПакетВес, гр: 201 - 300Очистка: ОчищенныеГлазурь: Без глазуриПосыпка: Без посыпкиБренд: СемушкаКалорийность на 100 гр, ккал: 501 - 600Обработка: НеобжаренныеВид семечек: ТыквеныеТип продукта: Семечки",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": null,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Анастасия",
+          "date": "2024-01-17",
+          "text": "Семечки очень вкусные! Одно НО! Сборщики часто путают и кладут другого производителя.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxOTkyNDYyL29yaWdpbmFsLzEvMjAyMy0wMS0yNVQxMCUzQTI5JTNBMjEuMzY1OTExJTJCMDAlM0EwMC8yMTk5MjQ2Ml8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/26777840-kesh-yu-aro-zharenyy-s-sol-yu-120-g-1113afa",
+      "external_id": "26777840",
+      "name": "Кешью ARO жареный с солью 120 г",
+      "price_line": "205,00 ₽ за 120 г",
+      "composition": "Орех кешью, соль.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Кешью",
+        "Обработка": "Жареные",
+        "Измельчение": "Цельные",
+        "Вес": "120.0 г",
+        "Очистка": "Очищенные",
+        "Глазурь": "Без глазури",
+        "Посыпка": "Без посыпки",
+        "Вкус": "Соль",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +5°С до +25°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Кешью ARO жареный соленый, 120г – индийский орех, обладающий неповторимым, несколько неожиданным вкусом, оставляющий на языке приятное, сладковатое послевкусие. По сути, это семечко большого плода, находящееся в твердой скорлупе. Внутри скорлупки в обжигающей кожу жидкости находится сам орешек, который получают с применением тяжелого труда и подвергают определенной термической обработке. Плоды кешью нашли широкое применение в народной медицине и кулинарии, их употребляют в пищу в поджаренном виде, используют в качестве одного из ингредиентов для приготовления сладостей, джемов, желе. За счет практичной упаковки и удобного формата выпуска такой полезный снек можно взять с собой в офис, на учебу, в дорогу и в парк на прогулку, чтобы устроить себе сытный перекус. ARO– это собственная торговая марка сети гипермаркетов Metro, под которым выпускается широкий ассортимент различных бытовых товаров для дома, косметических средств и продуктов питания для всей семьи. К главным преимуществам бренда можно отнести: тщательный отбор поставщиков, грамотно налаженный производственный цикл, соответствие с высокими стандартами. Вся производимая продукция фасуется в прочные упаковки, удобные как для хранения, так и для транспортировки.",
+      "collections_line": "В подборках Цельность: ЦельныеОбработка: ЖареныеВид упаковки: ПакетКалорийность на 100 гр, ккал: 501 - 600Глазурь: Без глазуриВкус: СолёныйБренд: AROВес, гр: 101 - 200Тип продукта: ОрехиВид орехов: КешьюОчистка: ОчищенныеПосыпка: Без посыпки",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2Nzc3ODQwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0E1Mi44MjAyMDIlMkIwMCUzQTAwLzI2Nzc3ODQwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/17892029-abrikosy-sushenye-metro-chef-bez-kostochki-150-g",
+      "external_id": "17892029",
+      "name": "Абрикосы сушеные METRO Chef без косточки 150 г",
+      "price_line": "182,00 ₽ за 150 г",
+      "composition": "Абрикос сушеный без косточки, консервант диоксид серы.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Абрикос",
+        "Структура": "Без косточки",
+        "Способ обработки": "Сушёные",
+        "Вес": "150.0 г",
+        "Посыпка": "Без посыпки",
+        "Страна происхождения": "Россия",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +5°С до +20°С",
+        "Срок хранения": "1,0 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид сухофруктов: АбрикосТип продукта: СухофруктыБренд: METRO ChefВид упаковки: ПакетКалорийность на 100 гр, ккал: 201 - 300Посыпка: Без посыпкиВкус: СладкийВес, гр: 101 - 200",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 16,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Альбина",
+          "date": "2024-04-02",
+          "text": "Все норм",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дарья",
+          "date": "2024-03-26",
+          "text": "Вкусная, но не понравилось, что надо промывать перед употреблением (написано на пачке) и есть грязюка (частички какие-то чёрные), которая только под большим количеством проточной воды смывается и то если разворачивать морщинки.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Константин",
+          "date": "2024-02-10",
+          "text": "Не понимаю привередливых людей. По мне так очень хорошип абрикосы",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3ODkyMDI5L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0EwOC4wNTYyNDglMkIwMCUzQTAwLzE3ODkyMDI5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/26941589-tsukaty-metro-chef-ananas-papayya-150-g-81e3cc8",
+      "external_id": "26941589",
+      "name": "Цукаты Metro Chef ананас-папайя 150 г",
+      "price_line": "175,00 ₽ за 150 г",
+      "composition": "Сахар тростниковый, ананас, папайя, регулятор кислотности лимонная кислота, консервант оксид серы, красители.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Папайя, Ананас",
+        "Структура": "Без косточки",
+        "Способ обработки": "Сушёные",
+        "Вес": "150.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +5°С до +25°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefТип продукта: ЦукатыВид упаковки: ПакетКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 101 - 200Вкус: СладкийВид сухофруктов: Ананас",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Лидия",
+          "date": "2025-02-07",
+          "text": "Очень интересные, более сочные и мягкие, чем \"стандартные\" ананасовые цукаты.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2024-04-28",
+          "text": "Очень волокнисты. Слабо выражен вкус. Только сладость чувствуется",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2OTQxNTg5L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0EwMS45MDYzNjIlMkIwMCUzQTAwLzI2OTQxNTg5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22867420-semena-chia-ogo-150-g",
+      "external_id": "22867420",
+      "name": "Семена чиа ОГО! 150 г",
+      "price_line": "171,00 ₽ за 150 г",
+      "composition": "Семена чиа.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид семечек": "Чиа",
+        "Обработка": "Сушёные",
+        "Вес": "150.0 г",
+        "Очистка": "Очищенные",
+        "Глазурь": "Без глазури",
+        "Посыпка": "Без посыпки",
+        "Вкус": "Натуральный",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше +25°С и относительной влажности не более 75%",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид семечек: ЧиаВид упаковки: ПакетОчистка: ОчищенныеГлазурь: Без глазуриТип продукта: СемечкиБренд: Ого!Калорийность на 100 гр, ккал: 401 - 500Вес, гр: 101 - 200Обработка: СушёныеПосыпка: Без посыпки",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 1,
+        "best_rating": 3,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Оксана",
+          "date": "2025-04-22",
+          "text": "Попадаются мелкие камешки",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyODY3NDIwL29yaWdpbmFsLzEvMjAyMy0wNS0zMFQxMiUzQTU4JTNBMDIuMDcxMjIwJTJCMDAlM0EwMC8yMjg2NzQyMF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/235388-chernosliv-dary-prirody-bez-kostochki-150-g-9d078c3",
+      "external_id": "235388",
+      "name": "Чернослив Дары Природы без косточки 150 г",
+      "price_line": "215,00 ₽ за 150 г · Без сахара",
+      "composition": "Чернослив сушеный без косточки, консервант Е220.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Чернослив",
+        "Структура": "Без косточки",
+        "Способ обработки": "Сушёные",
+        "Вес": "150.0 г",
+        "Посыпка": "Без посыпки",
+        "Страна происхождения": "Россия",
+        "Вид упаковки": "Пакет с застёжкой",
+        "Примечание к составу": "Может содержать косточки или их фрагменты.",
+        "Условия хранения": "При температуре от +5°C до +23°C",
+        "Срок хранения": "1 г"
+      },
+      "description": "Сливу для чернослива «Дары природы» мы выращиваем сами на своих полях в Ростовской области. Потом сами ее сушим, удаляем косточку и фасуем уже готовый чернослив. Мы полностью, «от ветки до пакета», контролируем отменное качество нашего продукта. Наш чернослив просто тает во рту и является настоящим кладезем полезных веществ. А в торговую марку «Дары природы» идут плоды максимально КРУПНОГО размера. Попробуйте сами!",
+      "collections_line": "В подборках Бренд: Дары ПриродыВид упаковки: ПакетВес, гр: 101 - 200Посыпка: Без посыпкиВкус: СладкийВид сухофруктов: ЧерносливТип продукта: СухофруктыКалорийность на 100 гр, ккал: 201 - 300",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Лариса",
+          "date": "2025-03-09",
+          "text": "Очень хороший чернослив",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Машрабхон",
+          "date": "2024-12-16",
+          "text": "Чернослив дары природы крупный вкусный изумительный запах буду брать рекомендую",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Любимый",
+          "date": "2024-02-06",
+          "text": "Очень хороший чернослив...вкусный, крупный, непересушенный. Только его обязательно надо промывать, он покрыт специальным маслом, чтоб не слипался.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzNTM4OC9vcmlnaW5hbC8xLzIwMjUtMTAtMjIlMjAwOSUzQTA5JTNBMDcuODA4MzQ2JTJCMDAlM0EwMC8yMzUzODhfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/48862948-arahis-metro-chef-zharenyy-ochischennyy-150-g-007e99b",
+      "external_id": "48862948",
+      "name": "Арахис METRO Chef жареный очищенный 150 г",
+      "price_line": "0,00 ₽ за 150 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Арахис",
+        "Обработка": "Жареные",
+        "Измельчение": "Цельные",
+        "Вес": "150.0 г",
+        "Очистка": "Очищенные",
+        "Условия хранения": "при температуре не выше +25°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4ODYyOTQ4L29yaWdpbmFsLzEvMjAyNS0xMS0wMSUyMDE1JTNBMjUlM0E0Mi4zOTM0MjIlMkIwMCUzQTAwLzQ4ODYyOTQ4XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/48214120-klyukva-sushenaya-metro-chef-500-g-d4c1761",
+      "external_id": "48214120",
+      "name": "Клюква сушеная METRO Chef 500 г",
+      "price_line": "479,00 ₽ за 500 г",
+      "composition": "клюква, сахар, подсолнечное масло, регулятор кислотности - лимонная кислота",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Клюква",
+        "Способ обработки": "Сушёные",
+        "Вес": "500.0 г",
+        "Страна происхождения": "Россия",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре от +5°С до +25°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Клюкву сушеную METRO Chef можно использовать в различных блюдах, десертах, а также использовать как полезную замену сладкому.",
+      "collections_line": "В подборках Бренд: METRO ChefВес, гр: 401 - 500Тип продукта: СухофруктыВид упаковки: ПакетКалорийность на 100 гр, ккал: 301 - 400Вкус: СладкийВид сухофруктов: Клюква",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Алла",
+          "date": "2026-04-09",
+          "text": "Очень вкусная клюва !!! 👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4MjE0MTIwL29yaWdpbmFsLzEvMjAyNS0wOS0xNiUyMDEzJTNBNTElM0EyMS41OTk2NzQlMkIwMCUzQTAwLzQ4MjE0MTIwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/241045-tsukaty-metro-chef-natural-nye-500-g-e9655db",
+      "external_id": "241045",
+      "name": "Цукаты Metro Chef натуральные 500 г",
+      "price_line": "479,00 ₽ за 500 г",
+      "composition": "Арбузная корка, сахар, лимонная кислота, красители: Е102, Е133, Е122.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Арбуз",
+        "Структура": "Без косточки",
+        "Способ обработки": "Сушёные",
+        "Вес": "500.0 г",
+        "Страна происхождения": "Россия",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Без ГМО.",
+        "Условия хранения": "При температуре от +5°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "6 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefКалорийность на 100 гр, ккал: 301 - 400Вес, гр: 401 - 500Вкус: СладкийТип продукта: ЦукатыВид упаковки: ПакетВид сухофруктов: Арбуз",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MTA0NS9vcmlnaW5hbC8xLzIwMjUtMTItMjMlMjAxMSUzQTQyJTNBNDIuMjM4MjE1JTJCMDAlM0EwMC8yNDEwNDVfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/47694342-semechki-podsolnechnye-metro-chef-ochischennye-sushenye-1-kg",
+      "external_id": "47694342",
+      "name": "Семечки подсолнечные METRO Chef очищенные сушеные 1 кг",
+      "price_line": "229,00 ₽ за 1 кг",
+      "composition": "семена подсолнечника очищенные",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид семечек": "Подсолнечник",
+        "Обработка": "Сушёные",
+        "Вес": "1.0 кг",
+        "Очистка": "Очищенные",
+        "Глазурь": "Без глазури",
+        "Посыпка": "Без посыпки",
+        "Вкус": "Натуральный",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре от +5°С до +25°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Семена подсолнечника очищенные METRO Chef удобно использовать в кулинарии - добавлять в салаты, в хлеб, в десерты.",
+      "collections_line": "В подборках Посыпка: Без посыпкиТип продукта: СемечкиБренд: METRO ChefКалорийность на 100 гр, ккал: 501 - 600Вес, гр: 701 - 1000Обработка: СушёныеОчистка: ОчищенныеГлазурь: Без глазуриВид семечек: ПодсолнечникаВид упаковки: Пакет",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3Njk0MzQyL29yaWdpbmFsLzEvMjAyNS0wOC0xOCUyMDEyJTNBMjIlM0EwNy43MDc0NjElMkIwMCUzQTAwLzQ3Njk0MzQyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/645651-semechki-podsolnechnye-metro-chef-ochischennye-500-g-cffe4ca",
+      "external_id": "645651",
+      "name": "Семечки подсолнечные Metro Chef очищенные 500 г",
+      "price_line": "127,00 ₽ за 500 г",
+      "composition": "Семена подсолнечника.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид семечек": "Подсолнечник",
+        "Вид семян подсолнуха": "Чёрные",
+        "Обработка": "Необжаренные",
+        "Вес": "500.0 г",
+        "Очистка": "Очищенные",
+        "Глазурь": "Без глазури",
+        "Посыпка": "Без посыпки",
+        "Вкус": "Натуральный",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Без ГМО.",
+        "Условия хранения": "При температуре от +5°С до +25°С",
+        "Срок хранения": "12 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Обработка: НеобжаренныеОчистка: ОчищенныеВид семечек: ПодсолнечникаВид упаковки: ПакетКалорийность на 100 гр, ккал: 501 - 600Глазурь: Без глазуриПосыпка: Без посыпкиТип продукта: СемечкиБренд: METRO ChefВес, гр: 401 - 500",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 14,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2026-03-04",
+          "text": "Суперские!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2026-02-12",
+          "text": "Постоянно беру. Обжариваю на сухой сковороде.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2026-01-24",
+          "text": "вкусные свежие",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY0NTY1MS9vcmlnaW5hbC8xLzIwMjUtMDItMjclMjAwOCUzQTU3JTNBMTMuOTg4ODU3JTJCMDAlM0EwMC82NDU2NTFfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/122633-fistashki-rioba-zharenye-solenye-50-g-84cdcf6",
+      "external_id": "122633",
+      "name": "Фисташки Rioba жареные соленые 50 г",
+      "price_line": "119,00 ₽ за 50 г",
+      "composition": "Фисташки, соль.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Фисташки",
+        "Обработка": "Жареные",
+        "Измельчение": "Цельные",
+        "Вес": "50.0 г",
+        "Очистка": "Неочищенные",
+        "Глазурь": "Медовая",
+        "Посыпка": "Соль",
+        "Вкус": "Соль",
+        "Страна происхождения": "Россия",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +5°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "8 мес"
+      },
+      "description": "Компания ООО Блэк Джек-1 под собственной Торговой Маркой AMRO на протяжении десяти лет является лидером в Северо-Западном регионе по производству снековой продукции. На сегодняшний день предприятие является одним из крупнейших отечественных производителей фасованных орехов, морепродуктов, сухофруктов.",
+      "collections_line": "В подборках Обработка: ЖареныеГлазурь: МедоваяПосыпка: СольБренд: АмроКалорийность на 100 гр, ккал: 601 - 700Вид орехов: ФисташкиЦельность: ЦельныеВкус: СолёныйВид упаковки: ПакетВес, гр: До 50Очистка: НеочищенныеТип продукта: Орехи",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMjYzMy9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTA3JTNBNTYuMDM5NTYzJTJCMDAlM0EwMC8xMjI2MzNfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/152057-arahis-ot-martina-otbornyy-zharenyy-solenyy-100-g-b24f192",
+      "external_id": "152057",
+      "name": "Арахис От Мартина Отборный жареный соленый 100 г",
+      "price_line": "96,00 ₽ за 100 г",
+      "composition": "Ядра арахиса, соль поваренная пищевая.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Арахис",
+        "Обработка": "Жареные",
+        "Измельчение": "Цельные",
+        "Вес": "100.0 г",
+        "Очистка": "Очищенные",
+        "Глазурь": "Без глазури",
+        "Посыпка": "Соль",
+        "Вкус": "Соль",
+        "Страна происхождения": "Россия",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре 0°C до +25°C",
+        "Срок хранения": "1 г"
+      },
+      "description": "Коллектив компании Мартин в числе своих главных приоритетов видит честное ведение бизнеса и максимальное соответствие нуждам и ожиданиям партнеров. Сферой нашей деятельности является производство и доставка высококачественных продуктов питания. Сотрудники компании по праву считаются истинными профессионалами своего дела.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjA1Ny9vcmlnaW5hbC8xLzIwMjYtMDQtMjQlMjAxMSUzQTA5JTNBNDEuMjc2ODUyJTJCMDAlM0EwMC8xNTIwNTdfMS5qcGc="
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24489537-semechki-podsolnechnye-ot-martina-zharenye-polosatye-krupnyy-kalibr-250-g",
+      "external_id": "24489537",
+      "name": "Семечки подсолнечные от Мартина жареные полосатые крупный калибр 250 г",
+      "price_line": "169,00 ₽ за 250 г",
+      "composition": "Семена подсолнечника.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид семечек": "Подсолнечник",
+        "Вид семян подсолнуха": "Полосатые",
+        "Обработка": "Жареные",
+        "Вес": "250.0 г",
+        "Очистка": "Неочищенные",
+        "Глазурь": "Без глазури",
+        "Посыпка": "Без посыпки",
+        "Вкус": "Натуральный",
+        "Вид упаковки": "Стабило бэг",
+        "Условия хранения": "При температуре до +25°C и относительной влажностью не более 75%",
+        "Срок хранения": "350 сут",
+        "Условия хранения 2": "Хранить в чистых, вентилируемых помещениях, защищенных от прямых солнечных лучей."
+      },
+      "description": "Семена подсолнечника служат прекрасным инструментом для проведения досуга как одному, так и в компании друзей.",
+      "collections_line": "В подборках Посыпка: Без посыпкиВид семечек: ПодсолнечникаТип продукта: СемечкиБренд: от МартинаВид упаковки: Стабило бэгКалорийность на 100 гр, ккал: 501 - 600Вес, гр: 201 - 300Обработка: ЖареныеОчистка: НеочищенныеГлазурь: Без глазури",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NDg5NTM3L29yaWdpbmFsLzEvMjAyNC0wOC0xMlQxNSUzQTMyJTNBNTEuMjMxMDM4JTJCMDAlM0EwMC8yNDQ4OTUzN18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/26777827-arahis-metro-chef-zharenyy-neblanshirovannyy-150-g-6f2ea10",
+      "external_id": "26777827",
+      "name": "Арахис METRO Chef жареный небланшированный 150 г",
+      "price_line": "59,90 ₽ за 150 г",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид": "Арахис",
+        "Обработка": "Жареные",
+        "Измельчение": "Половинки",
+        "Вес": "150.0 г",
+        "Очистка": "Очищенные",
+        "Глазурь": "Без глазури",
+        "Посыпка": "Без посыпки",
+        "Вкус": "Натуральный",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "1 г"
+      },
+      "description": "Арахис жареный METRO Chef небланшированный — пикантное дополнение к салатам, овощным закускам, пивным напиткам. Готовые к употреблению зерна отличаются деликатным вкусом и ароматом. Они включают ценные для организма витамины и микроэлементы (медь, железо, магний). Растительные белки арахиса легко усваивается, а ненасыщенные жиры понижают уровень холестерина и помогают надолго утолить голод. Арахис прекрасно утоляет чувство голода за счет высокой калорийности. Он быстро восстанавливает силы, заряжает энергией и дает длительное чувство сытости. За счет практичной индивидуальной упаковки так просто взять пакетик с орехами с собой в дорогу, в парк и на прогулку, чтобы устроить себе полезный перекус. 150 граммов вполне хватит взрослому человеку. Это прекрасная альтернатива фаст-фуду.",
+      "collections_line": "В подборках Глазурь: Без глазуриПосыпка: Без посыпкиВид орехов: АрахисТип продукта: ОрехиОчистка: ОчищенныеВес, гр: 101 - 200Обработка: ЖареныеБренд: METRO ChefВид упаковки: ПакетКалорийность на 100 гр, ккал: 601 - 700Цельность: Половинки",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Светлана",
+          "date": "2025-07-26",
+          "text": "Вкусный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2025-07-21",
+          "text": "Вкусные, хорошие. Берите!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2024-10-12",
+          "text": "Очень вкусный арахис. Из всей пачки максимум штучки две зажаренные. Покупаю регулярно по три пачки. Еще мне кажется что за такую цену наполняемость пачки хорошая! 👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2Nzc3ODI3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDA4JTNBMDklM0EzOS4xOTc3NjElMkIwMCUzQTAwLzI2Nzc3ODI3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/136547-semechki-podsolnechnye-bogucharskie-zharenye-ochischennye-75-g-5e0421f",
+      "external_id": "136547",
+      "name": "Семечки подсолнечные Богучарские жареные очищенные 75 г",
+      "price_line": "46,99 ₽ за 75 г",
+      "composition": "Ядра семян подсолнечника жареные (целые).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид семечек": "Подсолнечник",
+        "Вид семян подсолнуха": "Чёрные",
+        "Обработка": "Жареные",
+        "Вес": "75.0 г",
+        "Очистка": "Очищенные",
+        "Глазурь": "Без глазури",
+        "Посыпка": "Без посыпки",
+        "Вкус": "Натуральный",
+        "Вид упаковки": "Флоу-пак",
+        "Условия хранения": "При температуре от +15°C до +25°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "3 мес"
+      },
+      "description": "Свежие, крупные, тщательно просеянные от мусора и умеренно прожаренные семечки с естественным, природным ароматом. Они очищены от шелухи и упакованы в удобный пластиковый стаканчик.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNjU0Ny9vcmlnaW5hbC8xLzIwMjQtMDQtMjdUMTYlM0E1NCUzQTQ4LjIyNDczMCUyQjAwJTNBMDAvMTM2NTQ3XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

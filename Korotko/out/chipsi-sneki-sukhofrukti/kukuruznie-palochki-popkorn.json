@@ -1,0 +1,1430 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/kukuruznie-palochki-popkorn",
+    "fetched_at": "2026-05-04T18:09:27.012283+00:00"
+  },
+  "section": {
+    "slug": "chipsi-sneki-sukhofrukti",
+    "name": "Чипсы, снеки, сухофрукты"
+  },
+  "category": {
+    "slug": "kukuruznie-palochki-popkorn",
+    "name": "Кукурузные палочки, попкорн",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Чипсы, снеки, сухофрукты",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Кукурузные палочки, попкорн"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/16889866-popkorn-holy-corn-s-morskoy-sol-yu-65-g-56cd117",
+      "external_id": "16889866",
+      "name": "Попкорн Holy Corn с морской солью 65 г",
+      "price_text": "Цена без скидки за 1 шт.111,00 ₽Цена со скидкой за 1 шт.94,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.94,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2ODg5ODY2L29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDA4JTNBMzklM0ExOS40NjY1OTUlMkIwMCUzQTAwLzE2ODg5ODY2XzEuanBn.avif",
+      "card_text": "3,8\n7\nСкидка\n-15%\nПопкорн Holy Corn с морской солью 65 г\n65 г\nЦена без скидки за 1 шт.\n111,00 ₽\nЦена со скидкой за 1 шт.\n94,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/27585-kukuruznye-palochki-kuzya-lakomkin-sladkie-140-g-a877cfe",
+      "external_id": "27585",
+      "name": "Кукурузные палочки Кузя Лакомкин сладкие 140 г",
+      "price_text": "Цена без скидки за 1 шт.90,90 ₽Цена со скидкой за 1 шт.79,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.79,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3NTg1L29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDE2JTNBMzElM0E0OC4yODQ5NjUlMkIwMCUzQTAwLzI3NTg1XzEuanBn.avif",
+      "card_text": "4,9\n17\nСкидка\n-12%\nКукурузные палочки Кузя Лакомкин сладкие 140 г\n140 г\nЦена без скидки за 1 шт.\n90,90 ₽\nЦена со скидкой за 1 шт.\n79,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/39633481-popkorn-fine-life-solenyy-300-g",
+      "external_id": "39633481",
+      "name": "Попкорн Fine Life соленый 300 гВыгодная упаковка",
+      "price_text": "Цена за 1 шт.172,00 ₽",
+      "old_price_text": "Цена за 1 шт.172,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5NjMzNDgxL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0EzNS4yMDIzMTYlMkIwMCUzQTAwLzM5NjMzNDgxXzEuanBn.avif",
+      "card_text": "мало оценок\n1\nПопкорн Fine Life соленый 300 г\nВыгодная упаковка\n300 г\nЦена за 1 шт.\n172,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/39633480-popkorn-fine-life-syrnyy-255-g",
+      "external_id": "39633480",
+      "name": "Попкорн Fine Life сырный 255 г",
+      "price_text": "Цена за 1 шт.182,00 ₽",
+      "old_price_text": "Цена за 1 шт.182,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5NjMzNDgwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0EzNC43NTc1MjUlMkIwMCUzQTAwLzM5NjMzNDgwXzEuanBn.avif",
+      "card_text": "4,3\n4\nПопкорн Fine Life сырный 255 г\n255 г\nЦена за 1 шт.\n182,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22571793-chipsy-mul-tizernovye-dr-korner-kornersy-s-tayskim-ostrym-sladkim-pertsem-50-g-fa6463c",
+      "external_id": "22571793",
+      "name": "Чипсы мультизерновые Dr.Korner Корнерсы с тайским острым...Без глютена",
+      "price_text": "Цена за 1 шт.86,90 ₽",
+      "old_price_text": "Цена за 1 шт.86,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyNTcxNzkzL29yaWdpbmFsLzEvMjAyNS0wNy0zMSUyMDEwJTNBNDUlM0EzNC4wMzc0NzAlMkIwMCUzQTAwLzIyNTcxNzkzXzEuanBn.avif",
+      "card_text": "мало оценок\nЧипсы мультизерновые Dr.Korner Корнерсы с тайским острым...\nБез глютена\n50 г\nЦена за 1 шт.\n86,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22614558-chipsy-kukuruzno-risovye-dr-korner-kornersy-smetana-i-luk-50-g-330bed7",
+      "external_id": "22614558",
+      "name": "Чипсы кукурузно-рисовые Dr.Korner Корнерсы Сметана и лук 50...",
+      "price_text": "Цена за 1 шт.86,90 ₽",
+      "old_price_text": "Цена за 1 шт.86,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyNjE0NTU4L29yaWdpbmFsLzEvMjAyMy0wNS0xOVQxMCUzQTI0JTNBMTcuOTAxMDU1JTJCMDAlM0EwMC8yMjYxNDU1OF8xLmpwZw==.avif",
+      "card_text": "мало оценок\n1\nЧипсы кукурузно-рисовые Dr.Korner Корнерсы Сметана и лук 50...\n50 г\nЦена за 1 шт.\n86,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/32208697-chipsy-kukuruzno-risovye-dr-korner-tomaty-i-bal-zamik-50-g-7a806bf",
+      "external_id": "32208697",
+      "name": "Чипсы кукурузно-рисовые Dr.Korner томаты и бальзамик 50 гБез глютена",
+      "price_text": "Цена за 1 шт.86,90 ₽",
+      "old_price_text": "Цена за 1 шт.86,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMyMjA4Njk3L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBMzklM0EyMC45MDQ0MzIlMkIwMCUzQTAwLzMyMjA4Njk3XzEuanBn.avif",
+      "card_text": "Чипсы кукурузно-рисовые Dr.Korner томаты и бальзамик 50 г\nБез глютена\n50 г\nЦена за 1 шт.\n86,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1384224-chipsy-pshenichnye-binggrae-zyaki-zyaki-so-vkusom-zharenoy-govyadiny-50-g-14fb5bb",
+      "external_id": "1384224",
+      "name": "Чипсы пшеничные Binggrae Зяки-Зяки со вкусом жареной...",
+      "price_text": "Цена за 1 шт.92,90 ₽",
+      "old_price_text": "Цена за 1 шт.92,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzODQyMjQvb3JpZ2luYWwvMS8yMDI1LTEwLTMxJTIwMDklM0EzOCUzQTMxLjE1MjkyNCUyQjAwJTNBMDAvMTM4NDIyNF8xLmpwZw==.avif",
+      "card_text": "4,7\n2\nЧипсы пшеничные Binggrae Зяки-Зяки со вкусом жареной...\n50 г\nЦена за 1 шт.\n92,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/17574634-sneki-kukuruznye-cheetos-syr-50-g",
+      "external_id": "17574634",
+      "name": "Снеки кукурузные Cheetos сыр 50 г",
+      "price_text": "Цена без скидки за 1 шт.78,90 ₽Цена со скидкой за 1 шт.68,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.68,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3NTc0NjM0L29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDA4JTNBMzUlM0E0NC43ODY4MTAlMkIwMCUzQTAwLzE3NTc0NjM0XzEuanBn.avif",
+      "card_text": "Скидка\n-13%\nСнеки кукурузные Cheetos сыр 50 г\n50 г\nЦена без скидки за 1 шт.\n78,90 ₽\nЦена со скидкой за 1 шт.\n68,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/17462806-sneki-kukuruznye-cheetos-ketchup-50-g",
+      "external_id": "17462806",
+      "name": "Снеки кукурузные Cheetos кетчуп 50 г",
+      "price_text": "Цена без скидки за 1 шт.78,90 ₽Цена со скидкой за 1 шт.68,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.68,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3NDYyODA2L29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDA4JTNBMzclM0EyNS4yMjk1ODIlMkIwMCUzQTAwLzE3NDYyODA2XzEuanBn.avif",
+      "card_text": "Скидка\n-13%\nСнеки кукурузные Cheetos кетчуп 50 г\n50 г\nЦена без скидки за 1 шт.\n78,90 ₽\nЦена со скидкой за 1 шт.\n68,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/45519232-pasta-snek-pshenichaya-solim-mimo-fuzilli-slivki-griby-60-g",
+      "external_id": "45519232",
+      "name": "Паста-снек пшеничая Solim Mimo Фузилли сливки-грибы 60 г",
+      "price_text": "Цена за 1 шт.141,00 ₽",
+      "old_price_text": "Цена за 1 шт.141,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ1NTE5MjMyL29yaWdpbmFsLzEvMjAyNi0wNC0yMyUyMDExJTNBMzglM0EwNi42MzE3ODAlMkIwMCUzQTAwLzQ1NTE5MjMyXzEuanBn.avif",
+      "card_text": "мало оценок\n1\nПаста-снек пшеничая Solim Mimo Фузилли сливки-грибы 60 г\n60 г\nЦена за 1 шт.\n141,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/17043240-popkorn-holy-corn-sladkiy-mikrovolnovyy-70-g",
+      "external_id": "17043240",
+      "name": "Попкорн Holy Corn Сладкий микроволновый 70 г",
+      "price_text": "Цена без скидки за 1 шт.111,00 ₽Цена со скидкой за 1 шт.94,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.94,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3MDQzMjQwL29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDA4JTNBNDAlM0EzMC4xMDgyNzQlMkIwMCUzQTAwLzE3MDQzMjQwXzEuanBn.avif",
+      "card_text": "4,9\n7\nСкидка\n-15%\nПопкорн Holy Corn Сладкий микроволновый 70 г\n70 г\nЦена без скидки за 1 шт.\n111,00 ₽\nЦена со скидкой за 1 шт.\n94,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1433661-popkorn-holy-corn-nezhnyy-syr-dlya-svch-70-g-b6d6953",
+      "external_id": "1433661",
+      "name": "Попкорн Holy Corn Нежный сыр для свч 70 г",
+      "price_text": "Цена без скидки за 1 шт.111,00 ₽Цена со скидкой за 1 шт.94,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.94,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0MzM2NjEvb3JpZ2luYWwvMS8yMDI2LTAyLTE3JTIwMDklM0E0MiUzQTI3LjE2NDQzNCUyQjAwJTNBMDAvMTQzMzY2MV8xLmpwZw==.jpg",
+      "card_text": "мало оценок\nСкидка\n-15%\nПопкорн Holy Corn Нежный сыр для свч 70 г\n70 г\nЦена без скидки за 1 шт.\n111,00 ₽\nЦена со скидкой за 1 шт.\n94,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/235102-popkorn-holy-corn-morskaya-sol-20-g-e61ddb2",
+      "external_id": "235102",
+      "name": "Попкорн Holy Corn Морская соль 20 г",
+      "price_text": "Цена без скидки за 1 шт.67,90 ₽Цена со скидкой за 1 шт.64,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.64,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzNTEwMi9vcmlnaW5hbC8xLzIwMjUtMTAtMzElMjAwOSUzQTQ5JTNBMDkuMTQ5MTY3JTJCMDAlM0EwMC8yMzUxMDJfMS5qcGc=.jpg",
+      "card_text": "Скидка\n-4%\nПопкорн Holy Corn Морская соль 20 г\n20 г\nЦена без скидки за 1 шт.\n67,90 ₽\nЦена со скидкой за 1 шт.\n64,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/27438119-popkorn-holy-corn-bulochka-s-koritsey-35-g-efcba01",
+      "external_id": "27438119",
+      "name": "Попкорн Holy Corn булочка с корицей 35 г",
+      "price_text": "Цена без скидки за 1 шт.99,90 ₽Цена со скидкой за 1 шт.84,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.84,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3NDM4MTE5L29yaWdpbmFsLzEvMjAyNC0wMy0wNVQwMiUzQTIxJTNBNTUuNDM0NDg0JTJCMDAlM0EwMC8yNzQzODExOV8xLmpwZw==.jpg",
+      "card_text": "мало оценок\nСкидка\n-15%\nПопкорн Holy Corn булочка с корицей 35 г\n35 г\nЦена без скидки за 1 шт.\n99,90 ₽\nЦена со скидкой за 1 шт.\n84,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/48214218-chipsy-bombbar-chetyre-syra-tsel-nozernovye-proteinovye-50-g",
+      "external_id": "48214218",
+      "name": "Чипсы Bombbar Четыре сыра цельнозерновые протеиновые 50 гБез глютена",
+      "price_text": "Цена без скидки за 1 шт.119,00 ₽Цена со скидкой за 1 шт.109,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.109,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4MjE0MjE4L29yaWdpbmFsLzEvMjAyNS0wOS0yMyUyMDA5JTNBNTMlM0E1OS42OTU3ODAlMkIwMCUzQTAwLzQ4MjE0MjE4XzEuanBn.jpg",
+      "card_text": "Скидка\n-8%\nЧипсы Bombbar Четыре сыра цельнозерновые протеиновые 50 г\nБез глютена\n50 г\nЦена без скидки за 1 шт.\n119,00 ₽\nЦена со скидкой за 1 шт.\n109,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/48214212-chipsy-bombbar-smetana-i-zelen-tsel-nozernovye-proteinovye-50-g",
+      "external_id": "48214212",
+      "name": "Чипсы Bombbar Сметана и зелень цельнозерновые протеиновые...Без глютена",
+      "price_text": "Цена без скидки за 1 шт.119,00 ₽Цена со скидкой за 1 шт.109,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.109,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4MjE0MjEyL29yaWdpbmFsLzEvMjAyNi0wNC0yMyUyMDE0JTNBMjElM0E1Mi40OTI2MTIlMkIwMCUzQTAwLzQ4MjE0MjEyXzEuanBn.jpg",
+      "card_text": "Скидка\n-8%\nЧипсы Bombbar Сметана и зелень цельнозерновые протеиновые...\nБез глютена\n50 г\nЦена без скидки за 1 шт.\n119,00 ₽\nЦена со скидкой за 1 шт.\n109,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1107121-kukuruznye-palochki-frutonyanya-yabloko-banan-s-12-mesyatsev-20-g",
+      "external_id": "1107121",
+      "name": "Кукурузные палочки ФрутоНяня яблоко-банан с 12 месяцев 20 г",
+      "price_text": "Цена без скидки за 1 шт.72,90 ₽Цена со скидкой за 1 шт.62,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.62,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMDcxMjEvb3JpZ2luYWwvMS8yMDI2LTA0LTIxJTIwMTMlM0EzNSUzQTQzLjg3MTAwNyUyQjAwJTNBMDAvMTEwNzEyMV8xLmpwZw==.jpg",
+      "card_text": "4,6\n4\nСкидка\n-14%\nКукурузные палочки ФрутоНяня яблоко-банан с 12 месяцев 20 г\n20 г\nЦена без скидки за 1 шт.\n72,90 ₽\nЦена со скидкой за 1 шт.\n62,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/34051683-sneki-kukuruznye-holy-corn-syr-50-g-ccfe0f2",
+      "external_id": "34051683",
+      "name": "Снеки кукурузные Holy Corn сыр 50 г",
+      "price_text": "Цена без скидки за 1 шт.107,00 ₽Цена со скидкой за 1 шт.79,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.79,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0MDUxNjgzL29yaWdpbmFsLzEvMjAyNC0wNS0yNFQxMyUzQTI5JTNBMjYuNTk3MTU4JTJCMDAlM0EwMC8zNDA1MTY4M18xLmpwZw==.jpg",
+      "card_text": "мало оценок\nСкидка\n-25%\nСнеки кукурузные Holy Corn сыр 50 г\n50 г\nЦена без скидки за 1 шт.\n107,00 ₽\nЦена со скидкой за 1 шт.\n79,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/25603802-kukuruznye-palochki-frutonyanya-yabloko-chernika-s-12-mesyatsev-20-g",
+      "external_id": "25603802",
+      "name": "Кукурузные палочки ФрутоНяня яблоко-черника с 12 месяцев 20...",
+      "price_text": "Цена без скидки за 1 шт.72,90 ₽Цена со скидкой за 1 шт.62,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.62,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1NjAzODAyL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA4JTNBNDMlM0EwMy43OTQwNTMlMkIwMCUzQTAwLzI1NjAzODAyXzEuanBn.jpg",
+      "card_text": "мало оценок\nСкидка\n-14%\nКукурузные палочки ФрутоНяня яблоко-черника с 12 месяцев 20...\n20 г\nЦена без скидки за 1 шт.\n72,90 ₽\nЦена со скидкой за 1 шт.\n62,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/25603801-kukuruznye-palochki-frutonyanya-yabloko-mango-s-12-mesyatsev-20-g",
+      "external_id": "25603801",
+      "name": "Кукурузные палочки ФрутоНяня яблоко-манго с 12 месяцев 20 г",
+      "price_text": "Цена без скидки за 1 шт.72,90 ₽Цена со скидкой за 1 шт.62,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.62,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1NjAzODAxL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA4JTNBNDYlM0EwNS45MDI4MTIlMkIwMCUzQTAwLzI1NjAzODAxXzEuanBn.jpg",
+      "card_text": "Скидка\n-14%\nКукурузные палочки ФрутоНяня яблоко-манго с 12 месяцев 20 г\n20 г\nЦена без скидки за 1 шт.\n72,90 ₽\nЦена со скидкой за 1 шт.\n62,90 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/16889866-popkorn-holy-corn-s-morskoy-sol-yu-65-g-56cd117",
+      "external_id": "16889866",
+      "name": "Попкорн Holy Corn с морской солью 65 г",
+      "price_line": "94,90 ₽ за 65 г",
+      "composition": "Зерно кукурузы, кокосовое масло, морская соль, рапсовое масло (0,3%).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Попкорн",
+        "Сырье": "Кукурузные",
+        "Формат": "Фигурные",
+        "Вкус": "Солёный",
+        "Вес": "65.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +10°С до +20°С",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: Holy CornВкус: СолёныйВид упаковки: ПакетКалорийность на 100 гр, ккал: 401 - 500Вес, гр: 51 - 100Формат снеков: ФигурныеТип продукта: Попкорн",
+      "reviews_summary": {
+        "rating_value": 3.8,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Максим",
+          "date": "2025-07-11",
+          "text": "Самый вкусный попкорн!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Светлана",
+          "date": "2024-05-12",
+          "text": "8.05.24 Попкорн открылся хорошо ,но он до такой степени солёный,что не возможно кушать !",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Эдгар",
+          "date": "2024-04-24",
+          "text": "На выходе была полная пачка попкорна, а с недавнего времени стало пол пачки и это при том, что заявленный вес и цена осиались теже!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2ODg5ODY2L29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDA4JTNBMzklM0ExOS40NjY1OTUlMkIwMCUzQTAwLzE2ODg5ODY2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кукурузные палочки, попкорн"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/27585-kukuruznye-palochki-kuzya-lakomkin-sladkie-140-g-a877cfe",
+      "external_id": "27585",
+      "name": "Кукурузные палочки Кузя Лакомкин сладкие 140 г",
+      "price_line": "79,90 ₽ за 140 г",
+      "composition": "Крупа кукурузная, масло (соевое) растительное рафинированное дезодорированное, сахарная пудра, соль, ароматизатор натуральный Ваниль .",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Кукурузные палочки",
+        "Сырье": "Кукурузные",
+        "Формат": "Палочки",
+        "Вкус": "Ваниль",
+        "Вес": "140.0 г",
+        "Вид упаковки": "Фольгированный пакет",
+        "Примечание к составу": "Продукт может содержать следы молочного белка.",
+        "Условия хранения": "При температуре от +10°С до +25°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить в сухом прохладном месте",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Кукурузные палочки с сахарной пудрой. Сладкое, вкусное лакомство для всей Вашей семьи. Отлично сочетается с чаем, кофем и молоком. Можно использовать как самостоятельное блюдо.",
+      "collections_line": "В подборках Вес, гр: 101 - 200Формат снеков: ПалочкиВкус: ВанильТип продукта: Кукурузные палочкиВид упаковки: Фольгированный пакетКалорийность на 100 гр, ккал: 501 - 600Бренд: Кузя Лакомкин",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3NTg1L29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDE2JTNBMzElM0E0OC4yODQ5NjUlMkIwMCUzQTAwLzI3NTg1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кукурузные палочки, попкорн"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/39633481-popkorn-fine-life-solenyy-300-g",
+      "external_id": "39633481",
+      "name": "Попкорн Fine Life соленый 300 г",
+      "price_line": "177,00 ₽ за 300 г · Выгодная упаковка",
+      "composition": "зерно кукурузы, масло растительное пальмовое, соль, комплексная пищевая добавка Сырный ароматизаторы пищевые, дрожжевой экстракт, соль, усилитель вкуса и аромата Е621, жир растительный специального назначения, усилитель вкуса и аромата Е621, эмульгатор лецитин соевый, каротины",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Попкорн",
+        "Сырье": "Кукурузные",
+        "Формат": "Фигурные",
+        "Вкус": "Солёный",
+        "Вес": "300.0 г",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "при температуре от +5°C до +25°C",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: КартоннаяВес, гр: 201 - 300Бренд: Fine LifeКалорийность на 100 гр, ккал: 401 - 500Формат снеков: ФигурныеВкус: СолёныйТип продукта: Попкорн",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Александр",
+          "date": "2026-03-11",
+          "text": "Хороший попкорн рекомендую. Соли и вкуса достаточно!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5NjMzNDgxL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0EzNS4yMDIzMTYlMkIwMCUzQTAwLzM5NjMzNDgxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кукурузные палочки, попкорн"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/39633480-popkorn-fine-life-syrnyy-255-g",
+      "external_id": "39633480",
+      "name": "Попкорн Fine Life сырный 255 г",
+      "price_line": "178,00 ₽ за 255 г",
+      "composition": "зерно кукурузы, масло растительное пальмовое, соль поваренная пищевая, комплексная пищевая добавка Сырный (ароматизаторы пищевые, дрожжевой экстракт, соль, усилитель вкуса и аромата (Е621)), жир растительный специального назначения, усилитель вкуса и аромата (Е621), эмульгатор лецитин соевый, каротины",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Попкорн",
+        "Сырье": "Кукурузные",
+        "Формат": "Фигурные",
+        "Вкус": "Сыр",
+        "Вес": "255.0 г",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "при температуре от +5°C до +25°C",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: КартоннаяФормат снеков: ФигурныеВкус: Сыр, молокоТип продукта: ПопкорнБренд: Fine LifeКалорийность на 100 гр, ккал: 401 - 500Вес, гр: 201 - 300",
+      "reviews_summary": {
+        "rating_value": 4.3,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Виолетта",
+          "date": "2026-02-16",
+          "text": "мне понравился, насыщенный вкус",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Мария",
+          "date": "2025-05-13",
+          "text": "3 пачки в коробке. Детям понравился",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Диана",
+          "date": "2025-04-25",
+          "text": "Самый неудачный сырный попкорн, который пробовала, зачем в нем сладость?!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM5NjMzNDgwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0EzNC43NTc1MjUlMkIwMCUzQTAwLzM5NjMzNDgwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кукурузные палочки, попкорн"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22571793-chipsy-mul-tizernovye-dr-korner-kornersy-s-tayskim-ostrym-sladkim-pertsem-50-g-fa6463c",
+      "external_id": "22571793",
+      "name": "Чипсы мультизерновые Dr.Korner Корнерсы с тайским острым сладким перцем 50 г",
+      "price_line": "79,99 ₽ за 50 г · Без глютена",
+      "composition": "Крупа кукурузная, крупа рисовая, масло подсолнечное высокоолеиновое, ароматизатор пищевой натуральный Тайский острый сладкий перец (сахар, глюкоза, соль, томаты порошок, чеснок порошок, дрожжевой экстракт.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Снеки",
+        "Сырье": "Мультизерновое",
+        "Формат": "Кружочки",
+        "Вкус": "Тайский перец",
+        "Вес": "50.0 г",
+        "Вид упаковки": "Порционная, Пластиковый пакет",
+        "Условия хранения": "При температуре от +5°С до +20°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Корнерсы приготовлены из цельных злаков с добавлением тайского перца, без усилителей вкуса и искусственных ароматизаторов. Основное их отличие от чипсов — это приготовление без жарки. К тому же их можно использовать в качестве тостов к овощным или мясным закускам.",
+      "collections_line": "В подборках Вид упаковки: ПакетФормат снеков: КружочкиТип продукта: СнекиБез глютена: ДаБренд: Dr.KornerКалорийность на 100 гр, ккал: 301 - 400Вес, гр: До 50Вкус: Тайский перец",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyNTcxNzkzL29yaWdpbmFsLzEvMjAyNS0wNy0zMSUyMDEwJTNBNDUlM0EzNC4wMzc0NzAlMkIwMCUzQTAwLzIyNTcxNzkzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кукурузные палочки, попкорн"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22614558-chipsy-kukuruzno-risovye-dr-korner-kornersy-smetana-i-luk-50-g-330bed7",
+      "external_id": "22614558",
+      "name": "Чипсы кукурузно-рисовые Dr.Korner Корнерсы Сметана и лук 50 г",
+      "price_line": "82,90 ₽ за 50 г",
+      "composition": "Крупа кукурузная, крупа рисовая, масло подсолнечное высокоолеиновое, ароматизатор пищевой натуральный Сметана с луком (сыворотка молочная сухая, лук, соль поваренная пищевая, ароматические компоненты, сахар, дрожжевой экстракт, лук.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Снеки",
+        "Сырье": "Мультизерновое",
+        "Формат": "Пластины",
+        "Вкус": "Лук, Сметана",
+        "Вес": "50.0 г",
+        "Вид упаковки": "Порционная, Пластиковый пакет",
+        "Примечание к составу": "Не жарятся в масле, поэтому содержат в 3 раза меньше жира, чем жареные чипсы. Используются натуральные приправы без усилителей вкуса. Не содержат глютен и подходят людям на безглютеновой диете.",
+        "Условия хранения": "При температуре от -5°C до +20°C",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Корнерсы — это хрустящие цельнозерновые чипсы с популярнейшим, в категории чипсов, вкусом сметаны и зеленого лука. Корнерсы состоят из цельных зерен кукурузы и рисы и натуральной приправы сметаны с зеленым луком без усилителей вкуса, искусственных ароматизаторов и красителей. Они являются полезной заменой вредных снеков с высоким содержанием жиров. Нежный и натуральный вкус сметаны с зеленым луком на цельнозерновой основе, технология производства без жарки, отсутствие глютена в составе — вот причины, по которым наши покупатели выбирают и любят Корнерсы.",
+      "collections_line": "В подборках Бренд: Dr.KornerВид упаковки: ПакетКалорийность на 100 гр, ккал: 301 - 400Тип продукта: СнекиВес, гр: До 50Формат снеков: ПластиныВкус: Сметана",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Denis",
+          "date": "2024-10-15",
+          "text": "Вкусные корнерсы, отличная альтернатива обычным чипсам",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyNjE0NTU4L29yaWdpbmFsLzEvMjAyMy0wNS0xOVQxMCUzQTI0JTNBMTcuOTAxMDU1JTJCMDAlM0EwMC8yMjYxNDU1OF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кукурузные палочки, попкорн"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/32208697-chipsy-kukuruzno-risovye-dr-korner-tomaty-i-bal-zamik-50-g-7a806bf",
+      "external_id": "32208697",
+      "name": "Чипсы кукурузно-рисовые Dr.Korner томаты и бальзамик 50 г",
+      "price_line": "82,90 ₽ за 50 г · Без глютена",
+      "composition": "Крупа кукурузная, крупа рисовая, масло подсолнечное высокоолеиновое, натуральная приправа с томатом и базиликом (соль, томат, декстроза, сахароза, мальтодекстрин, специи и травы (базилик, чеснок. черный перец, розмарин, паприка), натуральные ароматизаторы (экстракт дрожжевой, натуральные вкусоароматические вещества, ароматизаторы, носитель: пропиленгликоль), экстракт розмарина.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Снеки",
+        "Сырье": "Мультизерновое",
+        "Формат": "Кружочки",
+        "Вкус": "Томат",
+        "Вес": "50.0 г",
+        "Вид упаковки": "Порционная, Пластиковый пакет",
+        "Условия хранения": "При температуре от -5°С до +25°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Чипсы кукурузно-рисовые Dr. Korner с томатом и базиликом — тонкие хрустящие кукурузно-рисовые чипсы с изящным итальянским вкусом томатов и базилика. Не содержат глютен и отлично пойдут для перекуса на работе, на учебе или на прогулке.",
+      "collections_line": "В подборках Без глютена: ДаБренд: Dr.KornerКалорийность на 100 гр, ккал: 301 - 400Вес, гр: До 50Формат снеков: КружочкиВкус: ТоматВид упаковки: ПорционнаяТип продукта: Снеки",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMyMjA4Njk3L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBMzklM0EyMC45MDQ0MzIlMkIwMCUzQTAwLzMyMjA4Njk3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кукурузные палочки, попкорн"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1384224-chipsy-pshenichnye-binggrae-zyaki-zyaki-so-vkusom-zharenoy-govyadiny-50-g-14fb5bb",
+      "external_id": "1384224",
+      "name": "Чипсы пшеничные Binggrae Зяки-Зяки со вкусом жареной говядины 50 г",
+      "price_line": "92,90 ₽ за 50 г",
+      "composition": "Пшеничная мука, смешанное овощное масло, кукурузный крахмал, сахар, вкусо-ароматическая добавка идентичная натуральной Говядина.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Снеки",
+        "Сырье": "Пшеничные",
+        "Формат": "Ломтики",
+        "Вкус": "Говядина",
+        "Вес": "50.0 г",
+        "Вид упаковки": "Порционная, Пластиковый пакет",
+        "Условия хранения": "При температуре не выше +25°C",
+        "Срок хранения": "9 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре не выше +25°C",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Легкие и хрустящие чипсы с неповторимым вкусом говядины, приготовленной на гриле. Что может быть вкуснее?",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 501 - 600Вес, гр: До 50Формат снеков: ЛомтикиВкус: ГовядинаТип продукта: СнекиБренд: BinggraeВид упаковки: Пакет",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Анастасия",
+          "date": "2024-08-12",
+          "text": "Неплохие, но вкус бекон лучше",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Яна",
+          "date": "2024-01-21",
+          "text": "Уже совсем не те, что пробовала в детстве, другие",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzODQyMjQvb3JpZ2luYWwvMS8yMDI1LTEwLTMxJTIwMDklM0EzOCUzQTMxLjE1MjkyNCUyQjAwJTNBMDAvMTM4NDIyNF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кукурузные палочки, попкорн"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/17574634-sneki-kukuruznye-cheetos-syr-50-g",
+      "external_id": "17574634",
+      "name": "Снеки кукурузные Cheetos сыр 50 г",
+      "price_line": "68,90 ₽ за 50 г",
+      "composition": "крупа кукурузная, масло рапсовое, ароматизатор [пшеничная мука, сухая молочная сыворотка, соль, усилители вкуса и аромата (глутамат натрия 1-замещенный, 5'-гуанилат натрия 2-замещенный, 5'-инозинат натрия 2-замещенный), агент желирующий (хлорид калия), сахар, вкусоароматические вещества, регулятор кислотности (лимонная кислота), краситель (экстракт паприки)]",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Кукурузные палочки",
+        "Сырье": "Кукурузные",
+        "Формат": "Палочки",
+        "Вкус": "Сыр",
+        "Вес": "50.0 г",
+        "Вид упаковки": "Порционная, Пластиковый стакан",
+        "Аннотация к содержанию жиров": "из них насыщенных 2 г",
+        "Аннотация к содержанию углеводов": "в том числе сахара 3,5 г",
+        "Условия хранения": "при температуре не выше +20°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "140 сут",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре не выше +20°С",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Cheetos® (Читос) «Сыр» — кукурузные палочки со вкусом сыра. Хрустящие воздушные чипсы производятся из натуральной кукурузы, выращенной в России.* Загребай Сheetos® по полной. *Кукурузные снеки «Cheetos» производятся из кукурузной крупы, изготовленной из натуральной кукурузы, выращенной в России.",
+      "collections_line": "В подборках Вес, гр: До 50Формат снеков: ПалочкиВкус: Сыр, молокоБренд: CheetosВид упаковки: Пластиковый стаканКалорийность на 100 гр, ккал: 401 - 500Тип продукта: Кукурузные палочки",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3NTc0NjM0L29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDA4JTNBMzUlM0E0NC43ODY4MTAlMkIwMCUzQTAwLzE3NTc0NjM0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кукурузные палочки, попкорн"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/17462806-sneki-kukuruznye-cheetos-ketchup-50-g",
+      "external_id": "17462806",
+      "name": "Снеки кукурузные Cheetos кетчуп 50 г",
+      "price_line": "68,90 ₽ за 50 г",
+      "composition": "крупа кукурузная, масло рапсовое, мука пшеничная, ароматизатор [соль, сахар, вкусоароматические вещества (содержат производные молока), усилители вкуса и аромата (глутамат натрия 1-замещенный, 5'-инозинат натрия 2-замещенный, 5'-гуанилат натрия 2-замещенный), гидролизованный растительный белок (содержит сою), термический технологический ароматизатор, краситель (экстракт паприки), регулятор кислотности (лимонная кислота), специи]",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Кукурузные палочки",
+        "Сырье": "Кукурузные",
+        "Формат": "Фигурные",
+        "Вкус": "Кетчуп",
+        "Вес": "50.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре не выше +20°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "140 сут",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре не выше +20°С и относительной влажности воздуха не более 75%",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Cheetos® (Читос) «Кетчуп» — кукурузные палочки со вкусом кетчупа. Хрустящие воздушные чипсы производятся из натуральной кукурузы, выращенной в России.* Загребай Сheetos® по полной. *Кукурузные снеки «Cheetos» производятся из кукурузной крупы, изготовленной из натуральной кукурузы, выращенной в России.&#34;",
+      "collections_line": "В подборках Вид упаковки: ПакетФормат снеков: ФигурныеВкус: КетчупБренд: CheetosКалорийность на 100 гр, ккал: 401 - 500Вес, гр: До 50Тип продукта: Кукурузные палочки",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3NDYyODA2L29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDA4JTNBMzclM0EyNS4yMjk1ODIlMkIwMCUzQTAwLzE3NDYyODA2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кукурузные палочки, попкорн"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/45519232-pasta-snek-pshenichaya-solim-mimo-fuzilli-slivki-griby-60-g",
+      "external_id": "45519232",
+      "name": "Паста-снек пшеничая Solim Mimo Фузилли сливки-грибы 60 г",
+      "price_line": "139,00 ₽ за 60 г",
+      "composition": "пшеничный полуфабрикат (мука из твёрдых сортов пшеницы), масло подсолнечное рафинированное дезодорированное, соль морская, мука пшеничная высшего сорта, картофельный крахмал, мальтодекстрин, сыворотка подсырная, экстракт сливок, кусочки грибов, пряности (лук, петрушка, перец чили), соль, дрожжевой экстракт, ароматизаторы",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Снеки",
+        "Сырье": "Пшеничные",
+        "Формат": "Фигурные",
+        "Вкус": "Грибы, Сливочный",
+        "Вес": "60.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре от +5°С до +25°С",
+        "Срок хранения": "6 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 201 - 300Вес, гр: 51 - 100Тип продукта: СнекиБренд: Solim MimoВид упаковки: ПакетФормат снеков: ФигурныеВкус: Сливочный",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Артем",
+          "date": "2026-01-20",
+          "text": "Заказывал 1 раз, понравился вкус, немного могут быть твердоватые, но в целом в меру Удивился с БЖУ, если это правда заявленный, то хорошо",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ1NTE5MjMyL29yaWdpbmFsLzEvMjAyNi0wNC0yMyUyMDExJTNBMzglM0EwNi42MzE3ODAlMkIwMCUzQTAwLzQ1NTE5MjMyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кукурузные палочки, попкорн"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/17043240-popkorn-holy-corn-sladkiy-mikrovolnovyy-70-g",
+      "external_id": "17043240",
+      "name": "Попкорн Holy Corn Сладкий микроволновый 70 г",
+      "price_line": "94,90 ₽ за 70 г",
+      "composition": "зерно кукурузы, кокосовое масло, морская соль, натуральная добавка - стевиолгликозиды, рапсовое масло (0,3%)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Попкорн",
+        "Сырье": "Кукурузные",
+        "Формат": "Фигурные",
+        "Вкус": "Натуральный",
+        "Вес": "70.0 г",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "При температуре не выше +25°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "1 г"
+      },
+      "description": "100% натуральный сладкий микроволновый попкорн Holy Corn.",
+      "collections_line": "В подборках Бренд: Holy CornВид упаковки: КартоннаяКалорийность на 100 гр, ккал: 401 - 500Вес, гр: 51 - 100Формат снеков: ФигурныеВкус: НатуральныйТип продукта: Попкорн",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2024-05-29",
+          "text": "Сладки соленый,легкий приятный вкус",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2024-05-09",
+          "text": "За 2мин 50сек полностью приготовился. Вкус понравился, немного сладковатый.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Андрей",
+          "date": "2024-02-08",
+          "text": "Покупаем только жтот попкорн уже более года, ничего вкуснее еще не нашли",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3MDQzMjQwL29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDA4JTNBNDAlM0EzMC4xMDgyNzQlMkIwMCUzQTAwLzE3MDQzMjQwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кукурузные палочки, попкорн"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1433661-popkorn-holy-corn-nezhnyy-syr-dlya-svch-70-g-b6d6953",
+      "external_id": "1433661",
+      "name": "Попкорн Holy Corn Нежный сыр для свч 70 г",
+      "price_line": "94,90 ₽ за 70 г",
+      "composition": "зерно кукурузы, кокосовое масло, морская соль, натуральные ароматизаторы сыр, чеддер, натуральный эмульгатор лецитин, натуральный экстракт паприки, рапсовое масло (0,3%)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Попкорн",
+        "Сырье": "Кукурузные",
+        "Формат": "Фигурные",
+        "Вкус": "Сыр",
+        "Вес": "70.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +10°C до +23°C",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить в сухом прохладном месте",
+        "Срок хранения 2": "2 сут"
+      },
+      "description": "Знакомьтесь, здоровый и безумно вкусный попкорн (и это все не сон!). Сделан в России из отборной российской кукурузы на кокосовом масле, 100% из натуральных ингредиентов. Богат витаминами и полезными веществами. Холи Корн — побалуйте себя и любимых с пользой.",
+      "collections_line": "В подборках Вид упаковки: ПакетКалорийность на 100 гр, ккал: 401 - 500Формат снеков: ФигурныеТип продукта: ПопкорнВес, гр: 51 - 100Без сахара: ДаВкус: Сыр, молокоБренд: Holy Corn",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0MzM2NjEvb3JpZ2luYWwvMS8yMDI2LTAyLTE3JTIwMDklM0E0MiUzQTI3LjE2NDQzNCUyQjAwJTNBMDAvMTQzMzY2MV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кукурузные палочки, попкорн"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/235102-popkorn-holy-corn-morskaya-sol-20-g-e61ddb2",
+      "external_id": "235102",
+      "name": "Попкорн Holy Corn Морская соль 20 г",
+      "price_line": "54,99 ₽ за 20 г",
+      "composition": "Зерно кукурузы, кокосовое масло, морская соль.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Попкорн",
+        "Сырье": "Кукурузные",
+        "Формат": "Фигурные",
+        "Вкус": "Солёный",
+        "Вес": "20.0 г",
+        "Вид упаковки": "Порционная, Пластиковый пакет",
+        "Условия хранения": "При температуре от +10°С до +25°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить в сухом прохладном месте",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Попрокт готовится только из натуральных ингредиентов, на кокосовом масле, снизилось содержание соли и сахара на 40%. Используется нерафинированный тростниковый сахар и нерафинированная морская соль. Попкорн имеет высокую питательную ценность (высокое содержание клетчатки, цельное зерно). Продукт подходит для вегетарианцев и тех, кто избегает глютена в своем рационе.",
+      "collections_line": "В подборках Без сахара: ДаТип продукта: ПопкорнКалорийность на 100 гр, ккал: 401 - 500Вес, гр: До 50Формат снеков: ФигурныеВкус: СолёныйБренд: Holy CornВид упаковки: Пакет",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzNTEwMi9vcmlnaW5hbC8xLzIwMjUtMTAtMzElMjAwOSUzQTQ5JTNBMDkuMTQ5MTY3JTJCMDAlM0EwMC8yMzUxMDJfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кукурузные палочки, попкорн"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/27438119-popkorn-holy-corn-bulochka-s-koritsey-35-g-efcba01",
+      "external_id": "27438119",
+      "name": "Попкорн Holy Corn булочка с корицей 35 г",
+      "price_line": "84,90 ₽ за 35 г",
+      "composition": "Зерно кукурузы, высокоолеиновое подсолнечное масло, тростниковый сахар, ванильный сахар, молотая корица, мадагаскарская ваниль, натуральные ароматизаторы.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Попкорн",
+        "Сырье": "Кукурузные",
+        "Формат": "Фигурные",
+        "Вкус": "Корица",
+        "Вес": "35.0 г",
+        "Вид упаковки": "Порционная, Пластиковый пакет",
+        "Примечание к составу": "Возможно наличие следов яиц, молока и продуктов их переработки.",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "9 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 401 - 500Формат снеков: ФигурныеВкус: КорицаТип продукта: ПопкорнБренд: Holy CornВид упаковки: ПорционнаяВес, гр: До 50",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3NDM4MTE5L29yaWdpbmFsLzEvMjAyNC0wMy0wNVQwMiUzQTIxJTNBNTUuNDM0NDg0JTJCMDAlM0EwMC8yNzQzODExOV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кукурузные палочки, попкорн"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/48214218-chipsy-bombbar-chetyre-syra-tsel-nozernovye-proteinovye-50-g",
+      "external_id": "48214218",
+      "name": "Чипсы Bombbar Четыре сыра цельнозерновые протеиновые 50 г",
+      "price_line": "109,00 ₽ за 50 г · Без глютена",
+      "composition": "изолят горохового белка; мука рисовая; крупа кукурузная; мука кукурузная; вода; соль; регулятор кислотности (гидрокарбонат натрия, сода пищевая); эмульгатор (соевый лецитин); среднецепочечные триглицериды кокосового масла МСТ 70% (порошок); ароматизатор натуральный «Сыр»; гидролизат коллагена; масло подсолнечное рафинированное дезодорированное",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Снеки",
+        "Сырье": "Гороховое, Кукурузные, Рисовые",
+        "Формат": "Кружочки",
+        "Вкус": "Сыр",
+        "Вес": "50.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре от 0°C до +25°C",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "при относительной влажности не более 75%"
+      },
+      "description": "Чипсы Bombbar Четыре сыра цельнозерновые протеиновые 50 г",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4MjE0MjE4L29yaWdpbmFsLzEvMjAyNS0wOS0yMyUyMDA5JTNBNTMlM0E1OS42OTU3ODAlMkIwMCUzQTAwLzQ4MjE0MjE4XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/48214212-chipsy-bombbar-smetana-i-zelen-tsel-nozernovye-proteinovye-50-g",
+      "external_id": "48214212",
+      "name": "Чипсы Bombbar Сметана и зелень цельнозерновые протеиновые 50 г",
+      "price_line": "109,00 ₽ за 50 г · Без глютена",
+      "composition": "изолят горохового белка; мука рисовая; крупа кукурузная; мука кукурузная; вода; соль; регулятор кислотности (гидрокарбонат натрия, сода пищевая); эмульгатор (соевый лецитин); среднецепочечные триглицериды кокосового масла МСТ 70% (порошок); ароматизатор натуральный «Сметана-Лук»; гидролизат коллагена; масло подсолнечное рафинированное дезодорированное",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Снеки",
+        "Сырье": "Гороховое, Кукурузные, Рисовые",
+        "Формат": "Кружочки",
+        "Вкус": "Сметана и зелень",
+        "Вес": "50.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре от 0°C до +25°C",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "при относительной влажности не более 75%"
+      },
+      "description": "Чипсы Bombbar Сметана и зелень цельнозерновые протеиновые 50 г",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4MjE0MjEyL29yaWdpbmFsLzEvMjAyNi0wNC0yMyUyMDE0JTNBMjElM0E1Mi40OTI2MTIlMkIwMCUzQTAwLzQ4MjE0MjEyXzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1107121-kukuruznye-palochki-frutonyanya-yabloko-banan-s-12-mesyatsev-20-g",
+      "external_id": "1107121",
+      "name": "Кукурузные палочки ФрутоНяня яблоко-банан с 12 месяцев 20 г",
+      "price_line": "61,90 ₽ за 20 г",
+      "composition": "крупа кукурузная, сок яблочный концентрированный, сухой порошок банана. Содержатся сахара природного происхождения",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Кукурузные палочки",
+        "Сырье": "Кукурузные",
+        "Формат": "Палочки",
+        "Вкус": "Банан, Яблоко",
+        "Вес": "20.0 г",
+        "Возраст ребенка": "С 12 мес",
+        "Вид упаковки": "Порционная, Пластиковый стакан",
+        "Примечание к составу": "Содержит сахар природного происхождения.",
+        "Условия хранения": "при температуре от 0°С до +25°С",
+        "Срок хранения": "8 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить в сухом прохладном месте",
+        "Срок хранения 2": "2 сут"
+      },
+      "description": "Кукурузные палочки с яблоком и бананом ФрутоНяня можно предложить малышам от 12 месяцев. В их составе нет сахара, а яркий сладкий вкус придают натуральные соки. Сочетание любимых вкусов: спелых бананов и сочных яблок — понравится малышам и разнообразит их рацион. Размер палочек подходит для маленьких пальчиков и помогает развивать мелкую моторику. Полезный перекус удобно брать с собой в дорогу или на прогулку, чтобы малыш мог подкрепиться и зарядиться энергией в любое время.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMDcxMjEvb3JpZ2luYWwvMS8yMDI2LTA0LTIxJTIwMTMlM0EzNSUzQTQzLjg3MTAwNyUyQjAwJTNBMDAvMTEwNzEyMV8xLmpwZw=="
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/34051683-sneki-kukuruznye-holy-corn-syr-50-g-ccfe0f2",
+      "external_id": "34051683",
+      "name": "Снеки кукурузные Holy Corn сыр 50 г",
+      "price_line": "79,90 ₽ за 50 г",
+      "composition": "кукурузная крупа, высокоолеиновое подсолнечное масло, натуральный ароматизатор \"сыр\", сухой сыр, морская соль, натуральный краситель (экстракт паприки)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Снеки",
+        "Сырье": "Кукурузные",
+        "Формат": "Палочки",
+        "Вкус": "Сыр",
+        "Вес": "50.0 г",
+        "Вид упаковки": "Фольгированный пакет",
+        "Условия хранения": "при температуре не выше +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "8 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Вкус: Сыр, молокоТип продукта: СнекиВес, гр: До 50Бренд: Holy CornВид упаковки: Фольгированный пакетКалорийность на 100 гр, ккал: 401 - 500Формат снеков: Палочки",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0MDUxNjgzL29yaWdpbmFsLzEvMjAyNC0wNS0yNFQxMyUzQTI5JTNBMjYuNTk3MTU4JTJCMDAlM0EwMC8zNDA1MTY4M18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Кукурузные палочки, попкорн"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/25603802-kukuruznye-palochki-frutonyanya-yabloko-chernika-s-12-mesyatsev-20-g",
+      "external_id": "25603802",
+      "name": "Кукурузные палочки ФрутоНяня яблоко-черника с 12 месяцев 20 г",
+      "price_line": "61,90 ₽ за 20 г",
+      "composition": "мука кукурузная, сок яблочный концентрированный, сок черники концентрированный, сок аронии концентрированный, ароматизатор натуральный",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Кукурузные палочки",
+        "Сырье": "Кукурузные",
+        "Формат": "Палочки",
+        "Вкус": "Черника, Яблоко",
+        "Вес": "20.0 г",
+        "Возраст ребенка": "С 12 мес",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре от +0°С до +25°С",
+        "Срок хранения": "8 мес",
+        "Условия хранения 2": "при температуре от +0°С до +25°С",
+        "Срок хранения 2": "5 сут"
+      },
+      "description": "Предложите своему малышу старше 12 месяцев вкусный и полезный перекус — кукурузные палочки с яблоком и черникой ФрутоНяня. Детские кукурузные палочки не содержат сахара. Сладость им придают натуральные соки яблока и черники. Питательные злаки в составе помогают зарядить ребенка дополнительной энергией. Размер палочек подходит для детей и дополнительно помогает развитию мелкой моторики. Кукурузные палочки удобно брать с собой в дорогу или на прогулку, чтобы малыш мог подкрепиться и зарядиться энергией в любое время.",
+      "collections_line": "В подборках Вид упаковки: ПакетВес, гр: До 50Особенности состава: Без сахараВкус/добавки: ЯблокоБренд: ФрутоНяняВозраст ребёнка: С 12 месТип продукта: Кукурузные палочки",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1NjAzODAyL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA4JTNBNDMlM0EwMy43OTQwNTMlMkIwMCUzQTAwLzI1NjAzODAyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Товары для детей",
+        "Детское питание",
+        "Товары для кормления",
+        "Гигиена, уход за малышом",
+        "Игрушки, игры",
+        "Товары для детского творчества",
+        "Товары для школы",
+        "Товары для детской комнаты",
+        "Товары для мам",
+        "Коляски, автокресла",
+        "Детские спортивные товары",
+        "Сладости, сухие завтраки для детей"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/25603801-kukuruznye-palochki-frutonyanya-yabloko-mango-s-12-mesyatsev-20-g",
+      "external_id": "25603801",
+      "name": "Кукурузные палочки ФрутоНяня яблоко-манго с 12 месяцев 20 г",
+      "price_line": "61,90 ₽ за 20 г",
+      "composition": "мука кукурузная, сок яблочный концентрированный, сок манго концентрированный, ароматизатор натуральный",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Кукурузные палочки",
+        "Сырье": "Кукурузные",
+        "Формат": "Палочки",
+        "Вкус": "Манго, Яблоко",
+        "Вес": "20.0 г",
+        "Возраст ребенка": "С 12 мес",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре от +0°С до +25°С",
+        "Срок хранения": "8 мес",
+        "Условия хранения 2": "при температуре от +0°С до +25°С",
+        "Срок хранения 2": "5 сут"
+      },
+      "description": "Кукурузные палочки с яблоком и манго ФрутоНяня можно предлагать в качестве вкусного и полезного перекуса ребенку старше 12 месяцев. В их составе нет сахара, а сладость придают натуральные соки спелого яблока и сочного манго. Размер детских палочек разработан специально для маленьких пальчиков и помогает в развитии мелкой моторики. Полезный перекус можно брать с собой в дорогу или на прогулку, чтобы малыш мог подкрепиться в любое время.",
+      "collections_line": "В подборках Бренд: ФрутоНяняВид упаковки: ПакетВес, гр: До 50Возраст ребёнка: С 12 месТип продукта: Кукурузные палочкиОсобенности состава: Без сахараВкус/добавки: Манго",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1NjAzODAxL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA4JTNBNDYlM0EwNS45MDI4MTIlMkIwMCUzQTAwLzI1NjAzODAxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Товары для детей",
+        "Детское питание",
+        "Товары для кормления",
+        "Гигиена, уход за малышом",
+        "Игрушки, игры",
+        "Товары для детского творчества",
+        "Товары для школы",
+        "Товары для детской комнаты",
+        "Товары для мам",
+        "Коляски, автокресла",
+        "Детские спортивные товары",
+        "Сладости, сухие завтраки для детей"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

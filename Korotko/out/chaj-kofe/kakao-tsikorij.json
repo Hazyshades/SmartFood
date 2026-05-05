@@ -1,0 +1,1484 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/kakao-tsikorij",
+    "fetched_at": "2026-05-04T15:50:07.295113+00:00"
+  },
+  "section": {
+    "slug": "chaj-kofe",
+    "name": "Чай, кофе"
+  },
+  "category": {
+    "slug": "kakao-tsikorij",
+    "name": "Какао, цикорий",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Чай, кофе",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Какао, цикорий"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/10963-tsikoriy-elza-rastvorimyy-100-g-be10c53",
+      "external_id": "10963",
+      "name": "Цикорий Elza растворимый 100 г",
+      "price_text": "Цена без скидки за 1 шт.499,00 ₽Цена со скидкой за 1 шт.299,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.299,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwOTYzL29yaWdpbmFsLzEvMjAyNi0wNC0yOCUyMDE4JTNBMjQlM0ExMS40MTQyNTUlMkIwMCUzQTAwLzEwOTYzXzEuanBn.avif",
+      "card_text": "4,7\n29\nСкидка\n-40%\nЦикорий Elza растворимый 100 г\n100 г\nЦена без скидки за 1 шт.\n499,00 ₽\nЦена со скидкой за 1 шт.\n299,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20391066-kakao-poroshok-rioba-natural-nyy-100-g-69b3983",
+      "external_id": "20391066",
+      "name": "Какао-порошок Rioba натуральный 100 г",
+      "price_text": "Цена за 1 шт.122,00 ₽",
+      "old_price_text": "Цена за 1 шт.122,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMzkxMDY2L29yaWdpbmFsLzEvMjAyNS0wOC0yMiUyMDA5JTNBMjklM0EyNy45NDE2OTglMkIwMCUzQTAwLzIwMzkxMDY2XzEuanBn.avif",
+      "card_text": "4,4\n6\nBMPL 11% от 3 шт\nКакао-порошок Rioba натуральный 100 г\n100 г\nЦена за 1 шт.\n122,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/128720-goryachiy-shokolad-aro-rastvorimyy-kakao-napitok-v-paketikah-10-h-25-g",
+      "external_id": "128720",
+      "name": "Горячий шоколад Aro растворимый какао-напиток в пакетиках...",
+      "price_text": "Цена за 1 шт.186,00 ₽",
+      "old_price_text": "Цена за 1 шт.186,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyODcyMC9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTA5JTNBMjYuMDc1NTk1JTJCMDAlM0EwMC8xMjg3MjBfMS5qcGc=.avif",
+      "card_text": "4,7\n3\nГорячий шоколад Aro растворимый какао-напиток в пакетиках...\n250 г\nЦена за 1 шт.\n186,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/48069712-tsikoriy-rioba-natural-nyy-poroshkoobraznyy-85-g-ae9515d",
+      "external_id": "48069712",
+      "name": "Цикорий Rioba натуральный порошкообразный 85 г",
+      "price_text": "Цена за 1 шт.67,90 ₽",
+      "old_price_text": "Цена за 1 шт.67,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4MDY5NzEyL29yaWdpbmFsLzEvMjAyNS0wOS0wMyUyMDE0JTNBMzglM0ExNC42Njc0NjUlMkIwMCUzQTAwLzQ4MDY5NzEyXzEuanBn.avif",
+      "card_text": "Цикорий Rioba натуральный порошкообразный 85 г\n85 г\nЦена за 1 шт.\n67,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/10951-tsikoriy-tselebnik-rastvorimyy-85-g-7dbd8f5",
+      "external_id": "10951",
+      "name": "Цикорий Целебник растворимый 85 г",
+      "price_text": "Цена без скидки за 1 шт.136,00 ₽Цена со скидкой за 1 шт.59,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.59,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwOTUxL29yaWdpbmFsLzEvMjAyNS0wNS0xNSUyMDE0JTNBMjIlM0E1OS45MzUwODUlMkIwMCUzQTAwLzEwOTUxXzEuanBn.avif",
+      "card_text": "5\n2\nСкидка\n-56%\nЦикорий Целебник растворимый 85 г\n85 г\nЦена без скидки за 1 шт.\n136,00 ₽\nЦена со скидкой за 1 шт.\n59,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22091118-goryachiy-shokolad-elza-325-g-cefbcd3",
+      "external_id": "22091118",
+      "name": "Горячий шоколад Elza 325 г",
+      "price_text": "Цена без скидки за 1 шт.799,00 ₽Цена со скидкой за 1 шт.589,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.589,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyMDkxMTE4L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTU4JTNBNTMuMDQ2ODYwJTJCMDAlM0EwMC8yMjA5MTExOF8xLmpwZw==.avif",
+      "card_text": "4,5\n12\nСкидка\n-26%\nГорячий шоколад Elza 325 г\n325 г\nЦена без скидки за 1 шт.\n799,00 ₽\nЦена со скидкой за 1 шт.\n589,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/131312-tsikoriy-uliss-chicory-natural-nyy-rastvorimyy-85-g-4cc9108",
+      "external_id": "131312",
+      "name": "Цикорий Uliss Chicory натуральный растворимый 85 г",
+      "price_text": "Цена без скидки за 1 шт.349,00 ₽Цена со скидкой за 1 шт.269,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.269,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzMTMxMi9vcmlnaW5hbC8xLzIwMjUtMTAtMzElMjAwOSUzQTQ5JTNBNDYuMzY1MDU2JTJCMDAlM0EwMC8xMzEzMTJfMS5qcGc=.avif",
+      "card_text": "4,9\n9\nСкидка\n-23%\nЦикорий Uliss Chicory натуральный растворимый 85 г\n85 г\nЦена без скидки за 1 шт.\n349,00 ₽\nЦена со скидкой за 1 шт.\n269,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22864709-tsikoriy-zdravnik-rastvorimyy-85-g-d4bce94",
+      "external_id": "22864709",
+      "name": "Цикорий Здравник растворимый 85 г",
+      "price_text": "Цена без скидки за 1 шт.119,00 ₽Цена со скидкой за 1 шт.59,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.59,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyODY0NzA5L29yaWdpbmFsLzEvMjAyNS0wNS0xNSUyMDE1JTNBMjAlM0EzNi41ODkyODclMkIwMCUzQTAwLzIyODY0NzA5XzEuanBn.avif",
+      "card_text": "5\nСкидка\n-50%\nЦикорий Здравник растворимый 85 г\n85 г\nЦена без скидки за 1 шт.\n119,00 ₽\nЦена со скидкой за 1 шт.\n59,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/21362380-kakao-poroshok-rossiya-schedraya-dusha-rossiyskiy-100-g",
+      "external_id": "21362380",
+      "name": "Какао-порошок Россия - щедрая душа! Российский 100 г",
+      "price_text": "Цена без скидки за 1 шт.209,00 ₽Цена со скидкой за 1 шт.179,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.179,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxMzYyMzgwL29yaWdpbmFsLzEvMjAyNC0xMi0xNVQwOCUzQTU1JTNBMjYuMTUyMjEyJTJCMDAlM0EwMC8yMTM2MjM4MF8xLmpwZWc=.avif",
+      "card_text": "3,9\n5\nСкидка\n-14%\nКакао-порошок Россия - щедрая душа! Российский 100 г\n100 г\nЦена без скидки за 1 шт.\n209,00 ₽\nЦена со скидкой за 1 шт.\n179,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/25868029-kakao-napitok-macchocolate-235-g-bba8672",
+      "external_id": "25868029",
+      "name": "Какао-напиток MacChocolate 235 г",
+      "price_text": "Цена без скидки за 1 шт.199,00 ₽Цена со скидкой за 1 шт.139,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.139,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1ODY4MDI5L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNSUzQTM4JTNBMzQuNzYyMDkxJTJCMDAlM0EwMC8yNTg2ODAyOV8xLmpwZw==.avif",
+      "card_text": "мало оценок\n1\nСкидка\n-30%\nКакао-напиток MacChocolate 235 г\n235 г\nЦена без скидки за 1 шт.\n199,00 ₽\nЦена со скидкой за 1 шт.\n139,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/35258423-kakao-napitok-nesquik-300-g-295e0c6",
+      "external_id": "35258423",
+      "name": "Какао-напиток Nesquik 300 г",
+      "price_text": "Цена за 1 шт.569,00 ₽",
+      "old_price_text": "Цена за 1 шт.569,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM1MjU4NDIzL29yaWdpbmFsLzEvMjAyNS0wMS0yOVQxNSUzQTE4JTNBMDIuOTkwMDUwJTJCMDAlM0EwMC8zNTI1ODQyM18xLmpwZw==.avif",
+      "card_text": "мало оценок\n1\nКакао-напиток Nesquik 300 г\n300 г\nЦена за 1 шт.\n569,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/33985984-kakao-napitok-nesquik-350-g",
+      "external_id": "33985984",
+      "name": "Какао-напиток Nesquik 350 г",
+      "price_text": "Цена без скидки за 1 шт.739,00 ₽Цена со скидкой за 1 шт.569,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.569,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzOTg1OTg0L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDEzJTNBNTQlM0E1Ny43MTI0ODQlMkIwMCUzQTAwLzMzOTg1OTg0XzEuanBn.avif",
+      "card_text": "мало оценок\n1\nСкидка\n-23%\nКакао-напиток Nesquik 350 г\n350 г\nЦена без скидки за 1 шт.\n739,00 ₽\nЦена со скидкой за 1 шт.\n569,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/10952-tsikoriy-tselebnik-rastvorimyy-c-ekstraktom-cherniki-rastvorimyy-85-g",
+      "external_id": "10952",
+      "name": "Цикорий Целебник растворимый c экстрактом черники...",
+      "price_text": "Цена без скидки за 1 шт.139,00 ₽Цена со скидкой за 1 шт.64,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.64,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwOTUyL29yaWdpbmFsLzEvMjAyNS0wNS0xNSUyMDE0JTNBMjIlM0EzOS4yMTcyMTAlMkIwMCUzQTAwLzEwOTUyXzEuanBn.avif",
+      "card_text": "4,5\n2\nСкидка\n-53%\nЦикорий Целебник растворимый c экстрактом черники...\n85 г\nЦена без скидки за 1 шт.\n139,00 ₽\nЦена со скидкой за 1 шт.\n64,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/36237-goryachiy-shokolad-macchocolate-rastvorimyy-s-saharom-i-podslastitelyami-20-g-h-50-sht",
+      "external_id": "36237",
+      "name": "Горячий шоколад MacChocolate растворимый с сахаром и...",
+      "price_text": "Цена без скидки за 1 шт.1 379,00 ₽Цена со скидкой за 1 шт.899,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.899,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2MjM3L29yaWdpbmFsLzEvMjAyNi0wNC0yMyUyMDE1JTNBMzYlM0EyNi40NDU0MjclMkIwMCUzQTAwLzM2MjM3XzEuanBn.avif",
+      "card_text": "4,3\n5\nСкидка\n-35%\nГорячий шоколад MacChocolate растворимый с сахаром и...\n1 кг\nЦена без скидки за 1 шт.\n1 379,00 ₽\nЦена со скидкой за 1 шт.\n899,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/102404-tsikoriy-zdravnik-slivochnyy-rastvorimyy-85-g-049b60a",
+      "external_id": "102404",
+      "name": "Цикорий Здравник Сливочный растворимый 85 г",
+      "price_text": "Цена без скидки за 1 шт.125,00 ₽Цена со скидкой за 1 шт.64,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.64,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwMjQwNC9vcmlnaW5hbC8xLzIwMjMtMTEtMjRUMTYlM0E0NSUzQTM5LjA0MjU0OCUyQjAwJTNBMDAvMTAyNDA0XzEuanBn.avif",
+      "card_text": "4\n8\nСкидка\n-48%\nЦикорий Здравник Сливочный растворимый 85 г\n85 г\nЦена без скидки за 1 шт.\n125,00 ₽\nЦена со скидкой за 1 шт.\n64,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/108910-tsikoriy-tibet-s-herbs-rastvorimyy-160-g-870f604",
+      "external_id": "108910",
+      "name": "Цикорий Tibet's Herbs растворимый 160 г",
+      "price_text": "Цена без скидки за 1 шт.399,00 ₽Цена со скидкой за 1 шт.199,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.199,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwODkxMC9vcmlnaW5hbC8xLzIwMjQtMTEtMTMlMjAxNSUzQTU0JTNBMjQuODA5NzI2JTJCMDAlM0EwMC8xMDg5MTBfMS5qcGc=.avif",
+      "card_text": "Скидка\n-50%\nЦикорий Tibet's Herbs растворимый 160 г\n160 г\nЦена без скидки за 1 шт.\n399,00 ₽\nЦена со скидкой за 1 шт.\n199,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/30162461-kakao-napitok-macchoco-s-marshmellou-235-g",
+      "external_id": "30162461",
+      "name": "Какао-напиток MacChoco с маршмеллоу 235 г",
+      "price_text": "Цена без скидки за 1 шт.221,00 ₽Цена со скидкой за 1 шт.149,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.149,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwMTYyNDYxL29yaWdpbmFsLzEvMjAyNS0xMC0zMCUyMDE0JTNBNDMlM0EwMi41OTE4NTMlMkIwMCUzQTAwLzMwMTYyNDYxXzEuanBn.jpg",
+      "card_text": "Скидка\n-33%\nКакао-напиток MacChoco с маршмеллоу 235 г\n235 г\nЦена без скидки за 1 шт.\n221,00 ₽\nЦена со скидкой за 1 шт.\n149,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22736559-tsikoriy-uniqa-chicory-rastvorimyy-sublimirovannyy-95-g-8527d06",
+      "external_id": "22736559",
+      "name": "Цикорий Uniqa Chicory растворимый сублимированный 95 г",
+      "price_text": "Цена без скидки за 1 шт.439,00 ₽Цена со скидкой за 1 шт.299,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.299,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyNzM2NTU5L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNSUzQTI3JTNBNDYuNjQ3MzMyJTJCMDAlM0EwMC8yMjczNjU1OV8xLmpwZw==.jpg",
+      "card_text": "4,9\n3\nСкидка\n-32%\nЦикорий Uniqa Chicory растворимый сублимированный 95 г\n95 г\nЦена без скидки за 1 шт.\n439,00 ₽\nЦена со скидкой за 1 шт.\n299,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/41175-goryachiy-shokolad-rioba-1-kg-a434f75",
+      "external_id": "41175",
+      "name": "Горячий шоколад Rioba 1 кг",
+      "price_text": "Цена за 1 шт.789,00 ₽",
+      "old_price_text": "Цена за 1 шт.789,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQxMTc1L29yaWdpbmFsLzEvMjAyNS0wMi0yNyUyMDA4JTNBNTUlM0E1Mi43NTYxNjglMkIwMCUzQTAwLzQxMTc1XzEuanBn.jpg",
+      "card_text": "2,9\n7\nГорячий шоколад Rioba 1 кг\n1 кг\nЦена за 1 шт.\n789,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/10963-tsikoriy-elza-rastvorimyy-100-g-be10c53",
+      "external_id": "10963",
+      "name": "Цикорий Elza растворимый 100 г",
+      "price_line": "299,00 ₽ за 100 г",
+      "composition": "100% натуральный цикорий.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "Растворимый",
+        "Вид растворимого напитка": "Гранулированный",
+        "Добавки": "Без добавок",
+        "Вес": "100.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "При температуре не выше +20°С и относительной влажности воздуха 75%",
+        "Срок хранения": "2 г"
+      },
+      "description": "Вкус цикория от Elza многогранен: привычные кофейные ноты неожиданно сменяются сладкими карамельными, оставляя после себя лёгкую кислинку. Цикорий подходит людям с непереносимостью кофеина, а также тем, кто старается вести здоровый образ жизни. Способ приготовления: 1. Положите в чашку 1-2 чайные ложки цикория. 2. Залейте горячей, но не кипящей водой и перемешайте. 3. Добавьте сахар и молоко по вкусу. 4. Наслаждайтесь ароматным цикорием! Натуральность, внимание к производству и качество вкуса — мы следуем этим принципам, создавая продукты Elza.",
+      "collections_line": "В подборках Вид упаковки: Стеклянная банкаВес, гр: 51 - 100Бренд: ElzaФорма выпуска кофе/какао: РастворимыйТип продукта: Цикорий",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwOTYzL29yaWdpbmFsLzEvMjAyNi0wNC0yOCUyMDE4JTNBMjQlM0ExMS40MTQyNTUlMkIwMCUzQTAwLzEwOTYzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Какао, цикорий"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20391066-kakao-poroshok-rioba-natural-nyy-100-g-69b3983",
+      "external_id": "20391066",
+      "name": "Какао-порошок Rioba натуральный 100 г",
+      "price_line": "119,00 ₽ за 100 г",
+      "composition": "Сахар, какао-порошок, ароматизатор, загуститель.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "Порошок",
+        "Вкус": "Шоколадный",
+        "Добавки": "Сахар, Ароматизатор",
+        "Вес": "100.0 г",
+        "Страна происхождения": "Россия",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "В сухом прохладном месте",
+        "Срок хранения": "1 г"
+      },
+      "description": "Является натуральным продуктом и содержит порошок из какао-бобов, без каких-либо добавок. Приготовленный напиток, а им может быть как какао, так и шоколад, отличается приятным вкусом, а также дарит характерный запоминающийся аромат. Какао дает силы, стимулирует деятельность мозга и системы кровообращения, придает бодрость и повышает работоспособность, защищает от заболеваний сердечно-сосудистой системы, славится своим антидепрессантом - фенилаланином, который улучшает настроение человека и способен прогнать депрессию и меланхолию. Отличается большим содержанием цинка, железа и натурального меланина - пигмента, который поглощает и нейтрализует вредные для организма ультрафиолетовые и инфракрасные лучи. Это служит отличной профилактикой раковых заболеваний кожи. Содержит витамины: С, Е, В1, В2, РР.",
+      "collections_line": "В подборках Бренд: RiobaТип продукта: Какао-напитокВес, гр: 51 - 100Форма выпуска кофе/какао: ПорошокВид упаковки: Пакет",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталия",
+          "date": "2026-03-22",
+          "text": "Как с песком, хрустит на зубах",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2026-02-04",
+          "text": "Какао хрустит на зубах. Много осадка.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Валентина",
+          "date": "2024-03-15",
+          "text": "Использую как горячий шоколод, сразу в чашку и кипяток. Вкусно.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwMzkxMDY2L29yaWdpbmFsLzEvMjAyNS0wOC0yMiUyMDA5JTNBMjklM0EyNy45NDE2OTglMkIwMCUzQTAwLzIwMzkxMDY2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Какао, цикорий"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/128720-goryachiy-shokolad-aro-rastvorimyy-kakao-napitok-v-paketikah-10-h-25-g",
+      "external_id": "128720",
+      "name": "Горячий шоколад Aro растворимый какао-напиток в пакетиках 10 х 25 г",
+      "price_line": "199,00 ₽ за 250 г",
+      "composition": "Сахар-песок, какао-порошок, молоко сухое цельное, патока крахмальная, заменитель молочного жира, эмульгатор е471, стабилизатор е331, эмульгатор е322 (лецитин), загуститель е440 (пектин), антислеживающий агент е551, соль, ароматизаторы ванилин, карамель.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "Порошок",
+        "Вкус": "Карамель",
+        "Добавки": "Заменитель сливок, Сахар, Ароматизатор",
+        "Вес": "250.0 г",
+        "Количество в упаковке": "10 шт",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "При температуре не выше +20°С",
+        "Срок хранения": "18 мес"
+      },
+      "description": "Горячий шоколад ARO – это бодрящий напиток, который быстро согреет и придаст заряд прекрасного настроения. Для того чтобы приготовить горячий шоколад, нужно высыпать содержимое упаковки в кружку и залить водой. Состав: Сахар-песок, какао-порошок, заменитель сухих сливок на растительной основе (сироп глюкозы, твердый растительный жир, лактоза, молочный белок, стабилизаторы Е340, Е452, эмульгатор Е471, добавка препятствующая слеживанию и комкованию Е341), ароматизатор идентичный натуральному ванильный, загуститель Е440 (пектин), эмульгатор Е322 (соевый лецитин), соль Условия хранения: В сухом прохладном месте при температуре не выше +20°С и относительной влажности воздуха 75% Срок хранения: 18 месяцев",
+      "collections_line": "В подборках Бренд: AROФорма выпуска кофе/какао: ПорошокВид упаковки: КартоннаяВес, гр: 201 - 300Тип продукта: Горячий шоколад",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Анастасия",
+          "date": "2026-04-23",
+          "text": "Очень вкусный. Похож на шоколад от риобы",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Влада",
+          "date": "2024-05-15",
+          "text": "Очень вкусный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2023-11-21",
+          "text": "Семье очень понравился.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyODcyMC9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTA5JTNBMjYuMDc1NTk1JTJCMDAlM0EwMC8xMjg3MjBfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Какао, цикорий"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/48069712-tsikoriy-rioba-natural-nyy-poroshkoobraznyy-85-g-ae9515d",
+      "external_id": "48069712",
+      "name": "Цикорий Rioba натуральный порошкообразный 85 г",
+      "price_line": "58,90 ₽ за 85 г",
+      "composition": "цикорий натуральный растворимый порошкообразный",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "Молотый",
+        "Вид растворимого напитка": "Порошкообразный",
+        "Добавки": "Без добавок",
+        "Вес": "85.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре от +12°С до +26°С",
+        "Срок хранения": "7 г"
+      },
+      "description": "Цикорий - 100% натуральный продукт, произведенный из обжаренных корней цикория, он сохраняет максимум пользы и подходит для ежедневного употребления. Цикорий обладает глубоким, слегка ореховым вкусом и тонкими карамельными нотками. Не содержит кофеина, поэтому является отличной альтернативой кофе. Чтобы приготовить напиток, нужно залить 1-2 ложки продукта кипятком, добавить по желанию специи и молоко.",
+      "collections_line": "В подборках Форма выпуска кофе/какао: МолотыйВес, гр: 51 - 100Вид упаковки: ПакетТип продукта: ЦикорийБренд: Rioba",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4MDY5NzEyL29yaWdpbmFsLzEvMjAyNS0wOS0wMyUyMDE0JTNBMzglM0ExNC42Njc0NjUlMkIwMCUzQTAwLzQ4MDY5NzEyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Какао, цикорий"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/10951-tsikoriy-tselebnik-rastvorimyy-85-g-7dbd8f5",
+      "external_id": "10951",
+      "name": "Цикорий Целебник растворимый 85 г",
+      "price_line": "59,90 ₽ за 85 г",
+      "composition": "Экстракт цикория.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "Растворимый",
+        "Вид растворимого напитка": "Порошкообразный",
+        "Добавки": "Без добавок",
+        "Вес": "85.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше +20°С и относительной влажности воздуха 75%",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "Хранить в плотно закрытой упаковке."
+      },
+      "description": "Цикорий Целебник особенно ценен для тех, кто в силу ряда причин не может пить натуральный кофе. Цикорий натуральный растворимый порошкообразный Целебник производится по традиционным технологиям получения экстракта цикория.",
+      "collections_line": "В подборках Форма выпуска кофе/какао: РастворимыйВес, гр: 51 - 100Бренд: ЦелебникВид упаковки: ПакетТип продукта: Цикорий",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Светлана",
+          "date": "2024-10-20",
+          "text": "Понравился!Вкус настоящего цикория, ничем не перебитый, ярко выраженный!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2024-02-10",
+          "text": "Вкусный, маленькая пачка",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwOTUxL29yaWdpbmFsLzEvMjAyNS0wNS0xNSUyMDE0JTNBMjIlM0E1OS45MzUwODUlMkIwMCUzQTAwLzEwOTUxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Какао, цикорий"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22091118-goryachiy-shokolad-elza-325-g-cefbcd3",
+      "external_id": "22091118",
+      "name": "Горячий шоколад Elza 325 г",
+      "price_line": "589,00 ₽ за 325 г",
+      "composition": "Сахар, сухое цельное молоко, какао-порошок, поваренная соль, натуральный ароматизатор.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "Порошок",
+        "Вкус": "Ваниль",
+        "Добавки": "Молоко, Сахар, Ароматизатор",
+        "Вес": "325.0 г",
+        "Страна происхождения": "Германия",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре не выше +25°С и относительной влажности воздуха 75%",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "Хранить в плотно закрытой банке"
+      },
+      "description": null,
+      "collections_line": "В подборках Тип продукта: Горячий шоколадФорма выпуска кофе/какао: ПорошокВид упаковки: Металлическая банкаВес, гр: 301 - 400Бренд: Elza",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 12,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Лариса",
+          "date": "2025-03-24",
+          "text": "Несколько раз брала, был вкусный, хороший шоколад. В этот раз плохо растворяется, выпадает осадок, хрустит на зубах.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-12-15",
+          "text": "Лучше не бывает",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Галина",
+          "date": "2024-11-15",
+          "text": "Неплохой",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyMDkxMTE4L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTU4JTNBNTMuMDQ2ODYwJTJCMDAlM0EwMC8yMjA5MTExOF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Какао, цикорий"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/131312-tsikoriy-uliss-chicory-natural-nyy-rastvorimyy-85-g-4cc9108",
+      "external_id": "131312",
+      "name": "Цикорий Uliss Chicory натуральный растворимый 85 г",
+      "price_line": "264,99 ₽ за 85 г",
+      "composition": "100% цикорий натуральный",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "Растворимый",
+        "Вид растворимого напитка": "Сублимированный",
+        "Добавки": "Без добавок",
+        "Вес": "85.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "в сухом прохладном месте",
+        "Срок хранения": "2 г"
+      },
+      "description": "Изготовлен из натуральных корней цикория, не содержит кофеин, не повышает артериальное давление.",
+      "collections_line": "В подборках Бренд: Uliss ChicoryФорма выпуска кофе/какао: РастворимыйТип продукта: ЦикорийВид упаковки: Стеклянная банкаВес, гр: 51 - 100",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzMTMxMi9vcmlnaW5hbC8xLzIwMjUtMTAtMzElMjAwOSUzQTQ5JTNBNDYuMzY1MDU2JTJCMDAlM0EwMC8xMzEzMTJfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Какао, цикорий"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22864709-tsikoriy-zdravnik-rastvorimyy-85-g-d4bce94",
+      "external_id": "22864709",
+      "name": "Цикорий Здравник растворимый 85 г",
+      "price_line": "59,90 ₽ за 85 г",
+      "composition": "100% цикорий натуральный",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "Растворимый",
+        "Вид растворимого напитка": "Порошкообразный",
+        "Добавки": "Без добавок",
+        "Вес": "85.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре +20(±5)°С",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Тип продукта: ЦикорийФорма выпуска кофе/какао: РастворимыйВид упаковки: ПакетВес, гр: 51 - 100Бренд: Здравник",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyODY0NzA5L29yaWdpbmFsLzEvMjAyNS0wNS0xNSUyMDE1JTNBMjAlM0EzNi41ODkyODclMkIwMCUzQTAwLzIyODY0NzA5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Какао, цикорий"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/21362380-kakao-poroshok-rossiya-schedraya-dusha-rossiyskiy-100-g",
+      "external_id": "21362380",
+      "name": "Какао-порошок Россия - щедрая душа! Российский 100 г",
+      "price_line": "179,00 ₽ за 100 г",
+      "composition": "Какао-порошок с пониженным содержанием жира.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "Порошок",
+        "Вкус": "Натуральный",
+        "Добавки": "Без добавок",
+        "Вес": "100.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +15°С до +21°С",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Форма выпуска кофе/какао: ПорошокВес, гр: 51 - 100Вид упаковки: ПакетТип продукта: КакаоБренд: Россия - щедрая душа!",
+      "reviews_summary": {
+        "rating_value": 3.9,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2026-02-11",
+          "text": "Отличное какао! Ароматное, насыщенное, тонкий \"помол\", не заметила никаких хрустинок, прекрасно растворяется. Тортик получился очень вкусный🤤",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2025-12-11",
+          "text": "Скрипит на зубах.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Кристина",
+          "date": "2025-11-02",
+          "text": "Если нравится какао с хрустинкой , то это определенно оно … повелась на хорошие комментарии",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxMzYyMzgwL29yaWdpbmFsLzEvMjAyNC0xMi0xNVQwOCUzQTU1JTNBMjYuMTUyMjEyJTJCMDAlM0EwMC8yMTM2MjM4MF8xLmpwZWc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Какао, цикорий"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/25868029-kakao-napitok-macchocolate-235-g-bba8672",
+      "external_id": "25868029",
+      "name": "Какао-напиток MacChocolate 235 г",
+      "price_line": "139,00 ₽ за 235 г",
+      "composition": "сахар, какао-порошок, мальтодекстрин, заменитель сливок, ароматизатор, антислеживающий агент",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "Порошок",
+        "Вкус": "Шоколадный",
+        "Добавки": "Сахар, Ароматизатор",
+        "Вес": "235.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Zip-lock",
+        "Условия хранения": "при температуре от 0°С до +25°С",
+        "Срок хранения": "18 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: MacChocoВид упаковки: Zip-lockОсобенности состава: Без особенностейТип продукта: Какао-напитокВкус/добавки: Шоколадный",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Иван",
+          "date": "2024-09-15",
+          "text": "Очень вкусное какао, с горячим молоком ооочень вкусно. Хоть производитель и указывает что можно и с холодным но с холодным были комочки, размешать их сложно а вот с горячим молоком быстро просто и вкусно.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1ODY4MDI5L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNSUzQTM4JTNBMzQuNzYyMDkxJTJCMDAlM0EwMC8yNTg2ODAyOV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Товары для детей",
+        "Детское питание",
+        "Товары для кормления",
+        "Гигиена, уход за малышом",
+        "Игрушки, игры",
+        "Товары для детского творчества",
+        "Товары для школы",
+        "Товары для детской комнаты",
+        "Товары для мам",
+        "Коляски, автокресла",
+        "Детские спортивные товары",
+        "Напитки для детей"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/35258423-kakao-napitok-nesquik-300-g-295e0c6",
+      "external_id": "35258423",
+      "name": "Какао-напиток Nesquik 300 г",
+      "price_line": "569,00 ₽ за 300 г",
+      "composition": "какао-порошок, эмульгатор соевый лецитин, корица, натуральный ванильный ароматизатор, патока, минеральные элементы железо и калий, цинк, витамин В, витамин с, витамин d",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "Порошок",
+        "Вкус": "Шоколадный",
+        "Добавки": "Без добавок",
+        "Вес": "300.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковая банка",
+        "Условия хранения": "при температуре не выше +20°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "избегать прямого попадания солнечных лучей"
+      },
+      "description": null,
+      "collections_line": "В подборках Тип продукта: Какао-напитокБренд: NesquikФорма выпуска кофе/какао: ПорошокВид упаковки: Пластиковая банкаВес, гр: 201 - 300",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2025-08-22",
+          "text": "Очень вкусное какао. Всегда заказываю его",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM1MjU4NDIzL29yaWdpbmFsLzEvMjAyNS0wMS0yOVQxNSUzQTE4JTNBMDIuOTkwMDUwJTJCMDAlM0EwMC8zNTI1ODQyM18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Какао, цикорий"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/33985984-kakao-napitok-nesquik-350-g",
+      "external_id": "33985984",
+      "name": "Какао-напиток Nesquik 350 г",
+      "price_line": "569,00 ₽ за 350 г",
+      "composition": "сахар, какао-порошок с пониженным содержанием жира, эмульгатор соевый лецитин, витаминный премикс витамины: C, D, соль, ароматизатор натуральный, корица",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "Порошок",
+        "Вкус": "Шоколадный",
+        "Добавки": "Без добавок",
+        "Вес": "350.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре от +6°C до +25°C",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Какао-напиток Nesquik - отличное начало дня! Ведь с ним завтрак веселее! Nesquik делает молоко еще вкуснее и дополняет его пользу витаминами. Витамин D способствует усвоению кальция из молока, а также необходим для крепких и здоровых костей. А витамин С способствует нормальному функционированию иммунной системы, росту и развитию детского организма.",
+      "collections_line": "В подборках Тип продукта: Какао-напитокВес, гр: 301 - 400Бренд: NesquikФорма выпуска кофе/какао: ПорошокВид упаковки: Пакет",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2026-02-25",
+          "text": "Тот самый вкус!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzOTg1OTg0L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDEzJTNBNTQlM0E1Ny43MTI0ODQlMkIwMCUzQTAwLzMzOTg1OTg0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Какао, цикорий"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/10952-tsikoriy-tselebnik-rastvorimyy-c-ekstraktom-cherniki-rastvorimyy-85-g",
+      "external_id": "10952",
+      "name": "Цикорий Целебник растворимый c экстрактом черники растворимый 85 г",
+      "price_line": "64,90 ₽ за 85 г",
+      "composition": "Экстракт цикория, экстракт черники.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "Растворимый",
+        "Вид растворимого напитка": "Порошкообразный",
+        "Добавки": "Черника",
+        "Вес": "85.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше +20°С и относительной влажности воздуха 75%",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "Хранить в плотно закрытой упаковке."
+      },
+      "description": "Цикорий Целебник с экстрактом черники считается альтернативой кофе, не содержит кофеин и помогает укрепить иммунитет и поддержать организм в тонусе. Экстракт черники придает растворимому напитку тонкий аромат и полезные свойства лесных ягод. Напиток рекомендуется в период повышенных физических и умственных нагрузок как бодрящий тонизирующий напиток. Стоит заметить, что чашка цикория с лимоном и медом, выпитая утром натощак, в несколько раз снижает риск развития гипертонии.",
+      "collections_line": "В подборках Вес, гр: 51 - 100Бренд: ЦелебникФорма выпуска кофе/какао: РастворимыйВид упаковки: ПакетТип продукта: Цикорий",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2025-07-26",
+          "text": "Мне нравится, обычно беру этот",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дин",
+          "date": "2023-06-08",
+          "text": "Может из-за экстракта черники? Пить невозможно даже с сахаром и десертом",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwOTUyL29yaWdpbmFsLzEvMjAyNS0wNS0xNSUyMDE0JTNBMjIlM0EzOS4yMTcyMTAlMkIwMCUzQTAwLzEwOTUyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Какао, цикорий"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/36237-goryachiy-shokolad-macchocolate-rastvorimyy-s-saharom-i-podslastitelyami-20-g-h-50-sht",
+      "external_id": "36237",
+      "name": "Горячий шоколад MacChocolate растворимый с сахаром и подсластителями 20 г х 50 шт",
+      "price_line": "899,00 ₽ за 1 кг",
+      "composition": "Сахар, какао-порошок 18%, заменитель сливок (сироп глюкозы, гидрогенизированные жиры, молочный белок, лактоза, стабилизаторы (фосфат калия, фосфат кальция, полифосфат натрия), эмульгаторы (моно- и диглицериды жирных кислот)), мальтодекстрин, соль, ароматизаторы идентичные натуральным (шоколад, ваниль, карамель), загуститель ксантановая камедь, вещество, препятствующее комкованию (диоксид кремния), подсластители (ацесульфам калия, сахаринат натрия, цикламат натрия).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "Порошок",
+        "Вкус": "Шоколадный",
+        "Добавки": "Сахар, Ароматизатор",
+        "Вес": "1.0 кг",
+        "Количество в упаковке": "50 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "В сухом прохладном месте",
+        "Срок хранения": "2 г"
+      },
+      "description": "Окунитесь в наслаждения с Мак Шоколад. Он изготовлен из вкусного какао и совмещенный в идеальных пропорциях с сахаром и сливками. Мак Шоколад с классическим вкусом – это лучший напиток, который можно приготовить за пару секунд.",
+      "collections_line": "В подборках Бренд: MacChocolateФорма выпуска кофе/какао: ПорошокВид упаковки: ПакетТип продукта: Горячий шоколадВес, гр: 701 - 1000",
+      "reviews_summary": {
+        "rating_value": 4.3,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Анна",
+          "date": "2025-01-25",
+          "text": "Очень вкусный.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Георгий",
+          "date": "2024-09-30",
+          "text": "Только его покупаем, дети очень любят",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Мария",
+          "date": "2023-10-30",
+          "text": "Можно разбавлять водой. Удобный формат",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2MjM3L29yaWdpbmFsLzEvMjAyNi0wNC0yMyUyMDE1JTNBMzYlM0EyNi40NDU0MjclMkIwMCUzQTAwLzM2MjM3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Какао, цикорий"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/102404-tsikoriy-zdravnik-slivochnyy-rastvorimyy-85-g-049b60a",
+      "external_id": "102404",
+      "name": "Цикорий Здравник Сливочный растворимый 85 г",
+      "price_line": "62,99 ₽ за 85 г",
+      "composition": "Экстракт цикория, заменитель сухого молочного продукта на растительной основе (глюкозный сироп, растительное масло пальмовое, молочный белок, эмульгатор - моно- и диглицериды жирных кислот, стабилизатор - фосфаты калия), ароматизатор \"Сливки\".",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "Растворимый",
+        "Вид растворимого напитка": "Порошкообразный",
+        "Добавки": "Заменитель сливок, Ароматизатор",
+        "Вес": "85.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше +25°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "2 г"
+      },
+      "description": "Цикорий — это полезная замена кофе. Без горечи и кислинки, с мягким сливочным вкусом и приятным ненавязчивым ароматом. Напиток хорошо согревает и бодрит, но кофеина при этом не содержит.",
+      "collections_line": "В подборках Бренд: ЗдравникФорма выпуска кофе/какао: РастворимыйТип продукта: ЦикорийВес, гр: 51 - 100Вид упаковки: Пакет",
+      "reviews_summary": {
+        "rating_value": 2.4,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2026-03-04",
+          "text": "Вкусный и полезный напиток. Вкус и правда, сливочный. Хорошая альтернатива тому, кому нельзя кофе.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2023-11-11",
+          "text": "Забит весь вкус сухими растительными заменителя сливок. Никуда не годится. Вкуса цикория нет. Чтобы напиток сделать вкусным пришлось 4 ложки положить. Валяется теперь",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анжелика",
+          "date": "2023-07-01",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwMjQwNC9vcmlnaW5hbC8xLzIwMjMtMTEtMjRUMTYlM0E0NSUzQTM5LjA0MjU0OCUyQjAwJTNBMDAvMTAyNDA0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Какао, цикорий"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/108910-tsikoriy-tibet-s-herbs-rastvorimyy-160-g-870f604",
+      "external_id": "108910",
+      "name": "Цикорий Tibet's Herbs растворимый 160 г",
+      "price_line": "199,00 ₽ за 160 г",
+      "composition": "100% натуральный растворимый цикорий, порошкообразный мелкокристаллический",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "Растворимый",
+        "Вид растворимого напитка": "Порошкообразный",
+        "Добавки": "Без добавок",
+        "Вес": "160.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Жестяная банка",
+        "Примечание к составу": "Без сахара. Без добавок. Не содержит ГМО.",
+        "Условия хранения": "при температуре от 0°С до +20°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "2 г",
+        "Условия хранения 2": "Хранить в плотно закрытой банке."
+      },
+      "description": "Цикорий обладает оздоровительным эффектом. Он собран в индийском предгорье Тибета, когда, согласно лунному календарю, растения имеют наибольшую биологическую ценность и полны живительной энергии. Уникальный продукт Tibet&#39;s Herbs Цикорий благодаря технологии вакуумной сушки сохраняет 100% своих целебных свойств, в результате чего помогает снизить риск заболевания раком, помогает контролировать уровень сахара в крови, поддерживает здоровье печени и желчного пузыря, а также богат витаминами (B,C,K,P) и минеральными веществами. Напиток из цикория усиливает обмен веществ, улучшает пищеварение, успокаивает нервную систему, уменьшает тахикардию, поднимает общий тонус организма. Без сахара, примесей и добавок. Не содержит ГМО. Без содержания кофеина.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwODkxMC9vcmlnaW5hbC8xLzIwMjQtMTEtMTMlMjAxNSUzQTU0JTNBMjQuODA5NzI2JTJCMDAlM0EwMC8xMDg5MTBfMS5qcGc="
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/30162461-kakao-napitok-macchoco-s-marshmellou-235-g",
+      "external_id": "30162461",
+      "name": "Какао-напиток MacChoco с маршмеллоу 235 г",
+      "price_line": "159,99 ₽ за 235 г",
+      "composition": "Сахар, какао-порошок, маршмеллоу (сахар, патока крахмальная, вода питьевая, крахмал кукурузный, декстроза, желатин, ароматизатор ваниль), ароматизатор, агент антислеживающий (Е551).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "Порошок",
+        "Вкус": "Шоколадный",
+        "Добавки": "Маршмэллоу",
+        "Вес": "235.0 г",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Zip-lock",
+        "Условия хранения": "В сухом месте",
+        "Срок хранения": "18 мес"
+      },
+      "description": "MacChoco с маршмеллоу - вкусный, полезный и питательный какао-напиток для детей и взрослых, который можно разводить теплым или холодным молоком. А вкусные маршмеллоу, которые есть внутри каждой пачки, помогут открыть привычный напиток по-новому. Насыщенный шоколадно-ванильный вкус и мягкие маршмеллоу, постепенно тающие в теплом молоке, образуя плотную сладкую пенку, станут любимым напитком в каждой семье. Страна производитель-Россия",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwMTYyNDYxL29yaWdpbmFsLzEvMjAyNS0xMC0zMCUyMDE0JTNBNDMlM0EwMi41OTE4NTMlMkIwMCUzQTAwLzMwMTYyNDYxXzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22736559-tsikoriy-uniqa-chicory-rastvorimyy-sublimirovannyy-95-g-8527d06",
+      "external_id": "22736559",
+      "name": "Цикорий Uniqa Chicory растворимый сублимированный 95 г",
+      "price_line": "299,00 ₽ за 95 г",
+      "composition": "100% цикорий натуральный",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "Растворимый",
+        "Вид растворимого напитка": "Сублимированный",
+        "Добавки": "Без добавок",
+        "Вес": "95.0 г",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "При температуре +20(±5)°С",
+        "Срок хранения": "2 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Форма выпуска кофе/какао: РастворимыйТип продукта: ЦикорийБренд: UniqaВид упаковки: Стеклянная банкаВес, гр: 51 - 100",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ксения",
+          "date": "2025-02-19",
+          "text": "Очень вкусный цикорий! Решила отказаться от кофе, чтобы справиться с сильной мигренью. Три недели пила вместо кофе: молочная пенка из кофемашины + цикорий = отличная замена кофе! Голова перестала болеть)) Через время решила побаловать себя кофейком — цикорий лучше ;)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Полина",
+          "date": "2024-09-04",
+          "text": "Мне понравился. Не горчит, не кислит, вкус и аромат приятный, растворяется отлично. Не замена кофе, конечно, но как цикорий - хорош.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2024-03-14",
+          "text": "Нормальный, пить можно, но есть и лучше. Больше не куплю.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyNzM2NTU5L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNSUzQTI3JTNBNDYuNjQ3MzMyJTJCMDAlM0EwMC8yMjczNjU1OV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Какао, цикорий"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/41175-goryachiy-shokolad-rioba-1-kg-a434f75",
+      "external_id": "41175",
+      "name": "Горячий шоколад Rioba 1 кг",
+      "price_line": "769,00 ₽ за 1 кг",
+      "composition": "Сахар, сухая молочная сыворотка, обезжиренный какао-порошок (15%), глюкозный сироп, отвержденный растительный жир, сухое обезжиренное молоко, соль, ароматизатор идентичный натуральному, добавка, препятствующая слеживанию и комкованию.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Форма": "Порошок",
+        "Вкус": "Шоколадный",
+        "Добавки": "Молоко, Сахар, Ароматизатор",
+        "Вес": "1.0 кг",
+        "Страна происхождения": "Россия",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше +20°С и относительной влажности не более 75%",
+        "Срок хранения": "1 г"
+      },
+      "description": "Горячий шоколад Какао RIOBA, 1000 г – порошок для быстрого приготовления вкусного и ароматного шоколадного напитка. Достаточно засыпать сухой продукт в чашку, залить его кипящим молоком и тщательно размешать. В составе – какао-порошок, сухое молоко, сахар. Всего одна чашечка этого напитка является источником кальция, магния и других микроэлементов и витаминов. По своим антиоксидантным свойствам какао значительно превосходит даже зелёный чай. Особый обволакивающий аромат и ни с чем несравнимый вкус позволит ощутить то тепло, которое создаёт ощущение уюта и спокойствия, чего особенно не хватает в «мокрое» межсезонье или холодной зимой. Приобрести горячий шоколад Какао RIOBA, 1000 г можно в #incity в торговом центре METRO. Страна: Россия. Тип: какао-напиток. Состав: какао-порошок (50%), сахар-песок, кукурузный крахмал, загуститель: Е412, ароматизатор «Ваниль», соль. Тип упаковки: банка. Вес: 1000 г.",
+      "collections_line": "В подборках Бренд: RiobaВид упаковки: ПакетТип продукта: Горячий шоколадФорма выпуска кофе/какао: ПорошокВес, гр: 701 - 1000",
+      "reviews_summary": {
+        "rating_value": 2.9,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2024-07-04",
+          "text": "Нам понравился продукт. Шоколад вкусный, с молоком очень вкусно.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Лиана",
+          "date": "2023-05-06",
+          "text": "Я не рекомендую, ужасный продукт, купили и выкинули. Вкус до тошноты химический. Жесть",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2023-01-15",
+          "text": "Можно оставить при комнатной температуре и он застынет в пудинг",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQxMTc1L29yaWdpbmFsLzEvMjAyNS0wMi0yNyUyMDA4JTNBNTUlM0E1Mi43NTYxNjglMkIwMCUzQTAwLzQxMTc1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чай, кофе",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Какао, цикорий"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1937 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/gorchitsa-khren-adzhika",
+    "fetched_at": "2026-05-04T16:52:35.776583+00:00"
+  },
+  "section": {
+    "slug": "sousi-spetsii-masla",
+    "name": "Соусы, специи, масла"
+  },
+  "category": {
+    "slug": "gorchitsa-khren-adzhika",
+    "name": "Горчица, хрен, аджика",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Соусы, специи, масла",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Горчица, хрен, аджика"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/19548-gorchitsa-mzhk-stolichnaya-russkaya-100-g-c1dc9f2",
+      "external_id": "19548",
+      "name": "Горчица МЖК Столичная Русская 100 г",
+      "price_text": "Цена за 1 шт.39,90 ₽",
+      "old_price_text": "Цена за 1 шт.39,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NTQ4L29yaWdpbmFsLzEvMjAyNi0wMy0yNSUyMDE2JTNBMjIlM0EyNS4zNDYyNjElMkIwMCUzQTAwLzE5NTQ4XzEuanBn.avif",
+      "card_text": "4,5\n11\nBMPL 5% от 3 шт\nГорчица МЖК Столичная Русская 100 г\n100 г\nЦена за 1 шт.\n39,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/46677-gorchitsa-maheev-zernistaya-190-ml",
+      "external_id": "46677",
+      "name": "Горчица Махеевъ зернистая 190 мл",
+      "price_text": "Цена за 1 шт.84,90 ₽",
+      "old_price_text": "Цена за 1 шт.84,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2Njc3L29yaWdpbmFsLzEvMjAyNi0wMy0zMSUyMDE1JTNBNTElM0EwNC4zMDc5MTglMkIwMCUzQTAwLzQ2Njc3XzEuanBn.avif",
+      "card_text": "4,9\n7\nГорчица Махеевъ зернистая 190 мл\n190 г\nЦена за 1 шт.\n84,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/73586-hren-maheev-stolovyy-140-g-2aa1ded",
+      "external_id": "73586",
+      "name": "Хрен Махеевъ Столовый 140 г",
+      "price_text": "Цена без скидки за 1 шт.84,90 ₽Цена со скидкой за 1 шт.64,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.64,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzczNTg2L29yaWdpbmFsLzEvMjAyNi0wMy0xOCUyMDE0JTNBMTMlM0EyOS4wNTc3OTclMkIwMCUzQTAwLzczNTg2XzEuanBn.avif",
+      "card_text": "4,3\n4\nСкидка\n-24%\nХрен Махеевъ Столовый 140 г\n140 г\nЦена без скидки за 1 шт.\n84,90 ₽\nЦена со скидкой за 1 шт.\n64,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/30916-gorchitsa-maheev-russkaya-140-g-cbe46c1",
+      "external_id": "30916",
+      "name": "Горчица Махеевъ Русская 140 г",
+      "price_text": "Цена за 1 шт.49,90 ₽",
+      "old_price_text": "Цена за 1 шт.49,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwOTE2L29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDIwJTNBNDUlM0E1Ny42MTI1NDUlMkIwMCUzQTAwLzMwOTE2XzEuanBn.avif",
+      "card_text": "5\n31\nГорчица Махеевъ Русская 140 г\n140 г\nЦена за 1 шт.\n49,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22108017-adzhika-amtsa-abhazskaya-klassicheskaya-200-g-0234186",
+      "external_id": "22108017",
+      "name": "Аджика Амца Абхазская классическая 200 г",
+      "price_text": "Цена за 1 шт.286,00 ₽",
+      "old_price_text": "Цена за 1 шт.286,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyMTA4MDE3L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA4JTNBNTElM0EzOS4xNzgxNTQlMkIwMCUzQTAwLzIyMTA4MDE3XzEuanBn.avif",
+      "card_text": "5\n7\nBMPL 10% от 3 шт\nАджика Амца Абхазская классическая 200 г\n200 г\nЦена за 1 шт.\n286,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/10889-vasabi-sen-soy-klassicheskiy-43-g",
+      "external_id": "10889",
+      "name": "Васаби Sen Soy Классический 43 г",
+      "price_text": "Цена за 1 шт.202,00 ₽",
+      "old_price_text": "Цена за 1 шт.202,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwODg5L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBMzYlM0E1MC41ODQ5MzclMkIwMCUzQTAwLzEwODg5XzEuanBn.avif",
+      "card_text": "5\n3\nВасаби Sen Soy Классический 43 г\n43 г\nЦена за 1 шт.\n202,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/69120-adzhika-maheev-ostraya-140-g-dd7d877",
+      "external_id": "69120",
+      "name": "Аджика Махеевъ острая 140 г",
+      "price_text": "Цена за 1 шт.77,90 ₽",
+      "old_price_text": "Цена за 1 шт.77,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY5MTIwL29yaWdpbmFsLzEvMjAyNi0wNC0wMyUyMDExJTNBMTklM0ExMC41NDk1MDIlMkIwMCUzQTAwLzY5MTIwXzEuanBn.avif",
+      "card_text": "5\n3\nАджика Махеевъ острая 140 г\n140 г\nЦена за 1 шт.\n77,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/37299965-gorchitsa-kuhne-american-mustard-myagkaya-250-ml",
+      "external_id": "37299965",
+      "name": "Горчица Kuhne American Mustard мягкая 250 мл",
+      "price_text": "Цена без скидки за 1 шт.619,00 ₽Цена со скидкой за 1 шт.399,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.399,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM3Mjk5OTY1L29yaWdpbmFsLzEvMjAyNC0wOC0yOSUyMDEyJTNBNDUlM0EwMC4yNDYzODIlMkIwMCUzQTAwLzM3Mjk5OTY1XzEuanBn.avif",
+      "card_text": "3,3\n3\nСкидка\n-36%\nГорчица Kuhne American Mustard мягкая 250 мл\n250 мл\nЦена без скидки за 1 шт.\n619,00 ₽\nЦена со скидкой за 1 шт.\n399,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/10829-gorchitsa-bornier-dizhonskaya-370-g-0a1268f",
+      "external_id": "10829",
+      "name": "Горчица Bornier Дижонская 370 г",
+      "price_text": "Цена за 1 шт.609,00 ₽",
+      "old_price_text": "Цена за 1 шт.609,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwODI5L29yaWdpbmFsLzEvMjAyNS0xMC0zMCUyMDEwJTNBNTIlM0E0NC4zOTM5ODElMkIwMCUzQTAwLzEwODI5XzEuanBn.avif",
+      "card_text": "4,1\n12\nГорчица Bornier Дижонская 370 г\n370 г\nЦена за 1 шт.\n609,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19443-hren-kuhne-creamed-horseradish-slivochnyy-250-g",
+      "external_id": "19443",
+      "name": "Хрен Kuhne Creamed horseradish сливочный 250 г",
+      "price_text": "Цена за 1 шт.499,00 ₽",
+      "old_price_text": "Цена за 1 шт.499,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NDQzL29yaWdpbmFsLzEvMjAyNi0wNC0yNSUyMDA1JTNBMTclM0E1OS43NDQxMDglMkIwMCUzQTAwLzE5NDQzXzEuanBn.avif",
+      "card_text": "BMPL 10% от 3 шт\nХрен Kuhne Creamed horseradish сливочный 250 г\n250 г\nЦена за 1 шт.\n499,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24647-gorchitsa-dyadya-vanya-stolovaya-140-g",
+      "external_id": "24647",
+      "name": "Горчица Дядя Ваня Столовая 140 г",
+      "price_text": "Цена за 1 шт.118,00 ₽",
+      "old_price_text": "Цена за 1 шт.118,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NjQ3L29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDE2JTNBMzIlM0EwMy41NjEwNzclMkIwMCUzQTAwLzI0NjQ3XzEuanBn.avif",
+      "card_text": "3,9\n5\nBMPL 10% от 3 шт\nГорчица Дядя Ваня Столовая 140 г\n140 г\nЦена за 1 шт.\n118,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/27910-hren-dyadya-vanya-stolovyy-140-g",
+      "external_id": "27910",
+      "name": "Хрен Дядя Ваня столовый 140 г",
+      "price_text": "Цена за 1 шт.189,00 ₽",
+      "old_price_text": "Цена за 1 шт.189,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3OTEwL29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDE2JTNBMjIlM0E1NC4wMTEwNDUlMkIwMCUzQTAwLzI3OTEwXzEuanBn.avif",
+      "card_text": "4\n5\nХрен Дядя Ваня столовый 140 г\n140 г\nЦена за 1 шт.\n189,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/344407-gorchitsa-maheev-zernistaya-140-g",
+      "external_id": "344407",
+      "name": "Горчица Махеевъ Зернистая 140 г",
+      "price_text": "Цена без скидки за 1 шт.85,90 ₽Цена со скидкой за 1 шт.59,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.59,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0NDQwNy9vcmlnaW5hbC8xLzIwMjUtMDEtMjAlMjAxMCUzQTQ2JTNBNTkuMjI0NzI0JTJCMDAlM0EwMC8zNDQ0MDdfMS5qcGc=.avif",
+      "card_text": "4,4\n7\nСкидка\n-30%\nГорчица Махеевъ Зернистая 140 г\n140 г\nЦена без скидки за 1 шт.\n85,90 ₽\nЦена со скидкой за 1 шт.\n59,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24806-gorchitsa-metro-chef-stolovaya-1-kg",
+      "external_id": "24806",
+      "name": "Горчица Metro Chef столовая 1 кг",
+      "price_text": "Цена за 1 шт.171,00 ₽",
+      "old_price_text": "Цена за 1 шт.171,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0ODA2L29yaWdpbmFsLzEvMjAyNS0wMi0yNyUyMDA4JTNBNTUlM0E1NC4zNDQxNzIlMkIwMCUzQTAwLzI0ODA2XzEuanBn.avif",
+      "card_text": "5\n6\nГорчица Metro Chef столовая 1 кг\n1 кг\nЦена за 1 шт.\n171,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/26786271-gorchitsa-metro-chef-dizhonskaya-1-kg",
+      "external_id": "26786271",
+      "name": "Горчица Metro Chef Дижонская 1 кг",
+      "price_text": "Цена за 1 шт.219,00 ₽",
+      "old_price_text": "Цена за 1 шт.219,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2Nzg2MjcxL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0EzMy4wNDIyMDQlMkIwMCUzQTAwLzI2Nzg2MjcxXzEuanBn.avif",
+      "card_text": "мало оценок\n1\nBMPL 10% от 3 шт\nГорчица Metro Chef Дижонская 1 кг\n1 кг\nЦена за 1 шт.\n219,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19563-hren-aro-stolovyy-260-g",
+      "external_id": "19563",
+      "name": "Хрен Aro Столовый 260 г",
+      "price_text": "Цена за 1 шт.102,00 ₽",
+      "old_price_text": "Цена за 1 шт.102,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NTYzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDUlM0ExNy4wNzY3NDElMkIwMCUzQTAwLzE5NTYzXzEuanBn.avif",
+      "card_text": "3,7\n5\nХрен Aro Столовый 260 г\n260 г\nЦена за 1 шт.\n102,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/40119117-adzhika-traditsii-vkusa-s-hrenom-300-g-62b5e8d",
+      "external_id": "40119117",
+      "name": "Аджика Традиции вкуса с хреном 300 г",
+      "price_text": "Цена за 1 шт.90,90 ₽",
+      "old_price_text": "Цена за 1 шт.90,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQwMTE5MTE3L29yaWdpbmFsLzEvMjAyNC0xMS0xOSUyMDE0JTNBMjUlM0EwNC4yMjE2NTAlMkIwMCUzQTAwLzQwMTE5MTE3XzEuanBn.jpg",
+      "card_text": "Аджика Традиции вкуса с хреном 300 г\n300 г\nЦена за 1 шт.\n90,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/26786280-gorchitsa-metro-chef-frantsuzskaya-1-kg",
+      "external_id": "26786280",
+      "name": "Горчица Metro Chef Французская 1 кг",
+      "price_text": "Цена за 1 шт.282,00 ₽",
+      "old_price_text": "Цена за 1 шт.282,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2Nzg2MjgwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0ExNi44NjQ5MTMlMkIwMCUzQTAwLzI2Nzg2MjgwXzEuanBn.jpg",
+      "card_text": "мало оценок\n2\nBMPL 10% от 3 шт\nГорчица Metro Chef Французская 1 кг\n1 кг\nЦена за 1 шт.\n282,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/29116094-adzhika-domashnie-shedevry-chesnochnaya-220-g",
+      "external_id": "29116094",
+      "name": "Аджика Домашние шедевры чесночная 220 г",
+      "price_text": "Цена за 1 шт.89,90 ₽",
+      "old_price_text": "Цена за 1 шт.89,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI5MTE2MDk0L29yaWdpbmFsLzEvMjAyNC0wNy0yOVQxMSUzQTQ0JTNBMzYuODM1MzUwJTJCMDAlM0EwMC8yOTExNjA5NF8xLmpwZw==.jpg",
+      "card_text": "Аджика Домашние шедевры чесночная 220 г\n220 г\nЦена за 1 шт.\n89,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/29257798-hrenoder-domashnie-shedevry-chesnochnyy-220-g",
+      "external_id": "29257798",
+      "name": "Хренодер Домашние шедевры чесночный 220 г",
+      "price_text": "Цена за 1 шт.87,90 ₽",
+      "old_price_text": "Цена за 1 шт.87,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI5MjU3Nzk4L29yaWdpbmFsLzEvMjAyNC0wNy0yOVQxMSUzQTQzJTNBMjcuNzgyNzIwJTJCMDAlM0EwMC8yOTI1Nzc5OF8xLmpwZw==.jpg",
+      "card_text": "Хренодер Домашние шедевры чесночный 220 г\n220 г\nЦена за 1 шт.\n87,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24650-hren-aro-s-limonom-260-g",
+      "external_id": "24650",
+      "name": "Хрен Aro с лимоном 260 г",
+      "price_text": "Цена за 1 шт.102,00 ₽",
+      "old_price_text": "Цена за 1 шт.102,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NjUwL29yaWdpbmFsLzEvMjAyNS0wMi0yNyUyMDEwJTNBMjklM0EyOS42NDQ4MDQlMkIwMCUzQTAwLzI0NjUwXzEuanBn.jpg",
+      "card_text": "5\n2\nХрен Aro с лимоном 260 г\n260 г\nЦена за 1 шт.\n102,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/43010-gorchitsa-kuhne-bavarskaya-sladkaya-250-g",
+      "external_id": "43010",
+      "name": "Горчица Kuhne Баварская сладкая 250 г",
+      "price_text": "Цена за 1 шт.509,00 ₽",
+      "old_price_text": "Цена за 1 шт.509,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQzMDEwL29yaWdpbmFsLzEvMjAyNC0wNC0yN1QxNiUzQTU3JTNBMDIuMzE1Mzk4JTJCMDAlM0EwMC80MzAxMF8xLmpwZw==.jpg",
+      "card_text": "5\n3\nГорчица Kuhne Баварская сладкая 250 г\n250 г\nЦена за 1 шт.\n509,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16428432-gorchitsa-chatel-iz-tsel-nyh-zeren-po-starinnomu-retseptu-350-g-c94f398",
+      "external_id": "16428432",
+      "name": "Горчица Chatel из цельных зерен по-старинному рецепту 350 г",
+      "price_text": "Цена без скидки за 1 шт.349,00 ₽Цена со скидкой за 1 шт.249,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.249,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NDI4NDMyL29yaWdpbmFsLzEvMjAyNi0wNC0wNyUyMDE1JTNBMjglM0ExMC4wNTE4ODUlMkIwMCUzQTAwLzE2NDI4NDMyXzEuanBn.jpg",
+      "card_text": "мало оценок\n1\nСкидка\n-29%\nГорчица Chatel из цельных зерен по-старинному рецепту 350 г\n350 г\nЦена без скидки за 1 шт.\n349,00 ₽\nЦена со скидкой за 1 шт.\n249,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/19548-gorchitsa-mzhk-stolichnaya-russkaya-100-g-c1dc9f2",
+      "external_id": "19548",
+      "name": "Горчица МЖК Столичная Русская 100 г",
+      "price_line": "39,90 ₽ за 100 г",
+      "composition": "вода, горчичный порошок, сахар, масло подсолнечное рафинированное дезодорированное, регулятор кислотности уксусная кислота, соль, перец черный, лавровый лист",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Особый вкус": "Острый",
+        "Вид горчицы": "Русская",
+        "Вес": "100.0 г",
+        "Добавки": "Специи и пряности",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Тюбик",
+        "Примечание к составу": "Без консервантов и красителей. Без ГМО",
+        "Условия хранения": "При температуре 0°C до +18°C",
+        "Срок хранения": "4 мес",
+        "Условия хранения 2": "Открытую упаковку хранить в холодильнике"
+      },
+      "description": "Традиционная русская приправа крепкая и ароматная. Изготовлена из 100% натуральных ингредиентов. Не содержит консервантов и красителей.",
+      "collections_line": "В подборках Вид упаковки: ТюбикВес, гр: 51 - 100Вкус: ОстрыйДобавки: Специи и пряностиТип продукта: ГорчицаВид горчицы: РусскаяБренд: МЖК",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 11,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Андрей",
+          "date": "2025-07-06",
+          "text": "Любимая горчица с ярким, насыщенным вкусом, по сравнению с другими довольно острая. Уже несколько лет покупаем только ее.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Виталий",
+          "date": "2025-05-11",
+          "text": "Одна из лучших.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Оксана",
+          "date": "2025-03-03",
+          "text": "Многолет покупаю эту горчицу. Средняя острота, не кислая. Спасибо",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NTQ4L29yaWdpbmFsLzEvMjAyNi0wMy0yNSUyMDE2JTNBMjIlM0EyNS4zNDYyNjElMkIwMCUzQTAwLzE5NTQ4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Горчица, хрен, аджика"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/46677-gorchitsa-maheev-zernistaya-190-ml",
+      "external_id": "46677",
+      "name": "Горчица Махеевъ зернистая 190 мл",
+      "price_line": "88,90 ₽ за 190 г",
+      "composition": "Вода, горчичное семя (белое, желтое, коричневое), сахар, уксус из пищевого сырья, соль поваренная пищевая, сушеные: гвоздика молотая, куркума, консерванты: сорбат калия, бензоат натрия",
+      "general_info": {
+        "Особый вкус": "Острый",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид горчицы": "Зернистая",
+        "Вес": "190.0 г",
+        "Добавки": "Специи и пряности",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Стеклянная банка",
+        "Примечание к составу": "Без ГМО",
+        "Условия хранения": "При температуре 0°С до +10ºC и относительной влажности воздуха не выше 75%",
+        "Срок хранения": "9 мес",
+        "Условия хранения 2": "При температуре от +10°С до +20°С",
+        "Срок хранения 2": "6 мес",
+        "Условия хранения 3": "После вскрытия упаковки, хранит в холодильнике"
+      },
+      "description": "Зернистая горчица Махеевъ сделана из натуральных ингредиентов. В состав входит острая пряность — порошок и цельные зерна, — соль, сахар, гвоздика и куркума. Благодаря куркуме у приправы насыщенно-желтый оттенок. Горчица упакована в стеклянные баночки с закручивающейся крышкой. Масса нетто — 190 грамм. Хранят приправу в холодильнике не больше 9 месяцев. С зернистой горчицей готовят блюда из рыбы и мяса, бутерброды и полуфабрикаты. Приправа придает продуктам умеренно острый привкус и пряный аромат. Используют горчицу с цельными зернами и при приготовлении маринадов. Соус с этим ингредиентом делает мясо сочным и вкусным.",
+      "collections_line": "В подборках Добавки: Специи и пряностиТип продукта: ГорчицаВес, гр: 101 - 200Вид горчицы: ЗернистаяБренд: МахеевъВид упаковки: Стеклянная банкаВкус: Острый",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Алина",
+          "date": "2026-02-27",
+          "text": "Хорошая горчица",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дмитрий",
+          "date": "2026-01-11",
+          "text": "Норм, но дороговато. Можно найти дешевле.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2024-02-23",
+          "text": "Самая бомбическая горчица.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2Njc3L29yaWdpbmFsLzEvMjAyNi0wMy0zMSUyMDE1JTNBNTElM0EwNC4zMDc5MTglMkIwMCUzQTAwLzQ2Njc3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Горчица, хрен, аджика"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/73586-hren-maheev-stolovyy-140-g-2aa1ded",
+      "external_id": "73586",
+      "name": "Хрен Махеевъ Столовый 140 г",
+      "price_line": "64,90 ₽ за 140 г",
+      "composition": "Хрен, вода, масло подсолнечное рафинированное дезодорированное, уксус из пищевого сырья, соль, сахар, консерванты: бензоат натрия, сорбат калия.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Особый вкус": "Острый",
+        "Вид хрена": "Столовый",
+        "Вес": "140.0 г",
+        "Добавки": "Без добавок",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от 0°С до +10°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "9 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: МахеевъВид упаковки: ПакетДобавки: Без добавокТип продукта: ХренВес, гр: 101 - 200Вкус: ОстрыйВид хрена: Столовый",
+      "reviews_summary": {
+        "rating_value": 4.3,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Мария",
+          "date": "2025-02-21",
+          "text": "Классный мне прям нравится, в меру острый)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2024-09-24",
+          "text": "Жидковат, но вкусный. В меру острый",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Константин",
+          "date": "2023-06-19",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzczNTg2L29yaWdpbmFsLzEvMjAyNi0wMy0xOCUyMDE0JTNBMTMlM0EyOS4wNTc3OTclMkIwMCUzQTAwLzczNTg2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Горчица, хрен, аджика"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/30916-gorchitsa-maheev-russkaya-140-g-cbe46c1",
+      "external_id": "30916",
+      "name": "Горчица Махеевъ Русская 140 г",
+      "price_line": "50,90 ₽ за 140 г",
+      "composition": "Вода, горчичный порошок, сахар, масло растительное рафинированное, регулятор кислотности - кислота уксусная, соль, перец черный, лист лавровый, консервант бензоат натрия, сорбат калия",
+      "general_info": {
+        "Особый вкус": "Острый",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид горчицы": "Русская",
+        "Вес": "140.0 г",
+        "Добавки": "Специи и пряности",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Без ГМО",
+        "Условия хранения": "При температуре 0°C до +10°C",
+        "Срок хранения": "9 мес",
+        "Условия хранения 2": "При температуре +10°C до +25°C",
+        "Срок хранения 2": "6 мес"
+      },
+      "description": "Горчица Махеевъ — знаменитая русская приправа, которая производится из цельных и молотых семян горчицы. Отлично сочетается с мясом, птицей, сосисками и колбасой. Не содержит ГМО.",
+      "collections_line": "В подборках Вес, гр: 101 - 200Вкус: ОстрыйВид упаковки: ПакетДобавки: Специи и пряностиТип продукта: ГорчицаВид горчицы: РусскаяБренд: Махеевъ",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 31,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Галина",
+          "date": "2025-12-19",
+          "text": "Наверное нормально, не помню, давно не оценивала",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-12-07",
+          "text": "Пожалуй самая лучшая горчица",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дилара",
+          "date": "2025-10-14",
+          "text": "Вкусная горчица как в дополнение к блюдам, так и в маринады",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwOTE2L29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDIwJTNBNDUlM0E1Ny42MTI1NDUlMkIwMCUzQTAwLzMwOTE2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Горчица, хрен, аджика"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22108017-adzhika-amtsa-abhazskaya-klassicheskaya-200-g-0234186",
+      "external_id": "22108017",
+      "name": "Аджика Амца Абхазская классическая 200 г",
+      "price_line": "285,00 ₽ за 200 г",
+      "composition": "Красный острый перец, кориандр, базилик, сельдерей, укроп, чеснок, пажитник греческий, шафран, соль, мерхеульская вода.",
+      "general_info": {
+        "Особый вкус": "Слабоострый",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид аджики": "Абхазская",
+        "Вес": "200.0 г",
+        "Добавки": "Специи и пряности",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "При температуре от 0°C до +25°C",
+        "Срок хранения": "2 г"
+      },
+      "description": "Основной ингредиент аджики — уникальный сорт красного острого перца, который растет только в Абхазии. Амца делает вкус блюд более насыщенным, возбуждает аппетит и улучшает пищеварение.",
+      "collections_line": "В подборках Добавки: Специи и пряностиВид аджики: АбхазскаяВид упаковки: Стеклянная банкаВес, гр: 101 - 200Тип продукта: АджикаБренд: АмцаВкус: Слабоострый",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyMTA4MDE3L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA4JTNBNTElM0EzOS4xNzgxNTQlMkIwMCUzQTAwLzIyMTA4MDE3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Горчица, хрен, аджика"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/10889-vasabi-sen-soy-klassicheskiy-43-g",
+      "external_id": "10889",
+      "name": "Васаби Sen Soy Классический 43 г",
+      "price_line": "185,00 ₽ за 43 г",
+      "composition": "Японский хрен, вода, растительное масло, соль, лимонная кислота, эмульгатор (Е473), подсластитель (Е420), краситель (Е133).",
+      "general_info": {
+        "Особый вкус": "Острый",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вес": "43.0 г",
+        "Добавки": "Без добавок",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Картонная коробка, Тюбик",
+        "Условия хранения": "При температуре от +1°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "2 г"
+      },
+      "description": "Васаби — неотъемлемый атрибут традиционной японской кухни. Делают острую приправу из корня японского хрена. Светло-зеленый жгучий соус подают в отдельной миске к суши и роллам. Васаби упакован в картонную коробку, внутри которой лежит тюбик с приправой. Соус удобно выдавливать и хранить. Его можно держать на полке кухонного шкафа или в холодильнике. Срок годности — до 2 лет. Жгучую приправу едят небольшими порциями. Уменьшить остроту специи поможет маринованный имбирь или соевый соус. От употребления васаби стоит отказаться людям с заболеваниями ЖКТ и сердечно-сосудистой системы.",
+      "collections_line": "В подборках Вес, гр: До 50Вкус: ОстрыйДобавки: Без добавокВид упаковки: КартоннаяТип продукта: ВасабиБренд: Sen Soy",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Людмила",
+          "date": "2023-10-22",
+          "text": "Топ вообще",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2023-10-17",
+          "text": "Хорош, не то, что в доставках от ресторанов) Ядреней! Пробирает огого! С ним надо поаккуратнее!) Понравился. Рекомендуем. Хотя ядреность на любителя.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2023-03-07",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwODg5L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBMzYlM0E1MC41ODQ5MzclMkIwMCUzQTAwLzEwODg5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Горчица, хрен, аджика"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/69120-adzhika-maheev-ostraya-140-g-dd7d877",
+      "external_id": "69120",
+      "name": "Аджика Махеевъ острая 140 г",
+      "price_line": "77,90 ₽ за 140 г",
+      "composition": "Вода, томатная паста, сахар, крахмал кукурузный, соль поваренная, уксус из пищевого сырья, сушеные: перец сладкий зеленый, перец красный молотый, перец красный чили дробленый, лук, чеснок, консерванты: сорбат калия, бензоат натрия.",
+      "general_info": {
+        "Особый вкус": "Острый",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид аджики": "Острая",
+        "Вес": "140.0 г",
+        "Добавки": "Специи и пряности",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Без ГМО.",
+        "Условия хранения": "При температуре от 0°C до +25°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "9 мес",
+        "Условия хранения 2": "После вскрытия хранить в холодильнике при температуре от +2°C до +6°C",
+        "Срок хранения 2": "1 мес"
+      },
+      "description": "Аджика Махеевъ — пряная приправа с острым вкусом и ароматом душистых трав и специй к мясным блюдам.",
+      "collections_line": "В подборках Вид упаковки: ПакетВес, гр: 101 - 200Вкус: ОстрыйВид аджики: ОстраяБренд: МахеевъДобавки: Специи и пряностиТип продукта: Аджика",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2025-02-26",
+          "text": "Для меня- жгучая но не «смертельно»)), примерно- жжет как Табаско, сначала очень, потом быстро на понижение, тепло во рту остается долго, но бешенного жжения нет. Хорошая аджика, сладости нет, для кого-то минус, для меня- плюс. Думала, что будет погуще, чуть жидковата, но не «вода»— «кисель».",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Денис",
+          "date": "2024-04-11",
+          "text": "Вкусная!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2023-02-09",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY5MTIwL29yaWdpbmFsLzEvMjAyNi0wNC0wMyUyMDExJTNBMTklM0ExMC41NDk1MDIlMkIwMCUzQTAwLzY5MTIwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Горчица, хрен, аджика"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/37299965-gorchitsa-kuhne-american-mustard-myagkaya-250-ml",
+      "external_id": "37299965",
+      "name": "Горчица Kuhne American Mustard мягкая 250 мл",
+      "price_line": "399,00 ₽ за 250 мл",
+      "composition": "вода, семена горчицы, спиртовой уксус, сахар, соль, куркума, кориандр, перец душистый, карри, перец чили",
+      "general_info": {
+        "Особый вкус": "Острый",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид горчицы": "Американская",
+        "Добавки": "Специи и пряности",
+        "Объем": "250.0 мл",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "при температуре от 0°С до +25°С",
+        "Срок хранения": "15 мес"
+      },
+      "description": "Ароматная закуска с пряными нотками, мягкая горчица станет отличным дополнением к горячим и мясным блюдам. Приятная текстура равномерно распределяется по поверхности блюд. Продукт готов к употреблению. Богата белками, органическими кислотами, крахмалом; — Витамины группы В, витамины А, Е, D благоприятно влияют на организм изнутри и снаружи; — Укрепление иммунитета и профилактика простудных заболеваний.",
+      "collections_line": "В подборках Вид горчицы: АмериканскаяБренд: KuhneВид упаковки: Пластиковая бутылкаВкус: ОстрыйДобавки: Специи и пряностиТип продукта: Горчица",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM3Mjk5OTY1L29yaWdpbmFsLzEvMjAyNC0wOC0yOSUyMDEyJTNBNDUlM0EwMC4yNDYzODIlMkIwMCUzQTAwLzM3Mjk5OTY1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Горчица, хрен, аджика"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/10829-gorchitsa-bornier-dizhonskaya-370-g-0a1268f",
+      "external_id": "10829",
+      "name": "Горчица Bornier Дижонская 370 г",
+      "price_line": "569,00 ₽ за 370 г",
+      "composition": "Вода, семена горчицы, спиртовой уксус 18%, соль, антиокислитель; метабисульфит калия, регулятор кислотности: лимонная кислота.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Особый вкус": "Острый",
+        "Вид горчицы": "Дижонская",
+        "Вес": "370.0 г",
+        "Добавки": "Без добавок",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "При температуре от +6°C до +20°C в сухом месте",
+        "Срок хранения": "15 мес",
+        "Условия хранения 2": "После вскрытия упаковку хранить в холодильнике"
+      },
+      "description": "Дижонская горчица — самый продаваемый вид горчицы в мире. Это фирменная примета Бургундии. От других видов горчицы она отличается сладостью, желтым цветом и сливочной текстурой. Ее основными особенностями являются гладкая текстура и чистый, очень резкий вкус со слегка соленой ноткой. Традиционный метод производства — основанный на оригинальной рецептуре — позволяет добиться особого вкуса дижонской горчицы, который ценится потребителями со всего мира. Продукт без сахара. Идеально подходит для запеченных и жареных блюд, а также для традиционных мясных блюд и сыров. Рекомендуется в качестве ингредиента в маринадах и соусах к мясу и салатам.",
+      "collections_line": "В подборках Бренд: BornierВид упаковки: Стеклянная банкаВид горчицы: ДижонскаяВес, гр: 301 - 400Вкус: ОстрыйДобавки: Без добавокТип продукта: Горчица",
+      "reviews_summary": {
+        "rating_value": 4.1,
+        "review_count": 12,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Тимур",
+          "date": "2025-10-05",
+          "text": "На бутер/холодец/сосиску - не очень подходит, а для соусов самое то. Но для соуса дороговато.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ксения",
+          "date": "2024-10-29",
+          "text": "Очень понравилась, нежная и воздушная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-06",
+          "text": "Кислая. Не вкусная. Не рекоменудю",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwODI5L29yaWdpbmFsLzEvMjAyNS0xMC0zMCUyMDEwJTNBNTIlM0E0NC4zOTM5ODElMkIwMCUzQTAwLzEwODI5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Горчица, хрен, аджика"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19443-hren-kuhne-creamed-horseradish-slivochnyy-250-g",
+      "external_id": "19443",
+      "name": "Хрен Kuhne Creamed horseradish сливочный 250 г",
+      "price_line": "539,00 ₽ за 250 г",
+      "composition": "Хрен, растительное масло, взбитые сливки 10%, спиртовой уксус, вода, глюкозно-фруктозный сироп, сахар, продукт сыворотки, соль, загустители: гуаровая камедь, ксантан, подкислитель: лимонная кислота, антиоксидант метабисульфит натрия, краситель диоксид титана.",
+      "general_info": {
+        "Особый вкус": "Острый",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид хрена": "Сливочный",
+        "Вес": "250.0 г",
+        "Добавки": "Сливки",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "При температуре 0°C до +25°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "18 мес",
+        "Условия хранения 2": "Открытую упаковку хранить в холодильнике",
+        "Срок хранения 2": "30 сут"
+      },
+      "description": "Хрен Kuhne идеально сочетается с рыбными и мясными блюдами. Приправа подходит для заливных, хорошо прожаренных стейков, приготовленной на пару рыбе. Густой соус удобно намазывать на бутерброды, добавлять в холодные закуски. В состав приправы входят взбитые сливки. Они уменьшают жгучесть хрена, придают соусу нежный сливочный вкус. Чаще всего приправу подают к холодным закускам — говяжьему языку, копченой семге, лососю. С острым сливочным соусом делают и рулетики из баклажанов. Овощи получаются вкусными, а калорийность блюда меньше, чем при использовании майонеза и мелко нарезанного чеснока.",
+      "collections_line": "В подборках Добавки: СливкиВид хрена: СливочныйВкус: ОстрыйТип продукта: ХренБренд: KuhneВид упаковки: Стеклянная банкаВес, гр: 201 - 300",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NDQzL29yaWdpbmFsLzEvMjAyNi0wNC0yNSUyMDA1JTNBMTclM0E1OS43NDQxMDglMkIwMCUzQTAwLzE5NDQzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Горчица, хрен, аджика"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24647-gorchitsa-dyadya-vanya-stolovaya-140-g",
+      "external_id": "24647",
+      "name": "Горчица Дядя Ваня Столовая 140 г",
+      "price_line": "107,00 ₽ за 140 г",
+      "composition": "Вода питьевая, горчичный порошок, масло подсолнечное рафинированное дезодорированное, сахар, соль, регуляторы кислотности (уксусная кислота, уксус винный натуральный), набор специй (гвоздика, лавровый лист, орех мускатный), краситель натуральный бета-каротин.",
+      "general_info": {
+        "Особый вкус": "Острый",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид горчицы": "Столовая",
+        "Вес": "140.0 г",
+        "Добавки": "Специи и пряности",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "При температуре 0°C до +20°C",
+        "Срок хранения": "9 мес",
+        "Условия хранения 2": "Открытую упаковку хранить в холодильнике"
+      },
+      "description": "Традиционная горчица в оригинальной стеклянной баночке.",
+      "collections_line": "В подборках Бренд: Дядя ВаняВид упаковки: Стеклянная банкаДобавки: Специи и пряностиТип продукта: ГорчицаВес, гр: 101 - 200Вкус: ОстрыйВид горчицы: Столовая",
+      "reviews_summary": {
+        "rating_value": 3.9,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Лев",
+          "date": "2023-09-21",
+          "text": "Сильно не горит, вкус хороший",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дарья",
+          "date": "2023-05-25",
+          "text": "Еще хрен от Дяди Вани в такой же баночке тоже очень вкусный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2023-04-23",
+          "text": "Нормальная горчица, ничуть не слабая, есть и запах и вкус и терпкость",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NjQ3L29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDE2JTNBMzIlM0EwMy41NjEwNzclMkIwMCUzQTAwLzI0NjQ3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Горчица, хрен, аджика"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/27910-hren-dyadya-vanya-stolovyy-140-g",
+      "external_id": "27910",
+      "name": "Хрен Дядя Ваня столовый 140 г",
+      "price_line": "173,00 ₽ за 140 г",
+      "composition": "Корень хрена, вода, сахар, соль, регуляторы кислотности (кислота уксусная E260, кислота лимонная E330), консерванты (пиросульфит натрия E223, бензоат натрия E211).",
+      "general_info": {
+        "Особый вкус": "Острый",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид хрена": "Столовый",
+        "Вес": "140.0 г",
+        "Добавки": "Без добавок",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Стеклянная банка",
+        "Примечание к составу": "Без ГМО.",
+        "Условия хранения": "При температуре от 0°С до +10°С",
+        "Срок хранения": "9 мес",
+        "Условия хранения 2": "При температуре от +10°С до +20°С",
+        "Срок хранения 2": "6 мес",
+        "Условия хранения 3": "В защищенных от прямых солнечных лучей помещениях при относительной влажности воздуха не более 75%."
+      },
+      "description": "Хрен столовый делает мясо и рыбу, закуски и бутерброды вкуснее. Острую приправу подают к блюдам русской и европейской кухни. Густой соус в меру жгучий, ароматный. Приправа сделана из натуральных ингредиентов — молотого корня хрена, сахара, соли, воды и природных консервантов. Продукт лучше хранить в холодильнике. Жгучий соус нужно употребить в течение 9 месяцев. Столовый хрен намазывают на бутерброды с салом, мясными нарезками, карбонадом. Подходит приправа и для овощных блюд. Соус придает им пикантную остроту и легкий аромат.",
+      "collections_line": "В подборках Вид упаковки: Стеклянная банкаВес, гр: 101 - 200Добавки: Без добавокТип продукта: ХренВид хрена: СтоловыйБренд: Дядя ВаняВкус: Острый",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Марина",
+          "date": "2024-09-28",
+          "text": "Совсем нет остроты .Хрен должен быть ядрёным. Похоже , что продукт прошлого года.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александр",
+          "date": "2023-09-14",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Иван",
+          "date": "2023-01-05",
+          "text": "Не острый, да, зато можно ложкой есть )",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3OTEwL29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDE2JTNBMjIlM0E1NC4wMTEwNDUlMkIwMCUzQTAwLzI3OTEwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Горчица, хрен, аджика"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/344407-gorchitsa-maheev-zernistaya-140-g",
+      "external_id": "344407",
+      "name": "Горчица Махеевъ Зернистая 140 г",
+      "price_line": "59,90 ₽ за 140 г",
+      "composition": "Вода, горчичное семя (белое, желтое, коричневое), сахар, уксус из пищевого сырья, соль поваренная пищевая, сушеные: гвоздика молотая, куркума, консерванты сорбат калия, бензоат натрия.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Особый вкус": "Среднеострый",
+        "Вид горчицы": "Зернистая",
+        "Вес": "140.0 г",
+        "Добавки": "Специи и пряности",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре от 0˚С до +10˚С",
+        "Срок хранения": "9 мес",
+        "Условия хранения 2": "При температуре от +10°С до +25°С",
+        "Срок хранения 2": "6 мес"
+      },
+      "description": "Горчица Махеевъ — знаменитая русская приправа, которая производится из цельных и молотых семян горчицы. Отлично сочетается с мясом, птицей, сосисками и колбасой.",
+      "collections_line": "В подборках Тип продукта: ГорчицаВид горчицы: ЗернистаяБренд: МахеевъВкус: СреднеострыйДобавки: Специи и пряностиВид упаковки: ПакетВес, гр: 101 - 200",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2026-02-13",
+          "text": "Мне ннравится.4 звезды,чтоб не зазвездились,как часто бывает.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дарья",
+          "date": "2025-05-28",
+          "text": "Вкусная!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2025-04-29",
+          "text": "Нравится! Покупала уже несколько раз.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0NDQwNy9vcmlnaW5hbC8xLzIwMjUtMDEtMjAlMjAxMCUzQTQ2JTNBNTkuMjI0NzI0JTJCMDAlM0EwMC8zNDQ0MDdfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Горчица, хрен, аджика"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24806-gorchitsa-metro-chef-stolovaya-1-kg",
+      "external_id": "24806",
+      "name": "Горчица Metro Chef столовая 1 кг",
+      "price_line": "171,00 ₽ за 1 кг",
+      "composition": "Вода питьевая, горчичный порошок, масло подсолнечное рафинированное дезодорированное, соль поваренная пищевая, регулятор кислотности: уксусная кислота, набор специй (лавровый лист молотый, гвоздика молотая, перец черный молотый, корица, мускатный орех), краситель: бета-каротин, стабилизатор: ксантановая камедь, подсластители (сукралоза, сахарин натрия).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Особый вкус": "Острый",
+        "Вид горчицы": "Столовая",
+        "Вес": "1.0 кг",
+        "Добавки": "Специи и пряности",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковое ведро",
+        "Условия хранения": "При температуре 0°С до +20°С",
+        "Срок хранения": "9 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре 0°С до +6°С",
+        "Срок хранения 2": "3 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: Пластиковое ведроДобавки: Специи и пряностиТип продукта: ГорчицаВид горчицы: СтоловаяБренд: METRO ChefВес, гр: 701 - 1000Вкус: Острый",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2025-12-28",
+          "text": "Обалденная. Вкусная. Будем брать еще.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2024-03-26",
+          "text": "Агонь! Вкусно по правильному. И в соус и в маринад и вприкуску🫶",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2024-01-17",
+          "text": "Отличная горчица, нет привкуса уксуса",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0ODA2L29yaWdpbmFsLzEvMjAyNS0wMi0yNyUyMDA4JTNBNTUlM0E1NC4zNDQxNzIlMkIwMCUzQTAwLzI0ODA2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Горчица, хрен, аджика"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/26786271-gorchitsa-metro-chef-dizhonskaya-1-kg",
+      "external_id": "26786271",
+      "name": "Горчица Metro Chef Дижонская 1 кг",
+      "price_line": "234,00 ₽ за 1 кг",
+      "composition": "Вода питьевая, зерна горчицы белой, зерна горчицы Сарепской, сахар-песок, винный уксус, зерна горчицы черной, уксус натуральный спиртовой, соль, загустители: ксантановая камедь, гуаровая камедь, куркума молотая.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Особый вкус": "Неострый",
+        "Вид горчицы": "Дижонская",
+        "Вес": "1.0 кг",
+        "Добавки": "Специи и пряности",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре +4(±2)°С",
+        "Срок хранения": "1 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Вкус: НеострыйТип продукта: ГорчицаВид горчицы: ДижонскаяБренд: METRO ChefВид упаковки: ПакетВес, гр: 701 - 1000Добавки: Специи и пряности",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2024-11-16",
+          "text": "Самая правильная горчица для приготовления домашнего майонеза - и она продаётся в Метро",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2Nzg2MjcxL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0EzMy4wNDIyMDQlMkIwMCUzQTAwLzI2Nzg2MjcxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Горчица, хрен, аджика"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19563-hren-aro-stolovyy-260-g",
+      "external_id": "19563",
+      "name": "Хрен Aro Столовый 260 г",
+      "price_line": "98,90 ₽ за 260 г",
+      "composition": "Корень хрена, вода, сахар песок, соль поваренная пищевая, регуляторы кислотности (кислота уксусная, кислота лимонная), стабилизатор (Е415), консерванты (Е223, Е211).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Особый вкус": "Острый",
+        "Вид хрена": "Столовый",
+        "Вес": "260.0 г",
+        "Добавки": "Без добавок",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "При температуре от 0°C до +20°C",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить в холодильнике при температуре +4°C",
+        "Срок хранения 2": "1 мес"
+      },
+      "description": "Хрен столовый ARO, 260 г отличается насыщенным пикантным вкусом и станет удачным дополнением к самым разным блюдам. Его можно подавать к отварному, запеченному и жареному мясу, заливному, курице, салу и шашлыку, использовать для приготовления хот-догов и сэндвичей. Хрен обладает традиционным светло-бежевым цветом и однородной густой консистенцией, которая хорошо распределяется и удерживается на поверхности продуктов. Он помещен в экологичную стеклянную банку объемом 260 грамм, которой хватит на множество порций. Банка закрывается на практичную винтовую крышку, которая обеспечивает герметичность и предотвращает контакт содержимого с воздухом, продлевая срок хранения и сохраняя свежесть продукта. Тип товара: хрен. Вид: столовый. Консистенция: пастообразная. Вес: 260 г. Тип упаковки: стекло. Состав: корень хрена, вода, сахар песок, соль поваренная пищевая, регуляторы кислотности (кислота уксусная, кислота лимонная), стабилизатор (Е415), консерванты (Е223, Е211). Способ приготовления: предназначен для непосредственного употребления в пищу и приготовления блюд. Пищевая ценность: белки 1 г, углеводы 8,3 г, жиры 0 г. Энергетическая ценность: 37 ккал. Условия хранения: хранить в затемненных помещениях при температуре от 0 °С до +20 °С и относительной влажности воздуха не более 75%. После вскрытия упаковки хранить в холодильнике. Продукт готов к употреблению. Срок годности: 6 месяцев с даты изготовления. Бренд: Aro. Страна-производитель: Россия. ТУ 9169-006-13314964-05.",
+      "collections_line": "В подборках Бренд: AROВес, гр: 201 - 300Добавки: Без добавокВид упаковки: Стеклянная банкаВкус: ОстрыйТип продукта: ХренВид хрена: Столовый",
+      "reviews_summary": {
+        "rating_value": 3.7,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2023-09-22",
+          "text": "Ядерной. 😋",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2023-06-13",
+          "text": "Жижа в банке.как молоко,по консистенции.пробовать не стала.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2023-05-25",
+          "text": "Голимая соль!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NTYzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDUlM0ExNy4wNzY3NDElMkIwMCUzQTAwLzE5NTYzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Горчица, хрен, аджика"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/40119117-adzhika-traditsii-vkusa-s-hrenom-300-g-62b5e8d",
+      "external_id": "40119117",
+      "name": "Аджика Традиции вкуса с хреном 300 г",
+      "price_line": "110,00 ₽ за 300 г",
+      "composition": "перец острый свежий, томаты свежие, корень хрена, соль пищевая, регулятор кислотности уксусная кислота, усилитель вкуса глутамат натрия, консерванты сорбат калия, бензоат натрия, смесь подсластителей Аспасвит 185",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Особый вкус": "Острый",
+        "Вес": "300.0 г",
+        "Добавки": "Хрен",
+        "Объем": "350.0 мл",
+        "Вид упаковки": "Пластиковая банка",
+        "Условия хранения": "при температуре от -1°C до +4°C",
+        "Срок хранения": "3 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Вкус: ОстрыйТип продукта: АджикаБренд: Традиции вкусаВид упаковки: Пластиковая банкаВес, гр: 201 - 300Добавки: Хрен",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQwMTE5MTE3L29yaWdpbmFsLzEvMjAyNC0xMS0xOSUyMDE0JTNBMjUlM0EwNC4yMjE2NTAlMkIwMCUzQTAwLzQwMTE5MTE3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Горчица, хрен, аджика"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/26786280-gorchitsa-metro-chef-frantsuzskaya-1-kg",
+      "external_id": "26786280",
+      "name": "Горчица Metro Chef Французская 1 кг",
+      "price_line": "282,00 ₽ за 1 кг",
+      "composition": "Вода питьевая, зерна горчицы Сарепской молотые, зерная горчицы белой молотые, уксус натуральный спиртовой, соль, зерна горчицы черной молотые, регулятор кислотности: лимонная кислота, куркума молотая, антиокислитель: пиросульфит натрия.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Особый вкус": "Неострый",
+        "Вид горчицы": "Французская",
+        "Вес": "1.0 кг",
+        "Добавки": "Специи и пряности",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре +4(±2)°С",
+        "Срок хранения": "1 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: ПакетВес, гр: 701 - 1000Добавки: Специи и пряностиТип продукта: ГорчицаВкус: НеострыйВид горчицы: ФранцузскаяБренд: METRO Chef",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юрий",
+          "date": "2025-06-21",
+          "text": "ПОНРАВИЛАСЬ.БУДУ ЕЩЕ БРАТЬ.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Максим",
+          "date": "2025-05-18",
+          "text": "Слишком много сахара",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2Nzg2MjgwL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0ExNi44NjQ5MTMlMkIwMCUzQTAwLzI2Nzg2MjgwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Горчица, хрен, аджика"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/29116094-adzhika-domashnie-shedevry-chesnochnaya-220-g",
+      "external_id": "29116094",
+      "name": "Аджика Домашние шедевры чесночная 220 г",
+      "price_line": "89,90 ₽ за 220 г",
+      "composition": "Томаты, соль, паприка, чеснок, корень хрена, перец чили, усилитель вкуса Е621, кислота уксусная, подсластители Е952, Е954, консервант Е202, Е211.",
+      "general_info": {
+        "Особый вкус": "Слабоострый",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид аджики": "Домашняя",
+        "Вес": "220.0 г",
+        "Добавки": "Чеснок",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "При температуре от -1°C до +6°C и относительной влажности воздуха от 85% до 95%",
+        "Срок хранения": "45 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: Домашние шедеврыВид упаковки: Пластиковая бутылкаВес, гр: 201 - 300Вкус: СлабоострыйДобавки: ЧеснокТип продукта: АджикаВид аджики: По-домашнему",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI5MTE2MDk0L29yaWdpbmFsLzEvMjAyNC0wNy0yOVQxMSUzQTQ0JTNBMzYuODM1MzUwJTJCMDAlM0EwMC8yOTExNjA5NF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Горчица, хрен, аджика"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/29257798-hrenoder-domashnie-shedevry-chesnochnyy-220-g",
+      "external_id": "29257798",
+      "name": "Хренодер Домашние шедевры чесночный 220 г",
+      "price_line": "84,90 ₽ за 220 г",
+      "composition": "Томаты, корень хрена, чеснок, соль, усилитель вкуса и аромата глутамат натрия 1-замещенный,консерванты, сорбат калия, бензоат натрия.",
+      "general_info": {
+        "Особый вкус": "Острый",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вес": "220.0 г",
+        "Добавки": "Хрен",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "При температуре от -1°С до +6°С",
+        "Срок хранения": "45 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: Пластиковая бутылкаВкус: ОстрыйВес, гр: 201 - 300Добавки: ХренТип продукта: ХреновинаБренд: Домашние шедевры",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI5MjU3Nzk4L29yaWdpbmFsLzEvMjAyNC0wNy0yOVQxMSUzQTQzJTNBMjcuNzgyNzIwJTJCMDAlM0EwMC8yOTI1Nzc5OF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Горчица, хрен, аджика"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24650-hren-aro-s-limonom-260-g",
+      "external_id": "24650",
+      "name": "Хрен Aro с лимоном 260 г",
+      "price_line": "98,90 ₽ за 260 г",
+      "composition": "Вода, корень хрена, сахар-песок, соль поваренная пищевая, регуляторы кислотности (кислота уксусная Е260, кислота лимонная Е330), сок лимонный концентрированный, стабилизатор (Е415), консерванты (Е223, Е211).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Особый вкус": "Острый",
+        "Вид хрена": "Хрен с добавками",
+        "Вес": "260.0 г",
+        "Добавки": "Лимон",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "При температуре от 0°C до +20°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить в холодильнике при температуре +4°C",
+        "Срок хранения 2": "1 мес"
+      },
+      "description": "Хрен с лимоном ARO, 260 г — это полностью готовый к употреблению. Он хорошо сочетается почти с любыми блюдами. Приправа имеет необычный, острый вкус, который очень нравится гурманам как в чистом виде, так и в сочетании с какими-либо другими ингредиентами. Хрен с лимоном представляет собой удивительное сочетание остроты, сладковатого мягкого вкуса и легкой кислинки. Его можно добавлять в мясные блюда, бутерброды. Особые ценители острого протирают его с овощами, едят с холодцом и салом. Еще хрен используют для приготовления соусов, заготовок на зиму и маринадов для мяса, рыбы и птицы. Существует множество рецептов и блюд с применением этого продукта. Хрен обладает полезными свойствами. Он способен снижать брожение пищи в полости кишечника, выводить мокроту из дыхательных путей, облегчать течение сахарного диабета, выводить лишнюю жидкость. Соус продается в стеклянной банке. Экологичная герметичная тара обеспечивает надежное сохранение вкусовых качества продукта в пределах установленного срока годности. Бренд: ARO. Страна: Россия. Вес: 260 г. Состав: хрен свежий, лимоны свежие, сахар, соль, уксусная кислота, вода, консерванты: сорбат калия, бензоат натрия Энергетическая ценность: 55,2 ккал. Пищевая ценность: углеводы — 13,8 г. Срок хранения: 12 месяцев. Продукт: хрен столовый. Добавки: лимон. Упаковка: стеклянная банка. Масса нетто: 170 г.",
+      "collections_line": "В подборках Тип продукта: ХренВид хрена: С добавкамиВид упаковки: Стеклянная банкаБренд: AROВес, гр: 201 - 300Вкус: ОстрыйДобавки: Лимон",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Денис",
+          "date": "2026-02-13",
+          "text": "Очень вкусный сбалансированный вкус. Попадаются небольшие кусочки лимона, что делает его ещё интереснее к мясу и закускам. К холодцу идеален!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Светлана",
+          "date": "2023-05-25",
+          "text": "Люблю этот продукт. Частенько его покупаю. Всё в меру",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NjUwL29yaWdpbmFsLzEvMjAyNS0wMi0yNyUyMDEwJTNBMjklM0EyOS42NDQ4MDQlMkIwMCUzQTAwLzI0NjUwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Горчица, хрен, аджика"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/43010-gorchitsa-kuhne-bavarskaya-sladkaya-250-g",
+      "external_id": "43010",
+      "name": "Горчица Kuhne Баварская сладкая 250 г",
+      "price_line": "539,00 ₽ за 250 г",
+      "composition": "Вода, сахар, семена горчицы, спиртовой уксус, анис",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Особый вкус": "Сладкий",
+        "Вид горчицы": "Баварская",
+        "Вес": "250.0 г",
+        "Добавки": "Специи и пряности",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "При температуре 0°C до +25°C",
+        "Срок хранения": "15 мес",
+        "Условия хранения 2": "Открытую упаковку хранить в холодильнике",
+        "Срок хранения 2": "30 сут"
+      },
+      "description": "Горчица — одна из самых популярных приправ в немецкой и русской кухнях (от европейских приправ русская горчица отличается особенной остротой). Горчица отлично дополняет сардельки и сосиски, идеально сочетается с холодцом, мясом и рыбой, является одним из главных ингредиентов в создании хот-догов и соусов. Причем хорошая приправа подчеркивает достоинства блюд и продуктов, а вот плохая может трапезу испортить.",
+      "collections_line": "В подборках Вид горчицы: БаварскаяБренд: KuhneВид упаковки: Стеклянная банкаДобавки: Специи и пряностиВес, гр: 201 - 300Вкус: СладкийТип продукта: Горчица",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2026-03-24",
+          "text": "Вкусная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2024-12-29",
+          "text": "Очень вкусная горчица.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Кристина",
+          "date": "2024-05-20",
+          "text": "Вкусная, сладкая, ароматная, не горькая",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQzMDEwL29yaWdpbmFsLzEvMjAyNC0wNC0yN1QxNiUzQTU3JTNBMDIuMzE1Mzk4JTJCMDAlM0EwMC80MzAxMF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Горчица, хрен, аджика"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16428432-gorchitsa-chatel-iz-tsel-nyh-zeren-po-starinnomu-retseptu-350-g-c94f398",
+      "external_id": "16428432",
+      "name": "Горчица Chatel из цельных зерен по-старинному рецепту 350 г",
+      "price_line": "269,99 ₽ за 350 г",
+      "composition": "вода, семена горчицы, спиртовой уксус, уксус из белого вина, соль, сахар, антиокислитель: пиросульфит калия, регулятор кислотности: уксусная кислота",
+      "general_info": {
+        "Особый вкус": "Среднеострый",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид горчицы": "Зернистая",
+        "Вес": "350.0 г",
+        "Добавки": "Без добавок",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Стеклянная банка",
+        "Примечание к составу": "Не содержит ГМО",
+        "Условия хранения": "При температуре от +6°С до +20°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +4°С до +6°С",
+        "Срок хранения 2": "1 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Тип продукта: ГорчицаВид упаковки: Стеклянная банкаВид горчицы: ЗернистаяБренд: ChatelВес, гр: 301 - 400Вкус: СреднеострыйДобавки: Без добавок",
+      "reviews_summary": {
+        "rating_value": null,
+        "review_count": null,
+        "best_rating": 2,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2025-12-24",
+          "text": "Не вкусная, разочарование😐 Кислая очень, не сбалансирована по вкусу, сахара нехватает, зерна очень мелкие и не хрустят совсем. Не советую",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NDI4NDMyL29yaWdpbmFsLzEvMjAyNi0wNC0wNyUyMDE1JTNBMjglM0ExMC4wNTE4ODUlMkIwMCUzQTAwLzE2NDI4NDMyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Горчица, хрен, аджика"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

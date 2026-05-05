@@ -1,0 +1,1551 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/chipsi",
+    "fetched_at": "2026-05-04T17:47:04.725484+00:00"
+  },
+  "section": {
+    "slug": "chipsi-sneki-sukhofrukti",
+    "name": "Чипсы, снеки, сухофрукты"
+  },
+  "category": {
+    "slug": "chipsi",
+    "name": "Чипсы",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Чипсы, снеки, сухофрукты",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Чипсы"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/34378-chipsy-kartofel-nye-lay-s-riflenye-smetana-i-luk-225-g",
+      "external_id": "34378",
+      "name": "Чипсы картофельные Lay's рифленые сметана и лук 225 г",
+      "price_text": "Цена без скидки за 1 шт.309,00 ₽Цена со скидкой за 1 шт.249,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.249,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0Mzc4L29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDA4JTNBMzklM0EzMS4yMzYzMDIlMkIwMCUzQTAwLzM0Mzc4XzEuanBn.avif",
+      "card_text": "мало оценок\nСкидка\n-19%\nЧипсы картофельные Lay's рифленые сметана и лук 225 г\n225 г\nЦена без скидки за 1 шт.\n309,00 ₽\nЦена со скидкой за 1 шт.\n249,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15295648-chipsy-kartofel-nye-lorenz-pomsticks-s-sol-yu-100-g-c26e0c7",
+      "external_id": "15295648",
+      "name": "Чипсы картофельные Lorenz Pomsticks с солью 100 гБез глютена",
+      "price_text": "Цена без скидки за 1 шт.129,00 ₽Цена со скидкой за 1 шт.109,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.109,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1Mjk1NjQ4L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDExJTNBMDMlM0ExMi44MjAwMTglMkIwMCUzQTAwLzE1Mjk1NjQ4XzEuanBn.avif",
+      "card_text": "5\nСкидка\n-15%\nЧипсы картофельные Lorenz Pomsticks с солью 100 г\nБез глютена\n100 г\nЦена без скидки за 1 шт.\n129,00 ₽\nЦена со скидкой за 1 шт.\n109,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/55252-nachos-kukuruznye-delicados-nachos-s-kusochkami-olivok-i-paprikoy-150-g-c6294e2",
+      "external_id": "55252",
+      "name": "Начос кукурузные Delicados Nachos с кусочками оливок и...",
+      "price_text": "Цена за 1 шт.155,00 ₽",
+      "old_price_text": "Цена за 1 шт.155,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU1MjUyL29yaWdpbmFsLzEvMjAyNi0wMy0xMiUyMDE3JTNBMDUlM0E0My42NjYxNzQlMkIwMCUzQTAwLzU1MjUyXzEuanBn.avif",
+      "card_text": "4,9\n3\nНачос кукурузные Delicados Nachos с кусочками оливок и...\n150 г\nЦена за 1 шт.\n155,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19995766-chipsy-kukuruznye-delicados-nachos-so-vkusom-smetannogo-sousa-ranch-150-g-1c14201",
+      "external_id": "19995766",
+      "name": "Чипсы кукурузные Delicados Nachos со вкусом сметанного...",
+      "price_text": "Цена за 1 шт.139,00 ₽",
+      "old_price_text": "Цена за 1 шт.139,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5OTk1NzY2L29yaWdpbmFsLzEvMjAyNS0wNC0xNSUyMDExJTNBMzMlM0EyMy4yOTQ1NjYlMkIwMCUzQTAwLzE5OTk1NzY2XzEuanBn.avif",
+      "card_text": "4,6\n5\nЧипсы кукурузные Delicados Nachos со вкусом сметанного...\n150 г\nЦена за 1 шт.\n139,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/101654-chipsy-kartofel-nye-mega-chips-smetana-syr-100-g-dda4c56",
+      "external_id": "101654",
+      "name": "Чипсы картофельные Mega Chips сметана-сыр 100 г",
+      "price_text": "Цена за 1 шт.93,90 ₽",
+      "old_price_text": "Цена за 1 шт.93,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwMTY1NC9vcmlnaW5hbC8xLzIwMjItMDgtMjNUMjIlM0E0MCUzQTE0LjYzNDAwMCUyQjAwJTNBMDAvMTAxNjU0XzEuanBn.avif",
+      "card_text": "мало оценок\n1\nЧипсы картофельные Mega Chips сметана-сыр 100 г\n100 г\nЦена за 1 шт.\n93,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19228892-chipsy-kartofel-nye-lay-s-sol-140-g-ea7f033",
+      "external_id": "19228892",
+      "name": "Чипсы картофельные Lay's соль 140 г",
+      "price_text": "Цена без скидки за 1 шт.191,00 ₽Цена со скидкой за 1 шт.185,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.185,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5MjI4ODkyL29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDA4JTNBNDMlM0EzMS4xMDIzOTYlMkIwMCUzQTAwLzE5MjI4ODkyXzEuanBn.avif",
+      "card_text": "мало оценок\nСкидка\n-3%\nЧипсы картофельные Lay's соль 140 г\n140 г\nЦена без скидки за 1 шт.\n191,00 ₽\nЦена со скидкой за 1 шт.\n185,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/247003-chipsy-kartofel-nye-lorenz-naturals-klassicheskie-s-sol-yu-100-g-bd751ab",
+      "external_id": "247003",
+      "name": "Чипсы картофельные Lorenz Naturals Классические с солью 100...Без глютена",
+      "price_text": "Цена без скидки за 1 шт.189,00 ₽Цена со скидкой за 1 шт.139,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.139,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NzAwMy9vcmlnaW5hbC8xLzIwMjMtMDQtMTNUMTElM0E1MSUzQTUzLjY5NjA5MSUyQjAwJTNBMDAvMjQ3MDAzXzEuanBn.avif",
+      "card_text": "мало оценок\n1\nСкидка\n-26%\nЧипсы картофельные Lorenz Naturals Классические с солью 100...\nБез глютена\n100 г\nЦена без скидки за 1 шт.\n189,00 ₽\nЦена со скидкой за 1 шт.\n139,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/48376746-chipsy-kartofel-nye-lay-s-maxxx-pitstsa-4-syra-100-g-b8a4a64",
+      "external_id": "48376746",
+      "name": "Чипсы картофельные Lay's Maxxx Пицца 4 сыра 100 г",
+      "price_text": "Цена без скидки за 1 шт.171,00 ₽Цена со скидкой за 1 шт.129,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4Mzc2NzQ2L29yaWdpbmFsLzEvMjAyNS0wOS0yOSUyMDE1JTNBNTYlM0EwMi4zNjgwMTAlMkIwMCUzQTAwLzQ4Mzc2NzQ2XzEuanBn.avif",
+      "card_text": "Скидка\n-25%\nЧипсы картофельные Lay's Maxxx Пицца 4 сыра 100 г\n100 г\nЦена без скидки за 1 шт.\n171,00 ₽\nЦена со скидкой за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/73404-chipsy-kartofel-nye-naturals-lorenz-parmezan-100-g",
+      "external_id": "73404",
+      "name": "Чипсы картофельные Naturals Lorenz пармезан 100 гБез глютена",
+      "price_text": "Цена без скидки за 1 шт.189,00 ₽Цена со скидкой за 1 шт.139,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.139,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzczNDA0L29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDE3JTNBMDMlM0EyMS4xOTQ0NTIlMkIwMCUzQTAwLzczNDA0XzEuanBn.avif",
+      "card_text": "4,8\n6\nСкидка\n-26%\nЧипсы картофельные Naturals Lorenz пармезан 100 г\nБез глютена\n100 г\nЦена без скидки за 1 шт.\n189,00 ₽\nЦена со скидкой за 1 шт.\n139,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22864780-chipsy-kartofel-nye-lay-s-riflyonye-so-vkusom-papriki-140-g",
+      "external_id": "22864780",
+      "name": "Чипсы картофельные Lay's рифлёные со вкусом паприки 140 г",
+      "price_text": "Цена без скидки за 1 шт.191,00 ₽Цена со скидкой за 1 шт.185,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.185,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyODY0NzgwL29yaWdpbmFsLzEvMjAyNi0wNC0yOCUyMDA5JTNBMDMlM0EyNi40NDA2MTIlMkIwMCUzQTAwLzIyODY0NzgwXzEuanBn.avif",
+      "card_text": "5\n1\nСкидка\n-3%\nЧипсы картофельные Lay's рифлёные со вкусом паприки 140 г\n140 г\nЦена без скидки за 1 шт.\n191,00 ₽\nЦена со скидкой за 1 шт.\n185,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/247002-chipsy-kartofel-nye-naturals-lorenz-paprika-100-g",
+      "external_id": "247002",
+      "name": "Чипсы картофельные Naturals Lorenz паприка 100 гБез глютена",
+      "price_text": "Цена без скидки за 1 шт.189,00 ₽Цена со скидкой за 1 шт.139,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.139,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NzAwMi9vcmlnaW5hbC8xLzIwMjYtMDUtMDQlMjAxNiUzQTIxJTNBMzkuNDA3NjQ3JTJCMDAlM0EwMC8yNDcwMDJfMS5qcGc=.avif",
+      "card_text": "4,9\n4\nСкидка\n-26%\nЧипсы картофельные Naturals Lorenz паприка 100 г\nБез глютена\n100 г\nЦена без скидки за 1 шт.\n189,00 ₽\nЦена со скидкой за 1 шт.\n139,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19919772-chipsy-kartofel-nye-lorenz-naturals-s-morskoy-sol-yu-i-pertsem-100-g-c5372ae",
+      "external_id": "19919772",
+      "name": "Чипсы картофельные Lorenz Naturals с морской солью и перцем...",
+      "price_text": "Цена без скидки за 1 шт.189,00 ₽Цена со скидкой за 1 шт.139,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.139,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5OTE5NzcyL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDExJTNBMDglM0EyNi43MDMzMTElMkIwMCUzQTAwLzE5OTE5NzcyXzEuanBn.avif",
+      "card_text": "4,8\n3\nСкидка\n-26%\nЧипсы картофельные Lorenz Naturals с морской солью и перцем...\n110 г\nЦена без скидки за 1 шт.\n189,00 ₽\nЦена со скидкой за 1 шт.\n139,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19670691-chipsy-kartofel-nye-lay-s-syr-140-g-1668c3c",
+      "external_id": "19670691",
+      "name": "Чипсы картофельные Lay's сыр 140 г",
+      "price_text": "Цена без скидки за 1 шт.191,00 ₽Цена со скидкой за 1 шт.185,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.185,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NjcwNjkxL29yaWdpbmFsLzEvMjAyNi0wNC0zMCUyMDE1JTNBMDUlM0E0NS45NDIzNjAlMkIwMCUzQTAwLzE5NjcwNjkxXzEuanBn.avif",
+      "card_text": "5\n1\nСкидка\n-3%\nЧипсы картофельные Lay's сыр 140 г\n140 г\nЦена без скидки за 1 шт.\n191,00 ₽\nЦена со скидкой за 1 шт.\n185,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19599860-chipsy-kartofel-nye-lay-s-krab-225-g-763334a",
+      "external_id": "19599860",
+      "name": "Чипсы картофельные Lay's краб 225 г",
+      "price_text": "Цена без скидки за 1 шт.309,00 ₽Цена со скидкой за 1 шт.249,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.249,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NTk5ODYwL29yaWdpbmFsLzEvMjAyNi0wNC0yNCUyMDExJTNBMDklM0E0OS40ODc4MDMlMkIwMCUzQTAwLzE5NTk5ODYwXzEuanBn.avif",
+      "card_text": "5\n2\nСкидка\n-19%\nЧипсы картофельные Lay's краб 225 г\n225 г\nЦена без скидки за 1 шт.\n309,00 ₽\nЦена со скидкой за 1 шт.\n249,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/74817-chipsy-kartofel-nye-hrustyaschiy-kartofel-smetana-i-luk-160-g-81fd7b4",
+      "external_id": "74817",
+      "name": "Чипсы картофельные Хрустящий картофель сметана и лук 160 г",
+      "price_text": "Цена без скидки за 1 шт.199,00 ₽Цена со скидкой за 1 шт.145,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.145,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzc0ODE3L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTM1JTNBMzkuODA4NDIzJTJCMDAlM0EwMC83NDgxN18xLmpwZw==.avif",
+      "card_text": "4,5\n3\nСкидка\n-27%\nЧипсы картофельные Хрустящий картофель сметана и лук 160 г\n160 г\nЦена без скидки за 1 шт.\n199,00 ₽\nЦена со скидкой за 1 шт.\n145,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/34381-chipsy-kartofel-nye-lay-s-smetana-i-zelen-225-g-b4ded3c",
+      "external_id": "34381",
+      "name": "Чипсы картофельные Lay's сметана и зелень 225 г",
+      "price_text": "Цена без скидки за 1 шт.309,00 ₽Цена со скидкой за 1 шт.249,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.249,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0MzgxL29yaWdpbmFsLzEvMjAyNi0wNC0yMyUyMDA4JTNBMDclM0E1MS4wODU2ODAlMkIwMCUzQTAwLzM0MzgxXzEuanBn.avif",
+      "card_text": "4,8\nСкидка\n-19%\nЧипсы картофельные Lay's сметана и зелень 225 г\n225 г\nЦена без скидки за 1 шт.\n309,00 ₽\nЦена со скидкой за 1 шт.\n249,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15714950-chipsy-kartofel-nye-lay-s-kurinye-krylyshki-barbekyu-100-g-573ef70",
+      "external_id": "15714950",
+      "name": "Чипсы картофельные Lay's Куриные крылышки барбекю 100 г",
+      "price_text": "Цена без скидки за 1 шт.171,00 ₽Цена со скидкой за 1 шт.129,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NzE0OTUwL29yaWdpbmFsLzEvMjAyNS0xMi0xMSUyMDE3JTNBMTclM0EyNC44MTYwOTIlMkIwMCUzQTAwLzE1NzE0OTUwXzEuanBn.jpg",
+      "card_text": "Скидка\n-25%\nЧипсы картофельные Lay's Куриные крылышки барбекю 100 г\n100 г\nЦена без скидки за 1 шт.\n171,00 ₽\nЦена со скидкой за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/17282216-chipsy-kartofel-nye-naturals-lorenz-chesnok-zelen-100-g",
+      "external_id": "17282216",
+      "name": "Чипсы картофельные Naturals Lorenz чеснок-зелень 100 гБез глютена",
+      "price_text": "Цена без скидки за 1 шт.189,00 ₽Цена со скидкой за 1 шт.139,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.139,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3MjgyMjE2L29yaWdpbmFsLzEvMjAyNC0wOS0xMiUyMDEzJTNBNDglM0E0Ni41MDUyNzQlMkIwMCUzQTAwLzE3MjgyMjE2XzEuanBn.jpg",
+      "card_text": "5\n2\nСкидка\n-26%\nЧипсы картофельные Naturals Lorenz чеснок-зелень 100 г\nБез глютена\n100 г\nЦена без скидки за 1 шт.\n189,00 ₽\nЦена со скидкой за 1 шт.\n139,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/74797-chipsy-kartofel-nye-hrustyaschiy-kartofel-smetana-i-luk-70-g-03cd08d",
+      "external_id": "74797",
+      "name": "Чипсы картофельные Хрустящий картофель сметана и лук 70 г",
+      "price_text": "Цена без скидки за 1 шт.81,90 ₽Цена со скидкой за 1 шт.65,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.65,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzc0Nzk3L29yaWdpbmFsLzEvMjAyNC0wMS0xMFQxNSUzQTQxJTNBMzMuODMxNDk5JTJCMDAlM0EwMC83NDc5N18xLmpwZw==.jpg",
+      "card_text": "5\n3\nСкидка\n-20%\nЧипсы картофельные Хрустящий картофель сметана и лук 70 г\n70 г\nЦена без скидки за 1 шт.\n81,90 ₽\nЦена со скидкой за 1 шт.\n65,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/74793-chipsy-kartofel-nye-hrustyaschiy-kartofel-syr-160-g-e26aef0",
+      "external_id": "74793",
+      "name": "Чипсы картофельные Хрустящий картофель сыр 160 г",
+      "price_text": "Цена без скидки за 1 шт.199,00 ₽Цена со скидкой за 1 шт.145,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.145,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzc0NzkzL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTM1JTNBMzguNDc1NDAwJTJCMDAlM0EwMC83NDc5M18xLmpwZw==.jpg",
+      "card_text": "4,8\n4\nСкидка\n-27%\nЧипсы картофельные Хрустящий картофель сыр 160 г\n160 г\nЦена без скидки за 1 шт.\n199,00 ₽\nЦена со скидкой за 1 шт.\n145,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/34378-chipsy-kartofel-nye-lay-s-riflenye-smetana-i-luk-225-g",
+      "external_id": "34378",
+      "name": "Чипсы картофельные Lay's рифленые сметана и лук 225 г",
+      "price_line": "249,00 ₽ за 225 г",
+      "composition": "картофель, растительное масло, ароматизатор [соль, вкусоароматические вещества (луковый порошок, листья петрушки, чесночный порошок, сырный порошок, сметанный порошок), сухая молочная сыворотка, сахароза, усилитель вкуса и аромата (глутамат натрия 1-замещенный)]",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Чипсы картофельные",
+        "Сырье": "Картофельное",
+        "Формат": "Рифленые",
+        "Вкус": "Лук, Сметана",
+        "Вес": "225.0 г",
+        "Вид упаковки": "Фольгированный пакет",
+        "Примечание к составу": "продукт может содержать незначительное количество глютена, сои, порошков рыбы, морепродуктов, ракообразных, горчицы",
+        "Аннотация к содержанию углеводов": "В том числе сахара 3 г",
+        "Условия хранения": "При температуре не выше +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "5 мес",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре не выше +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Lay&#39;s — чипсы, каждая пачка которых изготовлена из специально отобранного картофеля и соответствует самым высоким стандартам качества. Рифлёная текстура золотистой отборной картошки, нежный вкус сметаны и аромат молодого зеленого лука — внутри каждой пачки снеков Lay&#39;s. Кино вкуснее с Lay&#39;s!",
+      "collections_line": "В подборках Бренд: Lay'sКалорийность на 100 гр, ккал: 501 - 600Вес, гр: 201 - 300Формат снеков: РифленыеВкус: СметанаТип продукта: Чипсы картофельныеВид упаковки: Фольгированный пакет",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0Mzc4L29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDA4JTNBMzklM0EzMS4yMzYzMDIlMkIwMCUzQTAwLzM0Mzc4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чипсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15295648-chipsy-kartofel-nye-lorenz-pomsticks-s-sol-yu-100-g-c26e0c7",
+      "external_id": "15295648",
+      "name": "Чипсы картофельные Lorenz Pomsticks с солью 100 г",
+      "price_line": "109,90 ₽ за 100 г · Без глютена",
+      "composition": "картофель, масло подсолнечное, соль",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Чипсы картофельные",
+        "Сырье": "Картофельное",
+        "Формат": "Соломка",
+        "Вкус": "Натуральный",
+        "Вес": "100.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "продукт может содержать следы молока и продукты его переработки (в том числе лактозу)",
+        "Условия хранения": "при температуре не выше +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "9 мес",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре не выше +25°С",
+        "Срок хранения 2": "1 сут",
+        "Условия хранения 3": "В сухом помещении без попадания прямых солнечных лучей"
+      },
+      "description": "Картофельные чипсы Pomsticks с солью — это цельный картофель, нарезанный тонкой соломкой, обжаренный до хрустящей корочки и приправленный солью. Картофельная соломка Pomsticks приготовлена из 100% натурального отборного картофеля на чистом подсолнечном масле, а не смеси масел. Соломка не содержит ГМО, глютена и искусственных усилителей вкуса. Pomsticks. C заботой о людях, с любовью к картошке.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 501 - 600Вес, гр: 51 - 100Вкус: НатуральныйТип продукта: Чипсы картофельныеБренд: LorenzВид упаковки: ПакетФормат снеков: СоломкаБез глютена: Да",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": null,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2023-12-05",
+          "text": "моя любимая картошка",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1Mjk1NjQ4L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDExJTNBMDMlM0ExMi44MjAwMTglMkIwMCUzQTAwLzE1Mjk1NjQ4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чипсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/55252-nachos-kukuruznye-delicados-nachos-s-kusochkami-olivok-i-paprikoy-150-g-c6294e2",
+      "external_id": "55252",
+      "name": "Начос кукурузные Delicados Nachos с кусочками оливок и паприкой 150 г",
+      "price_line": "152,00 ₽ за 150 г",
+      "composition": "Зерно кукурузы, масло растительное рафинированное дезодорированное, мука кукурузная, оливки, специи (паприка зеленая, паприка красная, лук, перец черный, перец чили, горчица), соль, сахарная пудра, усилители вкуса и аромата (Е621, Е631, Е627), декстроза, мальтодекстрин, экстракт дрожжевой, ароматизаторы, экстракт паприки, антиокислитель Е319, регулятор кислотности Е270, фиксатор окраски Е579.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Начос",
+        "Сырье": "Кукурузные",
+        "Формат": "Ломтики",
+        "Вкус": "Оливки, Паприка",
+        "Вес": "150.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше +25°С",
+        "Срок хранения": "9 мес",
+        "Условия хранения 2": "При температуре не выше +25°С и относительной влажности воздуха не более 75%.",
+        "Срок хранения 2": "2 сут"
+      },
+      "description": "Кулинарная встреча Мексики и Греции! В Кукурузных чипсах Nachos Delicados с кусочками оливок и паприкой сочетается вкус традиционных мексиканских начос, щедро посыпанных паприкой, и греческих оливок. Кукурузные чипсы Nachos Delicados приготовлены по традиционному рецепту, непосредственно из отборного кукурузного зерна, которое проходит специальную обработку паром, а затем перемалывается каменными жерновами.",
+      "collections_line": "В подборках Бренд: DelicadosКалорийность на 100 гр, ккал: 401 - 500Вес, гр: 101 - 200Формат снеков: ЛомтикиВкус: ПаприкаВид упаковки: Пакет",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": ".",
+          "date": "2024-05-08",
+          "text": "Мне не понравился , лучше чипсы",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Андрей",
+          "date": "2024-01-10",
+          "text": "Очень вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2023-01-11",
+          "text": "Заказала первый раз и мне очень понравились. Вкус паприки насыщенный, но не так чтобы уж совсем перебивал оливки и кукурузу.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzU1MjUyL29yaWdpbmFsLzEvMjAyNi0wMy0xMiUyMDE3JTNBMDUlM0E0My42NjYxNzQlMkIwMCUzQTAwLzU1MjUyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чипсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19995766-chipsy-kukuruznye-delicados-nachos-so-vkusom-smetannogo-sousa-ranch-150-g-1c14201",
+      "external_id": "19995766",
+      "name": "Чипсы кукурузные Delicados Nachos со вкусом сметанного соуса Ранч 150 г",
+      "price_line": "139,00 ₽ за 150 г",
+      "composition": "Зерно кукурузы, вода питьевая, масло подсолнечное высокоолеиновое рафинированное дезодорированное, ароматизатор Сметанный соус Ранч (соль, мальтодекстрин, сахар, глюкоза, чеснок порошок, усилители вкуса и аромата (глутамат натрия, гуанилат натрия, инозинат натрия), лук порошок, зелень сушеная, регуляторы кислотности (молочная кислота, лактат кальция, ацетаты натрия, лимонная кислота), натуральные вкусоароматические вещества, вкусоароматические вещества, специи, краситель куркумин, агент антислеживающий Е551), регулятор кислотности Е526, антиокислитель Е319.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Начос",
+        "Сырье": "Кукурузные",
+        "Формат": "Ломтики",
+        "Вкус": "Сметана",
+        "Вес": "150.0 г",
+        "Вид упаковки": "Фольгированный пакет",
+        "Условия хранения": "При температуре не выше +25°C",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Чипсы кукурузные Delicados Nachos со вкусом сметанного соуса Ранч — это оригинальная закуска, произведенная из кукурузного теста, обогащенного вкусом сметанного соуса Ранч. В упаковке находятся 150 г чипсов, готовых к употреблению.",
+      "collections_line": "В подборках Бренд: DelicadosВид упаковки: Фольгированный пакетКалорийность на 100 гр, ккал: 401 - 500Формат снеков: ЛомтикиВкус: СметанаВес, гр: 101 - 200",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2023-12-17",
+          "text": "Очень солоно и химозно((",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Игорь",
+          "date": "2023-12-09",
+          "text": "Один из лучших вкусов у этой фирмы",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Екатерина",
+          "date": "2023-12-02",
+          "text": "Вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5OTk1NzY2L29yaWdpbmFsLzEvMjAyNS0wNC0xNSUyMDExJTNBMzMlM0EyMy4yOTQ1NjYlMkIwMCUzQTAwLzE5OTk1NzY2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чипсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/101654-chipsy-kartofel-nye-mega-chips-smetana-syr-100-g-dda4c56",
+      "external_id": "101654",
+      "name": "Чипсы картофельные Mega Chips сметана-сыр 100 г",
+      "price_line": "88,99 ₽ за 100 г",
+      "composition": "Картофельные хлопья (картофель свежий, стабилизатор (моно- и диглицериды жирных кислот)), мука пшеничная, крахмал картофельный, соль пищевая йодированная (соль, антислеживающий агент (Е536)), подсолнечное масло, комплексная пищевая вкусоароматическая добавка Сметана и сыр (натуральный ароматизатор, ароматизаторы, усилитель вкуса и аромата (Е621), регулятор кислотности (яблочная кислота), агент антислеживающий (Е551), краситель (экстракт паприки), антиокислитель (экстракты розмарина), экстракт специй)).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Чипсы картофельные",
+        "Сырье": "Картофельное",
+        "Формат": "Пластины",
+        "Вкус": "Сыр, Сметана",
+        "Вес": "100.0 г",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "При температуре не выше +25°С и относительной влажности воздуха 75 %",
+        "Срок хранения": "9 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +4°С до +6°С",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Используется только высококачественное сырье производства Германии, Польши, России и Беларуси, жарка продукции происходит только на подсолнечном масле. За два десятилетия благодаря постоянному совершенствованию технологии производства и широкому внедрению автоматизации, предприятие достигло высочайшего уровня качества выпускаемой продукции, что подтверждается ежегодными наградами на международных дегустационных конкурсах.",
+      "collections_line": "В подборках Формат снеков: ПластиныВкус: СметанаВид упаковки: КартоннаяВес, гр: 51 - 100Тип продукта: Чипсы картофельныеБренд: Mega ChipsКалорийность на 100 гр, ккал: 501 - 600",
+      "reviews_summary": {
+        "rating_value": 4.3,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Олег",
+          "date": "2025-08-31",
+          "text": "Очень насыщенный вкус, хоть количество товара и небольшое",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwMTY1NC9vcmlnaW5hbC8xLzIwMjItMDgtMjNUMjIlM0E0MCUzQTE0LjYzNDAwMCUyQjAwJTNBMDAvMTAxNjU0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чипсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19228892-chipsy-kartofel-nye-lay-s-sol-140-g-ea7f033",
+      "external_id": "19228892",
+      "name": "Чипсы картофельные Lay's соль 140 г",
+      "price_line": "185,00 ₽ за 140 г",
+      "composition": "картофель, растительные масла, соль",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Чипсы картофельные",
+        "Сырье": "Картофельное",
+        "Формат": "Ломтики",
+        "Вкус": "Натуральный",
+        "Вес": "140.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре не выше +25°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от 0°C до +25°C",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Lay&#39;s — чипсы, каждая пачка которых изготовлена из специально отобранного картофеля и соответствует самым высоким стандартам качества. Хрустящие золотистые чипсы Лейс С солью — это отличное сочетание натурального отборного картофеля, растительных масел и соли. Каждый день вкуснее с Lay&#39;s. 100% натуральный нарезанный картофель. Качественные ингредиенты. В составе картофель, растительные масла и соли.",
+      "collections_line": "В подборках Вкус: НатуральныйБренд: Lay'sВес, гр: 101 - 200Формат снеков: ЛомтикиТип продукта: Чипсы картофельныеВид упаковки: ПакетКалорийность на 100 гр, ккал: 501 - 600",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5MjI4ODkyL29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDA4JTNBNDMlM0EzMS4xMDIzOTYlMkIwMCUzQTAwLzE5MjI4ODkyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чипсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/247003-chipsy-kartofel-nye-lorenz-naturals-klassicheskie-s-sol-yu-100-g-bd751ab",
+      "external_id": "247003",
+      "name": "Чипсы картофельные Lorenz Naturals Классические с солью 100 г",
+      "price_line": "139,00 ₽ за 100 г · Без глютена",
+      "composition": "Картофель, масло подсолнечное, соль, соль морская.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Чипсы картофельные",
+        "Сырье": "Картофельное",
+        "Формат": "Ломтики",
+        "Вкус": "Натуральный",
+        "Вес": "100.0 г",
+        "Вид упаковки": "Фольгированный пакет",
+        "Примечание к составу": "Может содержать молоко.",
+        "Условия хранения": "При температуре не выше +25°С и относительной влажности не более 75%",
+        "Срок хранения": "9 мес",
+        "Условия хранения 2": "После вскрытия при температуре не выше +20°С и относительной влажности не более 75%",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Классические картофельные чипсы Lorenz Naturals привлекают простым, натуральными составом и утонченным вкусом. Хрустящие, обжаренные на высокоолеиновом подсолнечном масле, ломтики картофеля, слегка приправленные солью, дарят неподдельное удовольствие! А еще чипсы картофельные Lorenz Naturals: только с натуральными ингредиентами в составе; без усилителей вкуса и аромата; изготовлены без ГМО, консервантов и не содержат глютен; обжарены на чистом подсолнечном, а не пальмовом масле. Фирменные ломтики с кожуркой: чипсы с солью Lorenz Naturals готовят по принципу «картофель в мундире», когда картофельные клубни чистят, не снимая кожуру, подчеркивая их натуральность. Чипсы Lorenz Naturals — неподдельное удовольствие!",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 501 - 600Вес, гр: 51 - 100Формат снеков: ЛомтикиБез глютена: ДаБренд: LorenzВид упаковки: Фольгированный пакетВкус: НатуральныйТип продукта: Чипсы картофельные",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NzAwMy9vcmlnaW5hbC8xLzIwMjMtMDQtMTNUMTElM0E1MSUzQTUzLjY5NjA5MSUyQjAwJTNBMDAvMjQ3MDAzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чипсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/48376746-chipsy-kartofel-nye-lay-s-maxxx-pitstsa-4-syra-100-g-b8a4a64",
+      "external_id": "48376746",
+      "name": "Чипсы картофельные Lay's Maxxx Пицца 4 сыра 100 г",
+      "price_line": "129,00 ₽ за 100 г",
+      "composition": "картофель, растительные масла, ароматизатор (вкусоароматические вещества, соль, сахар, пшеничная мука, порошок молочной сыворотки, усилители вкуса и аромата (глутамат натрия 1-замещенный, 5’-инозинат натрия 2-замещенный, 5’-гуанилат натрия 2-замещенный), регулятор кислотности (лимонная кислота), термический технологический ароматизатор, краситель (экстракт паприки))",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Чипсы картофельные",
+        "Сырье": "Картофельное",
+        "Формат": "Рифленые",
+        "Вкус": "Пицца",
+        "Вес": "100.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "при температуре не выше +25°С",
+        "Срок хранения": "5 мес"
+      },
+      "description": "Lay&#39;s - чипсы, каждая пачка которых изготовлена из специально отобранного картофеля и соответствует самым высоким стандартам качества. Хрустящие и легкие на вкус картофельные чипсы Lay&#39;s были созданы, чтобы вызвать улыбку на лице каждого человека, поэтому ими так приятно делиться с лучшими друзьями. Чипсы Lay&#39;s, несомненно, скрасят ваш день. Яркий вкус и ультрарифленая форма чипсов - беспроигрышное сочетание для перекуса. Изготовлены из специально отобранного картофеля и соответствует высоким стандартам качества. Эти хрустящие и легкие на вкус чипсы были созданы, чтобы вызвать улыбку и делиться ими с лучшими друзьями.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4Mzc2NzQ2L29yaWdpbmFsLzEvMjAyNS0wOS0yOSUyMDE1JTNBNTYlM0EwMi4zNjgwMTAlMkIwMCUzQTAwLzQ4Mzc2NzQ2XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/73404-chipsy-kartofel-nye-naturals-lorenz-parmezan-100-g",
+      "external_id": "73404",
+      "name": "Чипсы картофельные Naturals Lorenz пармезан 100 г",
+      "price_line": "139,00 ₽ за 100 г · Без глютена",
+      "composition": "картофель, масло подсолнечное, соль, ароматизатор натуральный (сыворотка молочная сухая сладкая, лактоза, соль, порошок сыра пармезан, дрожжевой экстракт)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Чипсы картофельные",
+        "Сырье": "Картофельное",
+        "Формат": "Ломтики",
+        "Вкус": "Пармезан",
+        "Вес": "100.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "может содержать продукты молока",
+        "Аннотация к содержанию углеводов": "в том числе сахар 2,3 г",
+        "Условия хранения": "при температуре от +5°С до +25°С",
+        "Срок хранения": "9 мес",
+        "Условия хранения 2": "после вскрытия при температуре не выше +20°С и относительной влажности не более 75%",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Если вы любите натуральные картофельные чипсы и благородный пикантный вкус твердых сыров, попробуйте чипсы Naturals Lorenz с пармезаном — это наслаждение вкусом для истинных гурманов. А еще чипсы картофельные Naturals Lorenz: только с натуральными ингредиентами в составе, без усилителей вкуса и аромата, изготовлены без ГМО, консервантов и не содержат глютен, обжарены на чистом подсолнечном, а не пальмовом масле. Фирменные ломтики с кожуркой: чипсы с сыром пармезан Naturals Lorenz готовят по принципу картофель в мундире, когда картофельные клубни чистят, не снимая кожуру, подчеркивая их натуральность. Чипсы Naturals Lorenz — неподдельное удовольствие.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 501 - 600Вес, гр: 51 - 100Формат снеков: ЛомтикиБез глютена: ДаБренд: NaturalsВид упаковки: ПакетВкус: ПармезанТип продукта: Чипсы картофельные",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Екатерина",
+          "date": "2024-03-06",
+          "text": "Очень вкусные, насыщенный вкус сыра, брали раньше, ароматизвтор совсем другой был. Но есть и минус, слишком жесткие.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2024-01-25",
+          "text": "Стали моим фаворитом",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2023-12-02",
+          "text": "Вкус пармезана чувствуется, но соли многовато, перебивает вкус",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzczNDA0L29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDE3JTNBMDMlM0EyMS4xOTQ0NTIlMkIwMCUzQTAwLzczNDA0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чипсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22864780-chipsy-kartofel-nye-lay-s-riflyonye-so-vkusom-papriki-140-g",
+      "external_id": "22864780",
+      "name": "Чипсы картофельные Lay's рифлёные со вкусом паприки 140 г",
+      "price_line": "185,00 ₽ за 140 г",
+      "composition": "картофель, растительные масла, комплексная пищевая добавка [соль, молотые сухари (из пшеницы), порошок перца паприки, сахар, фруктоза, порошок пахты (из молока), порошок лука, усилители вкуса и аромата (глутамат натрия 1-замещенный, 5’-рибонуклеотиды натрия 2-замещенные), вкусоароматические вещества, чесночный порошок, агент антислеживающий (диоксид кремния аморфный), краситель (экстракт паприки), порошок плодов рожкового дерева, регуляторы кислотности (лимонная кислота, яблочная кислота), коптильный ароматизатор, термический технологический ароматизатор]",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Чипсы картофельные",
+        "Сырье": "Картофельное",
+        "Формат": "Рифленые",
+        "Вкус": "Паприка",
+        "Вес": "140.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После вскрытия упаковки не хранить"
+      },
+      "description": "Lay&#39;s — чипсы, каждая пачка которых изготовлена из отборного картофеля и соответствует самым высоким стандартам качества. Насыщенный вкус паприки в сочетании с хрустящими чипсами из натурального картофеля в каждой пачке Лейс. Каждый день вкуснее с Lay&#39;s. Вкус паприки. 100% натуральный нарезанный картофель. Качественные ингредиенты.",
+      "collections_line": "В подборках Вкус: ПаприкаТип продукта: Чипсы картофельныеВид упаковки: ПакетБренд: Lay'sКалорийность на 100 гр, ккал: 501 - 600Вес, гр: 101 - 200Формат снеков: Рифленые",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Степан",
+          "date": "2024-01-24",
+          "text": "Вкусно, как всегда",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyODY0NzgwL29yaWdpbmFsLzEvMjAyNi0wNC0yOCUyMDA5JTNBMDMlM0EyNi40NDA2MTIlMkIwMCUzQTAwLzIyODY0NzgwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чипсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/247002-chipsy-kartofel-nye-naturals-lorenz-paprika-100-g",
+      "external_id": "247002",
+      "name": "Чипсы картофельные Naturals Lorenz паприка 100 г",
+      "price_line": "139,00 ₽ за 100 г · Без глютена",
+      "composition": "картофель, масло подсолнечное, соль, ароматизатор натуральный (соль морская, сыворотка молочная сухая сладкая, сахар, порошок томата, паприка, порошок луковый, имбирь, кориандр, перец белый)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Чипсы картофельные",
+        "Сырье": "Картофельное",
+        "Формат": "Ломтики",
+        "Вкус": "Паприка",
+        "Вес": "100.0 г",
+        "Вид упаковки": "Фольгированный пакет",
+        "Примечание к составу": "может содержать продукты молока",
+        "Аннотация к содержанию углеводов": "в том числе сахар 2,3 г",
+        "Условия хранения": "при температуре от +5°С до +25°С",
+        "Срок хранения": "9 мес",
+        "Условия хранения 2": "после вскрытия при температуре не выше +20°С и относительной влажности не более 75%",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Картофельные чипсы Naturals Lorenz с паприкой — это изысканное сочетание хрустящих картофельных ломтиков и нотки пряной паприки, придающей этим чипсам особенный пикантный вкус. Чипсы Naturals Lorenz с паприкой — это наслаждение вкусом для самых требовательных ценителей. А еще чипсы картофельные Naturals Lorenz: только с натуральными ингредиентами в составе; без усилителей вкуса и аромата; изготовлены без ГМО, консервантов и не содержат глютен; обжарены на чистом подсолнечном, а не пальмовом масле. Фирменные ломтики с кожуркой: чипсы с паприкой Naturals Lorenz готовят по принципу картофель в мундире, когда картофельные клубни чистят, не снимая кожуру, подчеркивая их натуральность. Чипсы Naturals Lorenz — неподдельное удовольствие!",
+      "collections_line": "В подборках Формат снеков: ЛомтикиВкус: ПаприкаТип продукта: Чипсы картофельныеБренд: NaturalsВид упаковки: Фольгированный пакетКалорийность на 100 гр, ккал: 501 - 600Вес, гр: 51 - 100Без глютена: Да",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Olga",
+          "date": "2024-04-18",
+          "text": "Вкусные. Мне нравятся",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александр",
+          "date": "2024-03-28",
+          "text": "Очень хорошие чипсы, не жеские и не стеклянные, вкус насыщенный. Ну бывает попадаются и так себе. Ну паприка зачетный вкус! Еще рекомендую с чёрным перцем - лютые!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2023-12-21",
+          "text": "положили взамен другого вкуса, но ела с удовольствием, понравились",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NzAwMi9vcmlnaW5hbC8xLzIwMjYtMDUtMDQlMjAxNiUzQTIxJTNBMzkuNDA3NjQ3JTJCMDAlM0EwMC8yNDcwMDJfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чипсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19919772-chipsy-kartofel-nye-lorenz-naturals-s-morskoy-sol-yu-i-pertsem-100-g-c5372ae",
+      "external_id": "19919772",
+      "name": "Чипсы картофельные Lorenz Naturals с морской солью и перцем 100 г",
+      "price_line": "139,00 ₽ за 110 г",
+      "composition": "картофель, масло подсолнечное, соль, ароматизатор натуральный (сыворотка молочная сухая сладкая, сухой остаток кукурузного глюкозного сиропа, соль морская, перец черный, декстроза, порошок луковый, мальтодекстрин картофельный, дрожжевой экстракт)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Чипсы картофельные",
+        "Сырье": "Картофельное",
+        "Формат": "Ломтики",
+        "Вкус": "Перец, Соль",
+        "Вес": "110.0 г",
+        "Вид упаковки": "Фольгированный пакет",
+        "Примечание к составу": "может содержать продукты молока",
+        "Аннотация к содержанию углеводов": "в том числе сахарозы 1,9 г",
+        "Условия хранения": "при температуре не выше +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "9 мес"
+      },
+      "description": "Картофельные чипсы Lorenz Naturals с морской солью и перцем — это сочетание хрустящих ломтиков чипсов, приготовленных из натурального отборного картофеля с ароматом душистого черного перца и морской соли. Перед этим изысканным вкусом Lorenz Naturals просто невозможно устоять. А еще чипсы картофельные Lorenz Naturals: — только с натуральными ингредиентами в составе; — без усилителей вкуса и аромата; — изготовлены без ГМО, консервантов и не содержат глютен; — обжарены на чистом подсолнечном, а не пальмовом масле. Фирменные ломтики с кожуркой: чипсы с солью и перцем Lorenz Naturals готовят по принципу картофель в мундире, когда картофельные клубни чистят, не снимая кожуру, подчеркивая их натуральность. Чипсы Lorenz Naturals — неподдельное удовольствие!",
+      "collections_line": "В подборках Вид упаковки: Фольгированный пакетКалорийность на 100 гр, ккал: 501 - 600Формат снеков: ЛомтикиТип продукта: Чипсы картофельныеБренд: LorenzВес, гр: 101 - 200Вкус: Соль",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Дарья",
+          "date": "2025-02-17",
+          "text": "Мои любимые",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александр",
+          "date": "2023-12-31",
+          "text": "Пожалуй лучшее чипсы с перцем. Не сильно жирные и достаточно пряные от перца и соли в меру. Не режут неба. Уже раз 5 заказываю в метро.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Екатерина",
+          "date": "2023-10-17",
+          "text": "Очень хорошие, без химозного привкуса",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5OTE5NzcyL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDExJTNBMDglM0EyNi43MDMzMTElMkIwMCUzQTAwLzE5OTE5NzcyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чипсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19670691-chipsy-kartofel-nye-lay-s-syr-140-g-1668c3c",
+      "external_id": "19670691",
+      "name": "Чипсы картофельные Lay's сыр 140 г",
+      "price_line": "185,00 ₽ за 140 г",
+      "composition": "картофель, растительные масла*, комплексная пищевая добавка [вкусоароматические вещества, порошок молочной сыворотки, соль, усилители вкуса и аромата (глутамат натрия 1-замещенный, 5’-инозинат натрия 2-замещенный, 5’-гуанилат натрия 2-замещенный), желирующий агент (хлорид калия), регуляторы кислотности (лимонная кислота, диацетат натрия), краситель (экстракт паприки)]",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Чипсы картофельные",
+        "Сырье": "Картофельное",
+        "Формат": "Ломтики",
+        "Вкус": "Сыр",
+        "Вес": "140.0 г",
+        "Вид упаковки": "Фольгированный пакет",
+        "Условия хранения": "при температуре не выше +25°C и относительной влажности воздуха не более 75 %",
+        "Срок хранения": "168 сут",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре не выше +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Lay&#39;s — чипсы, каждая пачка которых изготовлена из отборного картофеля и соответствует высоким стандартам качества. Вкус сыра в сочетании с хрустящим картофелем в каждой пачке Лейс. Каждый день вкуснее с Lay&#39;s!",
+      "collections_line": "В подборках Бренд: Lay'sВид упаковки: Фольгированный пакетВес, гр: 101 - 200Формат снеков: ЛомтикиКалорийность на 100 гр, ккал: 501 - 600Вкус: Сыр, молокоТип продукта: Чипсы картофельные",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NjcwNjkxL29yaWdpbmFsLzEvMjAyNi0wNC0zMCUyMDE1JTNBMDUlM0E0NS45NDIzNjAlMkIwMCUzQTAwLzE5NjcwNjkxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чипсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19599860-chipsy-kartofel-nye-lay-s-krab-225-g-763334a",
+      "external_id": "19599860",
+      "name": "Чипсы картофельные Lay's краб 225 г",
+      "price_line": "249,00 ₽ за 225 г",
+      "composition": "картофель, растительные масла, ароматизатор [сахар, соль, порошок молочной сыворотки, вкусоароматические вещества (содержат термический технологический ароматизатор), усилитель вкуса и аромата (глутамат натрия 1-замещенный), специи (содержат белый перец), краситель (экстракт паприки)]",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Чипсы картофельные",
+        "Сырье": "Картофельное",
+        "Формат": "Ломтики",
+        "Вкус": "Краб",
+        "Вес": "225.0 г",
+        "Вид упаковки": "Фольгированный пакет",
+        "Условия хранения": "При температуре не выше +23°C",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Lay&#39;s — чипсы, каждая пачка которых изготовлена из специально отобранного картофеля и соответствует самым высоким стандартам качества. Яркий вкус краба в сочетании с хрустящими чипсами Лейс из натурального, отборного картофеля внутри каждой пачки. Кино вкуснее с Lay&#39;s!",
+      "collections_line": "В подборках Бренд: Lay'sВид упаковки: Фольгированный пакетКалорийность на 100 гр, ккал: 501 - 600Вес, гр: 201 - 300Вкус: КрабТип продукта: Чипсы картофельныеФормат снеков: Ломтики",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Светлана",
+          "date": "2024-10-27",
+          "text": "Самые вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Валерий",
+          "date": "2023-04-27",
+          "text": "Я попробовал крабовые чипсы этого производителя и был удивлен, насколько они вкусные. Они обладают нежным и ароматным вкусом краба, который прекрасно дополняется хрустящими чипсами. Этот продукт идеально подходит в качестве закуски к любым напиткам и станет отличным дополнением к вечеринке. Они также являются низкокалорийной закуской, что делает их великолепным выбором для тех, кто следит за своей фигурой. Я рекомендую этот продукт всем, кто ищет вкусную и легкую закуску.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NTk5ODYwL29yaWdpbmFsLzEvMjAyNi0wNC0yNCUyMDExJTNBMDklM0E0OS40ODc4MDMlMkIwMCUzQTAwLzE5NTk5ODYwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чипсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/74817-chipsy-kartofel-nye-hrustyaschiy-kartofel-smetana-i-luk-160-g-81fd7b4",
+      "external_id": "74817",
+      "name": "Чипсы картофельные Хрустящий картофель сметана и лук 160 г",
+      "price_line": "145,00 ₽ за 160 г",
+      "composition": "Мука пшеничная, масло растительное (содержит антиокислитель: Е319), крахмал картофельный, крахмал пшеничный, картофельные хлопья (картофель свежий, эмульгатор: моно- и диглицериды жирных кислот; стабилизатор Е450 (i); регулятор кислотности: лимонная кислота; антиокислитель (Е304), краситель: куркумин); ароматизатор (глюкоза, соль, мальтодекстрин, усилители вкуса и аромата (Е621, Е627, Е631), лук порошок, сырный порошок, регуляторы кислотности (молочная кислота, лактат кальция, лимонная кислота), жир растительный, натуральные вкусоароматические вещества, вкусоароматические вещества, красители (экстракт паприки, куркумин), агент антислеживающий (Е551)); мука кукурузная, соль, луковый порошок, куркума порошок.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Чипсы картофельные",
+        "Сырье": "Картофельное",
+        "Формат": "Ломтики",
+        "Вкус": "Лук, Сметана",
+        "Вес": "160.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше +25°С и относительной влажности воздуха не более 75%, не подвергать воздействию прямых солнечных лучей",
+        "Срок хранения": "9 мес"
+      },
+      "description": "Чипсы картофельные натуральные Хрустящий картофель в ломтиках.",
+      "collections_line": "В подборках Вид упаковки: ПакетКалорийность на 100 гр, ккал: 501 - 600Вкус: СметанаТип продукта: Чипсы картофельныеВес, гр: 101 - 200Формат снеков: ЛомтикиБренд: Хрустящий картофель",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Надежда",
+          "date": "2023-12-23",
+          "text": "Немного странные ароматизаторы/специи использованы. Как будто бы старые...",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дарья",
+          "date": "2023-03-19",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2022-09-30",
+          "text": "Хорошие чипсы, всегда беру этой фирмы.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzc0ODE3L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTM1JTNBMzkuODA4NDIzJTJCMDAlM0EwMC83NDgxN18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чипсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/34381-chipsy-kartofel-nye-lay-s-smetana-i-zelen-225-g-b4ded3c",
+      "external_id": "34381",
+      "name": "Чипсы картофельные Lay's сметана и зелень 225 г",
+      "price_line": "249,00 ₽ за 225 г",
+      "composition": "картофель, растительное масло, ароматизатор [соль, вкусоароматические вещества (луковый порошок, листья петрушки, чесночный порошок, сырный порошок, сметанный порошок), сухая молочная сыворотка, сахароза, усилитель вкуса и аромата (глутамат натрия 1-замещенный)]",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Чипсы картофельные",
+        "Сырье": "Картофельное",
+        "Формат": "Ломтики",
+        "Вкус": "Зелень, Сметана",
+        "Вес": "225.0 г",
+        "Вид упаковки": "Фольгированный пакет",
+        "Примечание к составу": "продукт может содержать незначительное количество глютена, сои, порошков рыбы, морепродуктов, ракообразных, горчицы",
+        "Условия хранения": "При температуре не выше +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "5 мес",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре не выше +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Lay&#39;s — чипсы, каждая пачка которых изготовлена из специально отобранного картофеля и соответствует самым высоким стандартам качества. Сливочный вкус сметаны и ароматной зелени в сочетании с хрустящими чипсами из натурального картофеля. Кино вкуснее с Lay&#39;s!&#34;",
+      "collections_line": "В подборках Вес, гр: 201 - 300Формат снеков: ЛомтикиТип продукта: Чипсы картофельныеВид упаковки: Фольгированный пакетКалорийность на 100 гр, ккал: 501 - 600Вкус: СметанаБренд: Lay's",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0MzgxL29yaWdpbmFsLzEvMjAyNi0wNC0yMyUyMDA4JTNBMDclM0E1MS4wODU2ODAlMkIwMCUzQTAwLzM0MzgxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чипсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15714950-chipsy-kartofel-nye-lay-s-kurinye-krylyshki-barbekyu-100-g-573ef70",
+      "external_id": "15714950",
+      "name": "Чипсы картофельные Lay's Куриные крылышки барбекю 100 г",
+      "price_line": "129,00 ₽ за 100 г",
+      "composition": "Картофель, растительное масло, идентичный натуральному ароматизатор (пшеничная мука, усилитель вкуса и аромата (E621), гидролизированный соевый белок, соевое масло, краситель (E160c), натуральные и идентичные натуральные вкусоароматические вещества), мясной порошок, соль.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Чипсы картофельные",
+        "Сырье": "Картофельное",
+        "Формат": "Рифленые",
+        "Вкус": "Курица, Барбекю",
+        "Вес": "100.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +10°С до +20°С",
+        "Срок хранения": "5 мес"
+      },
+      "description": "Lay&#39;s — это превосходное качество продукции и забота о потребителях. Ведь для приготовления картофельных чипсов мы используем лучшие ингредиенты: российский картофель, выращенный по высоким стандартам PepsiCo, натуральные растительные масла и ароматные приправы.",
+      "collections_line": "В подборках Формат снеков: РифленыеВкус: БарбекюТип продукта: Чипсы картофельныеБренд: Lay'sВид упаковки: ПакетКалорийность на 100 гр, ккал: 501 - 600Вес, гр: 51 - 100",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NzE0OTUwL29yaWdpbmFsLzEvMjAyNS0xMi0xMSUyMDE3JTNBMTclM0EyNC44MTYwOTIlMkIwMCUzQTAwLzE1NzE0OTUwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чипсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/17282216-chipsy-kartofel-nye-naturals-lorenz-chesnok-zelen-100-g",
+      "external_id": "17282216",
+      "name": "Чипсы картофельные Naturals Lorenz чеснок-зелень 100 г",
+      "price_line": "139,00 ₽ за 100 г · Без глютена",
+      "composition": "картофель, масло подсолнечное, соль, ароматизатор натуральный (порошок чесночный, соль морская, порошок луковый, регулятор кислотности: орто-Фосфат кальция 3-замещенный; декстроза, петрушка, молоко и продукты его переработки (включая лактозу), дрожжи)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Чипсы картофельные",
+        "Сырье": "Картофельное",
+        "Формат": "Ломтики",
+        "Вкус": "Чеснок, Зелень",
+        "Вес": "100.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "продукт может содержать следы молока и продукты его переработки (в том числе лактозу)",
+        "Условия хранения": "при температуре от +5°С до +25°С",
+        "Срок хранения": "9 мес"
+      },
+      "description": "Картофельные чипсы Naturals Lorenz с чесноком и зеленью сочетают в себе пряную чесночную нотку и вкус ароматных трав — такое аппетитное сочетание вряд ли оставит вас равнодушным! А еще чипсы картофельные Naturals Lorenz: только с натуральными ингредиентами в составе, без усилителей вкуса и аромата, изготовлены без ГМО, консервантов и не содержат глютен, обжарены на чистом подсолнечном, а не пальмовом масле. Фирменные ломтики с кожуркой: чипсы Naturals Lorenz готовят по принципу картофель в мундире, когда картофельные клубни чистят, не снимая кожуру, подчеркивая их натуральность. Чипсы Naturals Lorenz — неподдельное удовольствие!",
+      "collections_line": "В подборках Вес, гр: 51 - 100Вкус: ЗеленьТип продукта: Чипсы картофельныеБез глютена: ДаВид упаковки: ПакетКалорийность на 100 гр, ккал: 501 - 600Формат снеков: ЛомтикиБренд: Naturals",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Марк",
+          "date": "2024-05-04",
+          "text": "Крутые чипсы, реальный чесночок с зеленушкой! Чуствуется натуральность в сравнении с конкурентами !",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Максим",
+          "date": "2023-10-22",
+          "text": "Самые вкусные чипсы, которые когда либо пробовал. Не жирные, ненавязчивые, приятные.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3MjgyMjE2L29yaWdpbmFsLzEvMjAyNC0wOS0xMiUyMDEzJTNBNDglM0E0Ni41MDUyNzQlMkIwMCUzQTAwLzE3MjgyMjE2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чипсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/74797-chipsy-kartofel-nye-hrustyaschiy-kartofel-smetana-i-luk-70-g-03cd08d",
+      "external_id": "74797",
+      "name": "Чипсы картофельные Хрустящий картофель сметана и лук 70 г",
+      "price_line": "65,90 ₽ за 70 г",
+      "composition": "Картофель свежий продовольственный, масло подсолнечное рафинированное дезодорированное, ароматизатор \"Лук со сметаной\" (сыворотка молочная сухая, лук порошок, соль, сахар, усилитель вкуса и аромата (Е621), зелень сушеная, натуральные вкусоароматические вещества, вкусоароматические вещества, регулятор кислотности: молочная кислота, лактат кальция, жир растительный, специи, краситель экстракт паприки (Е160с), агент антислеживающий (Е341)).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Чипсы картофельные",
+        "Сырье": "Картофельное",
+        "Формат": "Ломтики",
+        "Вкус": "Лук, Сметана",
+        "Вес": "70.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше +25°С и относительной влажности воздуха не более 75%, не подвергать воздействию прямых солнечных лучей",
+        "Срок хранения": "9 мес"
+      },
+      "description": "Чипсы картофельные натуральные Хрустящий картофель в ломтиках.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzc0Nzk3L29yaWdpbmFsLzEvMjAyNC0wMS0xMFQxNSUzQTQxJTNBMzMuODMxNDk5JTJCMDAlM0EwMC83NDc5N18xLmpwZw=="
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/74793-chipsy-kartofel-nye-hrustyaschiy-kartofel-syr-160-g-e26aef0",
+      "external_id": "74793",
+      "name": "Чипсы картофельные Хрустящий картофель сыр 160 г",
+      "price_line": "145,00 ₽ за 160 г",
+      "composition": "Картофель свежий продовольственный, масло подсолнечное рафинированное дезодорированное, ароматизатор Лук со сметаной (сыворотка молочная сухая, лук порошок, соль, сахар, усилитель вкуса и аромата (Е621), зелень сушеная, натуральные вкусоароматические вещества, вкусоароматические вещества, регуляторы кислотности: молочная кислота, лактат кальция, винная кислота; жир растительный, специи, краситель: экстракт паприки, агент антислеживающий (Е341)).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Чипсы картофельные",
+        "Сырье": "Картофельное",
+        "Формат": "Ломтики",
+        "Вкус": "Сыр",
+        "Вес": "160.0 г",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше +25°С и относительной влажности воздуха не более 75%, не подвергать воздействию прямых солнечных лучей",
+        "Срок хранения": "9 мес"
+      },
+      "description": "Чипсы картофельные натуральные Хрустящий картофель в ломтиках со вкусом сыра.",
+      "collections_line": "В подборках Вид упаковки: ПакетКалорийность на 100 гр, ккал: 501 - 600Вес, гр: 101 - 200Формат снеков: ЛомтикиВкус: Сыр, молокоБренд: Хрустящий картофельТип продукта: Чипсы картофельные",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Дмитрий",
+          "date": "2025-12-14",
+          "text": "Вкусные👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Надежда",
+          "date": "2023-12-23",
+          "text": "Не хуже самых популяризованных брендов. Свежие.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Сергей",
+          "date": "2023-01-30",
+          "text": "Мне лучше, чем лейс",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzc0NzkzL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTM1JTNBMzguNDc1NDAwJTJCMDAlM0EwMC83NDc5M18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Чипсы, снеки, сухофрукты",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Чипсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

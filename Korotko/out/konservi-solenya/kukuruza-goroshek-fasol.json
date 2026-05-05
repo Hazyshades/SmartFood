@@ -1,0 +1,1974 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/kukuruza-goroshek-fasol",
+    "fetched_at": "2026-05-04T19:44:32.313788+00:00"
+  },
+  "section": {
+    "slug": "konservi-solenya",
+    "name": "Консервы, соленья, варенье"
+  },
+  "category": {
+    "slug": "kukuruza-goroshek-fasol",
+    "name": "Кукуруза, горошек, фасоль",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Консервы, соленья, варенье",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Подарочные корзины",
+      "Кукуруза, горошек, фасоль"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/17062287-kukuruza-globus-sladkaya-v-zernah-425-g-605ef5c",
+      "external_id": "17062287",
+      "name": "Кукуруза Globus сладкая в зернах 425 г",
+      "price_text": "Цена без скидки за 1 шт.146,00 ₽Цена со скидкой за 1 шт.109,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.109,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3MDYyMjg3L29yaWdpbmFsLzEvMjAyNS0wOS0zMCUyMDA5JTNBMTElM0E0OS4xMzcxNTclMkIwMCUzQTAwLzE3MDYyMjg3XzEuanBn.avif",
+      "card_text": "4,7\n4\nСкидка\n-25%\nКукуруза Globus сладкая в зернах 425 г\n425 г\nЦена без скидки за 1 шт.\n146,00 ₽\nЦена со скидкой за 1 шт.\n109,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/11749-kukuruza-bondyuel-340-g",
+      "external_id": "11749",
+      "name": "Кукуруза Бондюэль 340 г",
+      "price_text": "Цена без скидки за 1 шт.199,00 ₽Цена со скидкой за 1 шт.159,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.159,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExNzQ5L29yaWdpbmFsLzEvMjAyNS0xMi0yNiUyMDA3JTNBMjklM0EzNy4zMzI1ODclMkIwMCUzQTAwLzExNzQ5XzEuanBn.avif",
+      "card_text": "4,7\n3\nСкидка\n-20%\nКукуруза Бондюэль 340 г\n340 г\nЦена без скидки за 1 шт.\n199,00 ₽\nЦена со скидкой за 1 шт.\n159,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/846056-goroshek-globus-zelenyy-konservirovannyy-400-g-a91ae1d",
+      "external_id": "846056",
+      "name": "Горошек Globus зеленый консервированный 400 г",
+      "price_text": "Цена без скидки за 1 шт.146,00 ₽Цена со скидкой за 1 шт.109,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.109,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg0NjA1Ni9vcmlnaW5hbC8xLzIwMjItMDgtMjJUMTglM0EwMiUzQTM2LjcxNTAwMCUyQjAwJTNBMDAvODQ2MDU2XzEuanBn.avif",
+      "card_text": "мало оценок\n1\nСкидка\n-25%\nГорошек Globus зеленый консервированный 400 г\n400 г\nЦена без скидки за 1 шт.\n146,00 ₽\nЦена со скидкой за 1 шт.\n109,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/11753-fasol-bondyuel-belaya-v-tomatnom-souse-400-g-00b3dba",
+      "external_id": "11753",
+      "name": "Фасоль Бондюэль белая в томатном соусе 400 г",
+      "price_text": "Цена за 1 шт.177,00 ₽",
+      "old_price_text": "Цена за 1 шт.177,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExNzUzL29yaWdpbmFsLzEvMjAyNi0wMS0yMSUyMDEyJTNBMTAlM0ExNS4wNjQyMTElMkIwMCUzQTAwLzExNzUzXzEuanBn.avif",
+      "card_text": "4,7\n10\nФасоль Бондюэль белая в томатном соусе 400 г\n400 г\nЦена за 1 шт.\n177,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/135012-fasol-aro-belaya-natural-naya-420-g-179b2e1",
+      "external_id": "135012",
+      "name": "Фасоль Aro белая натуральная 420 г",
+      "price_text": "Цена за 1 шт.85,90 ₽",
+      "old_price_text": "Цена за 1 шт.85,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNTAxMi9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTA5JTNBMjAuMTE5MjgxJTJCMDAlM0EwMC8xMzUwMTJfMS5qcGc=.avif",
+      "card_text": "4,6\n12\nФасоль Aro белая натуральная 420 г\n420 г\nЦена за 1 шт.\n85,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/11752-fasol-bondyuel-krasnaya-400-g-44d4435",
+      "external_id": "11752",
+      "name": "Фасоль Бондюэль красная 400 г",
+      "price_text": "Цена за 1 шт.179,00 ₽",
+      "old_price_text": "Цена за 1 шт.179,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExNzUyL29yaWdpbmFsLzEvMjAyNS0xMi0yNiUyMDA3JTNBMjklM0EzMi4wMDgwMDklMkIwMCUzQTAwLzExNzUyXzEuanBn.avif",
+      "card_text": "4,8\n6\nФасоль Бондюэль красная 400 г\n400 г\nЦена за 1 шт.\n179,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/23120942-goroshek-bondyuel-nezhnyy-200-g",
+      "external_id": "23120942",
+      "name": "Горошек Бондюэль Нежный 200 г",
+      "price_text": "Цена за 1 шт.128,00 ₽",
+      "old_price_text": "Цена за 1 шт.128,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzMTIwOTQyL29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDE2JTNBMzAlM0E1OS4wODY4NTQlMkIwMCUzQTAwLzIzMTIwOTQyXzEuanBn.avif",
+      "card_text": "5\n4\nГорошек Бондюэль Нежный 200 г\n200 г\nЦена за 1 шт.\n128,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20715676-fasol-bondyuel-pechyonaya-so-sladkim-pertsem-360-g",
+      "external_id": "20715676",
+      "name": "Фасоль Бондюэль печёная со сладким перцем 360 г",
+      "price_text": "Цена без скидки за 1 шт.231,00 ₽Цена со скидкой за 1 шт.176,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.176,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNzE1Njc2L29yaWdpbmFsLzEvMjAyNS0xMi0yNiUyMDA3JTNBMjklM0E0Ny44MTU3MDElMkIwMCUzQTAwLzIwNzE1Njc2XzEuanBn.avif",
+      "card_text": "5\n4\nСкидка\n-24%\nФасоль Бондюэль печёная со сладким перцем 360 г\n360 г\nЦена без скидки за 1 шт.\n231,00 ₽\nЦена со скидкой за 1 шт.\n176,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/92955-kukuruza-bondyuel-molodaya-170-g",
+      "external_id": "92955",
+      "name": "Кукуруза Бондюэль молодая 170 г",
+      "price_text": "Цена за 1 шт.139,00 ₽",
+      "old_price_text": "Цена за 1 шт.139,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzkyOTU1L29yaWdpbmFsLzEvMjAyNi0wMy0yNSUyMDE0JTNBMTMlM0E0Ni42ODU5OTElMkIwMCUzQTAwLzkyOTU1XzEuanBn.avif",
+      "card_text": "4,5\n9\nКукуруза Бондюэль молодая 170 г\n170 г\nЦена за 1 шт.\n139,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/167559-kukuruza-heinz-saharnaya-konservirovannaya-340-g-2fc79a6",
+      "external_id": "167559",
+      "name": "Кукуруза Heinz сахарная консервированная 340 г",
+      "price_text": "Цена за 1 шт.143,00 ₽",
+      "old_price_text": "Цена за 1 шт.143,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NzU1OS9vcmlnaW5hbC8xLzIwMjYtMDQtMDglMjAwOSUzQTUxJTNBNTkuODAwODI3JTJCMDAlM0EwMC8xNjc1NTlfMS5qcGc=.avif",
+      "card_text": "4,1\n30\nКукуруза Heinz сахарная консервированная 340 г\n340 г\nЦена за 1 шт.\n143,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16563951-goroshek-heinz-zelyonyy-400-g-fb714d1",
+      "external_id": "16563951",
+      "name": "Горошек Heinz зелёный 400 г",
+      "price_text": "Цена за 1 шт.143,00 ₽",
+      "old_price_text": "Цена за 1 шт.143,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTYzOTUxL29yaWdpbmFsLzEvMjAyNi0wNC0wOCUyMDA5JTNBNTElM0E0OS4zODU1MTIlMkIwMCUzQTAwLzE2NTYzOTUxXzEuanBn.avif",
+      "card_text": "5\n19\nГорошек Heinz зелёный 400 г\n400 г\nЦена за 1 шт.\n143,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/129759-fasol-aro-krasnaya-v-tomatnom-souse-425-g-8c2e7d9",
+      "external_id": "129759",
+      "name": "Фасоль Aro красная в томатном соусе 425 г",
+      "price_text": "Цена за 1 шт.72,90 ₽",
+      "old_price_text": "Цена за 1 шт.72,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyOTc1OS9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTA5JTNBNTYuODg4NDk1JTJCMDAlM0EwMC8xMjk3NTlfMS5qcGc=.avif",
+      "card_text": "мало оценок\n1\nФасоль Aro красная в томатном соусе 425 г\n425 г\nЦена за 1 шт.\n72,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/133926-fasol-aro-krasnaya-natural-naya-400-g-441d0b4",
+      "external_id": "133926",
+      "name": "Фасоль Aro красная натуральная 400 г",
+      "price_text": "Цена за 1 шт.85,90 ₽",
+      "old_price_text": "Цена за 1 шт.85,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzMzkyNi9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTA3JTNBNDQuOTY3NTEwJTJCMDAlM0EwMC8xMzM5MjZfMS5qcGc=.avif",
+      "card_text": "3,8\n13\nФасоль Aro красная натуральная 400 г\n400 г\nЦена за 1 шт.\n85,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1461489-goroshek-bondyuel-molodoy-konservirovannyy-200-g",
+      "external_id": "1461489",
+      "name": "Горошек Бондюэль молодой консервированный 200 г",
+      "price_text": "Цена за 1 шт.139,00 ₽",
+      "old_price_text": "Цена за 1 шт.139,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0NjE0ODkvb3JpZ2luYWwvMS8yMDI1LTEyLTI1JTIwMTklM0EyMSUzQTM3LjI2NTE5NyUyQjAwJTNBMDAvMTQ2MTQ4OV8xLmpwZw==.avif",
+      "card_text": "4,4\n5\nГорошек Бондюэль молодой консервированный 200 г\n200 г\nЦена за 1 шт.\n139,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/129758-fasol-aro-belaya-v-tomatnom-souse-425-g-fc5a5bf",
+      "external_id": "129758",
+      "name": "Фасоль Aro белая в томатном соусе 425 г",
+      "price_text": "Цена за 1 шт.72,90 ₽",
+      "old_price_text": "Цена за 1 шт.72,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyOTc1OC9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTA2JTNBMjkuMDQxMDI5JTJCMDAlM0EwMC8xMjk3NThfMS5qcGc=.avif",
+      "card_text": "4,5\n4\nФасоль Aro белая в томатном соусе 425 г\n425 г\nЦена за 1 шт.\n72,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24924702-kukuruza-bondyuel-sladkaya-170-g-c5b690d",
+      "external_id": "24924702",
+      "name": "Кукуруза Бондюэль сладкая 170 г",
+      "price_text": "Цена за 1 шт.132,00 ₽",
+      "old_price_text": "Цена за 1 шт.132,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0OTI0NzAyL29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDE2JTNBMzElM0ExNS4xNzk5ODElMkIwMCUzQTAwLzI0OTI0NzAyXzEuanBn.avif",
+      "card_text": "3,6\n3\nКукуруза Бондюэль сладкая 170 г\n170 г\nЦена за 1 шт.\n132,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/23207061-fasol-krasnaya-bondyuel-350-g",
+      "external_id": "23207061",
+      "name": "Фасоль красная Бондюэль 350 г",
+      "price_text": "Цена без скидки за 1 шт.204,00 ₽Цена со скидкой за 1 шт.159,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.159,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzMjA3MDYxL29yaWdpbmFsLzEvMjAyNS0wNy0xNSUyMDEwJTNBNDUlM0EwMS4wMTYyNDIlMkIwMCUzQTAwLzIzMjA3MDYxXzEuanBn.jpg",
+      "card_text": "5\n3\nСкидка\n-22%\nФасоль красная Бондюэль 350 г\n350 г\nЦена без скидки за 1 шт.\n204,00 ₽\nЦена со скидкой за 1 шт.\n159,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/33411038-goroshek-bondyuel-zelyonyy-400-g",
+      "external_id": "33411038",
+      "name": "Горошек Бондюэль зелёный 400 г",
+      "price_text": "Цена без скидки за 1 шт.194,00 ₽Цена со скидкой за 1 шт.159,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.159,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzNDExMDM4L29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDE2JTNBMzMlM0ExMi4xNTMzMjAlMkIwMCUzQTAwLzMzNDExMDM4XzEuanBn.jpg",
+      "card_text": "мало оценок\nСкидка\n-18%\nГорошек Бондюэль зелёный 400 г\n400 г\nЦена без скидки за 1 шт.\n194,00 ₽\nЦена со скидкой за 1 шт.\n159,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/18269491-goroshek-zelenyy-aro-salatnyy-sterilizovannyy-400-g-ddfeb0d",
+      "external_id": "18269491",
+      "name": "Горошек зеленый Aro салатный стерилизованный 400 г",
+      "price_text": "Цена за 1 шт.47,90 ₽",
+      "old_price_text": "Цена за 1 шт.47,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4MjY5NDkxL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0E1Ny4yOTMwNTglMkIwMCUzQTAwLzE4MjY5NDkxXzEuanBn.jpg",
+      "card_text": "2,3\n39\nГорошек зеленый Aro салатный стерилизованный 400 г\n400 г\nЦена за 1 шт.\n47,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/28459723-kukuruza-aro-sterilizovannaya-400-g-4bb1907",
+      "external_id": "28459723",
+      "name": "Кукуруза Aro стерилизованная 400 г",
+      "price_text": "Цена за 1 шт.85,90 ₽",
+      "old_price_text": "Цена за 1 шт.85,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4NDU5NzIzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTMlM0ExOC4yOTgwOTQlMkIwMCUzQTAwLzI4NDU5NzIzXzEuanBn.jpg",
+      "card_text": "Кукуруза Aro стерилизованная 400 г\n400 г\nЦена за 1 шт.\n85,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/49089799-adzhapsandali-ecofood-350-g",
+      "external_id": "49089799",
+      "name": "Аджапсандали Ecofood 350 г",
+      "price_text": "Цена без скидки за 1 шт.188,00 ₽Цена со скидкой за 1 шт.169,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.169,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ5MDg5Nzk5L29yaWdpbmFsLzEvMjAyNS0xMS0xOSUyMDE0JTNBMDElM0ExNS4xMTA4NzglMkIwMCUzQTAwLzQ5MDg5Nzk5XzEuanBn.jpg",
+      "card_text": "мало оценок\n2\nСкидка\n-10%\nАджапсандали Ecofood 350 г\n350 г\nЦена без скидки за 1 шт.\n188,00 ₽\nЦена со скидкой за 1 шт.\n169,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/11730-goroshek-bondyuel-nezhnyy-konservirovannyy-530-g",
+      "external_id": "11730",
+      "name": "Горошек Бондюэль Нежный консервированный 530 г",
+      "price_text": "Цена без скидки за 1 шт.339,00 ₽Цена со скидкой за 1 шт.169,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.169,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExNzMwL29yaWdpbmFsLzEvMjAyNS0wNS0xNiUyMDE0JTNBNTIlM0EyMS43MDA0NzIlMkIwMCUzQTAwLzExNzMwXzEuanBn.jpg",
+      "card_text": "4,2\n8\nСкидка\n-50%\nГорошек Бондюэль Нежный консервированный 530 г\n530 г\nЦена без скидки за 1 шт.\n339,00 ₽\nЦена со скидкой за 1 шт.\n169,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/17062287-kukuruza-globus-sladkaya-v-zernah-425-g-605ef5c",
+      "external_id": "17062287",
+      "name": "Кукуруза Globus сладкая в зернах 425 г",
+      "price_line": "109,00 ₽ за 425 г",
+      "composition": "Сладкая кукуруза в зернах, вода питьевая, соль поваренная пищевая, сахар-песок.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Разновидность": "Жёлтый",
+        "Вид овощей": "Кукуруза",
+        "Вес": "425.0 г",
+        "Заливка": "Вода",
+        "Форма выпуска": "Целые",
+        "Способ обработки": "Вареные",
+        "Способ консервации": "Стерилизованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре 0°C до +20°C",
+        "Срок хранения": "4 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: До 99Вид упаковки: Металлическая банкаВес, гр: 401 - 500Заливка: ВодаВид овощей: КукурузаБренд: Globus",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2026-03-15",
+          "text": "В самом низу были плохие зёрнышки, темно жёлтые",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Максим",
+          "date": "2026-01-09",
+          "text": "Сладкая, вкусная.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Милана",
+          "date": "2025-12-31",
+          "text": "Вкусная кукуруза, есть встроенная открывалка",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3MDYyMjg3L29yaWdpbmFsLzEvMjAyNS0wOS0zMCUyMDA5JTNBMTElM0E0OS4xMzcxNTclMkIwMCUzQTAwLzE3MDYyMjg3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Кукуруза, горошек, фасоль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/11749-kukuruza-bondyuel-340-g",
+      "external_id": "11749",
+      "name": "Кукуруза Бондюэль 340 г",
+      "price_line": "159,00 ₽ за 340 г",
+      "composition": "Кукуруза в зернах, вода питьевая, сахар, соль.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Разновидность": "Сладкая",
+        "Вид овощей": "Кукуруза",
+        "Вес": "340.0 г",
+        "Заливка": "Вода",
+        "Форма выпуска": "Целые",
+        "Способ обработки": "Без обработки",
+        "Способ консервации": "Стерилизованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от 0°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "4 г"
+      },
+      "description": "Тот самый чудесный вкус, которые многие помнят с детства! Сладкая кукуруза тщательно отбирается, прежде чем попасть в банку, процесс от сбора с грядки до упаковки проходит всего за 4 часа, поэтому на вашем столе всегда самые отборные, сочные и золотистые зерна. Создавайте классические, традиционные блюда с сочной и универсальной кукурузой от Бондюэль.",
+      "collections_line": "В подборках Бренд: БондюэльВид упаковки: Металлическая банкаВес, гр: 301 - 400Заливка: ВодаВид овощей: КукурузаКалорийность на 100 гр, ккал: До 99",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Евгения",
+          "date": "2023-03-21",
+          "text": "Раньше была вкуснейшая кукуруза! Испортилась. Ужасная.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2022-12-25",
+          "text": "Какие бы фирмы другие не брала, эта кукуруза на много вкуснее, цена конечно оставляет желать лучшего.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2022-11-14",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExNzQ5L29yaWdpbmFsLzEvMjAyNS0xMi0yNiUyMDA3JTNBMjklM0EzNy4zMzI1ODclMkIwMCUzQTAwLzExNzQ5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Кукуруза, горошек, фасоль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/846056-goroshek-globus-zelenyy-konservirovannyy-400-g-a91ae1d",
+      "external_id": "846056",
+      "name": "Горошек Globus зеленый консервированный 400 г",
+      "price_line": "109,00 ₽ за 400 г",
+      "composition": "Зеленый горошек, соль, сахар, вода питьевая.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Вид овощей": "Горох",
+        "Разновидность": "Зелёный",
+        "Вес": "400.0 г",
+        "Заливка": "Вода",
+        "Форма выпуска": "Целые",
+        "Способ обработки": "Без обработки",
+        "Способ консервации": "Стерилизованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: До 99Вес, гр: 301 - 400Вид овощей: ГорохБренд: GlobusЗаливка: ВодаВид упаковки: Металлическая банка",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2025-12-10",
+          "text": "Натуральный состав, отличное качество, замечательный вкус, удобная упаковка, приемлемая цена,",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg0NjA1Ni9vcmlnaW5hbC8xLzIwMjItMDgtMjJUMTglM0EwMiUzQTM2LjcxNTAwMCUyQjAwJTNBMDAvODQ2MDU2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Кукуруза, горошек, фасоль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/11753-fasol-bondyuel-belaya-v-tomatnom-souse-400-g-00b3dba",
+      "external_id": "11753",
+      "name": "Фасоль Бондюэль белая в томатном соусе 400 г",
+      "price_line": "134,99 ₽ за 400 г",
+      "composition": "фасоль белая, вода питьевая, сахар, томатная паста, загуститель: модифицированный крахмал, соль, уплотнитель: хлорид кальция",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Разновидность": "Белая",
+        "Вид овощей": "Фасоль",
+        "Вес": "400.0 г",
+        "Заливка": "Соус",
+        "Форма выпуска": "Целые",
+        "Способ обработки": "Без обработки",
+        "Способ консервации": "Стерилизованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "при температуре от 0 °С до 25 °С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "4 г"
+      },
+      "description": "Белая фасоль в томатном соусе уже готова к подаче, достаточно лишь открыть банку! Легкий томатный соус удачно подчеркивает и обогащает вкус белой фасоли. Подавайте как самостоятельное блюдо или в виде гарнира. А если ее добавить к яичнице и бекону, то получится традиционный английский завтрак — сытный и полезный, дающий организму необходимые белки, углеводы, клетчатку и железо.",
+      "collections_line": "В подборках Бренд: БондюэльКалорийность на 100 гр, ккал: До 99Вид упаковки: Металлическая банкаВес, гр: 301 - 400Заливка: СоусВид овощей: Фасоль",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2026-01-13",
+          "text": "отличный товар- сбалансированный вкус томатной пасты",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2025-10-01",
+          "text": "Отличная фасоль в чуть остром томатном соусе. Придаёт пикантность рису, грече, макаронам.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-07-27",
+          "text": "Соус слишком кислый и сладкий, сама фасоль вкусная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExNzUzL29yaWdpbmFsLzEvMjAyNi0wMS0yMSUyMDEyJTNBMTAlM0ExNS4wNjQyMTElMkIwMCUzQTAwLzExNzUzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Кукуруза, горошек, фасоль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/135012-fasol-aro-belaya-natural-naya-420-g-179b2e1",
+      "external_id": "135012",
+      "name": "Фасоль Aro белая натуральная 420 г",
+      "price_line": "78,90 ₽ за 420 г",
+      "composition": "Фасоль, вода, сахар, соль.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Разновидность": "Белая",
+        "Вид овощей": "Фасоль",
+        "Вес": "420.0 г",
+        "Заливка": "В собственном соку",
+        "Форма выпуска": "Целые",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "при температуре от 0°С до +25°С",
+        "Срок хранения": "2 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от 0°С до +6°C",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Фасоль белая станет незаменимым ингредиентом для сложных гарниров, салатов и супов. Она отлично подойдет для приготовления постных блюд. Фасоль производят только из натуральных ингредиентов с использованием современных технологий.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: До 99Вес, гр: 401 - 500Вид овощей: ФасольБренд: AROВид упаковки: Металлическая банкаЗаливка: В собственном соку",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 12,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Анна",
+          "date": "2024-12-21",
+          "text": "Крупная, вкусная, и для супа, и для салата.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2024-05-08",
+          "text": "Вкусная фасоль. Хорошо, что без томатного соуса, т.к. не все его любят, да и по вкусу разнится от производителя к производителю.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-04-01",
+          "text": "Хорошая, вкусная, недорогая фасоль.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNTAxMi9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTA5JTNBMjAuMTE5MjgxJTJCMDAlM0EwMC8xMzUwMTJfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Кукуруза, горошек, фасоль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/11752-fasol-bondyuel-krasnaya-400-g-44d4435",
+      "external_id": "11752",
+      "name": null,
+      "price_line": null,
+      "composition": null,
+      "general_info": {},
+      "description": null,
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-210-210/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExNzUyL29yaWdpbmFsLzEvMjAyNS0xMi0yNiUyMDA3JTNBMjklM0EzMi4wMDgwMDklMkIwMCUzQTAwLzExNzUyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Кукуруза, горошек, фасоль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/23120942-goroshek-bondyuel-nezhnyy-200-g",
+      "external_id": "23120942",
+      "name": "Горошек Бондюэль Нежный 200 г",
+      "price_line": "133,00 ₽ за 200 г",
+      "composition": "зеленый горошек, вода питьевая, сахар, соль",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Вид овощей": "Горошек",
+        "Разновидность": "Зелёный",
+        "Вес": "200.0 г",
+        "Заливка": "Рассол",
+        "Форма выпуска": "Целые",
+        "Способ обработки": "Без обработки",
+        "Способ консервации": "Стерилизованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "при температуре от 0°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "4 г"
+      },
+      "description": "Тот самый чудесный вкус, которые многие помнят с детства! Нежный и сладкий зеленый горошек непревзойденного качества тщательно отбирается, прежде чем попасть в банку. У Бондюэль процесс от сбора с грядки до упаковки проходит всего за 4 часа, поэтому на вашем столе всегда самый лучший горошек мозговых сортов, в котором содержится меньше крахмала, больше витаминов и яркого вкуса. Создавайте классические, традиционные блюда с нежнейшим и универсальным горошком.",
+      "collections_line": "В подборках Заливка: РассолВид овощей: ГорошекБренд: БондюэльВид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: До 99Вес, гр: 101 - 200",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ульяна",
+          "date": "2025-11-07",
+          "text": "Фаворит из горошков на оливье).",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Вадим",
+          "date": "2025-04-14",
+          "text": "Вкусный нежный горошек.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2024-12-12",
+          "text": "Действительно нежный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzMTIwOTQyL29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDE2JTNBMzAlM0E1OS4wODY4NTQlMkIwMCUzQTAwLzIzMTIwOTQyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Кукуруза, горошек, фасоль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20715676-fasol-bondyuel-pechyonaya-so-sladkim-pertsem-360-g",
+      "external_id": "20715676",
+      "name": "Фасоль Бондюэль печёная со сладким перцем 360 г",
+      "price_line": "176,00 ₽ за 360 г",
+      "composition": "Фасоль белая, вода питьевая, перец красный сладкий замороженный, лук репчатый быстрозамороженный, морковь быстрозамороженная, томатная паста, сахар, масло подсолнечное рафинированное дезодорированное, уксус, соль, чеснок быстрозамороженный, перец душистый молотый, перец черный молотый, перец красный молотый.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Разновидность": "Белая",
+        "Вид овощей": "Фасоль, Перец",
+        "Вес": "360.0 г",
+        "Заливка": "Томат",
+        "Форма выпуска": "Резаные",
+        "Способ обработки": "Печеные",
+        "Способ консервации": "Стерилизованные",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "При температуре от 0°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "3 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°C до +6°C",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Печеная фасоль со сладким перцем Bonduelle — насыщенный и многогранный вкус, высокое содержание клетчатки, низкая калорийность. И главное — легкоусвояемый растительный белок: в 100 г продукта его столько же, сколько в 1 яйце. Познакомьтесь с венгерской кухней — используйте печеную фасоль как гарнир или как самостоятельное блюдо.",
+      "collections_line": "В подборках Бренд: БондюэльКалорийность на 100 гр, ккал: 100 - 200Вид овощей: ПерецВид упаковки: Стеклянная банкаВес, гр: 301 - 400Заливка: Томат",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2026-03-06",
+          "text": "Мне очень понравилось. Вкусно. Для поста в самый паз",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлика",
+          "date": "2025-07-05",
+          "text": "Вкусно, можно как отдельную закуску, можно сварить суп. Рекомендую.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Максим",
+          "date": "2025-05-30",
+          "text": "Обалденная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNzE1Njc2L29yaWdpbmFsLzEvMjAyNS0xMi0yNiUyMDA3JTNBMjklM0E0Ny44MTU3MDElMkIwMCUzQTAwLzIwNzE1Njc2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Кукуруза, горошек, фасоль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/92955-kukuruza-bondyuel-molodaya-170-g",
+      "external_id": "92955",
+      "name": "Кукуруза Бондюэль молодая 170 г",
+      "price_line": "139,00 ₽ за 170 г",
+      "composition": "сладкая кукуруза в зернах, вода питьевая, соль",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Разновидность": "Сладкая",
+        "Вид овощей": "Кукуруза",
+        "Вес": "170.0 г",
+        "Заливка": "Рассол",
+        "Форма выпуска": "Целые",
+        "Способ обработки": "Без обработки",
+        "Способ консервации": "Стерилизованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "при температуре от 0 °С до 25 °С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "4 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2˚С до +6˚С",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Молодая, молочная кукуруза — нежно-сладкая, сочная и хрустящая. Едва созрела, прямо с поля, всего через несколько часов попала в банку. Сладкая сама по себе, поэтому ей не требуется сахар, даже зимой она напомнит вам вкус лета. Молодая кукуруза настолько хороша, что даже не требует добавлений — она идеальное решение для гарнира к мясу или рыбе. Просто откройте банку и дополните горячее блюдо полезным гарниром.",
+      "collections_line": "В подборках Вид упаковки: Металлическая банкаБренд: БондюэльКалорийность на 100 гр, ккал: До 99Вес, гр: 101 - 200Заливка: РассолВид овощей: Кукуруза",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 9,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Валентина",
+          "date": "2025-10-01",
+          "text": "Для салата",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-14",
+          "text": "Молодая кукуруза очень нежная и сладкая на вкус! Можно добавлять в салаты, а можно использовать в качестве самостоятельного гарнира. Просто класс!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ксения",
+          "date": "2023-12-03",
+          "text": "Попадаются много испорченных кукурузок",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzkyOTU1L29yaWdpbmFsLzEvMjAyNi0wMy0yNSUyMDE0JTNBMTMlM0E0Ni42ODU5OTElMkIwMCUzQTAwLzkyOTU1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Кукуруза, горошек, фасоль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/167559-kukuruza-heinz-saharnaya-konservirovannaya-340-g-2fc79a6",
+      "external_id": "167559",
+      "name": "Кукуруза Heinz сахарная консервированная 340 г",
+      "price_line": "143,00 ₽ за 340 г",
+      "composition": "кукуруза сахарная в зернах, вода, сахар, соль",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Вид овощей": "Кукуруза",
+        "Разновидность": "Сахарная",
+        "Вес": "340.0 г",
+        "Заливка": "Вода",
+        "Форма выпуска": "Целые",
+        "Способ обработки": "Очищенные",
+        "Способ консервации": "Стерилизованные",
+        "Вид упаковки": "Вакуумная упаковка",
+        "Условия хранения": "при температуре от 0°C до +25°C",
+        "Срок хранения": "4 г",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Консервированная кукуруза Heinz отличается нежным сладким вкусом и мягкими цельными зернами. С момента сбора урожая кукурузы и до момента ее переработки в консервы Heinz проходит не более 3 часов, поэтому консервированная кукуруза такая сочная и свежая. Отборное натуральное сырье и проверенные рецепты консервации гарантируют высокое качество и отличный вкус кукурузы Heinz.- 100% натуральный продукт;- Без консервантов и ГМО;- Без ароматизаторов и красителей;- Подходит для вегетарианцев:- Из свежей кукурузы через 3 часа после сбора.Консервированная кукуруза Heinz - это незаменимая основа для салатов и закусок для всей семьи, а также сытный и питательный гарнир к мясу, птице или рыбе.Кукуруза Heinz представлена в железных банках по 340 г с кольцом для безопасного и удобного открывания.",
+      "collections_line": "В подборках Вид упаковки: ВакуумнаяЗаливка: ВодаВид овощей: КукурузаБренд: HeinzКалорийность на 100 гр, ккал: До 99Вес, гр: 301 - 400",
+      "reviews_summary": {
+        "rating_value": 4.1,
+        "review_count": 30,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Алла",
+          "date": "2025-12-13",
+          "text": "Норм",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2025-11-06",
+          "text": "Всегда её берём, очень нравится👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2024-09-21",
+          "text": "Сочная сладкая",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NzU1OS9vcmlnaW5hbC8xLzIwMjYtMDQtMDglMjAwOSUzQTUxJTNBNTkuODAwODI3JTJCMDAlM0EwMC8xNjc1NTlfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Кукуруза, горошек, фасоль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16563951-goroshek-heinz-zelyonyy-400-g-fb714d1",
+      "external_id": "16563951",
+      "name": "Горошек Heinz зелёный 400 г",
+      "price_line": "143,00 ₽ за 400 г",
+      "composition": "горох овощной свежий, вода, сахар, соль",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Разновидность": "Зелёный",
+        "Вид овощей": "Горох",
+        "Вес": "400.0 г",
+        "Заливка": "Рассол",
+        "Форма выпуска": "Целые",
+        "Способ обработки": "Очищенные",
+        "Способ консервации": "Стерилизованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "при температуре от 0°C до +25°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "4 г"
+      },
+      "description": "Консервированный зеленый горошек Heinz произведен из свежего сырья и обладает нежным вкусом, потому что попадает в банку прямо с поля. От сбора до консервации проходит не более 4 часов. Натуральный и нежный зеленый горошек Heinz — это полноценный гарнир и питательное дополнение к салатам и мясу. Как источник растительного белка зеленый горошек Heinz отлично подходит и для вегетарианского меню.В производстве продукции Heinz используются только высшие сорта гороха, проверенные рецепты консервации и многолетний опыт специалистов.- 100% натуральный продукт;- без консервантов и ГМО;- без ароматизаторов и красителей;- подходит для вегетарианцев.Зеленый горошек дополняет нейтральный вкус риса или макарон и прекрасно оттеняет насыщенный вкус колбас, сосисок и мясных деликатесов. Консервированный горошек Heinz будет незаменим в классических майонезных салатах и закусках.Консервированный зеленый горошек Heinz представлен в железных банках по 400 г с кольцом-ключом для удобного и безопасного открывания.",
+      "collections_line": "В подборках Вес, гр: 301 - 400Заливка: РассолВид овощей: ГорохБренд: HeinzВид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: До 99",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 19,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Марина",
+          "date": "2026-03-04",
+          "text": "Свежий, нежный, вкусный.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Евгений",
+          "date": "2026-03-04",
+          "text": "Очень хороший, качество держится уже годы",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Валентина",
+          "date": "2025-02-18",
+          "text": "Вкусный, но мелкий!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NTYzOTUxL29yaWdpbmFsLzEvMjAyNi0wNC0wOCUyMDA5JTNBNTElM0E0OS4zODU1MTIlMkIwMCUzQTAwLzE2NTYzOTUxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Кукуруза, горошек, фасоль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/129759-fasol-aro-krasnaya-v-tomatnom-souse-425-g-8c2e7d9",
+      "external_id": "129759",
+      "name": "Фасоль Aro красная в томатном соусе 425 г",
+      "price_line": "82,90 ₽ за 425 г",
+      "composition": "Фасоль, вода, томатная паста, сахар, соль, перец черный молотый.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Разновидность": "Красная",
+        "Вид овощей": "Фасоль",
+        "Вес": "425.0 г",
+        "Заливка": "Соус",
+        "Форма выпуска": "Целые",
+        "Способ консервации": "Стерилизованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре 0°C до +20°C",
+        "Срок хранения": "4,0 г"
+      },
+      "description": "Фасоль красная в томатном соусе станет незаменимым ингредиентом для сложных гарниров, салатов и супов. Она отлично подойдет для приготовления постных блюд. Фасоль производят только из натуральных ингредиентов с использованием современных технологий.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 100 - 200Заливка: СоусБренд: AROВид упаковки: Металлическая банкаВес, гр: 401 - 500Вид овощей: Фасоль",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 1,
+        "best_rating": 3,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Александр",
+          "date": "2023-09-17",
+          "text": "Фасоль переваренная, полопанная. 3/4 банки-фасоль, 1/4-томатной жидкости.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyOTc1OS9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTA5JTNBNTYuODg4NDk1JTJCMDAlM0EwMC8xMjk3NTlfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Кукуруза, горошек, фасоль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/133926-fasol-aro-krasnaya-natural-naya-400-g-441d0b4",
+      "external_id": "133926",
+      "name": "Фасоль Aro красная натуральная 400 г",
+      "price_line": "78,90 ₽ за 400 г",
+      "composition": "Фасоль зерновая, вода, сахар-песок, соль поваренная пищевая.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Разновидность": "Красная",
+        "Вид овощей": "Фасоль",
+        "Вес": "400.0 г",
+        "Заливка": "В собственном соку",
+        "Форма выпуска": "Целые",
+        "Способ обработки": "Без обработки",
+        "Способ консервации": "Стерилизованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре 0°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "2 г"
+      },
+      "description": "Фасоль красная станет незаменимым ингредиентом для сложных гарниров, салатов и супов. Она отлично подойдет для приготовления постных блюд. Фасоль производят только из натуральных ингредиентов с использованием современных технологий.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: До 99Вес, гр: 301 - 400Заливка: В собственном сокуВид овощей: ФасольБренд: AROВид упаковки: Металлическая банка",
+      "reviews_summary": {
+        "rating_value": 3.8,
+        "review_count": 13,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Сергей",
+          "date": "2026-03-21",
+          "text": "фасоли полбанки, остальное - вода",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Нелли",
+          "date": "2024-03-23",
+          "text": "Получился вкусный фасолевый суп 🍜",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2024-02-29",
+          "text": "Фасоль достаточно крупная, мягкая, варила из консервов суп, получился насыщенный плотный вкус, домашнее обожают эту фасоль.Когда запекала с мясом, фасолинки полопались и получился отличный соус. Хорошее качество.рекомендую к покупке",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzMzkyNi9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTA3JTNBNDQuOTY3NTEwJTJCMDAlM0EwMC8xMzM5MjZfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Кукуруза, горошек, фасоль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1461489-goroshek-bondyuel-molodoy-konservirovannyy-200-g",
+      "external_id": "1461489",
+      "name": "Горошек Бондюэль молодой консервированный 200 г",
+      "price_line": "139,00 ₽ за 200 г",
+      "composition": "Зеленый горошек, вода питьевая, сахар, соль.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Вид овощей": "Горошек",
+        "Разновидность": "Зелёный",
+        "Вес": "200.0 г",
+        "Заливка": "Рассол",
+        "Форма выпуска": "Целые",
+        "Способ обработки": "Очищенные",
+        "Способ консервации": "Стерилизованные",
+        "Вид упаковки": "Жестяная банка",
+        "Примечание к составу": "без консервантов",
+        "Условия хранения": "При температуре от 0°С до +25°С и относительной влажности воздуха не более 75%.",
+        "Срок хранения": "4 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре 0°С до +6°С",
+        "Срок хранения 2": "2 сут"
+      },
+      "description": "Молодой горошек — нежный, сочный и свежий, как самое начало лета, когда горошек можно есть прямо с грядки. Едва только созрел, прямо с поля, всего через четыре часа попал в банку. Особый сорт горошка позволит вам наслаждаться его восхитительным вкусом в любое время года. Молодой горошек настолько хорош, что даже не требует добавлений — он идеальное решение для самостоятельного гарнира к мясу или рыбе. Просто откройте банку и дополните горячее блюдо полезным гарниром.",
+      "collections_line": "В подборках Вид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: До 99Вес, гр: 101 - 200Заливка: РассолВид овощей: ГорошекБренд: Бондюэль",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2025-01-09",
+          "text": "Вкусный.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2024-09-21",
+          "text": "Маленькая баночка",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Айарпи",
+          "date": "2024-09-15",
+          "text": "Очень маленький",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0NjE0ODkvb3JpZ2luYWwvMS8yMDI1LTEyLTI1JTIwMTklM0EyMSUzQTM3LjI2NTE5NyUyQjAwJTNBMDAvMTQ2MTQ4OV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Кукуруза, горошек, фасоль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/129758-fasol-aro-belaya-v-tomatnom-souse-425-g-fc5a5bf",
+      "external_id": "129758",
+      "name": "Фасоль Aro белая в томатном соусе 425 г",
+      "price_line": "82,90 ₽ за 425 г",
+      "composition": "Фасоль, вода, томатная паста, сахар, соль, перец черный молотый.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Разновидность": "Белая",
+        "Вид овощей": "Фасоль",
+        "Вес": "425.0 г",
+        "Заливка": "Соус",
+        "Форма выпуска": "Целые",
+        "Способ консервации": "Стерилизованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре 0°C до +20°C",
+        "Срок хранения": "4,0 г"
+      },
+      "description": "Фасоль белая в томатном соусе станет незаменимым ингредиентом для сложных гарниров, салатов и супов. Она отлично подойдет для приготовления постных блюд. Фасоль производят только из натуральных ингредиентов с использованием современных технологий.",
+      "collections_line": "В подборках Бренд: AROВид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 401 - 500Заливка: СоусВид овощей: Фасоль",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2023-11-07",
+          "text": "Мелкая, но по вкусу нормально, и сама фасоль и соус",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Сергей",
+          "date": "2023-04-02",
+          "text": "Отличный продукт для приготовления супа! Соотношение цена-качество оптимальное! Ни в чем не уступает более дорогим брендам! Уверенно рекомендую!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2022-12-24",
+          "text": "Фасоль целая",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyOTc1OC9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTA2JTNBMjkuMDQxMDI5JTJCMDAlM0EwMC8xMjk3NThfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Кукуруза, горошек, фасоль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24924702-kukuruza-bondyuel-sladkaya-170-g-c5b690d",
+      "external_id": "24924702",
+      "name": "Кукуруза Бондюэль сладкая 170 г",
+      "price_line": "133,00 ₽ за 170 г",
+      "composition": "кукуруза в зернах, вода питьевая, сахар, соль",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Разновидность": "Сладкая",
+        "Вид овощей": "Кукуруза",
+        "Вес": "170.0 г",
+        "Заливка": "Рассол",
+        "Форма выпуска": "Целые",
+        "Способ обработки": "Без обработки",
+        "Способ консервации": "Стерилизованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "при температуре от 0°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "4 г"
+      },
+      "description": "Тот самый чудесный вкус, которые многие помнят с детства! Сладкая кукуруза тщательно отбирается, прежде чем попасть в банку, процесс от сбора с грядки до упаковки проходит всего за 4 часа, поэтому на вашем столе всегда самые отборные, сочные и золотистые зерна. Создавайте классические, традиционные блюда с сочной и универсальной кукурузой от Бондюэль.",
+      "collections_line": "В подборках Бренд: БондюэльВид упаковки: Металлическая банкаЗаливка: РассолВид овощей: КукурузаКалорийность на 100 гр, ккал: До 99Вес, гр: 101 - 200",
+      "reviews_summary": {
+        "rating_value": 3.6,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Денис",
+          "date": "2025-12-04",
+          "text": "Банка маленькая, для кукольного домика. Не ведитесь на фото, грамовка маленькая",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "алла",
+          "date": "2025-09-17",
+          "text": "Не сладкая, жесткая. Только салат испортила.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алина",
+          "date": "2024-10-20",
+          "text": "Жидкости в банке немного. Кукуруза сладкая, вкусная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0OTI0NzAyL29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDE2JTNBMzElM0ExNS4xNzk5ODElMkIwMCUzQTAwLzI0OTI0NzAyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Кукуруза, горошек, фасоль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/23207061-fasol-krasnaya-bondyuel-350-g",
+      "external_id": "23207061",
+      "name": "Фасоль красная Бондюэль 350 г",
+      "price_line": "159,00 ₽ за 350 г",
+      "composition": "фасоль красная, вода питьевая, соль, уплотнитель: хлорид кальция",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Вид овощей": "Фасоль",
+        "Разновидность": "Красная",
+        "Вес": "350.0 г",
+        "Заливка": "Вода",
+        "Форма выпуска": "Целые",
+        "Способ обработки": "Без обработки",
+        "Способ консервации": "Стерилизованные",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "при температуре от 0°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "3 г"
+      },
+      "description": "Все та же любимая красная фасоль Бондюэль теперь без сахара! Она собрана на пике зрелости и наполнена витаминами. Кроме того, фасоль настолько вкусная и сочная, что при консервации не требуется добавлять сахар. Напоминаем, что красная фасоль — один из лучших источников легкоусвояемого растительного белка. Создавайте легкие и сбалансированные блюда с линейкой продуктов без сахара Бондюэль.",
+      "collections_line": "В подборках Бренд: БондюэльВид упаковки: Стеклянная банкаКалорийность на 100 гр, ккал: До 99Вес, гр: 301 - 400Заливка: ВодаВид овощей: Фасоль",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2025-05-17",
+          "text": "Приятный вкус, мягкая, но держит форму",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Людмила",
+          "date": "2024-11-08",
+          "text": "Вкусная фасоль!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-04-14",
+          "text": "Очень вкусная! В меру мягкая. Цельная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzMjA3MDYxL29yaWdpbmFsLzEvMjAyNS0wNy0xNSUyMDEwJTNBNDUlM0EwMS4wMTYyNDIlMkIwMCUzQTAwLzIzMjA3MDYxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Кукуруза, горошек, фасоль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/33411038-goroshek-bondyuel-zelyonyy-400-g",
+      "external_id": "33411038",
+      "name": "Горошек Бондюэль зелёный 400 г",
+      "price_line": "159,00 ₽ за 400 г",
+      "composition": "зеленый горошек, вода питьевая, сахар, соль",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Вид овощей": "Горошек",
+        "Вес": "400.0 г",
+        "Заливка": "Вода",
+        "Форма выпуска": "Целые",
+        "Способ обработки": "Без обработки",
+        "Способ консервации": "Стерилизованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "при температуре от 0°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "4 г"
+      },
+      "description": "Тот самый чудесный вкус, которые многие помнят с детства! Нежный и сладкий зеленый горошек непревзойденного качества тщательно отбирается, прежде чем попасть в банку. У Бондюэль процесс от сбора с грядки до упаковки проходит всего за 4 часа, поэтому на вашем столе всегда самый лучший горошек мозговых сортов, в котором содержится меньше крахмала, больше витаминов и яркого вкуса. Создавайте классические, традиционные блюда с нежнейшим и универсальным горошком.",
+      "collections_line": "В подборках Бренд: БондюэльКалорийность на 100 гр, ккал: До 99Вес, гр: 301 - 400Вид упаковки: Металлическая банкаЗаливка: ВодаВид овощей: Горошек",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzNDExMDM4L29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDE2JTNBMzMlM0ExMi4xNTMzMjAlMkIwMCUzQTAwLzMzNDExMDM4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Кукуруза, горошек, фасоль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/18269491-goroshek-zelenyy-aro-salatnyy-sterilizovannyy-400-g-ddfeb0d",
+      "external_id": "18269491",
+      "name": "Горошек зеленый Aro салатный стерилизованный 400 г",
+      "price_line": "47,90 ₽ за 400 г",
+      "composition": "Горошек (восстановленный из сухого), воды питьевая, сахар, соль.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Вид овощей": "Горох",
+        "Разновидность": "Зелёный",
+        "Вес": "400.0 г",
+        "Заливка": "Вода",
+        "Форма выпуска": "Целые",
+        "Способ обработки": "Вареные",
+        "Способ консервации": "Стерилизованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре 0°С до +25°С",
+        "Срок хранения": "2 г",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре 0°С до +6°С",
+        "Срок хранения 2": "2 сут"
+      },
+      "description": "Горошек зеленый из мозговых сортов. Стерилизованный. Приготовлен из молодых нежных зерен. Является диетическим продуктом.",
+      "collections_line": "В подборках Бренд: AROКалорийность на 100 гр, ккал: 100 - 200Заливка: ВодаВид упаковки: Металлическая банкаВес, гр: 301 - 400Вид овощей: Горох",
+      "reviews_summary": {
+        "rating_value": 2.3,
+        "review_count": 39,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Виктор",
+          "date": "2026-03-27",
+          "text": "Мятые баннки , горошек не вкусный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Олег",
+          "date": "2025-02-01",
+          "text": "Ужасный горошек! Жесткий, непонятного цвета, безвкусный. В салаты однозначно не подойдет!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2024-12-23",
+          "text": "Скупой платит дважды... Хорошо, что только одну баночку купила. Горох законсервирован старый, встречаются желтые горошины. Цвет маринада желтоватый, мутноватый (такой жидкости в горошке вообще не видела никогда). На вкус пресно и с горчинкой, невкусный. Горох жесткий. Варила больше часа в составе тушеных овощей - все равно остался жестким, некоторые горошины после варки с усилием ложкой раздавливались. Может, мне не повезло, конечно. Горох съестся в конечном итоге, за это 2 звезды, а не 1. Но не рекомендую.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4MjY5NDkxL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0E1Ny4yOTMwNTglMkIwMCUzQTAwLzE4MjY5NDkxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Кукуруза, горошек, фасоль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/28459723-kukuruza-aro-sterilizovannaya-400-g-4bb1907",
+      "external_id": "28459723",
+      "name": "Кукуруза Aro стерилизованная 400 г",
+      "price_line": "85,90 ₽ за 400 г",
+      "composition": "Кукуруза, вода, сахар,соль.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Разновидность": "Сахарная",
+        "Вид овощей": "Кукуруза",
+        "Вес": "400.0 г",
+        "Заливка": "Вода",
+        "Форма выпуска": "Целые",
+        "Способ обработки": "Без обработки",
+        "Способ консервации": "Стерилизованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от +5℃ до +25℃",
+        "Срок хранения": "2 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Заливка: ВодаБренд: AROВид упаковки: Металлическая банкаВид овощей: КукурузаКалорийность на 100 гр, ккал: До 99Вес, гр: 301 - 400",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4NDU5NzIzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTMlM0ExOC4yOTgwOTQlMkIwMCUzQTAwLzI4NDU5NzIzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Кукуруза, горошек, фасоль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/49089799-adzhapsandali-ecofood-350-g",
+      "external_id": "49089799",
+      "name": "Аджапсандали Ecofood 350 г",
+      "price_line": "169,00 ₽ за 350 г",
+      "composition": "баклажаны, фасоль зелёная, перец болгарский, томаты, лук репчатый, масло подсолнечное, томатная паста томаты, перец чёрный молотый, петрушка, сахар, соль",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Вид овощей": "Помидоры, Фасоль, Баклажан, Перец",
+        "Вид закуски": "Аджапсандал",
+        "Вес": "350.0 г",
+        "Заливка": "Масло",
+        "Форма выпуска": "Резаные",
+        "Способ обработки": "Тушёные",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "при температуре от +6°С до +25°С",
+        "Срок хранения": "24 мес"
+      },
+      "description": "Аджапсандали Ecofood - это блюдо представляет собой овощное рагу, основным ингредиентом которого являются баклажаны. Обычно употребляется в качестве холодной закуски. Овощи для него сначала обжариваются по отдельности, а затем тушатся вместе в собственном соку.",
+      "collections_line": "В подборках Заливка: МаслоВид овощей: БаклажанБренд: EcofoodВид упаковки: Стеклянная банкаКалорийность на 100 гр, ккал: До 99Вес, гр: 301 - 400",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2026-03-31",
+          "text": "Хороший овощной салат . Мало острого перца и чеснока и это отлично. Цена только завышена для такой мелкой банки.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Людмила",
+          "date": "2026-02-10",
+          "text": "Вкусная нежная малосоленая",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ5MDg5Nzk5L29yaWdpbmFsLzEvMjAyNS0xMS0xOSUyMDE0JTNBMDElM0ExNS4xMTA4NzglMkIwMCUzQTAwLzQ5MDg5Nzk5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Кукуруза, горошек, фасоль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/11730-goroshek-bondyuel-nezhnyy-konservirovannyy-530-g",
+      "external_id": "11730",
+      "name": "Горошек Бондюэль Нежный консервированный 530 г",
+      "price_line": "169,00 ₽ за 530 г",
+      "composition": "зеленый горошек, вода питьевая, сахар, соль",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Овощные консервы",
+        "Вид овощей": "Горошек",
+        "Вес": "530.0 г",
+        "Заливка": "Вода",
+        "Форма выпуска": "Целые",
+        "Способ обработки": "Без обработки",
+        "Способ консервации": "Стерилизованные",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "при температуре от 0°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "4 г"
+      },
+      "description": "Нежнейший и сладкий зеленый горошек непревзойденного качества тщательно отбирается, прежде чем попасть в банку. Только у Бондюэль процесс от сбора с грядки до упаковки проходит всего за 4 часа, поэтому на вашем столе всегда самый лучший горошек мозговых сортов, в котором содержится меньше крахмала, больше витаминов и яркого вкуса.",
+      "collections_line": "В подборках Заливка: ВодаВид овощей: ГорошекБренд: БондюэльВид упаковки: Стеклянная банкаКалорийность на 100 гр, ккал: До 99Вес, гр: 501 - 700",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 8,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Маргарита",
+          "date": "2025-03-18",
+          "text": "Мне очень понравился этот горошек, я люблю жарить его с луком и яйцом и мне не нравится, когда горошек разваривается в повидло... Этот горошек очень подошёл для любимого блюда 👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Людмила",
+          "date": "2024-03-01",
+          "text": "Абсолютно не нежный)) жесткий! Очень удивилась, что Бондюэль такой. Больше не куплю.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2024-02-06",
+          "text": "крупный, цельный горох, в меру солёный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExNzMwL29yaWdpbmFsLzEvMjAyNS0wNS0xNiUyMDE0JTNBNTIlM0EyMS43MDA0NzIlMkIwMCUzQTAwLzExNzMwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Кукуруза, горошек, фасоль"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

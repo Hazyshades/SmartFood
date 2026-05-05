@@ -1,0 +1,1967 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/sousi-zapravki",
+    "fetched_at": "2026-05-04T16:14:24.401851+00:00"
+  },
+  "section": {
+    "slug": "sousi-spetsii-masla",
+    "name": "Соусы, специи, масла"
+  },
+  "category": {
+    "slug": "sousi-zapravki",
+    "name": "Соусы, заправки",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Соусы, специи, масла",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Соусы, заправки"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/36001-sous-sen-soy-soevyy-klassicheskiy-250-ml-83f25ee",
+      "external_id": "36001",
+      "name": "Соус Sen Soy соевый классический 250 мл",
+      "price_text": "Цена за 1 шт.93,90 ₽",
+      "old_price_text": "Цена за 1 шт.93,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2MDAxL29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDE1JTNBNTIlM0E1Mi44NTM2ODklMkIwMCUzQTAwLzM2MDAxXzEuanBn.avif",
+      "card_text": "4,9\n18\nСоус Sen Soy соевый классический 250 мл\n250 г\nЦена за 1 шт.\n93,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/273044-sous-astoria-burger-dlya-buterbrodov-i-zakusok-200-g",
+      "external_id": "273044",
+      "name": "Соус Astoria Бургер для бутербродов и закусок 200 г",
+      "price_text": "Цена без скидки за 1 шт.112,00 ₽Цена со скидкой за 1 шт.94,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.94,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MzA0NC9vcmlnaW5hbC8xLzIwMjYtMDQtMTclMjAxNCUzQTQyJTNBMjguOTMwOTg4JTJCMDAlM0EwMC8yNzMwNDRfMS5qcGc=.avif",
+      "card_text": "4,8\n5\nСкидка\n-16%\nСоус Astoria Бургер для бутербродов и закусок 200 г\n200 г\nЦена без скидки за 1 шт.\n112,00 ₽\nЦена со скидкой за 1 шт.\n94,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/92660-sous-uni-eagle-shriracha-230-g-9086a18",
+      "external_id": "92660",
+      "name": "Соус Uni-Eagle Шрирача 230 г",
+      "price_text": "Цена за 1 шт.238,00 ₽",
+      "old_price_text": "Цена за 1 шт.238,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzkyNjYwL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBMzklM0ExMy45NDMxOTYlMkIwMCUzQTAwLzkyNjYwXzEuanBn.avif",
+      "card_text": "5\n7\nBMPL 10% от 3 шт\nСоус Uni-Eagle Шрирача 230 г\n230 г\nЦена за 1 шт.\n238,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/71645-sous-sen-soy-teriyaki-120-g",
+      "external_id": "71645",
+      "name": "Соус Sen Soy Терияки 120 г",
+      "price_text": "Цена за 1 шт.86,90 ₽",
+      "old_price_text": "Цена за 1 шт.86,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzcxNjQ1L29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDA4JTNBMzclM0E0MC41NzI5NDYlMkIwMCUzQTAwLzcxNjQ1XzEuanBn.avif",
+      "card_text": "5\n14\nСоус Sen Soy Терияки 120 г\n120 г\nЦена за 1 шт.\n86,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/41044-sous-aroy-d-sladkiy-chili-dlya-kuritsy-920-g-d716896",
+      "external_id": "41044",
+      "name": "Соус Aroy-D сладкий чили для курицы 920 гВыгодная упаковка",
+      "price_text": "Цена за 1 шт.449,00 ₽",
+      "old_price_text": "Цена за 1 шт.449,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQxMDQ0L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBMzglM0ExNi4xMDA4NTUlMkIwMCUzQTAwLzQxMDQ0XzEuanBn.avif",
+      "card_text": "5\n11\nBMPL 9% от 3 шт\nСоус Aroy-D сладкий чили для курицы 920 г\nВыгодная упаковка\n920 г\nЦена за 1 шт.\n449,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/46644-sous-takemura-kunzhutnyy-330-g-2901e56",
+      "external_id": "46644",
+      "name": "Соус Takemura кунжутный 330 г",
+      "price_text": "Цена за 1 шт.409,00 ₽",
+      "old_price_text": "Цена за 1 шт.409,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2NjQ0L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTM0JTNBMjguNzY2MjE4JTJCMDAlM0EwMC80NjY0NF8xLmpwZw==.avif",
+      "card_text": "4,7\n10\nBMPL 10% от 3 шт\nСоус Takemura кунжутный 330 г\n330 г\nЦена за 1 шт.\n409,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22990365-sous-heinz-gorchichnyy-universal-nyy-200-g",
+      "external_id": "22990365",
+      "name": "Соус Heinz Горчичный универсальный 200 г",
+      "price_text": "Цена без скидки за 1 шт.139,00 ₽Цена со скидкой за 1 шт.129,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyOTkwMzY1L29yaWdpbmFsLzEvMjAyNS0wOS0wOCUyMDE2JTNBMDklM0EzMS41NjA4OTUlMkIwMCUzQTAwLzIyOTkwMzY1XzEuanBn.avif",
+      "card_text": "5\n5\nСкидка\n-7%\nСоус Heinz Горчичный универсальный 200 г\n200 г\nЦена без скидки за 1 шт.\n139,00 ₽\nЦена со скидкой за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/65174-zapravka-sen-soy-dlya-funchozy-po-koreyski-80-g",
+      "external_id": "65174",
+      "name": "Заправка Sen Soy для фунчозы по-корейски 80 г",
+      "price_text": "Цена без скидки за 1 шт.63,90 ₽Цена со скидкой за 1 шт.49,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.49,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY1MTc0L29yaWdpbmFsLzEvMjAyNS0xMS0wMSUyMDA4JTNBMzglM0EzOC4yOTc2NzglMkIwMCUzQTAwLzY1MTc0XzEuanBn.avif",
+      "card_text": "Скидка\n-22%\nЗаправка Sen Soy для фунчозы по-корейски 80 г\n80 г\nЦена без скидки за 1 шт.\n63,90 ₽\nЦена со скидкой за 1 шт.\n49,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19543-sous-krem-metro-chef-bal-zamicheskiy-modena-universal-nyy-500-g",
+      "external_id": "19543",
+      "name": "Соус-крем Metro Chef Бальзамический модена универсальный...",
+      "price_text": "Цена за 1 шт.559,00 ₽",
+      "old_price_text": "Цена за 1 шт.559,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NTQzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDQlM0E0OS42MzYzNDMlMkIwMCUzQTAwLzE5NTQzXzEuanBn.avif",
+      "card_text": "4,9\n11\nСоус-крем Metro Chef Бальзамический модена универсальный...\n500 г\nЦена за 1 шт.\n559,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/23036937-sous-heinz-barbekyu-tomatnyy-200-g-b3cd660",
+      "external_id": "23036937",
+      "name": "Соус Heinz Барбекю Томатный 200 г",
+      "price_text": "Цена без скидки за 1 шт.139,00 ₽Цена со скидкой за 1 шт.129,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzMDM2OTM3L29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDEyJTNBMDYlM0EwMy40OTc4MTglMkIwMCUzQTAwLzIzMDM2OTM3XzEuanBn.avif",
+      "card_text": "5\n1\nСкидка\n-7%\nСоус Heinz Барбекю Томатный 200 г\n200 г\nЦена без скидки за 1 шт.\n139,00 ₽\nЦена со скидкой за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24766-sous-kinto-satsebeli-domashniy-300-g",
+      "external_id": "24766",
+      "name": "Соус Кинто Сацебели домашний 300 г",
+      "price_text": "Цена без скидки за 1 шт.149,00 ₽Цена со скидкой за 1 шт.129,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NzY2L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDYlM0E1Ny4wMzY4OTAlMkIwMCUzQTAwLzI0NzY2XzEuanBn.avif",
+      "card_text": "4,8\n6\nСкидка\n-13%\nСоус Кинто Сацебели домашний 300 г\n300 г\nЦена без скидки за 1 шт.\n149,00 ₽\nЦена со скидкой за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24624-sous-kinto-gruzinskiy-satsebeli-ohotnichiy-300-g",
+      "external_id": "24624",
+      "name": "Соус Кинто грузинский сацебели охотничий 300 г",
+      "price_text": "Цена без скидки за 1 шт.149,00 ₽Цена со скидкой за 1 шт.139,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.139,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NjI0L29yaWdpbmFsLzEvMjAyNi0wNC0wMyUyMDA1JTNBNTclM0EzMi4wNzAzMjQlMkIwMCUzQTAwLzI0NjI0XzEuanBn.avif",
+      "card_text": "5\n3\nСкидка\n-7%\nСоус Кинто грузинский сацебели охотничий 300 г\n300 г\nЦена без скидки за 1 шт.\n149,00 ₽\nЦена со скидкой за 1 шт.\n139,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/31295-sous-astoria-syrnyy-233-g-9077743",
+      "external_id": "31295",
+      "name": "Соус Astoria Сырный 233 г",
+      "price_text": "Цена без скидки за 1 шт.97,90 ₽Цена со скидкой за 1 шт.89,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.89,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxMjk1L29yaWdpbmFsLzEvMjAyNi0wNC0wNSUyMDA4JTNBNTIlM0E1OS45MTgzMjMlMkIwMCUzQTAwLzMxMjk1XzEuanBn.jpg",
+      "card_text": "4,9\n7\nСкидка\n-9%\nСоус Astoria Сырный 233 г\n233 г\nЦена без скидки за 1 шт.\n97,90 ₽\nЦена со скидкой за 1 шт.\n89,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/23105272-sous-heinz-teriyaki-200-g-844c035",
+      "external_id": "23105272",
+      "name": "Соус Heinz Терияки 200 г",
+      "price_text": "Цена без скидки за 1 шт.139,00 ₽Цена со скидкой за 1 шт.129,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzMTA1MjcyL29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDIwJTNBNDAlM0E1NC4yMTk2NTUlMkIwMCUzQTAwLzIzMTA1MjcyXzEuanBn.jpg",
+      "card_text": "4,5\n4\nСкидка\n-7%\nСоус Heinz Терияки 200 г\n200 г\nЦена без скидки за 1 шт.\n139,00 ₽\nЦена со скидкой за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/23093828-sous-heinz-syrnyy-universal-nyy-200-g",
+      "external_id": "23093828",
+      "name": "Соус Heinz Сырный универсальный 200 г",
+      "price_text": "Цена без скидки за 1 шт.139,00 ₽Цена со скидкой за 1 шт.129,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzMDkzODI4L29yaWdpbmFsLzEvMjAyNS0wOS0wOCUyMDE2JTNBMDklM0EwMS43NTcyNTUlMkIwMCUzQTAwLzIzMDkzODI4XzEuanBn.jpg",
+      "card_text": "4,8\n5\nСкидка\n-7%\nСоус Heinz Сырный универсальный 200 г\n200 г\nЦена без скидки за 1 шт.\n139,00 ₽\nЦена со скидкой за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/27049272-sous-heinz-kislo-sladkiy-200-g-7bf1344",
+      "external_id": "27049272",
+      "name": "Соус Heinz кисло-сладкий 200 г",
+      "price_text": "Цена без скидки за 1 шт.139,00 ₽Цена со скидкой за 1 шт.129,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MDQ5MjcyL29yaWdpbmFsLzEvMjAyNS0wOS0wOCUyMDE2JTNBMDglM0E0MC40ODQ2MDUlMkIwMCUzQTAwLzI3MDQ5MjcyXzEuanBn.jpg",
+      "card_text": "5\n1\nСкидка\n-7%\nСоус Heinz кисло-сладкий 200 г\n200 г\nЦена без скидки за 1 шт.\n139,00 ₽\nЦена со скидкой за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/30947-sous-metro-chef-barbekyu-dlya-myasa-1-kg",
+      "external_id": "30947",
+      "name": "Соус Metro Chef Барбекю для мяса 1 кгВыгодная упаковка",
+      "price_text": "Цена за 1 шт.349,00 ₽",
+      "old_price_text": "Цена за 1 шт.349,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwOTQ3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTIlM0E0My4yOTE2NDIlMkIwMCUzQTAwLzMwOTQ3XzEuanBn.jpg",
+      "card_text": "4,9\n9\nСоус Metro Chef Барбекю для мяса 1 кг\nВыгодная упаковка\n1 000 г\nЦена за 1 шт.\n349,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/23105273-sous-heinz-brusnichnyy-dlya-myasa-200-g-9acf821",
+      "external_id": "23105273",
+      "name": "Соус Heinz Брусничный для мяса 200 г",
+      "price_text": "Цена без скидки за 1 шт.139,00 ₽Цена со скидкой за 1 шт.129,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzMTA1MjczL29yaWdpbmFsLzEvMjAyNS0wOS0wOCUyMDE2JTNBMDglM0EzNi42MjM5MTklMkIwMCUzQTAwLzIzMTA1MjczXzEuanBn.jpg",
+      "card_text": "4,5\n4\nСкидка\n-7%\nСоус Heinz Брусничный для мяса 200 г\n200 г\nЦена без скидки за 1 шт.\n139,00 ₽\nЦена со скидкой за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19871121-sous-filippo-berio-bal-zamicheskiy-klassicheskiy-250-g-27b26c6",
+      "external_id": "19871121",
+      "name": "Соус Filippo Berio бальзамический классический 250 г",
+      "price_text": "Цена без скидки за 1 шт.589,00 ₽Цена со скидкой за 1 шт.429,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.429,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5ODcxMTIxL29yaWdpbmFsLzEvMjAyNS0xMC0yNCUyMDA3JTNBMDElM0EwOS42ODMwNzklMkIwMCUzQTAwLzE5ODcxMTIxXzEuanBn.jpg",
+      "card_text": "5\n2\nСкидка\n-27%\nСоус Filippo Berio бальзамический классический 250 г\n250 г\nЦена без скидки за 1 шт.\n589,00 ₽\nЦена со скидкой за 1 шт.\n429,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/30942-koreyskaya-zapravka-chim-chim-dlya-funchozy-60-g",
+      "external_id": "30942",
+      "name": "Корейская заправка Чим-Чим для фунчозы 60 г",
+      "price_text": "Цена без скидки за 1 шт.90,90 ₽Цена со скидкой за 1 шт.69,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.69,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwOTQyL29yaWdpbmFsLzEvMjAyNi0wNC0wNyUyMDE4JTNBMTIlM0EwOC4yODUwMzAlMkIwMCUzQTAwLzMwOTQyXzEuanBn.jpg",
+      "card_text": "4,4\n3\nСкидка\n-23%\nКорейская заправка Чим-Чим для фунчозы 60 г\n60 г\nЦена без скидки за 1 шт.\n90,90 ₽\nЦена со скидкой за 1 шт.\n69,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/67587-zhidkiy-dym-kostrovok-koptil-nyy-klassicheskiy-330-ml",
+      "external_id": "67587",
+      "name": "Жидкий дым Костровок коптильный классический 330 мл",
+      "price_text": "Цена без скидки за 1 шт.165,00 ₽Цена со скидкой за 1 шт.134,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.134,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY3NTg3L29yaWdpbmFsLzEvMjAyNi0wNC0wOCUyMDE0JTNBNTElM0EzOC41MDQ2NjglMkIwMCUzQTAwLzY3NTg3XzEuanBn.jpg",
+      "card_text": "Скидка\n-19%\nЖидкий дым Костровок коптильный классический 330 мл\n330 г\nЦена без скидки за 1 шт.\n165,00 ₽\nЦена со скидкой за 1 шт.\n134,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/38642369-pasta-metro-chef-dlya-tom-yam-400-g",
+      "external_id": "38642369",
+      "name": "Паста METRO Chef для Том Ям 400 г",
+      "price_text": "Цена без скидки за 1 шт.429,00 ₽Цена со скидкой за 1 шт.299,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.299,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM4NjQyMzY5L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0E1MC42NjUxNjElMkIwMCUzQTAwLzM4NjQyMzY5XzEuanBn.jpg",
+      "card_text": "2,1\n6\nСкидка\n-30%\nПаста METRO Chef для Том Ям 400 г\n400 г\nЦена без скидки за 1 шт.\n429,00 ₽\nЦена со скидкой за 1 шт.\n299,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/36001-sous-sen-soy-soevyy-klassicheskiy-250-ml-83f25ee",
+      "external_id": "36001",
+      "name": "Соус Sen Soy соевый классический 250 мл",
+      "price_line": "92,90 ₽ за 250 г",
+      "composition": "Вода, соевые бобы, пшеница, соль, сахар, консервант: сорбат калия.",
+      "general_info": {
+        "Особый вкус": "Неострый",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид соуса": "Соевый",
+        "Назначение": "Для овощей, Для рыбы, Для мяса, Морепродукты, Птиц, Рис, Для суши, Азиатская лапша",
+        "Вес": "250.0 г",
+        "Объем": "250.0 мл",
+        "Кухни мира": "Китайская",
+        "Вид упаковки": "Стеклянная бутылка",
+        "Количество в упаковке": "1 шт",
+        "Условия хранения": "при температуре от +2°С до +25°С",
+        "Срок хранения": "2 г",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°C до +6°C",
+        "Срок хранения 2": "1 мес"
+      },
+      "description": "Соевый соус изготовлен методом естественного брожения. Этот соус, без преувеличения, является основой вкуса всех блюд восточной и азиатской кухни. Классический соевый соус в меру соленый и в меру густой, универсален в использовании и подходит к любым продуктам. Соус придает ароматные нотки аутентичной восточной экзотики даже самым привычным продуктам и блюдам. Использование этого соуса позволяет сократить потребление соли, что актуально для приверженцев здорового питания. Страна производитель — Россия.",
+      "collections_line": "В подборках Вес, гр: 201 - 300Вкус: НеострыйВид упаковки: Стеклянная бутылкаНазначение: Азиатская лапшаТип продукта: СоусВид соуса: СоевыйБренд: Sen Soy",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 18,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2026-04-22",
+          "text": "Вкусненький,насыщенный.Возьму ещё.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Евгений",
+          "date": "2026-03-04",
+          "text": "Мне нравится просто с рисом варёным.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталия",
+          "date": "2025-02-14",
+          "text": "Самый вкусный соевый, заканчивается, снова покупаю, ничего лишнего, просто классический соевый соус)",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2MDAxL29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDE1JTNBNTIlM0E1Mi44NTM2ODklMkIwMCUzQTAwLzM2MDAxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соусы, заправки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/273044-sous-astoria-burger-dlya-buterbrodov-i-zakusok-200-g",
+      "external_id": "273044",
+      "name": "Соус Astoria Бургер для бутербродов и закусок 200 г",
+      "price_line": "94,00 ₽ за 200 г",
+      "composition": "Вода,масло подсолнечное,сахар,томатная паста,уксус,загустители (Е1442,ксантановая камедь,Е1450),соль,яичный желток,чеснок сушеный,лук сушеный,паприка кориандр,перец кайенский,черный перец,ароматизаторы,консерванты (сорбиновая кислота,Е385),регулятор кислотности диацетат натрия..",
+      "general_info": {
+        "Особый вкус": "Неострый",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид соуса": "Майонезный",
+        "Назначение": "Для закусок, Бургеры",
+        "Вес": "200.0 г",
+        "Объем": "200.0 мл",
+        "Кухни мира": "Русская",
+        "Вид упаковки": "С дозатором, Дой-пак",
+        "Количество в упаковке": "1 шт",
+        "Условия хранения": "При температуре от +5°С до +25°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре 0°С до +5°С",
+        "Срок хранения 2": "10 сут"
+      },
+      "description": "Яркий пикантный для приготовления бутербродов, бургеров, закусок и канапе.",
+      "collections_line": "В подборках Бренд: AstoriaВес, гр: 101 - 200Вкус: НеострыйНазначение: БургерыВид упаковки: ДозаторТип продукта: СоусВид соуса: Майонезный",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Мария",
+          "date": "2026-02-15",
+          "text": "Лучший соус для бутера",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2024-08-16",
+          "text": "Очень вкусный.Только дороговато.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2024-05-04",
+          "text": "Неплохой соус, отлично подходит для бургеров",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MzA0NC9vcmlnaW5hbC8xLzIwMjYtMDQtMTclMjAxNCUzQTQyJTNBMjguOTMwOTg4JTJCMDAlM0EwMC8yNzMwNDRfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соусы, заправки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/92660-sous-uni-eagle-shriracha-230-g-9086a18",
+      "external_id": "92660",
+      "name": "Соус Uni-Eagle Шрирача 230 г",
+      "price_line": "252,00 ₽ за 230 г",
+      "composition": "Перец чили 56%, чеснок, сахар, соль, очищенный уксус, консервант сорбат калия, стабилизатор ксантановая камедь.",
+      "general_info": {
+        "Особый вкус": "Острый",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид соуса": "Шрирача",
+        "Назначение": "Для рыбы, Для мяса, Морепродукты, Птиц",
+        "Вес": "230.0 г",
+        "Объем": "230.0 мл",
+        "Кухни мира": "Тайская",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Количество в упаковке": "1 шт",
+        "Условия хранения": "При температуре от +5°C до +25°C",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°C до +6°C",
+        "Срок хранения 2": "1 мес"
+      },
+      "description": "Жгуче-острый соус с содержанием перца чили 56%. Лучше всего его использовать для подачи к мясу и бургерам.",
+      "collections_line": "В подборках Вкус: ОстрыйНазначение: МорепродуктыТип продукта: СоусВид соуса: ШрирачаБренд: Uni-EagleВид упаковки: Пластиковая бутылкаВес, гр: 201 - 300",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Евгений",
+          "date": "2026-03-04",
+          "text": "Отличный, часто беру",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2024-02-10",
+          "text": "Вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2023-11-15",
+          "text": "Соус очень вкусный, любим такой, именно этой марки",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzkyNjYwL29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBMzklM0ExMy45NDMxOTYlMkIwMCUzQTAwLzkyNjYwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соусы, заправки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/71645-sous-sen-soy-teriyaki-120-g",
+      "external_id": "71645",
+      "name": "Соус Sen Soy Терияки 120 г",
+      "price_line": "88,90 ₽ за 120 г",
+      "composition": "Вода, соевый соус ( вода, соевые бобы, пшеница, соль, сахар), сахар, вино красное сухое, устричный соус (вода, соевый соус (вода, соевые бобы, пшеница, соль, сахар), соль, сахар, крахмал кукурузный, экстракт из свежих устриц), соль, крахмал кукурузный, регулятор кислотности: уксусная кислота, сухая молочная сыворотка, чеснок порошок, имбирь свежий, стабилизатор: ксантановая камедь, консервант: сорбат калия",
+      "general_info": {
+        "Особый вкус": "Неострый",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид соуса": "Терияки",
+        "Назначение": "Для рыбы, Для мяса, Морепродукты, Птиц",
+        "Вес": "120.0 г",
+        "Объем": "120.0 мл",
+        "Кухни мира": "Европейская",
+        "Вид упаковки": "Саше",
+        "Количество в упаковке": "1 шт",
+        "Условия хранения": "При температуре от +5°C до +25°C",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°C до +6°C",
+        "Срок хранения 2": "1 мес"
+      },
+      "description": "Японский соус-приправа Teriyaki (Терияки) готовится на основе соевого соуса с добавлением ананаса, свежего имбиря, чеснока и других пряностей. Мясо, морепродукты, овощи и даже фрукты маринуются в этом соусе, затем обжариваются на решетках и подаются к столу в этом же соусе. Само слово терияки обозначает именно такой способ приготовления блюд.",
+      "collections_line": "В подборках Вид упаковки: СашеВес, гр: 101 - 200Вкус: НеострыйВид соуса: ТериякиБренд: Sen SoyНазначение: Для мясаТип продукта: Соус",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 14,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2025-04-12",
+          "text": "Самый лучший терияки соус. Очень вкусный. Всегда делаю с ним курочку с гречневой лапшой и болгарским перцем. Обалденно!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2024-09-02",
+          "text": "Мариную кусочки утки в этом соусе, и тушу. Очень вкусный, яркий и насыщенный вкус",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2024-05-04",
+          "text": "Терияки с самым богатым составом из представленных в магазинах. Вкусный. Из минусов - достаточно большое содержание сахара, но в остальных не лучше, как правило. Маринуем в нём белое мясо",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzcxNjQ1L29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDA4JTNBMzclM0E0MC41NzI5NDYlMkIwMCUzQTAwLzcxNjQ1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соусы, заправки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/41044-sous-aroy-d-sladkiy-chili-dlya-kuritsy-920-g-d716896",
+      "external_id": "41044",
+      "name": "Соус Aroy-D сладкий чили для курицы 920 г",
+      "price_line": "469,00 ₽ за 920 г · Выгодная упаковка",
+      "composition": "Сахар, вода, перец чили 22%, соль, чеснок, кукурузный крахмал, регулятор кислотности уксусная кислота, загуститель ксантановая камедь.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Особый вкус": "Остро-сладкий",
+        "Вид соуса": "Чили",
+        "Назначение": "Для рыбы, Для мяса, Для закусок, Морепродукты, Птиц, Рис, Супы, Азиатская лапша",
+        "Вес": "920.0 г",
+        "Объем": "920.0 мл",
+        "Кухни мира": "Европейская",
+        "Вид упаковки": "Стеклянная бутылка",
+        "Количество в упаковке": "1 шт",
+        "Условия хранения": "При температуре от +5°C до +25°C",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°C до +6°C",
+        "Срок хранения 2": "1 мес"
+      },
+      "description": "Один из самых популярных соусов паназиатской кухни. Традиционно его используют в качестве дип-соуса для курицы. Подходит для подачи к говядине, свинине, рыбе, морепродуктам, тофу. Имеет сладко-острый вкус.",
+      "collections_line": "В подборках Вид упаковки: Стеклянная бутылкаВид соуса: ЧилиБренд: AROY-DВес, гр: 701 - 1000Вкус: Остро-сладкийНазначение: Азиатская лапшаТип продукта: Соус",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 11,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2025-07-30",
+          "text": "Очень вкусный соус, улетает на «ура!»",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Светлана",
+          "date": "2025-06-24",
+          "text": "Очень вкусный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Валерия",
+          "date": "2025-05-31",
+          "text": "Отличный соус",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQxMDQ0L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBMzglM0ExNi4xMDA4NTUlMkIwMCUzQTAwLzQxMDQ0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соусы, заправки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/46644-sous-takemura-kunzhutnyy-330-g-2901e56",
+      "external_id": "46644",
+      "name": "Соус Takemura кунжутный 330 г",
+      "price_line": "389,00 ₽ за 330 г",
+      "composition": "Растительное масло, соевый соус, уксус, сахар, вода, экстракт грибов, яичный желток, усилитель вкуса глутамат натрия, кунжутное семя, антиоксидант динатриевая соль, подсластитель стевия, специи, загуститель ксантановая камедь.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Особый вкус": "Неострый",
+        "Вид соуса": "Кунжутный",
+        "Назначение": "Для овощей, Для рыбы, Для мяса, Морепродукты, Птиц, Рис, Салаты",
+        "Вес": "330.0 г",
+        "Объем": "330.0 мл",
+        "Кухни мира": "Европейская",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Количество в упаковке": "1 шт",
+        "Условия хранения": "При температуре от +5°C до +25°C",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°C до +6°C",
+        "Срок хранения 2": "1 мес"
+      },
+      "description": "Кунжутный соус — неизменный ингредиент многих японских и китайских блюд, традиционно подается к салатам из водорослей. Кунжутный соус разнообразит не только восточные, но и повседневные блюда. Можно добавлять его к мясу, рыбе, салатам, овощам. Придает блюдам насыщенный пикантный вкус.",
+      "collections_line": "В подборках Назначение: Для мясаТип продукта: СоусВид соуса: КунжутныйБренд: TakemuraВид упаковки: Пластиковая бутылкаВес, гр: 301 - 400Вкус: Неострый",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 10,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2025-06-19",
+          "text": "Жидкий, очень,очень соленый, вкуса почти нет. Даже не знаю как его можно использовать.Купила прочитав отзывы, не знаю почему мне попался такой не вкусный.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2025-02-05",
+          "text": "Отличный соус!!!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ангелина",
+          "date": "2024-10-20",
+          "text": "Даже прочитав отзывы, не ожидала, что он будет такой вкусный 😭 В итоге весь ужин облила этим соусом 🫡 Попробовать однозначно рекомендую, хоть и цена не маленькая! А я пока закажу еще пару штучек",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2NjQ0L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTM0JTNBMjguNzY2MjE4JTJCMDAlM0EwMC80NjY0NF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соусы, заправки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22990365-sous-heinz-gorchichnyy-universal-nyy-200-g",
+      "external_id": "22990365",
+      "name": "Соус Heinz Горчичный универсальный 200 г",
+      "price_line": "129,00 ₽ за 200 г",
+      "composition": "Масло растительное, вода, сахар, горчица (вода, уксус натуральный, семена горчицы, специи, экстракт специй), сыворотка молочная сухая, уксус натуральный, соль, мед, семена горчицы, крахмал кукурузный, порошок горчичный, загуститель камедь ксантановая, паприка, регултор кислотности кислота лимонная, ароматизатор натуральный, краситель каротины, экстракт зеленого чая.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Особый вкус": "Среднеострый",
+        "Вид соуса": "Горчичный",
+        "Назначение": "Для овощей, Для мяса, Для закусок, Бургеры, Птиц",
+        "Вес": "200.0 г",
+        "Объем": "200.0 мл",
+        "Кухни мира": "Европейская",
+        "Вид упаковки": "С дозатором, Дой-пак",
+        "Количество в упаковке": "1 шт",
+        "Условия хранения": "При температуре от +15°C до +25°C",
+        "Срок хранения": "6 мес"
+      },
+      "description": "Горчичный соус Heinz приготовлен шеф-поваром Heinz специально для вас, чтобы вы могли сделать необычным самое простое блюдо. Горчичный соус обладает прекрасно сбалансированным и в меру острым вкусом с медовой ноткой. Благодаря цельным зернам горчицы, соус отличается оригинальной текстурой и особой пикантностью. Готовьте быстро, просто и с удовольствием вместе с горчичным соусом Heinz. Пикантная нотка горчицы. Яркий насыщенный вкус. Сочетание горчицы, меда и специй. Подойдет к колбаскам, мясу и домашним закускам. Без консервантов и ГМО. С соусами Heinz вам будет под силу создать исключительные кулинарные шедевры даже с самыми обычными продуктами. Горчичный соус Heinz с легкостью оживит блюда из курицы, индейки или рыбы и добавит в них ярких вкусовых акцентов. Соус упакован в герметичные пакеты дой-пак с завинчивающейся крышкой весом 200 г, которые удобно не только компактно размещать в холодильнике, но и брать с собой. Такая упаковка обеспечивает аккуратное употребление и надежную сохранность продукта.",
+      "collections_line": "В подборках Вес, гр: 101 - 200Вкус: СреднеострыйБренд: HeinzВид упаковки: ДозаторНазначение: БургерыТип продукта: СоусВид соуса: Горчичный",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Виктория",
+          "date": "2025-06-23",
+          "text": "Вкуснючий соус!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александр",
+          "date": "2024-05-03",
+          "text": "Один из любимых соусов этой фирмы. Не острый",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "МАРИАННА",
+          "date": "2023-11-21",
+          "text": "В меру остренький,все как надо,те,кто любит горчицу,вам понравится",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyOTkwMzY1L29yaWdpbmFsLzEvMjAyNS0wOS0wOCUyMDE2JTNBMDklM0EzMS41NjA4OTUlMkIwMCUzQTAwLzIyOTkwMzY1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соусы, заправки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/65174-zapravka-sen-soy-dlya-funchozy-po-koreyski-80-g",
+      "external_id": "65174",
+      "name": "Заправка Sen Soy для фунчозы по-корейски 80 г",
+      "price_line": "54,99 ₽ за 80 г",
+      "composition": "Растительное масло, уксус, соль, сахар, вода, лимонная кислота, кориандр, имбирь,перец Чили, чеснок, усилитель вкуса: глутамат натрия, консервант: сорбат калия, стабилизатор: ксантановая камедь",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Особый вкус": "Острый",
+        "Назначение": "Азиатская лапша",
+        "Вес": "80.0 г",
+        "Объем": "80.0 мл",
+        "Кухни мира": "Японская",
+        "Вид упаковки": "Саше",
+        "Количество в упаковке": "1 шт",
+        "Условия хранения": "При температуре от +5°C до +25°C",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°C до +6°C",
+        "Срок хранения 2": "1 мес"
+      },
+      "description": "Фунчоза — одно из самых популярных блюд азиатской кухни. Это и праздничное угощение, и будничная закуска. Приготовление фунчозы — настоящее искусство. Надо иметь достаточно терпения и опыта, чтобы правильно приготовить бобовую вермишель, тонко настругать морковь и огурчики, но самое сложное — безошибочно смешать ингредиенты особой заправки на основе растительного масла. И если Вы хотите приготовить настоящую корейскую фунчозу, не затрачивая времени на пробы и ошибки, и получить в результате именно то, чего Вы ожидали, Вам поможет заправка для фунчозы от Сэн Сой Премиум.",
+      "collections_line": "В подборках Бренд: Sen SoyВид упаковки: СашеВес, гр: 51 - 100Вкус: ОстрыйНазначение: Азиатская лапшаТип продукта: Заправка",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY1MTc0L29yaWdpbmFsLzEvMjAyNS0xMS0wMSUyMDA4JTNBMzglM0EzOC4yOTc2NzglMkIwMCUzQTAwLzY1MTc0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соусы, заправки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19543-sous-krem-metro-chef-bal-zamicheskiy-modena-universal-nyy-500-g",
+      "external_id": "19543",
+      "name": "Соус-крем Metro Chef Бальзамический модена универсальный 500 г",
+      "price_line": "569,00 ₽ за 500 г",
+      "composition": "Концентрированное виноградное сусло, бальзамический уксус из Модены (39%) (винный уксус, концентрированное виноградное сусло, краситель натуральный Е150d, антиоксидант Е224), винный уксус, загустители (Е412, Е415).",
+      "general_info": {
+        "Особый вкус": "Неострый",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид соуса": "Бальзамический",
+        "Назначение": "Для рыбы, Для мяса, Выпечка и десерты, Птиц, Салаты, Сыры",
+        "Вес": "500.0 г",
+        "Объем": "500.0 мл",
+        "Кухни мира": "Русская",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Количество в упаковке": "1 шт",
+        "Условия хранения": "При температуре от +5°C до +25°C",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°C до +6°C",
+        "Срок хранения 2": "1 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Тип продукта: СоусВид соуса: БальзамическийВес, гр: 401 - 500Вкус: НеострыйНазначение: Выпечка и десертыБренд: METRO ChefВид упаковки: Пластиковая бутылка",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 11,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Маргарита",
+          "date": "2024-09-23",
+          "text": "Любимы соус для заправки салатов! Очень вкусный, в меру жидкий.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2023-12-13",
+          "text": "Шикарный, вкусный, очень понравился!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2023-03-10",
+          "text": "В пост - незаменимая вещь в дни, когда растительное масло нельзя.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NTQzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDQlM0E0OS42MzYzNDMlMkIwMCUzQTAwLzE5NTQzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соусы, заправки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/23036937-sous-heinz-barbekyu-tomatnyy-200-g-b3cd660",
+      "external_id": "23036937",
+      "name": "Соус Heinz Барбекю Томатный 200 г",
+      "price_line": "129,00 ₽ за 200 г",
+      "composition": "вода, сахар, паста томатная, уксус спиртовой, крахмал кукурузный (Б) или загуститель дикрахмаладипат ацетилированный (Г) – буква-код указана в строке с датой изготовления, соль, ароматизаторы (содержат сельдерей), сироп карамельный, соус соевый (содержит глютен и сою), загуститель камедь ксантановая, регулятор кислотности кислота молочная, чеснок, имбирь, паприка, гвоздика, перец черный. Продукт может содержать следы горчицы, молока (в том числе лактозы), яиц и продуктов их переработки",
+      "general_info": {
+        "Особый вкус": "Неострый",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид соуса": "Барбекю",
+        "Назначение": "Для мяса, Птиц",
+        "Вес": "200.0 г",
+        "Объем": "200.0 мл",
+        "Кухни мира": "Русская",
+        "Вид упаковки": "С дозатором, Дой-пак",
+        "Количество в упаковке": "1 шт",
+        "Примечание к составу": "Продукт содержит глютен, сою, сельдерей.",
+        "Условия хранения": "при температуре от 0°C до +25°C",
+        "Срок хранения": "1 г"
+      },
+      "description": "Соус Heinz томатный Барбекю - это классический соус, приготовленный из натуральной томатной пасты в сочетании с чесноком, паприкой, соевым соусом, имбирем и черным перцем. Соус Барбекю Heinz обладает ярким пряным вкусом, а сладость и сочность спелых томатов вместе насыщенным ароматом дымка дополнят ваши любимые блюда и придадут мясу пикантные оттенки.Многолетний опыт, экспертиза и любовь шеф-поваров Heinz к своему делу позволяют создавать исключительные и невероятно вкусные соусы для вашего кулинарного творчества.- Созревшие на солнце томаты;- Яркий насыщенный вкус;- Предвкушение мяса на гриле;- Подойдет для маринада или подачи мясных блюд;- Без консервантов и ГМО.Томатный соус Барбекю - идеальный компаньон для мяса на гриле. Соус придаст необходимый акцент вкусу шашлыка, ребрышкам, стейку или куриным крылышкам. Будет также очень вкусно макать в него картофель фри или добавлять в сэндвичи и к спагетти.Соус Барбекю представлен в удобной мягкой упаковке дой-пак по 200 г с закручивающейся крышкой. Такая упаковка обеспечивает аккуратное употребление, надежно сохраняет вкус и свежесть соуса Heinz.Соусы Heinz представлены в широком ассортименте: терияки, сырный, цезарь, кисло-сладкий и многие другие.",
+      "collections_line": "В подборках Тип продукта: СоусВкус: НеострыйВид соуса: БарбекюБренд: HeinzВид упаковки: ДозаторВес, гр: 101 - 200Назначение: Для мяса",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Оксана",
+          "date": "2023-08-20",
+          "text": "Вкусный соус, идеально к мясу. Но вот упаковка совсем маленькая",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzMDM2OTM3L29yaWdpbmFsLzEvMjAyNi0wNC0yOSUyMDEyJTNBMDYlM0EwMy40OTc4MTglMkIwMCUzQTAwLzIzMDM2OTM3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соусы, заправки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24766-sous-kinto-satsebeli-domashniy-300-g",
+      "external_id": "24766",
+      "name": "Соус Кинто Сацебели домашний 300 г",
+      "price_line": "129,00 ₽ за 300 г",
+      "composition": "Паста томатная, сок яблочный, сахар, соль, чеснок, специи перец горький стручковый, перец сладкий, уксус, пряно-ароматические травы, специи, перец горький стручковый.",
+      "general_info": {
+        "Особый вкус": "Острый",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид соуса": "Сацебели",
+        "Назначение": "Для рыбы, Для мяса, Птиц",
+        "Вес": "300.0 г",
+        "Объем": "300.0 мл",
+        "Кухни мира": "Русская",
+        "Вид упаковки": "Стеклянная бутылка",
+        "Количество в упаковке": "1 шт",
+        "Условия хранения": "при температуре от +2°С до +25°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°C до +6°C",
+        "Срок хранения 2": "1 мес"
+      },
+      "description": "Приготовленный по старинному грузинскому рецепту. Пряный, с добавлением букета свежей зелени (чеснок свежий, зелень укропа свежая), в меру острый, подходит к шашлыку, жареной рыбе, цыпленку и жареным овощам.",
+      "collections_line": "В подборках Вкус: ОстрыйНазначение: Для птицыТип продукта: СоусВид соуса: СацебелиБренд: КинтоВид упаковки: Стеклянная бутылкаВес, гр: 201 - 300",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Сергей",
+          "date": "2024-10-25",
+          "text": "Очень понравился , не острый",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2024-08-03",
+          "text": "Всегда берём этот соус, отличный 👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Сергей",
+          "date": "2024-03-24",
+          "text": "Офигенно вкусный соус, однозначно буду брать постоянно ))",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NzY2L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNDYlM0E1Ny4wMzY4OTAlMkIwMCUzQTAwLzI0NzY2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соусы, заправки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24624-sous-kinto-gruzinskiy-satsebeli-ohotnichiy-300-g",
+      "external_id": "24624",
+      "name": "Соус Кинто грузинский сацебели охотничий 300 г",
+      "price_line": "139,00 ₽ за 300 г",
+      "composition": "Паста томатная, сахар, соль, чеснок, перец горький стручковый, уксус, пряно-ароматические травы.",
+      "general_info": {
+        "Особый вкус": "Острый",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид соуса": "Сацебели",
+        "Назначение": "Для рыбы, Для мяса, Птиц",
+        "Вес": "300.0 г",
+        "Объем": "300.0 мл",
+        "Кухни мира": "Русская",
+        "Вид упаковки": "Стеклянная бутылка",
+        "Количество в упаковке": "1 шт",
+        "Условия хранения": "при температуре от +2°С до +25°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°C до +6°C",
+        "Срок хранения 2": "1 мес"
+      },
+      "description": "Приготовлен по древнему грузинскому рецепту только из свежих помидор, трав и душистых специй. Этот соус может использоваться как с любыми горячими и холодными блюдами, так и в качестве добавок в супы и салаты.",
+      "collections_line": "В подборках Вкус: ОстрыйНазначение: Для мясаТип продукта: СоусВид упаковки: Стеклянная бутылкаВес, гр: 201 - 300Вид соуса: СацебелиБренд: Кинто",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2024-08-21",
+          "text": "Отличный. Не разбавленный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2023-02-07",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Кристина",
+          "date": "2022-11-10",
+          "text": "Советую к покупке!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NjI0L29yaWdpbmFsLzEvMjAyNi0wNC0wMyUyMDA1JTNBNTclM0EzMi4wNzAzMjQlMkIwMCUzQTAwLzI0NjI0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соусы, заправки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/31295-sous-astoria-syrnyy-233-g-9077743",
+      "external_id": "31295",
+      "name": "Соус Astoria Сырный 233 г",
+      "price_line": "89,00 ₽ за 233 г",
+      "composition": "Вода, масло подсолнечное, уксус, загустители (Е1442, ксантановая камедь), сахар, яичный желток, соль, сыр (содержит эульгирующуя соль Е339), ароматизаторы, консерванты (сорбиновая кислота, Е385), краситель – каротин. Продукт содержит лактозу, может содержать следы орехов, горчицы, сельдерея и продуктов их переработки.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Особый вкус": "Неострый",
+        "Вид соуса": "Сырный",
+        "Назначение": "Для овощей, Для мяса, Для закусок, Бургеры, Птиц, Спагетти и паста",
+        "Вес": "233.0 г",
+        "Объем": "233.0 мл",
+        "Кухни мира": "Европейская",
+        "Вид упаковки": "С дозатором, Дой-пак",
+        "Количество в упаковке": "1 шт",
+        "Условия хранения": "При температуре от +5°C до +25°C",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°C до +6°C",
+        "Срок хранения 2": "1 мес"
+      },
+      "description": "Неповторимая сырная нота этого соуса добавит частичку итальянских традиций любимым блюда из мяса, а также отлично подойдет к гарнирам: спагетти и хрустящему картофелю фри. Сырный соус Астория обладает нежным вкусом и изысканным ароматом голландского сыра.",
+      "collections_line": "В подборках Назначение: Для закусокВид упаковки: Дой-пакВес, гр: 201 - 300Тип продукта: СоусВид соуса: СырныйБренд: AstoriaВкус: Неострый",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2024-06-11",
+          "text": "Вкусный соус, идеально и к картошечке, и к макаронам",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Павел",
+          "date": "2024-05-07",
+          "text": "Перепробовал все сырные соусы популярные, этот лучший",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Нелли",
+          "date": "2024-03-23",
+          "text": "Ооочень вкусный соус. Обожаем всей семьей вместе с жареной картошкой. Рекомендую 👍👍👍",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxMjk1L29yaWdpbmFsLzEvMjAyNi0wNC0wNSUyMDA4JTNBNTIlM0E1OS45MTgzMjMlMkIwMCUzQTAwLzMxMjk1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соусы, заправки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/23105272-sous-heinz-teriyaki-200-g-844c035",
+      "external_id": "23105272",
+      "name": "Соус Heinz Терияки 200 г",
+      "price_line": "129,00 ₽ за 200 г",
+      "composition": "Вода, сахар, соевый соус (вода, соевые бобы, пшеница, соль), уксус натуральный, крахмал кукурузный, соль, регулятор кислотности кислота молочная, загуститель камедь ксантановая, ароматизаторы натуральные, имбирь, краситель сахарный колер IV.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Особый вкус": "Неострый",
+        "Вид соуса": "Терияки",
+        "Назначение": "Для рыбы, Для мяса, Морепродукты, Птиц",
+        "Вес": "200.0 г",
+        "Объем": "200.0 мл",
+        "Кухни мира": "Русская",
+        "Вид упаковки": "С дозатором, Дой-пак",
+        "Количество в упаковке": "1 шт",
+        "Примечание к составу": "Продукт содержит глютен и сою.",
+        "Условия хранения": "При температуре от +15°C до +25°C",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°C до +6°C",
+        "Срок хранения 2": "14 сут"
+      },
+      "description": "&#34;Соус Heinz терияки приготовлен на основе традиционного для азиатской кухни пряного соевого соуса с добавлением ароматного имбиря. Шеф-повара компании Heinz создали этот великолепный соус терияки специально для того, чтобы вы могли придать привычным блюдам яркий и необычный вкус. Многолетний опыт, экспертиза и любовь специалистов Heinz к своему делу позволяют создавать исключительные и невероятно вкусные соусы для вашего кулинарного творчества. - Классика японской кухни; - Насыщенный пряный вкус; - Сочетание терпкости имбиря и соевого соуса; - Подойдет для маринада или подачи с курицей, рыбой, рисом или лапшой; - Без консервантов и ГМО. Добавьте соус Heinz терияки к своему блюду и придайте ему настоящие оттенки японской кухни. Соус послужит заправкой к салатам, дополнит вкус овощного рагу или гарнира и станет отличным партнером к мясу и рыбе. Соусы Heinz упакованы в герметичные пакеты дой-пак с завинчивающейся крышкой весом 200 г, которые удобно не только компактно размещать в холодильнике, но и брать с собой. Такая упаковка обеспечивает аккуратное употребление и надежную сохранность продукта. Попробуйте широкий ассортимент соусов Heinz: сырный, цезарь, кисло-сладкий и многие другие.&#34;",
+      "collections_line": "В подборках Вид упаковки: ДозаторВкус: НеострыйТип продукта: СоусВид соуса: ТериякиБренд: HeinzВес, гр: 101 - 200Назначение: Для мяса",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталия",
+          "date": "2025-02-14",
+          "text": "Самый лучший!!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александра",
+          "date": "2023-10-23",
+          "text": "Вкус насыщенный, нет кислоты, нет жидковатости излишней, стабильный тягучий соус, вкусом довольна. Рекомендую. Брала впервые",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталия",
+          "date": "2023-10-16",
+          "text": "Нереально вкусный соус!!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzMTA1MjcyL29yaWdpbmFsLzEvMjAyNi0wNC0yMiUyMDIwJTNBNDAlM0E1NC4yMTk2NTUlMkIwMCUzQTAwLzIzMTA1MjcyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соусы, заправки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/23093828-sous-heinz-syrnyy-universal-nyy-200-g",
+      "external_id": "23093828",
+      "name": "Соус Heinz Сырный универсальный 200 г",
+      "price_line": "129,00 ₽ за 200 г",
+      "composition": "Масло подсолнечное рафинированное дезодорированное, вода, сахар, сыворотка молочная сухая (содержит лактозу), уксус натуральный, соль, сыр (содержит уплотнитель – хлорид кальция), сливки сухие, крахмал кукурузный или загуститель – дикрахмаладипат ацетилированный, ароматизаторы натуральные, загуститель – камедь ксантановая, регулятор кислотности – кислота молочная, экстракт зеленого чая, красители (экстракт паприки, куркумин).",
+      "general_info": {
+        "Особый вкус": "Неострый",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид соуса": "Сырный",
+        "Назначение": "Для овощей, Для мяса, Для закусок, Бургеры, Птиц, Спагетти и паста",
+        "Вес": "200.0 г",
+        "Объем": "200.0 мл",
+        "Кухни мира": "Русская",
+        "Вид упаковки": "С дозатором, Дой-пак",
+        "Количество в упаковке": "1 шт",
+        "Примечание к составу": "Возможно наличие следов молока, яиц и продуктов их переработки.",
+        "Условия хранения": "При температуре от +4°С до +25°С",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "1 мес"
+      },
+      "description": "Сырный соус Heinz — это очень популярный соус на сливочно-сырной основе с нежной текстурой. С насыщенным вкусом сырного соуса любимые блюда станут еще вкуснее. Благодаря своей универсальности сырный соус Heinz занимает почетное место на кухнях миллионов потребителей. Теперь можно готовить быстро, просто и с удовольствием и делать даже самые простые блюда необычными. — Густой соус; — Насыщенный сливочный сырный вкус; — Подойдет для сэндвичей, омлета, гарниров и домашних закусок; — Без консервантов и ГМО. Сырный соус великолепно дополняет мясо, птицу и рыбу, раскрывая и подчеркивая вкус этих продуктов. Также это соус №1 для популярной закуски начос. А еще соус будет незаменим с картофелем фри, макаронами или печеными овощами. Соус упакован в герметичные пакеты дой-пак с завинчивающейся крышкой весом 200 г, которые удобно не только компактно размещать в холодильнике, но и брать с собой. Такая упаковка обеспечивает аккуратное употребление и надежную сохранность продукта.",
+      "collections_line": "В подборках Бренд: HeinzВес, гр: 101 - 200Вид соуса: СырныйВид упаковки: Дой-пакВкус: НеострыйНазначение: Для закусокТип продукта: Соус",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Владислав",
+          "date": "2023-11-13",
+          "text": "По вкусу лучше чем в фастфудах !!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2023-11-11",
+          "text": "Сырный соус подойдет к любому гарниру, вкусный, хорошая цена, удобная упаковка с дозатором,рекомендую",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2023-11-11",
+          "text": "Хороший соус, покупаем его постоянно, насыщенный сырно -сливочный вкус, хорошо и к мясу и к рыбе, к пельменям и к макаронами, абсолютно к любому блюду подойдет и обогатит вкус нежными сливочными нотками",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzMDkzODI4L29yaWdpbmFsLzEvMjAyNS0wOS0wOCUyMDE2JTNBMDklM0EwMS43NTcyNTUlMkIwMCUzQTAwLzIzMDkzODI4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соусы, заправки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/27049272-sous-heinz-kislo-sladkiy-200-g-7bf1344",
+      "external_id": "27049272",
+      "name": "Соус Heinz кисло-сладкий 200 г",
+      "price_line": "129,00 ₽ за 200 г",
+      "composition": "Сахар, вода, пюре абрикосовое концентрированное (содержит антиокислитель аскорбиновую кислоту), уксус натуральный, сок ананасовый концентрированный, соль , загустители (крахмал кукурузный, камедь ксантановая), смесь специй (содержит регулятор кислотности кислоту лимонную и ароматизаторы), соус Уорчестер (содержит ароматизаторы), паприка красная, имбирь, краситель экстракт паприки.",
+      "general_info": {
+        "Особый вкус": "Кисло-сладкий",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид соуса": "Кисло-сладкий",
+        "Назначение": "Для овощей, Для рыбы, Для мяса, Для закусок, Птиц, Рис, Азиатская лапша",
+        "Вес": "200.0 г",
+        "Объем": "200.0 мл",
+        "Кухни мира": "Азиатская",
+        "Вид упаковки": "С дозатором, Дой-пак",
+        "Количество в упаковке": "1 шт",
+        "Примечание к составу": "Содержит глютен.",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°C до +6°C"
+      },
+      "description": "&#34;Кисло-сладкий соус Heinz — это великолепный представитель линейки соусов Heinz для азиатской кухни. Соус обладает насыщенным пряным кисло-сладким вкусом с яркими фруктовыми нотками. В кисло-сладком соусе Heinz гармонично сочетаются ананасовый сок, терпкость имбиря и ароматная паприки, что придает вашим любимым блюдам оригинальное звучание. Шеф-повара компании Heinz разработали рецепт этого невероятно вкусного кисло-сладкого соуса на основе своего многолетнего опыта и ингредиентов высочайшего качества. Теперь экспериментировать с блюдами стало проще и интереснее! - Классика азиатской кухни; - Насыщенный яркий вкус; - Сочетание ананаса, имбиря и паприки; - Подойдет для курицы, овощей и морепродуктов; - Без консервантов и ГМО. Кисло-сладкий соус Heinz идеально подойдет для куриных шашлычков в азиатском стиле, жареных креветок, риса с овощами и множества других блюд. Кисло-сладкий соус упакован в герметичные пакеты дой-пак с завинчивающейся крышкой весом 200 г, которые удобно не только компактно размещать в холодильнике, но и брать с собой. Такая упаковка обеспечивает аккуратное употребление, надежно сохраняет вкус и свежесть продукта. Соусы Heinz представлены в широком ассортименте: терияки, сырный, цезарь, кисло-сладкий и многие другие.&#34;",
+      "collections_line": "В подборках Вид упаковки: ДозаторВкус: Кисло-сладкийНазначение: Азиатская лапшаВид соуса: Кисло-сладкийБренд: HeinzВес, гр: 101 - 200Тип продукта: Соус",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2024-06-02",
+          "text": "Отличный соус.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MDQ5MjcyL29yaWdpbmFsLzEvMjAyNS0wOS0wOCUyMDE2JTNBMDglM0E0MC40ODQ2MDUlMkIwMCUzQTAwLzI3MDQ5MjcyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соусы, заправки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/30947-sous-metro-chef-barbekyu-dlya-myasa-1-kg",
+      "external_id": "30947",
+      "name": "Соус Metro Chef Барбекю для мяса 1 кг",
+      "price_line": "349,00 ₽ за 1 000 г · Выгодная упаковка",
+      "composition": "Патока крахмальная, вода питьевая, паста томатная, соус соевый, сахар, регулятор кислотности: кислота уксусная Е260, загустители Е 401, Е 407, Е 427, соль поваренная пищевая, натуральный ароматизатор Жидкий дым, сульфат кальция, пирофосфат натрия Е450, хлорид калия Е508, ароматизатор идентичный натуральному: Соевый соус.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Особый вкус": "Неострый",
+        "Вид соуса": "Барбекю",
+        "Назначение": "Для мяса, Птиц",
+        "Вес": "1000.0 г",
+        "Объем": "1000.0 мл",
+        "Кухни мира": "Европейская",
+        "Вид упаковки": "Пластиковое ведро",
+        "Количество в упаковке": "1 шт",
+        "Условия хранения": "При температуре от +5°C до +25°C",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°C до +6°C",
+        "Срок хранения 2": "1 мес"
+      },
+      "description": null,
+      "collections_line": "В подборках Тип продукта: СоусВид упаковки: Пластиковое ведроВкус: НеострыйНазначение: Для птицыВид соуса: БарбекюБренд: METRO ChefВес, гр: 701 - 1000",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 9,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юлия",
+          "date": "2026-01-14",
+          "text": "Отличный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Денис",
+          "date": "2024-08-27",
+          "text": "В составе полно загустителя, но за эту цену отличный продукт, намного лучше чем кетчуп от данной фирмы, а котором одна вода с загустителем, тут же вкус насыщенный. Рекомендую одним словом.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Екатерина",
+          "date": "2024-04-27",
+          "text": "Очень вкусный соус!!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwOTQ3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTIlM0E0My4yOTE2NDIlMkIwMCUzQTAwLzMwOTQ3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соусы, заправки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/23105273-sous-heinz-brusnichnyy-dlya-myasa-200-g-9acf821",
+      "external_id": "23105273",
+      "name": "Соус Heinz Брусничный для мяса 200 г",
+      "price_line": "129,00 ₽ за 200 г",
+      "composition": "Сахар, вода, брусника, глюкоза, уксус натуральный, крахмал кукурузный, загуститель пектины,соль.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Особый вкус": "Неострый",
+        "Вид соуса": "Брусничный",
+        "Назначение": "Для мяса, Выпечка и десерты, Птиц, Сыры",
+        "Вес": "200.0 г",
+        "Объем": "200.0 мл",
+        "Кухни мира": "Русская",
+        "Вид упаковки": "С дозатором, Дой-пак",
+        "Количество в упаковке": "1 шт",
+        "Условия хранения": "При температуре от +15°C до +25°C",
+        "Срок хранения": "9 мес"
+      },
+      "description": "Брусничный соус Heinz с кисло-сладким и освежающим вкусом отлично подходит к мясным блюдам. Натуральные сладкие ягоды брусники с легкой терпкостью и кислинкой помогают преобразить вкус мяса и придать ему изысканные нотки. Многолетний опыт, экспертиза и любовь шеф-поваров Heinz к своему делу позволяют создавать исключительные и невероятно вкусные соусы для вашего кулинарного творчества. Heinz — необычные сочетания всегда под рукой. Яркий кисло-сладкий соус. Легкая терпкость брусники. Подойдет для подачи к мясным блюдам. Без консервантов и ГМО. Брусничный соус для мяса Heinz можно использовать и как соус для бургеров, и как дополнение к стейку. Пикантный оттенок и кисло-сладкий вкус брусники будет отлично сочетаться с жареным камамбером. Брусничный соус Heinz представлен в герметичных упаковках дой-пак с завинчивающейся крышкой весом 200 г, которые удобно не только компактно размещать в холодильнике, но и брать с собой. Такая упаковка обеспечивает аккуратное употребление, надежно сохраняет вкус и свежесть продукта.",
+      "collections_line": "В подборках Бренд: HeinzВид соуса: БрусничныйВид упаковки: ДозаторВес, гр: 101 - 200Вкус: НеострыйНазначение: Выпечка и десертыТип продукта: Соус",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2024-04-01",
+          "text": "Хорошо подходит к мясу",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Михаил",
+          "date": "2024-02-28",
+          "text": "Сочетание мяса с приправами и сладкого соуса - это божественно вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2023-11-06",
+          "text": "Мне понравился соус брусничный. Сладковатый вкус, с остреньким мясом или курочкой самое то!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIzMTA1MjczL29yaWdpbmFsLzEvMjAyNS0wOS0wOCUyMDE2JTNBMDglM0EzNi42MjM5MTklMkIwMCUzQTAwLzIzMTA1MjczXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соусы, заправки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19871121-sous-filippo-berio-bal-zamicheskiy-klassicheskiy-250-g-27b26c6",
+      "external_id": "19871121",
+      "name": "Соус Filippo Berio бальзамический классический 250 г",
+      "price_line": "429,00 ₽ за 250 г",
+      "composition": "Винный уксус, концентрированное виноградное сусло, краситель, сахар, крахмальная патока, виноградный сок, модифицированный кукурузный крахмал, ксантановая камедь, диоксид серы.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Особый вкус": "Неострый",
+        "Вид соуса": "Бальзамический",
+        "Назначение": "Для рыбы, Для мяса, Выпечка и десерты, Птиц, Салаты, Сыры",
+        "Вес": "250.0 г",
+        "Объем": "250.0 мл",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Количество в упаковке": "1 шт",
+        "Условия хранения": "При температуре от 0°C до +25°C",
+        "Срок хранения": "2 г"
+      },
+      "description": "Соус с бальзамическим уксусом из Модены — универсальная приправа для любого блюда. Это идеальный ингредиент для множества блюд: от закусок, канапе, ризотто и говяжьей вырезки до карпаччо из осьминога, ванильного мороженого и клубники. Его также можно использовать в составе традиционного соуса из оливкового масла, соли и перца для заправки салатов. Благодаря густой консистенции он идеально дополнит гарнир и станет оригинальным украшением ваших блюд.",
+      "collections_line": "В подборках Вид упаковки: Пластиковая бутылкаВес, гр: 201 - 300Назначение: Для птицыТип продукта: СоусВкус: НеострыйВид соуса: БальзамическийБренд: Filippo Berio",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2025-10-26",
+          "text": "Самый вкусный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ангелина",
+          "date": "2024-09-16",
+          "text": "Очень его люблю. Самый вкусный, который пробовала.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5ODcxMTIxL29yaWdpbmFsLzEvMjAyNS0xMC0yNCUyMDA3JTNBMDElM0EwOS42ODMwNzklMkIwMCUzQTAwLzE5ODcxMTIxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соусы, заправки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/30942-koreyskaya-zapravka-chim-chim-dlya-funchozy-60-g",
+      "external_id": "30942",
+      "name": "Корейская заправка Чим-Чим для фунчозы 60 г",
+      "price_line": "69,90 ₽ за 60 г",
+      "composition": "Масло подсолнечное, соль, сахар, чеснок, перец черный, кориандр, перец красный, регуляторы кислотности-кислота уксусная, кислота лимонная, усилитель вкуса и аромата глутамат натрия, натуральный антиокислитель токоферол",
+      "general_info": {
+        "Особый вкус": "Острый",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Назначение": "Азиатская лапша",
+        "Вес": "60.0 г",
+        "Объем": "60.0 мл",
+        "Кухни мира": "Китайская",
+        "Вид упаковки": "Саше",
+        "Количество в упаковке": "1 шт",
+        "Условия хранения": "При температуре от +5°C до +25°C",
+        "Срок хранения": "6 мес",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от +2°C до +6°C",
+        "Срок хранения 2": "1 мес"
+      },
+      "description": "Соус на основе растительных масел для приготовления салата из фунчозы Многие люди в России любят корейские салаты Корейская заправка для фунчозы Чим-Чим поможет продумать все до мелочей, чтобы результат получился превосходным, а само приготовление — легким и приятным",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwOTQyL29yaWdpbmFsLzEvMjAyNi0wNC0wNyUyMDE4JTNBMTIlM0EwOC4yODUwMzAlMkIwMCUzQTAwLzMwOTQyXzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/67587-zhidkiy-dym-kostrovok-koptil-nyy-klassicheskiy-330-ml",
+      "external_id": "67587",
+      "name": "Жидкий дым Костровок коптильный классический 330 мл",
+      "price_line": "109,99 ₽ за 330 г",
+      "composition": "водный раствор натурального древесного дыма",
+      "general_info": {
+        "Количество в упаковке": "1 шт",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Жидкий дым",
+        "Вес": "330.0 г",
+        "Добавки": "Без добавок",
+        "Объем": "330.0 мл",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "при температуре от -30°C до +25°C",
+        "Срок хранения": "2 г"
+      },
+      "description": "Дым, образующийся при сжигании традиционных для копчения пород древесины, проходит несколько степеней фильтрации. При этом смолы, канцерогены, сажа и друие вредные примеси выпадают в осадок и удаляются, а самые ценные коптильные вещества смешиваются с водой. Коптильная приправа Жидкий дым предназначена для придания блюдам вкуса и аромата копчения. Жидким дымом можно подкоптить мясо или рыбу в домашних условиях. Также его добавляют для аромата в супах, соусах, пицце и других блюдах. На 1 кг мяса или рыбы — 0,5-1 ст.л. приправы, на 1 литр супа — 0,5-1 ч.л.",
+      "collections_line": "В подборках Вид упаковки: Пластиковая бутылкаВес, гр: 301 - 400Тип продукта: Жидкий дымБренд: Костровок",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY3NTg3L29yaWdpbmFsLzEvMjAyNi0wNC0wOCUyMDE0JTNBNTElM0EzOC41MDQ2NjglMkIwMCUzQTAwLzY3NTg3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соусы, заправки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/38642369-pasta-metro-chef-dlya-tom-yam-400-g",
+      "external_id": "38642369",
+      "name": "Паста METRO Chef для Том Ям 400 г",
+      "price_line": "299,00 ₽ за 400 г",
+      "composition": "лемонграсс, паста чили (соевое масло, перец чили, лук-шалот, сахар, соль), соевое масло, лук-шалот, корень галангала, соль, регулятор кислотности: Е330, листья лайма",
+      "general_info": {
+        "Особый вкус": "Кисло-сладкий",
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид соуса": "Том Ям",
+        "Назначение": "Супы",
+        "Вес": "400.0 г",
+        "Объем": "400.0 мл",
+        "Вид упаковки": "Пластиковый пакет",
+        "Количество в упаковке": "1 шт",
+        "Условия хранения": "при температуре от +10°С до +25°С",
+        "Срок хранения": "2 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Назначение: СупыТип продукта: СоусБренд: METRO ChefВес, гр: 301 - 400Вид соуса: Том ЯмВид упаковки: ПакетВкус: Кисло-сладкий",
+      "reviews_summary": {
+        "rating_value": 2.1,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2025-11-10",
+          "text": "Выкинула в унитаз, это не том ям паста!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлиана",
+          "date": "2025-03-22",
+          "text": "Прекрасная паста, мне очень зашла.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "АННА",
+          "date": "2025-03-11",
+          "text": "Не понравилась",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM4NjQyMzY5L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0E1MC42NjUxNjElMkIwMCUzQTAwLzM4NjQyMzY5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Соусы, специи, масла",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соусы, заправки"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

@@ -6,10 +6,10 @@
   },
   "summary": {
     "total": 130,
-    "done": 87,
-    "pending": 39,
+    "done": 126,
+    "pending": 0,
     "error": 4,
-    "updated_at": "2026-05-04T13:16:12.919525+00:00"
+    "updated_at": "2026-05-04T20:48:11.526190+00:00"
   },
   "categories": [
     {
@@ -1294,11 +1294,11 @@
       "category_url": "https://kuper.ru/categories/deserti-vipechka-frukti",
       "output_file": "Korotko/out/gotovaya-eda/deserti-vipechka-frukti.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T13:25:48.105439+00:00",
+      "updated_at": "2026-05-04T13:25:48.105439+00:00",
+      "products_count": 8
     },
     {
       "section_slug": "gotovaya-eda",
@@ -1308,11 +1308,11 @@
       "category_url": "https://kuper.ru/categories/chaj-kofe-2e0b973",
       "output_file": "Korotko/out/gotovaya-eda/chaj-kofe-2e0b973.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T13:29:20.659776+00:00",
+      "updated_at": "2026-05-04T13:29:20.659776+00:00",
+      "products_count": 1
     },
     {
       "section_slug": "gotovaya-eda",
@@ -1322,10 +1322,10 @@
       "category_url": "https://kuper.ru/categories/soki-limonadi-e7c9400",
       "output_file": "Korotko/out/gotovaya-eda/soki-limonadi-e7c9400.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
+      "fetched_at": "2026-05-04T13:32:09.671223+00:00",
+      "updated_at": "2026-05-04T13:32:09.671223+00:00",
       "products_count": 0
     },
     {
@@ -1336,11 +1336,11 @@
       "category_url": "https://kuper.ru/categories/voda",
       "output_file": "Korotko/out/voda-soki-napitki/voda.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T13:45:18.197095+00:00",
+      "updated_at": "2026-05-04T13:45:18.197095+00:00",
+      "products_count": 24
     },
     {
       "section_slug": "voda-soki-napitki",
@@ -1350,11 +1350,11 @@
       "category_url": "https://kuper.ru/categories/soki-nektari-morsi",
       "output_file": "Korotko/out/voda-soki-napitki/soki-nektari-morsi.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T13:58:07.188794+00:00",
+      "updated_at": "2026-05-04T13:58:07.188794+00:00",
+      "products_count": 23
     },
     {
       "section_slug": "voda-soki-napitki",
@@ -1364,11 +1364,11 @@
       "category_url": "https://kuper.ru/categories/gazirovannie-napitki",
       "output_file": "Korotko/out/voda-soki-napitki/gazirovannie-napitki.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T14:08:47.054511+00:00",
+      "updated_at": "2026-05-04T14:08:47.054511+00:00",
+      "products_count": 18
     },
     {
       "section_slug": "voda-soki-napitki",
@@ -1378,11 +1378,11 @@
       "category_url": "https://kuper.ru/categories/morsi-kiseli-kompoti",
       "output_file": "Korotko/out/voda-soki-napitki/morsi-kiseli-kompoti.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T14:18:37.305724+00:00",
+      "updated_at": "2026-05-04T14:18:37.305724+00:00",
+      "products_count": 15
     },
     {
       "section_slug": "voda-soki-napitki",
@@ -1392,11 +1392,11 @@
       "category_url": "https://kuper.ru/categories/energeticheskie-napitki",
       "output_file": "Korotko/out/voda-soki-napitki/energeticheskie-napitki.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T14:30:14.346675+00:00",
+      "updated_at": "2026-05-04T14:30:14.346675+00:00",
+      "products_count": 20
     },
     {
       "section_slug": "voda-soki-napitki",
@@ -1406,10 +1406,10 @@
       "category_url": "https://kuper.ru/categories/kholodnij-chaj-kofe",
       "output_file": "Korotko/out/voda-soki-napitki/kholodnij-chaj-kofe.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
+      "fetched_at": "2026-05-04T14:33:08.815795+00:00",
+      "updated_at": "2026-05-04T14:33:08.815795+00:00",
       "products_count": 0
     },
     {
@@ -1420,10 +1420,10 @@
       "category_url": "https://kuper.ru/categories/kvas",
       "output_file": "Korotko/out/voda-soki-napitki/kvas.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
+      "fetched_at": "2026-05-04T14:35:59.674590+00:00",
+      "updated_at": "2026-05-04T14:35:59.674590+00:00",
       "products_count": 0
     },
     {
@@ -1434,11 +1434,11 @@
       "category_url": "https://kuper.ru/categories/bezalkogolnoe-pivo-vino",
       "output_file": "Korotko/out/voda-soki-napitki/bezalkogolnoe-pivo-vino.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T14:49:48.535008+00:00",
+      "updated_at": "2026-05-04T14:49:48.535008+00:00",
+      "products_count": 24
     },
     {
       "section_slug": "voda-soki-napitki",
@@ -1448,11 +1448,11 @@
       "category_url": "https://kuper.ru/categories/rastitelnie-napitki",
       "output_file": "Korotko/out/voda-soki-napitki/rastitelnie-napitki.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T15:01:44.063612+00:00",
+      "updated_at": "2026-05-04T15:01:44.063612+00:00",
+      "products_count": 20
     },
     {
       "section_slug": "chaj-kofe",
@@ -1462,11 +1462,11 @@
       "category_url": "https://kuper.ru/categories/chaj",
       "output_file": "Korotko/out/chaj-kofe/chaj.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T15:14:43.829896+00:00",
+      "updated_at": "2026-05-04T15:14:43.829896+00:00",
+      "products_count": 23
     },
     {
       "section_slug": "chaj-kofe",
@@ -1476,11 +1476,11 @@
       "category_url": "https://kuper.ru/categories/rastvorimij-kofe",
       "output_file": "Korotko/out/chaj-kofe/rastvorimij-kofe.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T15:27:12.074507+00:00",
+      "updated_at": "2026-05-04T15:27:12.074507+00:00",
+      "products_count": 22
     },
     {
       "section_slug": "chaj-kofe",
@@ -1490,11 +1490,11 @@
       "category_url": "https://kuper.ru/categories/molotij-zernovoj-kofe",
       "output_file": "Korotko/out/chaj-kofe/molotij-zernovoj-kofe.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T15:38:49.840069+00:00",
+      "updated_at": "2026-05-04T15:38:49.840069+00:00",
+      "products_count": 20
     },
     {
       "section_slug": "chaj-kofe",
@@ -1504,11 +1504,11 @@
       "category_url": "https://kuper.ru/categories/kakao-tsikorij",
       "output_file": "Korotko/out/chaj-kofe/kakao-tsikorij.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T15:50:07.315132+00:00",
+      "updated_at": "2026-05-04T15:50:07.315132+00:00",
+      "products_count": 19
     },
     {
       "section_slug": "sousi-spetsii-masla",
@@ -1518,11 +1518,11 @@
       "category_url": "https://kuper.ru/categories/rastitelnie-masla",
       "output_file": "Korotko/out/sousi-spetsii-masla/rastitelnie-masla.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T16:02:07.213262+00:00",
+      "updated_at": "2026-05-04T16:02:07.213262+00:00",
+      "products_count": 21
     },
     {
       "section_slug": "sousi-spetsii-masla",
@@ -1532,11 +1532,11 @@
       "category_url": "https://kuper.ru/categories/sousi-zapravki",
       "output_file": "Korotko/out/sousi-spetsii-masla/sousi-zapravki.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T16:14:24.423705+00:00",
+      "updated_at": "2026-05-04T16:14:24.423705+00:00",
+      "products_count": 22
     },
     {
       "section_slug": "sousi-spetsii-masla",
@@ -1546,11 +1546,11 @@
       "category_url": "https://kuper.ru/categories/spetsii",
       "output_file": "Korotko/out/sousi-spetsii-masla/spetsii.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T16:26:07.767298+00:00",
+      "updated_at": "2026-05-04T16:26:07.767298+00:00",
+      "products_count": 21
     },
     {
       "section_slug": "sousi-spetsii-masla",
@@ -1560,11 +1560,11 @@
       "category_url": "https://kuper.ru/categories/ketchup-tomatnaya-pasta",
       "output_file": "Korotko/out/sousi-spetsii-masla/ketchup-tomatnaya-pasta.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T16:39:33.329771+00:00",
+      "updated_at": "2026-05-04T16:39:33.329771+00:00",
+      "products_count": 24
     },
     {
       "section_slug": "sousi-spetsii-masla",
@@ -1574,11 +1574,11 @@
       "category_url": "https://kuper.ru/categories/gorchitsa-khren-adzhika",
       "output_file": "Korotko/out/sousi-spetsii-masla/gorchitsa-khren-adzhika.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T16:52:35.797431+00:00",
+      "updated_at": "2026-05-04T16:52:35.797431+00:00",
+      "products_count": 23
     },
     {
       "section_slug": "sousi-spetsii-masla",
@@ -1588,11 +1588,11 @@
       "category_url": "https://kuper.ru/categories/majonez",
       "output_file": "Korotko/out/sousi-spetsii-masla/majonez.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T17:08:52.675447+00:00",
+      "updated_at": "2026-05-04T17:08:52.675447+00:00",
+      "products_count": 24
     },
     {
       "section_slug": "sousi-spetsii-masla",
@@ -1602,11 +1602,11 @@
       "category_url": "https://kuper.ru/categories/uksus-limonnij-sok",
       "output_file": "Korotko/out/sousi-spetsii-masla/uksus-limonnij-sok.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T17:22:15.472316+00:00",
+      "updated_at": "2026-05-04T17:22:15.472316+00:00",
+      "products_count": 24
     },
     {
       "section_slug": "sousi-spetsii-masla",
@@ -1616,11 +1616,11 @@
       "category_url": "https://kuper.ru/categories/sol-sakhar",
       "output_file": "Korotko/out/sousi-spetsii-masla/sol-sakhar.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T17:35:25.644766+00:00",
+      "updated_at": "2026-05-04T17:35:25.644766+00:00",
+      "products_count": 24
     },
     {
       "section_slug": "chipsi-sneki-sukhofrukti",
@@ -1630,11 +1630,11 @@
       "category_url": "https://kuper.ru/categories/chipsi",
       "output_file": "Korotko/out/chipsi-sneki-sukhofrukti/chipsi.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T17:47:04.744484+00:00",
+      "updated_at": "2026-05-04T17:47:04.744484+00:00",
+      "products_count": 20
     },
     {
       "section_slug": "chipsi-sneki-sukhofrukti",
@@ -1644,11 +1644,11 @@
       "category_url": "https://kuper.ru/categories/sukhariki-grenki",
       "output_file": "Korotko/out/chipsi-sneki-sukhofrukti/sukhariki-grenki.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T17:57:25.930511+00:00",
+      "updated_at": "2026-05-04T17:57:25.930511+00:00",
+      "products_count": 17
     },
     {
       "section_slug": "chipsi-sneki-sukhofrukti",
@@ -1658,11 +1658,11 @@
       "category_url": "https://kuper.ru/categories/kukuruznie-palochki-popkorn",
       "output_file": "Korotko/out/chipsi-sneki-sukhofrukti/kukuruznie-palochki-popkorn.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T18:09:27.033955+00:00",
+      "updated_at": "2026-05-04T18:09:27.033955+00:00",
+      "products_count": 21
     },
     {
       "section_slug": "chipsi-sneki-sukhofrukti",
@@ -1672,11 +1672,11 @@
       "category_url": "https://kuper.ru/categories/semechki-orekhi-sukhofrukti",
       "output_file": "Korotko/out/chipsi-sneki-sukhofrukti/semechki-orekhi-sukhofrukti.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T18:20:56.150714+00:00",
+      "updated_at": "2026-05-04T18:20:56.150714+00:00",
+      "products_count": 20
     },
     {
       "section_slug": "chipsi-sneki-sukhofrukti",
@@ -1686,11 +1686,11 @@
       "category_url": "https://kuper.ru/categories/khlebtsi-kreker",
       "output_file": "Korotko/out/chipsi-sneki-sukhofrukti/khlebtsi-kreker.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T18:33:17.472032+00:00",
+      "updated_at": "2026-05-04T18:33:17.472032+00:00",
+      "products_count": 22
     },
     {
       "section_slug": "chipsi-sneki-sukhofrukti",
@@ -1700,11 +1700,11 @@
       "category_url": "https://kuper.ru/categories/batonchiki",
       "output_file": "Korotko/out/chipsi-sneki-sukhofrukti/batonchiki.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T18:47:51.900861+00:00",
+      "updated_at": "2026-05-04T18:47:51.900861+00:00",
+      "products_count": 20
     },
     {
       "section_slug": "chipsi-sneki-sukhofrukti",
@@ -1714,11 +1714,11 @@
       "category_url": "https://kuper.ru/categories/vyalenaya-riba-kalmari",
       "output_file": "Korotko/out/chipsi-sneki-sukhofrukti/vyalenaya-riba-kalmari.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T19:00:11.833356+00:00",
+      "updated_at": "2026-05-04T19:00:11.833356+00:00",
+      "products_count": 22
     },
     {
       "section_slug": "chipsi-sneki-sukhofrukti",
@@ -1728,11 +1728,11 @@
       "category_url": "https://kuper.ru/categories/myasnie-sneki",
       "output_file": "Korotko/out/chipsi-sneki-sukhofrukti/myasnie-sneki.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T19:12:58.495221+00:00",
+      "updated_at": "2026-05-04T19:12:58.495221+00:00",
+      "products_count": 23
     },
     {
       "section_slug": "konservi-solenya",
@@ -1742,11 +1742,11 @@
       "category_url": "https://kuper.ru/categories/ovoshchnie-konservi-gribi",
       "output_file": "Korotko/out/konservi-solenya/ovoshchnie-konservi-gribi.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T19:26:08.890638+00:00",
+      "updated_at": "2026-05-04T19:26:08.890638+00:00",
+      "products_count": 24
     },
     {
       "section_slug": "konservi-solenya",
@@ -1756,11 +1756,11 @@
       "category_url": "https://kuper.ru/categories/kukuruza-goroshek-fasol",
       "output_file": "Korotko/out/konservi-solenya/kukuruza-goroshek-fasol.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T19:44:32.332792+00:00",
+      "updated_at": "2026-05-04T19:44:32.332792+00:00",
+      "products_count": 22
     },
     {
       "section_slug": "konservi-solenya",
@@ -1770,11 +1770,11 @@
       "category_url": "https://kuper.ru/categories/olivki-maslini-kapersi",
       "output_file": "Korotko/out/konservi-solenya/olivki-maslini-kapersi.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T20:06:53.743589+00:00",
+      "updated_at": "2026-05-04T20:06:53.743589+00:00",
+      "products_count": 24
     },
     {
       "section_slug": "konservi-solenya",
@@ -1784,11 +1784,11 @@
       "category_url": "https://kuper.ru/categories/ribnie-konservi",
       "output_file": "Korotko/out/konservi-solenya/ribnie-konservi.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T20:19:15.424382+00:00",
+      "updated_at": "2026-05-04T20:19:15.424382+00:00",
+      "products_count": 22
     },
     {
       "section_slug": "konservi-solenya",
@@ -1798,11 +1798,11 @@
       "category_url": "https://kuper.ru/categories/konservirovannie-frukti-kompoti",
       "output_file": "Korotko/out/konservi-solenya/konservirovannie-frukti-kompoti.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T20:32:12.581373+00:00",
+      "updated_at": "2026-05-04T20:32:12.581373+00:00",
+      "products_count": 23
     },
     {
       "section_slug": "konservi-solenya",
@@ -1812,11 +1812,11 @@
       "category_url": "https://kuper.ru/categories/varene-dzhem-konfityury",
       "output_file": "Korotko/out/konservi-solenya/varene-dzhem-konfityury.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T20:44:36.365643+00:00",
+      "updated_at": "2026-05-04T20:44:36.365643+00:00",
+      "products_count": 22
     },
     {
       "section_slug": "podarochnie-korzini",
@@ -1826,11 +1826,11 @@
       "category_url": "https://kuper.ru/categories/podarochnie-korzini",
       "output_file": "Korotko/out/podarochnie-korzini/podarochnie-korzini.json",
       "existing_items_file": null,
-      "status": "pending",
+      "status": "done",
       "error": null,
-      "fetched_at": null,
-      "updated_at": null,
-      "products_count": 0
+      "fetched_at": "2026-05-04T20:48:11.526190+00:00",
+      "updated_at": "2026-05-04T20:48:11.526190+00:00",
+      "products_count": 1
     }
   ]
 }

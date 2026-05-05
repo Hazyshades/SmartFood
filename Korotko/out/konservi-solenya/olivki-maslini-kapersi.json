@@ -1,0 +1,1997 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/olivki-maslini-kapersi",
+    "fetched_at": "2026-05-04T20:06:53.712299+00:00"
+  },
+  "section": {
+    "slug": "konservi-solenya",
+    "name": "Консервы, соленья, варенье"
+  },
+  "category": {
+    "slug": "olivki-maslini-kapersi",
+    "name": "Оливки, маслины, каперсы",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Консервы, соленья, варенье",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Вода, соки, напитки",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Подарочные корзины",
+      "Оливки, маслины, каперсы"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/24617834-masliny-federici-bez-kostochki-300-g-c1101ca",
+      "external_id": "24617834",
+      "name": "Маслины Federici без косточки 300 г",
+      "price_text": "Цена без скидки за 1 шт.209,00 ₽Цена со скидкой за 1 шт.179,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.179,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NjE3ODM0L29yaWdpbmFsLzEvMjAyNi0wNC0wNiUyMDExJTNBMTclM0E1Ny45MTI5OTAlMkIwMCUzQTAwLzI0NjE3ODM0XzEuanBn.avif",
+      "card_text": "4,9\n3\nСкидка\n-14%\nМаслины Federici без косточки 300 г\n300 г\nЦена без скидки за 1 шт.\n209,00 ₽\nЦена со скидкой за 1 шт.\n179,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/31572737-masliny-botanica-bez-kostochki-280-g-45992fa",
+      "external_id": "31572737",
+      "name": "Маслины Botanica без косточки 280 г",
+      "price_text": "Цена за 1 шт.153,00 ₽",
+      "old_price_text": "Цена за 1 шт.153,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxNTcyNzM3L29yaWdpbmFsLzEvMjAyNC0wMi0yMVQxMCUzQTE1JTNBNTMuMjcxNTY2JTJCMDAlM0EwMC8zMTU3MjczN18xLmpwZw==.avif",
+      "card_text": "4,6\n3\nBMPL 10% от 2 шт\nМаслины Botanica без косточки 280 г\n280 г\nЦена за 1 шт.\n153,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19755939-olivki-metro-chef-gigantskie-bez-kostochki-835-g-4b40776",
+      "external_id": "19755939",
+      "name": "Оливки Metro Chef гигантские без косточки 835 г",
+      "price_text": "Цена за 1 шт.889,00 ₽",
+      "old_price_text": "Цена за 1 шт.889,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NzU1OTM5L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDglM0E1MC4zMTA3NTUlMkIwMCUzQTAwLzE5NzU1OTM5XzEuanBn.avif",
+      "card_text": "4,2\n47\nОливки Metro Chef гигантские без косточки 835 г\n835 г\nЦена за 1 шт.\n889,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/26919675-masliny-metro-chef-bez-kostochki-300-g-c3eaadf",
+      "external_id": "26919675",
+      "name": "Маслины Metro Chef без косточки 300 г",
+      "price_text": "Цена за 1 шт.198,00 ₽",
+      "old_price_text": "Цена за 1 шт.198,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2OTE5Njc1L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0E0Mi4wNDkwMDklMkIwMCUzQTAwLzI2OTE5Njc1XzEuanBn.avif",
+      "card_text": "4\n1\nМаслины Metro Chef без косточки 300 г\n300 г\nЦена за 1 шт.\n198,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/28904946-masliny-monini-chernye-krupnye-bez-kostochki-385-g-e9aadf8",
+      "external_id": "28904946",
+      "name": "Маслины Monini черные крупные без косточки 385 г",
+      "price_text": "Цена без скидки за 1 шт.369,00 ₽Цена со скидкой за 1 шт.234,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.234,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4OTA0OTQ2L29yaWdpbmFsLzEvMjAyNC0wMS0xNlQxMSUzQTI5JTNBMDYuNTEzNDA2JTJCMDAlM0EwMC8yODkwNDk0Nl8xLmpwZw==.avif",
+      "card_text": "мало оценок\n1\nСкидка\n-37%\nМаслины Monini черные крупные без косточки 385 г\n385 г\nЦена без скидки за 1 шт.\n369,00 ₽\nЦена со скидкой за 1 шт.\n234,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/25291836-olivki-federici-zelenye-bez-kostochki-300-g-ff32c0e",
+      "external_id": "25291836",
+      "name": "Оливки Federici зеленые без косточки 300 г",
+      "price_text": "Цена без скидки за 1 шт.205,00 ₽Цена со скидкой за 1 шт.186,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.186,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1MjkxODM2L29yaWdpbmFsLzEvMjAyNS0xMC0zMCUyMDEwJTNBNTElM0ExOS41NzE1NjglMkIwMCUzQTAwLzI1MjkxODM2XzEuanBn.avif",
+      "card_text": "3,4\n5\nСкидка\n-9%\nОливки Federici зеленые без косточки 300 г\n300 г\nЦена без скидки за 1 шт.\n205,00 ₽\nЦена со скидкой за 1 шт.\n186,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/28904940-olivki-monini-zelenye-krupnye-bez-kostochki-385-g-780ca2f",
+      "external_id": "28904940",
+      "name": "Оливки Monini зеленые крупные без косточки 385 г",
+      "price_text": "Цена без скидки за 1 шт.449,00 ₽Цена со скидкой за 1 шт.269,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.269,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4OTA0OTQwL29yaWdpbmFsLzEvMjAyNC0wMS0xNlQxMSUzQTI5JTNBMDUuNzY5MDYyJTJCMDAlM0EwMC8yODkwNDk0MF8xLmpwZw==.avif",
+      "card_text": "Скидка\n-40%\nОливки Monini зеленые крупные без косточки 385 г\n385 г\nЦена без скидки за 1 шт.\n449,00 ₽\nЦена со скидкой за 1 шт.\n269,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/21584212-masliny-metro-chef-rezanye-300-g-bf1d650",
+      "external_id": "21584212",
+      "name": "Маслины Metro Chef резаные 300 г",
+      "price_text": "Цена за 1 шт.161,00 ₽",
+      "old_price_text": "Цена за 1 шт.161,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxNTg0MjEyL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0EzNC40MDg2NDYlMkIwMCUzQTAwLzIxNTg0MjEyXzEuanBn.avif",
+      "card_text": "4,4\n7\nBMPL 10% от 3 шт\nМаслины Metro Chef резаные 300 г\n300 г\nЦена за 1 шт.\n161,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/12007-olivki-iposea-zelenye-gigantskie-s-kostochkoy-500-g-95c6d95",
+      "external_id": "12007",
+      "name": "Оливки Iposea зеленые гигантские с косточкой 500 г",
+      "price_text": "Цена без скидки за 1 шт.679,00 ₽Цена со скидкой за 1 шт.569,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.569,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMDA3L29yaWdpbmFsLzEvMjAyNC0xMS0xMyUyMDE1JTNBNTAlM0EyNy4zMDYxNDIlMkIwMCUzQTAwLzEyMDA3XzEuanBn.avif",
+      "card_text": "4,6\n11\nСкидка\n-16%\nОливки Iposea зеленые гигантские с косточкой 500 г\n500 г\nЦена без скидки за 1 шт.\n679,00 ₽\nЦена со скидкой за 1 шт.\n569,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24617852-olivki-federici-s-limonom-300-g-5623d7f",
+      "external_id": "24617852",
+      "name": "Оливки Federici с лимоном 300 г",
+      "price_text": "Цена без скидки за 1 шт.232,00 ₽Цена со скидкой за 1 шт.199,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.199,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NjE3ODUyL29yaWdpbmFsLzEvMjAyMy0wNi0wNlQwNSUzQTIzJTNBNDguNzI1OTQxJTJCMDAlM0EwMC8yNDYxNzg1Ml8xLmpwZw==.avif",
+      "card_text": "4,5\n2\nСкидка\n-14%\nОливки Federici с лимоном 300 г\n300 г\nЦена без скидки за 1 шт.\n232,00 ₽\nЦена со скидкой за 1 шт.\n199,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/18787091-olivki-botanica-zelenye-srednie-bez-kostochek-280-g-809d2a7",
+      "external_id": "18787091",
+      "name": "Оливки Botanica зеленые средние без косточек 280 г",
+      "price_text": "Цена за 1 шт.153,00 ₽",
+      "old_price_text": "Цена за 1 шт.153,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4Nzg3MDkxL29yaWdpbmFsLzEvMjAyMi0wOC0yMlQxNSUzQTIwJTNBMjQuNzA3MDAwJTJCMDAlM0EwMC8xODc4NzA5MV8xLmpwZw==.avif",
+      "card_text": "3,6\n5\nBMPL 10% от 2 шт\nОливки Botanica зеленые средние без косточек 280 г\n280 г\nЦена за 1 шт.\n153,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/87399-olivki-iberica-zelenye-bez-kostochki-300-g-90de033",
+      "external_id": "87399",
+      "name": "Оливки Iberica зеленые без косточки 300 г",
+      "price_text": "Цена без скидки за 1 шт.242,00 ₽Цена со скидкой за 1 шт.189,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.189,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg3Mzk5L29yaWdpbmFsLzEvMjAyNS0xMS0wNSUyMDExJTNBMzUlM0E1NS44MDQ4MTUlMkIwMCUzQTAwLzg3Mzk5XzEuanBn.avif",
+      "card_text": "5\n1\nСкидка\n-22%\nОливки Iberica зеленые без косточки 300 г\n300 г\nЦена без скидки за 1 шт.\n242,00 ₽\nЦена со скидкой за 1 шт.\n189,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15947850-olivki-iberica-zelenye-bez-kostochki-170-g-af24d67",
+      "external_id": "15947850",
+      "name": "Оливки Iberica зеленые без косточки 170 г",
+      "price_text": "Цена без скидки за 1 шт.188,00 ₽Цена со скидкой за 1 шт.129,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1OTQ3ODUwL29yaWdpbmFsLzEvMjAyMy0xMS0zMFQxOCUzQTQ5JTNBNDkuNjQ3MjM5JTJCMDAlM0EwMC8xNTk0Nzg1MF8xLmpwZw==.avif",
+      "card_text": "3,3\n3\nСкидка\n-31%\nОливки Iberica зеленые без косточки 170 г\n170 г\nЦена без скидки за 1 шт.\n188,00 ₽\nЦена со скидкой за 1 шт.\n129,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/28159-olivki-bondyuel-bez-kostochki-300-g",
+      "external_id": "28159",
+      "name": "Оливки Бондюэль без косточки 300 г",
+      "price_text": "Цена за 1 шт.228,00 ₽",
+      "old_price_text": "Цена за 1 шт.228,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4MTU5L29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDE2JTNBMzElM0EyMi41Nzk1OTclMkIwMCUzQTAwLzI4MTU5XzEuanBn.avif",
+      "card_text": "4,4\n12\nОливки Бондюэль без косточки 300 г\n300 г\nЦена за 1 шт.\n228,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/16174261-olivki-marmarabirlik-xs-extra-natural-nye-chernye-s-kostochkoy-200-g-8a58c98",
+      "external_id": "16174261",
+      "name": "Оливки Marmarabirlik XS-Extra натуральные черные с...",
+      "price_text": "Цена без скидки за 1 шт.292,00 ₽Цена со скидкой за 1 шт.229,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.229,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MTc0MjYxL29yaWdpbmFsLzEvMjAyMy0xMS0zMFQxOCUzQTUzJTNBMjEuMDQwNjExJTJCMDAlM0EwMC8xNjE3NDI2MV8xLmpwZw==.avif",
+      "card_text": "мало оценок\n2\nСкидка\n-22%\nОливки Marmarabirlik XS-Extra натуральные черные с...\n200 г\nЦена без скидки за 1 шт.\n292,00 ₽\nЦена со скидкой за 1 шт.\n229,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/28904970-olivki-monini-zelenye-s-semgoy-300-g",
+      "external_id": "28904970",
+      "name": "Оливки Monini зеленые с семгой 300 г",
+      "price_text": "Цена без скидки за 1 шт.349,00 ₽Цена со скидкой за 1 шт.209,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.209,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4OTA0OTcwL29yaWdpbmFsLzEvMjAyNi0wNC0wMyUyMDExJTNBMTklM0EyMS40NjExNDQlMkIwMCUzQTAwLzI4OTA0OTcwXzEuanBn.avif",
+      "card_text": "Скидка\n-40%\nОливки Monini зеленые с семгой 300 г\n300 г\nЦена без скидки за 1 шт.\n349,00 ₽\nЦена со скидкой за 1 шт.\n209,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/43928911-assorti-olivok-federici-s-kostochkoy-300-g",
+      "external_id": "43928911",
+      "name": "Ассорти оливок Federici с косточкой 300 г",
+      "price_text": "Цена без скидки за 1 шт.499,00 ₽Цена со скидкой за 1 шт.339,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.339,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQzOTI4OTExL29yaWdpbmFsLzEvMjAyNC0xMi0yMyUyMDE1JTNBNDglM0EwMi4wMTQ0NjclMkIwMCUzQTAwLzQzOTI4OTExXzEuanBn.jpg",
+      "card_text": "Скидка\n-32%\nАссорти оливок Federici с косточкой 300 г\n300 г\nЦена без скидки за 1 шт.\n499,00 ₽\nЦена со скидкой за 1 шт.\n339,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24417-masliny-bondyuel-bez-kostochki-300-g",
+      "external_id": "24417",
+      "name": "Маслины Бондюэль без косточки 300 г",
+      "price_text": "Цена за 1 шт.218,00 ₽",
+      "old_price_text": "Цена за 1 шт.218,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NDE3L29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDE2JTNBMzElM0EyNS4xNzI1ODklMkIwMCUzQTAwLzI0NDE3XzEuanBn.jpg",
+      "card_text": "4,4\n13\nМаслины Бондюэль без косточки 300 г\n300 г\nЦена за 1 шт.\n218,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19427-olivki-aro-chernye-bez-kostochki-300-g-f192e95",
+      "external_id": "19427",
+      "name": "Оливки Aro черные без косточки 300 г",
+      "price_text": "Цена за 1 шт.142,00 ₽",
+      "old_price_text": "Цена за 1 шт.142,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NDI3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0ExNC45NDQ4OTYlMkIwMCUzQTAwLzE5NDI3XzEuanBn.jpg",
+      "card_text": "4,3\n17\nОливки Aro черные без косточки 300 г\n300 г\nЦена за 1 шт.\n142,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19456-olivki-aro-zelenye-bez-kostochki-300-g-ec3af99",
+      "external_id": "19456",
+      "name": "Оливки ARO зеленые без косточки 300 г",
+      "price_text": "Цена за 1 шт.131,00 ₽",
+      "old_price_text": "Цена за 1 шт.131,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NDU2L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0EwNC43MDgxMjAlMkIwMCUzQTAwLzE5NDU2XzEuanBn.jpg",
+      "card_text": "3,4\n8\nОливки ARO зеленые без косточки 300 г\n300 г\nЦена за 1 шт.\n131,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24415-masliny-iberica-mini-bez-kostochki-300-g-41cda2b",
+      "external_id": "24415",
+      "name": "Маслины Iberica mini без косточки 300 г",
+      "price_text": "Цена без скидки за 1 шт.271,00 ₽Цена со скидкой за 1 шт.189,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.189,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NDE1L29yaWdpbmFsLzEvMjAyNS0xMC0zMCUyMDEwJTNBNTMlM0ExNi4yOTg5NzclMkIwMCUzQTAwLzI0NDE1XzEuanBn.jpg",
+      "card_text": "4,9\n3\nСкидка\n-30%\nМаслины Iberica mini без косточки 300 г\n300 г\nЦена без скидки за 1 шт.\n271,00 ₽\nЦена со скидкой за 1 шт.\n189,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/61175-olivki-iberika-zelenye-s-limonom-300-g-af5a122",
+      "external_id": "61175",
+      "name": "Оливки Iberika зеленые с лимоном 300 г",
+      "price_text": "Цена без скидки за 1 шт.242,00 ₽Цена со скидкой за 1 шт.179,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.179,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzYxMTc1L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNTElM0EzMy43NzQwMjklMkIwMCUzQTAwLzYxMTc1XzEuanBn.jpg",
+      "card_text": "5\n6\nСкидка\n-26%\nОливки Iberika зеленые с лимоном 300 г\n300 г\nЦена без скидки за 1 шт.\n242,00 ₽\nЦена со скидкой за 1 шт.\n179,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1093830-masliny-maestro-de-oliva-chernye-krupnye-bez-kostochki-280-g-9be34e8",
+      "external_id": "1093830",
+      "name": "Маслины Maestro de Oliva черные крупные без косточки 280 г",
+      "price_text": "Цена за 1 шт.199,00 ₽",
+      "old_price_text": "Цена за 1 шт.199,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwOTM4MzAvb3JpZ2luYWwvMS8yMDIyLTA4LTIzVDA5JTNBMTUlM0ExNi4xMTUwMDAlMkIwMCUzQTAwLzEwOTM4MzBfMS5qcGc=.jpg",
+      "card_text": "мало оценок\nМаслины Maestro de Oliva черные крупные без косточки 280 г\n280 г\nЦена за 1 шт.\n199,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/61174-olivki-iberika-zelenye-s-anchousom-300-g-9e871d5",
+      "external_id": "61174",
+      "name": "Оливки Iberika зеленые с анчоусом 300 г",
+      "price_text": "Цена без скидки за 1 шт.248,00 ₽Цена со скидкой за 1 шт.179,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.179,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzYxMTc0L29yaWdpbmFsLzEvMjAyNS0xMS0yNyUyMDE0JTNBNTglM0E0NC4xNTY5NjMlMkIwMCUzQTAwLzYxMTc0XzEuanBn.jpg",
+      "card_text": "мало оценок\n1\nСкидка\n-28%\nОливки Iberika зеленые с анчоусом 300 г\n300 г\nЦена без скидки за 1 шт.\n248,00 ₽\nЦена со скидкой за 1 шт.\n179,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/24617834-masliny-federici-bez-kostochki-300-g-c1101ca",
+      "external_id": "24617834",
+      "name": "Маслины Federici без косточки 300 г",
+      "price_line": "179,00 ₽ за 300 г",
+      "composition": "Вода питьевая, маслины без косточки, соль пищевая, фиксатор окраски: глюконат железа.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Маслины",
+        "Структура": "Без косточки",
+        "Вес": "300.0 г",
+        "Заливка": "Рассол",
+        "Способ обработки": "Консервированные",
+        "Способ консервации": "Солёные",
+        "Размер": "Средние",
+        "Страна происхождения": "Испания",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре не выше +25°C",
+        "Срок хранения": "3,0 г"
+      },
+      "description": "Маслины без косточки торговой марки Federici — это вкусный и полезный продукт, который украсит любое блюдо от салатов до супов. В основном маслины используются как холодная закуска и подаются к мясу, рыбе, овощам, сырам, мартини.",
+      "collections_line": "В подборках Вид упаковки: Металлическая банкаВес, гр: 201 - 300Способ обработки: КонсервированныеБренд: FedericiКалорийность на 100 гр, ккал: 100 - 200Структура: Без косточкиТип продукта: Маслины",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2024-06-20",
+          "text": "Замечательные маслины, маленькие, но вкусные.Брали для пиццы.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Кира",
+          "date": "2024-01-31",
+          "text": "Хорошие маслины и вкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2023-12-30",
+          "text": "Вполне неплохие",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NjE3ODM0L29yaWdpbmFsLzEvMjAyNi0wNC0wNiUyMDExJTNBMTclM0E1Ny45MTI5OTAlMkIwMCUzQTAwLzI0NjE3ODM0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Оливки, маслины, каперсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/31572737-masliny-botanica-bez-kostochki-280-g-45992fa",
+      "external_id": "31572737",
+      "name": "Маслины Botanica без косточки 280 г",
+      "price_line": "153,00 ₽ за 280 г",
+      "composition": "Вода, маслины, соль пищевая, фиксатор окраски",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Маслины",
+        "Вес": "280.0 г",
+        "Заливка": "Рассол",
+        "Способ обработки": "Консервированные",
+        "Способ консервации": "Пастеризованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "12 мес"
+      },
+      "description": "Крупные, цельные маслины с плотной мякотью без косточки Отличаются нежным, в меру соленым вкусом Идеально подойдут как в качестве ингредиента для сложных блюд, так и самостоятельной закуски",
+      "collections_line": "В подборках Вид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 201 - 300Способ обработки: КонсервированныеБренд: BotanicaТип продукта: Маслины",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Аминат",
+          "date": "2026-04-13",
+          "text": "Вкусные, но очень много воды.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ростислав",
+          "date": "2025-08-15",
+          "text": "Вкус норм. Банка, не совсем заполнена.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2025-03-12",
+          "text": "Вкусные маслины!Рекомендую к покупке!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxNTcyNzM3L29yaWdpbmFsLzEvMjAyNC0wMi0yMVQxMCUzQTE1JTNBNTMuMjcxNTY2JTJCMDAlM0EwMC8zMTU3MjczN18xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Оливки, маслины, каперсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19755939-olivki-metro-chef-gigantskie-bez-kostochki-835-g-4b40776",
+      "external_id": "19755939",
+      "name": "Оливки Metro Chef гигантские без косточки 835 г",
+      "price_line": "949,00 ₽ за 835 г",
+      "composition": "Оливки гигантские без косточек, вода, красный перец, чеснок, соль, винный уксус, специи, усилитель вкуса глутамат натрия, регулятор кислотности Е330, антиокислитель Е300, может содержать сульфиты.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Оливки",
+        "Структура": "Без косточки",
+        "Начинка и добавки": "Перец",
+        "Вес": "835.0 г",
+        "Заливка": "Уксус",
+        "Способ обработки": "Консервированные",
+        "Способ консервации": "Пастеризованные",
+        "Размер": "Крупные",
+        "Страна происхождения": "Испания",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от 0°С до +25°С",
+        "Срок хранения": "3 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefВид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: 100 - 200Начинка и добавки: ПерецВес, гр: 701 - 1000Способ обработки: КонсервированныеСтруктура: Без косточкиТип продукта: Оливки",
+      "reviews_summary": {
+        "rating_value": 4.2,
+        "review_count": 47,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Светлана",
+          "date": "2026-04-18",
+          "text": "Очень вкусные оливки. Не думаю, что рецепт аутентичный средиземноморский, мне кажется, всё-таки русифицированный. Что ж, получается, что в России оливки делают лучше, чем собственно в средиземноморских странах 😁 Спасибо!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александр",
+          "date": "2025-08-24",
+          "text": "Отличные оливки, вкусный рассол с овощами.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2025-06-22",
+          "text": "Очень вкусные. Беру уже не первый раз.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NzU1OTM5L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDglM0E1MC4zMTA3NTUlMkIwMCUzQTAwLzE5NzU1OTM5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Оливки, маслины, каперсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/26919675-masliny-metro-chef-bez-kostochki-300-g-c3eaadf",
+      "external_id": "26919675",
+      "name": "Маслины Metro Chef без косточки 300 г",
+      "price_line": "198,00 ₽ за 300 г",
+      "composition": "Вода, маслины, соль, фиксатор окраски: глюконат железа",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Маслины",
+        "Структура": "Без косточки",
+        "Вес": "300.0 г",
+        "Способ обработки": "Консервированные",
+        "Способ консервации": "Стерилизованные",
+        "Вид упаковки": "Гассет пакет",
+        "Условия хранения": "При температуре от +5°С до +25°С",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Способ обработки: КонсервированныеВид упаковки: Гассет пакетКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 201 - 300Структура: Без косточкиТип продукта: МаслиныБренд: METRO Chef",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 1,
+        "best_rating": 2,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Андрей",
+          "date": "2023-12-30",
+          "text": "Не все цельные, поломанные, невкусные",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2OTE5Njc1L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0E0Mi4wNDkwMDklMkIwMCUzQTAwLzI2OTE5Njc1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Оливки, маслины, каперсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/28904946-masliny-monini-chernye-krupnye-bez-kostochki-385-g-e9aadf8",
+      "external_id": "28904946",
+      "name": "Маслины Monini черные крупные без косточки 385 г",
+      "price_line": "234,00 ₽ за 385 г",
+      "composition": "Вода питьевая, маслины, соль, фиксатор окраски: глюконат железа",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Маслины",
+        "Структура": "Без косточки",
+        "Вес": "385.0 г",
+        "Заливка": "Маринад",
+        "Способ обработки": "Консервированные",
+        "Способ консервации": "Маринованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 301 - 400Способ обработки: КонсервированныеСтруктура: Без косточкиТип продукта: МаслиныБренд: Monini",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4OTA0OTQ2L29yaWdpbmFsLzEvMjAyNC0wMS0xNlQxMSUzQTI5JTNBMDYuNTEzNDA2JTJCMDAlM0EwMC8yODkwNDk0Nl8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Оливки, маслины, каперсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/25291836-olivki-federici-zelenye-bez-kostochki-300-g-ff32c0e",
+      "external_id": "25291836",
+      "name": "Оливки Federici зеленые без косточки 300 г",
+      "price_line": "186,00 ₽ за 300 г",
+      "composition": "Вода питьевая, оливки без косточки, соль, регулятор кислотности: молочная кислота.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Оливки",
+        "Структура": "Без косточки",
+        "Вес": "300.0 г",
+        "Заливка": "Маринад",
+        "Способ обработки": "Консервированные",
+        "Способ консервации": "Маринованные",
+        "Страна происхождения": "Испания",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от +5°С до +25°С и относительной влажности воздуха не более 0%",
+        "Срок хранения": "3,0 г",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре +2°С до +6°С",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Оливки Federici зеленые без косточки — это изысканное угощение размером 300 г. Они отличаются нежным вкусом и ароматом, идеально подходят для закусок, салатов или добавления в разнообразные блюда. Насладитесь качеством и аутентичностью зеленых оливок Federici без косточки.",
+      "collections_line": "В подборках Бренд: FedericiСпособ обработки: КонсервированныеСтруктура: Без косточкиТип продукта: ОливкиВид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 201 - 300",
+      "reviews_summary": {
+        "rating_value": 3.4,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Антон",
+          "date": "2025-09-20",
+          "text": "Суховатые оливки. В качестве отдельной закуски не очень хороши, но вот в составе блюд сойдет.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Кристина",
+          "date": "2024-08-18",
+          "text": "Очень соленые, сухие оливки с горечью. Даже сыр/мед не особо спасает ситуацию",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-30",
+          "text": "Соленные, много мыких, товар не понравился",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1MjkxODM2L29yaWdpbmFsLzEvMjAyNS0xMC0zMCUyMDEwJTNBNTElM0ExOS41NzE1NjglMkIwMCUzQTAwLzI1MjkxODM2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Оливки, маслины, каперсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/28904940-olivki-monini-zelenye-krupnye-bez-kostochki-385-g-780ca2f",
+      "external_id": "28904940",
+      "name": "Оливки Monini зеленые крупные без косточки 385 г",
+      "price_line": "269,00 ₽ за 385 г",
+      "composition": "Вода питьевая, оливки, соль, регуляторы кислотности: молочная кислота, лимонная кислота",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Оливки",
+        "Структура": "Без косточки",
+        "Вес": "385.0 г",
+        "Заливка": "Маринад",
+        "Способ обработки": "Консервированные",
+        "Способ консервации": "Маринованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от +2°С до +6°С",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: MoniniВид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 301 - 400Способ обработки: КонсервированныеСтруктура: Без косточкиТип продукта: Оливки",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4OTA0OTQwL29yaWdpbmFsLzEvMjAyNC0wMS0xNlQxMSUzQTI5JTNBMDUuNzY5MDYyJTJCMDAlM0EwMC8yODkwNDk0MF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Оливки, маслины, каперсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/21584212-masliny-metro-chef-rezanye-300-g-bf1d650",
+      "external_id": "21584212",
+      "name": "Маслины Metro Chef резаные 300 г",
+      "price_line": "187,00 ₽ за 300 г",
+      "composition": "Вода, маслины, соль, фиксатор окраски.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Маслины",
+        "Структура": "Без косточки",
+        "Вес": "300.0 г",
+        "Заливка": "Рассол",
+        "Способ обработки": "Консервированные",
+        "Способ консервации": "Стерилизованные",
+        "Размер": "Средние",
+        "Особенности": "Резаные",
+        "Страна происхождения": "Испания",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от 0°С до +35°С",
+        "Срок хранения": "3,0 г"
+      },
+      "description": null,
+      "collections_line": "В подборках Бренд: METRO ChefВид упаковки: Металлическая банкаВес, гр: 201 - 300Способ обработки: КонсервированныеТип продукта: МаслиныКалорийность на 100 гр, ккал: 100 - 200Структура: Без косточки",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Гульсина",
+          "date": "2026-05-01",
+          "text": "Самые удобные маслины для пицы.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2026-01-22",
+          "text": "Не совсем понравились. Ела так из банки ложкой. Что то не то во вкусе. Все дольки целые, упругие. Железом от банки не отдаёт, но наверное насыщенности вкуса нет.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Евгения",
+          "date": "2025-12-13",
+          "text": "Не понравился привкус. Похоже на железо или что-то лекарственное. Отличаются от таких же целых. Может, на пицце будет нормально, но в свежем салате вообще не понравились.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIxNTg0MjEyL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTElM0EzNC40MDg2NDYlMkIwMCUzQTAwLzIxNTg0MjEyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Оливки, маслины, каперсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/12007-olivki-iposea-zelenye-gigantskie-s-kostochkoy-500-g-95c6d95",
+      "external_id": "12007",
+      "name": "Оливки Iposea зеленые гигантские с косточкой 500 г",
+      "price_line": "569,00 ₽ за 500 г",
+      "composition": "Оливки, вода, соль, регулятор кислотности E330 лимонная кислота, антиокислитель E300 L-Аскорбиновая кислота.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Оливки",
+        "Структура": "С косточкой",
+        "Вес": "500.0 г",
+        "Заливка": "Рассол",
+        "Способ обработки": "Консервированные",
+        "Способ консервации": "Маринованные",
+        "Размер": "Крупные",
+        "Страна происхождения": "Италия",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "При температуре от 0°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "18,0 мес",
+        "Условия хранения 2": "После вскрытия хранить в неметаллической посуде при температуре от +2°С до +8°С",
+        "Срок хранения 2": "7 сут"
+      },
+      "description": "Гигантские зеленые оливки — настоящий подарок для ценителей. Iposea специализируется на производстве консервированных овощей. Отборная продукция украсит особенный праздничный стол. Консервированные оливки не горчат и содержат нутриенты, по большей части, жиры и углеводы. В мякоти много натрия и магния, незаменимых для работы сосудов и нервной системы. В оливках содержится витамин Е и фолиевая кислота. В день хватит пригоршни, чтобы компенсировать дневную норму этих веществ. Гигантские оливки превосходно сочетаются с сырами, фетой, вином и фасолью. Они будут необычно выглядеть в солянке и добавят пикантности блюду. Гигантские оливки выпускают с косточками, будьте аккуратны при употреблении.",
+      "collections_line": "В подборках Структура: С косточкойБренд: IposeaВид упаковки: Стеклянная банкаКалорийность на 100 гр, ккал: 100 - 200Тип продукта: ОливкиВес, гр: 401 - 500Способ обработки: Консервированные",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 11,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2024-06-04",
+          "text": "О рассол просто волшебный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2024-04-16",
+          "text": "Отвратиктльные жесткие, абсооютно безвкусные оливки. Впервые такие попались",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Максим",
+          "date": "2024-03-31",
+          "text": "Пока что лучшие оливки, которые смог найти",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMDA3L29yaWdpbmFsLzEvMjAyNC0xMS0xMyUyMDE1JTNBNTAlM0EyNy4zMDYxNDIlMkIwMCUzQTAwLzEyMDA3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Оливки, маслины, каперсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24617852-olivki-federici-s-limonom-300-g-5623d7f",
+      "external_id": "24617852",
+      "name": "Оливки Federici с лимоном 300 г",
+      "price_line": "199,00 ₽ за 300 г",
+      "composition": "Вода питьевая, оливки без косточки, паста из лимона (вода питьевая, лимон, натуральный ароматизатор: лимон, загуститель: альгинат натрия), соль, усилители вкуса и аромата: глутамат натрия, 5`-рибонуклеотиды натрия 2-замещенные, регуляторы кислотности: молочная кислота, лимонная кислота, антиокислитель: аскорбиновая кислота.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Оливки",
+        "Структура": "Без косточки",
+        "Начинка и добавки": "Лимон",
+        "Вес": "300.0 г",
+        "Заливка": "Рассол",
+        "Способ обработки": "Фаршированные, Консервированные",
+        "Способ консервации": "Солёные",
+        "Размер": "Средние",
+        "Страна происхождения": "Испания",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре не выше +25°C",
+        "Срок хранения": "3 г"
+      },
+      "description": "Оливки с лимоном торговой марки Federici имеют высокие вкусовые свойства, легко усваиваются организмом из-за волокнистой структуры. Прекрасно подходят в качестве закуски, добавки в супы, как ингредиент для салатов и как самостоятельное блюдо.",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 100 - 200Вес, гр: 201 - 300Начинка и добавки: ЛимонБренд: FedericiСпособ обработки: КонсервированныеСтруктура: Без косточкиТип продукта: ОливкиВид упаковки: Металлическая банка",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Даниил",
+          "date": "2026-02-11",
+          "text": "лучше что могло произойти с оливками",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Роман",
+          "date": "2025-11-25",
+          "text": "Фаршировано не лимоном, а каким то составом, оливки сильно горчат, как будто фаршированы кожурой лимона.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NjE3ODUyL29yaWdpbmFsLzEvMjAyMy0wNi0wNlQwNSUzQTIzJTNBNDguNzI1OTQxJTJCMDAlM0EwMC8yNDYxNzg1Ml8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Оливки, маслины, каперсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/18787091-olivki-botanica-zelenye-srednie-bez-kostochek-280-g-809d2a7",
+      "external_id": "18787091",
+      "name": "Оливки Botanica зеленые средние без косточек 280 г",
+      "price_line": "153,00 ₽ за 280 г",
+      "composition": "Оливки, вода питьевая, соль поваренная пищевая, регуляторы кислотности: молочная кислота.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Оливки",
+        "Структура": "Без косточки",
+        "Вес": "280.0 г",
+        "Заливка": "Рассол",
+        "Способ обработки": "Консервированные",
+        "Способ консервации": "Пастеризованные",
+        "Размер": "Средние",
+        "Страна происхождения": "Испания",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "при температуре от +2°С до +25°С",
+        "Срок хранения": "3,0 г",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре от 0°C до +4°C",
+        "Срок хранения 2": "14 сут"
+      },
+      "description": null,
+      "collections_line": "В подборках Вид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 201 - 300Способ обработки: КонсервированныеБренд: BotanicaСтруктура: Без косточкиТип продукта: Оливки",
+      "reviews_summary": {
+        "rating_value": 3.6,
+        "review_count": 5,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2025-09-05",
+          "text": "твердые (;",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Виктор.",
+          "date": "2025-08-29",
+          "text": "Ужасно кислые...",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2025-08-27",
+          "text": "Брала в суп солянка. Вкусные.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4Nzg3MDkxL29yaWdpbmFsLzEvMjAyMi0wOC0yMlQxNSUzQTIwJTNBMjQuNzA3MDAwJTJCMDAlM0EwMC8xODc4NzA5MV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Оливки, маслины, каперсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/87399-olivki-iberica-zelenye-bez-kostochki-300-g-90de033",
+      "external_id": "87399",
+      "name": "Оливки Iberica зеленые без косточки 300 г",
+      "price_line": "189,00 ₽ за 300 г",
+      "composition": "вода, оливки, соль, усилитель вкуса и аромата: Е621, регуляторы кислотности: Е330, Е270, антиокислитель: Е300.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Оливки",
+        "Структура": "Без косточки",
+        "Вес": "300.0 г",
+        "Заливка": "Рассол",
+        "Способ обработки": "Консервированные",
+        "Способ консервации": "Маринованные",
+        "Размер": "Средние",
+        "Страна происхождения": "Испания",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре не выше +25°С",
+        "Срок хранения": "3,0 г"
+      },
+      "description": "Зеленые оливки собирают в октябре-ноябре, тщательно сортируют, обрабатывают и консервируют в специальном рассоле. Испанские зеленые оливки удобно использовать в качестве ингредиента горячих блюд, салатов и закусок средиземноморской кухни, а также в качестве самостоятельной закуски к аперитиву или как снэк. Металлическая банка с системой быстрого открывания крышечки «easy open» — удобный и безопасный доступ к продукту.",
+      "collections_line": "В подборках Способ обработки: КонсервированныеСтруктура: Без косточкиБренд: IbericaТип продукта: ОливкиВид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 201 - 300",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Спасская",
+          "date": "2022-10-07",
+          "text": "Прекрасно подходят для салатов и солянки",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg3Mzk5L29yaWdpbmFsLzEvMjAyNS0xMS0wNSUyMDExJTNBMzUlM0E1NS44MDQ4MTUlMkIwMCUzQTAwLzg3Mzk5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Оливки, маслины, каперсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15947850-olivki-iberica-zelenye-bez-kostochki-170-g-af24d67",
+      "external_id": "15947850",
+      "name": "Оливки Iberica зеленые без косточки 170 г",
+      "price_line": "129,00 ₽ за 170 г",
+      "composition": "Вода, оливки без косточки, соль, усилитель вкуса и аромата: Е621, регуляторы кислотности: Е330, Е270, антиокислитель: Е300.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Оливки",
+        "Структура": "Без косточки",
+        "Вес": "170.0 г",
+        "Заливка": "Рассол",
+        "Способ обработки": "Консервированные",
+        "Способ консервации": "Маринованные",
+        "Размер": "Средние",
+        "Страна происхождения": "Испания",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Может содержать фрагменты косточек.",
+        "Условия хранения": "При температуре от +2°С до +25°С",
+        "Срок хранения": "2,0 г",
+        "Условия хранения 2": "После вскрытия упаковки хранить при температуре +4(±2)°С",
+        "Срок хранения 2": "5 сут"
+      },
+      "description": "Iberica- cамый широкий ассортимент испанских продуктов с наилучшим соотношением между ценой и качеством: натуральное оливковое масло класса экстра, оливковое масло, виноградное масло, консервированные зеленые оливки, маслины, испанские закуски, вино, разнообразные натуральные уксусы и тунец.",
+      "collections_line": "В подборках Бренд: IbericaВид упаковки: ПакетКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 101 - 200Структура: Без косточкиСпособ обработки: КонсервированныеТип продукта: Оливки",
+      "reviews_summary": {
+        "rating_value": 3.3,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2025-09-06",
+          "text": "вкусные!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Валентина",
+          "date": "2024-01-21",
+          "text": "Оливки с косточками!!!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2023-04-09",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1OTQ3ODUwL29yaWdpbmFsLzEvMjAyMy0xMS0zMFQxOCUzQTQ5JTNBNDkuNjQ3MjM5JTJCMDAlM0EwMC8xNTk0Nzg1MF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Оливки, маслины, каперсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/28159-olivki-bondyuel-bez-kostochki-300-g",
+      "external_id": "28159",
+      "name": "Оливки Бондюэль без косточки 300 г",
+      "price_line": "239,00 ₽ за 300 г",
+      "composition": "оливки без косточки, вода питьевая, соль, регуляторы кислотности: лимонная кислота, молочная кислота, антиокислитель: аскорбиновая кислота, уплотнитель: хлорид кальция",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Оливки",
+        "Структура": "Без косточки",
+        "Вес": "300.0 г",
+        "Заливка": "Рассол",
+        "Способ обработки": "Консервированные",
+        "Способ консервации": "Маринованные",
+        "Размер": "Средние",
+        "Страна происхождения": "Испания",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "при температуре от 0°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "3 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре +4(±2)°С",
+        "Срок хранения 2": "7 сут"
+      },
+      "description": "Оливки без косточки, выращенные и собраны в солнечной Испании, обладают ярким и сочным вкусом, а также наполнены Омега 3 и 6 жирными кислотами. Мы строго следим за качеством — в банку попадают только тщательно отобранные по размеру, зрелые плоды со сбалансированным вкусом. Оливки без косточки идеально дополнят и разнообразят праздничный стол. Порадуйте близких вкусной закуской от Бондюэль!",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4MTU5L29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDE2JTNBMzElM0EyMi41Nzk1OTclMkIwMCUzQTAwLzI4MTU5XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/16174261-olivki-marmarabirlik-xs-extra-natural-nye-chernye-s-kostochkoy-200-g-8a58c98",
+      "external_id": "16174261",
+      "name": "Оливки Marmarabirlik XS-Extra натуральные черные с косточкой 200 г",
+      "price_line": "229,00 ₽ за 200 г",
+      "composition": "Черные оливки естественного созревания без искусственного изменения цвета, соль, регулятор кислотности (молочная кислота), консервант (сорбат калия), отвердитель (хлорид кальция).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Оливки",
+        "Структура": "С косточкой",
+        "Вес": "200.0 г",
+        "Заливка": "Рассол",
+        "Способ обработки": "Консервированные",
+        "Способ консервации": "Солёные",
+        "Размер": "Средние",
+        "Страна происхождения": "Турция",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре от +6°С до +25°С",
+        "Срок хранения": "2,0 г",
+        "Условия хранения 2": "После вскрытия хранить при температуре 0°С до +6°",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Премиальный товар продается по эконом-цене. Например, наш локомотив — натуральные оливки в вакуумной упаковке 200 грамм в пересчете на 1 килограмм основного продукта — на 22% дешевле ненатуральной продукции конкурентов на полке.",
+      "collections_line": "В подборках Бренд: MarmarabirlikВес, гр: 101 - 200Структура: С косточкойТип продукта: ОливкиВид упаковки: ПакетКалорийность на 100 гр, ккал: 301 - 400Способ обработки: Консервированные",
+      "reviews_summary": {
+        "rating_value": 3,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Карина",
+          "date": "2024-09-19",
+          "text": "Очень зорошие. Настоящие. Улетают, как семечки. Но скорее для ценителей, ничего общего с теми, что в банках в воде плавают не имеют.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2023-11-03",
+          "text": "Очень горькие и привкус не приятный. Не понравились никому, пришлось выкинуть.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2MTc0MjYxL29yaWdpbmFsLzEvMjAyMy0xMS0zMFQxOCUzQTUzJTNBMjEuMDQwNjExJTJCMDAlM0EwMC8xNjE3NDI2MV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Оливки, маслины, каперсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/28904970-olivki-monini-zelenye-s-semgoy-300-g",
+      "external_id": "28904970",
+      "name": "Оливки Monini зеленые с семгой 300 г",
+      "price_line": "349,00 ₽ за 300 г",
+      "composition": "вода питьевая, оливки без косточки, паста из семги 7% (вода питьевая, загуститель: альгинат натрия; усилитель вкуса и аромата: глутамат натрия; натуральный ароматизатор: копченая семга; семга), соль, регуляторы кислотности: лимонная кислота, молочная кислота; усилитель вкуса и аромата: глутамат натрия; антиокислитель: аскорбиновая кислота",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Оливки",
+        "Структура": "Без косточки",
+        "Начинка и добавки": "Сёмга",
+        "Вес": "300.0 г",
+        "Заливка": "Рассол",
+        "Способ обработки": "Консервированные",
+        "Способ консервации": "Пастеризованные",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "при температуре от 0°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "3 г"
+      },
+      "description": "Оливки с семгой от бренда Monini — полезный и питательный продукт: источник клетчатки, витамина Е, железа, а также маслины имеют высокое содержание ненасыщенных жиров. Технологический контроль на каждом этапе производства, идеальные климатические условия гарантируют высокое премиальное качество продукции Monini. Оливки с семгой можно использовать как холодную закуску и подавать подавать к различным закускам, сырным тарелкам.",
+      "collections_line": "В подборках Структура: Без косточкиТип продукта: ОливкиВид упаковки: Металлическая банкаВес, гр: 201 - 300Способ обработки: КонсервированныеНачинка и добавки: СёмгаБренд: MoniniКалорийность на 100 гр, ккал: 100 - 200",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4OTA0OTcwL29yaWdpbmFsLzEvMjAyNi0wNC0wMyUyMDExJTNBMTklM0EyMS40NjExNDQlMkIwMCUzQTAwLzI4OTA0OTcwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Оливки, маслины, каперсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/43928911-assorti-olivok-federici-s-kostochkoy-300-g",
+      "external_id": "43928911",
+      "name": "Ассорти оливок Federici с косточкой 300 г",
+      "price_line": "479,99 ₽ за 300 г",
+      "composition": "Оливки Каламата, оливки Каламата блонд, оливки Амфисса, вода питьевая, соль, уксус винный, лимонный сок прямого отжима",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Оливки",
+        "Структура": "С косточкой",
+        "Вес": "300.0 г",
+        "Заливка": "Рассол",
+        "Способ обработки": "Консервированные",
+        "Способ консервации": "Маринованные",
+        "Страна происхождения": "Греция",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "при температуре от 0°С до +30°С",
+        "Срок хранения": "36 мес"
+      },
+      "description": "Оливки FEDERICI Ассорти с косточкой это вкусное лакомство, которое дополнит любой стол. В каждой упаковке вы найдете тщательно отобранные оливки сорта Каламата и Амфисса, идеально сбалансированные по вкусу и аромату. Зеленые и черные оливки в комбинации радуют как истинных ценителей, так и тех, кто только начинает знакомиться с миром этих изысканных закусок. Каждая оливка пропитана натуральными маслами и специями, что создает незабываемое гастрономическое удовольствие. Упаковка весом 300 грамм удобна как для семейного обеда, так и для дружеских встреч. Оливки идеально подходят для закусок, используются в салатах и как дополнение к различным блюдам.",
+      "collections_line": "В подборках Вид упаковки: Стеклянная банкаВес, гр: 201 - 300Структура: С косточкойСпособ обработки: КонсервированныеТип продукта: ОливкиБренд: Federici",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQzOTI4OTExL29yaWdpbmFsLzEvMjAyNC0xMi0yMyUyMDE1JTNBNDglM0EwMi4wMTQ0NjclMkIwMCUzQTAwLzQzOTI4OTExXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Оливки, маслины, каперсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24417-masliny-bondyuel-bez-kostochki-300-g",
+      "external_id": "24417",
+      "name": "Маслины Бондюэль без косточки 300 г",
+      "price_line": "221,00 ₽ за 300 г",
+      "composition": "вода питьевая, маслины без косточки, соль, фиксатор окраски: глюконат железа",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Маслины",
+        "Структура": "Без косточки",
+        "Вес": "300.0 г",
+        "Заливка": "Рассол",
+        "Способ обработки": "Консервированные",
+        "Способ консервации": "Солёные",
+        "Размер": "Средние",
+        "Страна происхождения": "Испания",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "при температуре от 0°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "3 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре +4(±2)°С",
+        "Срок хранения 2": "7 сут"
+      },
+      "description": "Маслины без косточки, выращенные и собранные в солнечной Испании, прекрасно дополнят праздничный стол! Они не только обладают ярким и сочным вкусом, но и наполнены Омега 3 и 6 жирными кислотами. Мы строго следим за качеством — в банку попадают только тщательно отобранные по размеру, зрелые плоды со сбалансированным вкусом. Маслины без косточки идеально дополнят и разнообразят праздничный стол. Порадуйте близких вкусной закуской от Бондюэль!",
+      "collections_line": "В подборках Вид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: 100 - 200Бренд: БондюэльВес, гр: 201 - 300Способ обработки: КонсервированныеСтруктура: Без косточкиТип продукта: Маслины",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 13,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2024-01-30",
+          "text": "Мягкие, раньше лучше вкус был",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2023-12-27",
+          "text": "Жестковатые",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2023-12-21",
+          "text": "Бандюэль это всегда вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NDE3L29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDE2JTNBMzElM0EyNS4xNzI1ODklMkIwMCUzQTAwLzI0NDE3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Оливки, маслины, каперсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19427-olivki-aro-chernye-bez-kostochki-300-g-f192e95",
+      "external_id": "19427",
+      "name": "Оливки Aro черные без косточки 300 г",
+      "price_line": "155,00 ₽ за 300 г",
+      "composition": "Вода, оливки, соль, стабилизатор (глюконат железа).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Оливки",
+        "Структура": "Без косточки",
+        "Вес": "300.0 г",
+        "Заливка": "Рассол",
+        "Способ обработки": "Консервированные",
+        "Способ консервации": "Маринованные",
+        "Размер": "Мелкие",
+        "Страна происхождения": "Испания",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от 0°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "3,0 г",
+        "Условия хранения 2": "После вскрытия хранить в неметаллической посуде при температуре от +2°С до +8°С",
+        "Срок хранения 2": "7 сут"
+      },
+      "description": "ARO Маслины без косточки 300г — подходящий вариант для закуски к алкогольным напиткам или различным блюдам. Они гармонично сочетаются с мясом, рыбой и овощами, а также используются для приготовления бутербродов, канапе и пиццы. Маслины отличаются изысканным маслянистым вкусом и тонким ароматом, напоминающем о жарких южных странах. К тому же данный плод содержит много полезных компонентов: витамины А, С и Е, а также калий, натрий, железо, растительные жиры. Такой продукт способствует выведению токсинов из организма, а еще благоприятно сказывается на работе сердечно-сосудистой системы. Состав: вода, маслины, соль, стабилизатор (глюконат железа). Пищевая ценность на 100 г: белки — 0,5 г. Жиры — 13,0 г. Калорийность — 125 ккал. Производитель: Aro. Серия: оливки, маслины, каперсы. Срок хранения: 36 месяцев. Условия хранения: при температуре от 0 °С до +25 °С и относительной влажности воздуха не более 75%. Условия хранения после вскрытия: банку хранить в холодильнике. ARO — это широкий ассортимент продовольственных и непродовольственных товаров базовой потребительской корзины. Продукция выпускается упаковке, удобной для конечного потребителя, а также в больших еще более экономных фасовках для профессиональных клиентов. В некоторых категориях непродовольственных товаров используется бренд Fairline.",
+      "collections_line": "В подборках Бренд: AROВид упаковки: Металлическая банкаВес, гр: 201 - 300Способ обработки: КонсервированныеТип продукта: ОливкиКалорийность на 100 гр, ккал: 100 - 200Структура: Без косточки",
+      "reviews_summary": {
+        "rating_value": 4.3,
+        "review_count": 17,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2024-05-22",
+          "text": "Очень странный и сильный запах, как у бочковых огурцов с примесью химии. И по вкусу не маринованные оливки, а квашенные. Не понравились.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2024-05-10",
+          "text": "Не вкусные, маленькие",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алиса",
+          "date": "2024-04-28",
+          "text": "Химический привкус и огромное количество песка. Есть это невозможно, пришлось всп выбросить",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NDI3L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDklM0ExNC45NDQ4OTYlMkIwMCUzQTAwLzE5NDI3XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Оливки, маслины, каперсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19456-olivki-aro-zelenye-bez-kostochki-300-g-ec3af99",
+      "external_id": "19456",
+      "name": "Оливки ARO зеленые без косточки 300 г",
+      "price_line": "138,00 ₽ за 300 г",
+      "composition": "Вода, оливки, соль, регулятор кислотности (лимонная кислота), антиокислитель (аскорбиновая кислота).",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Оливки",
+        "Структура": "Без косточки",
+        "Вес": "300.0 г",
+        "Заливка": "Рассол",
+        "Способ обработки": "Консервированные",
+        "Способ консервации": "Маринованные",
+        "Размер": "Мелкие",
+        "Страна происхождения": "Испания",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре 0°С до +25°С и относительной влажности воздуха не более 70%",
+        "Срок хранения": "4,0 г",
+        "Условия хранения 2": "После вскрытия банку хранить в холодильнике"
+      },
+      "description": "ARO Оливки зеленые без косточки 300г богаты белками, витаминами группы B, C, E, а также калием, фосфором, железом и другими полезными для здоровья элементами. Они благоприятно воздействуют на работу сердечно-сосудистой системы и снижают количество холестерина в крови, уменьшая риск развития атеросклероза. Помимо своих свойств оливки ценятся за вкусовые качества. Это удачный вариант для самостоятельной закуски, а также компонент различных блюд из мяса, рыбы или овощей. Отборные плоды, выращенные под средиземноморским солнцем, отличаются насыщенным ароматом и маслянистым вкусом. Состав: вода, маслины, соль, стабилизатор (глюконат железа). Пищевая ценность на 100 г: белки — 0,5 г. Жиры — 13,0 г. Калорийность — 125 ккал. Производитель: Aro. Серия: оливки, маслины, каперсы. Срок хранения: 36 месяцев. Условия хранения: при температуре от 0 °С до +25 °С и относительной влажности воздуха не более 75%. Условия хранения после вскрытия: банку хранить в холодильнике. ARO — это широкий ассортимент продовольственных и непродовольственных товаров базовой потребительской корзины. Продукция выпускается упаковке, удобной для конечного потребителя, а также в больших еще более экономных фасовках для профессиональных клиентов. В некоторых категориях непродовольственных товаров используется бренд Fairline.",
+      "collections_line": "В подборках Вид упаковки: Металлическая банкаКалорийность на 100 гр, ккал: 100 - 200Способ обработки: КонсервированныеСтруктура: Без косточкиБренд: AROВес, гр: 201 - 300Тип продукта: Оливки",
+      "reviews_summary": {
+        "rating_value": 3.4,
+        "review_count": 8,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Вероника",
+          "date": "2024-03-12",
+          "text": "Открыла банку, там до верха рассола и две оливки 😅😅😅😅",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2023-06-05",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Валентина",
+          "date": "2023-03-17",
+          "text": "Есть вкуснее",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NDU2L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0EwNC43MDgxMjAlMkIwMCUzQTAwLzE5NDU2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Оливки, маслины, каперсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24415-masliny-iberica-mini-bez-kostochki-300-g-41cda2b",
+      "external_id": "24415",
+      "name": "Маслины Iberica mini без косточки 300 г",
+      "price_line": "189,00 ₽ за 300 г",
+      "composition": "Черные маслины, вода, соль, стабилизатор (железистый глюконат)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Маслины",
+        "Структура": "Без косточки",
+        "Вес": "300.0 г",
+        "Заливка": "Рассол",
+        "Способ обработки": "Консервированные",
+        "Способ консервации": "Маринованные",
+        "Размер": "Мелкие",
+        "Страна происхождения": "Испания",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от +5°С до +25°С",
+        "Срок хранения": "3,0 г"
+      },
+      "description": "Маслянистые, с пряным вкусом. Рекомендуется употреблять как самостоятельную закуску или добавлять в салаты и горячие блюда.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NDE1L29yaWdpbmFsLzEvMjAyNS0xMC0zMCUyMDEwJTNBNTMlM0ExNi4yOTg5NzclMkIwMCUzQTAwLzI0NDE1XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/61175-olivki-iberika-zelenye-s-limonom-300-g-af5a122",
+      "external_id": "61175",
+      "name": "Оливки Iberika зеленые с лимоном 300 г",
+      "price_line": "179,00 ₽ за 300 г",
+      "composition": "Вода, оливки, паста из лимонов 6% (вода, лимон, стабилизатор Е401, Е407), соль, усилитель вкуса и аромата Е621, регуляторы кислотности Е330, Е270, антиокислитель Е300, ароматизатор, идентичный натуральному.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Оливки",
+        "Структура": "Без косточки",
+        "Начинка и добавки": "Лимон",
+        "Вес": "300.0 г",
+        "Заливка": "Рассол",
+        "Способ обработки": "Фаршированные, Консервированные",
+        "Способ консервации": "Маринованные",
+        "Размер": "Средние",
+        "Страна происхождения": "Испания",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от +5°C до +25°C",
+        "Срок хранения": "3 г",
+        "Условия хранения 2": "После вскрытия хранить в неметаллической посуде при температуре от +2°С до +8°С",
+        "Срок хранения 2": "5 сут"
+      },
+      "description": "Консервированные продукты — это незаменимые помощники для любой хозяйки. Вы всегда сможете держать у себя дома полезные лакомства, не переживая за их срок годности. Оливки с лимоном Iberika, 300 г отлично впишется в рацион любой семьи! Консервация — это специальная обработка продуктов, при которой прекращается размножение микроорганизмов и деятельность ферментов. Поэтому такие продукты хранятся от полугода и более и сохраняют свои вкусовые качества и полезные свойства. Порадуйте себя и близких здоровой разнообразной пищей!",
+      "collections_line": "В подборках Калорийность на 100 гр, ккал: 100 - 200Вес, гр: 201 - 300Структура: Без косточкиБренд: IbericaСпособ обработки: КонсервированныеНачинка и добавки: ЛимонТип продукта: ОливкиВид упаковки: Металлическая банка",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Елена",
+          "date": "2025-07-10",
+          "text": "Великолепные , очень вкусные и очень полезные , буду брать ещё !!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Валентина",
+          "date": "2024-04-27",
+          "text": "Iberica -беру только эту марку",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2023-11-14",
+          "text": "Часто их беру, вкусные.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzYxMTc1L29yaWdpbmFsLzEvMjAyNS0xMC0zMSUyMDA5JTNBNTElM0EzMy43NzQwMjklMkIwMCUzQTAwLzYxMTc1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Оливки, маслины, каперсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/1093830-masliny-maestro-de-oliva-chernye-krupnye-bez-kostochki-280-g-9be34e8",
+      "external_id": "1093830",
+      "name": "Маслины Maestro de Oliva черные крупные без косточки 280 г",
+      "price_line": "202,00 ₽ за 280 г",
+      "composition": "Вода, маслины, соль, регулятор кислотности: молочная кислота; фиксатор окраски: глюконат железа",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Маслины",
+        "Структура": "Без косточки",
+        "Вес": "280.0 г",
+        "Заливка": "Рассол",
+        "Способ обработки": "Консервированные",
+        "Способ консервации": "Солёные",
+        "Размер": "Средние",
+        "Страна происхождения": "Испания",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от +5°C до +25°C",
+        "Срок хранения": "3,0 г"
+      },
+      "description": "Продукт произведен из высококачественных ингредиентов, с использованием самых современных технологий.",
+      "collections_line": "В подборках Вид упаковки: Металлическая банкаСтруктура: Без косточкиТип продукта: МаслиныКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 201 - 300Способ обработки: КонсервированныеБренд: Maestro de Oliva",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwOTM4MzAvb3JpZ2luYWwvMS8yMDIyLTA4LTIzVDA5JTNBMTUlM0ExNi4xMTUwMDAlMkIwMCUzQTAwLzEwOTM4MzBfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Оливки, маслины, каперсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/61174-olivki-iberika-zelenye-s-anchousom-300-g-9e871d5",
+      "external_id": "61174",
+      "name": "Оливки Iberika зеленые с анчоусом 300 г",
+      "price_line": "179,00 ₽ за 300 г",
+      "composition": "Вода, оливки, паста из анчоуса 6% (вода, анчоус, стабилизатор альгинат натрия), соль, усилитель вкуса и аромата Е621, регуляторы кислотности Е330, Е270, антиокислитель Е300, ароматизатор, идентичный натуральному.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Оливки",
+        "Структура": "Без косточки",
+        "Начинка и добавки": "Анчоусы",
+        "Вес": "300.0 г",
+        "Заливка": "Рассол",
+        "Способ обработки": "Фаршированные, Консервированные",
+        "Способ консервации": "Маринованные",
+        "Размер": "Средние",
+        "Страна происхождения": "Испания",
+        "Вид упаковки": "Жестяная банка",
+        "Условия хранения": "При температуре от +5°C до +25°C",
+        "Срок хранения": "3 г",
+        "Условия хранения 2": "После вскрытия хранить в неметаллической посуде при температуре от +2°С до +8°С",
+        "Срок хранения 2": "5 сут"
+      },
+      "description": "Консервированные продукты — это незаменимые помощники для любой хозяйки. Вы всегда сможете держать у себя дома полезные лакомства, не переживая за их срок годности. Оливки с анчоусом Iberika, 300 г отлично впишется в рацион любой семьи! Консервация — это специальная обработка продуктов, при которой прекращается размножение микроорганизмов и деятельность ферментов. Поэтому такие продукты хранятся от полугода и более и сохраняют свои вкусовые качества и полезные свойства. Порадуйте себя и близких здоровой разнообразной пищей!",
+      "collections_line": "В подборках Вид упаковки: Металлическая банкаВес, гр: 201 - 300Способ обработки: КонсервированныеНачинка и добавки: АнчоусыБренд: IbericaКалорийность на 100 гр, ккал: 100 - 200Структура: Без косточкиТип продукта: Оливки",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2022-12-13",
+          "text": "Добрый день! Вчера заказала оливки с анчоусами в СБЕРМАРКИТЕ. Сегодня открыли баночку, оливки замечательные, баночна наполнена полностью, соли в меру. Обязательно закажу к Новогоднему столу. Рекомендую.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzYxMTc0L29yaWdpbmFsLzEvMjAyNS0xMS0yNyUyMDE0JTNBNTglM0E0NC4xNTY5NjMlMkIwMCUzQTAwLzYxMTc0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Консервы, соленья, варенье",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Подарочные корзины",
+        "Оливки, маслины, каперсы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

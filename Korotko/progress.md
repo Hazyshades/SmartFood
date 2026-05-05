@@ -451,3 +451,198 @@
 - Статус: **done**
 - Файл: `Korotko/out/gotovaya-eda/sushi-rolli-onigiri.json`
 - Карточек (products): 5
+
+## 2026-05-04T13:25:48.110394+00:00 — **Десерты, выпечка, фрукты** (`deserti-vipechka-frukti`) / gotovaya-eda
+- Статус: **done**
+- Файл: `Korotko/out/gotovaya-eda/deserti-vipechka-frukti.json`
+- Карточек (products): 8
+
+## 2026-05-04T13:29:20.668506+00:00 — **Чай, кофе** (`chaj-kofe-2e0b973`) / gotovaya-eda
+- Статус: **done**
+- Файл: `Korotko/out/gotovaya-eda/chaj-kofe-2e0b973.json`
+- Карточек (products): 1
+
+## 2026-05-04T13:32:09.671223+00:00 — **Соки, лимонады** (`soki-limonadi-e7c9400`) / gotovaya-eda
+- Статус: **done**
+- Файл: `Korotko/out/gotovaya-eda/soki-limonadi-e7c9400.json`
+- Карточек (products): 0
+
+## 2026-05-04T13:45:18.200096+00:00 — **Вода** (`voda`) / voda-soki-napitki
+- Статус: **done**
+- Файл: `Korotko/out/voda-soki-napitki/voda.json`
+- Карточек (products): 24
+
+## 2026-05-04T13:58:07.188794+00:00 — **Соки, нектары** (`soki-nektari-morsi`) / voda-soki-napitki
+- Статус: **done**
+- Файл: `Korotko/out/voda-soki-napitki/soki-nektari-morsi.json`
+- Карточек (products): 23
+
+## 2026-05-04T14:08:47.058532+00:00 — **Газированные напитки** (`gazirovannie-napitki`) / voda-soki-napitki
+- Статус: **done**
+- Файл: `Korotko/out/voda-soki-napitki/gazirovannie-napitki.json`
+- Карточек (products): 18
+
+## 2026-05-04T14:18:37.317730+00:00 — **Морсы, кисели, компоты** (`morsi-kiseli-kompoti`) / voda-soki-napitki
+- Статус: **done**
+- Файл: `Korotko/out/voda-soki-napitki/morsi-kiseli-kompoti.json`
+- Карточек (products): 15
+
+## 2026-05-04T14:30:14.350665+00:00 — **Энергетические напитки** (`energeticheskie-napitki`) / voda-soki-napitki
+- Статус: **done**
+- Файл: `Korotko/out/voda-soki-napitki/energeticheskie-napitki.json`
+- Карточек (products): 20
+
+## 2026-05-04T14:33:08.819794+00:00 — **Холодный чай** (`kholodnij-chaj-kofe`) / voda-soki-napitki
+- Статус: **done**
+- Файл: `Korotko/out/voda-soki-napitki/kholodnij-chaj-kofe.json`
+- Карточек (products): 0
+
+## 2026-05-04T14:35:59.678597+00:00 — **Квас** (`kvas`) / voda-soki-napitki
+- Статус: **done**
+- Файл: `Korotko/out/voda-soki-napitki/kvas.json`
+- Карточек (products): 0
+
+## 2026-05-04T14:49:48.538992+00:00 — **Безалкогольное пиво, вино** (`bezalkogolnoe-pivo-vino`) / voda-soki-napitki
+- Статус: **done**
+- Файл: `Korotko/out/voda-soki-napitki/bezalkogolnoe-pivo-vino.json`
+- Карточек (products): 24
+
+## 2026-05-04T15:01:44.067629+00:00 — **Растительные напитки** (`rastitelnie-napitki`) / voda-soki-napitki
+- Статус: **done**
+- Файл: `Korotko/out/voda-soki-napitki/rastitelnie-napitki.json`
+- Карточек (products): 20
+
+## 2026-05-04T15:14:43.832913+00:00 — **Чай** (`chaj`) / chaj-kofe
+- Статус: **done**
+- Файл: `Korotko/out/chaj-kofe/chaj.json`
+- Карточек (products): 23
+
+## 2026-05-04T15:27:12.078508+00:00 — **Растворимый кофе** (`rastvorimij-kofe`) / chaj-kofe
+- Статус: **done**
+- Файл: `Korotko/out/chaj-kofe/rastvorimij-kofe.json`
+- Карточек (products): 22
+
+## 2026-05-04T15:38:49.844053+00:00 — **Молотый, зерновой кофе** (`molotij-zernovoj-kofe`) / chaj-kofe
+- Статус: **done**
+- Файл: `Korotko/out/chaj-kofe/molotij-zernovoj-kofe.json`
+- Карточек (products): 20
+
+## 2026-05-04T15:50:07.318132+00:00 — **Какао, цикорий** (`kakao-tsikorij`) / chaj-kofe
+- Статус: **done**
+- Файл: `Korotko/out/chaj-kofe/kakao-tsikorij.json`
+- Карточек (products): 19
+
+## 2026-05-04T16:02:07.216279+00:00 — **Растительные масла** (`rastitelnie-masla`) / sousi-spetsii-masla
+- Статус: **done**
+- Файл: `Korotko/out/sousi-spetsii-masla/rastitelnie-masla.json`
+- Карточек (products): 21
+
+## 2026-05-04T16:14:24.427704+00:00 — **Соусы, заправки** (`sousi-zapravki`) / sousi-spetsii-masla
+- Статус: **done**
+- Файл: `Korotko/out/sousi-spetsii-masla/sousi-zapravki.json`
+- Карточек (products): 22
+
+## 2026-05-04T16:26:07.770317+00:00 — **Специи** (`spetsii`) / sousi-spetsii-masla
+- Статус: **done**
+- Файл: `Korotko/out/sousi-spetsii-masla/spetsii.json`
+- Карточек (products): 21
+
+## 2026-05-04T16:39:33.334775+00:00 — **Кетчуп, томатная паста** (`ketchup-tomatnaya-pasta`) / sousi-spetsii-masla
+- Статус: **done**
+- Файл: `Korotko/out/sousi-spetsii-masla/ketchup-tomatnaya-pasta.json`
+- Карточек (products): 24
+
+## 2026-05-04T16:52:35.800428+00:00 — **Горчица, хрен, аджика** (`gorchitsa-khren-adzhika`) / sousi-spetsii-masla
+- Статус: **done**
+- Файл: `Korotko/out/sousi-spetsii-masla/gorchitsa-khren-adzhika.json`
+- Карточек (products): 23
+
+## 2026-05-04T17:08:52.679448+00:00 — **Майонез** (`majonez`) / sousi-spetsii-masla
+- Статус: **done**
+- Файл: `Korotko/out/sousi-spetsii-masla/majonez.json`
+- Карточек (products): 24
+
+## 2026-05-04T17:22:15.475315+00:00 — **Уксус, лимонный сок** (`uksus-limonnij-sok`) / sousi-spetsii-masla
+- Статус: **done**
+- Файл: `Korotko/out/sousi-spetsii-masla/uksus-limonnij-sok.json`
+- Карточек (products): 24
+
+## 2026-05-04T17:35:25.647767+00:00 — **Сахар, соль** (`sol-sakhar`) / sousi-spetsii-masla
+- Статус: **done**
+- Файл: `Korotko/out/sousi-spetsii-masla/sol-sakhar.json`
+- Карточек (products): 24
+
+## 2026-05-04T17:47:04.748482+00:00 — **Чипсы** (`chipsi`) / chipsi-sneki-sukhofrukti
+- Статус: **done**
+- Файл: `Korotko/out/chipsi-sneki-sukhofrukti/chipsi.json`
+- Карточек (products): 20
+
+## 2026-05-04T17:57:25.930511+00:00 — **Сухарики, гренки** (`sukhariki-grenki`) / chipsi-sneki-sukhofrukti
+- Статус: **done**
+- Файл: `Korotko/out/chipsi-sneki-sukhofrukti/sukhariki-grenki.json`
+- Карточек (products): 17
+
+## 2026-05-04T18:09:27.037920+00:00 — **Кукурузные палочки, попкорн** (`kukuruznie-palochki-popkorn`) / chipsi-sneki-sukhofrukti
+- Статус: **done**
+- Файл: `Korotko/out/chipsi-sneki-sukhofrukti/kukuruznie-palochki-popkorn.json`
+- Карточек (products): 21
+
+## 2026-05-04T18:20:56.156302+00:00 — **Орехи, сухофрукты, семечки** (`semechki-orekhi-sukhofrukti`) / chipsi-sneki-sukhofrukti
+- Статус: **done**
+- Файл: `Korotko/out/chipsi-sneki-sukhofrukti/semechki-orekhi-sukhofrukti.json`
+- Карточек (products): 20
+
+## 2026-05-04T18:33:17.475033+00:00 — **Хлебцы, крекер** (`khlebtsi-kreker`) / chipsi-sneki-sukhofrukti
+- Статус: **done**
+- Файл: `Korotko/out/chipsi-sneki-sukhofrukti/khlebtsi-kreker.json`
+- Карточек (products): 22
+
+## 2026-05-04T18:47:51.904864+00:00 — **Батончики** (`batonchiki`) / chipsi-sneki-sukhofrukti
+- Статус: **done**
+- Файл: `Korotko/out/chipsi-sneki-sukhofrukti/batonchiki.json`
+- Карточек (products): 20
+
+## 2026-05-04T19:00:11.837745+00:00 — **Вяленая рыба, кальмары** (`vyalenaya-riba-kalmari`) / chipsi-sneki-sukhofrukti
+- Статус: **done**
+- Файл: `Korotko/out/chipsi-sneki-sukhofrukti/vyalenaya-riba-kalmari.json`
+- Карточек (products): 22
+
+## 2026-05-04T19:12:58.498221+00:00 — **Мясные снеки** (`myasnie-sneki`) / chipsi-sneki-sukhofrukti
+- Статус: **done**
+- Файл: `Korotko/out/chipsi-sneki-sukhofrukti/myasnie-sneki.json`
+- Карточек (products): 23
+
+## 2026-05-04T19:26:08.893638+00:00 — **Овощные консервы, грибы** (`ovoshchnie-konservi-gribi`) / konservi-solenya
+- Статус: **done**
+- Файл: `Korotko/out/konservi-solenya/ovoshchnie-konservi-gribi.json`
+- Карточек (products): 24
+
+## 2026-05-04T19:44:32.335793+00:00 — **Кукуруза, горошек, фасоль** (`kukuruza-goroshek-fasol`) / konservi-solenya
+- Статус: **done**
+- Файл: `Korotko/out/konservi-solenya/kukuruza-goroshek-fasol.json`
+- Карточек (products): 22
+
+## 2026-05-04T20:06:53.747753+00:00 — **Оливки, маслины, каперсы** (`olivki-maslini-kapersi`) / konservi-solenya
+- Статус: **done**
+- Файл: `Korotko/out/konservi-solenya/olivki-maslini-kapersi.json`
+- Карточек (products): 24
+
+## 2026-05-04T20:19:15.427458+00:00 — **Рыбные консервы** (`ribnie-konservi`) / konservi-solenya
+- Статус: **done**
+- Файл: `Korotko/out/konservi-solenya/ribnie-konservi.json`
+- Карточек (products): 22
+
+## 2026-05-04T20:32:12.585382+00:00 — **Консервированные фрукты, компоты** (`konservirovannie-frukti-kompoti`) / konservi-solenya
+- Статус: **done**
+- Файл: `Korotko/out/konservi-solenya/konservirovannie-frukti-kompoti.json`
+- Карточек (products): 23
+
+## 2026-05-04T20:44:36.368642+00:00 — **Варенья, джемы, конфитюры** (`varene-dzhem-konfityury`) / konservi-solenya
+- Статус: **done**
+- Файл: `Korotko/out/konservi-solenya/varene-dzhem-konfityury.json`
+- Карточек (products): 22
+
+## 2026-05-04T20:48:11.529190+00:00 — **Подарочные корзины** (`podarochnie-korzini`) / podarochnie-korzini
+- Статус: **done**
+- Файл: `Korotko/out/podarochnie-korzini/podarochnie-korzini.json`
+- Карточек (products): 1

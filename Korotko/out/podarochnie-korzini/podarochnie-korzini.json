@@ -1,0 +1,83 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/podarochnie-korzini",
+    "fetched_at": "2026-05-04T20:48:11.507209+00:00"
+  },
+  "section": {
+    "slug": "podarochnie-korzini",
+    "name": "Подарочные корзины"
+  },
+  "category": {
+    "slug": "podarochnie-korzini",
+    "name": "Подарочные корзины",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Подарочные корзины"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/40214914-produktovyy-podarochnyy-nabor-solemici-kolbasy-syrovyalenye-330-g",
+      "external_id": "40214914",
+      "name": "Продуктовый подарочный набор Solemici Колбасы сыровяленые...",
+      "price_text": "Цена без скидки за 1 шт.1 269,00 ₽Цена со скидкой за 1 шт.899,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.899,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQwMjE0OTE0L29yaWdpbmFsLzEvMjAyNC0xMS0yMiUyMDEyJTNBMjElM0E0OC45MDI2NjElMkIwMCUzQTAwLzQwMjE0OTE0XzEuanBn.avif",
+      "card_text": "Скидка\n-29%\nПродуктовый подарочный набор Solemici Колбасы сыровяленые...\n330 г\nЦена без скидки за 1 шт.\n1 269,00 ₽\nЦена со скидкой за 1 шт.\n899,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/40214914-produktovyy-podarochnyy-nabor-solemici-kolbasy-syrovyalenye-330-g",
+      "external_id": "40214914",
+      "name": "Продуктовый подарочный набор Solemici Колбасы сыровяленые 330 г",
+      "price_line": "899,00 ₽ за 330 г",
+      "composition": "свинина, шпик, молоко сухое обезжиренное, соль пищевая морская, посолочная смесь (соль пищевая, фиксатор окраски-нитрит натрия, консервант- нитрат калия), декстроза, пряности, экстракты пряностей (мускатный орех, перец черный, кардамон), ароматизатор (аромат салями), антиокислитель (аскорбат натрия), стартовые культуры",
+      "general_info": {
+        "Тип продукта": "Подарочный продуктовый набор",
+        "Комплектация": "сыровяленые колбасы Strolghino di Culatello, Al Noche, Al Tartufo del Principe Nero",
+        "Количество в упаковке": "3 шт",
+        "Вид упаковки": "Пластиковая коробка",
+        "Вес": "330.0 г"
+      },
+      "description": "Великолепное трио традиционных итальянских сыровяленых. Strolghino con aperol подарит апельсиновое настроение, оригинальная сыровяленая свиная колбаска с добавлением знаменитого ликера апероль. Strolghino con espresso удивит оригинальным вкусом, сыровяленая тоненькая колбаска с терпкими нотами кофе эспрессо и сиропом малины. Strolghino con amaretto пленит сладким ароматом миндаля и абрикоса, сыровяленая колбаска с добавлением легендарного ликера амаретто.",
+      "collections_line": "В подборках Бренд: SolemiciВид упаковки: Пластиковая коробкаВес, гр: 301 - 400",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQwMjE0OTE0L29yaWdpbmFsLzEvMjAyNC0xMS0yMiUyMDEyJTNBMjElM0E0OC45MDI2NjElMkIwMCUzQTAwLzQwMjE0OTE0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Колбасы, сосиски, деликатесы",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Колбасы"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

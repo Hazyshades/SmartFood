@@ -1,0 +1,2207 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/voda",
+    "fetched_at": "2026-05-04T13:45:18.176090+00:00"
+  },
+  "section": {
+    "slug": "voda-soki-napitki",
+    "name": "Вода, соки, напитки"
+  },
+  "category": {
+    "slug": "voda",
+    "name": "Вода",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Вода, соки, напитки",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Вода"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/112575-voda-mineral-naya-legenda-gor-arhyz-negazirovannaya-stolovaya-5-l-9eb2063",
+      "external_id": "112575",
+      "name": "Вода минеральная Легенда Гор Архыз негазированная столовая...",
+      "price_text": "Цена без скидки за 1 шт.142,00 ₽Цена со скидкой за 1 шт.119,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.119,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMjU3NS9vcmlnaW5hbC8xLzIwMjMtMTEtMjRUMTYlM0E1MSUzQTM0LjI2NjUwNSUyQjAwJTNBMDAvMTEyNTc1XzEuanBn.avif",
+      "card_text": "4,6\n33\nСкидка\n-16%\nВода минеральная Легенда Гор Архыз негазированная столовая...\n5 л\nЦена без скидки за 1 шт.\n142,00 ₽\nЦена со скидкой за 1 шт.\n119,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/92593-voda-pitievaya-chernogolovka-negazirovannaya-19-l",
+      "external_id": "92593",
+      "name": "Вода питьевая Черноголовка негазированная 19 л",
+      "price_text": "Цена без скидки за 1 шт.669,00 ₽Цена со скидкой за 1 шт.559,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.559,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzkyNTkzL29yaWdpbmFsLzEvMjAyNS0wNC0xNCUyMDA5JTNBNTMlM0ExMC4yNzQ4NTUlMkIwMCUzQTAwLzkyNTkzXzEuanBn.avif",
+      "card_text": "4,8\n10\nСкидка\n-16%\nВода питьевая Черноголовка негазированная 19 л\n19 л\nЦена без скидки за 1 шт.\n669,00 ₽\nЦена со скидкой за 1 шт.\n559,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/12578-voda-mineral-naya-aro-negazirovannaya-5-l-09dfc71",
+      "external_id": "12578",
+      "name": "Вода минеральная ARO негазированная 5 л",
+      "price_text": "Цена за 1 шт.74,90 ₽",
+      "old_price_text": "Цена за 1 шт.74,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNTc4L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0E0OC44MDIxNTMlMkIwMCUzQTAwLzEyNTc4XzEuanBn.avif",
+      "card_text": "2,9\n48\nВода минеральная ARO негазированная 5 л\n5 л\nЦена за 1 шт.\n74,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/12603-voda-pitievaya-chernogolovka-negazirovannaya-5-l",
+      "external_id": "12603",
+      "name": "Вода питьевая Черноголовка негазированная 5 л",
+      "price_text": "Цена без скидки за 1 шт.161,00 ₽Цена со скидкой за 1 шт.137,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.137,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNjAzL29yaWdpbmFsLzEvMjAyNS0wOS0yNSUyMDExJTNBMDMlM0E1NS4yMDQ3NzclMkIwMCUzQTAwLzEyNjAzXzEuanBn.avif",
+      "card_text": "4,7\n13\nСкидка\n-15%\nВода питьевая Черноголовка негазированная 5 л\n5 л\nЦена без скидки за 1 шт.\n161,00 ₽\nЦена со скидкой за 1 шт.\n137,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/31950738-voda-mineral-naya-legenda-gor-arhyz-negazirovannaya-stolovaya-5-l-h-2-sht-af7bf89",
+      "external_id": "31950738",
+      "name": "Вода минеральная Легенда Гор Архыз негазированная столовая...",
+      "price_text": "Цена без скидки за 1 шт.142,00 ₽Цена со скидкой за 1 шт.238,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.238,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxOTUwNzM4L29yaWdpbmFsLzEvMjAyNC0wMy0wNlQxMCUzQTU2JTNBNDAuNzY3Njg1JTJCMDAlM0EwMC8zMTk1MDczOF8xLmpwZw==.avif",
+      "card_text": "4,5\nСкидка\n-16%\nВода минеральная Легенда Гор Архыз негазированная столовая...\n5 л x 2\nЦена без скидки за 1 шт.\n142,00 ₽\nЦена со скидкой за 1 шт.\n238,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/65321-voda-artezianskaya-chernogolovka-negazirovannaya-2-5-l",
+      "external_id": "65321",
+      "name": "Вода артезианская Черноголовка негазированная 2,5 л",
+      "price_text": "Цена без скидки за 1 шт.116,00 ₽Цена со скидкой за 1 шт.96,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.96,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY1MzIxL29yaWdpbmFsLzEvMjAyNS0wNC0wNyUyMDE0JTNBNTAlM0EwMC43MDg4MzMlMkIwMCUzQTAwLzY1MzIxXzEuanBn.avif",
+      "card_text": "4,4\n8\nСкидка\n-16%\nВода артезианская Черноголовка негазированная 2,5 л\n2,5 л\nЦена без скидки за 1 шт.\n116,00 ₽\nЦена со скидкой за 1 шт.\n96,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/20964689-voda-mineral-naya-gorji-gazirovannaya-lechebno-stolovaya-1-l-9591dcb",
+      "external_id": "20964689",
+      "name": "Вода минеральная Gorji газированная лечебно-столовая 1 л",
+      "price_text": "Цена без скидки за 1 шт.68,90 ₽Цена со скидкой за 1 шт.54,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.54,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwOTY0Njg5L29yaWdpbmFsLzEvMjAyNi0wMy0xMiUyMDE4JTNBNDMlM0ExMC40OTc1NjUlMkIwMCUzQTAwLzIwOTY0Njg5XzEuanBn.avif",
+      "card_text": "мало оценок\nСкидка\n-20%\nВода минеральная Gorji газированная лечебно-столовая 1 л\n1 л\nЦена без скидки за 1 шт.\n68,90 ₽\nЦена со скидкой за 1 шт.\n54,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/22660255-voda-pitievaya-shishkin-les-negazirovannaya-5-l-x-2-sht-07b765f",
+      "external_id": "22660255",
+      "name": "Вода питьевая Шишкин лес негазированная 5 л x 2 шт",
+      "price_text": "Цена за 1 шт.322,00 ₽",
+      "old_price_text": "Цена за 1 шт.322,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyNjYwMjU1L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNSUzQTI3JTNBMjEuOTUxNjMxJTJCMDAlM0EwMC8yMjY2MDI1NV8xLmpwZw==.avif",
+      "card_text": "Вода питьевая Шишкин лес негазированная 5 л x 2 шт\n10 л\nЦена за 1 шт.\n322,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/15578288-voda-pitievaya-shishkin-les-negazirovannaya-19-l-5bbfb2b",
+      "external_id": "15578288",
+      "name": "Вода питьевая Шишкин лес негазированная 19 л",
+      "price_text": "Цена за 1 шт.599,00 ₽",
+      "old_price_text": "Цена за 1 шт.599,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NTc4Mjg4L29yaWdpbmFsLzEvMjAyMy0xMS0zMFQxOCUzQTUyJTNBMjQuMTkwNDI4JTJCMDAlM0EwMC8xNTU3ODI4OF8xLmpwZw==.avif",
+      "card_text": "4,8\n13\nBMPL 5% от 2 шт\nВода питьевая Шишкин лес негазированная 19 л\n19 л\nЦена за 1 шт.\n599,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/100734-voda-mineral-naya-aro-gazirovannaya-1-5-l-e76a8f8",
+      "external_id": "100734",
+      "name": "Вода минеральная ARO газированная 1,5 л",
+      "price_text": "Цена за 1 шт.34,90 ₽",
+      "old_price_text": "Цена за 1 шт.34,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwMDczNC9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTAzJTNBNDguODIxNDc3JTJCMDAlM0EwMC8xMDA3MzRfMS5qcGc=.avif",
+      "card_text": "5\n4\nВода минеральная ARO газированная 1,5 л\n1,5 л\nЦена за 1 шт.\n34,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/157679-voda-pitievaya-tassay-negazirovannaya-500-ml-29c9ebe",
+      "external_id": "157679",
+      "name": "Вода питьевая Tassay негазированная 500 мл",
+      "price_text": "Цена без скидки за 1 шт.73,90 ₽Цена со скидкой за 1 шт.54,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.54,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NzY3OS9vcmlnaW5hbC8xLzIwMjYtMDMtMzElMjAxNSUzQTI0JTNBNDEuMTAyMDkxJTJCMDAlM0EwMC8xNTc2NzlfMS5qcGc=.avif",
+      "card_text": "5\n8\nСкидка\n-26%\nВода питьевая Tassay негазированная 500 мл\n500 мл\nЦена без скидки за 1 шт.\n73,90 ₽\nЦена со скидкой за 1 шт.\n54,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/31605-voda-pitievaya-kalinov-rodnik-negazirovannaya-6-l",
+      "external_id": "31605",
+      "name": "Вода питьевая Калинов Родник негазированная 6 л",
+      "price_text": "Цена за 1 шт.139,00 ₽",
+      "old_price_text": "Цена за 1 шт.139,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxNjA1L29yaWdpbmFsLzEvMjAyNi0wNC0yOCUyMDExJTNBMTElM0EzNS4wOTczOTQlMkIwMCUzQTAwLzMxNjA1XzEuanBn.avif",
+      "card_text": "4\n14\nBMPL 10% от 2 шт\nВода питьевая Калинов Родник негазированная 6 л\n6 л\nЦена за 1 шт.\n139,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/12576-voda-pitievaya-kalinov-rodnik-negazirovannaya-9-l-80fca9a",
+      "external_id": "12576",
+      "name": "Вода питьевая Калинов Родник негазированная 9 л",
+      "price_text": "Цена за 1 шт.223,00 ₽",
+      "old_price_text": "Цена за 1 шт.223,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNTc2L29yaWdpbmFsLzEvMjAyNi0wNC0yOCUyMDExJTNBMTElM0E1My4yMjc4NDMlMkIwMCUzQTAwLzEyNTc2XzEuanBn.jpg",
+      "card_text": "4,5\n4\nBMPL 9% от 2 шт\nВода питьевая Калинов Родник негазированная 9 л\n9 л\nЦена за 1 шт.\n223,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/206173-voda-pitievaya-artezianskaya-chernogolovka-negazirovannaya-500-ml",
+      "external_id": "206173",
+      "name": "Вода питьевая артезианская Черноголовка негазированная 500...",
+      "price_text": "Цена без скидки за 1 шт.44,90 ₽Цена со скидкой за 1 шт.34,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.34,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNjE3My9vcmlnaW5hbC8xLzIwMjUtMDQtMTQlMjAwOSUzQTUzJTNBMTEuMTE4NTUxJTJCMDAlM0EwMC8yMDYxNzNfMS5qcGc=.jpg",
+      "card_text": "4,6\n3\nСкидка\n-22%\nВода питьевая артезианская Черноголовка негазированная 500...\n500 мл\nЦена без скидки за 1 шт.\n44,90 ₽\nЦена со скидкой за 1 шт.\n34,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/260796-voda-mineral-naya-prirodnaya-nabeglavi-gazirovannaya-lechebno-stolovaya-1-l-7a7f855",
+      "external_id": "260796",
+      "name": "Вода минеральная природная Набеглави газированная...",
+      "price_text": "Цена без скидки за 1 шт.154,00 ₽Цена со скидкой за 1 шт.119,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.119,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2MDc5Ni9vcmlnaW5hbC8xLzIwMjUtMTAtMzElMjAxMCUzQTM5JTNBMjAuMTk4MTkxJTJCMDAlM0EwMC8yNjA3OTZfMS5qcGc=.jpg",
+      "card_text": "4,8\n7\nСкидка\n-23%\nВода минеральная природная Набеглави газированная...\n1 л\nЦена без скидки за 1 шт.\n154,00 ₽\nЦена со скидкой за 1 шт.\n119,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/27834140-voda-pitievaya-bonaaqua-negazirovannaya-5-l-x-4-sht",
+      "external_id": "27834140",
+      "name": "Вода питьевая BonaAqua негазированная 5 л x 4 шт",
+      "price_text": "Цена за 1 шт.692,00 ₽",
+      "old_price_text": "Цена за 1 шт.692,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3ODM0MTQwL29yaWdpbmFsLzEvMjAyMy0xMS0xNFQxNyUzQTEyJTNBMTEuOTA1Njc2JTJCMDAlM0EwMC8yNzgzNDE0MF8xLmpwZw==.jpg",
+      "card_text": "5\n3\nВода питьевая BonaAqua негазированная 5 л x 4 шт\n5 л\nЦена за 1 шт.\n692,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/657378-voda-mineral-naya-narzan-prirodnoy-gazatsii-1-l-5b02cc4",
+      "external_id": "657378",
+      "name": "Вода минеральная Нарзан природной газации 1 л",
+      "price_text": "Цена без скидки за 1 шт.92,90 ₽Цена со скидкой за 1 шт.79,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.79,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY1NzM3OC9vcmlnaW5hbC8xLzIwMjYtMDQtMTclMjAxOCUzQTEzJTNBMTguNzYxMDI5JTJCMDAlM0EwMC82NTczNzhfMS5qcGc=.jpg",
+      "card_text": "4,7\n3\nСкидка\n-14%\nВода минеральная Нарзан природной газации 1 л\n1 л\nЦена без скидки за 1 шт.\n92,90 ₽\nЦена со скидкой за 1 шт.\n79,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/94471-voda-mineral-naya-aro-negazirovannaya-500-ml-fe7062f",
+      "external_id": "94471",
+      "name": "Вода минеральная ARO негазированная 500 мл",
+      "price_text": "Цена за 1 шт.21,90 ₽",
+      "old_price_text": "Цена за 1 шт.21,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzk0NDcxL29yaWdpbmFsLzEvMjAyNS0wMi0yNyUyMDA4JTNBNTYlM0EyMS4xMzU1ODYlMkIwMCUzQTAwLzk0NDcxXzEuanBn.jpg",
+      "card_text": "4,8\n4\nВода минеральная ARO негазированная 500 мл\n500 мл\nЦена за 1 шт.\n21,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/60044-voda-pitievaya-svyatoy-istochnik-gazirovannaya-1-5-l",
+      "external_id": "60044",
+      "name": "Вода питьевая Святой Источник газированная 1,5 л",
+      "price_text": "Цена без скидки за 1 шт.73,90 ₽Цена со скидкой за 1 шт.56,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.56,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzYwMDQ0L29yaWdpbmFsLzEvMjAyNi0wNC0xNyUyMDE4JTNBMTMlM0EzOC40NTQ4MTIlMkIwMCUzQTAwLzYwMDQ0XzEuanBn.jpg",
+      "card_text": "4,8\n8\nСкидка\n-23%\nВода питьевая Святой Источник газированная 1,5 л\n1,5 л\nЦена без скидки за 1 шт.\n73,90 ₽\nЦена со скидкой за 1 шт.\n56,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19874-voda-mineral-naya-prirodnaya-donat-mg-gazirovannaya-lechebnaya-1-l",
+      "external_id": "19874",
+      "name": "Вода минеральная природная Donat Mg газированная лечебная 1...",
+      "price_text": "Цена за 1 шт.389,00 ₽",
+      "old_price_text": "Цена за 1 шт.389,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5ODc0L29yaWdpbmFsLzEvMjAyNi0wNC0yMyUyMDE1JTNBNDIlM0EzNS43NzAwOTIlMkIwMCUzQTAwLzE5ODc0XzEuanBn.jpg",
+      "card_text": "5\n9\nВода минеральная природная Donat Mg газированная лечебная 1...\n1 л\nЦена за 1 шт.\n389,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/868302-voda-pitievaya-aro-negazirovannaya-19-l-5dedd5e",
+      "external_id": "868302",
+      "name": "Вода питьевая ARO негазированная 19 л",
+      "price_text": "Цена за 1 шт.499,00 ₽",
+      "old_price_text": "Цена за 1 шт.499,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg2ODMwMi9vcmlnaW5hbC8xLzIwMjUtMDItMjclMjAxMCUzQTExJTNBNTMuNjI4MzY2JTJCMDAlM0EwMC84NjgzMDJfMS5qcGc=.jpg",
+      "card_text": "4,3\n15\nВода питьевая ARO негазированная 19 л\n19 л\nЦена за 1 шт.\n499,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/46278586-voda-pitievaya-legend-of-baikal-1-l",
+      "external_id": "46278586",
+      "name": "Вода питьевая Legend of Baikal 1 л",
+      "price_text": "Цена без скидки за 1 шт.189,00 ₽Цена со скидкой за 1 шт.119,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.119,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2Mjc4NTg2L29yaWdpbmFsLzEvMjAyNS0xMC0zMCUyMDE2JTNBMTUlM0EyNi42MjE3MDUlMkIwMCUzQTAwLzQ2Mjc4NTg2XzEuanBn.jpg",
+      "card_text": "Скидка\n-37%\nВода питьевая Legend of Baikal 1 л\n1 000 г\nЦена без скидки за 1 шт.\n189,00 ₽\nЦена со скидкой за 1 шт.\n119,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/37286-voda-mineral-naya-rychal-su-gazirovannaya-lechebno-stolovaya-500-ml-22810cd",
+      "external_id": "37286",
+      "name": "Вода минеральная Рычал-Су газированная лечебно-столовая 500...",
+      "price_text": "Цена без скидки за 1 шт.116,00 ₽Цена со скидкой за 1 шт.89,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.89,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM3Mjg2L29yaWdpbmFsLzEvMjAyNS0xMS0wMSUyMDA4JTNBMzglM0EzMy44NTA5NzElMkIwMCUzQTAwLzM3Mjg2XzEuanBn.jpg",
+      "card_text": "4,9\n1\nСкидка\n-23%\nВода минеральная Рычал-Су газированная лечебно-столовая 500...\n500 мл\nЦена без скидки за 1 шт.\n116,00 ₽\nЦена со скидкой за 1 шт.\n89,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/92643-voda-pitievaya-kalinov-rodnik-dlya-kulera-18-9-l-c29fb33",
+      "external_id": "92643",
+      "name": "Вода питьевая Калинов Родник для кулера 18,9 л",
+      "price_text": "Цена за 1 шт.509,00 ₽",
+      "old_price_text": "Цена за 1 шт.509,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzkyNjQzL29yaWdpbmFsLzEvMjAyNi0wNC0yOCUyMDExJTNBMTElM0E0MS42NDc2OTUlMkIwMCUzQTAwLzkyNjQzXzEuanBn.jpg",
+      "card_text": "4,1\n7\nВода питьевая Калинов Родник для кулера 18,9 л\n18,9 л\nЦена за 1 шт.\n509,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/112575-voda-mineral-naya-legenda-gor-arhyz-negazirovannaya-stolovaya-5-l-9eb2063",
+      "external_id": "112575",
+      "name": "Вода минеральная Легенда Гор Архыз негазированная столовая 5 л",
+      "price_line": "119,00 ₽ за 5 л",
+      "composition": "К+ 1,5 мг, Ca+ 42,9 мг, Mg+ 5,2 мг, SO42- 16 мг, HCl- 6,9 мг, H2CO3- 150 мг",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид воды": "Минеральная",
+        "Природный источник воды": "Артезианский",
+        "Газирование": "Без газа",
+        "Назначение": "Столовая",
+        "Вкус": "Без вкуса",
+        "Объем": "5.0 л",
+        "Класс минеральной воды": "Магниевая, Гидрокарбонатно-натриевая",
+        "Минерализация": "0,35 мг/л",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Примечание к составу": "допускается естественный осадок минеральных солей",
+        "Условия хранения": "при температуре от +5°С до +25°С",
+        "Срок хранения": "2 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Настоящая горная вода. Добывается в Нижнем Архызе (Карачаево-Черкесская республика) на высоте 1100 метров над уровнем моря. Бутилируется на месте добычи на современной автоматической линии розлива Steelhead (производство США). Соответсвует стандарту ГОСТ Р 54316–2011 (воды минеральные природные питьевые). Рекомендована для употребления детьми с первых дней жизни. Признана лучшей минеральной водой 2011 года. (По итогам XVI международного профессионального конкурса Лучшие: пиво, безалкогольный напиток, минеральная, питьевая вода года ).",
+      "collections_line": "В подборках Назначение: СтоловаяТип продукта: ВодаГазирование: НетБренд: Легенда Гор АрхызВид упаковки: Пластиковая бутылкаОбъём, л: 3,1 - 5Вид воды: МинеральнаяВкус: Без вкуса",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 33,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2026-03-15",
+          "text": "Нормальная вода.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2026-02-25",
+          "text": "Из скважины, отличная вода!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Инна",
+          "date": "2026-01-31",
+          "text": "Хорошая вкусная вода.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExMjU3NS9vcmlnaW5hbC8xLzIwMjMtMTEtMjRUMTYlM0E1MSUzQTM0LjI2NjUwNSUyQjAwJTNBMDAvMTEyNTc1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Вода"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/92593-voda-pitievaya-chernogolovka-negazirovannaya-19-l",
+      "external_id": "92593",
+      "name": "Вода питьевая Черноголовка негазированная 19 л",
+      "price_line": "559,00 ₽ за 19 л",
+      "composition": "HCO3 180-400 мг-дм³, сульфаты",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид воды": "Питьевая",
+        "Природный источник воды": "Артезианский",
+        "Газирование": "Без газа",
+        "Назначение": "Столовая",
+        "Вкус": "Без вкуса",
+        "Объем": "19.0 л",
+        "Минерализация": "0,05 - 1 г/л",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "при температуре от +5°С до +25°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Вода питьевая Черноголовка негазированная 19,0л в одноразовой пластиковой таре Вода для Жизни, вода на каждый день! Мы заботливо добываем воду Черноголовка из артезианской скважины, проводим бережную фильтрацию, сохраняя максимум пользы от самой природы.",
+      "collections_line": "В подборках Газирование: НетВид упаковки: Пластиковая бутылкаВид воды: ПитьеваяБренд: ЧерноголовкаОбъём, л: Более 19Вкус: Без вкусаНазначение: СтоловаяТип продукта: Вода",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 10,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Вячеслав",
+          "date": "2025-10-16",
+          "text": "Измерил параметры воды: хорошо подходит для кофемашин по моим наблюдениям и не оставляет накипи в чайнике.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дарья",
+          "date": "2024-12-22",
+          "text": "Хорошая вода !",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Раиса",
+          "date": "2024-07-31",
+          "text": "Хорошая, без осадка, для чая - отлично подходит. Именно 19 литров - удобный литраж. Единственный минус - куда бутыль потом девать. На дачу родственникам только.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzkyNTkzL29yaWdpbmFsLzEvMjAyNS0wNC0xNCUyMDA5JTNBNTMlM0ExMC4yNzQ4NTUlMkIwMCUzQTAwLzkyNTkzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Вода"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/12578-voda-mineral-naya-aro-negazirovannaya-5-l-09dfc71",
+      "external_id": "12578",
+      "name": "Вода минеральная ARO негазированная 5 л",
+      "price_line": "0,00 ₽ за 5 л",
+      "composition": "HCO3 100-300; Ca2+",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид воды": "Минеральная",
+        "Природный источник воды": "Артезианский",
+        "Газирование": "Без газа",
+        "Степень газирования": "Среднегазированная",
+        "Назначение": "Столовая",
+        "Вкус": "Без вкуса",
+        "Объем": "5.0 л",
+        "Класс минеральной воды": "Магниевая, Гидрокарбонатная",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "при температуре от 0°С до +25°С",
+        "Срок хранения": "1,0 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Продукт ARO – это минеральная вода высочайшего качества, имеющая природное, натуральное происхождение. В процессе производства питьевой воды ARO используется только современное, мощное оборудование, представленное ведущими мировыми брендами. Благодаря автоматизированной системе материального и технического обеспечения, а также тщательному контролю за качеством и санитарными условиями, в которых происходит производство бутилированной воды, продукт ARO является лучшим решением для применения при приготовлении пищи и ежедневного употребления взрослыми и детьми.",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNTc4L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0E0OC44MDIxNTMlMkIwMCUzQTAwLzEyNTc4XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/12603-voda-pitievaya-chernogolovka-negazirovannaya-5-l",
+      "external_id": "12603",
+      "name": "Вода питьевая Черноголовка негазированная 5 л",
+      "price_line": "137,00 ₽ за 5 л",
+      "composition": "Ca2+",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид воды": "Питьевая",
+        "Природный источник воды": "Артезианский",
+        "Газирование": "Без газа",
+        "Назначение": "Столовая",
+        "Вкус": "Без вкуса",
+        "Объем": "5.0 л",
+        "Класс минеральной воды": "Сульфатная, Хлоридная, Магниевая, Гидрокарбонатная",
+        "Минерализация": "0,05-1 г/л",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "При температуре от +5°С до +20°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Черноголовка - вода для современных людей, живущих в режиме многозадачности, которым мы предлагаем воду, прошедшую природную фильтрацию, дающую вкус живой природы в городе и переключающую на природное состояние, в котором чувствуешь и фокусируешься на том, что по-настоящему важно. Каждая капля воды Черноголовка негазированная очищается природными фильтрами, многовековыми слоями песка и обогащается полезными минеральными веществами, соотношение которых органично сбалансировано самой природой. Упаковка семейного формата — отличный вариант для заказа на дом. Умягченный солевой состав питьевой воды Черноголовка прекрасно подходит для утоления жажды и приготовления ароматного чая или кофе, а еще такая вода не оставляет накипи.",
+      "collections_line": "В подборках Объём, л: 3,1 - 5Вкус: Без вкусаТип продукта: ВодаГазирование: НетВид воды: ПитьеваяБренд: ЧерноголовкаВид упаковки: Пластиковая бутылкаНазначение: Столовая",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 13,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Маргарита",
+          "date": "2026-03-03",
+          "text": "Вода хорошая,и цена была хорошая, потому и стали заказывать в Метро- печально, что и здесь она так активно дорожает...",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2025-12-17",
+          "text": "Вкусная вода, и упаковка удобная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-03-14",
+          "text": "Вода хорошая .Тара отвратительная.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNjAzL29yaWdpbmFsLzEvMjAyNS0wOS0yNSUyMDExJTNBMDMlM0E1NS4yMDQ3NzclMkIwMCUzQTAwLzEyNjAzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Вода"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/31950738-voda-mineral-naya-legenda-gor-arhyz-negazirovannaya-stolovaya-5-l-h-2-sht-af7bf89",
+      "external_id": "31950738",
+      "name": "Вода минеральная Легенда Гор Архыз негазированная столовая 5 л х 2 шт",
+      "price_line": "238,00 ₽ за 5 л x 2",
+      "composition": "калий - 33, кальций - 5,5, магний - 5,5, хлориды - 1,9, сульфаты - 8, гидрокарбонаты - 109,8. Общая минерализация: 370 мг на л",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид воды": "Минеральная",
+        "Природный источник воды": "Родниковый",
+        "Газирование": "Без газа",
+        "Назначение": "Столовая",
+        "Вкус": "Без вкуса",
+        "Объем": "5.0 л",
+        "Класс минеральной воды": "Магниевая, Гидрокарбонатная",
+        "Минерализация": "0,35 мг/л",
+        "Количество в упаковке": "2 шт",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Примечание к составу": "допускается естественный осадок минеральных солей",
+        "Условия хранения": "при температуре от +5°С до +25°С",
+        "Срок хранения": "2 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Горная вода добывается в Нижнем Архызе (Карачаево-Черкесская республика) на высоте 1100 метров над уровнем моря. Бутилируется на месте добычи на современной автоматической линии розлива Steelhead (производство США). Рекомендована для употребления детьми с первых дней жизни.",
+      "collections_line": "В подборках Бренд: Легенда Гор АрхызВид упаковки: Пластиковая бутылкаНазначение: СтоловаяГазирование: НетОбъём, л: 3,1 - 5Вкус: Без вкусаТип продукта: ВодаВид воды: Минеральная",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxOTUwNzM4L29yaWdpbmFsLzEvMjAyNC0wMy0wNlQxMCUzQTU2JTNBNDAuNzY3Njg1JTJCMDAlM0EwMC8zMTk1MDczOF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Вода"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/65321-voda-artezianskaya-chernogolovka-negazirovannaya-2-5-l",
+      "external_id": "65321",
+      "name": "Вода артезианская Черноголовка негазированная 2,5 л",
+      "price_line": "96,90 ₽ за 2,5 л",
+      "composition": "гидрокарбонаты 130-280; сульфаты 0,1-10 ; хлориды 0,1-20; магний 5-30; кальций 30-60; натрий 0,1-20; калий 0,1-10. общая минерализация: 0,2 – 0,35 г/л, общая жесткость : 3,0 – 4,5 мг-экв/л",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид воды": "Питьевая",
+        "Природный источник воды": "Артезианский",
+        "Газирование": "Без газа",
+        "Назначение": "Столовая",
+        "Вкус": "Без вкуса",
+        "Объем": "2.5 л",
+        "Класс минеральной воды": "Сульфатная, Хлоридная, Магниевая, Гидрокарбонатная",
+        "Минерализация": "0,05-1 г/л",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "при температуре от 0°С до +25°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Черноголовка - вода для современных людей, живущих в режиме многозадачности, которым мы предлагаем воду, прошедшую природную фильтрацию, дающую вкус живой природы в городе и переключающую на природное состояние, в котором чувствуешь и фокусируешься на том, что по-настоящему важно. Каждая капля воды Черноголовка негазированная 2,5 л очищается природными фильтрами, многовековыми слоями песка и обогащается полезными минеральными веществами, соотношение которых органично сбалансировано самой природой. Уникальная прямоугольная упаковка с удобной ручкой специально разработана для удобства использования дома, в дороге, на природе.",
+      "collections_line": "В подборках Вкус: Без вкусаНазначение: СтоловаяТип продукта: ВодаГазирование: НетБренд: ЧерноголовкаВид упаковки: Пластиковая бутылкаОбъём, л: 2,1 - 3Вид воды: Питьевая",
+      "reviews_summary": {
+        "rating_value": 4.4,
+        "review_count": 8,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юлия",
+          "date": "2025-03-19",
+          "text": "Очень нравится вкус, постоянно берем.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Людмила",
+          "date": "2025-03-05",
+          "text": "Всегда брала эту воду и все было хорошо. В последний раз вода сильно пахнет хлоркой, так что пить невозможно.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Margarita",
+          "date": "2024-09-10",
+          "text": "Любимая вода уже много-много летраньше заказывала в Аквалайфе,,рада,что теперь можно покупать в КУПЕРЕ,со скидкой ещё и подешевле..",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY1MzIxL29yaWdpbmFsLzEvMjAyNS0wNC0wNyUyMDE0JTNBNTAlM0EwMC43MDg4MzMlMkIwMCUzQTAwLzY1MzIxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Вода"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/20964689-voda-mineral-naya-gorji-gazirovannaya-lechebno-stolovaya-1-l-9591dcb",
+      "external_id": "20964689",
+      "name": "Вода минеральная Gorji газированная лечебно-столовая 1 л",
+      "price_line": "54,90 ₽ за 1 л",
+      "composition": "анионы, г/дм3: гидрокарбонаты НСО3- 2300–4000, сульфаты SO42- 30-150, хлориды Cl- 200-700 катионы, г/дм3: кальций Ca2+ 1–100, магний Mg2+ 1–50, натрий+калий Na+K+ 1000-3000 Минерализация, г/дм3: 4,0 - 7,0",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид воды": "Минеральная",
+        "Природный источник воды": "Горный",
+        "Газирование": "С газом",
+        "Степень газирования": "Среднегазированная",
+        "Назначение": "Лечебно-столовая",
+        "Вкус": "Без вкуса",
+        "Объем": "1.0 л",
+        "Класс минеральной воды": "Гидрокарбонатная",
+        "Минерализация": "4000 мг/л",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "при температуре не выше +25°С",
+        "Срок хранения": "18 мес",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут",
+        "Условия хранения 3": "избегать воздействия прямого солнечного света"
+      },
+      "description": "Происхождение воды Горджи связано с глубинными вулканическими процессами горы Эльбрус. Горные породы растворяются в воде, насыщая Горджи природными минеральными веществами, в том числе кремнием - минералом молодости.",
+      "collections_line": "В подборках Вид воды: МинеральнаяВид упаковки: Пластиковая бутылкаОбъём, л: 0,51 - 1Назначение: Лечебно-столоваяТип продукта: ВодаГазирование: ДаБренд: GorjiВкус: Без вкуса",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": null,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Виктор",
+          "date": "2025-09-07",
+          "text": "На уровне Псыжа, очень вкусная водичка, беру как альтернативу когда нет первого",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwOTY0Njg5L29yaWdpbmFsLzEvMjAyNi0wMy0xMiUyMDE4JTNBNDMlM0ExMC40OTc1NjUlMkIwMCUzQTAwLzIwOTY0Njg5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Вода"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/22660255-voda-pitievaya-shishkin-les-negazirovannaya-5-l-x-2-sht-07b765f",
+      "external_id": "22660255",
+      "name": "Вода питьевая Шишкин лес негазированная 5 л x 2 шт",
+      "price_line": "322,00 ₽ за 10 л",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид воды": "Питьевая",
+        "Газирование": "Без газа",
+        "Назначение": "Столовая",
+        "Вкус": "Без вкуса",
+        "Объем": "10.0 л",
+        "Количество в упаковке": "2 шт",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "При температуре от +2°С до +20°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Вода столовая питьевая негазированная 5 л. Вода первой категории. Высококачественная, экологически чистая природная вода, в которую не добавляются искусственные минералы и полностью сохраняются полезные микроэлементы. Вода физиологически сбалансирована, имеет оптимальное соотношение микро и макроэлементов и не содержит искусственных добавок.",
+      "collections_line": "В подборках Вид воды: ПитьеваяБренд: Шишкин лесНазначение: СтоловаяВид упаковки: Пластиковая бутылкаОбъём, л: 5,1 - 11,4Вкус: Без вкусаТип продукта: ВодаГазирование: Нет",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyNjYwMjU1L29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNSUzQTI3JTNBMjEuOTUxNjMxJTJCMDAlM0EwMC8yMjY2MDI1NV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Вода"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/15578288-voda-pitievaya-shishkin-les-negazirovannaya-19-l-5bbfb2b",
+      "external_id": "15578288",
+      "name": "Вода питьевая Шишкин лес негазированная 19 л",
+      "price_line": "599,00 ₽ за 19 л",
+      "composition": "Na 20-200, Ca 0-20, Mg 0-5, SO 5-100, Cl 5-100, HCO 30-450",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид воды": "Питьевая",
+        "Природный источник воды": "Артезианский",
+        "Газирование": "Без газа",
+        "Назначение": "Столовая",
+        "Вкус": "Без вкуса",
+        "Объем": "19.0 л",
+        "Класс минеральной воды": "Гидрокарбонатно-кальциевая",
+        "Минерализация": "700 мг/л",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Примечание к составу": "без гмо",
+        "Условия хранения": "при температуре от 0°С до +25°С",
+        "Срок хранения": "2 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Компания Шишкин лес основана в 1998 году. За это время компания добились серьезных успехов и стала одной из лидирующих компаний по производству питьевой бутилированной воды на отечественном рынке.",
+      "collections_line": "В подборках Вид упаковки: Пластиковая бутылкаВкус: Без вкусаНазначение: СтоловаяТип продукта: ВодаГазирование: НетБренд: Шишкин лесОбъём, л: Более 19Вид воды: Питьевая",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 13,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Антон",
+          "date": "2026-02-14",
+          "text": "Отличная вода",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ульяна",
+          "date": "2025-11-07",
+          "text": "Любимая водичка.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алексей",
+          "date": "2025-05-28",
+          "text": "Отличная вода, пью её 10 лет",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NTc4Mjg4L29yaWdpbmFsLzEvMjAyMy0xMS0zMFQxOCUzQTUyJTNBMjQuMTkwNDI4JTJCMDAlM0EwMC8xNTU3ODI4OF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Вода"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/100734-voda-mineral-naya-aro-gazirovannaya-1-5-l-e76a8f8",
+      "external_id": "100734",
+      "name": "Вода минеральная ARO газированная 1,5 л",
+      "price_line": "34,90 ₽ за 1,5 л",
+      "composition": "гидрокарбонат - 250-450, кальций - 50-80, магний - 15-40",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид воды": "Минеральная",
+        "Природный источник воды": "Артезианский",
+        "Газирование": "С газом",
+        "Степень газирования": "Среднегазированная",
+        "Назначение": "Столовая",
+        "Вкус": "Без вкуса",
+        "Объем": "1.5 л",
+        "Класс минеральной воды": "Гидрокарбонатная натриево-кальциевая",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "при температуре от 0°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "1,0 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Вода минеральная природная Сенежская т.м. aro. Гидрокарбонатная кальциево-магниевая. Назначение: для непосредственного употребления в пищу в качестве столового напитка.",
+      "collections_line": "В подборках Бренд: AROОбъём, л: 1,1 - 1,5Назначение: СтоловаяВид воды: МинеральнаяВид упаковки: Пластиковая бутылкаВкус: Без вкусаТип продукта: ВодаГазирование: Да",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Мая",
+          "date": "2026-04-25",
+          "text": "Очень вкусная хорошая вода, даже когда выдыхаеться газ хорошая нет сладкого привкус, люблю такую буду брать ещё.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2023-04-05",
+          "text": "Понравилась вода",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Михаил",
+          "date": "2023-03-10",
+          "text": "Хороший продукт.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwMDczNC9vcmlnaW5hbC8xLzIwMjUtMDItMjUlMjAxMyUzQTAzJTNBNDguODIxNDc3JTJCMDAlM0EwMC8xMDA3MzRfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Вода"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/157679-voda-pitievaya-tassay-negazirovannaya-500-ml-29c9ebe",
+      "external_id": "157679",
+      "name": "Вода питьевая Tassay негазированная 500 мл",
+      "price_line": "54,90 ₽ за 500 мл",
+      "composition": "кальций 14-44; магний 6-19; натрий",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид воды": "Минеральная",
+        "Природный источник воды": "Артезианский",
+        "Газирование": "Без газа",
+        "Назначение": "Столовая",
+        "Вкус": "Без вкуса",
+        "Объем": "500.0 мл",
+        "Класс минеральной воды": "Гидрокарбонатная",
+        "Минерализация": "200-300 мг/л",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "при температуре от 0°С до +25°С",
+        "Срок хранения": "1,0 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +20°С",
+        "Срок хранения 2": "3 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Tassay Минеральная природная вода. Источник нашей воды - Арысь-Бадамское глубинное месторождение подземных вод, надежно скрытое от любого воздействия самой природой в экологически чистом районе в предгорьях западного Тянь Шаня в Южно-Казахстанской области.",
+      "collections_line": "В подборках Назначение: СтоловаяТип продукта: ВодаВид упаковки: Пластиковая бутылкаОбъём, л: 0,331 - 0,5Вкус: Без вкусаГазирование: НетВид воды: МинеральнаяБренд: Tassay",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 8,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2025-11-08",
+          "text": "Лучшая вода для меня ♥️",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Антон",
+          "date": "2025-09-20",
+          "text": "Отличная вода.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2024-05-26",
+          "text": "Моя любимая вода",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NzY3OS9vcmlnaW5hbC8xLzIwMjYtMDMtMzElMjAxNSUzQTI0JTNBNDEuMTAyMDkxJTJCMDAlM0EwMC8xNTc2NzlfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Вода"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/31605-voda-pitievaya-kalinov-rodnik-negazirovannaya-6-l",
+      "external_id": "31605",
+      "name": "Вода питьевая Калинов Родник негазированная 6 л",
+      "price_line": "139,00 ₽ за 6 л",
+      "composition": "Гидрокарбонат-ион (НСО3¯) 300-500 Натрий (Na+)100 – 200, Кальций (Ca2+) 0,2 – 10, Магний (Mg2+) 0,2 – 10, Калий (К+) 0,2 – 10, Сульфаты (SO42-) 20 – 60, Хлориды (Cl¯) 5 - 30",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид воды": "Питьевая",
+        "Природный источник воды": "Родниковый",
+        "Газирование": "Без газа",
+        "Назначение": "Столовая",
+        "Вкус": "Без вкуса",
+        "Объем": "6.0 л",
+        "Минерализация": "300-800 мг/л",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "при температуре от +5°С до +25°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +20°С",
+        "Срок хранения 2": "3 сут",
+        "Условия хранения 3": "Беречь от воздействия прямого солнечного света и других источников тепла"
+      },
+      "description": "«Калинов Родник» — минеральная природная Вода из скважины глубиной 150 метров, которая находится в экологически чистой зоне Московской области Бренд выпускается с 2003 года и с первых дней выделяется превосходным качеством благодаря строгому соблюдению международных стандартов производства Прежде чем попасть к покупателям, Вода проходит 5 слоёв фильтрации, сохраняя оригинальный минеральный состав и все полезные свойства Вода разливается в бутылки из высококачественного пластика, который на 100% подлежит переработке Каждая бутылка проходит тщательный контроль качества и безопасности Негазированная питьевая Вода «Калинов Родник» в объеме 6 л прекрасно подходит для приготовления пищи, а также чая или кофе Не оставляет накипи Удобный большой формат для всей семьи делает воду «Калинов Родник» незаменимой дома, в офисе, на даче «Калинов Родник» — лучшее, что может дать Вода!",
+      "collections_line": "В подборках Бренд: Калинов РодникВид упаковки: Пластиковая бутылкаОбъём, л: 5,1 - 11,4Тип продукта: ВодаГазирование: НетВкус: Без вкусаНазначение: СтоловаяВид воды: Питьевая",
+      "reviews_summary": {
+        "rating_value": 4,
+        "review_count": 14,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ксения",
+          "date": "2025-07-14",
+          "text": "Имеет вкус! Горькая",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Мария",
+          "date": "2024-05-11",
+          "text": "Раньше была отличная вода. Сейчас покупаем при случае в разных местах. Иногда бывает какой-то химический запах. В последней доставке не было.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Сергей",
+          "date": "2024-05-09",
+          "text": "Нет накипи, отличная вода!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxNjA1L29yaWdpbmFsLzEvMjAyNi0wNC0yOCUyMDExJTNBMTElM0EzNS4wOTczOTQlMkIwMCUzQTAwLzMxNjA1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Вода"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/12576-voda-pitievaya-kalinov-rodnik-negazirovannaya-9-l-80fca9a",
+      "external_id": "12576",
+      "name": "Вода питьевая Калинов Родник негазированная 9 л",
+      "price_line": "223,00 ₽ за 9 л",
+      "composition": "Гидрокарбонат-ион (НСО3¯) 300-500 Натрий (Na+)100 – 200, Кальций (Ca2+) 0,2 – 10, Магний (Mg2+) 0,2 – 10, Калий (К+) 0,2 – 10, Сульфаты (SO42-) 20 – 60, Хлориды (Cl¯) 5 - 30",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид воды": "Питьевая",
+        "Природный источник воды": "Родниковый",
+        "Газирование": "Без газа",
+        "Назначение": "Столовая",
+        "Вкус": "Без вкуса",
+        "Объем": "9.0 л",
+        "Минерализация": "300-800 мг/л",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "при температуре от +2°С до +20°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +20°С",
+        "Срок хранения 2": "3 сут",
+        "Условия хранения 3": "Беречь от воздействия прямого солнечного света и других источников тепла"
+      },
+      "description": "«Калинов Родник» — минеральная природная Вода из скважины глубиной 150 метров, которая находится в экологически чистой зоне Московской области Бренд выпускается с 2003 года и с первых дней выделяется превосходным качеством благодаря строгому соблюдению международных стандартов производства Прежде чем попасть к покупателям, Вода проходит 5 слоёв фильтрации, сохраняя оригинальный минеральный состав и все полезные свойства Вода разливается в бутылки из высококачественного пластика, который на 100% подлежит переработке Каждая бутылка проходит тщательный контроль качества и безопасности Негазированная питьевая Вода «Калинов Родник» в объеме 9 л прекрасно подходит для приготовления пищи, а также чая или кофе Не оставляет накипи Удобный большой формат для всей семьи делает воду «Калинов Родник» незаменимой дома, в офисе, на даче «Калинов Родник» — лучшее, что может дать Вода!",
+      "collections_line": "В подборках Бренд: Калинов РодникВид упаковки: Пластиковая бутылкаВкус: Без вкусаВид воды: ПитьеваяОбъём, л: 5,1 - 11,4Назначение: СтоловаяТип продукта: ВодаГазирование: Нет",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ekaterina",
+          "date": "2023-07-11",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2023-03-14",
+          "text": "Беру эту воду в этом объеме около двух лет. Привезли 6 бутылок, 2 из них обладают неприятным химическим запахом. Остальные бутылки еще не вскрыли. До этого читала тут чужие отзывы о постороннем запахе у этого производителя, вот и мне попалась теперь плохая вода. Очень жаль, что кадетской скатилось, будем искать искать новую воду.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Дмитрий",
+          "date": "2023-01-26",
+          "text": "Хорошая вода, нет накипи в чайнике, отличная для питья и приготовления блюд.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNTc2L29yaWdpbmFsLzEvMjAyNi0wNC0yOCUyMDExJTNBMTElM0E1My4yMjc4NDMlMkIwMCUzQTAwLzEyNTc2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Вода"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/206173-voda-pitievaya-artezianskaya-chernogolovka-negazirovannaya-500-ml",
+      "external_id": "206173",
+      "name": "Вода питьевая артезианская Черноголовка негазированная 500 мл",
+      "price_line": "34,90 ₽ за 500 мл",
+      "composition": "гидрокарбонаты 20-400, Хлориды Cl ⁻ 0,5-200 Сульфаты SO4 2- 0,5-200 кальций Ca2+ 10-130 магний Mg2+ 2-65 натрий Na+ 10-100 калий К+ 0,1-20 Общая минерализация: 0,05 – 1 г/л Общая жесткость: не более 7 мг-экв/л",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид воды": "Питьевая",
+        "Природный источник воды": "Артезианский",
+        "Газирование": "Без газа",
+        "Назначение": "Столовая",
+        "Вкус": "Без вкуса",
+        "Объем": "500.0 мл",
+        "Минерализация": "0,05-1 г/л",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "при температуре от +5°С до +22°С",
+        "Срок хранения": "6,0 мес",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +20°С",
+        "Срок хранения 2": "3 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Черноголовка - вода для современных людей, живущих в режиме многозадачности, которым мы предлагаем воду, прошедшую природную фильтрацию, дающую вкус живой природы в городе и переключающую на природное состояние, в котором чувствуешь и фокусируешься на том, что по-настоящему важно. Каждая капля воды Черноголовка негазированная очищается природными фильтрами, многовековыми слоями песка и обогащается полезными минеральными веществами, соотношение которых органично сбалансировано самой природой. И главное, вода Черноголовка такая вкусная, что пить ее легко и приятно!",
+      "collections_line": "В подборках Назначение: СтоловаяГазирование: НетВид воды: ПитьеваяВид упаковки: Пластиковая бутылкаОбъём, л: 0,331 - 0,5Вкус: Без вкусаТип продукта: ВодаБренд: Черноголовка",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Юлия",
+          "date": "2025-10-15",
+          "text": "Очень вкусная вода, удобный формат",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анастасия",
+          "date": "2023-12-22",
+          "text": "Отдичная вода. Все время беру. Удоьный формат.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Валерия",
+          "date": "2023-04-14",
+          "text": "Привезли товар без маркировки \"честный знак\" (без QR кода). Вот и пойми, откуда вода...",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNjE3My9vcmlnaW5hbC8xLzIwMjUtMDQtMTQlMjAwOSUzQTUzJTNBMTEuMTE4NTUxJTJCMDAlM0EwMC8yMDYxNzNfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Вода"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/260796-voda-mineral-naya-prirodnaya-nabeglavi-gazirovannaya-lechebno-stolovaya-1-l-7a7f855",
+      "external_id": "260796",
+      "name": "Вода минеральная природная Набеглави газированная лечебно-столовая 1 л",
+      "price_line": "119,00 ₽ за 1 л",
+      "composition": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид воды": "Минеральная",
+        "Природный источник воды": "Артезианский",
+        "Газирование": "С газом",
+        "Степень газирования": "Среднегазированная",
+        "Назначение": "Лечебно-столовая",
+        "Вкус": "Без вкуса",
+        "Объем": "1.0 л",
+        "Класс минеральной воды": "Гидрокарбонатно-натриевая",
+        "Минерализация": "150-600 мг/л",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "при температуре от +5°С до +25°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "5 сут",
+        "Условия хранения 3": "избегать попадания солнечных лучей"
+      },
+      "description": "Лечебно-столовая газированная вода родом из Грузии подходит для ежедневного использования. В меру минерализованная, приятная на вкус и к тому же полезная. Рекомендовано употреблять в охлажденном виде.",
+      "collections_line": "В подборках Вкус: Без вкусаГазирование: ДаБренд: НабеглавиВид упаковки: Пластиковая бутылкаОбъём, л: 0,51 - 1Назначение: Лечебно-столоваяТип продукта: ВодаВид воды: Минеральная",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Анастасия",
+          "date": "2025-11-23",
+          "text": "Любимая вода. Не сильно газированная. Не солёная, совсем слабый привкус минералов.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-01-18",
+          "text": "отличная вода, оп составу не уступает Боржоми, а может и лучше",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Александр",
+          "date": "2025-01-12",
+          "text": "Очень люблю эту воду. Постоянно ее берём!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2MDc5Ni9vcmlnaW5hbC8xLzIwMjUtMTAtMzElMjAxMCUzQTM5JTNBMjAuMTk4MTkxJTJCMDAlM0EwMC8yNjA3OTZfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Вода"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/27834140-voda-pitievaya-bonaaqua-negazirovannaya-5-l-x-4-sht",
+      "external_id": "27834140",
+      "name": "Вода питьевая BonaAqua негазированная 5 л x 4 шт",
+      "price_line": "656,00 ₽ за 5 л",
+      "composition": "Кальций 15-45 мг/л, сульфаты",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид воды": "Питьевая",
+        "Природный источник воды": "Артезианский",
+        "Газирование": "Без газа",
+        "Назначение": "Столовая",
+        "Вкус": "Без вкуса",
+        "Объем": "5.0 л",
+        "Количество в упаковке": "4 шт",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "При температуре от 0°С до +30°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Вода Bonaqua без газа появилась в Германии в 1988 году, постепенно распространившись по всему европейскому рынку. На российском рынке Bonaqua появилась в 1994 году. Вода Bonaqua питьевая газированная обладает кристально чистым вкусом, идеально подходит для ежедневного потребления.",
+      "collections_line": "В подборках Вид упаковки: Пластиковая бутылкаОбъём, л: 3,1 - 5Вкус: Без вкусаГазирование: НетВид воды: ПитьеваяБренд: BonaAquaНазначение: СтоловаяТип продукта: Вода",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Галина",
+          "date": "2026-02-18",
+          "text": "Всё супер. Очень хорошая вода, вкусная.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Борис",
+          "date": "2025-05-17",
+          "text": "Красивые лаконичные коробочки. Гораздо удобнее хранить в доме 20+ бутылок, нежели если поштучно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2025-05-04",
+          "text": "Вода нормальная, бутыли хорошие, упакованы в коробки по 4 штуки.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3ODM0MTQwL29yaWdpbmFsLzEvMjAyMy0xMS0xNFQxNyUzQTEyJTNBMTEuOTA1Njc2JTJCMDAlM0EwMC8yNzgzNDE0MF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Вода"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/657378-voda-mineral-naya-narzan-prirodnoy-gazatsii-1-l-5b02cc4",
+      "external_id": "657378",
+      "name": "Вода минеральная Нарзан природной газации 1 л",
+      "price_line": "79,90 ₽ за 1 л",
+      "composition": "HCO3- 30–450 мг-дм3, Ca2+ 30-50 мг-дм3, Mg2+ 10-50 мг-дм3, Na++ K+ 15-20 мг-дм3, F- 1,2-1,5 мг-дм3, SO42+ 35-50 мг-дм3, CO2 2-3 мг-дм3",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид воды": "Минеральная",
+        "Природный источник воды": "Артезианский",
+        "Газирование": "С газом",
+        "Степень газирования": "Сильногазированная",
+        "Назначение": "Лечебно-столовая",
+        "Вкус": "Без вкуса",
+        "Объем": "1.0 л",
+        "Класс минеральной воды": "Магниевая, Кальциевая, Сульфатно–гидрокарбонатная",
+        "Минерализация": "2-3 г/л",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "при температуре от +2°C до +25°C",
+        "Срок хранения": "18 мес",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "5 сут",
+        "Условия хранения 3": "избегать прямого попадания солнечных лучей"
+      },
+      "description": "Природная минеральная вода из источника. Употребление Нарзана успокаивает нервную систему, улучшает память, помогает бороться с аллергиями и депрессией, благотворно влияет на обмен веществ и пищеварение. Обогащается ионами кальция, гидрокарбонатами, сульфатами, ионами магния, хлоридами.",
+      "collections_line": "В подборках Бренд: НарзанВид упаковки: Пластиковая бутылкаОбъём, л: 0,51 - 1Назначение: Лечебно-столоваяГазирование: ДаВкус: Без вкусаТип продукта: ВодаВид воды: Минеральная",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Альбина",
+          "date": "2026-03-14",
+          "text": "Вкусная, нежная",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Нина",
+          "date": "2024-12-16",
+          "text": "Не газированная а чуть кисленькая",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-01-01",
+          "text": "Природная газация очень вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY1NzM3OC9vcmlnaW5hbC8xLzIwMjYtMDQtMTclMjAxOCUzQTEzJTNBMTguNzYxMDI5JTJCMDAlM0EwMC82NTczNzhfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Вода"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/94471-voda-mineral-naya-aro-negazirovannaya-500-ml-fe7062f",
+      "external_id": "94471",
+      "name": "Вода минеральная ARO негазированная 500 мл",
+      "price_line": "21,90 ₽ за 500 мл",
+      "composition": "HCO3- 1200-1500 мг-дм³, Na+K 600-800 мг-дм³, SO4 800-1000 мг-дм³, Mg2+",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид воды": "Минеральная",
+        "Природный источник воды": "Артезианский",
+        "Газирование": "Без газа",
+        "Степень газирования": "Среднегазированная",
+        "Назначение": "Столовая",
+        "Вкус": "Без вкуса",
+        "Объем": "500.0 мл",
+        "Класс минеральной воды": "Магниевая, Гидрокарбонатная",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "при температуре от 0°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "1,0 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Продукт ARO – это минеральная вода высочайшего качества, имеющая природное, натуральное происхождение. В процессе производства питьевой воды ARO используется только современное, мощное оборудование, представленное ведущими мировыми брендами. Благодаря автоматизированной системе материального и технического обеспечения, а также тщательному контролю за качеством и санитарными условиями, в которых происходит производство бутилированной воды, продукт ARO является лучшим решением для применения при приготовлении пищи и ежедневного употребления взрослыми и детьми.",
+      "collections_line": "В подборках Объём, л: 0,331 - 0,5Тип продукта: ВодаВид воды: МинеральнаяВид упаковки: Пластиковая бутылкаВкус: Без вкусаНазначение: СтоловаяГазирование: НетБренд: ARO",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 4,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Дарья",
+          "date": "2023-09-12",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Кирилл",
+          "date": "2023-03-27",
+          "text": "Взял ради интереса. Если вы знаете толк в питьевой воде, скорее всего вы будете сильно разочарованны.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Анна",
+          "date": "2023-03-22",
+          "text": "",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzk0NDcxL29yaWdpbmFsLzEvMjAyNS0wMi0yNyUyMDA4JTNBNTYlM0EyMS4xMzU1ODYlMkIwMCUzQTAwLzk0NDcxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Вода"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/60044-voda-pitievaya-svyatoy-istochnik-gazirovannaya-1-5-l",
+      "external_id": "60044",
+      "name": "Вода питьевая Святой Источник газированная 1,5 л",
+      "price_line": "56,90 ₽ за 1,5 л",
+      "composition": "Основной состав (мг/л): Ca 0,5 - 130, Mg 0,5 - 50, Na 0,2 - 100, K 0,1 - 20, HCO3 5 - 350, Cl 0,5 - 200, SO4 0,5 - 200.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид воды": "Питьевая",
+        "Природный источник воды": "Артезианский",
+        "Газирование": "С газом",
+        "Степень газирования": "Сильногазированная",
+        "Назначение": "Столовая",
+        "Вкус": "Без вкуса",
+        "Объем": "1.5 л",
+        "Минерализация": "50-1000 мг/л",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "При температуре от +5°С до +20°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Газированная питьевая вода «Святой Источник» обладает чистым вкусом, сохраняя оптимальное соотношение солей и микроэлементов. Вода с оптимальным уровнем газации дает еще больше освежения и помогает мгновенно утолить жажду. Газированная вода “Святой Источник” поможет добавить разнообразия в регулярное поддержание водного баланса. Уникальная технология ECOair® бережно очищает воду потоком воздуха и сохраняет её природный состав, чтобы ничего не помешало насладиться чистым прозрачным вкусом.",
+      "collections_line": "В подборках Бренд: Святой ИсточникОбъём, л: 1,1 - 1,5Назначение: СтоловаяТип продукта: ВодаВид воды: ПитьеваяВид упаковки: Пластиковая бутылкаВкус: Без вкусаГазирование: Да",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 8,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2026-01-31",
+          "text": "Газированную воду Святой Источник беру постоянно для всей семьи",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Владимир",
+          "date": "2025-06-28",
+          "text": "Сильной газации",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-23",
+          "text": "Чудесная, замечательная, очень вкусная газированная минеральная вода; очень дорогая.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzYwMDQ0L29yaWdpbmFsLzEvMjAyNi0wNC0xNyUyMDE4JTNBMTMlM0EzOC40NTQ4MTIlMkIwMCUzQTAwLzYwMDQ0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Вода"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19874-voda-mineral-naya-prirodnaya-donat-mg-gazirovannaya-lechebnaya-1-l",
+      "external_id": "19874",
+      "name": "Вода минеральная природная Donat Mg газированная лечебная 1 л",
+      "price_line": "359,00 ₽ за 1 л",
+      "composition": "магний - 850-1200 мг/л, натрий 1200-2000 мг/л, кальций - 300-480 мг/л, гидрокарбонаты - 6300-9400 мг/л, сульфаты - 1800-2700 мг/л, хлориды < 100 мг/л",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид воды": "Минеральная",
+        "Природный источник воды": "Артезианский",
+        "Газирование": "С газом",
+        "Степень газирования": "Сильногазированная",
+        "Назначение": "Лечебная",
+        "Вкус": "Без вкуса",
+        "Объем": "1.0 л",
+        "Класс минеральной воды": "Магниевая",
+        "Минерализация": "15,9 г/л",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "при температуре от +3°С до +25°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут"
+      },
+      "description": "Минеральная вода Донат предназначена для курсового применения в следующих целях: Очищение организма - Донат оказывает спазмолитическое действие на желудок (снимает спазмы), улучшает перистальтику, улучшает моторно-эвакуаторную функцию желудка, усиливает обмен веществ, кровообращение, оказывает желчегонное действие, способствует выведению токсинов, быстро обновляет клетки.",
+      "collections_line": "В подборках Объём, л: 0,51 - 1Назначение: ЛечебнаяГазирование: ДаВкус: Без вкусаТип продукта: ВодаВид воды: МинеральнаяБренд: DonatВид упаковки: Пластиковая бутылка",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 9,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Максим",
+          "date": "2025-03-15",
+          "text": "Очень вкусная вода. Покупаю по возможности. Успокаивает желудок.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Гюзель",
+          "date": "2024-05-15",
+          "text": "Проблема с кишечником с детства, вода помогла нормализовать работу ЖКТ",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Марина",
+          "date": "2024-04-04",
+          "text": "Первый раз в жизни вижу эффект от минералки, спасает от изжоги, нармализует работу ЖКТ, в беременность это мое спасение.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5ODc0L29yaWdpbmFsLzEvMjAyNi0wNC0yMyUyMDE1JTNBNDIlM0EzNS43NzAwOTIlMkIwMCUzQTAwLzE5ODc0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Вода"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/868302-voda-pitievaya-aro-negazirovannaya-19-l-5dedd5e",
+      "external_id": "868302",
+      "name": "Вода питьевая ARO негазированная 19 л",
+      "price_line": "519,00 ₽ за 19 л",
+      "composition": "гидрокарбонаты НСО3: 150 - 200 мг-дм3, натрий Na+ : 5 - 30 мг-дм3, кальций Ca2+ : 25 - 60 мг-дм3, магний Mg2+: 5 - 20 мг-дм3, йодиды I-: 0,01 - 0,06 мг-дм3",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид воды": "Питьевая",
+        "Природный источник воды": "Артезианский",
+        "Газирование": "Без газа",
+        "Назначение": "Столовая",
+        "Вкус": "Без вкуса",
+        "Объем": "19.0 л",
+        "Минерализация": "150-650 мг/л",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "при температуре от +5°С до +20°С",
+        "Срок хранения": "1,0 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°C до +6°C",
+        "Срок хранения 2": "5 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Вода столовая негазированная ARO, 19 л обладает мягким приятным вкусом. Она положительным образом воздействует на организм, так как содержит комплекс минералов. Ежедневное употребление столовой воды улучшает работу кишечника. Ее можно пить без ограничений и детям, и взрослым, так как процент минерализации невысок.Негазированная вода прекрасно утоляет жажду. Вода столовая пригодна не только для питья. Ее можно использовать для приготовления пищи. Пластиковая тара герметично закрывается, сохраняя полезные свойства воды на длительное время. Продукт отличается высоким качеством и соответствует ГОСТам. Вы всегда можете купить воду столовую негазированную ARO, 19 л #incity в торговом центре METRO.Производитель: ООО Нулар, Россия.Срок годности: 12 месяцев.",
+      "collections_line": "В подборках Вид упаковки: Пластиковая бутылкаОбъём, л: Более 19Вкус: Без вкусаНазначение: СтоловаяТип продукта: ВодаВид воды: ПитьеваяБренд: AROГазирование: Нет",
+      "reviews_summary": {
+        "rating_value": 4.3,
+        "review_count": 15,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Жанна",
+          "date": "2026-02-16",
+          "text": "Хорошая вода. Нам нравится.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Элеонора",
+          "date": "2025-06-30",
+          "text": "Бутылка без ручки покупали по стоимости так же бутылка с ручкой и пластик прочнее",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-27",
+          "text": "Очень жесткая вода, напоминает из под крана",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg2ODMwMi9vcmlnaW5hbC8xLzIwMjUtMDItMjclMjAxMCUzQTExJTNBNTMuNjI4MzY2JTJCMDAlM0EwMC84NjgzMDJfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Вода"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/46278586-voda-pitievaya-legend-of-baikal-1-l",
+      "external_id": "46278586",
+      "name": "Вода питьевая Legend of Baikal 1 л",
+      "price_line": "149,99 ₽ за 1 000 г",
+      "composition": "вода питьевая",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид воды": "Питьевая",
+        "Газирование": "Без газа",
+        "Вес": "1000.0 г",
+        "Назначение": "Столовая",
+        "Вкус": "Без вкуса",
+        "Объем": "1000.0 мл",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "• при температуре от +2°С до +25°С"
+      },
+      "description": "Legend of Baikal - вода не тронутая цивилизацией. Наша миссия - дать возможность потребителям во всем мире попробовать на вкус воду из легендарного озера Байкал, такой какой ее создала сама природа. Водный показатель байкальской воды рН - 7,6 и рН человеческого организма практически совпадают. Такая вода не несет никаких раздражающих факторов и прекрасно усваивается. Протиевая вода активирует иммунную систему, нормализует обмен веществ и помогает быстро восстановить организм после физических и умственных нагрузок. А также снизить риск болезней, ассоциируемых со старением, онкологическими заболеваниями и сахарным диабетом.",
+      "collections_line": "В подборках Бренд: Legend of BaikalОбъём, л: 0,51 - 1Вкус: Без вкусаГазирование: НетВид воды: ПитьеваяВид упаковки: Пластиковая бутылкаДля детей: ДаНазначение: СтоловаяТип продукта: Вода",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ2Mjc4NTg2L29yaWdpbmFsLzEvMjAyNS0xMC0zMCUyMDE2JTNBMTUlM0EyNi42MjE3MDUlMkIwMCUzQTAwLzQ2Mjc4NTg2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Вода"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/37286-voda-mineral-naya-rychal-su-gazirovannaya-lechebno-stolovaya-500-ml-22810cd",
+      "external_id": "37286",
+      "name": "Вода минеральная Рычал-Су газированная лечебно-столовая 500 мл",
+      "price_line": "89,90 ₽ за 500 мл",
+      "composition": "натрий + калий - 1200-1450 г-дм3; магний",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид воды": "Минеральная",
+        "Природный источник воды": "Артезианский",
+        "Газирование": "С газом",
+        "Степень газирования": "Сильногазированная",
+        "Назначение": "Лечебно-столовая",
+        "Вкус": "Без вкуса",
+        "Объем": "500.0 мл",
+        "Класс минеральной воды": "Сульфатная, Хлоридная, Магниевая, Гидрокарбонатная",
+        "Минерализация": "2,3-2,5 г/л",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Стеклянная бутылка",
+        "Условия хранения": "при температуре от 0°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "История Рычал-су началась в далеком 1862 году. В окрестностях села Цмур высоко в горах был обнаружен слаботермальный источник с кристально чистой водой и получил историческое название Рычал-Камский, ныне известный как Рычал-Су. Вкусная минеральная вода быстро стала популярной у местных жителей и на западном побережье Каспийского моря. Позже, покорив Баку и Тифлис, Рычал-Су стала востребована в круге известных состоятельных людей. Несколько случаев успешного исцеления больных, привлекли внимание медиков. Осенью 1897 года, по поручению военно-медицинского инспектора Я.И. Малинина, ученые А.Х. Григорьев и А.А. Штакман, провели исследование воды Рычал-Су и доказали ее лечебные свойства.",
+      "collections_line": "В подборках Бренд: Рычал-СуВид упаковки: Стеклянная бутылкаВид воды: МинеральнаяОбъём, л: 0,331 - 0,5Вкус: Без вкусаНазначение: Лечебно-столоваяТип продукта: ВодаГазирование: Да",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Дмитрий",
+          "date": "2025-05-19",
+          "text": "Очень вкусная вода, легко пьётся, отличный бальнеологический состав, один раз попробовав уже другую брать не хочется. Цена немного кусается но за качества всегда готов платить",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM3Mjg2L29yaWdpbmFsLzEvMjAyNS0xMS0wMSUyMDA4JTNBMzglM0EzMy44NTA5NzElMkIwMCUzQTAwLzM3Mjg2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Вода"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/92643-voda-pitievaya-kalinov-rodnik-dlya-kulera-18-9-l-c29fb33",
+      "external_id": "92643",
+      "name": "Вода питьевая Калинов Родник для кулера 18,9 л",
+      "price_line": "509,00 ₽ за 18,9 л",
+      "composition": "Гидрокарбонат-ион (НСО3¯) 300-500 Натрий (Na+)100 – 200, Кальций (Ca2+) 0,2 – 10, Магний (Mg2+) 0,2 – 10, Калий (К+) 0,2 – 10, Сульфаты (SO42-) 20 – 60, Хлориды (Cl¯) 5 - 30",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид воды": "Питьевая",
+        "Природный источник воды": "Родниковый",
+        "Газирование": "Без газа",
+        "Назначение": "Столовая",
+        "Вкус": "Без вкуса",
+        "Объем": "18.9 л",
+        "Класс минеральной воды": "Гидрокарбонатная натриево-кальциевая",
+        "Минерализация": "300-800 мг/л",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "при температуре от +2°С до +20°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут",
+        "Условия хранения 3": "Беречь от воздействия прямого солнечного света и других источников тепла"
+      },
+      "description": "«Калинов Родник» — минеральная природная Вода из скважины глубиной 150 метров, которая находится в экологически чистой зоне Московской области Бренд выпускается с 2003 года и с первых дней выделяется превосходным качеством благодаря строгому соблюдению международных стандартов производства Прежде чем попасть к покупателям, Вода проходит 5 слоёв фильтрации, сохраняя оригинальный минеральный состав и все полезные свойства Вода разливается в бутылки из высококачественного пластика, который на 100% подлежит переработке Каждая бутылка проходит тщательный контроль качества и безопасности Негазированная питьевая Вода «Калинов Родник» в большом формате 18, 9 л предназначена специально для кулера Будет незаменима в офисе, на даче или дома Не оставляет накипи, подходит для чайника и кофемашины «Калинов Родник» — лучшее, что может дать Вода!",
+      "collections_line": "В подборках Газирование: НетОбъём, л: 15 - 18,9Назначение: СтоловаяТип продукта: ВодаВид воды: ПитьеваяБренд: Калинов РодникВид упаковки: Пластиковая бутылкаВкус: Без вкуса",
+      "reviews_summary": {
+        "rating_value": 4.1,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2025-05-13",
+          "text": "Самая лучшая вода, уже несколько лет покупаю только её.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2024-06-03",
+          "text": "Ужасная вода, как из-под крана",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Зарина",
+          "date": "2023-11-11",
+          "text": "Добрый день. Бутылки сломаны, сморщивается, вода после заморозки ещё не погрелась. Отвратительно .",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzkyNjQzL29yaWdpbmFsLzEvMjAyNi0wNC0yOCUyMDExJTNBMTElM0E0MS42NDc2OTUlMkIwMCUzQTAwLzkyNjQzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Вода"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}

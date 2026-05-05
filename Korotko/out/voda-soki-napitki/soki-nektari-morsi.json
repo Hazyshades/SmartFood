@@ -1,0 +1,1981 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko",
+    "category_url": "https://kuper.ru/categories/soki-nektari-morsi",
+    "fetched_at": "2026-05-04T13:58:07.169234+00:00"
+  },
+  "section": {
+    "slug": "voda-soki-napitki",
+    "name": "Вода, соки, напитки"
+  },
+  "category": {
+    "slug": "soki-nektari-morsi",
+    "name": "Соки, нектары",
+    "breadcrumbs": [
+      "Главная",
+      "Каталог",
+      "Продукты",
+      "Вода, соки, напитки",
+      "Овощи, фрукты",
+      "Орехи, сухофрукты, семечки",
+      "Сладости",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Мясо, птица",
+      "Колбасы, сосиски, деликатесы",
+      "Рыба, икра, дары моря",
+      "Заморозка",
+      "Макароны, крупы, мука",
+      "Хлеб, хлебцы, выпечка",
+      "Готовая еда",
+      "Чай, кофе",
+      "Соусы, специи, масла",
+      "Чипсы, снеки, сухофрукты",
+      "Консервы, соленья, варенье",
+      "Подарочные корзины",
+      "Соки, нектары"
+    ]
+  },
+  "items": [
+    {
+      "product_url": "https://kuper.ru/products/45759783-nektar-rich-apel-sinovyy-1-l-d6434eb",
+      "external_id": "45759783",
+      "name": "Нектар Rich апельсиновый 1 л",
+      "price_text": "Цена без скидки за 1 шт.295,00 ₽Цена со скидкой за 1 шт.199,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.199,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ1NzU5NzgzL29yaWdpbmFsLzEvMjAyNi0wNC0xNyUyMDE0JTNBNDQlM0E0Mi4zMzU2MjUlMkIwMCUzQTAwLzQ1NzU5NzgzXzEuanBn.avif",
+      "card_text": "мало оценок\n1\nСкидка\n-33%\nНектар Rich апельсиновый 1 л\n1 л\nЦена без скидки за 1 шт.\n295,00 ₽\nЦена со скидкой за 1 шт.\n199,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/33363564-nektar-dobryy-fermerskie-yablochki-2-l",
+      "external_id": "33363564",
+      "name": "Нектар Добрый Фермерские яблочки 2 л",
+      "price_text": "Цена без скидки за 1 шт.269,00 ₽Цена со скидкой за 1 шт.189,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.189,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzMzYzNTY0L29yaWdpbmFsLzEvMjAyNi0wNC0yNCUyMDEyJTNBNDQlM0EyNS4wOTk4NjklMkIwMCUzQTAwLzMzMzYzNTY0XzEuanBn.avif",
+      "card_text": "мало оценок\nСкидка\n-30%\nНектар Добрый Фермерские яблочки 2 л\n2 л\nЦена без скидки за 1 шт.\n269,00 ₽\nЦена со скидкой за 1 шт.\n189,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/34686484-napitok-vitaminizirovannyy-lifeline-beauty-klubnika-vanil-500-ml-111df29",
+      "external_id": "34686484",
+      "name": "Напиток витаминизированный Lifeline Beauty клубника-ваниль...",
+      "price_text": "Цена за 1 шт.96,90 ₽",
+      "old_price_text": "Цена за 1 шт.96,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0Njg2NDg0L29yaWdpbmFsLzEvMjAyNS0wNS0wNVQxMCUzQTQxJTNBNTIuNTc3NDgwJTJCMDAlM0EwMC8zNDY4NjQ4NF8xLmpwZw==.avif",
+      "card_text": "мало оценок\n1\nBMPL 10% от 12 шт\nНапиток витаминизированный Lifeline Beauty клубника-ваниль...\n500 мл\nЦена за 1 шт.\n96,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/123853-napitok-vitaminizirovannyy-lifeline-intellectual-arbuz-yabloko-500-ml-d07fe76",
+      "external_id": "123853",
+      "name": "Напиток витаминизированный Lifeline Intellectual...",
+      "price_text": "Цена за 1 шт.96,90 ₽",
+      "old_price_text": "Цена за 1 шт.96,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMzg1My9vcmlnaW5hbC8xLzIwMjUtMDUtMDVUMTAlM0E0MSUzQTU4LjQ3NDc2NyUyQjAwJTNBMDAvMTIzODUzXzEuanBn.avif",
+      "card_text": "мало оценок\n1\nBMPL 10% от 12 шт\nНапиток витаминизированный Lifeline Intellectual...\n500 мл\nЦена за 1 шт.\n96,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/25002070-sok-rioba-granatovyy-1-l-df10f3f",
+      "external_id": "25002070",
+      "name": "Сок Rioba гранатовый 1 л",
+      "price_text": "Цена за 1 шт.204,00 ₽",
+      "old_price_text": "Цена за 1 шт.204,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1MDAyMDcwL29yaWdpbmFsLzEvMjAyNS0wMi0yNyUyMDA4JTNBNTclM0EwOS40ODI3MTglMkIwMCUzQTAwLzI1MDAyMDcwXzEuanBn.avif",
+      "card_text": "4,6\n3\nBMPL 10% от 8 шт\nСок Rioba гранатовый 1 л\n1 л\nЦена за 1 шт.\n204,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/410488-sok-tihvinskiy-uezd-detoks-01-vosstanovlennyy-1-l",
+      "external_id": "410488",
+      "name": "Сок Тихвинский уездъ Детокс 01 восстановленный 1 лБез сахара",
+      "price_text": "Цена за 1 шт.146,00 ₽",
+      "old_price_text": "Цена за 1 шт.146,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQxMDQ4OC9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTklM0EwMyUzQTE0LjU5NDQyMSUyQjAwJTNBMDAvNDEwNDg4XzEuanBn.avif",
+      "card_text": "4,7\n17\nBMPL 10% от 6 шт\nСок Тихвинский уездъ Детокс 01 восстановленный 1 л\nБез сахара\n1 л\nЦена за 1 шт.\n146,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/307146-sok-tihvinskiy-uezd-detoks-06-sel-derey-yabloko-s-myakot-yu-1-l-28cf5a9",
+      "external_id": "307146",
+      "name": "Сок Тихвинский уездъ Детокс 06 сельдерей-яблоко с мякотью 1...Без сахара",
+      "price_text": "Цена за 1 шт.146,00 ₽",
+      "old_price_text": "Цена за 1 шт.146,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwNzE0Ni9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1NiUzQTQ4LjA0MTk4MyUyQjAwJTNBMDAvMzA3MTQ2XzEuanBn.avif",
+      "card_text": "4,5\n9\nBMPL 10% от 6 шт\nСок Тихвинский уездъ Детокс 06 сельдерей-яблоко с мякотью 1...\nБез сахара\n1 л\nЦена за 1 шт.\n146,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/410492-sok-tihvinskiy-uezd-detoks-08-vosstanovlennyy-1-l",
+      "external_id": "410492",
+      "name": "Сок Тихвинский уездъ Детокс 08 восстановленный 1 лБез сахара",
+      "price_text": "Цена за 1 шт.146,00 ₽",
+      "old_price_text": "Цена за 1 шт.146,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQxMDQ5Mi9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTklM0EwMyUzQTE0Ljc4OTAzNSUyQjAwJTNBMDAvNDEwNDkyXzEuanBn.avif",
+      "card_text": "4,6\n7\nBMPL 10% от 6 шт\nСок Тихвинский уездъ Детокс 08 восстановленный 1 л\nБез сахара\n1 л\nЦена за 1 шт.\n146,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/19543681-sok-tihvinskiy-uezd-detoks-14-mango-apel-sin-granat-1-l",
+      "external_id": "19543681",
+      "name": "Сок Тихвинский уездъ Детокс № 14 манго-апельсин-гранат 1 лБез сахара",
+      "price_text": "Цена за 1 шт.145,00 ₽",
+      "old_price_text": "Цена за 1 шт.145,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NTQzNjgxL29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTQ5JTNBMTkuNTUwOTQ3JTJCMDAlM0EwMC8xOTU0MzY4MV8xLmpwZw==.avif",
+      "card_text": "5\n21\nBMPL 5% от 6 шт\nСок Тихвинский уездъ Детокс № 14 манго-апельсин-гранат 1 л\nБез сахара\n1 л\nЦена за 1 шт.\n145,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/379455-sok-barinoff-granat-250-ml-8d5a225",
+      "external_id": "379455",
+      "name": "Сок Barinoff гранат 250 мл",
+      "price_text": "Цена без скидки за 1 шт.79,90 ₽Цена со скидкой за 1 шт.64,90 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.64,90 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM3OTQ1NS9vcmlnaW5hbC8xLzIwMjUtMTItMDIlMjAxNiUzQTEzJTNBNTIuOTkyNDcyJTJCMDAlM0EwMC8zNzk0NTVfMS5qcGc=.avif",
+      "card_text": "5\n3\nСкидка\n-19%\nСок Barinoff гранат 250 мл\n250 мл\nЦена без скидки за 1 шт.\n79,90 ₽\nЦена со скидкой за 1 шт.\n64,90 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/12309-nektar-dobryy-mul-tifrukt-neosvetlennyy-2-l",
+      "external_id": "12309",
+      "name": "Нектар Добрый мультифрукт неосветленный 2 л",
+      "price_text": "Цена без скидки за 1 шт.269,00 ₽Цена со скидкой за 1 шт.189,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.189,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMzA5L29yaWdpbmFsLzEvMjAyNi0wNC0yNCUyMDEyJTNBNDMlM0EyMy40MzAwMTklMkIwMCUzQTAwLzEyMzA5XzEuanBn.avif",
+      "card_text": "4,9\n1\nСкидка\n-30%\nНектар Добрый мультифрукт неосветленный 2 л\n2 л\nЦена без скидки за 1 шт.\n269,00 ₽\nЦена со скидкой за 1 шт.\n189,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/45522759-nektar-j7-apel-sin-mandarin-s-myakot-yu-970-ml",
+      "external_id": "45522759",
+      "name": "Нектар J7 апельсин-мандарин с мякотью 970 мл",
+      "price_text": "Цена без скидки за 1 шт.261,00 ₽Цена со скидкой за 1 шт.189,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.189,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ1NTIyNzU5L29yaWdpbmFsLzEvMjAyNi0wNC0yNCUyMDExJTNBMDklM0E1MS4xODU0NTQlMkIwMCUzQTAwLzQ1NTIyNzU5XzEuanBn.avif",
+      "card_text": "мало оценок\nСкидка\n-28%\nНектар J7 апельсин-мандарин с мякотью 970 мл\n970 мл\nЦена без скидки за 1 шт.\n261,00 ₽\nЦена со скидкой за 1 шт.\n189,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24878212-sok-aro-yablochnyy-osvetlennyy-vosstanovlennyy-3-l",
+      "external_id": "24878212",
+      "name": "Сок ARO яблочный осветленный восстановленный 3 л",
+      "price_text": "Цена за 1 шт.206,00 ₽",
+      "old_price_text": "Цена за 1 шт.206,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0ODc4MjEyL29yaWdpbmFsLzEvMjAyNS0wMi0yNyUyMDA4JTNBNTclM0E1Ni40MjgwMTUlMkIwMCUzQTAwLzI0ODc4MjEyXzEuanBn.jpg",
+      "card_text": "4,5\n21\nСок ARO яблочный осветленный восстановленный 3 л\n3 л\nЦена за 1 шт.\n206,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/31841-nektar-j7-vishnyovyy-osvetlyonnyy-970-ml",
+      "external_id": "31841",
+      "name": "Нектар J7 вишнёвый осветлённый 970 мл",
+      "price_text": "Цена без скидки за 1 шт.261,00 ₽Цена со скидкой за 1 шт.189,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.189,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxODQxL29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDA4JTNBMzclM0E0OS45NDA1NTclMkIwMCUzQTAwLzMxODQxXzEuanBn.jpg",
+      "card_text": "мало оценок\nСкидка\n-28%\nНектар J7 вишнёвый осветлённый 970 мл\n970 мл\nЦена без скидки за 1 шт.\n261,00 ₽\nЦена со скидкой за 1 шт.\n189,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/24878211-sok-aro-tomatnyy-vosstanovlennyy-3-l",
+      "external_id": "24878211",
+      "name": "Сок ARO томатный восстановленный 3 л",
+      "price_text": "Цена за 1 шт.216,00 ₽",
+      "old_price_text": "Цена за 1 шт.216,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0ODc4MjExL29yaWdpbmFsLzEvMjAyNS0wMi0yNyUyMDA4JTNBNTclM0E1Ny4xOTA3OTYlMkIwMCUzQTAwLzI0ODc4MjExXzEuanBn.jpg",
+      "card_text": "4,8\n25\nСок ARO томатный восстановленный 3 л\n3 л\nЦена за 1 шт.\n216,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/94435-nektar-j7-ananasovyy-s-myakot-yu-970-ml",
+      "external_id": "94435",
+      "name": "Нектар J7 ананасовый с мякотью 970 мл",
+      "price_text": "Цена без скидки за 1 шт.261,00 ₽Цена со скидкой за 1 шт.189,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.189,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzk0NDM1L29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDA4JTNBMzglM0EyMi4xODM2NDUlMkIwMCUzQTAwLzk0NDM1XzEuanBn.jpg",
+      "card_text": "Скидка\n-28%\nНектар J7 ананасовый с мякотью 970 мл\n970 мл\nЦена без скидки за 1 шт.\n261,00 ₽\nЦена со скидкой за 1 шт.\n189,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/32822980-nektar-dobryy-tomat-2-l-09775d6",
+      "external_id": "32822980",
+      "name": "Нектар Добрый томат 2 л",
+      "price_text": "Цена без скидки за 1 шт.269,00 ₽Цена со скидкой за 1 шт.189,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.189,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMyODIyOTgwL29yaWdpbmFsLzEvMjAyNi0wNC0yNCUyMDExJTNBMTAlM0EyMC42MTI1MzQlMkIwMCUzQTAwLzMyODIyOTgwXzEuanBn.jpg",
+      "card_text": "3,9\n2\nСкидка\n-30%\nНектар Добрый томат 2 л\n2 л\nЦена без скидки за 1 шт.\n269,00 ₽\nЦена со скидкой за 1 шт.\n189,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/254631-nektar-aro-yabloko-osvetlennyy-200-ml-2290aff",
+      "external_id": "254631",
+      "name": "Нектар ARO яблоко осветленный 200 мл",
+      "price_text": "Цена за 1 шт.19,39 ₽",
+      "old_price_text": "Цена за 1 шт.19,39 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1NDYzMS9vcmlnaW5hbC8xLzIwMjUtMDItMjclMjAwOCUzQTU5JTNBNDMuOTM5NzEyJTJCMDAlM0EwMC8yNTQ2MzFfMS5qcGc=.jpg",
+      "card_text": "мало оценок\n2\nНектар ARO яблоко осветленный 200 мл\n200 мл\nЦена за 1 шт.\n19,39 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/34543752-nektar-dobryy-apel-sin-mandarin-neosvetlennyy-2-l",
+      "external_id": "34543752",
+      "name": "Нектар Добрый апельсин-мандарин неосветленный 2 л",
+      "price_text": "Цена без скидки за 1 шт.269,00 ₽Цена со скидкой за 1 шт.199,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.199,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0NTQzNzUyL29yaWdpbmFsLzEvMjAyNi0wMy0zMSUyMDE1JTNBNTElM0EzMC42ODc4MTUlMkIwMCUzQTAwLzM0NTQzNzUyXzEuanBn.jpg",
+      "card_text": "5\n1\nСкидка\n-26%\nНектар Добрый апельсин-мандарин неосветленный 2 л\n2 л\nЦена без скидки за 1 шт.\n269,00 ₽\nЦена со скидкой за 1 шт.\n199,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/12329-nektar-rich-persikovyy-vosstanovlennyy-1-l-0be4bdb",
+      "external_id": "12329",
+      "name": "Нектар Rich персиковый восстановленный 1 л",
+      "price_text": "Цена без скидки за 1 шт.239,00 ₽Цена со скидкой за 1 шт.169,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.169,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMzI5L29yaWdpbmFsLzEvMjAyNi0wMi0xMSUyMDEyJTNBMzIlM0EwOS45MDQ5MDUlMkIwMCUzQTAwLzEyMzI5XzEuanBn.jpg",
+      "card_text": "5\n1\nСкидка\n-29%\nНектар Rich персиковый восстановленный 1 л\n1 л\nЦена без скидки за 1 шт.\n239,00 ₽\nЦена со скидкой за 1 шт.\n169,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/12324-sok-rich-yabloko-1-l-a078d6b",
+      "external_id": "12324",
+      "name": "Сок Rich яблоко 1 лБез сахара",
+      "price_text": "Цена без скидки за 1 шт.239,00 ₽Цена со скидкой за 1 шт.169,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.169,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMzI0L29yaWdpbmFsLzEvMjAyNi0wMi0xMSUyMDEyJTNBMzAlM0EzNC4wMTQxMTAlMkIwMCUzQTAwLzEyMzI0XzEuanBn.jpg",
+      "card_text": "4,9\n3\nСкидка\n-29%\nСок Rich яблоко 1 л\nБез сахара\n1 л\nЦена без скидки за 1 шт.\n239,00 ₽\nЦена со скидкой за 1 шт.\n169,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/272080-sok-rich-tomat-1-l-a9393b4",
+      "external_id": "272080",
+      "name": "Сок Rich томат 1 лБез сахара",
+      "price_text": "Цена без скидки за 1 шт.239,00 ₽Цена со скидкой за 1 шт.169,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.169,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MjA4MC9vcmlnaW5hbC8xLzIwMjYtMDItMTElMjAxMiUzQTMwJTNBMDYuNTk0OTEwJTJCMDAlM0EwMC8yNzIwODBfMS5qcGc=.jpg",
+      "card_text": "4,9\n6\nСкидка\n-29%\nСок Rich томат 1 л\nБез сахара\n1 л\nЦена без скидки за 1 шт.\n239,00 ₽\nЦена со скидкой за 1 шт.\n169,00 ₽\nВ корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/722758-sok-j7-apel-sin-s-myakot-yu-bez-sahara-ohlazhdennyy-850-ml",
+      "external_id": "722758",
+      "name": "Сок J7 Апельсин с мякотью без сахара охлажденный 850 млБез сахара",
+      "price_text": "Цена без скидки за 1 шт.309,00 ₽Цена со скидкой за 1 шт.269,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.269,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzcyMjc1OC9vcmlnaW5hbC8xLzIwMjYtMDQtMjclMjAxNyUzQTE3JTNBMTYuNDE5MTg1JTJCMDAlM0EwMC83MjI3NThfMS5qcGc=.jpg",
+      "card_text": "5\n4\nBMPL 26% от 2 шт\nСкидка\n-13%\nСок J7 Апельсин с мякотью без сахара охлажденный 850 мл\nБез сахара\n850 мл\nЦена без скидки за 1 шт.\n309,00 ₽\nЦена со скидкой за 1 шт.\n269,00 ₽\nВ корзину"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://kuper.ru/products/45759783-nektar-rich-apel-sinovyy-1-l-d6434eb",
+      "external_id": "45759783",
+      "name": "Нектар Rich апельсиновый 1 л",
+      "price_line": "199,00 ₽ за 1 л",
+      "composition": "апельсиновый сок; восстановленный",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Нектар",
+        "Вкус": "Апельсин",
+        "Объем": "1.0 л",
+        "Особенности производства": "Восстановленный",
+        "Особенности": "Без мякоти",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "при температуре от 0°C до +25°C",
+        "Срок хранения": "9 мес"
+      },
+      "description": "Насыщенный оранжевый цвет Rich наполняет ощущением бодрости и энергии. Сладкий вкус фрукта открывается в разнообразии оттенков, сплетаясь со сложными нотами бодрящей кислинки. Нежная мякоть подчеркивает экзотический микс вкуса и аромата. Натуральный апельсиновый сок с мякотью, созданный без добавления красителей и консервантов.Апельсин повышает работоспособность, улучшает настроение, усиливает иммунитет. Апельсин славится большим содержанием витамина С, также в нем содержатся витамины А, В1 и В2, способствующие очищению крови и улучшению аппетита. Апельсины оказывают противовоспалительный, противовирусный эффект, препятствуют образованию тромбов, способствуют снижению холестерина в крови. Входящие в химический состав апельсина магний, калий, кальций, фосфор, железо, цинк и йод наделяют организм жизненной силой, регулируют рост и замедляют старение. Кроме того, апельсин - сильный антиоксидант. Апельсиновый сок уже стал традиционной частью здорового образа жизни. Рич Апельсин рекомендован для питания детей с 3-х лет.",
+      "collections_line": "В подборках Вид упаковки: Пластиковая бутылкаОбъём, л: 0,51 - 1Вкус: АпельсинТип продукта: НектарОсобенности производств: ВосстановленныйБез мякоти: ДаБренд: Rich",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Оксана",
+          "date": "2025-08-26",
+          "text": "Очень вкусный пакетированный сок, ставлю его на первое место вместе с таким же соком Я! Брала разные на дегустацию под мероприятие, он прекрасен однозначно рекомендую",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ1NzU5NzgzL29yaWdpbmFsLzEvMjAyNi0wNC0xNyUyMDE0JTNBNDQlM0E0Mi4zMzU2MjUlMkIwMCUzQTAwLzQ1NzU5NzgzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соки, нектары"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/33363564-nektar-dobryy-fermerskie-yablochki-2-l",
+      "external_id": "33363564",
+      "name": "Нектар Добрый Фермерские яблочки 2 л",
+      "price_line": "189,00 ₽ за 2 л",
+      "composition": "яблочный сок, сахар, регулятор кислотности - лимонная кислота, вода. Изготовлен из концентрированного сока",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Нектар",
+        "Вкус": "Яблоко",
+        "Объем": "2.0 л",
+        "Особенности производства": "Концентрированный",
+        "Особенности": "Без мякоти",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Тетрапак",
+        "Примечание к составу": "изготовлен из концентрированного сока",
+        "Условия хранения": "при температуре от 0°С до +25°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре +2°С до +6°С",
+        "Срок хранения 2": "1 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Нектар Добрый Яблоко 2 л - это натуральный напиток, который подарит вам яркий вкус и аромат спелых и сочных яблок. Без консервантов и красителей, он наполнен пользой фруктов и вашей добротой. Благодаря объему в 2 литра идеально подходит для семейного ужина или обеда. Нектар имеет удобную упаковку, которая позволяет легко хранить и транспортировать продукт. В ассортименте бренда Добрый каждый найдёт напиток по вкусу - для тёплых моментов в кругу семьи.",
+      "collections_line": "В подборках Бренд: ДобрыйОбъём, л: 1,6 - 2Тип продукта: НектарОсобенности производств: КонцентрированныйБез мякоти: ДаВид упаковки: ТетрапакВкус: Яблоко",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMzMzYzNTY0L29yaWdpbmFsLzEvMjAyNi0wNC0yNCUyMDEyJTNBNDQlM0EyNS4wOTk4NjklMkIwMCUzQTAwLzMzMzYzNTY0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соки, нектары"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/34686484-napitok-vitaminizirovannyy-lifeline-beauty-klubnika-vanil-500-ml-111df29",
+      "external_id": "34686484",
+      "name": "Напиток витаминизированный Lifeline Beauty клубника-ваниль 500 мл",
+      "price_line": "96,90 ₽ за 500 мл",
+      "composition": "вода питьевая подготовленная, сахар, регулятор кислотности лимонная кислота, ароматизаторы, консервант сорбат калия, красители антоциан из черной моркови, кармин, премикс витаминный",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Напиток витаминизированный",
+        "Вкус": "Клубника, Ваниль",
+        "Объем": "500.0 мл",
+        "Особенности производства": "Концентрированный",
+        "Особенности": "Без мякоти",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Примечание к составу": "содержание витаминов, на дату производства, не менее: пантотеновая кислота, в5 - 0,9 мг (14%*), фолацин, в9 - 23 мкг (12%*), витамин в6 - 0,2 мг (10%*), витамин с - 3,9 мг (7%*), ниацин (pp) b3 - 1,36 мг (8%*). * - рекомендуемый уровень суточного потребления",
+        "Условия хранения": "при температуре от 0°С до +26°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "открытую бутылку хранить с закрытой крышкой при температуре +4(±2)°С",
+        "Срок хранения 2": "1 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "LifeLine – функциональные витаминизированные напитки для людей, которые заботятся о здоровье и хотят сделать свою жизнь яркой, насыщенной и интересной. В составе LifeLine только натуральные качественные ингредиенты, витамины и полезные микроэлементы. LifeLine Beauty – это безалкогольный негазированный напиток со вкусом сладкой клубники и нежной ванили. Содержит витамин С, который тонизирует организм и улучшает кровообращение, и витамин В6, необходимый, чтобы поддерживать кожу в хорошем состоянии. Поддержите сияние естественной красоты!",
+      "collections_line": "В подборках Вид упаковки: Пластиковая бутылкаОбъём, л: 0,331 - 0,5Вкус: ВанильБренд: LifelineТип продукта: Напиток витаминизированный",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Мария",
+          "date": "2024-12-15",
+          "text": "Вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0Njg2NDg0L29yaWdpbmFsLzEvMjAyNS0wNS0wNVQxMCUzQTQxJTNBNTIuNTc3NDgwJTJCMDAlM0EwMC8zNDY4NjQ4NF8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Морсы, кисели, компоты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/123853-napitok-vitaminizirovannyy-lifeline-intellectual-arbuz-yabloko-500-ml-d07fe76",
+      "external_id": "123853",
+      "name": "Напиток витаминизированный Lifeline Intellectual арбуз-яблоко 500 мл",
+      "price_line": "83,99 ₽ за 500 мл",
+      "composition": "вода питьевая подготовленная, сахар, регулятор кислотности лимонная кислота, ароматизаторы, консервант сорбат калия, антиокислитель аскорбиновая кислота, краситель ликопин, премикс витаминный",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Напиток витаминизированный",
+        "Вкус": "Яблоко, Арбуз",
+        "Объем": "500.0 мл",
+        "Особенности производства": "Концентрированный",
+        "Особенности": "Без мякоти",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "при температуре от 0°С до +26°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°C до +6°C",
+        "Срок хранения 2": "1 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "LifeLine – функциональные витаминизированные напитки для людей, которые заботятся о здоровье и хотят сделать свою жизнь яркой, насыщенной и интересной. В составе LifeLine только натуральные качественные ингредиенты, витамины и полезные микроэлементы. LifeLine Intellectual – это безалкогольный негазированный напиток с ярким вкусом арбуза и сочного яблока. Содержит аминокислоты, витамины В5, В6, С и РР (ниацин), которые положительно влияют на память и концентрацию. Повысьте свою эффективность!",
+      "collections_line": "В подборках Бренд: LifelineОбъём, л: 0,331 - 0,5Вкус: АрбузТип продукта: Напиток витаминизированныйВид упаковки: Пластиковая бутылка",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": null,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Мария",
+          "date": "2024-12-15",
+          "text": "Вкусно",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMzg1My9vcmlnaW5hbC8xLzIwMjUtMDUtMDVUMTAlM0E0MSUzQTU4LjQ3NDc2NyUyQjAwJTNBMDAvMTIzODUzXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Морсы, кисели, компоты"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/25002070-sok-rioba-granatovyy-1-l-df10f3f",
+      "external_id": "25002070",
+      "name": "Сок Rioba гранатовый 1 л",
+      "price_line": "206,00 ₽ за 1 л",
+      "composition": "Сок гранатовый.",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сок",
+        "Вкус": "Гранат",
+        "Объем": "1.0 л",
+        "Особенности производства": "Восстановленный",
+        "Особенности": "Без мякоти",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Стеклянная бутылка",
+        "Примечание к составу": "изготовлен из концентрированного сока",
+        "Условия хранения": "при температуре от +2°С до +25°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "1 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Приготовлен из спелых плодов рубиновых гранатов. Его отличает насыщенный натуральный вкус с приятными сладкими и терпкими нотками и тонкий фруктовый аромат. Еще в древности естествоиспытатели и философы не без основания воспевали целебные свойства граната. В его мякоти содержится фруктоза, лимонная и яблочная кислота, микро- и макроэлементы, витамины , антоцианы и флавоны. Гранатовый сок благоприятно воздействует на работу сердечно-сосудистой системы и желудочно-кишечного тракта, способствует укреплению кровеносных сосудов и предупреждает развитие атеросклероза, обладает антисептическими свойствами.",
+      "collections_line": "В подборках Вид упаковки: Стеклянная бутылкаОбъём, л: 0,51 - 1Вкус: ГранатБренд: RiobaТип продукта: СокОсобенности производств: ВосстановленныйБез мякоти: Да",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ульяна",
+          "date": "2024-05-08",
+          "text": "Посмотрите на дно бутылки. Разве такой осадок должен быть? Запах специфический, на вкус пробовать не стали.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Надежда",
+          "date": "2024-05-03",
+          "text": "Сок сладкий с легкой кислинкой, горечи нет, терпкость мягкая, приятно пьется. Нравится, что у каждой бутылки крышка герметично запечатывается пластиком колпачком.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2024-02-23",
+          "text": "Как по мне, безупречный. Редкость в последнее время",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1MDAyMDcwL29yaWdpbmFsLzEvMjAyNS0wMi0yNyUyMDA4JTNBNTclM0EwOS40ODI3MTglMkIwMCUzQTAwLzI1MDAyMDcwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соки, нектары"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/410488-sok-tihvinskiy-uezd-detoks-01-vosstanovlennyy-1-l",
+      "external_id": "410488",
+      "name": "Сок Тихвинский уездъ Детокс 01 восстановленный 1 л",
+      "price_line": "146,00 ₽ за 1 л · Без сахара",
+      "composition": "сок томатный, сок (пюре) моркови, пюре сельдерея, пюре свеклы, пюре перца чили, чеснок, базилик, перец черный, перец душистый, соль морская",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сок",
+        "Вкус": "Сельдерей, Морковь, Томат",
+        "Объем": "1.0 л",
+        "Особенности производства": "Восстановленный",
+        "Особенности": "С мякотью",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Стеклянная бутылка",
+        "Примечание к составу": "допускается естественный осадок",
+        "Условия хранения": "при температуре от 0˚С до +25˚С и относительной влажности 75%",
+        "Срок хранения": "2 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Польза овощей в одном стакане. Томатный сок содержит много калия, который защищает сердечно-сосудистую систему, понижает давление, укрепляет сердечную мышцу и разжижает кровь. Полезные свойства морковного пюре заключаются в наличии в нем антиоксидантов, которые укрепляют иммунитет, являются профилактическим средством против дисбактериоза, опухолей, сахарного диабета. Зелень и чеснок добавляют антиоксидантные свойства напитку. Без сахара, низкокалорийный. Пейте охлажденным.",
+      "collections_line": "В подборках Без сахара: ДаТип продукта: СокВид упаковки: Стеклянная бутылкаОбъём, л: 0,51 - 1Вкус: МорковьОсобенности производств: ВосстановленныйБренд: Тихвинский уездъ",
+      "reviews_summary": {
+        "rating_value": 4.7,
+        "review_count": 17,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Иван",
+          "date": "2025-08-19",
+          "text": "Готовый ингредиент для Кровавой Мэри.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Михаил",
+          "date": "2025-05-13",
+          "text": "Хороший сок.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-02-20",
+          "text": "Очень вексный !",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQxMDQ4OC9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTklM0EwMyUzQTE0LjU5NDQyMSUyQjAwJTNBMDAvNDEwNDg4XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соки, нектары"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/307146-sok-tihvinskiy-uezd-detoks-06-sel-derey-yabloko-s-myakot-yu-1-l-28cf5a9",
+      "external_id": "307146",
+      "name": "Сок Тихвинский уездъ Детокс 06 сельдерей-яблоко с мякотью 1 л",
+      "price_line": "146,00 ₽ за 1 л · Без сахара",
+      "composition": "сок (пюре) сельдерея, яблочный сок",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сок",
+        "Вкус": "Яблоко, Сельдерей",
+        "Объем": "1.0 л",
+        "Особенности производства": "Восстановленный",
+        "Особенности": "С мякотью",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Стеклянная бутылка",
+        "Примечание к составу": "перед употреблением взбалтывать",
+        "Условия хранения": "при температуре от 0°С до +25°С",
+        "Срок хранения": "2 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2℃ до +6℃",
+        "Срок хранения 2": "1 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Детокс - это популярная система питания, которая строится на систематическом употреблении витаминизированных напитков природного происхождения. Основная задача – очищение организма, выведение вредных веществ естественным путем, оказывающих пагубное воздействие на здоровье. Конкретный рацион имеет противопоказания, которые следует учитывать при использовании детокс-диеты как метода борьбы с лишним весом и вредными отложениями в организме. Смысл заключается в том, чтобы вывести из организма шлаки, токсины и другие вредные вещества, скапливающиеся в нем в течение долгих лет. Напитки не имеют твердой формы, поэтому организм тратит минимум энергии на усвоение и переработку еды.",
+      "collections_line": "В подборках Особенности производств: ВосстановленныйВкус: ЯблокоБренд: Тихвинский уездъВид упаковки: Стеклянная бутылкаОбъём, л: 0,51 - 1Без сахара: ДаТип продукта: Сок",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 9,
+        "best_rating": 5,
+        "worst_rating": 2
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Вадим",
+          "date": "2024-12-13",
+          "text": "Сок клевый! Оч понравился",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2024-09-29",
+          "text": "Сладкая вода",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ирина",
+          "date": "2024-07-11",
+          "text": "Вкусный!!!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMwNzE0Ni9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1NiUzQTQ4LjA0MTk4MyUyQjAwJTNBMDAvMzA3MTQ2XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соки, нектары"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/410492-sok-tihvinskiy-uezd-detoks-08-vosstanovlennyy-1-l",
+      "external_id": "410492",
+      "name": "Сок Тихвинский уездъ Детокс 08 восстановленный 1 л",
+      "price_line": "146,00 ₽ за 1 л · Без сахара",
+      "composition": "сок (пюре) моркови",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сок",
+        "Вкус": "Морковь",
+        "Объем": "1.0 л",
+        "Особенности производства": "Восстановленный",
+        "Особенности": "С мякотью",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Стеклянная бутылка",
+        "Примечание к составу": "допускается естественный осадок",
+        "Условия хранения": "при температуре от 0°С до +25°С и относительной влажности воздуха не более 75 %",
+        "Срок хранения": "2 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": null,
+      "collections_line": "В подборках Объём, л: 0,51 - 1Без сахара: ДаОсобенности производств: ВосстановленныйБренд: Тихвинский уездъВид упаковки: Стеклянная бутылкаВкус: МорковьТип продукта: Сок",
+      "reviews_summary": {
+        "rating_value": 4.6,
+        "review_count": 7,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Сергей",
+          "date": "2024-12-15",
+          "text": "Отличный сок, рекомендую!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2024-11-03",
+          "text": "Рекоменду. Здоровье и польза, Очень вкусно!!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Юлия",
+          "date": "2024-07-04",
+          "text": "Очень вкусно!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQxMDQ5Mi9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTklM0EwMyUzQTE0Ljc4OTAzNSUyQjAwJTNBMDAvNDEwNDkyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соки, нектары"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/19543681-sok-tihvinskiy-uezd-detoks-14-mango-apel-sin-granat-1-l",
+      "external_id": "19543681",
+      "name": "Сок Тихвинский уездъ Детокс № 14 манго-апельсин-гранат 1 л",
+      "price_line": "145,00 ₽ за 1 л · Без сахара",
+      "composition": "сок из манго, апельсиновый сок, гранатовый сок",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сок",
+        "Вкус": "Манго, Гранат, Апельсин",
+        "Объем": "1.0 л",
+        "Особенности производства": "Восстановленный",
+        "Особенности": "Без мякоти",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Стеклянная бутылка",
+        "Условия хранения": "при температуре от 0°С до +25°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "1 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Сок можно употреблять в течение всего дня, использовать для приготовления коктейлей. Он легко пьется, освежает и утоляет жажду, а также дарит витамины, минералы и заряд хорошего настроения.",
+      "collections_line": "В подборках Вид упаковки: Стеклянная бутылкаОбъём, л: 0,51 - 1Без сахара: ДаВкус: ГранатОсобенности производств: ВосстановленныйТип продукта: СокБез мякоти: ДаБренд: Тихвинский уездъ",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 21,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "ШОГИЯ",
+          "date": "2026-04-27",
+          "text": "вкусный и полезный сок, радует, что наше производство.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Алла",
+          "date": "2026-04-18",
+          "text": "Очень понравился! Вкусный, не приторный, легкая сладость присутствует, однозначно в избранное!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Вадим",
+          "date": "2024-12-13",
+          "text": "Из их линейки это самый сладкий сок )",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NTQzNjgxL29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTQ5JTNBMTkuNTUwOTQ3JTJCMDAlM0EwMC8xOTU0MzY4MV8xLmpwZw=="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соки, нектары"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/379455-sok-barinoff-granat-250-ml-8d5a225",
+      "external_id": "379455",
+      "name": "Сок Barinoff гранат 250 мл",
+      "price_line": "76,99 ₽ за 250 мл",
+      "composition": "концентрированный гранатовый сок, сахар, регулятор кислотности – лимонная кислота, вода питьевая",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сок",
+        "Вкус": "Гранат",
+        "Объем": "250.0 мл",
+        "Особенности производства": "Восстановленный",
+        "Особенности": "Без мякоти",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Стеклянная бутылка",
+        "Условия хранения": "при температуре от 0°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "2,0 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2℃ до +6℃",
+        "Срок хранения 2": "1 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Роскошный кисло-сладкий вкус спелого граната и его пьянящий чувственный аромат, заключенные в маленькую стеклянную бутылочку. Сок не содержит красителей или других искусственных добавок, изготавливается исключительно из натурального высококачественного сырья на оборудовании последнего поколения. Гранатовый сок от Barinoff – настоящая драгоценность в мире напитков.",
+      "collections_line": "В подборках Бренд: BarinoffВид упаковки: Стеклянная бутылкаОбъём, л: До 0,33Вкус: ГранатОсобенности производств: ВосстановленныйБез мякоти: ДаТип продукта: Сок",
+      "reviews_summary": {
+        "rating_value": 3,
+        "review_count": null,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ирина",
+          "date": "2024-01-26",
+          "text": "действительно вкусный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Екатерина",
+          "date": "2023-12-23",
+          "text": "Очень вкусный сок",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Инна",
+          "date": "2023-11-19",
+          "text": "Самый вкусный из всех, что пробовала, с умеренной кислинкой, как надо",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM3OTQ1NS9vcmlnaW5hbC8xLzIwMjUtMTItMDIlMjAxNiUzQTEzJTNBNTIuOTkyNDcyJTJCMDAlM0EwMC8zNzk0NTVfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соки, нектары"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/12309-nektar-dobryy-mul-tifrukt-neosvetlennyy-2-l",
+      "external_id": "12309",
+      "name": "Нектар Добрый мультифрукт неосветленный 2 л",
+      "price_line": "189,00 ₽ за 2 л",
+      "composition": "грушевый сок, ананасовый сок, яблочное пюре, яблочный сок, мандариновый сок, банановое пюре, апельсиновый сок, сок из киви, виноградный сок, сахар, регулятор кислотности - лимонная кислота, бета- каротин (провитамин А), вода",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Нектар",
+        "Вкус": "Мультифрукт",
+        "Объем": "2.0 л",
+        "Особенности производства": "Неосветленный",
+        "Особенности": "Без мякоти",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Тетрапак",
+        "Примечание к составу": "изготовлен из концентрированных соков и пюре",
+        "Условия хранения": "при температуре от 0°C до +25°C",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре +2°С до +6°С",
+        "Срок хранения 2": "1 сут",
+        "Условия хранения 3": "вдали от прямых солнечных лучей"
+      },
+      "description": "Нектар Добрый Мультифрукт 2 л - это натуральный напиток с ярким вкусом сочных фруктов. Сбалансированный вкус мультифруктового нектара подарит освежающее наслаждение в любое время дня. Без консервантов и красителей, он наполнен пользой фруктов и вашей добротой. Благодаря объему 2 литра идеально подойдёт для семейного ужина или обеда. Удобная упаковка позволяет легко хранить и транспортировать продукт. В ассортименте бренда Добрый каждый найдёт напиток по вкусу - для тёплых моментов в кругу семьи.",
+      "collections_line": "В подборках Бренд: ДобрыйОбъём, л: 1,6 - 2Вкус: МультифруктОсобенности производств: НеосветленныйВид упаковки: ТетрапакТип продукта: НектарБез мякоти: Да",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Татьяна",
+          "date": "2023-10-11",
+          "text": "Вкусный, берем еженедельно)))",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMzA5L29yaWdpbmFsLzEvMjAyNi0wNC0yNCUyMDEyJTNBNDMlM0EyMy40MzAwMTklMkIwMCUzQTAwLzEyMzA5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соки, нектары"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/45522759-nektar-j7-apel-sin-mandarin-s-myakot-yu-970-ml",
+      "external_id": "45522759",
+      "name": "Нектар J7 апельсин-мандарин с мякотью 970 мл",
+      "price_line": "189,00 ₽ за 970 мл",
+      "composition": "сок апельсиновый, сок мандариновый, сахар (S)** или сахар и глюкозно-фруктозный сироп (G)**, регулятор кислотности – лимонная кислота, вода. **-буква-код используемого ингредиента – см. рядом с датой изготовления",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Нектар",
+        "Вкус": "Апельсин, Мандарин",
+        "Объем": "970.0 мл",
+        "Особенности": "С мякотью",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Тетрапак",
+        "Условия хранения": "при температуре от 0°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре +2°С до +6°С",
+        "Срок хранения 2": "1 сут"
+      },
+      "description": "Нектар J7 Апельсин мандарин 100% вкус с мякотью содержит натуральный сок 6 апельсинов и 4 мандаринов. Насыщенный цитрусовый вкус апельсинового сока с мякотью с добавлением мандаринового сока зарядит вас энергией для активной жизни. Без добавления красителей и консервантов. Зарядись энергией фруктов вместе с J7!",
+      "collections_line": null,
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ1NTIyNzU5L29yaWdpbmFsLzEvMjAyNi0wNC0yNCUyMDExJTNBMDklM0E1MS4xODU0NTQlMkIwMCUzQTAwLzQ1NTIyNzU5XzEuanBn"
+      ],
+      "categories": [],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24878212-sok-aro-yablochnyy-osvetlennyy-vosstanovlennyy-3-l",
+      "external_id": "24878212",
+      "name": "Сок ARO яблочный осветленный восстановленный 3 л",
+      "price_line": "218,00 ₽ за 3 л",
+      "composition": "сок яблочный осветленный восстановленный",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сок",
+        "Вкус": "Яблоко",
+        "Объем": "3.0 л",
+        "Особенности производства": "Восстановленный, Осветленный",
+        "Особенности": "Без мякоти",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "при температуре от +5℃ до +25℃",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "1 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Высококачественный яблочный напиток в трехлитровой асептической упаковке с надежной пластиковой ручкой и удобным краном для наливания. Вся суть свежего яблока в одной упаковке. Разрешено для питания детей (старше 3-х лет). Попробуйте использовать напиток в коктейлях, дополняйте десерты или просто пейте охлажденным.",
+      "collections_line": "В подборках Без мякоти: ДаБренд: AROВид упаковки: Стеклянная банкаТип продукта: СокОсобенности производств: ВосстановленныйОбъём, л: 2,1 - 3Вкус: Яблоко",
+      "reviews_summary": {
+        "rating_value": 4.5,
+        "review_count": 21,
+        "best_rating": 5,
+        "worst_rating": 3
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Сергей",
+          "date": "2026-04-23",
+          "text": "Хороший сок. Приятный на вкус. Лучше чем в коробках",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Татьяна",
+          "date": "2025-12-24",
+          "text": "Отличный сок, вкус моего детства. Сейчас, правда, мне больше нравится разводить его водой. Возраст сказывается, сладким не напиваюсь, только кисленький. Но вкус НАСТОЯЩИЙ! Яблочный.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-11-09",
+          "text": "ни вкуса, ни запаха",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0ODc4MjEyL29yaWdpbmFsLzEvMjAyNS0wMi0yNyUyMDA4JTNBNTclM0E1Ni40MjgwMTUlMkIwMCUzQTAwLzI0ODc4MjEyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соки, нектары"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/31841-nektar-j7-vishnyovyy-osvetlyonnyy-970-ml",
+      "external_id": "31841",
+      "name": "Нектар J7 вишнёвый осветлённый 970 мл",
+      "price_line": "189,00 ₽ за 970 мл",
+      "composition": "сок вишневый, сахар (S)*** или сахар и глюкозно-фруктозный сироп (G)***, регулятор кислотности – лимонная кислота, вода. ***- буква-код используемого ингредиента – см. рядом с датой изготовления. Изготовлен из концентрированного сока. Объемная доля сока не менее 30 %",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Нектар",
+        "Вкус": "Вишня",
+        "Объем": "970.0 мл",
+        "Особенности производства": "Осветленный",
+        "Особенности": "Без мякоти",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Тетрапак",
+        "Условия хранения": "при температуре от 0°C до +25°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре +2°С до +6°С",
+        "Срок хранения 2": "1 сут",
+        "Условия хранения 3": "вдали от прямых солнечных лучей"
+      },
+      "description": "Вишнёвый нектар осветлённый J7 содержит полезные витамины и минералы спелой вишни. Насыщенный вкус и аромат вишнёвого сока J7 в большом формате. J7 - зарядись энергией вкусных фруктов!",
+      "collections_line": "В подборках Вид упаковки: ТетрапакОбъём, л: 0,51 - 1Вкус: ВишняТип продукта: НектарОсобенности производств: ОсветленныйБез мякоти: ДаБренд: J7",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxODQxL29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDA4JTNBMzclM0E0OS45NDA1NTclMkIwMCUzQTAwLzMxODQxXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соки, нектары"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/24878211-sok-aro-tomatnyy-vosstanovlennyy-3-l",
+      "external_id": "24878211",
+      "name": "Сок ARO томатный восстановленный 3 л",
+      "price_line": "218,00 ₽ за 3 л",
+      "composition": "сок томатный, сахар соль (содержит антислеживающий агент Е536)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сок",
+        "Вкус": "Томат",
+        "Объем": "3.0 л",
+        "Особенности производства": "Восстановленный",
+        "Особенности": "С мякотью",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Стеклянная банка",
+        "Условия хранения": "при температуре от +5℃ до +25℃",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "1 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Изготовлен из концентрированного сока томатов и произведен с соблюдением всех технологий. В составе напитка содержатся только естественные сахара. Может быть включен в рацион детей от 3-х лет и школьного возраста.",
+      "collections_line": "В подборках Вид упаковки: Стеклянная банкаОбъём, л: 2,1 - 3Вкус: ТоматТип продукта: СокОсобенности производств: ВосстановленныйБренд: ARO",
+      "reviews_summary": {
+        "rating_value": 4.8,
+        "review_count": 25,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Наталья",
+          "date": "2025-06-06",
+          "text": "Сок на удивление вкусный, не самый лучший, но за эту цену - супер!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Елена",
+          "date": "2025-05-18",
+          "text": "Ориентировалась на отзывы - хороший рейтинг, хорошая цена. Но сок мне не понравился - жидкий и соленый. Те кто пишут что как из детства, ну не знаю, в моем точно был в три раза гуще.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2025-04-03",
+          "text": "Вкусный сок!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0ODc4MjExL29yaWdpbmFsLzEvMjAyNS0wMi0yNyUyMDA4JTNBNTclM0E1Ny4xOTA3OTYlMkIwMCUzQTAwLzI0ODc4MjExXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соки, нектары"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/94435-nektar-j7-ananasovyy-s-myakot-yu-970-ml",
+      "external_id": "94435",
+      "name": "Нектар J7 ананасовый с мякотью 970 мл",
+      "price_line": "189,00 ₽ за 970 мл",
+      "composition": "сок ананасовый, сахар (S)*** или сахар и глюкозно-фруктозный сироп (G)***, регулятор кислотности – лимонная кислота, вода. ***- буква-код используемого ингредиента – см. рядом с датой изготовления. Изготовлен из концентрированного сока",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Нектар",
+        "Вкус": "Ананас",
+        "Объем": "970.0 мл",
+        "Особенности производства": "Концентрированный",
+        "Особенности": "С мякотью",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Тетрапак",
+        "Условия хранения": "при температуре от 0°C до +25°C и относительной влажности воздуха не более 75%",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре +2°С до +6°С",
+        "Срок хранения 2": "1 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Ананасовый нектар с мякотью J7 содержит полезные витамины и минералы сочного ананаса. Насыщенный вкус и аромат яркого ананасового сока J7 в большом формате. J7 - зарядись энергией вкусных фруктов!",
+      "collections_line": "В подборках Вкус: АнанасТип продукта: НектарБренд: J7Вид упаковки: ТетрапакОбъём, л: 0,51 - 1Особенности производств: Концентрированный",
+      "reviews_summary": null,
+      "reviews_caption": null,
+      "reviews": [],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzk0NDM1L29yaWdpbmFsLzEvMjAyNi0wNS0wNCUyMDA4JTNBMzglM0EyMi4xODM2NDUlMkIwMCUzQTAwLzk0NDM1XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соки, нектары"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/32822980-nektar-dobryy-tomat-2-l-09775d6",
+      "external_id": "32822980",
+      "name": "Нектар Добрый томат 2 л",
+      "price_line": "189,00 ₽ за 2 л",
+      "composition": "томатный сок, сахар, соль, регулятор кислотности-лимонная кислота, вода. Изготовлен из концентрированного томатного пюре (томатной пасты)",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Нектар",
+        "Вкус": "Томат",
+        "Объем": "2.0 л",
+        "Особенности производства": "Концентрированный",
+        "Особенности": "Без мякоти",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Тетрапак",
+        "Условия хранения": "при температуре от 0°С до +25°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре +2°С до +6°С",
+        "Срок хранения 2": "1 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Нектар Добрый Томат 2 л - обладает насыщенным, натуральным вкусом зрелых и сочных томатов и содержит натуральную пользу: природные клетчатку, калий и витамин Е. Без консервантов и красителей, он наполнен пользой фруктов и вашей добротой. Благодаря объему в 2 литра идеально подходит для семейного ужина или обеда. Нектар томат имеет удобную упаковку, которая позволяет легко хранить и транспортировать продукт. В ассортименте бренда Добрый каждый найдёт напиток по вкусу - для тёплых моментов в кругу семьи.",
+      "collections_line": "В подборках Особенности производств: КонцентрированныйБез мякоти: ДаБренд: ДобрыйВид упаковки: ТетрапакОбъём, л: 1,6 - 2Вкус: ТоматТип продукта: Нектар",
+      "reviews_summary": {
+        "rating_value": 3.9,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 1
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Ольга",
+          "date": "2026-03-03",
+          "text": "Очень нравится этот сок!",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Наталья",
+          "date": "2024-05-10",
+          "text": "Это какой то кошмар. Всегда был вкусный густой сок. В этот раз привезли - крашеная вода. Даже запаха помидор нет (((",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMyODIyOTgwL29yaWdpbmFsLzEvMjAyNi0wNC0yNCUyMDExJTNBMTAlM0EyMC42MTI1MzQlMkIwMCUzQTAwLzMyODIyOTgwXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соки, нектары"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/254631-nektar-aro-yabloko-osvetlennyy-200-ml-2290aff",
+      "external_id": "254631",
+      "name": "Нектар ARO яблоко осветленный 200 мл",
+      "price_line": "19,99 ₽ за 200 мл",
+      "composition": "яблочный сок, сахар, лимонная кислота, вода",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Нектар",
+        "Вкус": "Яблоко",
+        "Объем": "200.0 мл",
+        "Особенности производства": "Концентрированный",
+        "Особенности": "Без мякоти",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Тетрапак",
+        "Примечание к составу": "объемная доля сока не менее 60%",
+        "Условия хранения": "при температуре от 0°С до +25°С и относительной влажности воздуха не более 75%",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "1 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Реже остальных соков вызывает аллергию рекомендован для питания детей дошкольного и школьного возраста изготовлен из концентрированного сока.",
+      "collections_line": "В подборках Бренд: AROВид упаковки: ТетрапакОбъём, л: До 0,33Вкус: ЯблокоТип продукта: НектарОсобенности производств: КонцентрированныйБез мякоти: Да",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 2,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "ЮЛИЯ",
+          "date": "2025-01-27",
+          "text": "Вкусный сок. При большем выборе я бы всеравно выбрала этот. Я беру его и в литровых упаковках и как этот, в маленьких пакетиках! Его достаточно низкая цена ни о чем не говорит. Уж точно не о качестве!!! Очень рекомендую именно этот яблочный сок.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2023-07-05",
+          "text": "Вполне съедобный продукт. Есть соки гораздо хуже качеством по более дорогой цене. Есть и лучше. Опять же вопрос цены. У этого продукта качество значительно выше цены.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI1NDYzMS9vcmlnaW5hbC8xLzIwMjUtMDItMjclMjAwOCUzQTU5JTNBNDMuOTM5NzEyJTJCMDAlM0EwMC8yNTQ2MzFfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соки, нектары"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/34543752-nektar-dobryy-apel-sin-mandarin-neosvetlennyy-2-l",
+      "external_id": "34543752",
+      "name": "Нектар Добрый апельсин-мандарин неосветленный 2 л",
+      "price_line": "199,00 ₽ за 2 л",
+      "composition": "апельсиновый сок, мандариновый сок, грейпфрутовый сок, сок из лимона, сок из лайма, сахар, регулятор кислотности - лимонная кислота, антиокислитель - аскорбиновая кислота, вода. Изготовлен из концентрированных соков",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Нектар",
+        "Вкус": "Апельсин, Мандарин",
+        "Объем": "2.0 л",
+        "Особенности производства": "Неосветленный",
+        "Особенности": "Без мякоти",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Тетрапак",
+        "Примечание к составу": "изготовлен из концентрированных соков",
+        "Условия хранения": "при температуре от 0°C до +25°C",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Нектар Добрый Апельсин-Мандарин 2 л - отличный выбор для любителей апельсинов и тех, кто хочет попробовать что-то новое. Этот напиток сочетает сладкий сок апельсина и мандарина с освежающей кислинкой лайма и грейпфрута, создавая насыщенный цитрусовый букет. Цитрусовые содержат природные антиоксиданты, способствующие замедлению процессов старения организма. Насладитесь новым вкусом! Без консервантов и красителей, он наполнен пользой фруктов и вашей добротой. Благодаря объему в 2 литра идеально подходит для семейного ужина или обеда. Нектар Апельсин-Мандарин имеет удобную упаковку, которая позволяет легко хранить и транспортировать продукт. В ассортименте бренда Добрый каждый найдёт напиток по вкусу - для тёплых моментов в кругу семьи.",
+      "collections_line": "В подборках Вид упаковки: ТетрапакОбъём, л: 1,6 - 2Тип продукта: НектарОсобенности производств: НеосветленныйБез мякоти: ДаВкус: АпельсинБренд: Добрый",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Покупатель",
+          "date": "2025-06-11",
+          "text": "Вкус приятный, не горький и в меру сладкий",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM0NTQzNzUyL29yaWdpbmFsLzEvMjAyNi0wMy0zMSUyMDE1JTNBNTElM0EzMC42ODc4MTUlMkIwMCUzQTAwLzM0NTQzNzUyXzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соки, нектары"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/12329-nektar-rich-persikovyy-vosstanovlennyy-1-l-0be4bdb",
+      "external_id": "12329",
+      "name": "Нектар Rich персиковый восстановленный 1 л",
+      "price_line": "169,00 ₽ за 1 л",
+      "composition": "персиковое пюре, сахар, регулятор кислотности - лимонная кислота, вода",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Нектар",
+        "Вкус": "Персик",
+        "Объем": "1.0 л",
+        "Особенности производства": "Восстановленный",
+        "Особенности": "С мякотью",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Тетрапак",
+        "Примечание к составу": "изготовлен из концентрированного пюре",
+        "Условия хранения": "при температуре от 0°C до +25°C",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре +2°С до +6°С",
+        "Срок хранения 2": "1 сут",
+        "Условия хранения 3": "вдали от прямых солнечных лучей"
+      },
+      "description": "Познакомьтесь с деликатным и мягким вкусом персикового нектара. Ведь с каждым глотком постепенно раскрываются все грани вкуса ароматной и сладкой мякоти, спрятанной под бархатистой кожурой.",
+      "collections_line": "В подборках Объём, л: 0,51 - 1Вид упаковки: ТетрапакВкус: ПерсикТип продукта: НектарОсобенности производств: ВосстановленныйБренд: Rich",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": 1,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Анна",
+          "date": "2023-11-27",
+          "text": "очень люблю этот сок",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMzI5L29yaWdpbmFsLzEvMjAyNi0wMi0xMSUyMDEyJTNBMzIlM0EwOS45MDQ5MDUlMkIwMCUzQTAwLzEyMzI5XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соки, нектары"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/12324-sok-rich-yabloko-1-l-a078d6b",
+      "external_id": "12324",
+      "name": "Сок Rich яблоко 1 л",
+      "price_line": "169,00 ₽ за 1 л · Без сахара",
+      "composition": "яблочный сок",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сок",
+        "Вкус": "Яблоко",
+        "Объем": "1.0 л",
+        "Особенности производства": "Восстановленный, Осветленный",
+        "Особенности": "Без мякоти",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Тетрапак",
+        "Примечание к составу": "изготовлен из концентрированных соков",
+        "Условия хранения": "при температуре от 0°C до +25°C",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре +2°С до +6°С",
+        "Срок хранения 2": "1 сут",
+        "Условия хранения 3": "вдали от прямых солнечных лучей"
+      },
+      "description": "Умелое сочетание тщательно отобранных сортов яблок создает особый вкус Rich Благородное яблоко. При комнатной температуре в аромате сока чувствуются нежные цветочные ноты. Сбалансированный, обволакивающий вкус спелого сочного яблока мягкий, умеренно-сладкий, округлый с долгим медово-карамельным послевкусием.",
+      "collections_line": "В подборках Без сахара: ДаОсобенности производств: ВосстановленныйВкус: ЯблокоТип продукта: СокБез мякоти: ДаБренд: RichВид упаковки: ТетрапакОбъём, л: 0,51 - 1",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 3,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Фархад",
+          "date": "2025-07-10",
+          "text": "Лучший выбор. Регулярно приобретаю уже 6 лет и ни разу не пожалел.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Ольга",
+          "date": "2024-09-07",
+          "text": "Натуральный яблочный вкус! Очень нравится. Беру только его",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Покупатель",
+          "date": "2023-12-15",
+          "text": "Концетрат хорошо подоброн",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMzI0L29yaWdpbmFsLzEvMjAyNi0wMi0xMSUyMDEyJTNBMzAlM0EzNC4wMTQxMTAlMkIwMCUzQTAwLzEyMzI0XzEuanBn"
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соки, нектары"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/272080-sok-rich-tomat-1-l-a9393b4",
+      "external_id": "272080",
+      "name": "Сок Rich томат 1 л",
+      "price_line": "169,00 ₽ за 1 л · Без сахара",
+      "composition": "томатный сок, соль",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сок",
+        "Вкус": "Томат",
+        "Объем": "1.0 л",
+        "Особенности производства": "Восстановленный",
+        "Особенности": "С мякотью",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Тетрапак",
+        "Примечание к составу": "возможна индивидуальная непереносимость компонентов",
+        "Условия хранения": "при температуре от 0°С до +25°С",
+        "Срок хранения": "1 г",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "1 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Откройте для себя пикантный сок, сделанный из отборных португальских томатов: насыщенный, благородный вкус с изысканным, чуть пряным ароматом.",
+      "collections_line": "В подборках Бренд: RichВид упаковки: ТетрапакБез сахара: ДаТип продукта: СокОсобенности производств: ВосстановленныйОбъём, л: 0,51 - 1Вкус: Томат",
+      "reviews_summary": {
+        "rating_value": 4.9,
+        "review_count": 6,
+        "best_rating": 5,
+        "worst_rating": 4
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Лариса",
+          "date": "2025-03-07",
+          "text": "Превосходный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Кира",
+          "date": "2024-09-20",
+          "text": "Не особо вкусный, не особо насыщенный",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "нина",
+          "date": "2024-04-06",
+          "text": "Вкусный, в меру соленый.",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MjA4MC9vcmlnaW5hbC8xLzIwMjYtMDItMTElMjAxMiUzQTMwJTNBMDYuNTk0OTEwJTJCMDAlM0EwMC8yNzIwODBfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соки, нектары"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    },
+    {
+      "product_url": "https://kuper.ru/products/722758-sok-j7-apel-sin-s-myakot-yu-bez-sahara-ohlazhdennyy-850-ml",
+      "external_id": "722758",
+      "name": "Сок J7 Апельсин с мякотью без сахара охлажденный 850 мл",
+      "price_line": "259,99 ₽ за 850 мл · Без сахара",
+      "composition": "100% апельсиновый сок",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Сок",
+        "Вкус": "Апельсин",
+        "Объем": "850.0 мл",
+        "Особенности производства": "Пастеризованный",
+        "Особенности": "С мякотью",
+        "Количество в упаковке": "1 шт",
+        "Вид упаковки": "Пластиковая бутылка",
+        "Условия хранения": "при температуре от +2°C до +6°C",
+        "Срок хранения": "3 мес",
+        "Условия хранения 2": "после вскрытия упаковки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "1 сут",
+        "Условия хранения 3": "избегать попадания прямых солнечных лучей"
+      },
+      "description": "Апельсиновый сок холодного хранения J7 Fresh Taste – это 100% сок без добавления сахара (содержит сахара природного (естественного) происхождения). Произведен с использованием щадящей технологии обработки и сохранил в себе витамины, минералы и свежий вкус апельсинов. Хранить в холодильнике. J7 – заряжайся энергией фруктов!",
+      "collections_line": "В подборках Объём, л: 0,51 - 1Вкус: АпельсинТип продукта: СокВид упаковки: Пластиковая бутылкаБез сахара: ДаОсобенности производств: ПастеризованныйБренд: J7",
+      "reviews_summary": {
+        "rating_value": 5,
+        "review_count": null,
+        "best_rating": 5,
+        "worst_rating": 5
+      },
+      "reviews_caption": null,
+      "reviews": [
+        {
+          "author": "Олег",
+          "date": "2025-06-13",
+          "text": "Качество",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Абдурашид",
+          "date": "2024-11-14",
+          "text": "Прямо как натуральное",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        },
+        {
+          "author": "Снежана",
+          "date": "2024-05-18",
+          "text": "Нравится этот сок - сладковат, но есть ощущение натурального",
+          "pros": "",
+          "cons": "",
+          "comment": ""
+        }
+      ],
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzcyMjc1OC9vcmlnaW5hbC8xLzIwMjYtMDQtMjclMjAxNyUzQTE3JTNBMTYuNDE5MTg1JTJCMDAlM0EwMC83MjI3NThfMS5qcGc="
+      ],
+      "categories": [
+        "Каталог",
+        "Продукты",
+        "Вода, соки, напитки",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Соки, нектары"
+      ],
+      "store_name": "METRO",
+      "store_names": [
+        "METRO"
+      ]
+    }
+  ]
+}
