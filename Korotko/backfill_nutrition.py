@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 """Backfill normalized nutrition fields in Korotko/out JSON exports."""
 
 from __future__ import annotations
@@ -122,7 +122,7 @@ def fill_from_description(nutrition: dict[str, float | None], description: str) 
 def read_macro(text: str, labels: tuple[str, ...]) -> float | None:
     for label in labels:
         label_pattern = as_word(label)
-        match = re.search(rf"{label_pattern}[\s:;,.–—-]{{0,12}}{NUMBER_RE}\s*(?:г|g)\b", text, re.IGNORECASE)
+        match = re.search(rf"{label_pattern}[\s:;,.\u2013\u2014-]{{0,12}}{NUMBER_RE}\s*(?:г|g)\b", text, re.IGNORECASE)
         if match:
             return checked_macro_value(match.group(1))
 
@@ -137,7 +137,7 @@ def read_kcal(text: str) -> float | None:
     if match:
         return checked_kcal_value(match.group(1))
 
-    match = re.search(rf"(?:калорийность|энергетическая ценность)[\s:;,.–—-]{{0,20}}{NUMBER_RE}\s*(?:ккал|kcal)?", text, re.IGNORECASE)
+    match = re.search(rf"(?:калорийность|энергетическая ценность)[\s:;,.\u2013\u2014-]{{0,20}}{NUMBER_RE}\s*(?:ккал|kcal)?", text, re.IGNORECASE)
     if match:
         return checked_kcal_value(match.group(1))
     return None
