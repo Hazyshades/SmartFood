@@ -1,0 +1,17 @@
+import { Module } from "@nestjs/common";
+import { ConfigModule } from "@nestjs/config";
+import { envFilePaths } from "./env.js";
+import { CitiesController } from "./cities/cities.controller.js";
+import { FiltersController } from "./filters/filters.controller.js";
+import { ProductsController } from "./products/products.controller.js";
+import { ProductsService } from "./products/products.service.js";
+import { PrismaModule } from "./prisma/prisma.module.js";
+import { RetailersController } from "./retailers/retailers.controller.js";
+import { OpenFoodFactsClient } from "./external/open-food-facts.client.js";
+
+@Module({
+  imports: [ConfigModule.forRoot({ isGlobal: true, envFilePath: envFilePaths }), PrismaModule],
+  controllers: [CitiesController, RetailersController, FiltersController, ProductsController],
+  providers: [ProductsService, OpenFoodFactsClient],
+})
+export class AppModule {}
