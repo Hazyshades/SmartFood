@@ -12,7 +12,7 @@ apps/                          # Основные приложения
 packages/                      # Общие пакеты
   shared/                      #   DTO, схемы Zod, константы, пресеты
   ingest/                      #   Адаптеры магазинов + нормализация
-korotko/ pyaterochka/ kuper/   # Python-скрейперы (JSON на выходе)
+Korotko/ pyaterochka/ kuper/   # Python-скрейперы и исторические данные
 docker-compose.yml             # PostgreSQL 17
 ```
 
@@ -30,6 +30,22 @@ docker-compose.yml             # PostgreSQL 17
 - `build` — сборка всех пакетов (shared → ingest → api → mobile → web)
 - `test` — прогон всех тестов
 - `ingest:korotko` — инспекция данных из Korotko-скрейпера
+
+## Выгрузка Kuper
+
+Поддерживается один контур: `Korotko/out` → ingest. Историческая папка
+`kuper/data` не используется приложением и не подходит как источник состава
+или КБЖУ.
+
+Полная инструкция, формат и правила качества: [docs/kuper-export-agent-guide.md](docs/kuper-export-agent-guide.md).
+
+Быстрая проверка Python-кода:
+
+```powershell
+python -m unittest discover -s Korotko/tests -v
+python -m Korotko.build_catalog
+python -m Korotko.validate_export
+```
 
 ## Что выгружается (модель данных)
 

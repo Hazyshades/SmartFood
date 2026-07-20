@@ -6,3 +6,18 @@ dist/
 coverage/
 apps/api/prisma/dev.db
 apps/api/prisma/dev.db-journal
+
+# Browser profiles can contain authenticated sessions, cookies and saved logins.
+profiles/
+.kuper_browser_profile/
+.kuper_browser_profile_edge/
+.5ka_browser_profile/
+
+# Local Python cache and generated exporter diagnostics.
+__pycache__/
+*.py[cod]
+Korotko/export-report.json
+Korotko/supervisor.log
+Korotko/resume/
+logs/
+kuper/progress/

@@ -16,7 +16,7 @@ const city = {
 
 describe("retailer adapters", () => {
   it("parses the 5ka sample with structured nutrients", async () => {
-    const sample = resolve(repoRoot, "5ka_product_result.json");
+    const sample = resolve(repoRoot, "pyaterochka", "product_result.json");
     expect(existsSync(sample)).toBe(true);
     const adapter = new PyaterochkaSampleAdapter(sample);
     const catalog = await adapter.fetchCatalog(city);
@@ -34,11 +34,89 @@ describe("retailer adapters", () => {
     expect(existsSync(outDir)).toBe(true);
     const adapter = new KuperKorotkoAdapter(outDir);
     const catalog = await adapter.fetchCatalog(city);
-    expect(catalog.length).toBeGreaterThan(4000);
+    expect(catalog.length).toBeGreaterThan(3000);
+    expect(new Set(catalog.map((item) => item.sourceProductId)).size).toBe(catalog.length);
 
     const withComposition = catalog
       .map((item) => adapter.extractNormalizedFields(adapter.mapToRawSnapshot(item.payload, city)))
       .filter((product) => product.ingredientsText && product.imageUrls.length > 0);
-    expect(withComposition.length).toBeGreaterThan(3000);
+    expect(withComposition.length).toBeGreaterThan(2500);
+    // A partial category must still surface listing cards so retry/unknown state
+    // is visible instead of silently dropping products from the catalog.
+    expect(catalog.some((item) => item.sourceProductId === "291768")).toBe(true);
   }, 30000);
+
+  it("accepts nutrition only from a v2 per-100g payload with provenance", () => {
+    const adapter = new KuperKorotkoAdapter(resolve(repoRoot, "Korotko", "out"));
+    const raw = adapter.mapToRawSnapshot(
+      {
+        external_id: "123",
+        product_url: "https://kuper.ru/products/123-test",
+        name: "Тестовый продукт",
+        composition: "Молоко, закваска.",
+        source: { extractor_version: "2.1" },
+        nutrition: {
+          basis_g: 100,
+          confidence: "confirmed",
+          protein_g: 3,
+          fat_g: 2.5,
+          carb_g: 4.7,
+          kcal_per_100g: 55,
+          fields: {
+            protein_g: { value: 3, source: "general_info", raw_label: "Белки", raw_text: "3 г", confidence: "confirmed" },
+            fat_g: { value: 2.5, source: "general_info", raw_label: "Жиры", raw_text: "2,5 г", confidence: "confirmed" },
+            carb_g: { value: 4.7, source: "general_info", raw_label: "Углеводы", raw_text: "4,7 г", confidence: "confirmed" },
+            kcal_per_100g: { value: 55, source: "general_info", raw_label: "Энергетическая ценность", raw_text: "55 ккал", confidence: "confirmed" },
+          },
+        },
+      },
+      city,
+    );
+    const product = adapter.extractNormalizedFields(raw);
+    expect(product.nutrition).toMatchObject({ proteinPer100g: 3, fatPer100g: 2.5, carbsPer100g: 4.7, kcalPer100g: 55 });
+    expect(product.nutrition.confidence).toBe("confirmed");
+  });
+
+  it("does not treat missing v2 provenance as nutrition", () => {
+    const adapter = new KuperKorotkoAdapter(resolve(repoRoot, "Korotko", "out"));
+    const raw = adapter.mapToRawSnapshot(
+      {
+        external_id: "124",
+        product_url: "https://kuper.ru/products/124-test",
+        name: "Тестовый продукт",
+        source: { extractor_version: "2.0" },
+        nutrition: { basis_g: 100, confidence: "confirmed", fat_g: 26 },
+      },
+      city,
+    );
+    expect(adapter.extractNormalizedFields(raw).nutrition.confidence).toBe("unknown");
+  });
+
+  it("does not trust a pre-2.1 Korotko nutrition payload", () => {
+    const adapter = new KuperKorotkoAdapter(resolve(repoRoot, "Korotko", "out"));
+    const raw = adapter.mapToRawSnapshot(
+      {
+        external_id: "125",
+        product_url: "https://kuper.ru/products/125-test",
+        name: "Тестовый продукт",
+        source: { extractor_version: "2.0" },
+        nutrition: {
+          basis_g: 100,
+          confidence: "confirmed",
+          protein_g: 3,
+          fat_g: 2.5,
+          carb_g: 4.7,
+          kcal_per_100g: 55,
+          fields: {
+            protein_g: { value: 3, source: "general_info", raw_label: "Белки", raw_text: "3 г", confidence: "confirmed" },
+            fat_g: { value: 2.5, source: "general_info", raw_label: "Жиры", raw_text: "2,5 г", confidence: "confirmed" },
+            carb_g: { value: 4.7, source: "general_info", raw_label: "Углеводы", raw_text: "4,7 г", confidence: "confirmed" },
+            kcal_per_100g: { value: 55, source: "general_info", raw_label: "Энергетическая ценность", raw_text: "55 ккал", confidence: "confirmed" },
+          },
+        },
+      },
+      city,
+    );
+    expect(adapter.extractNormalizedFields(raw).nutrition.confidence).toBe("unknown");
+  });
 });

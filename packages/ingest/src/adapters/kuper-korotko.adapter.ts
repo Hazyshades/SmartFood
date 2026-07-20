@@ -12,12 +12,23 @@ import type {
 import { buildNormalizedProduct } from "../normalization/product.js";
 import { extractBrandFromCollections, extractPriceRub, normalizeWhitespace, parseDecimal } from "../normalization/text.js";
 
+interface KorotkoSource {
+  retailer?: string;
+  fetched_at?: string;
+  extractor_version?: string;
+}
+
 interface KorotkoFile {
-  source?: { retailer?: string; fetched_at?: string };
-  section?: unknown;
-  category?: unknown;
+  source?: KorotkoSource;
+  section?: KorotkoCategory;
+  category?: KorotkoCategory;
   items?: KorotkoProduct[];
   products?: KorotkoProduct[];
+}
+
+interface KorotkoCategory {
+  slug?: string | null;
+  name?: string | null;
 }
 
 interface KorotkoProduct {
@@ -38,11 +49,34 @@ interface KorotkoProduct {
 }
 
 interface KorotkoNutrition {
+  basis_g?: number | string | null;
+  confidence?: "confirmed" | "likely" | "unknown" | null;
   protein_g?: number | string | null;
   fat_g?: number | string | null;
   carb_g?: number | string | null;
   carbs_g?: number | string | null;
   kcal_per_100g?: number | string | null;
+  fields?: Partial<Record<KorotkoNutritionFieldName, KorotkoNutritionField>>;
+}
+
+type KorotkoNutritionFieldName = "protein_g" | "fat_g" | "carb_g" | "kcal_per_100g";
+
+interface KorotkoNutritionField {
+  value?: number | string | null;
+  source?: string | null;
+  raw_label?: string | null;
+  raw_text?: string | null;
+  confidence?: string | null;
+}
+
+interface KorotkoPayload extends KorotkoProduct {
+  source?: KorotkoSource;
+  section?: KorotkoCategory;
+  category?: KorotkoCategory;
+  fetchedAt?: string;
+  city?: CityContext;
+  categoryMemberships?: Array<{ section: KorotkoCategory; category: KorotkoCategory }>;
+  detailStatus?: "complete" | "missing";
 }
 
 export class KuperKorotkoAdapter implements RetailerAdapter {
@@ -53,21 +87,20 @@ export class KuperKorotkoAdapter implements RetailerAdapter {
 
   async fetchCatalog(city: CityContext): Promise<SourceCatalogItem[]> {
     const files = await listJsonFiles(this.outDir);
-    const items: SourceCatalogItem[] = [];
+    const itemsBySourceId = new Map<string, SourceCatalogItem>();
     for (const file of files) {
       const data = JSON.parse(await readFile(file, "utf8")) as KorotkoFile;
       const cardsById = indexProductsBySourceId(data.items ?? []);
-      const products = data.products?.length ? data.products : data.items ?? [];
-      for (const rawProduct of products) {
-        const sourceProductId = readSourceProductId(rawProduct);
-        if (!sourceProductId) {
-          continue;
-        }
+      const detailsById = indexProductsBySourceId(data.products ?? []);
+      const sourceProductIds = new Set([...cardsById.keys(), ...detailsById.keys()]);
+      for (const sourceProductId of sourceProductIds) {
+        const rawProduct = detailsById.get(sourceProductId) ?? cardsById.get(sourceProductId);
+        if (!rawProduct) continue;
         const card = cardsById.get(sourceProductId);
         const name = normalizeWhitespace(rawProduct.name) || normalizeWhitespace(card?.name) || deriveNameFromUrl(rawProduct.product_url);
         const product = mergeCardFields(rawProduct, card, name);
-        items.push({
-          sourceProductId: String(sourceProductId),
+        const candidate: SourceCatalogItem = {
+          sourceProductId,
           sourceUrl: product.product_url ?? null,
           name: product.name ?? sourceProductId,
           payload: {
@@ -76,12 +109,16 @@ export class KuperKorotkoAdapter implements RetailerAdapter {
             section: data.section,
             category: data.category,
             fetchedAt: data.source?.fetched_at,
+            categoryMemberships: [{ section: data.section ?? {}, category: data.category ?? {} }],
+            detailStatus: detailsById.has(sourceProductId) ? "complete" : "missing",
             city,
-          },
-        });
+          } satisfies KorotkoPayload,
+        };
+        const existing = itemsBySourceId.get(sourceProductId);
+        itemsBySourceId.set(sourceProductId, existing ? mergeCatalogItems(existing, candidate) : candidate);
       }
     }
-    return items;
+    return [...itemsBySourceId.values()].sort((a, b) => a.sourceProductId.localeCompare(b.sourceProductId));
   }
 
   async fetchProductDetails(sourceProductId: string, city: CityContext): Promise<unknown> {
@@ -93,7 +130,7 @@ export class KuperKorotkoAdapter implements RetailerAdapter {
   }
 
   mapToRawSnapshot(input: unknown, city: CityContext): RawProductSnapshotInput {
-    const product = input as KorotkoProduct & { fetchedAt?: string };
+    const product = input as KorotkoPayload;
     return {
       source: "korotko",
       retailerCode: this.retailerCode,
@@ -107,7 +144,7 @@ export class KuperKorotkoAdapter implements RetailerAdapter {
   }
 
   extractNormalizedFields(snapshot: RawProductSnapshotInput): NormalizedProductInput {
-    const product = snapshot.payload as KorotkoProduct;
+    const product = snapshot.payload as KorotkoPayload;
     const generalInfo = product.general_info ?? {};
     const brand =
       normalizeWhitespace(generalInfo["Бренд"] as string | undefined) ||
@@ -124,7 +161,10 @@ export class KuperKorotkoAdapter implements RetailerAdapter {
       imageUrls: product.images?.length ? product.images : product.image ? [product.image] : [],
       ingredientsText: product.composition ?? null,
       marketingText: [product.description, product.collections_line].filter(Boolean).join(" "),
-      nutrition: normalizeKorotkoNutrition(product.nutrition),
+      nutrition: normalizeKorotkoNutrition(product.nutrition, product.source),
+      // A product page's prose must not silently become nutrition. Korotko v2
+      // stores per-100g provenance; older exports have no trusted basis.
+      allowTextNutrition: false,
       priceValue: extractPriceRub(product.price_line ?? product.price_text),
       availability: "available",
       retailerName: storeName,
@@ -145,6 +185,44 @@ async function listJsonFiles(dir: string): Promise<string[]> {
     }
   }
   return result;
+}
+
+function mergeCatalogItems(existing: SourceCatalogItem, candidate: SourceCatalogItem): SourceCatalogItem {
+  const left = existing.payload as KorotkoPayload;
+  const right = candidate.payload as KorotkoPayload;
+  const [richer, fallback] = productScore(right) > productScore(left) ? [right, left] : [left, right];
+  const product = mergeCardFields(richer, fallback, normalizeWhitespace(richer.name) || normalizeWhitespace(fallback.name));
+  const memberships = mergeMemberships(left.categoryMemberships, right.categoryMemberships);
+  return {
+    sourceProductId: existing.sourceProductId,
+    sourceUrl: product.product_url ?? existing.sourceUrl ?? candidate.sourceUrl,
+    name: product.name ?? existing.name ?? candidate.name,
+    payload: { ...fallback, ...richer, ...product, categoryMemberships: memberships } satisfies KorotkoPayload,
+  };
+}
+
+function productScore(product: KorotkoPayload): number {
+  return (
+    (normalizeWhitespace(product.composition) ? 100 : 0) +
+    (isTrustedNutrition(product.nutrition, product.source) ? 30 : 0) +
+    (normalizeWhitespace(product.name) ? 2 : 0) +
+    (product.images?.length ? 1 : 0)
+  );
+}
+
+function mergeMemberships(
+  first: KorotkoPayload["categoryMemberships"],
+  second: KorotkoPayload["categoryMemberships"],
+): Array<{ section: KorotkoCategory; category: KorotkoCategory }> {
+  const seen = new Set<string>();
+  return [...(first ?? []), ...(second ?? [])].filter((membership) => {
+    const key = `${membership.section.slug ?? ""}/${membership.category.slug ?? ""}`;
+    if (seen.has(key)) {
+      return false;
+    }
+    seen.add(key);
+    return true;
+  });
 }
 
 function extractKuperId(url: string | null | undefined): string | null {
@@ -183,6 +261,11 @@ function mergeCardFields(product: KorotkoProduct, card: KorotkoProduct | undefin
     ...card,
     ...product,
     name: name ?? product.name ?? card?.name ?? null,
+    composition: product.composition ?? card?.composition ?? null,
+    description: product.description ?? card?.description ?? null,
+    // The source envelope is validated when normalizing. Preserve the detail-page
+    // value here rather than preferring an unverifiable card value.
+    nutrition: product.nutrition ?? card?.nutrition ?? null,
     price_line: product.price_line ?? card?.price_line ?? card?.price_text ?? null,
     price_text: product.price_text ?? card?.price_text ?? null,
     image: product.image ?? card?.image ?? null,
@@ -195,27 +278,73 @@ function deriveNameFromUrl(url: string | null | undefined): string | null {
   return slug ? slug.replace(/-/g, " ") : null;
 }
 
-function normalizeKorotkoNutrition(nutrition: KorotkoNutrition | null | undefined): NormalizedNutritionInput | undefined {
-  if (!nutrition || typeof nutrition !== "object") {
+function normalizeKorotkoNutrition(
+  nutrition: KorotkoNutrition | null | undefined,
+  source: KorotkoSource | undefined,
+): NormalizedNutritionInput | undefined {
+  if (!isTrustedNutrition(nutrition, source)) {
     return undefined;
   }
   const result: NormalizedNutritionInput = {
-    proteinPer100g: readNutritionNumber(nutrition.protein_g),
-    fatPer100g: readNutritionNumber(nutrition.fat_g),
-    carbsPer100g: readNutritionNumber(nutrition.carb_g ?? nutrition.carbs_g),
-    kcalPer100g: readNutritionNumber(nutrition.kcal_per_100g),
-    confidence: "confirmed",
-    source: "korotko.nutrition",
+    proteinPer100g: readNutritionNumber(nutrition.protein_g, 100),
+    fatPer100g: readNutritionNumber(nutrition.fat_g, 100),
+    carbsPer100g: readNutritionNumber(nutrition.carb_g, 100),
+    kcalPer100g: readNutritionNumber(nutrition.kcal_per_100g, 1200),
+    confidence: nutrition.confidence === "confirmed" ? "confirmed" : "likely",
+    source: "korotko.v2.nutrition",
   };
-
   return [result.proteinPer100g, result.fatPer100g, result.carbsPer100g, result.kcalPer100g].some((value) => value !== null)
     ? result
     : undefined;
 }
 
-function readNutritionNumber(value: number | string | null | undefined): number | null {
-  if (typeof value === "number") {
-    return Number.isFinite(value) ? value : null;
+function isTrustedNutrition(
+  nutrition: KorotkoNutrition | null | undefined,
+  source?: KorotkoSource,
+): nutrition is KorotkoNutrition {
+  if (
+    !nutrition ||
+    source?.extractor_version !== "2.1" ||
+    Number(nutrition.basis_g) !== 100 ||
+    !nutrition.confidence ||
+    nutrition.confidence === "unknown" ||
+    nutrition.carbs_g !== null && nutrition.carbs_g !== undefined
+  ) {
+    return false;
   }
-  return parseDecimal(value);
+  return ([
+    ["protein_g", nutrition.protein_g, 100],
+    ["fat_g", nutrition.fat_g, 100],
+    ["carb_g", nutrition.carb_g, 100],
+    ["kcal_per_100g", nutrition.kcal_per_100g, 1200],
+  ] as const).every(([field, value, maximum]) => hasTrustedFieldEvidence(nutrition, field, value, maximum));
+}
+
+function hasTrustedFieldEvidence(
+  nutrition: KorotkoNutrition,
+  field: KorotkoNutritionFieldName,
+  value: number | string | null | undefined,
+  maximum: number,
+): boolean {
+  if (value === null || value === undefined) {
+    return true;
+  }
+  const evidence = nutrition.fields?.[field];
+  if (
+    !evidence ||
+    !["general_info", "nutrition_text", "description"].includes(String(evidence.source ?? "")) ||
+    evidence.confidence !== "confirmed" ||
+    !String(evidence.raw_label ?? "").trim() ||
+    !String(evidence.raw_text ?? "").trim()
+  ) {
+    return false;
+  }
+  const expected = readNutritionNumber(value, maximum);
+  const recorded = readNutritionNumber(evidence.value, maximum);
+  return expected !== null && recorded !== null && expected === recorded;
+}
+
+function readNutritionNumber(value: number | string | null | undefined, maximum: number): number | null {
+  const parsed = typeof value === "number" ? (Number.isFinite(value) ? value : null) : parseDecimal(value);
+  return parsed !== null && parsed >= 0 && parsed <= maximum ? parsed : null;
 }
