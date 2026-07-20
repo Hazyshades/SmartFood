@@ -1,0 +1,2 @@
+# Browser exporter used by the supported Korotko pipeline.
+playwright==1.40.0

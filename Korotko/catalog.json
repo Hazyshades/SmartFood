@@ -1,0 +1,2604 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "built_at": "2026-07-20T16:59:42.029267+00:00",
+    "manifest": "kuper/data/section_jobs/manifest.json",
+    "schema_version": 2
+  },
+  "summary": {
+    "total": 130,
+    "done": 0,
+    "pending": 0,
+    "partial": 127,
+    "error": 3,
+    "incomplete": 130,
+    "updated_at": "2026-07-20T16:59:42.029267+00:00"
+  },
+  "categories": [
+    {
+      "section_slug": "ovoshchi-frukti",
+      "section_name": "Овощи, фрукты",
+      "category_slug": "ovoshchi",
+      "category_name": "Овощи",
+      "category_url": "https://kuper.ru/categories/ovoshchi",
+      "output_file": "Korotko/out/ovoshchi-frukti/ovoshchi.json",
+      "legacy_items_file": "kuper/data/section_details/ovoshchi-frukti_section_details/ovoshchi.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.752360+00:00",
+      "products_count": 21,
+      "quality": {
+        "items_count": 21,
+        "products_count": 21,
+        "composition_present_count": 3,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "ovoshchi-frukti",
+      "section_name": "Овощи, фрукты",
+      "category_slug": "frukti",
+      "category_name": "Фрукты",
+      "category_url": "https://kuper.ru/categories/frukti",
+      "output_file": "Korotko/out/ovoshchi-frukti/frukti.json",
+      "legacy_items_file": "kuper/data/section_details/ovoshchi-frukti_section_details/frukti.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.753940+00:00",
+      "products_count": 20,
+      "quality": {
+        "items_count": 20,
+        "products_count": 20,
+        "composition_present_count": 2,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "ovoshchi-frukti",
+      "section_name": "Овощи, фрукты",
+      "category_slug": "yagodi",
+      "category_name": "Ягоды",
+      "category_url": "https://kuper.ru/categories/yagodi",
+      "output_file": "Korotko/out/ovoshchi-frukti/yagodi.json",
+      "legacy_items_file": "kuper/data/section_details/ovoshchi-frukti_section_details/yagodi.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.754991+00:00",
+      "products_count": 14,
+      "quality": {
+        "items_count": 14,
+        "products_count": 14,
+        "composition_present_count": 3,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "ovoshchi-frukti",
+      "section_name": "Овощи, фрукты",
+      "category_slug": "zelen-salati",
+      "category_name": "Зелень, салаты",
+      "category_url": "https://kuper.ru/categories/zelen-salati",
+      "output_file": "Korotko/out/ovoshchi-frukti/zelen-salati.json",
+      "legacy_items_file": "kuper/data/section_details/ovoshchi-frukti_section_details/zelen-salati.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.756803+00:00",
+      "products_count": 23,
+      "quality": {
+        "items_count": 23,
+        "products_count": 23,
+        "composition_present_count": 4,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "ovoshchi-frukti",
+      "section_name": "Овощи, фрукты",
+      "category_slug": "gribi",
+      "category_name": "Грибы",
+      "category_url": "https://kuper.ru/categories/gribi",
+      "output_file": "Korotko/out/ovoshchi-frukti/gribi.json",
+      "legacy_items_file": "kuper/data/section_details/ovoshchi-frukti_section_details/gribi.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.759089+00:00",
+      "products_count": 22,
+      "quality": {
+        "items_count": 22,
+        "products_count": 22,
+        "composition_present_count": 9,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "ovoshchi-frukti",
+      "section_name": "Овощи, фрукты",
+      "category_slug": "zamorozhennie-ovoshchi-frukti",
+      "category_name": "Замороженные овощи, фрукты",
+      "category_url": "https://kuper.ru/categories/zamorozhennie-ovoshchi-frukti",
+      "output_file": "Korotko/out/ovoshchi-frukti/zamorozhennie-ovoshchi-frukti.json",
+      "legacy_items_file": "kuper/data/section_details/ovoshchi-frukti_section_details/zamorozhennie-ovoshchi-frukti.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.760181+00:00",
+      "products_count": 21,
+      "quality": {
+        "items_count": 21,
+        "products_count": 21,
+        "composition_present_count": 8,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "ovoshchi-frukti",
+      "section_name": "Овощи, фрукты",
+      "category_slug": "ovoshchnie-konservi",
+      "category_name": "Овощные консервы",
+      "category_url": "https://kuper.ru/categories/ovoshchnie-konservi",
+      "output_file": "Korotko/out/ovoshchi-frukti/ovoshchnie-konservi.json",
+      "legacy_items_file": "kuper/data/section_details/ovoshchi-frukti_section_details/ovoshchnie-konservi.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.761210+00:00",
+      "products_count": 17,
+      "quality": {
+        "items_count": 17,
+        "products_count": 17,
+        "composition_present_count": 17,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "ovoshchi-frukti",
+      "section_name": "Овощи, фрукты",
+      "category_slug": "fruktovie-yagodnie-konservi",
+      "category_name": "Фруктовые, ягодные консервы",
+      "category_url": "https://kuper.ru/categories/fruktovie-yagodnie-konservi",
+      "output_file": "Korotko/out/ovoshchi-frukti/fruktovie-yagodnie-konservi.json",
+      "legacy_items_file": "kuper/data/section_details/ovoshchi-frukti_section_details/fruktovie-yagodnie-konservi.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.763206+00:00",
+      "products_count": 22,
+      "quality": {
+        "items_count": 22,
+        "products_count": 22,
+        "composition_present_count": 22,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "orekhi-sukhofrukti-semechki",
+      "section_name": "Орехи, сухофрукты, семечки",
+      "category_slug": "orekhi",
+      "category_name": "Орехи",
+      "category_url": "https://kuper.ru/categories/orekhi",
+      "output_file": "Korotko/out/orekhi-sukhofrukti-semechki/orekhi.json",
+      "legacy_items_file": "kuper/data/section_details/orekhi-sukhofrukti-semechki_section_details/orekhi.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.764206+00:00",
+      "products_count": 22,
+      "quality": {
+        "items_count": 22,
+        "products_count": 22,
+        "composition_present_count": 16,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "orekhi-sukhofrukti-semechki",
+      "section_name": "Орехи, сухофрукты, семечки",
+      "category_slug": "sukhofrukti",
+      "category_name": "Сухофрукты",
+      "category_url": "https://kuper.ru/categories/sukhofrukti",
+      "output_file": "Korotko/out/orekhi-sukhofrukti-semechki/sukhofrukti.json",
+      "legacy_items_file": "kuper/data/section_details/orekhi-sukhofrukti-semechki_section_details/sukhofrukti.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.767191+00:00",
+      "products_count": 22,
+      "quality": {
+        "items_count": 22,
+        "products_count": 22,
+        "composition_present_count": 20,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "orekhi-sukhofrukti-semechki",
+      "section_name": "Орехи, сухофрукты, семечки",
+      "category_slug": "semechki",
+      "category_name": "Семечки",
+      "category_url": "https://kuper.ru/categories/semechki",
+      "output_file": "Korotko/out/orekhi-sukhofrukti-semechki/semechki.json",
+      "legacy_items_file": "kuper/data/section_details/orekhi-sukhofrukti-semechki_section_details/semechki.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.768189+00:00",
+      "products_count": 19,
+      "quality": {
+        "items_count": 19,
+        "products_count": 19,
+        "composition_present_count": 18,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "orekhi-sukhofrukti-semechki",
+      "section_name": "Орехи, сухофрукты, семечки",
+      "category_slug": "fruktovo-orekhovie-smesi",
+      "category_name": "Фруктово-ореховые смеси",
+      "category_url": "https://kuper.ru/categories/fruktovo-orekhovie-smesi",
+      "output_file": "Korotko/out/orekhi-sukhofrukti-semechki/fruktovo-orekhovie-smesi.json",
+      "legacy_items_file": "kuper/data/section_details/orekhi-sukhofrukti-semechki_section_details/fruktovo-orekhovie-smesi.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.769229+00:00",
+      "products_count": 10,
+      "quality": {
+        "items_count": 10,
+        "products_count": 10,
+        "composition_present_count": 10,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "sladosti",
+      "section_name": "Сладости",
+      "category_slug": "pechene-pryaniki-vafli",
+      "category_name": "Печенье, пряники, вафли",
+      "category_url": "https://kuper.ru/categories/pechene-pryaniki-vafli",
+      "output_file": "Korotko/out/sladosti/pechene-pryaniki-vafli.json",
+      "legacy_items_file": "kuper/data/section_details/sladosti_section_details/pechene-pryaniki-vafli.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.779281+00:00",
+      "products_count": 253,
+      "quality": {
+        "items_count": 253,
+        "products_count": 253,
+        "composition_present_count": 232,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "sladosti",
+      "section_name": "Сладости",
+      "category_slug": "konfeti",
+      "category_name": "Конфеты",
+      "category_url": "https://kuper.ru/categories/konfeti",
+      "output_file": "Korotko/out/sladosti/konfeti.json",
+      "legacy_items_file": "kuper/data/section_details/sladosti_section_details/konfeti.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.785286+00:00",
+      "products_count": 158,
+      "quality": {
+        "items_count": 158,
+        "products_count": 158,
+        "composition_present_count": 146,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "sladosti",
+      "section_name": "Сладости",
+      "category_slug": "shokolad-batonchiki",
+      "category_name": "Шоколад, батончики",
+      "category_url": "https://kuper.ru/categories/shokolad-batonchiki",
+      "output_file": "Korotko/out/sladosti/shokolad-batonchiki.json",
+      "legacy_items_file": "kuper/data/section_details/sladosti_section_details/shokolad-batonchiki.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.788200+00:00",
+      "products_count": 31,
+      "quality": {
+        "items_count": 31,
+        "products_count": 31,
+        "composition_present_count": 30,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "sladosti",
+      "section_name": "Сладости",
+      "category_slug": "torti-pirozhnie",
+      "category_name": "Торты, пирожные",
+      "category_url": "https://kuper.ru/categories/torti-pirozhnie",
+      "output_file": "Korotko/out/sladosti/torti-pirozhnie.json",
+      "legacy_items_file": null,
+      "status": "error",
+      "error": "AntiBotDetectedError('Kuper anti-bot page detected. Exit code 75 is retryable.')",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.788820+00:00",
+      "products_count": 0,
+      "quality": {}
+    },
+    {
+      "section_slug": "sladosti",
+      "section_name": "Сладости",
+      "category_slug": "vipechka-pirogi-keksi",
+      "category_name": "Выпечка, пироги, кексы",
+      "category_url": "https://kuper.ru/categories/vipechka-pirogi-keksi",
+      "output_file": "Korotko/out/sladosti/vipechka-pirogi-keksi.json",
+      "legacy_items_file": "kuper/data/section_details/sladosti_section_details/vipechka-pirogi-keksi.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.790696+00:00",
+      "products_count": 26,
+      "quality": {
+        "items_count": 26,
+        "products_count": 26,
+        "composition_present_count": 26,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "sladosti",
+      "section_name": "Сладости",
+      "category_slug": "marmelad-zefir-khalva",
+      "category_name": "Мармелад, зефир, халва",
+      "category_url": "https://kuper.ru/categories/marmelad-zefir-khalva",
+      "output_file": "Korotko/out/sladosti/marmelad-zefir-khalva.json",
+      "legacy_items_file": "kuper/data/section_details/sladosti_section_details/marmelad-zefir-khalva.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.808957+00:00",
+      "products_count": 500,
+      "quality": {
+        "items_count": 500,
+        "products_count": 500,
+        "composition_present_count": 422,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "sladosti",
+      "section_name": "Сладости",
+      "category_slug": "med-varene-siropi",
+      "category_name": "Мед, варенье, сиропы",
+      "category_url": "https://kuper.ru/categories/med-varene-siropi",
+      "output_file": "Korotko/out/sladosti/med-varene-siropi.json",
+      "legacy_items_file": null,
+      "status": "error",
+      "error": "AntiBotDetectedError('Kuper anti-bot page detected. Exit code 75 is retryable.')",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.808957+00:00",
+      "products_count": 0,
+      "quality": {}
+    },
+    {
+      "section_slug": "sladosti",
+      "section_name": "Сладости",
+      "category_slug": "zhevatelnaya-rezinka",
+      "category_name": "Жевательная резинка, освежающие конфеты",
+      "category_url": "https://kuper.ru/categories/zhevatelnaya-rezinka",
+      "output_file": "Korotko/out/sladosti/zhevatelnaya-rezinka.json",
+      "legacy_items_file": "kuper/data/section_details/sladosti_section_details/zhevatelnaya-rezinka.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.826819+00:00",
+      "products_count": 500,
+      "quality": {
+        "items_count": 500,
+        "products_count": 500,
+        "composition_present_count": 421,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "sladosti",
+      "section_name": "Сладости",
+      "category_slug": "morozhenoe",
+      "category_name": "Мороженое",
+      "category_url": "https://kuper.ru/categories/morozhenoe",
+      "output_file": "Korotko/out/sladosti/morozhenoe.json",
+      "legacy_items_file": "kuper/data/section_details/sladosti_section_details/morozhenoe.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.844721+00:00",
+      "products_count": 500,
+      "quality": {
+        "items_count": 500,
+        "products_count": 500,
+        "composition_present_count": 443,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "moloko-sir-yajtsa-rastitelnie-produkti",
+      "section_name": "Молоко, сыр, яйца, растительные продукты",
+      "category_slug": "moloko",
+      "category_name": "Молоко",
+      "category_url": "https://kuper.ru/categories/moloko",
+      "output_file": "Korotko/out/moloko-sir-yajtsa-rastitelnie-produkti/moloko.json",
+      "legacy_items_file": "kuper/data/section_details/moloko-sir-yajtsa-rastitelnie-produkti_section_details/moloko.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.864357+00:00",
+      "products_count": 500,
+      "quality": {
+        "items_count": 500,
+        "products_count": 500,
+        "composition_present_count": 420,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "moloko-sir-yajtsa-rastitelnie-produkti",
+      "section_name": "Молоко, сыр, яйца, растительные продукты",
+      "category_slug": "siyri",
+      "category_name": "Сыры",
+      "category_url": "https://kuper.ru/categories/siyri",
+      "output_file": "Korotko/out/moloko-sir-yajtsa-rastitelnie-produkti/siyri.json",
+      "legacy_items_file": "kuper/data/section_details/moloko-sir-yajtsa-rastitelnie-produkti_section_details/siyri.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.866358+00:00",
+      "products_count": 26,
+      "quality": {
+        "items_count": 26,
+        "products_count": 26,
+        "composition_present_count": 25,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "moloko-sir-yajtsa-rastitelnie-produkti",
+      "section_name": "Молоко, сыр, яйца, растительные продукты",
+      "category_slug": "smetana",
+      "category_name": "Сметана",
+      "category_url": "https://kuper.ru/categories/smetana",
+      "output_file": "Korotko/out/moloko-sir-yajtsa-rastitelnie-produkti/smetana.json",
+      "legacy_items_file": "kuper/data/section_details/moloko-sir-yajtsa-rastitelnie-produkti_section_details/smetana.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.883995+00:00",
+      "products_count": 500,
+      "quality": {
+        "items_count": 500,
+        "products_count": 500,
+        "composition_present_count": 431,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "moloko-sir-yajtsa-rastitelnie-produkti",
+      "section_name": "Молоко, сыр, яйца, растительные продукты",
+      "category_slug": "slivki",
+      "category_name": "Сливки",
+      "category_url": "https://kuper.ru/categories/slivki",
+      "output_file": "Korotko/out/moloko-sir-yajtsa-rastitelnie-produkti/slivki.json",
+      "legacy_items_file": "kuper/data/section_details/moloko-sir-yajtsa-rastitelnie-produkti_section_details/slivki.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.885946+00:00",
+      "products_count": 22,
+      "quality": {
+        "items_count": 22,
+        "products_count": 22,
+        "composition_present_count": 22,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "moloko-sir-yajtsa-rastitelnie-produkti",
+      "section_name": "Молоко, сыр, яйца, растительные продукты",
+      "category_slug": "maslo-slivochnoe-margarin",
+      "category_name": "Масло сливочное, маргарин",
+      "category_url": "https://kuper.ru/categories/maslo-slivochnoe-margarin",
+      "output_file": "Korotko/out/moloko-sir-yajtsa-rastitelnie-produkti/maslo-slivochnoe-margarin.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.886937+00:00",
+      "products_count": 23,
+      "quality": {
+        "items_count": 23,
+        "products_count": 23,
+        "composition_present_count": 23,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "moloko-sir-yajtsa-rastitelnie-produkti",
+      "section_name": "Молоко, сыр, яйца, растительные продукты",
+      "category_slug": "kislomolochnie-produkti",
+      "category_name": "Кисломолочные продукты",
+      "category_url": "https://kuper.ru/categories/kislomolochnie-produkti",
+      "output_file": "Korotko/out/moloko-sir-yajtsa-rastitelnie-produkti/kislomolochnie-produkti.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.888940+00:00",
+      "products_count": 23,
+      "quality": {
+        "items_count": 23,
+        "products_count": 23,
+        "composition_present_count": 22,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "moloko-sir-yajtsa-rastitelnie-produkti",
+      "section_name": "Молоко, сыр, яйца, растительные продукты",
+      "category_slug": "tvorog-tvorozhki",
+      "category_name": "Творог, творожки",
+      "category_url": "https://kuper.ru/categories/tvorog-tvorozhki",
+      "output_file": "Korotko/out/moloko-sir-yajtsa-rastitelnie-produkti/tvorog-tvorozhki.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.889937+00:00",
+      "products_count": 22,
+      "quality": {
+        "items_count": 22,
+        "products_count": 22,
+        "composition_present_count": 22,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "moloko-sir-yajtsa-rastitelnie-produkti",
+      "section_name": "Молоко, сыр, яйца, растительные продукты",
+      "category_slug": "jogurti",
+      "category_name": "Йогурты",
+      "category_url": "https://kuper.ru/categories/jogurti",
+      "output_file": "Korotko/out/moloko-sir-yajtsa-rastitelnie-produkti/jogurti.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.890948+00:00",
+      "products_count": 22,
+      "quality": {
+        "items_count": 22,
+        "products_count": 22,
+        "composition_present_count": 22,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "moloko-sir-yajtsa-rastitelnie-produkti",
+      "section_name": "Молоко, сыр, яйца, растительные продукты",
+      "category_slug": "glazirovannie-sirki-deserti",
+      "category_name": "Глазированные сырки, десерты",
+      "category_url": "https://kuper.ru/categories/glazirovannie-sirki-deserti",
+      "output_file": "Korotko/out/moloko-sir-yajtsa-rastitelnie-produkti/glazirovannie-sirki-deserti.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.892945+00:00",
+      "products_count": 23,
+      "quality": {
+        "items_count": 23,
+        "products_count": 23,
+        "composition_present_count": 23,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "moloko-sir-yajtsa-rastitelnie-produkti",
+      "section_name": "Молоко, сыр, яйца, растительные продукты",
+      "category_slug": "sgushchennoe-moloko",
+      "category_name": "Сгущенное молоко",
+      "category_url": "https://kuper.ru/categories/sgushchennoe-moloko",
+      "output_file": "Korotko/out/moloko-sir-yajtsa-rastitelnie-produkti/sgushchennoe-moloko.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.894944+00:00",
+      "products_count": 18,
+      "quality": {
+        "items_count": 18,
+        "products_count": 18,
+        "composition_present_count": 18,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "moloko-sir-yajtsa-rastitelnie-produkti",
+      "section_name": "Молоко, сыр, яйца, растительные продукты",
+      "category_slug": "morojenoe",
+      "category_name": "Мороженое",
+      "category_url": "https://kuper.ru/categories/morojenoe",
+      "output_file": "Korotko/out/moloko-sir-yajtsa-rastitelnie-produkti/morojenoe.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.895941+00:00",
+      "products_count": 22,
+      "quality": {
+        "items_count": 22,
+        "products_count": 22,
+        "composition_present_count": 22,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "moloko-sir-yajtsa-rastitelnie-produkti",
+      "section_name": "Молоко, сыр, яйца, растительные продукты",
+      "category_slug": "yajtsa",
+      "category_name": "Яйца",
+      "category_url": "https://kuper.ru/categories/yajtsa",
+      "output_file": "Korotko/out/moloko-sir-yajtsa-rastitelnie-produkti/yajtsa.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.896940+00:00",
+      "products_count": 13,
+      "quality": {
+        "items_count": 13,
+        "products_count": 13,
+        "composition_present_count": 2,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "moloko-sir-yajtsa-rastitelnie-produkti",
+      "section_name": "Молоко, сыр, яйца, растительные продукты",
+      "category_slug": "maionez",
+      "category_name": "Майонез",
+      "category_url": "https://kuper.ru/categories/maionez",
+      "output_file": "Korotko/out/moloko-sir-yajtsa-rastitelnie-produkti/maionez.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.898945+00:00",
+      "products_count": 24,
+      "quality": {
+        "items_count": 24,
+        "products_count": 24,
+        "composition_present_count": 24,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "moloko-sir-yajtsa-rastitelnie-produkti",
+      "section_name": "Молоко, сыр, яйца, растительные продукты",
+      "category_slug": "detskie-molochnie-produkti",
+      "category_name": "Детские молочные продукты",
+      "category_url": "https://kuper.ru/categories/detskie-molochnie-produkti",
+      "output_file": "Korotko/out/moloko-sir-yajtsa-rastitelnie-produkti/detskie-molochnie-produkti.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.900955+00:00",
+      "products_count": 21,
+      "quality": {
+        "items_count": 21,
+        "products_count": 21,
+        "composition_present_count": 21,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "moloko-sir-yajtsa-rastitelnie-produkti",
+      "section_name": "Молоко, сыр, яйца, растительные продукты",
+      "category_slug": "rastitelnie-molochnie-produkti",
+      "category_name": "Растительные продукты",
+      "category_url": "https://kuper.ru/categories/rastitelnie-molochnie-produkti",
+      "output_file": "Korotko/out/moloko-sir-yajtsa-rastitelnie-produkti/rastitelnie-molochnie-produkti.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.901940+00:00",
+      "products_count": 18,
+      "quality": {
+        "items_count": 18,
+        "products_count": 18,
+        "composition_present_count": 18,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "myaso-ptitsa",
+      "section_name": "Мясо, птица",
+      "category_slug": "ptitsa",
+      "category_name": "Птица",
+      "category_url": "https://kuper.ru/categories/ptitsa",
+      "output_file": "Korotko/out/myaso-ptitsa/ptitsa.json",
+      "legacy_items_file": null,
+      "status": "error",
+      "error": "AntiBotDetectedError('Kuper anti-bot page detected. Exit code 75 is retryable.')",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.902956+00:00",
+      "products_count": 0,
+      "quality": {}
+    },
+    {
+      "section_slug": "myaso-ptitsa",
+      "section_name": "Мясо, птица",
+      "category_slug": "myaso",
+      "category_name": "Мясо",
+      "category_url": "https://kuper.ru/categories/myaso",
+      "output_file": "Korotko/out/myaso-ptitsa/myaso.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.902956+00:00",
+      "products_count": 16,
+      "quality": {
+        "items_count": 16,
+        "products_count": 16,
+        "composition_present_count": 0,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "myaso-ptitsa",
+      "section_name": "Мясо, птица",
+      "category_slug": "polufabrikati-iz-myasa-ptitsi",
+      "category_name": "Фарш, полуфабрикаты",
+      "category_url": "https://kuper.ru/categories/polufabrikati-iz-myasa-ptitsi",
+      "output_file": "Korotko/out/myaso-ptitsa/polufabrikati-iz-myasa-ptitsi.json",
+      "legacy_items_file": "kuper/data/section_details/myaso-ptitsa_section_details/polufabrikati-iz-myasa-ptitsi.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.904942+00:00",
+      "products_count": 21,
+      "quality": {
+        "items_count": 21,
+        "products_count": 21,
+        "composition_present_count": 20,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "myaso-ptitsa",
+      "section_name": "Мясо, птица",
+      "category_slug": "subprodukti",
+      "category_name": "Субпродукты",
+      "category_url": "https://kuper.ru/categories/subprodukti",
+      "output_file": "Korotko/out/myaso-ptitsa/subprodukti.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.905952+00:00",
+      "products_count": 19,
+      "quality": {
+        "items_count": 19,
+        "products_count": 19,
+        "composition_present_count": 6,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "myaso-ptitsa",
+      "section_name": "Мясо, птица",
+      "category_slug": "pelmeni-manti",
+      "category_name": "Пельмени, манты",
+      "category_url": "https://kuper.ru/categories/pelmeni-manti",
+      "output_file": "Korotko/out/myaso-ptitsa/pelmeni-manti.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.907969+00:00",
+      "products_count": 22,
+      "quality": {
+        "items_count": 22,
+        "products_count": 22,
+        "composition_present_count": 22,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "myaso-ptitsa",
+      "section_name": "Мясо, птица",
+      "category_slug": "konservi-iz-myasa",
+      "category_name": "Консервы из мяса",
+      "category_url": "https://kuper.ru/categories/konservi-iz-myasa",
+      "output_file": "Korotko/out/myaso-ptitsa/konservi-iz-myasa.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.908949+00:00",
+      "products_count": 17,
+      "quality": {
+        "items_count": 17,
+        "products_count": 17,
+        "composition_present_count": 17,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "myaso-ptitsa",
+      "section_name": "Мясо, птица",
+      "category_slug": "svezhee-myaso",
+      "category_name": "Собственное производство",
+      "category_url": "https://kuper.ru/categories/svezhee-myaso",
+      "output_file": "Korotko/out/myaso-ptitsa/svezhee-myaso.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.911005+00:00",
+      "products_count": 17,
+      "quality": {
+        "items_count": 17,
+        "products_count": 17,
+        "composition_present_count": 8,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "myaso-ptitsa",
+      "section_name": "Мясо, птица",
+      "category_slug": "rastitelnoe-myaso",
+      "category_name": "Растительное мясо",
+      "category_url": "https://kuper.ru/categories/rastitelnoe-myaso",
+      "output_file": "Korotko/out/myaso-ptitsa/rastitelnoe-myaso.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.911005+00:00",
+      "products_count": 4,
+      "quality": {
+        "items_count": 4,
+        "products_count": 4,
+        "composition_present_count": 4,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "myaso-ptitsa",
+      "section_name": "Мясо, птица",
+      "category_slug": "shashlik-kupati",
+      "category_name": "Шашлык, купаты",
+      "category_url": "https://kuper.ru/categories/shashlik-kupati",
+      "output_file": "Korotko/out/myaso-ptitsa/shashlik-kupati.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.911981+00:00",
+      "products_count": 20,
+      "quality": {
+        "items_count": 20,
+        "products_count": 20,
+        "composition_present_count": 16,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "kolbasi-sosiski-delikatesi",
+      "section_name": "Колбасы, сосиски, деликатесы",
+      "category_slug": "kolbasi",
+      "category_name": "Колбасы",
+      "category_url": "https://kuper.ru/categories/kolbasi",
+      "output_file": "Korotko/out/kolbasi-sosiski-delikatesi/kolbasi.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.913992+00:00",
+      "products_count": 21,
+      "quality": {
+        "items_count": 21,
+        "products_count": 21,
+        "composition_present_count": 21,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "kolbasi-sosiski-delikatesi",
+      "section_name": "Колбасы, сосиски, деликатесы",
+      "category_slug": "sosiski-sardelki",
+      "category_name": "Сосиски, сардельки",
+      "category_url": "https://kuper.ru/categories/sosiski-sardelki",
+      "output_file": "Korotko/out/kolbasi-sosiski-delikatesi/sosiski-sardelki.json",
+      "legacy_items_file": "kuper/data/section_details/kolbasi-sosiski-delikatesi_section_details/sosiski-sardelki.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.916987+00:00",
+      "products_count": 47,
+      "quality": {
+        "items_count": 47,
+        "products_count": 47,
+        "composition_present_count": 46,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "kolbasi-sosiski-delikatesi",
+      "section_name": "Колбасы, сосиски, деликатесы",
+      "category_slug": "vetchina-delikatesi",
+      "category_name": "Деликатесы, ветчина",
+      "category_url": "https://kuper.ru/categories/vetchina-delikatesi",
+      "output_file": "Korotko/out/kolbasi-sosiski-delikatesi/vetchina-delikatesi.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.918995+00:00",
+      "products_count": 23,
+      "quality": {
+        "items_count": 23,
+        "products_count": 23,
+        "composition_present_count": 23,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "kolbasi-sosiski-delikatesi",
+      "section_name": "Колбасы, сосиски, деликатесы",
+      "category_slug": "pashteti-kholodtsi",
+      "category_name": "Паштеты, холодцы",
+      "category_url": "https://kuper.ru/categories/pashteti-kholodtsi",
+      "output_file": "Korotko/out/kolbasi-sosiski-delikatesi/pashteti-kholodtsi.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.919980+00:00",
+      "products_count": 20,
+      "quality": {
+        "items_count": 20,
+        "products_count": 20,
+        "composition_present_count": 20,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "kolbasi-sosiski-delikatesi",
+      "section_name": "Колбасы, сосиски, деликатесы",
+      "category_slug": "sneki-myasnie",
+      "category_name": "Мясные снеки",
+      "category_url": "https://kuper.ru/categories/sneki-myasnie",
+      "output_file": "Korotko/out/kolbasi-sosiski-delikatesi/sneki-myasnie.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.920981+00:00",
+      "products_count": 23,
+      "quality": {
+        "items_count": 23,
+        "products_count": 23,
+        "composition_present_count": 23,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "kolbasi-sosiski-delikatesi",
+      "section_name": "Колбасы, сосиски, деликатесы",
+      "category_slug": "sobstvennoe-proizvodstvo",
+      "category_name": "Собственное производство",
+      "category_url": "https://kuper.ru/categories/sobstvennoe-proizvodstvo",
+      "output_file": "Korotko/out/kolbasi-sosiski-delikatesi/sobstvennoe-proizvodstvo.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.920981+00:00",
+      "products_count": 1,
+      "quality": {
+        "items_count": 1,
+        "products_count": 1,
+        "composition_present_count": 1,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "riba-ikra-dari-morya",
+      "section_name": "Рыба, икра, дары моря",
+      "category_slug": "riiba",
+      "category_name": "Рыба",
+      "category_url": "https://kuper.ru/categories/riiba",
+      "output_file": "Korotko/out/riba-ikra-dari-morya/riiba.json",
+      "legacy_items_file": "kuper/data/section_details/fish_section_details/riiba.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.923992+00:00",
+      "products_count": 18,
+      "quality": {
+        "items_count": 18,
+        "products_count": 18,
+        "composition_present_count": 7,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "riba-ikra-dari-morya",
+      "section_name": "Рыба, икра, дары моря",
+      "category_slug": "moreprodukti",
+      "category_name": "Морепродукты",
+      "category_url": "https://kuper.ru/categories/moreprodukti",
+      "output_file": "Korotko/out/riba-ikra-dari-morya/moreprodukti.json",
+      "legacy_items_file": "kuper/data/section_details/fish_section_details/moreprodukti.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.925570+00:00",
+      "products_count": 22,
+      "quality": {
+        "items_count": 22,
+        "products_count": 22,
+        "composition_present_count": 15,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "riba-ikra-dari-morya",
+      "section_name": "Рыба, икра, дары моря",
+      "category_slug": "solenaya-kopchenaya-riba",
+      "category_name": "Соленая, копченая рыба",
+      "category_url": "https://kuper.ru/categories/solenaya-kopchenaya-riba",
+      "output_file": "Korotko/out/riba-ikra-dari-morya/solenaya-kopchenaya-riba.json",
+      "legacy_items_file": "kuper/data/section_details/fish_section_details/solenaya-kopchenaya-riba.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.927670+00:00",
+      "products_count": 23,
+      "quality": {
+        "items_count": 23,
+        "products_count": 23,
+        "composition_present_count": 23,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "riba-ikra-dari-morya",
+      "section_name": "Рыба, икра, дары моря",
+      "category_slug": "ikrra",
+      "category_name": "Икра",
+      "category_url": "https://kuper.ru/categories/ikrra",
+      "output_file": "Korotko/out/riba-ikra-dari-morya/ikrra.json",
+      "legacy_items_file": "kuper/data/section_details/fish_section_details/ikrra.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.928635+00:00",
+      "products_count": 22,
+      "quality": {
+        "items_count": 22,
+        "products_count": 22,
+        "composition_present_count": 20,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "riba-ikra-dari-morya",
+      "section_name": "Рыба, икра, дары моря",
+      "category_slug": "krabovie-palochki-myaso",
+      "category_name": "Крабовые палочки, мясо",
+      "category_url": "https://kuper.ru/categories/krabovie-palochki-myaso",
+      "output_file": "Korotko/out/riba-ikra-dari-morya/krabovie-palochki-myaso.json",
+      "legacy_items_file": "kuper/data/section_details/fish_section_details/krabovie-palochki-myaso.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.930617+00:00",
+      "products_count": 22,
+      "quality": {
+        "items_count": 22,
+        "products_count": 22,
+        "composition_present_count": 19,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "riba-ikra-dari-morya",
+      "section_name": "Рыба, икра, дары моря",
+      "category_slug": "zakuski-iz-ribi-moreproduktov",
+      "category_name": "Закуски из рыбы, морепродуктов",
+      "category_url": "https://kuper.ru/categories/zakuski-iz-ribi-moreproduktov",
+      "output_file": "Korotko/out/riba-ikra-dari-morya/zakuski-iz-ribi-moreproduktov.json",
+      "legacy_items_file": "kuper/data/section_details/fish_section_details/zakuski-iz-ribi-moreproduktov.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.931634+00:00",
+      "products_count": 23,
+      "quality": {
+        "items_count": 23,
+        "products_count": 23,
+        "composition_present_count": 23,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "riba-ikra-dari-morya",
+      "section_name": "Рыба, икра, дары моря",
+      "category_slug": "konservi-iz-ribi",
+      "category_name": "Консервы из рыбы",
+      "category_url": "https://kuper.ru/categories/konservi-iz-ribi",
+      "output_file": "Korotko/out/riba-ikra-dari-morya/konservi-iz-ribi.json",
+      "legacy_items_file": "kuper/data/section_details/fish_section_details/konservi-iz-ribi.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.932664+00:00",
+      "products_count": 22,
+      "quality": {
+        "items_count": 22,
+        "products_count": 22,
+        "composition_present_count": 21,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "riba-ikra-dari-morya",
+      "section_name": "Рыба, икра, дары моря",
+      "category_slug": "sushenaya-riba-kalmari",
+      "category_name": "Сушеная рыба, кальмары",
+      "category_url": "https://kuper.ru/categories/sushenaya-riba-kalmari",
+      "output_file": "Korotko/out/riba-ikra-dari-morya/sushenaya-riba-kalmari.json",
+      "legacy_items_file": "kuper/data/section_details/fish_section_details/sushenaya-riba-kalmari.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.933667+00:00",
+      "products_count": 20,
+      "quality": {
+        "items_count": 20,
+        "products_count": 20,
+        "composition_present_count": 18,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "zamorozka",
+      "section_name": "Заморозка",
+      "category_slug": "morozhenoe-sladosti",
+      "category_name": "Мороженое, сладости",
+      "category_url": "https://kuper.ru/categories/morozhenoe-sladosti",
+      "output_file": "Korotko/out/zamorozka/morozhenoe-sladosti.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.935679+00:00",
+      "products_count": 21,
+      "quality": {
+        "items_count": 21,
+        "products_count": 21,
+        "composition_present_count": 21,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "zamorozka",
+      "section_name": "Заморозка",
+      "category_slug": "pelmeni-vareniki",
+      "category_name": "Пельмени, вареники",
+      "category_url": "https://kuper.ru/categories/pelmeni-vareniki",
+      "output_file": "Korotko/out/zamorozka/pelmeni-vareniki.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.936616+00:00",
+      "products_count": 22,
+      "quality": {
+        "items_count": 22,
+        "products_count": 22,
+        "composition_present_count": 22,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "zamorozka",
+      "section_name": "Заморозка",
+      "category_slug": "naggetsi-kotleti-myaso",
+      "category_name": "Наггетсы, котлеты, мясо",
+      "category_url": "https://kuper.ru/categories/naggetsi-kotleti-myaso",
+      "output_file": "Korotko/out/zamorozka/naggetsi-kotleti-myaso.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.938611+00:00",
+      "products_count": 18,
+      "quality": {
+        "items_count": 18,
+        "products_count": 18,
+        "composition_present_count": 16,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "zamorozka",
+      "section_name": "Заморозка",
+      "category_slug": "riba-krevetki-palochki",
+      "category_name": "Рыба, креветки, палочки",
+      "category_url": "https://kuper.ru/categories/riba-krevetki-palochki",
+      "output_file": "Korotko/out/zamorozka/riba-krevetki-palochki.json",
+      "legacy_items_file": "kuper/data/section_details/zamorozka_section_details/riba-krevetki-palochki.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.942636+00:00",
+      "products_count": 64,
+      "quality": {
+        "items_count": 64,
+        "products_count": 64,
+        "composition_present_count": 57,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "zamorozka",
+      "section_name": "Заморозка",
+      "category_slug": "blini-oladi-sirniki",
+      "category_name": "Блины, оладьи, сырники",
+      "category_url": "https://kuper.ru/categories/blini-oladi-sirniki",
+      "output_file": "Korotko/out/zamorozka/blini-oladi-sirniki.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.943614+00:00",
+      "products_count": 22,
+      "quality": {
+        "items_count": 22,
+        "products_count": 22,
+        "composition_present_count": 21,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "zamorozka",
+      "section_name": "Заморозка",
+      "category_slug": "pitstsa-osnova",
+      "category_name": "Пицца, основа",
+      "category_url": "https://kuper.ru/categories/pitstsa-osnova",
+      "output_file": "Korotko/out/zamorozka/pitstsa-osnova.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.945619+00:00",
+      "products_count": 22,
+      "quality": {
+        "items_count": 22,
+        "products_count": 22,
+        "composition_present_count": 22,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "zamorozka",
+      "section_name": "Заморозка",
+      "category_slug": "supi-vtorie-blyuda",
+      "category_name": "Супы, вторые блюда",
+      "category_url": "https://kuper.ru/categories/supi-vtorie-blyuda",
+      "output_file": "Korotko/out/zamorozka/supi-vtorie-blyuda.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.946621+00:00",
+      "products_count": 21,
+      "quality": {
+        "items_count": 21,
+        "products_count": 21,
+        "composition_present_count": 19,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "zamorozka",
+      "section_name": "Заморозка",
+      "category_slug": "khleb-vipechka-testo",
+      "category_name": "Хлеб, выпечка, тесто",
+      "category_url": "https://kuper.ru/categories/khleb-vipechka-testo",
+      "output_file": "Korotko/out/zamorozka/khleb-vipechka-testo.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.948668+00:00",
+      "products_count": 23,
+      "quality": {
+        "items_count": 23,
+        "products_count": 23,
+        "composition_present_count": 22,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "zamorozka",
+      "section_name": "Заморозка",
+      "category_slug": "ovoshchi-smesi-gribi",
+      "category_name": "Овощи, смеси, грибы",
+      "category_url": "https://kuper.ru/categories/ovoshchi-smesi-gribi",
+      "output_file": "Korotko/out/zamorozka/ovoshchi-smesi-gribi.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.949623+00:00",
+      "products_count": 22,
+      "quality": {
+        "items_count": 22,
+        "products_count": 22,
+        "composition_present_count": 14,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "zamorozka",
+      "section_name": "Заморозка",
+      "category_slug": "frukti-yagodi",
+      "category_name": "Фрукты, ягоды",
+      "category_url": "https://kuper.ru/categories/frukti-yagodi",
+      "output_file": "Korotko/out/zamorozka/frukti-yagodi.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.951623+00:00",
+      "products_count": 24,
+      "quality": {
+        "items_count": 24,
+        "products_count": 24,
+        "composition_present_count": 9,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "bakaleya",
+      "section_name": "Макароны, крупы, мука",
+      "category_slug": "makaroni",
+      "category_name": "Макароны",
+      "category_url": "https://kuper.ru/categories/makaroni",
+      "output_file": "Korotko/out/bakaleya/makaroni.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.952648+00:00",
+      "products_count": 23,
+      "quality": {
+        "items_count": 23,
+        "products_count": 23,
+        "composition_present_count": 22,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "bakaleya",
+      "section_name": "Макароны, крупы, мука",
+      "category_slug": "krupi-gorokh",
+      "category_name": "Крупы, бобовые",
+      "category_url": "https://kuper.ru/categories/krupi-gorokh",
+      "output_file": "Korotko/out/bakaleya/krupi-gorokh.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.954624+00:00",
+      "products_count": 23,
+      "quality": {
+        "items_count": 23,
+        "products_count": 23,
+        "composition_present_count": 10,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "bakaleya",
+      "section_name": "Макароны, крупы, мука",
+      "category_slug": "sakhar-sol",
+      "category_name": "Сахар, соль",
+      "category_url": "https://kuper.ru/categories/sakhar-sol",
+      "output_file": "Korotko/out/bakaleya/sakhar-sol.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.956711+00:00",
+      "products_count": 24,
+      "quality": {
+        "items_count": 24,
+        "products_count": 24,
+        "composition_present_count": 12,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "bakaleya",
+      "section_name": "Макароны, крупы, мука",
+      "category_slug": "khlopya-myusli-kashi",
+      "category_name": "Хлопья, мюсли, каши",
+      "category_url": "https://kuper.ru/categories/khlopya-myusli-kashi",
+      "output_file": "Korotko/out/bakaleya/khlopya-myusli-kashi.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.957623+00:00",
+      "products_count": 23,
+      "quality": {
+        "items_count": 23,
+        "products_count": 23,
+        "composition_present_count": 20,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "bakaleya",
+      "section_name": "Макароны, крупы, мука",
+      "category_slug": "produkti-bistrogo-prigotovleniya",
+      "category_name": "Продукты быстрого приготовления",
+      "category_url": "https://kuper.ru/categories/produkti-bistrogo-prigotovleniya",
+      "output_file": "Korotko/out/bakaleya/produkti-bistrogo-prigotovleniya.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.958703+00:00",
+      "products_count": 24,
+      "quality": {
+        "items_count": 24,
+        "products_count": 24,
+        "composition_present_count": 22,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "bakaleya",
+      "section_name": "Макароны, крупы, мука",
+      "category_slug": "muka-smesi-dlya-vipechki",
+      "category_name": "Мука, смеси для выпечки",
+      "category_url": "https://kuper.ru/categories/muka-smesi-dlya-vipechki",
+      "output_file": "Korotko/out/bakaleya/muka-smesi-dlya-vipechki.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.960678+00:00",
+      "products_count": 24,
+      "quality": {
+        "items_count": 24,
+        "products_count": 24,
+        "composition_present_count": 17,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "bakaleya",
+      "section_name": "Макароны, крупы, мука",
+      "category_slug": "ingredienti-dlya-vipechki",
+      "category_name": "Ингредиенты для выпечки",
+      "category_url": "https://kuper.ru/categories/ingredienti-dlya-vipechki",
+      "output_file": "Korotko/out/bakaleya/ingredienti-dlya-vipechki.json",
+      "legacy_items_file": "kuper/data/section_details/bakaleya_section_details/ingredienti-dlya-vipechki.json",
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.961681+00:00",
+      "products_count": 22,
+      "quality": {
+        "items_count": 22,
+        "products_count": 22,
+        "composition_present_count": 18,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "bakaleya",
+      "section_name": "Макароны, крупы, мука",
+      "category_slug": "smesi-dlya-napitkov-desertov",
+      "category_name": "Смеси для напитков, десертов",
+      "category_url": "https://kuper.ru/categories/smesi-dlya-napitkov-desertov",
+      "output_file": "Korotko/out/bakaleya/smesi-dlya-napitkov-desertov.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.962629+00:00",
+      "products_count": 22,
+      "quality": {
+        "items_count": 22,
+        "products_count": 22,
+        "composition_present_count": 22,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "khleb-khlebtsi-vipechka",
+      "section_name": "Хлеб, хлебцы, выпечка",
+      "category_slug": "proizvodstvo-sobstvennoe",
+      "category_name": "Собственное производство",
+      "category_url": "https://kuper.ru/categories/proizvodstvo-sobstvennoe",
+      "output_file": "Korotko/out/khleb-khlebtsi-vipechka/proizvodstvo-sobstvennoe.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.964675+00:00",
+      "products_count": 21,
+      "quality": {
+        "items_count": 21,
+        "products_count": 21,
+        "composition_present_count": 21,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "khleb-khlebtsi-vipechka",
+      "section_name": "Хлеб, хлебцы, выпечка",
+      "category_slug": "khleb-lavash-lepeshki",
+      "category_name": "Хлеб, лаваш, лепешки",
+      "category_url": "https://kuper.ru/categories/khleb-lavash-lepeshki",
+      "output_file": "Korotko/out/khleb-khlebtsi-vipechka/khleb-lavash-lepeshki.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.965673+00:00",
+      "products_count": 21,
+      "quality": {
+        "items_count": 21,
+        "products_count": 21,
+        "composition_present_count": 21,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "khleb-khlebtsi-vipechka",
+      "section_name": "Хлеб, хлебцы, выпечка",
+      "category_slug": "khlebtsi-tartaletki",
+      "category_name": "Хлебцы, тарталетки",
+      "category_url": "https://kuper.ru/categories/khlebtsi-tartaletki",
+      "output_file": "Korotko/out/khleb-khlebtsi-vipechka/khlebtsi-tartaletki.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.966673+00:00",
+      "products_count": 24,
+      "quality": {
+        "items_count": 24,
+        "products_count": 24,
+        "composition_present_count": 24,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "khleb-khlebtsi-vipechka",
+      "section_name": "Хлеб, хлебцы, выпечка",
+      "category_slug": "kruassani-pirogi-vipechka",
+      "category_name": "Круассаны, пироги, выпечка",
+      "category_url": "https://kuper.ru/categories/kruassani-pirogi-vipechka",
+      "output_file": "Korotko/out/khleb-khlebtsi-vipechka/kruassani-pirogi-vipechka.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.967618+00:00",
+      "products_count": 19,
+      "quality": {
+        "items_count": 19,
+        "products_count": 19,
+        "composition_present_count": 18,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "khleb-khlebtsi-vipechka",
+      "section_name": "Хлеб, хлебцы, выпечка",
+      "category_slug": "sushki-sukhari-solomka",
+      "category_name": "Сушки, сухари, соломка",
+      "category_url": "https://kuper.ru/categories/sushki-sukhari-solomka",
+      "output_file": "Korotko/out/khleb-khlebtsi-vipechka/sushki-sukhari-solomka.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.968693+00:00",
+      "products_count": 20,
+      "quality": {
+        "items_count": 20,
+        "products_count": 20,
+        "composition_present_count": 20,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "gotovaya-eda",
+      "section_name": "Готовая еда",
+      "category_slug": "zavtraki",
+      "category_name": "Завтраки",
+      "category_url": "https://kuper.ru/categories/zavtraki",
+      "output_file": "Korotko/out/gotovaya-eda/zavtraki.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.970626+00:00",
+      "products_count": 7,
+      "quality": {
+        "items_count": 7,
+        "products_count": 7,
+        "composition_present_count": 7,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "gotovaya-eda",
+      "section_name": "Готовая еда",
+      "category_slug": "salati-zakuski",
+      "category_name": "Салаты, закуски",
+      "category_url": "https://kuper.ru/categories/salati-zakuski",
+      "output_file": "Korotko/out/gotovaya-eda/salati-zakuski.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Only 13/23 product details exported",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.971619+00:00",
+      "products_count": 13,
+      "quality": {
+        "items_count": 23,
+        "products_count": 13,
+        "composition_present_count": 13,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "gotovaya-eda",
+      "section_name": "Готовая еда",
+      "category_slug": "supi",
+      "category_name": "Супы",
+      "category_url": "https://kuper.ru/categories/supi",
+      "output_file": "Korotko/out/gotovaya-eda/supi.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.971619+00:00",
+      "products_count": 3,
+      "quality": {
+        "items_count": 3,
+        "products_count": 3,
+        "composition_present_count": 3,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "gotovaya-eda",
+      "section_name": "Готовая еда",
+      "category_slug": "vtorie-blyuda",
+      "category_name": "Вторые блюда",
+      "category_url": "https://kuper.ru/categories/vtorie-blyuda",
+      "output_file": "Korotko/out/gotovaya-eda/vtorie-blyuda.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.972620+00:00",
+      "products_count": 9,
+      "quality": {
+        "items_count": 9,
+        "products_count": 9,
+        "composition_present_count": 9,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "gotovaya-eda",
+      "section_name": "Готовая еда",
+      "category_slug": "zamorozhennie-blyuda-pitstsa",
+      "category_name": "Замороженные блюда, пицца",
+      "category_url": "https://kuper.ru/categories/zamorozhennie-blyuda-pitstsa",
+      "output_file": "Korotko/out/gotovaya-eda/zamorozhennie-blyuda-pitstsa.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.973623+00:00",
+      "products_count": 19,
+      "quality": {
+        "items_count": 19,
+        "products_count": 19,
+        "composition_present_count": 18,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "gotovaya-eda",
+      "section_name": "Готовая еда",
+      "category_slug": "konservirovannie-blyuda",
+      "category_name": "Консервированные блюда",
+      "category_url": "https://kuper.ru/categories/konservirovannie-blyuda",
+      "output_file": "Korotko/out/gotovaya-eda/konservirovannie-blyuda.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.974620+00:00",
+      "products_count": 3,
+      "quality": {
+        "items_count": 3,
+        "products_count": 3,
+        "composition_present_count": 3,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "gotovaya-eda",
+      "section_name": "Готовая еда",
+      "category_slug": "zalit-kipyatkom",
+      "category_name": "Залить кипятком",
+      "category_url": "https://kuper.ru/categories/zalit-kipyatkom",
+      "output_file": "Korotko/out/gotovaya-eda/zalit-kipyatkom.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.975618+00:00",
+      "products_count": 24,
+      "quality": {
+        "items_count": 24,
+        "products_count": 24,
+        "composition_present_count": 22,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "gotovaya-eda",
+      "section_name": "Готовая еда",
+      "category_slug": "sendvichi-pitstsa-pirozhki",
+      "category_name": "Сэндвичи, пицца, пирожки",
+      "category_url": "https://kuper.ru/categories/sendvichi-pitstsa-pirozhki",
+      "output_file": "Korotko/out/gotovaya-eda/sendvichi-pitstsa-pirozhki.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.976622+00:00",
+      "products_count": 6,
+      "quality": {
+        "items_count": 6,
+        "products_count": 6,
+        "composition_present_count": 6,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "gotovaya-eda",
+      "section_name": "Готовая еда",
+      "category_slug": "sushi-rolli-onigiri",
+      "category_name": "Суши, роллы, онигири",
+      "category_url": "https://kuper.ru/categories/sushi-rolli-onigiri",
+      "output_file": "Korotko/out/gotovaya-eda/sushi-rolli-onigiri.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.976622+00:00",
+      "products_count": 5,
+      "quality": {
+        "items_count": 5,
+        "products_count": 5,
+        "composition_present_count": 5,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "gotovaya-eda",
+      "section_name": "Готовая еда",
+      "category_slug": "deserti-vipechka-frukti",
+      "category_name": "Десерты, выпечка, фрукты",
+      "category_url": "https://kuper.ru/categories/deserti-vipechka-frukti",
+      "output_file": "Korotko/out/gotovaya-eda/deserti-vipechka-frukti.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.977618+00:00",
+      "products_count": 8,
+      "quality": {
+        "items_count": 8,
+        "products_count": 8,
+        "composition_present_count": 8,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "gotovaya-eda",
+      "section_name": "Готовая еда",
+      "category_slug": "chaj-kofe-2e0b973",
+      "category_name": "Чай, кофе",
+      "category_url": "https://kuper.ru/categories/chaj-kofe-2e0b973",
+      "output_file": "Korotko/out/gotovaya-eda/chaj-kofe-2e0b973.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.977618+00:00",
+      "products_count": 1,
+      "quality": {
+        "items_count": 1,
+        "products_count": 1,
+        "composition_present_count": 1,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "gotovaya-eda",
+      "section_name": "Готовая еда",
+      "category_slug": "soki-limonadi-e7c9400",
+      "category_name": "Соки, лимонады",
+      "category_url": "https://kuper.ru/categories/soki-limonadi-e7c9400",
+      "output_file": "Korotko/out/gotovaya-eda/soki-limonadi-e7c9400.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Output has no listing items; verify the category",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.978620+00:00",
+      "products_count": 0,
+      "quality": {
+        "items_count": 0,
+        "products_count": 0,
+        "composition_present_count": 0,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "voda-soki-napitki",
+      "section_name": "Вода, соки, напитки",
+      "category_slug": "voda",
+      "category_name": "Вода",
+      "category_url": "https://kuper.ru/categories/voda",
+      "output_file": "Korotko/out/voda-soki-napitki/voda.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.980615+00:00",
+      "products_count": 24,
+      "quality": {
+        "items_count": 24,
+        "products_count": 24,
+        "composition_present_count": 22,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "voda-soki-napitki",
+      "section_name": "Вода, соки, напитки",
+      "category_slug": "soki-nektari-morsi",
+      "category_name": "Соки, нектары",
+      "category_url": "https://kuper.ru/categories/soki-nektari-morsi",
+      "output_file": "Korotko/out/voda-soki-napitki/soki-nektari-morsi.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.982616+00:00",
+      "products_count": 23,
+      "quality": {
+        "items_count": 23,
+        "products_count": 23,
+        "composition_present_count": 23,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "voda-soki-napitki",
+      "section_name": "Вода, соки, напитки",
+      "category_slug": "gazirovannie-napitki",
+      "category_name": "Газированные напитки",
+      "category_url": "https://kuper.ru/categories/gazirovannie-napitki",
+      "output_file": "Korotko/out/voda-soki-napitki/gazirovannie-napitki.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.982616+00:00",
+      "products_count": 18,
+      "quality": {
+        "items_count": 18,
+        "products_count": 18,
+        "composition_present_count": 18,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "voda-soki-napitki",
+      "section_name": "Вода, соки, напитки",
+      "category_slug": "morsi-kiseli-kompoti",
+      "category_name": "Морсы, кисели, компоты",
+      "category_url": "https://kuper.ru/categories/morsi-kiseli-kompoti",
+      "output_file": "Korotko/out/voda-soki-napitki/morsi-kiseli-kompoti.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.983619+00:00",
+      "products_count": 15,
+      "quality": {
+        "items_count": 15,
+        "products_count": 15,
+        "composition_present_count": 15,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "voda-soki-napitki",
+      "section_name": "Вода, соки, напитки",
+      "category_slug": "energeticheskie-napitki",
+      "category_name": "Энергетические напитки",
+      "category_url": "https://kuper.ru/categories/energeticheskie-napitki",
+      "output_file": "Korotko/out/voda-soki-napitki/energeticheskie-napitki.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.984659+00:00",
+      "products_count": 20,
+      "quality": {
+        "items_count": 20,
+        "products_count": 20,
+        "composition_present_count": 0,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "voda-soki-napitki",
+      "section_name": "Вода, соки, напитки",
+      "category_slug": "kholodnij-chaj-kofe",
+      "category_name": "Холодный чай",
+      "category_url": "https://kuper.ru/categories/kholodnij-chaj-kofe",
+      "output_file": "Korotko/out/voda-soki-napitki/kholodnij-chaj-kofe.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Output has no listing items; verify the category",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.985617+00:00",
+      "products_count": 0,
+      "quality": {
+        "items_count": 0,
+        "products_count": 0,
+        "composition_present_count": 0,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "voda-soki-napitki",
+      "section_name": "Вода, соки, напитки",
+      "category_slug": "kvas",
+      "category_name": "Квас",
+      "category_url": "https://kuper.ru/categories/kvas",
+      "output_file": "Korotko/out/voda-soki-napitki/kvas.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Output has no listing items; verify the category",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.986625+00:00",
+      "products_count": 0,
+      "quality": {
+        "items_count": 0,
+        "products_count": 0,
+        "composition_present_count": 0,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "voda-soki-napitki",
+      "section_name": "Вода, соки, напитки",
+      "category_slug": "bezalkogolnoe-pivo-vino",
+      "category_name": "Безалкогольное пиво, вино",
+      "category_url": "https://kuper.ru/categories/bezalkogolnoe-pivo-vino",
+      "output_file": "Korotko/out/voda-soki-napitki/bezalkogolnoe-pivo-vino.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.988622+00:00",
+      "products_count": 24,
+      "quality": {
+        "items_count": 24,
+        "products_count": 24,
+        "composition_present_count": 24,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "voda-soki-napitki",
+      "section_name": "Вода, соки, напитки",
+      "category_slug": "rastitelnie-napitki",
+      "category_name": "Растительные напитки",
+      "category_url": "https://kuper.ru/categories/rastitelnie-napitki",
+      "output_file": "Korotko/out/voda-soki-napitki/rastitelnie-napitki.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.989621+00:00",
+      "products_count": 20,
+      "quality": {
+        "items_count": 20,
+        "products_count": 20,
+        "composition_present_count": 19,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "chaj-kofe",
+      "section_name": "Чай, кофе",
+      "category_slug": "chaj",
+      "category_name": "Чай",
+      "category_url": "https://kuper.ru/categories/chaj",
+      "output_file": "Korotko/out/chaj-kofe/chaj.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.991623+00:00",
+      "products_count": 23,
+      "quality": {
+        "items_count": 23,
+        "products_count": 23,
+        "composition_present_count": 23,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "chaj-kofe",
+      "section_name": "Чай, кофе",
+      "category_slug": "rastvorimij-kofe",
+      "category_name": "Растворимый кофе",
+      "category_url": "https://kuper.ru/categories/rastvorimij-kofe",
+      "output_file": "Korotko/out/chaj-kofe/rastvorimij-kofe.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.992622+00:00",
+      "products_count": 22,
+      "quality": {
+        "items_count": 22,
+        "products_count": 22,
+        "composition_present_count": 22,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "chaj-kofe",
+      "section_name": "Чай, кофе",
+      "category_slug": "molotij-zernovoj-kofe",
+      "category_name": "Молотый, зерновой кофе",
+      "category_url": "https://kuper.ru/categories/molotij-zernovoj-kofe",
+      "output_file": "Korotko/out/chaj-kofe/molotij-zernovoj-kofe.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.994627+00:00",
+      "products_count": 20,
+      "quality": {
+        "items_count": 20,
+        "products_count": 20,
+        "composition_present_count": 18,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "chaj-kofe",
+      "section_name": "Чай, кофе",
+      "category_slug": "kakao-tsikorij",
+      "category_name": "Какао, цикорий",
+      "category_url": "https://kuper.ru/categories/kakao-tsikorij",
+      "output_file": "Korotko/out/chaj-kofe/kakao-tsikorij.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.996618+00:00",
+      "products_count": 19,
+      "quality": {
+        "items_count": 19,
+        "products_count": 19,
+        "composition_present_count": 19,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "sousi-spetsii-masla",
+      "section_name": "Соусы, специи, масла",
+      "category_slug": "rastitelnie-masla",
+      "category_name": "Растительные масла",
+      "category_url": "https://kuper.ru/categories/rastitelnie-masla",
+      "output_file": "Korotko/out/sousi-spetsii-masla/rastitelnie-masla.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.998622+00:00",
+      "products_count": 21,
+      "quality": {
+        "items_count": 21,
+        "products_count": 21,
+        "composition_present_count": 12,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "sousi-spetsii-masla",
+      "section_name": "Соусы, специи, масла",
+      "category_slug": "sousi-zapravki",
+      "category_name": "Соусы, заправки",
+      "category_url": "https://kuper.ru/categories/sousi-zapravki",
+      "output_file": "Korotko/out/sousi-spetsii-masla/sousi-zapravki.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:41.999623+00:00",
+      "products_count": 22,
+      "quality": {
+        "items_count": 22,
+        "products_count": 22,
+        "composition_present_count": 22,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "sousi-spetsii-masla",
+      "section_name": "Соусы, специи, масла",
+      "category_slug": "spetsii",
+      "category_name": "Специи",
+      "category_url": "https://kuper.ru/categories/spetsii",
+      "output_file": "Korotko/out/sousi-spetsii-masla/spetsii.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:42.000627+00:00",
+      "products_count": 21,
+      "quality": {
+        "items_count": 21,
+        "products_count": 21,
+        "composition_present_count": 20,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "sousi-spetsii-masla",
+      "section_name": "Соусы, специи, масла",
+      "category_slug": "ketchup-tomatnaya-pasta",
+      "category_name": "Кетчуп, томатная паста",
+      "category_url": "https://kuper.ru/categories/ketchup-tomatnaya-pasta",
+      "output_file": "Korotko/out/sousi-spetsii-masla/ketchup-tomatnaya-pasta.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:42.002629+00:00",
+      "products_count": 24,
+      "quality": {
+        "items_count": 24,
+        "products_count": 24,
+        "composition_present_count": 23,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "sousi-spetsii-masla",
+      "section_name": "Соусы, специи, масла",
+      "category_slug": "gorchitsa-khren-adzhika",
+      "category_name": "Горчица, хрен, аджика",
+      "category_url": "https://kuper.ru/categories/gorchitsa-khren-adzhika",
+      "output_file": "Korotko/out/sousi-spetsii-masla/gorchitsa-khren-adzhika.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:42.004618+00:00",
+      "products_count": 23,
+      "quality": {
+        "items_count": 23,
+        "products_count": 23,
+        "composition_present_count": 23,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "sousi-spetsii-masla",
+      "section_name": "Соусы, специи, масла",
+      "category_slug": "majonez",
+      "category_name": "Майонез",
+      "category_url": "https://kuper.ru/categories/majonez",
+      "output_file": "Korotko/out/sousi-spetsii-masla/majonez.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:42.005626+00:00",
+      "products_count": 24,
+      "quality": {
+        "items_count": 24,
+        "products_count": 24,
+        "composition_present_count": 24,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "sousi-spetsii-masla",
+      "section_name": "Соусы, специи, масла",
+      "category_slug": "uksus-limonnij-sok",
+      "category_name": "Уксус, лимонный сок",
+      "category_url": "https://kuper.ru/categories/uksus-limonnij-sok",
+      "output_file": "Korotko/out/sousi-spetsii-masla/uksus-limonnij-sok.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:42.006623+00:00",
+      "products_count": 24,
+      "quality": {
+        "items_count": 24,
+        "products_count": 24,
+        "composition_present_count": 24,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "sousi-spetsii-masla",
+      "section_name": "Соусы, специи, масла",
+      "category_slug": "sol-sakhar",
+      "category_name": "Сахар, соль",
+      "category_url": "https://kuper.ru/categories/sol-sakhar",
+      "output_file": "Korotko/out/sousi-spetsii-masla/sol-sakhar.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:42.008620+00:00",
+      "products_count": 24,
+      "quality": {
+        "items_count": 24,
+        "products_count": 24,
+        "composition_present_count": 12,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "chipsi-sneki-sukhofrukti",
+      "section_name": "Чипсы, снеки, сухофрукты",
+      "category_slug": "chipsi",
+      "category_name": "Чипсы",
+      "category_url": "https://kuper.ru/categories/chipsi",
+      "output_file": "Korotko/out/chipsi-sneki-sukhofrukti/chipsi.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:42.009617+00:00",
+      "products_count": 20,
+      "quality": {
+        "items_count": 20,
+        "products_count": 20,
+        "composition_present_count": 20,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "chipsi-sneki-sukhofrukti",
+      "section_name": "Чипсы, снеки, сухофрукты",
+      "category_slug": "sukhariki-grenki",
+      "category_name": "Сухарики, гренки",
+      "category_url": "https://kuper.ru/categories/sukhariki-grenki",
+      "output_file": "Korotko/out/chipsi-sneki-sukhofrukti/sukhariki-grenki.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:42.010675+00:00",
+      "products_count": 17,
+      "quality": {
+        "items_count": 17,
+        "products_count": 17,
+        "composition_present_count": 17,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "chipsi-sneki-sukhofrukti",
+      "section_name": "Чипсы, снеки, сухофрукты",
+      "category_slug": "kukuruznie-palochki-popkorn",
+      "category_name": "Кукурузные палочки, попкорн",
+      "category_url": "https://kuper.ru/categories/kukuruznie-palochki-popkorn",
+      "output_file": "Korotko/out/chipsi-sneki-sukhofrukti/kukuruznie-palochki-popkorn.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:42.012664+00:00",
+      "products_count": 21,
+      "quality": {
+        "items_count": 21,
+        "products_count": 21,
+        "composition_present_count": 21,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "chipsi-sneki-sukhofrukti",
+      "section_name": "Чипсы, снеки, сухофрукты",
+      "category_slug": "semechki-orekhi-sukhofrukti",
+      "category_name": "Орехи, сухофрукты, семечки",
+      "category_url": "https://kuper.ru/categories/semechki-orekhi-sukhofrukti",
+      "output_file": "Korotko/out/chipsi-sneki-sukhofrukti/semechki-orekhi-sukhofrukti.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:42.013662+00:00",
+      "products_count": 20,
+      "quality": {
+        "items_count": 20,
+        "products_count": 20,
+        "composition_present_count": 18,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "chipsi-sneki-sukhofrukti",
+      "section_name": "Чипсы, снеки, сухофрукты",
+      "category_slug": "khlebtsi-kreker",
+      "category_name": "Хлебцы, крекер",
+      "category_url": "https://kuper.ru/categories/khlebtsi-kreker",
+      "output_file": "Korotko/out/chipsi-sneki-sukhofrukti/khlebtsi-kreker.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:42.015658+00:00",
+      "products_count": 22,
+      "quality": {
+        "items_count": 22,
+        "products_count": 22,
+        "composition_present_count": 22,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "chipsi-sneki-sukhofrukti",
+      "section_name": "Чипсы, снеки, сухофрукты",
+      "category_slug": "batonchiki",
+      "category_name": "Батончики",
+      "category_url": "https://kuper.ru/categories/batonchiki",
+      "output_file": "Korotko/out/chipsi-sneki-sukhofrukti/batonchiki.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:42.016663+00:00",
+      "products_count": 20,
+      "quality": {
+        "items_count": 20,
+        "products_count": 20,
+        "composition_present_count": 20,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "chipsi-sneki-sukhofrukti",
+      "section_name": "Чипсы, снеки, сухофрукты",
+      "category_slug": "vyalenaya-riba-kalmari",
+      "category_name": "Вяленая рыба, кальмары",
+      "category_url": "https://kuper.ru/categories/vyalenaya-riba-kalmari",
+      "output_file": "Korotko/out/chipsi-sneki-sukhofrukti/vyalenaya-riba-kalmari.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:42.017668+00:00",
+      "products_count": 22,
+      "quality": {
+        "items_count": 22,
+        "products_count": 22,
+        "composition_present_count": 22,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "chipsi-sneki-sukhofrukti",
+      "section_name": "Чипсы, снеки, сухофрукты",
+      "category_slug": "myasnie-sneki",
+      "category_name": "Мясные снеки",
+      "category_url": "https://kuper.ru/categories/myasnie-sneki",
+      "output_file": "Korotko/out/chipsi-sneki-sukhofrukti/myasnie-sneki.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:42.019658+00:00",
+      "products_count": 23,
+      "quality": {
+        "items_count": 23,
+        "products_count": 23,
+        "composition_present_count": 23,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "konservi-solenya",
+      "section_name": "Консервы, соленья, варенье",
+      "category_slug": "ovoshchnie-konservi-gribi",
+      "category_name": "Овощные консервы, грибы",
+      "category_url": "https://kuper.ru/categories/ovoshchnie-konservi-gribi",
+      "output_file": "Korotko/out/konservi-solenya/ovoshchnie-konservi-gribi.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:42.021657+00:00",
+      "products_count": 24,
+      "quality": {
+        "items_count": 24,
+        "products_count": 24,
+        "composition_present_count": 24,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "konservi-solenya",
+      "section_name": "Консервы, соленья, варенье",
+      "category_slug": "kukuruza-goroshek-fasol",
+      "category_name": "Кукуруза, горошек, фасоль",
+      "category_url": "https://kuper.ru/categories/kukuruza-goroshek-fasol",
+      "output_file": "Korotko/out/konservi-solenya/kukuruza-goroshek-fasol.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:42.022664+00:00",
+      "products_count": 22,
+      "quality": {
+        "items_count": 22,
+        "products_count": 22,
+        "composition_present_count": 21,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "konservi-solenya",
+      "section_name": "Консервы, соленья, варенье",
+      "category_slug": "olivki-maslini-kapersi",
+      "category_name": "Оливки, маслины, каперсы",
+      "category_url": "https://kuper.ru/categories/olivki-maslini-kapersi",
+      "output_file": "Korotko/out/konservi-solenya/olivki-maslini-kapersi.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:42.023669+00:00",
+      "products_count": 24,
+      "quality": {
+        "items_count": 24,
+        "products_count": 24,
+        "composition_present_count": 24,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "konservi-solenya",
+      "section_name": "Консервы, соленья, варенье",
+      "category_slug": "ribnie-konservi",
+      "category_name": "Рыбные консервы",
+      "category_url": "https://kuper.ru/categories/ribnie-konservi",
+      "output_file": "Korotko/out/konservi-solenya/ribnie-konservi.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:42.025211+00:00",
+      "products_count": 22,
+      "quality": {
+        "items_count": 22,
+        "products_count": 22,
+        "composition_present_count": 21,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "konservi-solenya",
+      "section_name": "Консервы, соленья, варенье",
+      "category_slug": "konservirovannie-frukti-kompoti",
+      "category_name": "Консервированные фрукты, компоты",
+      "category_url": "https://kuper.ru/categories/konservirovannie-frukti-kompoti",
+      "output_file": "Korotko/out/konservi-solenya/konservirovannie-frukti-kompoti.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:42.026284+00:00",
+      "products_count": 23,
+      "quality": {
+        "items_count": 23,
+        "products_count": 23,
+        "composition_present_count": 23,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "konservi-solenya",
+      "section_name": "Консервы, соленья, варенье",
+      "category_slug": "varene-dzhem-konfityury",
+      "category_name": "Варенья, джемы, конфитюры",
+      "category_url": "https://kuper.ru/categories/varene-dzhem-konfityury",
+      "output_file": "Korotko/out/konservi-solenya/varene-dzhem-konfityury.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:42.028259+00:00",
+      "products_count": 22,
+      "quality": {
+        "items_count": 22,
+        "products_count": 22,
+        "composition_present_count": 22,
+        "nutrition_complete_count": 0
+      }
+    },
+    {
+      "section_slug": "podarochnie-korzini",
+      "section_name": "Подарочные корзины",
+      "category_slug": "podarochnie-korzini",
+      "category_name": "Подарочные корзины",
+      "category_url": "https://kuper.ru/categories/podarochnie-korzini",
+      "output_file": "Korotko/out/podarochnie-korzini/podarochnie-korzini.json",
+      "legacy_items_file": null,
+      "status": "partial",
+      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "fetched_at": null,
+      "updated_at": "2026-07-20T16:59:42.029267+00:00",
+      "products_count": 1,
+      "quality": {
+        "items_count": 1,
+        "products_count": 1,
+        "composition_present_count": 1,
+        "nutrition_complete_count": 0
+      }
+    }
+  ]
+}

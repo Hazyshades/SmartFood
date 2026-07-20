@@ -13,6 +13,7 @@ export function buildNormalizedProduct(input: {
   ingredientsText?: string | null;
   marketingText?: string | null;
   nutrition?: NormalizedProductInput["nutrition"];
+  allowTextNutrition?: boolean;
   priceValue?: number | null;
   priceCurrency?: string;
   availability?: "available" | "unavailable" | "unknown";
@@ -24,8 +25,14 @@ export function buildNormalizedProduct(input: {
   const packageText = extractPackageText(name, input.packageText) ?? null;
   const ingredientsText = normalizeWhitespace(input.ingredientsText) || null;
   const marketingText = normalizeWhitespace(input.marketingText) || null;
-  const textNutrition = nutritionFromRussianText([ingredientsText, marketingText].filter(Boolean).join(" "), "text");
-  const nutrition = input.nutrition ? mergeNutrition(input.nutrition, textNutrition) : textNutrition;
+  const textNutrition = input.allowTextNutrition === false
+    ? undefined
+    : nutritionFromRussianText([ingredientsText, marketingText].filter(Boolean).join(" "), "text");
+  const nutrition = input.nutrition
+    ? textNutrition
+      ? mergeNutrition(input.nutrition, textNutrition)
+      : input.nutrition
+    : textNutrition ?? nutritionFromRussianText("", "unavailable");
   const imageUrls = [...new Set(input.imageUrls ?? [])].filter(Boolean);
   const canonicalKey = input.barcode
     ? `barcode:${input.barcode}`

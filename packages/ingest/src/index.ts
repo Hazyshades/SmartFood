@@ -15,7 +15,7 @@ import { PyaterochkaSampleAdapter } from "./adapters/pyaterochka-sample.adapter.
 
 export function createDefaultAdapters(dataRoot: string): RetailerAdapter[] {
   return [
-    new PyaterochkaSampleAdapter(join(dataRoot, "5ka_product_result.json")),
+    new PyaterochkaSampleAdapter(join(dataRoot, "pyaterochka", "product_result.json")),
     new KuperKorotkoAdapter(join(dataRoot, "Korotko", "out")),
     new PlaceholderRetailerAdapter("magnit", "Магнит"),
     new PlaceholderRetailerAdapter("vkusvill", "ВкусВилл"),
