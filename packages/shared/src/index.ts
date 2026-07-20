@@ -1,0 +1,165 @@
+import { z } from "zod";
+
+export const confidenceStates = ["confirmed", "likely", "unknown", "conflict"] as const;
+export type ConfidenceState = (typeof confidenceStates)[number];
+
+export const ingredientFlagKeys = [
+  "contains_palm_oil",
+  "contains_added_sugar",
+  "contains_sweetener",
+  "contains_gluten",
+] as const;
+export type IngredientFlagKey = (typeof ingredientFlagKeys)[number];
+
+export const retailerCodes = ["kuper", "metro", "pyaterochka", "magnit", "vkusvill", "dixy"] as const;
+export type RetailerCode = (typeof retailerCodes)[number];
+
+export const productSortValues = ["relevance", "protein_desc", "price_asc", "name_asc"] as const;
+export type ProductSort = (typeof productSortValues)[number];
+
+export const filterQuerySchema = z.object({
+  cityId: z.string().min(1).default("moscow"),
+  retailers: z.array(z.enum(retailerCodes)).default([]),
+  q: z.string().trim().optional(),
+  excludeFlags: z.array(z.enum(ingredientFlagKeys)).default([]),
+  includeFlags: z.array(z.enum(ingredientFlagKeys)).default([]),
+  minProteinPer100g: z.number().min(0).max(100).optional(),
+  dietPreset: z.string().trim().optional(),
+  sort: z.enum(productSortValues).default("relevance"),
+  page: z.number().int().min(1).default(1),
+  pageSize: z.number().int().min(1).max(100).default(30),
+});
+
+export type FilterQuery = z.infer<typeof filterQuerySchema>;
+
+export interface CityDto {
+  id: string;
+  name: string;
+  timezone: string;
+}
+
+export interface RetailerDto {
+  code: RetailerCode;
+  name: string;
+  hasData: boolean;
+}
+
+export interface IngredientFlagDto {
+  key: IngredientFlagKey;
+  label: string;
+  value: boolean | null;
+  confidence: ConfidenceState;
+  matchedTerms: string[];
+  reason: string;
+}
+
+export interface NutritionDto {
+  proteinPer100g: number | null;
+  fatPer100g: number | null;
+  carbsPer100g: number | null;
+  kcalPer100g: number | null;
+  confidence: ConfidenceState;
+}
+
+export interface ProductOfferDto {
+  retailerCode: RetailerCode;
+  retailerName: string;
+  cityId: string;
+  priceValue: number | null;
+  priceCurrency: string;
+  availability: string;
+  sourceUrl: string | null;
+  observedAt: string;
+}
+
+export interface ProductCardDto {
+  id: string;
+  name: string;
+  brand: string | null;
+  packageText: string | null;
+  imageUrl: string | null;
+  nutrition: NutritionDto | null;
+  flags: IngredientFlagDto[];
+  bestOffer: ProductOfferDto | null;
+}
+
+export interface ProductDetailDto extends ProductCardDto {
+  barcode: string | null;
+  ingredientsText: string | null;
+  offers: ProductOfferDto[];
+  sourceUrls: string[];
+}
+
+export interface FilterPresetDto {
+  slug: string;
+  name: string;
+  description: string;
+  includeFlags: IngredientFlagKey[];
+  excludeFlags: IngredientFlagKey[];
+  minProteinPer100g: number | null;
+  maxCarbsPer100g: number | null;
+}
+
+export const filterPresets: FilterPresetDto[] = [
+  {
+    slug: "no-palm-oil",
+    name: "Без пальмового масла",
+    description: "Исключает продукты, где пальмовое масло или пальмовый жир найдены в составе.",
+    includeFlags: [],
+    excludeFlags: ["contains_palm_oil"],
+    minProteinPer100g: null,
+    maxCarbsPer100g: null,
+  },
+  {
+    slug: "high-protein",
+    name: "Высокий белок",
+    description: "Показывает продукты с белком от 10 г на 100 г.",
+    includeFlags: [],
+    excludeFlags: [],
+    minProteinPer100g: 10,
+    maxCarbsPer100g: null,
+  },
+  {
+    slug: "no-added-sugar",
+    name: "Без добавленного сахара",
+    description: "Исключает продукты, где сахар или сиропы явно найдены в составе.",
+    includeFlags: [],
+    excludeFlags: ["contains_added_sugar"],
+    minProteinPer100g: null,
+    maxCarbsPer100g: null,
+  },
+  {
+    slug: "fitness",
+    name: "Фитнес",
+    description: "Белок от 10 г и без пальмового масла.",
+    includeFlags: [],
+    excludeFlags: ["contains_palm_oil"],
+    minProteinPer100g: 10,
+    maxCarbsPer100g: null,
+  },
+  {
+    slug: "keto",
+    name: "Кето",
+    description: "Без добавленного сахара, низкие углеводы и без пальмового масла.",
+    includeFlags: [],
+    excludeFlags: ["contains_added_sugar", "contains_palm_oil"],
+    minProteinPer100g: null,
+    maxCarbsPer100g: 10,
+  },
+  {
+    slug: "diabetes",
+    name: "Диабет",
+    description: "Без добавленного сахара; продукты с неизвестным составом не проходят строгий фильтр.",
+    includeFlags: [],
+    excludeFlags: ["contains_added_sugar"],
+    minProteinPer100g: null,
+    maxCarbsPer100g: null,
+  },
+];
+
+export const flagLabels: Record<IngredientFlagKey, string> = {
+  contains_palm_oil: "Пальмовое масло",
+  contains_added_sugar: "Добавленный сахар",
+  contains_sweetener: "Подсластители",
+  contains_gluten: "Глютен",
+};

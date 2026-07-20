@@ -1,0 +1,26 @@
+{
+  "name": "smartfood-main",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm --workspace @smartfood/shared run build && npm --workspace @smartfood/ingest run build && npm --workspace @smartfood/api run build && npm --workspace @smartfood/mobile run build && npm --workspace @smartfood/web run build",
+    "test": "npm --workspace @smartfood/shared run test && npm --workspace @smartfood/ingest run test && npm --workspace @smartfood/api run test && npm --workspace @smartfood/mobile run test && npm --workspace @smartfood/web run test",
+    "dev:api": "npm --workspace @smartfood/api run start:dev",
+    "dev:mobile": "npm --workspace @smartfood/mobile run start",
+    "dev:web": "npm --workspace @smartfood/web run dev",
+    "db:generate": "npm --workspace @smartfood/api run prisma:generate",
+    "db:migrate": "npm --workspace @smartfood/api run prisma:migrate",
+    "db:seed": "npm --workspace @smartfood/api run prisma:seed",
+    "ingest:korotko": "npm --workspace @smartfood/ingest run inspect:korotko"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0"
+  }
+}
