@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "SmartFood",
+    "slug": "smartfood",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "ru.smartfood.mvp"
+    },
+    "android": {
+      "package": "ru.smartfood.mvp"
+    },
+    "extra": {
+      "apiUrl": "http://localhost:3000"
+    }
+  }
+}

@@ -1,0 +1,182 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model City {
+  id        String   @id
+  name      String
+  timezone  String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  referenceStores ReferenceStore[]
+  offers          ProductOffer[]
+}
+
+model Retailer {
+  code      String   @id
+  name      String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  referenceStores ReferenceStore[]
+}
+
+model ReferenceStore {
+  id           String   @id @default(cuid())
+  cityId       String
+  retailerCode String
+  storeCode    String
+  storeName    String
+  address      String?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  city     City     @relation(fields: [cityId], references: [id])
+  retailer Retailer @relation(fields: [retailerCode], references: [code])
+
+  @@unique([cityId, retailerCode, storeCode])
+  @@index([cityId])
+  @@index([retailerCode])
+}
+
+model RawProductSnapshot {
+  id                 String   @id @default(cuid())
+  source             String
+  retailerCode       String
+  sourceProductId    String
+  sourceUrl          String?
+  cityId             String
+  referenceStoreCode String?
+  payload            Json
+  fetchedAt          DateTime
+  createdAt          DateTime @default(now())
+
+  @@index([retailerCode, sourceProductId])
+  @@index([cityId])
+  @@index([fetchedAt])
+}
+
+model Product {
+  id           String   @id @default(cuid())
+  canonicalKey String   @unique
+  barcode      String?  @unique
+  name         String
+  brand        String?
+  packageText  String?
+  imageUrls    Json
+  searchText   String   @db.Text
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  sourceLinks ProductSourceLink[]
+  offers      ProductOffer[]
+  nutrition   NutritionFact?
+  ingredients IngredientText?
+  flags       IngredientFlag[]
+
+  @@index([name])
+  @@index([brand])
+}
+
+model ProductSourceLink {
+  id              String   @id @default(cuid())
+  productId       String
+  retailerCode    String
+  sourceProductId String
+  sourceUrl       String?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  product Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@unique([retailerCode, sourceProductId])
+  @@index([productId])
+}
+
+model ProductOffer {
+  id                 String   @id @default(cuid())
+  productId          String
+  cityId             String
+  retailerCode       String
+  retailerName       String
+  referenceStoreCode String?
+  referenceStoreName String?
+  priceValue         Decimal? @db.Decimal(10, 2)
+  priceCurrency      String   @default("RUB")
+  availability       String
+  sourceUrl          String?
+  observedAt         DateTime
+  createdAt          DateTime @default(now())
+  updatedAt          DateTime @updatedAt
+
+  product Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+  city    City    @relation(fields: [cityId], references: [id])
+
+  @@index([productId])
+  @@index([cityId])
+  @@index([retailerCode])
+  @@index([cityId, retailerCode])
+}
+
+model NutritionFact {
+  productId      String   @id
+  proteinPer100g Decimal? @db.Decimal(6, 2)
+  fatPer100g     Decimal? @db.Decimal(6, 2)
+  carbsPer100g   Decimal? @db.Decimal(6, 2)
+  kcalPer100g    Decimal? @db.Decimal(7, 2)
+  confidence     String
+  source         String
+  updatedAt      DateTime @updatedAt
+
+  product Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@index([proteinPer100g])
+  @@index([carbsPer100g])
+  @@index([confidence])
+}
+
+model IngredientText {
+  productId  String   @id
+  rawText    String   @db.Text
+  confidence String
+  source     String
+  updatedAt  DateTime @updatedAt
+
+  product Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@index([confidence])
+}
+
+model IngredientFlag {
+  id           String   @id @default(cuid())
+  productId    String
+  flagKey      String
+  value        Boolean?
+  confidence   String
+  matchedTerms Json
+  reason       String
+  updatedAt    DateTime @updatedAt
+
+  product Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@unique([productId, flagKey])
+  @@index([flagKey, value])
+  @@index([confidence])
+}
+
+model FilterPreset {
+  slug              String   @id
+  name              String
+  description       String
+  includeFlags      Json
+  excludeFlags      Json
+  minProteinPer100g Decimal? @db.Decimal(6, 2)
+  maxCarbsPer100g   Decimal? @db.Decimal(6, 2)
+  updatedAt         DateTime @updatedAt
+}

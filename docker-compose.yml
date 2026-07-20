@@ -1,0 +1,20 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: smartfood-postgres
+    environment:
+      POSTGRES_USER: smartfood
+      POSTGRES_PASSWORD: smartfood
+      POSTGRES_DB: smartfood
+    ports:
+      - "5432:5432"
+    volumes:
+      - smartfood-postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U smartfood -d smartfood"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  smartfood-postgres:
