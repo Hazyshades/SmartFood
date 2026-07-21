@@ -18,12 +18,15 @@ SmartFood is structured as a TypeScript monorepo:
 
 ## Local Start
 
+For the reproducible clean-clone and CI-equivalent walkthrough, see
+[`docs/local-demo.md`](local-demo.md). The command sequence below is for
+running the clients manually after the database has been prepared.
+
 ```powershell
-docker compose up -d
-copy .env.example .env
-npm install
-npm run db:migrate
-npm run db:seed
+npm ci
+Copy-Item apps/api/.env.example apps/api/.env
+docker compose up -d --wait postgres
+npm run demo:prepare
 npm run dev:api
 npm run dev:web
 npm run dev:mobile
@@ -34,11 +37,10 @@ The web app reads `VITE_API_URL` and defaults to `http://localhost:3000`. Vite s
 
 ## Ingestion Scope
 
-Default fixtures live under the repository root (or `SMARTFOOD_DATA_ROOT` when set):
+The initial import includes:
 
 - `pyaterochka/product_result.json` as the first Пятёрочка adapter sample.
 - `Korotko/out` as the Kuper/METRO batch export.
 - Placeholder adapters for Магнит, ВкусВилл, and Дикси behind the same contract.
 
-`kuper/data` is a historical archive only: the app and seed do not read it.
 Camera scanning, OCR, and Честный ЗНАК/Data Matrix are intentionally outside MVP. The schema keeps `barcode` and `/products/by-barcode/:barcode` ready for that later layer.

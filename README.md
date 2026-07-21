@@ -10,7 +10,7 @@ apps/                          # Основные приложения
   web/                         #   Vite + React SPA (порт 5173)
   mobile/                      #   Expo React Native (мобилка)
 packages/                      # Общие пакеты
-  shared/                      #   DTO, схемы Zod, константы, пресеты
+  shared/                      #   DTO, схемы Zod, константы, пресеты, transport/query
   ingest/                      #   Адаптеры магазинов + нормализация
 Korotko/ pyaterochka/ kuper/   # Python-скрейперы и исторические данные
 docker-compose.yml             # PostgreSQL 17
@@ -23,14 +23,22 @@ docker-compose.yml             # PostgreSQL 17
 - `dev:web` — сайт
 - `dev:mobile` — мобильное приложение
 - `db:generate` — генерация Prisma Client
-- `db:migrate` — миграция БД
+- `db:migrate` — миграция БД (`prisma migrate deploy`)
 - `db:seed` — заливка данных (из JSON скрейперов в PostgreSQL)
+
+**Воспроизводимый demo / CI:**
+- `demo:prepare` — build + unit + migrate + seed
+- `demo:verify` — полный vertical slice (включая API и web smoke)
+- `smoke:api` / `smoke:web` / `validate:mobile` — отдельные проверки
+- `test:unit` — реальные unit-тесты workspace (не placeholder)
 
 **Дополнительные:**
 - `build` — сборка всех пакетов (shared → ingest → api → mobile → web)
-- `test` — прогон всех тестов
+- `test` — алиас на `test:unit`
 - `ingest:korotko` — инспекция данных из Korotko-скрейпера
 - `test:foundation` — офлайн-проверка Python и ingest-контракта
+
+Подробный clean-clone сценарий: [docs/local-demo.md](docs/local-demo.md).
 
 ## Корень данных и офлайн-проверка
 
@@ -96,10 +104,23 @@ python -m Korotko.validate_export
 
 ## Как работает
 
-**Сайт (web):** React SPA в одном файле. Слева — сайдбар с фильтрами (город, магазины, пресеты, слайдер белка, поиск). Справа — сетка карточек. По клику — детальное модальное окно. Есть режим превью телефона (`/preview/mobile`).
+**Сайт (web):** Vite + React SPA, собранный из feature-модулей
+(`catalog`, `filters`, `product-detail`, `api`, `shared-ui`); `main.tsx` —
+тонкий composition shell. Слева — сайдбар с фильтрами (город, магазины,
+пресеты, слайдер белка, поиск). Справа — сетка карточек. По клику —
+детальное модальное окно. Есть режим превью телефона (`/preview/mobile`).
 
-**Мобилка (mobile):** Expo React Native. Хедер с кнопкой баркода, поиск, чипсы фильтров, список карточек, нижний sheet с деталями продукта. Те же флаги, нутриенты, цены.
+**Мобилка (mobile):** Expo React Native с теми же feature-границами;
+`App.tsx` только подключает `CatalogueApp`. Хедер с декоративной кнопкой
+баркода, поиск, чипсы фильтров, список карточек, нижний sheet с деталями
+продукта. Те же флаги, нутриенты, цены. Общие query/transport helpers —
+в `@smartfood/shared`.
 
 **API:** NestJS + Prisma. Эндпоинты: `/cities`, `/retailers`, `/filters`, `/products` (с пагинацией/сортировкой/фильтрацией), `/products/:id`, `/products/by-barcode/:barcode`.
 
 **Данные:** Python-скрейперы (Playwright) выгружают JSON → `packages/ingest` читает, нормализует, дерайвит флаги → Prisma seed заливает в PostgreSQL → API отдаёт фронтам.
+
+## Воспроизводимый demo и CI
+
+Проверяемый сценарий clean clone, команды smoke и настройка required CI status
+описаны в [docs/local-demo.md](docs/local-demo.md).

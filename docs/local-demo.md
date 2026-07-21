@@ -1,0 +1,96 @@
+# Воспроизводимый локальный demo
+
+Этот сценарий проверяет существующий путь SmartFood: seed-данные → API → web
+каталог → детализация товара. Он не запускает скрейперы, не требует browser
+profile и не удаляет Docker volume.
+
+## Поддерживаемое окружение
+
+- Node.js `22.22.0` и npm `10.9.4` (см. `.nvmrc` и `package.json`);
+- Docker Compose с PostgreSQL 17;
+- Chromium для browser smoke: `npx playwright install chromium`.
+
+## Быстрый clean-clone сценарий
+
+В PowerShell из корня репозитория:
+
+```powershell
+nvm use
+npm ci
+Copy-Item apps/api/.env.example apps/api/.env
+docker compose up -d --wait postgres
+npx playwright install chromium
+npm run demo:verify
+```
+
+`demo:verify` выполняет build, реальные unit-проверки, `prisma migrate deploy`,
+seed, HTTP smoke API и Chromium smoke собранного web-приложения. Он останавливает
+временные API/Vite процессы при успехе, ошибке и прерывании.
+
+Если база уже подготовлена и нужен только следующий полный прогон, достаточно:
+
+```powershell
+npm run demo:verify
+```
+
+Для поэтапной диагностики доступны:
+
+```powershell
+npm run build
+npm run test:unit
+npm run db:migrate
+npm run db:seed
+npm run demo:prepare
+npm run validate:mobile
+```
+
+`db:migrate` применяет только уже закоммиченные миграции и подходит для CI.
+Создание миграции — отдельная операция разработчика: `npm run db:migrate:dev`.
+
+## Конфигурация приложений
+
+API читает `apps/api/.env`; web и Expo читают свои локальные файлы:
+
+```powershell
+Copy-Item apps/web/.env.example apps/web/.env
+Copy-Item apps/mobile/.env.example apps/mobile/.env
+```
+
+`VITE_API_URL` указывает на API для web. `EXPO_PUBLIC_API_URL` указывает на API
+для Expo: для Android emulator обычно нужен `http://10.0.2.2:3000`, а не
+`localhost`.
+
+По умолчанию `SMARTFOOD_DATA_ROOT` не задаётся: R0-контракт использует данные,
+закоммиченные в текущем clone. Для внешней выгрузки задайте переменную только на
+время команды и передайте директорию с `pyaterochka/` и `Korotko/out`:
+
+```powershell
+$env:SMARTFOOD_DATA_ROOT = 'D:\SmartFood-data'
+npm run demo:prepare
+Remove-Item Env:SMARTFOOD_DATA_ROOT
+```
+
+Не используйте `SMARTFOOD_DATA_ROOT=.`: workspace-команды запускаются из
+подкаталогов и это не является переносимым root.
+
+## Остановка и очистка
+
+Обычная остановка сохраняет локальную БД:
+
+```powershell
+docker compose down
+```
+
+Полная очистка удаляет volume с данными и выполняется только осознанно:
+
+```powershell
+docker compose down --volumes
+```
+
+## CI и защита merge
+
+Workflow `.github/workflows/vertical-slice.yml` публикует job
+`vertical-slice` на pull request и push. После первого успешного запуска
+администратор репозитория должен добавить этот status check в GitHub ruleset
+или branch protection как required; наличие YAML-файла само по себе не блокирует
+merge.

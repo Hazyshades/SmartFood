@@ -1,0 +1,73 @@
+import { Info, X } from "lucide-react";
+import type { ProductDetailDto } from "@smartfood/shared";
+import { NutritionSummary, confidenceText, formatPrice } from "../shared-ui/index.js";
+
+export function ProductDrawer({ product, onClose }: { product: ProductDetailDto; onClose: () => void }) {
+  return (
+    <div className="drawer-backdrop" role="presentation">
+      <aside className="drawer" data-testid="product-detail" role="dialog" aria-modal="true" aria-label={product.name}>
+        <div className="drawer-header">
+          <div>
+            <h2>{product.name}</h2>
+            <p>{[product.brand, product.packageText].filter(Boolean).join(" · ") || "Карточка продукта"}</p>
+          </div>
+          <button className="icon-button" type="button" onClick={onClose} aria-label="Закрыть">
+            <X size={20} />
+          </button>
+        </div>
+
+        <div className="drawer-hero">
+          <div className="drawer-image">
+            {product.imageUrl ? <img src={product.imageUrl} alt="" /> : <span>SF</span>}
+          </div>
+          <div className="drawer-offer-card">
+            <span>Лучшая цена</span>
+            <strong>{formatPrice(product.bestOffer)}</strong>
+            <p>{product.bestOffer?.retailerName ?? "Сеть неизвестна"}</p>
+          </div>
+        </div>
+
+        <section className="drawer-section">
+          <h3>Нутриенты на 100 г</h3>
+          <NutritionSummary nutrition={product.nutrition} large />
+        </section>
+
+        <section className="drawer-section">
+          <h3>Состав</h3>
+          <p>{product.ingredientsText ?? "Состав неизвестен"}</p>
+        </section>
+
+        <section className="drawer-section">
+          <h3>Проверки</h3>
+          <div className="reason-list">
+            {product.flags.map((flag) => (
+              <div key={flag.key} className={`reason-row ${flag.confidence}`}>
+                <Info size={16} />
+                <div>
+                  <strong>{flag.label}</strong>
+                  <p>{flag.reason}</p>
+                </div>
+                <span className={`confidence ${flag.confidence}`}>
+                  {flag.value === true ? "есть" : flag.value === false ? "нет" : "?"} · {confidenceText[flag.confidence]}
+                </span>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section className="drawer-section">
+          <h3>Предложения</h3>
+          <div className="offer-list">
+            {product.offers.map((offer) => (
+              <div key={`${offer.retailerCode}-${offer.observedAt}-${offer.priceValue}`} className="offer-card">
+                <span>{offer.retailerName}</span>
+                <strong>{formatPrice(offer)}</strong>
+                <p>{offer.availability}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+      </aside>
+    </div>
+  );
+}

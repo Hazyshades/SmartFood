@@ -3,19 +3,23 @@ import { z } from "zod";
 export const confidenceStates = ["confirmed", "likely", "unknown", "conflict"] as const;
 export type ConfidenceState = (typeof confidenceStates)[number];
 
-export const ingredientFlagKeys = [
-  "contains_palm_oil",
-  "contains_added_sugar",
-  "contains_sweetener",
-  "contains_gluten",
-] as const;
-export type IngredientFlagKey = (typeof ingredientFlagKeys)[number];
+import {
+  ingredientFlagKeys,
+  retailerCodes,
+  productSortValues,
+  type IngredientFlagKey,
+  type RetailerCode,
+  type ProductSort,
+} from "./codes.js";
 
-export const retailerCodes = ["kuper", "metro", "pyaterochka", "magnit", "vkusvill", "dixy"] as const;
-export type RetailerCode = (typeof retailerCodes)[number];
-
-export const productSortValues = ["relevance", "protein_desc", "price_asc", "name_asc"] as const;
-export type ProductSort = (typeof productSortValues)[number];
+export {
+  ingredientFlagKeys,
+  retailerCodes,
+  productSortValues,
+  type IngredientFlagKey,
+  type RetailerCode,
+  type ProductSort,
+};
 
 export const filterQuerySchema = z.object({
   cityId: z.string().min(1).default("moscow"),
@@ -163,3 +167,6 @@ export const flagLabels: Record<IngredientFlagKey, string> = {
   contains_sweetener: "Подсластители",
   contains_gluten: "Глютен",
 };
+
+export { buildProductQuery, createApiTransport } from "./api/index.js";
+export type { ProductQueryInput, ApiTransport, ApiTransportOptions, FetchLike } from "./api/index.js";
