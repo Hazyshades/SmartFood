@@ -34,10 +34,11 @@ The web app reads `VITE_API_URL` and defaults to `http://localhost:3000`. Vite s
 
 ## Ingestion Scope
 
-The initial import includes:
+Default fixtures live under the repository root (or `SMARTFOOD_DATA_ROOT` when set):
 
-- `5ka_product_result.json` as the first Пятёрочка adapter sample.
+- `pyaterochka/product_result.json` as the first Пятёрочка adapter sample.
 - `Korotko/out` as the Kuper/METRO batch export.
 - Placeholder adapters for Магнит, ВкусВилл, and Дикси behind the same contract.
 
+`kuper/data` is a historical archive only: the app and seed do not read it.
 Camera scanning, OCR, and Честный ЗНАК/Data Matrix are intentionally outside MVP. The schema keeps `barcode` and `/products/by-barcode/:barcode` ready for that later layer.
