@@ -21,3 +21,9 @@ Korotko/supervisor.log
 Korotko/resume/
 logs/
 kuper/progress/
+
+# Extra safety: never commit Chromium/Edge session DBs if dropped into the tree.
+**/Network/Cookies
+**/Network/Cookies-journal
+**/Login Data
+**/Login Data-journal

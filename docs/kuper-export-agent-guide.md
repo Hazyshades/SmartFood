@@ -38,7 +38,7 @@ Kuper может показать anti-bot страницу при headless-за
 ```powershell
 & "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" `
   --remote-debugging-port=9222 `
-  --user-data-dir="$env:LOCALAPPDATA\SmartFood\kuper-edge-profile" `
+  --user-data-dir="$env:LOCALAPPDATA\SmartFood\kuper-edge\browser-profile" `
   https://kuper.ru/
 ```
 
@@ -126,10 +126,11 @@ python -m Korotko.validate_export --strict
 ## Безопасность
 
 Профили браузера не должны находиться в Git. `profiles/` и старые локальные
-profile-папки добавлены в `.gitignore`; новые скрипты по умолчанию используют
-`%LOCALAPPDATA%\SmartFood\kuper-playwright-profile`.
+profile-папки в `.gitignore`; скрипты по умолчанию используют
+`smartfood_paths.default_browser_profile` вне репозитория
+(`%LOCALAPPDATA%\SmartFood\<component>\browser-profile` на Windows).
 
-Ранее отслеживаемые Cookies/Login Data следует считать потенциально
-скомпрометированными: удалить их из удалённой истории отдельно и перелогинить
-учётные записи/отозвать сессии при необходимости. Локальные profile-файлы
-этот рефакторинг не удаляет.
+История Git очищена от browser profiles и локальных logs/resume/progress
+(см. [browser-profiles.md](./browser-profiles.md), issue #7). Ранее
+закоммиченные Cookies/Login Data считайте скомпрометированными: перелогиньтесь
+и отзовите сессии при необходимости.

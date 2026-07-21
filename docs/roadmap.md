@@ -59,7 +59,7 @@ Prisma/PostgreSQL, NestJS API, Vite web и Expo mobile. Сейчас это **э
 
 | Область | Состояние на старте | Следствие для плана |
 | --- | --- | --- |
-| Git | Merge завершён; в объединённой истории всё ещё находятся browser profiles и другие производные артефакты | Провести post-merge аудит и очистить базовую ветку до новых feature changes |
+| Git | Browser profiles/logs удалены из рабочего дерева и из истории (`git filter-repo`, #7) | Держать profiles вне репо; bootstrap — в docs/browser-profiles.md |
 | Данные | Большая выгрузка Korotko/METRO, один sample Пятёрочки; прочие ритейлеры — заглушки | Не обещать кросс-магазинное сравнение до расширения источников |
 | Качество | Состав покрыт заметно лучше БЖУ; данные о цене/наличии устарели | Нужны freshness, дедупликация и правила confidence |
 | Клиенты | Web и mobile уже используют единый API для каталога, фильтров и деталей | Рефакторить до роста экранов, а не переписывать всё сразу |
@@ -70,9 +70,7 @@ Prisma/PostgreSQL, NestJS API, Vite web и Expo mobile. Сейчас это **э
 1. В ingest и тесте ожидается устаревший путь `5ka_product_result.json`, хотя
    файл находится в `pyaterochka/product_result.json`.
 2. `.env.example` содержит абсолютный путь из старой машины.
-3. В merge попадают browser profiles (~74 MiB, 768 файлов): их нужно либо
-   сознательно хранить, либо исключить из Git до merge-коммита; по умолчанию
-   безопаснее не хранить cookies, history и кэш в репозитории.
+3. ~~Browser profiles в merge~~ — закрыто в #7 (ignore + history purge).
 4. Seed пересоздаёт snapshots и offers, поэтому не хранит историю наблюдений и
    может размножать офферы при пересечении категорий.
 5. Часть скрейперных импортов ещё указывает на пути до реорганизации. Это
@@ -369,6 +367,7 @@ OpenSpec baseline готов: root инициализирован, guide в `doc
 (`openspec/changes/archive/2026-07-21-stabilize-ingestion-foundation/`,
 tracking [#9](https://github.com/Hazyshades/SmartFood/issues/9)).
 
-Остаётся R0/#7 (browser profiles в Git history) как отдельная работа.
-Следующий продуктовый шаг после закрытия R0 blockers —
-`make-local-demo-reproducible` / эпик [#2](https://github.com/Hazyshades/SmartFood/issues/2).
+R0/#7 закрыт: profiles вне Git, история очищена, bootstrap описан в
+[browser-profiles.md](./browser-profiles.md). Следующий продуктовый шаг —
+`make-local-demo-reproducible` / эпик [#2](https://github.com/Hazyshades/SmartFood/issues/2);
+параллельно остаётся R0/#8 (нормализация конфигурации и путей).

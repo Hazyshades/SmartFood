@@ -56,6 +56,11 @@ npm run test:foundation
 собирает workspace-зависимость `@smartfood/shared` и запускает Vitest-тесты
 пакета `@smartfood/ingest`.
 
+## Browser profiles
+
+Browser profiles, cookies и локальные logs не хранятся в Git.
+История очищена; локальный bootstrap: [docs/browser-profiles.md](docs/browser-profiles.md).
+
 ## OpenSpec
 
 Крупные изменения ведутся через локальный `openspec/` root.
