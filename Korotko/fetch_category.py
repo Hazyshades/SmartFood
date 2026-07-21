@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import argparse
 import asyncio
-import os
 import re
 import sys
 from datetime import datetime, timezone
@@ -15,6 +14,8 @@ if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from playwright.async_api import async_playwright
+
+from smartfood_paths import default_browser_profile, resolve_data_path, resolve_data_root
 
 from Korotko.browser import (
     ANTIBOT_EXIT_CODE,
@@ -35,7 +36,8 @@ EXTRACTOR_VERSION = PRODUCT_RECORD_VERSION
 
 
 def repo_workspace(value: str) -> Path:
-    return Path(value).resolve() if value.strip() else Path(__file__).resolve().parent.parent
+    """Compatibility wrapper for the historical ``--workspace`` option."""
+    return resolve_data_root(value)
 
 
 def iso_now() -> str:
@@ -55,19 +57,18 @@ def catalog_path_value(path: Path, workspace: Path) -> str:
 
 
 def default_profile_dir() -> str:
-    base = Path(os.environ.get("LOCALAPPDATA", Path.home() / "AppData" / "Local"))
-    return str(base / "SmartFood" / "kuper-playwright-profile")
+    return str(default_browser_profile("kuper"))
 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Kuper: выгрузить одну категорию в Korotko/out.")
-    parser.add_argument("--workspace", default="", help="Корень репозитория.")
+    parser.add_argument("--workspace", default="", help="Корень данных (совместимо с прежним workspace).")
     parser.add_argument("--section-slug", required=True)
     parser.add_argument("--section-name", default="")
     parser.add_argument("--category-slug", required=True)
     parser.add_argument("--category-name", default="")
     parser.add_argument("--catalog", default="Korotko/catalog.json", help="Каталог прогресса.")
-    parser.add_argument("--output", required=True, help="Итоговый JSON относительно workspace.")
+    parser.add_argument("--output", required=True, help="Итоговый JSON относительно корня данных.")
     parser.add_argument(
         "--items-from",
         default="",
@@ -297,9 +298,9 @@ def resolve_status(payload: dict[str, Any], args: argparse.Namespace) -> tuple[s
 
 
 async def run_category(args: argparse.Namespace) -> tuple[str, dict[str, Any]]:
-    workspace = repo_workspace(args.workspace)
-    output_path = (workspace / args.output).resolve() if not Path(args.output).is_absolute() else Path(args.output).resolve()
-    catalog_path = (workspace / args.catalog).resolve() if not Path(args.catalog).is_absolute() else Path(args.catalog).resolve()
+    data_root = repo_workspace(args.workspace)
+    output_path = resolve_data_path(args.output, data_root)
+    catalog_path = resolve_data_path(args.catalog, data_root)
     output_path.parent.mkdir(parents=True, exist_ok=True)
 
     existing_by_url, previous_errors = existing_products(output_path, refresh_all=args.refresh_all)
@@ -310,7 +311,7 @@ async def run_category(args: argparse.Namespace) -> tuple[str, dict[str, Any]]:
         context, _browser, owns_context = await open_browser_context(
             playwright,
             cdp_url=args.cdp_url,
-            profile_dir=Path(args.profile_dir).resolve(),
+            profile_dir=resolve_data_path(args.profile_dir, data_root),
             headed=args.headed,
             browser_channel=args.browser_channel,
         )
@@ -328,7 +329,7 @@ async def run_category(args: argparse.Namespace) -> tuple[str, dict[str, Any]]:
             )
             meta = await read_category_meta(page)
             if args.items_from:
-                seed_path = (workspace / args.items_from).resolve() if not Path(args.items_from).is_absolute() else Path(args.items_from).resolve()
+                seed_path = resolve_data_path(args.items_from, data_root)
                 items = load_items_from_existing(seed_path, args.max_products)
                 listing = ListingResult(items, "historical_seed", 0)
                 print(f"Loaded {len(items)} URL seeds from {seed_path}", flush=True)
@@ -400,7 +401,7 @@ async def run_category(args: argparse.Namespace) -> tuple[str, dict[str, Any]]:
     )
     write_json_atomic(output_path, payload)
     status, error = resolve_status(payload, args)
-    output_rel = catalog_path_value(output_path, workspace)
+    output_rel = catalog_path_value(output_path, data_root)
     update_catalog_row(catalog_path, args, status=status, error=error, output_file=output_rel, quality=payload["quality"])
     print(f"{status.upper()}. {output_rel} products={payload['quality']['products_count']}", flush=True)
     return status, payload
@@ -408,16 +409,18 @@ async def run_category(args: argparse.Namespace) -> tuple[str, dict[str, Any]]:
 
 async def main_async() -> None:
     args = parse_args()
-    workspace = repo_workspace(args.workspace)
-    catalog_path = (workspace / args.catalog).resolve() if not Path(args.catalog).is_absolute() else Path(args.catalog).resolve()
+    data_root = repo_workspace(args.workspace)
+    catalog_path = resolve_data_path(args.catalog, data_root)
+    output_path = resolve_data_path(args.output, data_root)
+    output_rel = catalog_path_value(output_path, data_root)
     try:
         status, _payload = await run_category(args)
     except AntiBotDetectedError as exc:
-        update_catalog_row(catalog_path, args, status="error", error=str(exc), output_file=args.output, quality=None)
+        update_catalog_row(catalog_path, args, status="error", error=str(exc), output_file=output_rel, quality=None)
         print(str(exc), flush=True)
         raise SystemExit(ANTIBOT_EXIT_CODE)
     except Exception as exc:
-        update_catalog_row(catalog_path, args, status="error", error=repr(exc)[:500], output_file=args.output, quality=None)
+        update_catalog_row(catalog_path, args, status="error", error=repr(exc)[:500], output_file=output_rel, quality=None)
         raise
     if status != "done":
         raise SystemExit(3)

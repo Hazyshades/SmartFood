@@ -10,6 +10,16 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 
+if __package__ in (None, ""):
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+from smartfood_paths import (
+    default_browser_profile,
+    find_browser_executable,
+    resolve_data_path,
+    resolve_data_root,
+)
+
 
 ANTIBOT_EXIT = 75
 
@@ -18,12 +28,18 @@ def iso_now() -> str:
 
 
 def repo_root(value: str) -> Path:
-    return Path(value).resolve() if value.strip() else Path(__file__).resolve().parent.parent
+    """Compatibility wrapper for the historical ``--workspace`` option."""
+    return resolve_data_root(value)
+
+
+def source_root() -> Path:
+    """Return the source checkout used to import Korotko child modules."""
+    return Path(__file__).resolve().parent.parent
 
 
 def parse_args() -> tuple[argparse.Namespace, list[str]]:
     parser = argparse.ArgumentParser(description="Повторять Korotko.fetch_all до полностью проверенного каталога.")
-    parser.add_argument("--workspace", default="")
+    parser.add_argument("--workspace", default="", help="Корень данных (совместимо с прежним workspace).")
     parser.add_argument("--runner-module", default="Korotko.fetch_all")
     parser.add_argument("--catalog", default="Korotko/catalog.json")
     parser.add_argument("--out-dir", default="Korotko/out")
@@ -33,8 +49,8 @@ def parse_args() -> tuple[argparse.Namespace, list[str]]:
     parser.add_argument("--stop-when-done", action="store_true")
     parser.add_argument("--log-file", default="Korotko/supervisor.log")
     parser.add_argument("--start-edge", action="store_true", help="Явно запустить Edge с CDP перед первым прогоном.")
-    parser.add_argument("--edge-exe", default=r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe")
-    parser.add_argument("--edge-user-data-dir", default=r"C:\temp\smartfood-kuper-edge-profile")
+    parser.add_argument("--edge-exe", default=None, help="Путь к Edge; иначе SMARTFOOD_EDGE_EXECUTABLE/PATH-поиск.")
+    parser.add_argument("--edge-user-data-dir", default=None, help="Явный профиль Edge; по умолчанию пользовательский runtime-каталог.")
     parser.add_argument("--edge-debug-port", type=int, default=9222)
     parser.add_argument("--edge-start-url", default="https://kuper.ru/")
     parser.add_argument("--health-report", default="Korotko/export-report.json")
@@ -66,15 +82,17 @@ def catalog_complete(path: Path) -> bool:
     )
 
 
-def health_export_ready(workspace: Path, args: argparse.Namespace) -> bool:
-    report_path = (workspace / args.health_report).resolve()
-    out_dir = (workspace / args.out_dir).resolve() if not Path(args.out_dir).is_absolute() else Path(args.out_dir).resolve()
-    catalog_path = (workspace / args.catalog).resolve() if not Path(args.catalog).is_absolute() else Path(args.catalog).resolve()
+def health_export_ready(data_root: Path, args: argparse.Namespace) -> bool:
+    report_path = resolve_data_path(args.health_report, data_root)
+    out_dir = resolve_data_path(args.out_dir, data_root)
+    catalog_path = resolve_data_path(args.catalog, data_root)
     command = [
         sys.executable,
         "-u",
         "-m",
         "Korotko.validate_export",
+        "--workspace",
+        str(data_root),
         "--out-dir",
         str(out_dir),
         "--output",
@@ -83,14 +101,20 @@ def health_export_ready(workspace: Path, args: argparse.Namespace) -> bool:
         str(catalog_path),
         "--strict",
     ]
-    return subprocess.run(command, cwd=str(workspace), check=False).returncode == 0
+    return subprocess.run(command, cwd=str(source_root()), check=False).returncode == 0
 
 
-def start_edge(workspace: Path, args: argparse.Namespace) -> None:
-    executable = Path(args.edge_exe)
+def start_edge(data_root: Path, args: argparse.Namespace) -> None:
+    executable = find_browser_executable(args.edge_exe)
+    if executable is None:
+        raise FileNotFoundError("Edge not found. Pass --edge-exe or set SMARTFOOD_EDGE_EXECUTABLE.")
     if not executable.is_file():
         raise FileNotFoundError(f"Edge not found: {executable}")
-    profile = Path(args.edge_user_data_dir)
+    profile = (
+        resolve_data_path(args.edge_user_data_dir, data_root)
+        if args.edge_user_data_dir
+        else default_browser_profile("kuper-edge")
+    )
     profile.mkdir(parents=True, exist_ok=True)
     subprocess.Popen(
         [
@@ -99,7 +123,7 @@ def start_edge(workspace: Path, args: argparse.Namespace) -> None:
             f"--user-data-dir={profile}",
             args.edge_start_url,
         ],
-        cwd=str(workspace),
+        cwd=str(source_root()),
         stdout=subprocess.DEVNULL,
         stderr=subprocess.DEVNULL,
     )
@@ -107,11 +131,11 @@ def start_edge(workspace: Path, args: argparse.Namespace) -> None:
 
 def main() -> None:
     args, passthrough = parse_args()
-    workspace = repo_root(args.workspace)
-    catalog_path = (workspace / args.catalog).resolve() if not Path(args.catalog).is_absolute() else Path(args.catalog).resolve()
-    log_path = (workspace / args.log_file).resolve()
+    data_root = repo_root(args.workspace)
+    catalog_path = resolve_data_path(args.catalog, data_root)
+    log_path = resolve_data_path(args.log_file, data_root)
     if args.start_edge:
-        start_edge(workspace, args)
+        start_edge(data_root, args)
         time.sleep(2)
 
     runner_args = list(passthrough)
@@ -126,9 +150,9 @@ def main() -> None:
     runs = restarts = 0
     while True:
         runs += 1
-        command = [sys.executable, "-u", "-m", args.runner_module, "--workspace", str(workspace)] + runner_args
+        command = [sys.executable, "-u", "-m", args.runner_module, "--workspace", str(data_root)] + runner_args
         append_log(log_path, f"[{iso_now()}] run={runs} command={' '.join(command)}")
-        code = subprocess.run(command, cwd=str(workspace), check=False).returncode
+        code = subprocess.run(command, cwd=str(source_root()), check=False).returncode
         append_log(log_path, f"[{iso_now()}] run={runs} exit_code={code}")
 
         if code == ANTIBOT_EXIT:
@@ -136,7 +160,7 @@ def main() -> None:
             raise SystemExit(ANTIBOT_EXIT)
 
         if code == 0 and catalog_complete(catalog_path):
-            if health_export_ready(workspace, args):
+            if health_export_ready(data_root, args):
                 print(f"Korotko export is health-ready: {catalog_path}", flush=True)
                 return
             print("Catalog crawl completed, but the export is not health-ready; see the validation report.", flush=True)
