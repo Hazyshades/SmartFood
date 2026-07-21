@@ -318,7 +318,10 @@ R5  Public-beta operations
 
 ## 6. Очередь будущих OpenSpec changes
 
-После R0 крупные работы фиксируются отдельными, проверяемыми changes:
+После R0 крупные работы фиксируются отдельными, проверяемыми changes.
+Краткий процесс: [openspec.md](./openspec.md).
+
+Очередь:
 
 1. `stabilize-ingestion-foundation`
 2. `make-local-demo-reproducible`
@@ -361,7 +364,11 @@ R5  Public-beta operations
 
 ## Ближайший следующий шаг
 
-Инициализировать OpenSpec и создать первый change
-`stabilize-ingestion-foundation`. Первым делом в нём зафиксировать решение по
-browser profiles и затем получить воспроизводимый внутренний demo, а не
-очередной экран.
+OpenSpec baseline готов: root инициализирован, guide в `docs/openspec.md`,
+первый change `stabilize-ingestion-foundation` заархивирован
+(`openspec/changes/archive/2026-07-21-stabilize-ingestion-foundation/`,
+tracking [#9](https://github.com/Hazyshades/SmartFood/issues/9)).
+
+Остаётся R0/#7 (browser profiles в Git history) как отдельная работа.
+Следующий продуктовый шаг после закрытия R0 blockers —
+`make-local-demo-reproducible` / эпик [#2](https://github.com/Hazyshades/SmartFood/issues/2).

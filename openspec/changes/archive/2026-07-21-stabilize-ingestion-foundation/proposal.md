@@ -29,3 +29,10 @@
 - `.env.example`, README и документация запуска.
 - `packages/ingest/` и `apps/api/prisma/seed.ts`, если для контракта потребуется централизованное разрешение пути.
 - GitHub roadmap: реализует функциональную часть R0/#8 и создаёт OpenSpec baseline из #9; очистка исторических browser profiles находится вне scope по решению владельца.
+
+## Tracking
+
+- GitHub Issue: [#9 R0 · Инициализировать OpenSpec и зафиксировать product baseline](https://github.com/Hazyshades/SmartFood/issues/9)
+- Related functional issue: [#8](https://github.com/Hazyshades/SmartFood/issues/8)
+- Parent epic: [#1](https://github.com/Hazyshades/SmartFood/issues/1)
+- Archive path: `openspec/changes/archive/2026-07-21-stabilize-ingestion-foundation/`
