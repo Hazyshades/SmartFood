@@ -63,18 +63,19 @@ Prisma/PostgreSQL, NestJS API, Vite web и Expo mobile. Сейчас это **э
 | Данные | Большая выгрузка Korotko/METRO, один sample Пятёрочки; прочие ритейлеры — заглушки | Не обещать кросс-магазинное сравнение до расширения источников |
 | Качество | Состав покрыт заметно лучше БЖУ; данные о цене/наличии устарели | Нужны freshness, дедупликация и правила confidence |
 | Клиенты | Web и mobile уже используют единый API для каталога, фильтров и деталей | Рефакторить до роста экранов, а не переписывать всё сразу |
-| Операции | Нет подтверждённого чистого запуска, CI и e2e; нет локального OpenSpec root | Сначала сделать pipeline воспроизводимым, затем масштабировать фичи |
+| Операции | OpenSpec root есть; нет подтверждённого чистого CI/e2e запуска | Сначала сделать pipeline воспроизводимым (R1), затем масштабировать фичи |
 
 ### Непосредственно известные блокеры
 
-1. В ingest и тесте ожидается устаревший путь `5ka_product_result.json`, хотя
-   файл находится в `pyaterochka/product_result.json`.
-2. `.env.example` содержит абсолютный путь из старой машины.
+1. ~~Устаревший путь `5ka_product_result.json`~~ — закрыто в #8 / #24:
+   канонический fixture — `pyaterochka/product_result.json`.
+2. ~~`.env.example` с абсолютным путём старой машины~~ — закрыто в #8 / #24:
+   используется `SMARTFOOD_DATA_ROOT` или корень репозитория.
 3. ~~Browser profiles в merge~~ — закрыто в #7 (ignore + history purge).
 4. Seed пересоздаёт snapshots и offers, поэтому не хранит историю наблюдений и
    может размножать офферы при пересечении категорий.
-5. Часть скрейперных импортов ещё указывает на пути до реорганизации. Это
-   нужно подтвердить smoke-проверкой на case-sensitive ОС.
+5. ~~Сломанные scraper imports после реорганизации~~ — закрыто в #8 / #24:
+   `npm run test:foundation` и entrypoint smoke проходят из внешнего CWD.
 
 ## 3. Последовательность вех
 
@@ -321,7 +322,7 @@ R5  Public-beta operations
 
 Очередь:
 
-1. `stabilize-ingestion-foundation`
+1. ~~`stabilize-ingestion-foundation`~~ — заархивирован (R0/#8, #9, PR #24)
 2. `make-local-demo-reproducible`
 3. `preserve-offer-history-and-deduplicate-imports`
 4. `add-pyaterochka-catalog-ingestion`
@@ -367,7 +368,9 @@ OpenSpec baseline готов: root инициализирован, guide в `doc
 (`openspec/changes/archive/2026-07-21-stabilize-ingestion-foundation/`,
 tracking [#9](https://github.com/Hazyshades/SmartFood/issues/9)).
 
-R0/#7 закрыт: profiles вне Git, история очищена, bootstrap описан в
-[browser-profiles.md](./browser-profiles.md). Следующий продуктовый шаг —
-`make-local-demo-reproducible` / эпик [#2](https://github.com/Hazyshades/SmartFood/issues/2);
-параллельно остаётся R0/#8 (нормализация конфигурации и путей).
+R0 закрыт: #7 (profiles), #8 (portable data paths / config), #9 (OpenSpec).
+Bootstrap профилей: [browser-profiles.md](./browser-profiles.md). Data root:
+`SMARTFOOD_DATA_ROOT` или корень репозитория (`pyaterochka/`, `Korotko/out`).
+
+Следующий продуктовый шаг — `make-local-demo-reproducible` / эпик
+[#2](https://github.com/Hazyshades/SmartFood/issues/2).
