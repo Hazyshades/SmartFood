@@ -1,8 +1,17 @@
 import argparse
 import asyncio
 import json
+import sys
 from pathlib import Path
-from typing import Any
+from typing import Any, Sequence
+
+
+if __package__ in (None, ""):
+    repository_path = str(Path(__file__).resolve().parent.parent)
+    if repository_path not in sys.path:
+        sys.path.insert(0, repository_path)
+
+from smartfood_paths import default_browser_profile, resolve_data_path, resolve_data_root
 
 from playwright.async_api import Error as PlaywrightError
 from playwright.async_api import async_playwright
@@ -13,6 +22,7 @@ CATALOG_API_TEMPLATE = (
     "https://5d.5ka.ru/api/catalog/v2/stores/{sap}/products/{plu}"
     "?mode=store&include_restrict=true"
 )
+DEFAULT_OUTPUT = Path("pyaterochka") / "product_result.json"
 
 
 async def wait_until_page_usable(page, timeout_sec: int) -> bool:
@@ -122,7 +132,7 @@ async def wait_for_sap_code(page, timeout_sec: int) -> tuple[str | None, dict[st
     return None, None
 
 
-def parse_args() -> argparse.Namespace:
+def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description=(
             "Fetch product data from 5ka API using real browser context "
@@ -148,15 +158,22 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument(
         "--output",
-        default="5ka_product_result.json",
-        help="Path to output json file.",
+        default=str(DEFAULT_OUTPUT),
+        help="Output JSON path, relative to --data-root when not absolute.",
+    )
+    parser.add_argument(
+        "--data-root",
+        default=None,
+        help=(
+            "Logical data root. Defaults to SMARTFOOD_DATA_ROOT or the repository root."
+        ),
     )
     parser.add_argument(
         "--profile-dir",
-        default=".5ka_browser_profile",
+        default=None,
         help=(
-            "Persistent browser profile directory. Keeps cookies/localStorage "
-            "so selected store can be reused."
+            "Persistent browser profile directory. Defaults to a per-user location "
+            "outside the repository."
         ),
     )
     parser.add_argument(
@@ -200,11 +217,24 @@ def parse_args() -> argparse.Namespace:
         action="store_true",
         help="Do not wait for manual address/store selection in browser.",
     )
-    return parser.parse_args()
+    return parser.parse_args(argv)
+
+
+def resolve_runtime_paths(args: argparse.Namespace) -> tuple[Path, Path]:
+    """Resolve output and profile locations without depending on ``Path.cwd()``."""
+
+    data_root = resolve_data_root(args.data_root)
+    output_path = resolve_data_path(args.output, data_root)
+    if args.profile_dir:
+        profile_path = Path(args.profile_dir).expanduser().resolve()
+    else:
+        profile_path = default_browser_profile("pyaterochka")
+    return output_path, profile_path
 
 
 async def main() -> None:
     args = parse_args()
+    output_path, profile_dir = resolve_runtime_paths(args)
     product_url = PRODUCT_URL_TEMPLATE.format(slug=args.slug, plu=args.plu)
     async with async_playwright() as p:
         browser = None
@@ -216,7 +246,6 @@ async def main() -> None:
                 context = await browser.new_context()
             page = context.pages[0] if context.pages else await context.new_page()
         else:
-            profile_dir = Path(args.profile_dir).resolve()
             profile_dir.mkdir(parents=True, exist_ok=True)
             launch_kwargs: dict[str, Any] = {
                 "user_data_dir": str(profile_dir),
@@ -265,10 +294,11 @@ async def main() -> None:
         result["delivery_panel_store"] = delivery
         result["source_page_url"] = page.url
 
-        with open(args.output, "w", encoding="utf-8") as f:
+        output_path.parent.mkdir(parents=True, exist_ok=True)
+        with output_path.open("w", encoding="utf-8") as f:
             json.dump(result, f, ensure_ascii=False, indent=2)
 
-        print(f"Done. Saved result to: {args.output}")
+        print(f"Done. Saved result to: {output_path}")
         print(f"HTTP status: {result['status']}")
         if not args.cdp_url:
             await context.close()
