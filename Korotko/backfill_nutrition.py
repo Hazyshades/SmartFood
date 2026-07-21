@@ -9,12 +9,15 @@ from pathlib import Path
 if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
+from smartfood_paths import resolve_data_path, resolve_data_root
+
 from Korotko.io_utils import read_json, write_json_atomic
 from Korotko.nutrition import NUTRITION_FIELDS, extract_nutrition
 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Пересчитать только доказанные КБЖУ на 100 г.")
+    parser.add_argument("--workspace", default="", help="Корень данных (совместимо с Korotko entrypoints).")
     parser.add_argument("--out-dir", default="Korotko/out")
     parser.add_argument("--write", action="store_true", help="Применить изменения. По умолчанию только отчёт.")
     parser.add_argument("--dry-run", action="store_true", help="Совместимый псевдоним режима по умолчанию.")
@@ -54,7 +57,8 @@ def refresh_payload_quality(payload: dict, products: list[dict]) -> None:
 
 def main() -> None:
     args = parse_args()
-    root = Path(args.out_dir).resolve()
+    data_root = resolve_data_root(args.workspace)
+    root = resolve_data_path(args.out_dir, data_root)
     files = sorted(root.rglob("*.json"))
     changed_files = changed_products = with_nutrition = total = 0
     for path in files:

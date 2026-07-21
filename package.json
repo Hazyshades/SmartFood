@@ -15,7 +15,8 @@
     "db:generate": "npm --workspace @smartfood/api run prisma:generate",
     "db:migrate": "npm --workspace @smartfood/api run prisma:migrate",
     "db:seed": "npm --workspace @smartfood/api run prisma:seed",
-    "ingest:korotko": "npm --workspace @smartfood/ingest run inspect:korotko"
+    "ingest:korotko": "npm --workspace @smartfood/ingest run inspect:korotko",
+    "test:foundation": "python -m unittest discover -s Korotko/tests -v && npm --workspace @smartfood/shared run build && npm --workspace @smartfood/ingest run test"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",

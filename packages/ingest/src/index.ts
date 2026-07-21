@@ -13,10 +13,29 @@ import { KuperKorotkoAdapter } from "./adapters/kuper-korotko.adapter.js";
 import { PlaceholderRetailerAdapter } from "./adapters/placeholder-retailer.adapter.js";
 import { PyaterochkaSampleAdapter } from "./adapters/pyaterochka-sample.adapter.js";
 
+export interface DefaultSourcePaths {
+  pyaterochkaProductResult: string;
+  korotkoOut: string;
+}
+
+/**
+ * Resolves the fixture locations consumed by the default ingestion adapters.
+ * Keep this alongside the adapters so scraper defaults and ingestion defaults
+ * have one explicit, testable contract.
+ */
+export function getDefaultSourcePaths(dataRoot: string): DefaultSourcePaths {
+  return {
+    pyaterochkaProductResult: join(dataRoot, "pyaterochka", "product_result.json"),
+    korotkoOut: join(dataRoot, "Korotko", "out"),
+  };
+}
+
 export function createDefaultAdapters(dataRoot: string): RetailerAdapter[] {
+  const sourcePaths = getDefaultSourcePaths(dataRoot);
+
   return [
-    new PyaterochkaSampleAdapter(join(dataRoot, "pyaterochka", "product_result.json")),
-    new KuperKorotkoAdapter(join(dataRoot, "Korotko", "out")),
+    new PyaterochkaSampleAdapter(sourcePaths.pyaterochkaProductResult),
+    new KuperKorotkoAdapter(sourcePaths.korotkoOut),
     new PlaceholderRetailerAdapter("magnit", "Магнит"),
     new PlaceholderRetailerAdapter("vkusvill", "ВкусВилл"),
     new PlaceholderRetailerAdapter("dixy", "Дикси"),

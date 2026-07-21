@@ -12,13 +12,16 @@ from typing import Any
 if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
+from smartfood_paths import resolve_data_path, resolve_data_root
+
 from Korotko.io_utils import read_json, write_json_atomic
 from Korotko.nutrition import NUTRITION_FIELDS
 from Korotko.page_extract import PRODUCT_RECORD_VERSION
 
 
 def repo_root(value: str) -> Path:
-    return Path(value).resolve() if value.strip() else Path(__file__).resolve().parent.parent
+    """Compatibility wrapper for the historical ``--workspace`` option."""
+    return resolve_data_root(value)
 
 
 def iso_now() -> str:
@@ -34,7 +37,7 @@ def catalog_path_value(path: Path, workspace: Path) -> str:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Собрать Korotko/catalog.json из перемещённого historical manifest.")
-    parser.add_argument("--workspace", default="", help="Корень репозитория.")
+    parser.add_argument("--workspace", default="", help="Корень данных (совместимо с прежним workspace).")
     parser.add_argument("--manifest", default="kuper/data/section_jobs/manifest.json")
     parser.add_argument("--out-catalog", default="Korotko/catalog.json")
     parser.add_argument("--out-dir", default="Korotko/out", help="Корень текущих результатов.")
@@ -145,10 +148,10 @@ def previous_rows(catalog_path: Path) -> dict[tuple[str, str], dict[str, Any]]:
 
 def main() -> None:
     args = parse_args()
-    workspace = repo_root(args.workspace)
-    manifest_path = (workspace / args.manifest).resolve() if not Path(args.manifest).is_absolute() else Path(args.manifest).resolve()
-    catalog_path = (workspace / args.out_catalog).resolve() if not Path(args.out_catalog).is_absolute() else Path(args.out_catalog).resolve()
-    output_root = (workspace / args.out_dir).resolve() if not Path(args.out_dir).is_absolute() else Path(args.out_dir).resolve()
+    data_root = repo_root(args.workspace)
+    manifest_path = resolve_data_path(args.manifest, data_root)
+    catalog_path = resolve_data_path(args.out_catalog, data_root)
+    output_root = resolve_data_path(args.out_dir, data_root)
     manifest = read_json(manifest_path)
     jobs = manifest.get("jobs") if isinstance(manifest, dict) else None
     if not isinstance(jobs, list):
@@ -161,7 +164,7 @@ def main() -> None:
             continue
         section_slug = str(job.get("section_slug") or "").strip()
         section_name = str(job.get("section_name") or "").strip()
-        categories_path = resolve_historical_path(workspace, str(job.get("categories_file") or ""))
+        categories_path = resolve_historical_path(data_root, str(job.get("categories_file") or ""))
         if not section_slug:
             raise ValueError(f"manifest job has no section_slug: {job!r}")
         if not categories_path or not categories_path.is_file():
@@ -173,14 +176,14 @@ def main() -> None:
             if not isinstance(category, dict) or not category.get("slug"):
                 continue
             slug = str(category["slug"])
-            output_file = (Path(args.out_dir) / section_slug / f"{slug}.json").as_posix()
             output_path = output_root / section_slug / f"{slug}.json"
+            output_file = catalog_path_value(output_path, data_root)
             status, error, quality = inspect_output(output_path)
             old = old_by_key.get((section_slug, slug), {})
             if status == "pending" and old.get("status") == "error":
                 status = "error"
                 error = str(old.get("error") or "Previous export failed")
-            legacy_item = next((path for path in legacy_item_candidates(workspace, job, slug) if path.is_file()), None)
+            legacy_item = next((path for path in legacy_item_candidates(data_root, job, slug) if path.is_file()), None)
             rows.append(
                 {
                     "section_slug": section_slug,
@@ -189,7 +192,7 @@ def main() -> None:
                     "category_name": str(category.get("name") or "").strip(),
                     "category_url": f"https://kuper.ru/categories/{slug}",
                     "output_file": output_file,
-                    "legacy_items_file": catalog_path_value(legacy_item, workspace) if legacy_item else None,
+                    "legacy_items_file": catalog_path_value(legacy_item, data_root) if legacy_item else None,
                     "status": status,
                     "error": error or (old.get("error") if status == "error" else None),
                     "fetched_at": old.get("fetched_at") if status == "done" else None,
@@ -204,7 +207,7 @@ def main() -> None:
         "source": {
             "retailer": "kuper",
             "built_at": iso_now(),
-            "manifest": catalog_path_value(manifest_path, workspace),
+            "manifest": catalog_path_value(manifest_path, data_root),
             "schema_version": 2,
         },
         "summary": {
