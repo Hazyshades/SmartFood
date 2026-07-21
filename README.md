@@ -56,6 +56,13 @@ npm run test:foundation
 собирает workspace-зависимость `@smartfood/shared` и запускает Vitest-тесты
 пакета `@smartfood/ingest`.
 
+## OpenSpec
+
+Крупные изменения ведутся через локальный `openspec/` root.
+Product baseline и очередь changes: [docs/roadmap.md](docs/roadmap.md).
+Краткий workflow (proposal/design/specs/tasks и связь с GitHub Issues):
+[docs/openspec.md](docs/openspec.md).
+
 ## Выгрузка Kuper
 
 Поддерживается один контур: `Korotko/out` → ingest. Историческая папка

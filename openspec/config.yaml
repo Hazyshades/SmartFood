@@ -1,20 +1,31 @@
 schema: spec-driven
 
-# Project context (optional)
-# This is shown to AI when creating artifacts.
-# Add your tech stack, conventions, style guides, domain knowledge, etc.
-# Example:
-#   context: |
-#     Tech stack: TypeScript, React, Node.js
-#     We use conventional commits
-#     Domain: e-commerce platform
+# Shown to AI when creating OpenSpec artifacts.
+context: |
+  SmartFood is a TypeScript monorepo with Python scrapers:
+  - apps/api (NestJS + Prisma), apps/web (Vite/React), apps/mobile (Expo)
+  - packages/shared, packages/ingest
+  - Korotko/, pyaterochka/, kuper/ scrapers
+  Product roadmap: docs/roadmap.md
+  Architecture notes: docs/architecture.md
+  OpenSpec workflow guide: docs/openspec.md
+  Data-root contract: SMARTFOOD_DATA_ROOT or repository root; relative paths only
+  Browser profiles stay outside Git (per-user runtime dirs)
+  Prefer conventional, scoped commits; link GitHub Issues from proposals
+  One OpenSpec change = one outcome; do not mix Git history cleanup with product work
 
-# Per-artifact rules (optional)
-# Add custom rules for specific artifacts.
-# Example:
-#   rules:
-#     proposal:
-#       - Keep proposals under 500 words
-#       - Always include a "Non-goals" section
-#     tasks:
-#       - Break tasks into chunks of max 2 hours
+rules:
+  proposal:
+    - Keep proposals under 500 words
+    - Always include Why, What Changes, Non-goals/Impact
+    - Link the related GitHub Issue (Refs #N / Part of #N)
+    - Point to docs/roadmap.md stage when applicable
+  design:
+    - Record tradeoffs and explicit non-goals
+    - Call out Windows vs case-sensitive path risks when touching scrapers
+  specs:
+    - Requirements must be testable with offline checks when possible
+    - Prefer scenario-style acceptance over vague aspirations
+  tasks:
+    - Break work into verifiable checklist items
+    - Include offline verification commands before merge
