@@ -11,6 +11,8 @@ from typing import Any
 if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
+from smartfood_paths import resolve_data_path, resolve_data_root
+
 from Korotko.io_utils import read_json, write_json_atomic
 from Korotko.nutrition import NUTRITION_FIELDS
 
@@ -20,6 +22,7 @@ PLACEHOLDER_NAMES = {"ничего не нашлось", "товаров не н
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Проверить Korotko/out перед ingest и health-анализом.")
+    parser.add_argument("--workspace", default="", help="Корень данных (совместимо с Korotko entrypoints).")
     parser.add_argument("--out-dir", default="Korotko/out")
     parser.add_argument("--output", default="Korotko/export-report.json")
     parser.add_argument("--catalog", default="Korotko/catalog.json", help="Пустая строка отключает сверку с каталогом.")
@@ -77,7 +80,7 @@ def product_identity_verified(product: dict[str, Any]) -> bool:
     return bool(expected and expected == observed == external_id(product))
 
 
-def catalog_issues(catalog_path: Path, out_root: Path) -> list[dict[str, Any]]:
+def catalog_issues(catalog_path: Path, out_root: Path, data_root: Path) -> list[dict[str, Any]]:
     if not catalog_path.is_file():
         return [{"file": str(catalog_path), "issue": "catalog_missing"}]
     try:
@@ -109,10 +112,12 @@ def catalog_issues(catalog_path: Path, out_root: Path) -> list[dict[str, Any]]:
         if not output_file:
             issues.append({"file": str(catalog_path), "issue": "catalog_output_missing_path"})
             continue
-        declared = Path(output_file)
-        candidates = [declared] if declared.is_absolute() else [Path.cwd() / declared, catalog_path.parent.parent / declared]
-        output_path = next((candidate.resolve() for candidate in candidates if candidate.is_file()), None)
-        if output_path is None:
+        try:
+            output_path = resolve_data_path(output_file, data_root)
+        except ValueError as exc:
+            issues.append({"file": output_file, "issue": "catalog_output_invalid_path", "detail": str(exc)[:300]})
+            continue
+        if not output_path.is_file():
             issues.append({"file": output_file, "issue": "catalog_output_missing"})
             continue
         try:
@@ -149,8 +154,9 @@ def serialise_product(product: dict[str, Any]) -> dict[str, Any]:
 
 def main() -> None:
     args = parse_args()
-    root = Path(args.out_dir).resolve()
-    output_path = Path(args.output).resolve()
+    data_root = resolve_data_root(args.workspace)
+    root = resolve_data_path(args.out_dir, data_root)
+    output_path = resolve_data_path(args.output, data_root)
     files = sorted(root.rglob("*.json")) if root.is_dir() else []
     files_total = valid_files = 0
     observations = 0
@@ -162,7 +168,7 @@ def main() -> None:
     if not files:
         category_issues.append({"file": str(root), "issue": "no_export_files"})
     if args.catalog.strip():
-        category_issues.extend(catalog_issues(Path(args.catalog).resolve(), root))
+        category_issues.extend(catalog_issues(resolve_data_path(args.catalog, data_root), root, data_root))
 
     for path in files:
         files_total += 1

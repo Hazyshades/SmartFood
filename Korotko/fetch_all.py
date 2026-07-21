@@ -8,18 +8,29 @@ import sys
 from pathlib import Path
 from typing import Any
 
+if __package__ in (None, ""):
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+from smartfood_paths import resolve_data_path, resolve_data_root
+
 
 ANTIBOT_EXIT = 75
 PARTIAL_EXIT = 3
 
 
 def repo_root(value: str) -> Path:
-    return Path(value).resolve() if value.strip() else Path(__file__).resolve().parent.parent
+    """Compatibility wrapper for the historical ``--workspace`` option."""
+    return resolve_data_root(value)
+
+
+def source_root() -> Path:
+    """Return the source checkout used to import Korotko child modules."""
+    return Path(__file__).resolve().parent.parent
 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Kuper Korotko: выгрузить категории через один поддерживаемый контур.")
-    parser.add_argument("--workspace", default="", help="Корень репозитория.")
+    parser.add_argument("--workspace", default="", help="Корень данных (совместимо с прежним workspace).")
     parser.add_argument("--catalog", default="Korotko/catalog.json")
     parser.add_argument("--cdp-url", default=None, help="CDP URL уже открытого браузера.")
     parser.add_argument("--profile-dir", default=None, help="Профиль для запуска без CDP (вне репо).")
@@ -55,7 +66,7 @@ def selected_rows(rows: list[dict[str, Any]], args: argparse.Namespace) -> list[
     ]
 
 
-def category_command(workspace: Path, catalog_path: Path, row: dict[str, Any], args: argparse.Namespace) -> list[str]:
+def category_command(data_root: Path, catalog_path: Path, row: dict[str, Any], args: argparse.Namespace) -> list[str]:
     output = str(row["output_file"])
     command = [
         sys.executable,
@@ -63,7 +74,7 @@ def category_command(workspace: Path, catalog_path: Path, row: dict[str, Any], a
         "-m",
         "Korotko.fetch_category",
         "--workspace",
-        str(workspace),
+        str(data_root),
         "--section-slug",
         str(row["section_slug"]),
         "--section-name",
@@ -116,8 +127,8 @@ def category_command(workspace: Path, catalog_path: Path, row: dict[str, Any], a
 
 def main() -> None:
     args = parse_args()
-    workspace = repo_root(args.workspace)
-    catalog_path = (workspace / args.catalog).resolve() if not Path(args.catalog).is_absolute() else Path(args.catalog).resolve()
+    data_root = repo_root(args.workspace)
+    catalog_path = resolve_data_path(args.catalog, data_root)
     if not catalog_path.is_file():
         raise SystemExit(f"Catalog not found: {catalog_path}. Run: python -m Korotko.build_catalog")
     import json
@@ -131,9 +142,9 @@ def main() -> None:
 
     partial_count = 0
     for index, row in enumerate(queue, start=1):
-        command = category_command(workspace, catalog_path, row, args)
+        command = category_command(data_root, catalog_path, row, args)
         print(f"\n=== [{index}/{len(queue)}] {row.get('section_slug')}/{row.get('category_slug')} ===", flush=True)
-        code = subprocess.run(command, cwd=str(workspace), check=False).returncode
+        code = subprocess.run(command, cwd=str(source_root()), check=False).returncode
         if code == ANTIBOT_EXIT:
             print("Stopped on anti-bot so a later run can resume safely.", flush=True)
             raise SystemExit(ANTIBOT_EXIT)

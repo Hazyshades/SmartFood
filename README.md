@@ -30,6 +30,31 @@ docker-compose.yml             # PostgreSQL 17
 - `build` — сборка всех пакетов (shared → ingest → api → mobile → web)
 - `test` — прогон всех тестов
 - `ingest:korotko` — инспекция данных из Korotko-скрейпера
+- `test:foundation` — офлайн-проверка Python и ingest-контракта
+
+## Корень данных и офлайн-проверка
+
+По умолчанию ingest использует корень репозитория как `dataRoot` и читает
+`pyaterochka/product_result.json` и `Korotko/out`. Поэтому после обычного
+клонирования дополнительная настройка пути не нужна.
+
+Если fixtures расположены вне репозитория, задайте `SMARTFOOD_DATA_ROOT` как
+каталог, внутри которого находятся папки `pyaterochka/` и `Korotko/`:
+
+```powershell
+$env:SMARTFOOD_DATA_ROOT = "D:\data\smartfood"
+npm run ingest:korotko
+```
+
+Для проверки основы ingestion без браузера, сети или базы данных запустите:
+
+```powershell
+npm run test:foundation
+```
+
+Команда последовательно запускает существующие Python unit-тесты Korotko,
+собирает workspace-зависимость `@smartfood/shared` и запускает Vitest-тесты
+пакета `@smartfood/ingest`.
 
 ## Выгрузка Kuper
 
