@@ -328,7 +328,7 @@ R5  Public-beta operations
    `preserve-offer-history-and-freshness` (#13 partial)
 4. ~~`add-pyaterochka-catalog-ingestion`~~ (#14)
 5. ~~Остаток `#13`: quality gates + honest confidence (+ data-health)~~ — `ingestion-quality-gates-and-data-health`
-6. Versioned `/v1` + SQL pagination/search (#15)
+6. ~~Versioned `/v1` + SQL pagination/search (#15)~~ — `version-catalogue-api-sql-search`
 7. `ship-web-mobile-catalog-beta`
 8. `introduce-barcode-lookup`
 9. `prepare-public-beta-operations`
@@ -382,3 +382,6 @@ Bootstrap профилей: [browser-profiles.md](./browser-profiles.md). Data r
 
 Следующий продуктовый шаг внутри R2 после #14 — [#15](https://github.com/Hazyshades/SmartFood/issues/15)
 `/v1` + SQL search/pagination.
+
+
+В R2 по [#15](https://github.com/Hazyshades/SmartFood/issues/15) добавлены `/v1` contract, SQL pagination/search и runtime-validated shared client.

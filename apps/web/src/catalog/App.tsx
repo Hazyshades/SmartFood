@@ -37,7 +37,7 @@ export function App({ embedded = false }: { embedded?: boolean }) {
   const [filtersOpen, setFiltersOpen] = useState(false);
 
   useEffect(() => {
-    Promise.all([api<CityDto[]>("/cities"), api<FiltersResponse>("/filters")])
+    Promise.all([api.cities(), api.filters()])
       .then(([cityList, filterList]) => {
         setCities(cityList);
         setFilters(filterList);
@@ -46,7 +46,7 @@ export function App({ embedded = false }: { embedded?: boolean }) {
   }, []);
 
   useEffect(() => {
-    api<RetailerDto[]>(`/retailers?cityId=${encodeURIComponent(cityId)}`)
+    api.retailers(cityId)
       .then(setRetailers)
       .catch((err: Error) => setError(err.message));
   }, [cityId]);
@@ -73,7 +73,7 @@ export function App({ embedded = false }: { embedded?: boolean }) {
   const loadProducts = useCallback(() => {
     setLoading(true);
     setError(null);
-    api<{ items: ProductCardDto[]; total: number }>(`/products?${queryString}`)
+    api.products(queryString)
       .then((response) => {
         setProducts(response.items);
         setTotal(response.total);
@@ -88,7 +88,7 @@ export function App({ embedded = false }: { embedded?: boolean }) {
 
   const openDetail = async (id: string) => {
     setError(null);
-    setDetail(await api<ProductDetailDto>(`/products/${id}`));
+    setDetail(await api.product(id));
   };
 
   const activeFilters = useMemo<ActiveFilter[]>(() => {

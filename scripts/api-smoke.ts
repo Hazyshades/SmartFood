@@ -29,7 +29,7 @@ export interface ApiSmokeResult {
  * product from the catalogue instead of relying on a generated CUID or time.
  */
 export async function verifySeededApi(apiUrl: string): Promise<ApiSmokeResult> {
-  const cities = await getJson(endpointUrl(apiUrl, "cities"), "cities");
+  const cities = await getJson(endpointUrl(apiUrl, "v1/cities"), "cities");
   const cityList = expectArray(cities.body, "GET /cities response");
   const moscow = expectObject(
     cityList.find((city) => isObject(city) && city.id === "moscow"),
@@ -39,7 +39,7 @@ export async function verifySeededApi(apiUrl: string): Promise<ApiSmokeResult> {
   expectString(moscow, "timezone", "the seeded moscow city");
   console.log("✓ /cities includes moscow");
 
-  const filters = await getJson(endpointUrl(apiUrl, "filters"), "filters");
+  const filters = await getJson(endpointUrl(apiUrl, "v1/filters"), "filters");
   const filtersBody = expectObject(filters.body, "GET /filters response");
   const flags = expectArray(filtersBody.flags, "GET /filters response.flags");
   const presets = expectArray(filtersBody.presets, "GET /filters response.presets");
@@ -47,7 +47,7 @@ export async function verifySeededApi(apiUrl: string): Promise<ApiSmokeResult> {
   expect(presets.length > 0, "GET /filters must return at least one preset.");
   console.log("✓ /filters returns flags and presets");
 
-  const retailers = await getJson(endpointUrl(apiUrl, "retailers?cityId=moscow"), "retailers");
+  const retailers = await getJson(endpointUrl(apiUrl, "v1/retailers?cityId=moscow"), "retailers");
   const retailerList = expectArray(retailers.body, "GET /retailers response");
   const retailerWithData = expectObject(
     retailerList.find((retailer) => isObject(retailer) && retailer.hasData === true),
@@ -57,7 +57,7 @@ export async function verifySeededApi(apiUrl: string): Promise<ApiSmokeResult> {
   expectString(retailerWithData, "name", "a retailer with data");
   console.log("✓ /retailers reports seeded data");
 
-  const products = await getJson(endpointUrl(apiUrl, "products?cityId=moscow&pageSize=1"), "products");
+  const products = await getJson(endpointUrl(apiUrl, "v1/products?cityId=moscow&pageSize=1"), "products");
   const productsBody = expectObject(products.body, "GET /products response");
   const productList = expectArray(productsBody.items, "GET /products response.items");
   expect(productList.length > 0, "GET /products must return at least one seeded catalogue item.");
@@ -66,14 +66,14 @@ export async function verifySeededApi(apiUrl: string): Promise<ApiSmokeResult> {
   const productName = expectString(product, "name", "the first GET /products item");
   console.log("✓ /products returns a seeded catalogue item");
 
-  const detail = await getJson(endpointUrl(apiUrl, `products/${encodeURIComponent(productId)}`), "product detail");
+  const detail = await getJson(endpointUrl(apiUrl, `v1/products/${encodeURIComponent(productId)}`), "product detail");
   const detailBody = expectObject(detail.body, "GET /products/:id response");
   expect(detailBody.id === productId, "GET /products/:id must return the requested product.");
   expectString(detailBody, "name", "GET /products/:id response");
   expectArray(detailBody.offers, "GET /products/:id response.offers");
   console.log("✓ /products/:id returns the discovered product detail");
 
-  const barcode = await requestJson(endpointUrl(apiUrl, `products/by-barcode/${missingBarcode}`));
+  const barcode = await requestJson(endpointUrl(apiUrl, `v1/products/by-barcode/${missingBarcode}`));
   expectStatus(barcode, 404, "GET /products/by-barcode/:barcode");
   const barcodeBody = expectObject(barcode.body, "the missing barcode response");
   const message = expectString(barcodeBody, "message", "the missing barcode response");
@@ -88,7 +88,7 @@ async function runApiSmoke(): Promise<void> {
   const configuredApiUrl = process.env.SMOKE_API_URL;
   if (configuredApiUrl) {
     const apiUrl = normalizeHttpUrl(configuredApiUrl, "SMOKE_API_URL");
-    await waitForHttpOk(endpointUrl(apiUrl, "cities"), "SmartFood API");
+    await waitForHttpOk(endpointUrl(apiUrl, "v1/cities"), "SmartFood API");
     const result = await verifySeededApi(apiUrl);
     console.log(`API smoke passed against ${result.apiUrl}.`);
     return;
@@ -105,7 +105,7 @@ async function runApiSmoke(): Promise<void> {
     registry.start(process.execPath, [resolve(workspaceRoot, "apps", "api", "dist", "main.js")], "SmartFood API", {
       env: { ...process.env, PORT: String(apiPort) },
     });
-    await waitForHttpOk(endpointUrl(apiUrl, "cities"), "SmartFood API");
+    await waitForHttpOk(endpointUrl(apiUrl, "v1/cities"), "SmartFood API");
     const result = await verifySeededApi(apiUrl);
     console.log(`API smoke passed against ${result.apiUrl}.`);
   } finally {

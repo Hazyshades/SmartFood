@@ -50,8 +50,8 @@ export function CatalogueApp() {
 
   useEffect(() => {
     Promise.all([
-      api<CityDto[]>("/cities"),
-      api<FiltersResponse>("/filters"),
+      api.cities(),
+      api.filters(),
     ])
       .then(([cityList, filterList]) => {
         setCities(cityList);
@@ -61,7 +61,7 @@ export function CatalogueApp() {
   }, []);
 
   useEffect(() => {
-    api<RetailerDto[]>(`/retailers?cityId=${encodeURIComponent(cityId)}`)
+    api.retailers(cityId)
       .then(setRetailers)
       .catch((err: Error) => setError(err.message));
   }, [cityId]);
@@ -84,7 +84,7 @@ export function CatalogueApp() {
   const loadProducts = useCallback(() => {
     setLoading(true);
     setError(null);
-    api<{ items: ProductCardDto[]; total: number }>(`/products?${queryString}`)
+    api.products(queryString)
       .then((response) => {
         setProducts(response.items);
         setTotal(response.total);
@@ -100,7 +100,7 @@ export function CatalogueApp() {
   const openDetail = async (id: string) => {
     setError(null);
     setNav((current) => openProductDetail(current, id));
-    const product = await api<ProductDetailDto>(`/products/${id}`);
+    const product = await api.product(id);
     setDetail(product);
   };
 

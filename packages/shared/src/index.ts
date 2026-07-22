@@ -296,5 +296,24 @@ export const flagLabels: Record<IngredientFlagKey, string> = {
   contains_gluten: "Глютен",
 };
 
-export { buildProductQuery, createApiTransport } from "./api/index.js";
-export type { ProductQueryInput, ApiTransport, ApiTransportOptions, FetchLike } from "./api/index.js";
+export {
+  buildProductQuery,
+  createApiTransport,
+  createCatalogueClient,
+  withV1Base,
+  CatalogueResponseValidationError,
+  cityDtoSchema,
+  retailerDtoSchema,
+  productCardDtoSchema,
+  productDetailDtoSchema,
+  productsListDtoSchema,
+  filtersResponseSchema,
+} from "./api/index.js";
+export type {
+  ProductQueryInput,
+  ApiTransport,
+  ApiTransportOptions,
+  FetchLike,
+  CatalogueClient,
+  ProductsListDto,
+} from "./api/index.js";
