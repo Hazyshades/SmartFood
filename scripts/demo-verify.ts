@@ -52,7 +52,7 @@ async function verifyDemo(): Promise<void> {
     registry.start(process.execPath, [resolve(workspaceRoot, "apps", "api", "dist", "main.js")], "SmartFood API", {
       env: { ...smokeEnvironment, PORT: String(apiPort) },
     });
-    await waitForHttpOk(endpointUrl(apiUrl, "cities"), "SmartFood API");
+    await waitForHttpOk(endpointUrl(apiUrl, "v1/cities"), "SmartFood API");
     await registry.run(npmExecutable, ["run", "smoke:api"], "API smoke", { env: smokeEnvironment });
 
     // Rebuild after the smoke API is available so Vite embeds this dedicated

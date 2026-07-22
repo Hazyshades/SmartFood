@@ -119,7 +119,7 @@ merge.
 После `demo:prepare` / `ingest:catalog` можно проверить сводку доверия к данным:
 
 ```powershell
-Invoke-RestMethod http://localhost:3000/data-health?cityId=moscow | ConvertTo-Json -Depth 6
+Invoke-RestMethod http://localhost:3000 (API routes under `/v1`)/data-health?cityId=moscow | ConvertTo-Json -Depth 6
 ```
 
 Ответ включает freshness mix, coverage состава/БЖУ по ритейлеру и последние `IngestionRun` с `qualityGateStatus`.

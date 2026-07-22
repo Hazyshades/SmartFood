@@ -20,7 +20,7 @@ SmartFood is structured as a TypeScript monorepo:
 6. API filters products only when data is trusted enough: `confirmed` or `likely`.
 7. Mobile/web render product cards with flags, reasons, confidence, and offer freshness timestamps.
 
-Operators can inspect catalogue trust via `GET /data-health?cityId=moscow` (freshness mix, coverage, latest ingestion gates).
+Public HTTP routes are served under `/v1` (e.g. `GET /v1/products`, `GET /v1/data-health?cityId=moscow`). Catalogue list filtering/sort/pagination runs in PostgreSQL; web/mobile use a shared runtime-validated `/v1` client.
 
 ## Local Start
 
@@ -50,4 +50,4 @@ The initial import includes:
 - Placeholder adapters for Магнит, ВкусВилл, and Дикси behind the same contract.
 - **BREAKING:** default ingest no longer reads `pyaterochka/product_result.json`; that file remains a single-PLU debug artifact from `fetch_product.py`.
 
-Camera scanning, OCR, and Честный ЗНАК/Data Matrix are intentionally outside MVP. The schema keeps `barcode` and `/products/by-barcode/:barcode` ready for that later layer.
+Camera scanning, OCR, and Честный ЗНАК/Data Matrix are intentionally outside MVP. The schema keeps `barcode` and `/v1/products/by-barcode/:barcode` ready for that later layer.

@@ -65,7 +65,7 @@ export async function ingestCatalog(
         offersUpserted,
         snapshotsCreated,
         qualityGateStatus: quality.qualityGateStatus,
-        qualityReport: quality.qualityReport as Prisma.InputJsonValue,
+        qualityReport: quality.qualityReport as unknown as Prisma.InputJsonValue,
         errorMessage: null,
       },
     });

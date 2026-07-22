@@ -39,18 +39,52 @@ export class ProductsService {
       const and = Array.isArray(where.AND) ? where.AND : where.AND ? [where.AND] : [];
       where.AND = [...and, { id: { in: ids } }];
     }
+
+    const skip = (query.page - 1) * query.pageSize;
+    const total = await this.prisma.product.count({ where });
+    if (total === 0) {
+      return { items: [], page: query.page, pageSize: query.pageSize, total: 0 };
+    }
+
+    if (query.sort === "relevance" && query.q) {
+      const rankedIds = await this.searchProductIds(query.q);
+      const matched = await this.prisma.product.findMany({ where, select: { id: true } });
+      const matchedSet = new Set(matched.map((row) => row.id));
+      const orderedIds = rankedIds.filter((id) => matchedSet.has(id));
+      const pageIds = orderedIds.slice(skip, skip + query.pageSize);
+      return {
+        items: await this.loadCardsByIds(pageIds, query.cityId),
+        page: query.page,
+        pageSize: query.pageSize,
+        total: orderedIds.length,
+      };
+    }
+
+    if (query.sort === "price_asc") {
+      const matched = await this.prisma.product.findMany({ where, select: { id: true } });
+      const matchedIds = matched.map((row) => row.id);
+      if (!matchedIds.length) {
+        return { items: [], page: query.page, pageSize: query.pageSize, total: 0 };
+      }
+      const pageIds = await this.orderIdsByMinOfferPrice(matchedIds, query.cityId, skip, query.pageSize);
+      return {
+        items: await this.loadCardsByIds(pageIds, query.cityId),
+        page: query.page,
+        pageSize: query.pageSize,
+        total,
+      };
+    }
+
     const products = await this.prisma.product.findMany({
       where,
       include: this.includeForCity(query.cityId),
+      orderBy: this.buildOrderBy(query),
+      skip,
+      take: query.pageSize,
     });
 
-    const sorted = this.sortProducts(products, query.sort);
-    const total = sorted.length;
-    const start = (query.page - 1) * query.pageSize;
-    const pageItems = sorted.slice(start, start + query.pageSize);
-
     return {
-      items: pageItems.map((product) => this.toCard(product, query.cityId)),
+      items: products.map((product) => this.toCard(product, query.cityId)),
       page: query.page,
       pageSize: query.pageSize,
       total,
@@ -173,18 +207,50 @@ export class ProductsService {
     };
   }
 
-  private sortProducts(products: ProductWithRelations[], sort: ParsedProductsQuery["sort"]): ProductWithRelations[] {
-    const copy = [...products];
-    if (sort === "protein_desc") {
-      return copy.sort((a, b) => toNumber(b.nutrition?.proteinPer100g) - toNumber(a.nutrition?.proteinPer100g));
+  private buildOrderBy(query: ParsedProductsQuery): Prisma.ProductOrderByWithRelationInput[] {
+    if (query.sort === "protein_desc") {
+      return [{ nutrition: { proteinPer100g: "desc" } }, { name: "asc" }];
     }
-    if (sort === "price_asc") {
-      return copy.sort((a, b) => bestPrice(a.offers) - bestPrice(b.offers));
+    if (query.sort === "name_asc") {
+      return [{ name: "asc" }];
     }
-    if (sort === "name_asc") {
-      return copy.sort((a, b) => a.name.localeCompare(b.name, "ru"));
+    // relevance without q: stable name order. price_asc uses SQL helper instead.
+    return [{ name: "asc" }];
+  }
+
+  private async orderIdsByMinOfferPrice(ids: string[], cityId: string, skip: number, take: number): Promise<string[]> {
+    if (!ids.length) {
+      return [];
     }
-    return copy;
+    const rows = await this.prisma.$queryRaw<Array<{ id: string }>>`
+      SELECT p.id
+      FROM "Product" p
+      LEFT JOIN (
+        SELECT "productId", MIN("priceValue") AS min_price
+        FROM "ProductOffer"
+        WHERE "cityId" = ${cityId}
+        GROUP BY "productId"
+      ) prices ON prices."productId" = p.id
+      WHERE p.id IN (${Prisma.join(ids)})
+      ORDER BY prices.min_price ASC NULLS LAST, p.name ASC
+      LIMIT ${take} OFFSET ${skip}
+    `;
+    return rows.map((row) => row.id);
+  }
+
+  private async loadCardsByIds(ids: string[], cityId: string): Promise<ProductCardDto[]> {
+    if (!ids.length) {
+      return [];
+    }
+    const unordered = await this.prisma.product.findMany({
+      where: { id: { in: ids } },
+      include: this.includeForCity(cityId),
+    });
+    const byId = new Map(unordered.map((product) => [product.id, product]));
+    return ids
+      .map((id) => byId.get(id))
+      .filter((product): product is ProductWithRelations => Boolean(product))
+      .map((product) => this.toCard(product, cityId));
   }
 
   private toCard(product: ProductWithRelations, cityId?: string): ProductCardDto {
@@ -262,11 +328,4 @@ function toNullableNumber(value: Prisma.Decimal | null | undefined): number | nu
   return value === null || value === undefined ? null : value.toNumber();
 }
 
-function toNumber(value: Prisma.Decimal | null | undefined): number {
-  return toNullableNumber(value) ?? Number.NEGATIVE_INFINITY;
-}
 
-function bestPrice(offers: ProductOffer[]): number {
-  const prices = offers.map((offer) => toNullableNumber(offer.priceValue)).filter((x): x is number => x !== null);
-  return prices.length ? Math.min(...prices) : Number.POSITIVE_INFINITY;
-}
