@@ -6,6 +6,43 @@ export type ConfidenceState = (typeof confidenceStates)[number];
 export const freshnessStates = ["fresh", "stale", "unknown"] as const;
 export type FreshnessState = (typeof freshnessStates)[number];
 
+export const qualityGateStatuses = ["pass", "warn", "fail"] as const;
+export type QualityGateStatus = (typeof qualityGateStatuses)[number];
+
+export const DEFAULT_INGEST_INGREDIENTS_COVERAGE_WARN = 0.5;
+export const DEFAULT_INGEST_NUTRITION_COVERAGE_WARN = 0.3;
+export const NUTRITION_CONFLICT_EPSILON = 0.05;
+
+export function hasCompleteMacroSet(input: {
+  proteinPer100g: number | null | undefined;
+  fatPer100g: number | null | undefined;
+  carbsPer100g: number | null | undefined;
+}): boolean {
+  return input.proteinPer100g != null && input.fatPer100g != null && input.carbsPer100g != null;
+}
+
+export function hasAnyMacro(input: {
+  proteinPer100g: number | null | undefined;
+  fatPer100g: number | null | undefined;
+  carbsPer100g: number | null | undefined;
+  kcalPer100g?: number | null | undefined;
+}): boolean {
+  return [input.proteinPer100g, input.fatPer100g, input.carbsPer100g, input.kcalPer100g].some((value) => value != null);
+}
+
+/** Structured extractions may be confirmed only with a complete protein/fat/carbs set. */
+export function resolveStructuredNutritionConfidence(input: {
+  proteinPer100g: number | null | undefined;
+  fatPer100g: number | null | undefined;
+  carbsPer100g: number | null | undefined;
+  kcalPer100g?: number | null | undefined;
+}): ConfidenceState {
+  if (!hasAnyMacro(input)) {
+    return "unknown";
+  }
+  return hasCompleteMacroSet(input) ? "confirmed" : "likely";
+}
+
 /** Default offer freshness SLO window used by API/demo unless overridden. */
 export const DEFAULT_OFFER_FRESHNESS_MAX_AGE_HOURS = 72;
 
@@ -122,6 +159,67 @@ export interface ProductDetailDto extends ProductCardDto {
   ingredientsText: string | null;
   offers: ProductOfferDto[];
   sourceUrls: string[];
+}
+
+export interface IngestionQualityReportDto {
+  productCount: number;
+  offerCount: number;
+  snapshotCount: number;
+  uniqueCanonicalKeys: number;
+  duplicateCanonicalKeys: number;
+  ingredientsCoverage: number;
+  nutritionCoverage: number;
+  completeNutritionCoverage: number;
+  confirmedNutritionCoverage: number;
+  thresholds: {
+    ingredientsCoverageWarn: number;
+    nutritionCoverageWarn: number;
+  };
+  reasons: string[];
+}
+
+export interface DataHealthRetailerDto {
+  retailerCode: RetailerCode;
+  retailerName: string;
+  offerCount: number;
+  freshOfferCount: number;
+  staleOfferCount: number;
+  unknownFreshnessCount: number;
+  ingredientsCoverage: number;
+  nutritionCoverage: number;
+  confirmedNutritionCoverage: number;
+}
+
+export interface DataHealthRunDto {
+  id: string;
+  status: string;
+  trigger: string;
+  cityId: string;
+  startedAt: string;
+  finishedAt: string | null;
+  productsUpserted: number;
+  offersUpserted: number;
+  snapshotsCreated: number;
+  qualityGateStatus: QualityGateStatus | null;
+  qualityReport: IngestionQualityReportDto | null;
+  errorMessage: string | null;
+}
+
+export interface DataHealthReportDto {
+  cityId: string;
+  generatedAt: string;
+  freshnessMaxAgeHours: number;
+  overall: {
+    offerCount: number;
+    freshOfferCount: number;
+    staleOfferCount: number;
+    unknownFreshnessCount: number;
+    ingredientsCoverage: number;
+    nutritionCoverage: number;
+    confirmedNutritionCoverage: number;
+  };
+  retailers: DataHealthRetailerDto[];
+  latestRuns: DataHealthRunDto[];
 }
 
 export interface FilterPresetDto {

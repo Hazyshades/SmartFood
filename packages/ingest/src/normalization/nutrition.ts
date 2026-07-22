@@ -1,4 +1,10 @@
-import type { ConfidenceState } from "@smartfood/shared";
+import {
+  NUTRITION_CONFLICT_EPSILON,
+  hasAnyMacro,
+  hasCompleteMacroSet,
+  resolveStructuredNutritionConfidence,
+  type ConfidenceState,
+} from "@smartfood/shared";
 import type { NormalizedNutritionInput } from "../types.js";
 import { normalizeForSearch, parseDecimal } from "./text.js";
 
@@ -37,7 +43,7 @@ export function nutritionFrom5kaNutrients(nutrients: unknown, source = "5ka.nutr
     }
   }
 
-  result.confidence = hasAnyNutrition(result) ? "confirmed" : "unknown";
+  result.confidence = resolveStructuredNutritionConfidence(result);
   return result;
 }
 
@@ -52,30 +58,64 @@ export function nutritionFromRussianText(text: string | null | undefined, source
   result.fatPer100g = readMacro(normalized, ["жиры", "жиров", "fat"]);
   result.carbsPer100g = readMacro(normalized, ["углеводы", "углеводов", "carbs", "carbohydrates"]);
   result.kcalPer100g = readKcal(normalized);
-  result.confidence = hasAnyNutrition(result) ? "likely" : "unknown";
+  // Text extraction is never confirmed, even with a complete macro set.
+  result.confidence = hasAnyMacro(result) ? "likely" : "unknown";
   return result;
 }
 
 export function mergeNutrition(primary: NormalizedNutritionInput, fallback: NormalizedNutritionInput): NormalizedNutritionInput {
-  const confidence: ConfidenceState =
-    primary.confidence === "confirmed" || fallback.confidence === "confirmed"
-      ? "confirmed"
-      : hasAnyNutrition(primary) || hasAnyNutrition(fallback)
-        ? "likely"
-        : "unknown";
+  if (hasMacroConflict(primary, fallback)) {
+    return {
+      proteinPer100g: primary.proteinPer100g ?? fallback.proteinPer100g,
+      fatPer100g: primary.fatPer100g ?? fallback.fatPer100g,
+      carbsPer100g: primary.carbsPer100g ?? fallback.carbsPer100g,
+      kcalPer100g: primary.kcalPer100g ?? fallback.kcalPer100g,
+      confidence: "conflict",
+      source: primary.confidence !== "unknown" ? primary.source : fallback.source,
+    };
+  }
 
-  return {
+  const merged = {
     proteinPer100g: primary.proteinPer100g ?? fallback.proteinPer100g,
     fatPer100g: primary.fatPer100g ?? fallback.fatPer100g,
     carbsPer100g: primary.carbsPer100g ?? fallback.carbsPer100g,
     kcalPer100g: primary.kcalPer100g ?? fallback.kcalPer100g,
+  };
+
+  let confidence: ConfidenceState = "unknown";
+  if (primary.confidence === "conflict" || fallback.confidence === "conflict") {
+    confidence = "conflict";
+  } else if (!hasAnyMacro(merged)) {
+    confidence = "unknown";
+  } else if (
+    hasCompleteMacroSet(merged) &&
+    (primary.confidence === "confirmed" || fallback.confidence === "confirmed")
+  ) {
+    confidence = "confirmed";
+  } else {
+    confidence = "likely";
+  }
+
+  return {
+    ...merged,
     confidence,
     source: primary.confidence !== "unknown" ? primary.source : fallback.source,
   };
 }
 
-function hasAnyNutrition(value: NormalizedNutritionInput): boolean {
-  return [value.proteinPer100g, value.fatPer100g, value.carbsPer100g, value.kcalPer100g].some((x) => x !== null);
+function hasMacroConflict(primary: NormalizedNutritionInput, fallback: NormalizedNutritionInput): boolean {
+  const pairs: Array<[number | null, number | null]> = [
+    [primary.proteinPer100g, fallback.proteinPer100g],
+    [primary.fatPer100g, fallback.fatPer100g],
+    [primary.carbsPer100g, fallback.carbsPer100g],
+    [primary.kcalPer100g, fallback.kcalPer100g],
+  ];
+  return pairs.some(([left, right]) => {
+    if (left == null || right == null) {
+      return false;
+    }
+    return Math.abs(left - right) > NUTRITION_CONFLICT_EPSILON;
+  });
 }
 
 function readMacro(text: string, labels: string[]): number | null {

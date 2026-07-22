@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { deriveIngredientFlags } from "../normalization/ingredients.js";
-import { nutritionFrom5kaNutrients, nutritionFromRussianText } from "../normalization/nutrition.js";
+import { mergeNutrition, nutritionFrom5kaNutrients, nutritionFromRussianText } from "../normalization/nutrition.js";
 import { buildNormalizedProduct } from "../normalization/product.js";
 import type { RawProductSnapshotInput } from "../types.js";
 
@@ -59,6 +59,34 @@ describe("nutrition normalization", () => {
     expect(nutrition.proteinPer100g).toBe(12.6);
     expect(nutrition.carbsPer100g).toBe(68);
     expect(nutrition.confidence).toBe("likely");
+  });
+
+  it("does not confirm partial 5ka macros", () => {
+    const nutrition = nutritionFrom5kaNutrients([{ value: "3.0", text: "белки" }]);
+    expect(nutrition.proteinPer100g).toBe(3);
+    expect(nutrition.confidence).toBe("likely");
+  });
+
+  it("marks conflicting merges as conflict", () => {
+    const merged = mergeNutrition(
+      {
+        proteinPer100g: 3,
+        fatPer100g: 2,
+        carbsPer100g: 4,
+        kcalPer100g: 50,
+        confidence: "confirmed",
+        source: "a",
+      },
+      {
+        proteinPer100g: 9,
+        fatPer100g: 2,
+        carbsPer100g: 4,
+        kcalPer100g: 50,
+        confidence: "confirmed",
+        source: "b",
+      },
+    );
+    expect(merged.confidence).toBe("conflict");
   });
 });
 

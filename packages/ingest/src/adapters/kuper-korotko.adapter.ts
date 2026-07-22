@@ -1,6 +1,6 @@
 import { readdir, readFile } from "node:fs/promises";
 import { join } from "node:path";
-import type { RetailerCode } from "@smartfood/shared";
+import { hasAnyMacro, resolveStructuredNutritionConfidence, type RetailerCode } from "@smartfood/shared";
 import type {
   CityContext,
   NormalizedNutritionInput,
@@ -285,12 +285,21 @@ function normalizeKorotkoNutrition(
   if (!isTrustedNutrition(nutrition, source)) {
     return undefined;
   }
-  const result: NormalizedNutritionInput = {
+  const macros = {
     proteinPer100g: readNutritionNumber(nutrition.protein_g, 100),
     fatPer100g: readNutritionNumber(nutrition.fat_g, 100),
     carbsPer100g: readNutritionNumber(nutrition.carb_g, 100),
     kcalPer100g: readNutritionNumber(nutrition.kcal_per_100g, 1200),
-    confidence: nutrition.confidence === "confirmed" ? "confirmed" : "likely",
+  };
+  const structuredConfidence = nutrition.confidence === "confirmed" ? "confirmed" : "likely";
+  const result: NormalizedNutritionInput = {
+    ...macros,
+    confidence:
+      structuredConfidence === "confirmed"
+        ? resolveStructuredNutritionConfidence(macros)
+        : hasAnyMacro(macros)
+          ? "likely"
+          : "unknown",
     source: "korotko.v2.nutrition",
   };
   return [result.proteinPer100g, result.fatPer100g, result.carbsPer100g, result.kcalPer100g].some((value) => value !== null)

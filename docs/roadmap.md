@@ -330,7 +330,7 @@ R5  Public-beta operations
    `idempotent-production-ingestion` (#12); история+freshness — в
    `preserve-offer-history-and-freshness` (#13 partial)
 4. `add-pyaterochka-catalog-ingestion` (#14)
-5. Остаток `#13`: quality gates + honest confidence (+ data-health)
+5. ~~Остаток `#13`: quality gates + honest confidence (+ data-health)~~ — `ingestion-quality-gates-and-data-health`
 6. Versioned `/v1` + SQL pagination/search (#15)
 7. `ship-web-mobile-catalog-beta`
 8. `introduce-barcode-lookup`
@@ -377,6 +377,8 @@ R0 и R1 закрыты. В R2 уже влиты:
 Bootstrap профилей: [browser-profiles.md](./browser-profiles.md). Data root:
 `SMARTFOOD_DATA_ROOT` или корень репозитория (`pyaterochka/`, `Korotko/out`).
 
-Следующий продуктовый шаг внутри R2 — остаток [#13](https://github.com/Hazyshades/SmartFood/issues/13)
-(quality gates + honest confidence), затем [#14](https://github.com/Hazyshades/SmartFood/issues/14)
-Пятёрочка и [#15](https://github.com/Hazyshades/SmartFood/issues/15) `/v1` + SQL search/pagination.
+В R2 по [#13](https://github.com/Hazyshades/SmartFood/issues/13) закрыты history/freshness и
+остаток (quality gates + honest confidence + `GET /data-health`).
+
+Следующий продуктовый шаг внутри R2 — [#14](https://github.com/Hazyshades/SmartFood/issues/14)
+Пятёрочка, затем [#15](https://github.com/Hazyshades/SmartFood/issues/15) `/v1` + SQL search/pagination.

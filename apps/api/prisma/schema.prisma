@@ -48,19 +48,21 @@ model ReferenceStore {
 }
 
 model IngestionRun {
-  id               String    @id @default(cuid())
-  startedAt        DateTime  @default(now())
-  finishedAt       DateTime?
-  status           String
-  trigger          String
-  dataRoot         String
-  cityId           String
-  productsUpserted Int       @default(0)
-  offersUpserted   Int       @default(0)
-  snapshotsCreated Int       @default(0)
-  errorMessage     String?
-  createdAt        DateTime  @default(now())
-  updatedAt        DateTime  @updatedAt
+  id                String    @id @default(cuid())
+  startedAt         DateTime  @default(now())
+  finishedAt        DateTime?
+  status            String
+  trigger           String
+  dataRoot          String
+  cityId            String
+  productsUpserted  Int       @default(0)
+  offersUpserted    Int       @default(0)
+  snapshotsCreated  Int       @default(0)
+  qualityGateStatus String?
+  qualityReport     Json?
+  errorMessage      String?
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
 
   city              City                @relation(fields: [cityId], references: [id])
   snapshots         RawProductSnapshot[]
@@ -70,6 +72,7 @@ model IngestionRun {
   @@index([cityId])
   @@index([status])
   @@index([startedAt])
+  @@index([qualityGateStatus])
 }
 
 model RawProductSnapshot {

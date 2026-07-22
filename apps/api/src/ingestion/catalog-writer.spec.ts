@@ -255,6 +255,9 @@ describe("ingestCatalog", () => {
     expect(fake.state.offers.size).toBe(1);
     expect(fake.state.snapshots).toHaveLength(2);
     expect(fake.state.observations).toHaveLength(2);
+    expect(first.qualityGateStatus).toBe("pass");
+    expect(second.qualityGateStatus).toBe("pass");
+    expect(fake.state.observations).toHaveLength(2);
 
     const offer = [...fake.state.offers.values()][0];
     expect(Number(offer.priceValue)).toBe(120);
