@@ -14,9 +14,10 @@ model City {
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
 
-  referenceStores ReferenceStore[]
-  offers          ProductOffer[]
-  ingestionRuns   IngestionRun[]
+  referenceStores  ReferenceStore[]
+  offers           ProductOffer[]
+  offerObservations OfferObservation[]
+  ingestionRuns    IngestionRun[]
 }
 
 model Retailer {
@@ -61,9 +62,10 @@ model IngestionRun {
   createdAt        DateTime  @default(now())
   updatedAt        DateTime  @updatedAt
 
-  city      City                @relation(fields: [cityId], references: [id])
-  snapshots RawProductSnapshot[]
-  offers    ProductOffer[]
+  city              City                @relation(fields: [cityId], references: [id])
+  snapshots         RawProductSnapshot[]
+  offers            ProductOffer[]
+  offerObservations OfferObservation[]
 
   @@index([cityId])
   @@index([status])
@@ -103,11 +105,12 @@ model Product {
   createdAt    DateTime @default(now())
   updatedAt    DateTime @updatedAt
 
-  sourceLinks ProductSourceLink[]
-  offers      ProductOffer[]
-  nutrition   NutritionFact?
-  ingredients IngredientText?
-  flags       IngredientFlag[]
+  sourceLinks       ProductSourceLink[]
+  offers            ProductOffer[]
+  offerObservations OfferObservation[]
+  nutrition         NutritionFact?
+  ingredients       IngredientText?
+  flags             IngredientFlag[]
 
   @@index([name])
   @@index([brand])
@@ -154,6 +157,33 @@ model ProductOffer {
   @@index([cityId])
   @@index([retailerCode])
   @@index([cityId, retailerCode])
+  @@index([ingestionRunId])
+}
+
+model OfferObservation {
+  id                 String   @id @default(cuid())
+  productId          String
+  cityId             String
+  retailerCode       String
+  retailerName       String
+  referenceStoreCode String?
+  referenceStoreName String?
+  priceValue         Decimal? @db.Decimal(10, 2)
+  priceCurrency      String   @default("RUB")
+  availability       String
+  sourceUrl          String?
+  observedAt         DateTime
+  createdAt          DateTime @default(now())
+  ingestionRunId     String?
+
+  product      Product       @relation(fields: [productId], references: [id], onDelete: Cascade)
+  city         City          @relation(fields: [cityId], references: [id])
+  ingestionRun IngestionRun? @relation(fields: [ingestionRunId], references: [id], onDelete: SetNull)
+
+  @@index([productId, cityId, retailerCode, observedAt])
+  @@index([cityId])
+  @@index([retailerCode])
+  @@index([observedAt])
   @@index([ingestionRunId])
 }
 

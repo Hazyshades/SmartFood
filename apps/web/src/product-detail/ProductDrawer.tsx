@@ -1,6 +1,6 @@
 import { Info, X } from "lucide-react";
 import type { ProductDetailDto } from "@smartfood/shared";
-import { NutritionSummary, confidenceText, formatPrice } from "../shared-ui/index.js";
+import { NutritionSummary, confidenceText, formatOfferFreshness, formatPrice } from "../shared-ui/index.js";
 
 export function ProductDrawer({ product, onClose }: { product: ProductDetailDto; onClose: () => void }) {
   return (
@@ -24,6 +24,7 @@ export function ProductDrawer({ product, onClose }: { product: ProductDetailDto;
             <span>Лучшая цена</span>
             <strong>{formatPrice(product.bestOffer)}</strong>
             <p>{product.bestOffer?.retailerName ?? "Сеть неизвестна"}</p>
+            <p className={`freshness ${product.bestOffer?.freshness ?? "unknown"}`}>{formatOfferFreshness(product.bestOffer)}</p>
           </div>
         </div>
 
@@ -63,6 +64,7 @@ export function ProductDrawer({ product, onClose }: { product: ProductDetailDto;
                 <span>{offer.retailerName}</span>
                 <strong>{formatPrice(offer)}</strong>
                 <p>{offer.availability}</p>
+                <p className={`freshness ${offer.freshness}`}>{formatOfferFreshness(offer)}</p>
               </div>
             ))}
           </div>

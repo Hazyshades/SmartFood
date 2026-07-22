@@ -15,9 +15,10 @@ SmartFood is structured as a TypeScript monorepo:
 3. `apps/api` persists catalogue data through a shared idempotent writer:
    - `npm run db:seed` upserts reference data, then calls the writer;
    - `npm run ingest:catalog` re-imports fixtures/`SMARTFOOD_DATA_ROOT` without wiping offers/snapshots.
-4. Each import creates an `IngestionRun` and upserts the current `ProductOffer` by `(productId, cityId, retailerCode)`.
-5. API filters products only when data is trusted enough: `confirmed` or `likely`.
-6. Mobile/web render product cards with flags, reasons, and confidence.
+4. Each import creates an `IngestionRun`, upserts the current `ProductOffer` by `(productId, cityId, retailerCode)`, and appends an `OfferObservation` price/availability history row.
+5. API offer DTOs include derived `freshness` (`fresh`/`stale`/`unknown`) from `observedAt` and `OFFER_FRESHNESS_MAX_AGE_HOURS` (default 72h).
+6. API filters products only when data is trusted enough: `confirmed` or `likely`.
+7. Mobile/web render product cards with flags, reasons, confidence, and offer freshness timestamps.
 
 ## Local Start
 

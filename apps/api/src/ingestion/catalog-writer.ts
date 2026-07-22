@@ -184,6 +184,23 @@ async function upsertNormalizedProduct(
     },
   });
 
+  await prisma.offerObservation.create({
+    data: {
+      productId: product.id,
+      cityId: item.offer.cityId,
+      retailerCode: item.offer.retailerCode,
+      retailerName: item.offer.retailerName,
+      referenceStoreCode: item.offer.referenceStoreCode,
+      referenceStoreName: item.offer.referenceStoreName,
+      priceValue: decimalOrNull(item.offer.priceValue),
+      priceCurrency: item.offer.priceCurrency,
+      availability: item.offer.availability,
+      sourceUrl: item.offer.sourceUrl,
+      observedAt: item.offer.observedAt,
+      ingestionRunId,
+    },
+  });
+
   await prisma.nutritionFact.upsert({
     where: { productId: product.id },
     create: {

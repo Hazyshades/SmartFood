@@ -16,6 +16,7 @@ function createFakePrisma() {
     sourceLinks: new Map<string, any>(),
     snapshots: [] as any[],
     offers: new Map<OfferKey, any>(),
+    observations: [] as any[],
     nutrition: new Map<string, any>(),
     ingredients: new Map<string, any>(),
     flags: new Map<string, any[]>(),
@@ -99,6 +100,16 @@ function createFakePrisma() {
       }),
       deleteMany: vi.fn(async () => {
         throw new Error("table-wide offer delete must not be used");
+      }),
+    },
+    offerObservation: {
+      create: vi.fn(async ({ data }: any) => {
+        const created = { id: nextId("obs"), ...data };
+        state.observations.push(created);
+        return created;
+      }),
+      deleteMany: vi.fn(async () => {
+        throw new Error("table-wide observation delete must not be used");
       }),
     },
     nutritionFact: {
@@ -243,13 +254,17 @@ describe("ingestCatalog", () => {
     expect(fake.state.productsByCanonical.size).toBe(1);
     expect(fake.state.offers.size).toBe(1);
     expect(fake.state.snapshots).toHaveLength(2);
+    expect(fake.state.observations).toHaveLength(2);
 
     const offer = [...fake.state.offers.values()][0];
     expect(Number(offer.priceValue)).toBe(120);
     expect(offer.ingestionRunId).toBe(second.runId);
     expect(fake.state.snapshots.map((snap) => snap.ingestionRunId)).toEqual([first.runId, second.runId]);
+    expect(fake.state.observations.map((row) => Number(row.priceValue))).toEqual([99.5, 120]);
+    expect(fake.state.observations.map((row) => row.ingestionRunId)).toEqual([first.runId, second.runId]);
     expect(fake.prisma.rawProductSnapshot.deleteMany).not.toHaveBeenCalled();
     expect(fake.prisma.productOffer.deleteMany).not.toHaveBeenCalled();
+    expect(fake.prisma.offerObservation.deleteMany).not.toHaveBeenCalled();
   });
 
   it("marks the ingestion run failed and keeps provenance when persistence throws", async () => {

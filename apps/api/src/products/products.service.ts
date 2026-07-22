@@ -9,7 +9,7 @@ import type {
   ProductOfferDto,
   RetailerCode,
 } from "@smartfood/shared";
-import { flagLabels } from "@smartfood/shared";
+import { DEFAULT_OFFER_FRESHNESS_MAX_AGE_HOURS, flagLabels, resolveOfferFreshness } from "@smartfood/shared";
 import { PrismaService } from "../prisma/prisma.service.js";
 import type { parseProductsQuery } from "./query.js";
 
@@ -241,7 +241,17 @@ function toOfferDto(offer: ProductOffer): ProductOfferDto {
     availability: offer.availability,
     sourceUrl: offer.sourceUrl,
     observedAt: offer.observedAt.toISOString(),
+    freshness: resolveOfferFreshness(offer.observedAt, { maxAgeHours: offerFreshnessMaxAgeHours() }),
   };
+}
+
+function offerFreshnessMaxAgeHours(): number {
+  const raw = process.env.OFFER_FRESHNESS_MAX_AGE_HOURS;
+  if (!raw) {
+    return DEFAULT_OFFER_FRESHNESS_MAX_AGE_HOURS;
+  }
+  const parsed = Number(raw);
+  return Number.isFinite(parsed) && parsed >= 0 ? parsed : DEFAULT_OFFER_FRESHNESS_MAX_AGE_HOURS;
 }
 
 function readImageUrls(value: Prisma.JsonValue): string[] {

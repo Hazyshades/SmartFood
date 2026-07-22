@@ -1031,3 +1031,22 @@ h1 {
     min-width: 42px;
   }
 }
+
+
+.freshness {
+  margin: 0.35rem 0 0;
+  font-size: 0.85rem;
+  color: #5b6472;
+}
+
+.freshness.fresh {
+  color: #1f7a4c;
+}
+
+.freshness.stale {
+  color: #9a6700;
+}
+
+.freshness.unknown {
+  color: #6b7280;
+}
