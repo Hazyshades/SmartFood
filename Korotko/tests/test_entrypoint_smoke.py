@@ -11,6 +11,7 @@ from pathlib import Path
 REPOSITORY_ROOT = Path(__file__).resolve().parents[2]
 DIRECT_ENTRYPOINTS = (
     "pyaterochka/fetch_product.py",
+    "pyaterochka/fetch_catalog.py",
     "Korotko/fetch_category.py",
     "Korotko/fetch_all.py",
     "Korotko/build_catalog.py",

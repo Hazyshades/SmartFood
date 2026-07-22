@@ -7,6 +7,12 @@ from pathlib import Path
 from unittest.mock import patch
 
 from pyaterochka.fetch_product import DEFAULT_OUTPUT, parse_args, resolve_runtime_paths
+from pyaterochka.fetch_catalog import (
+    CHECKPOINT_FILE_NAME,
+    DEFAULT_OUTPUT_DIR as CATALOG_DEFAULT_OUTPUT_DIR,
+    parse_args as parse_catalog_args,
+    resolve_runtime_paths as resolve_catalog_runtime_paths,
+)
 from smartfood_paths import (
     DATA_ROOT_ENV,
     EDGE_EXECUTABLE_ENV,
@@ -110,6 +116,34 @@ class PyaterochkaPathTests(unittest.TestCase):
 
             self.assertEqual(output_path, data_root.resolve() / "experiments" / "product.json")
             self.assertEqual(profile_path, profile.resolve())
+
+
+
+class PyaterochkaCatalogPathTests(unittest.TestCase):
+    def test_default_catalog_output_and_checkpoint_use_portable_roots(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            data_root = Path(temp_dir) / "data"
+            local_app_data = Path(temp_dir) / "local-app-data"
+            with patch.dict(
+                os.environ,
+                {
+                    DATA_ROOT_ENV: str(data_root),
+                    "LOCALAPPDATA": str(local_app_data),
+                },
+            ):
+                args = parse_catalog_args(["--sap-code", "35XY"])
+                output_dir, _profile_path, checkpoint_path = resolve_catalog_runtime_paths(args)
+
+            self.assertEqual(output_dir, data_root.resolve() / CATALOG_DEFAULT_OUTPUT_DIR)
+            self.assertEqual(
+                checkpoint_path,
+                local_app_data.resolve() / "SmartFood" / "pyaterochka" / CHECKPOINT_FILE_NAME,
+            )
+            with self.assertRaises(ValueError):
+                checkpoint_path.relative_to(repository_root())
+
+    def test_catalog_default_output_is_out_directory(self) -> None:
+        self.assertEqual(CATALOG_DEFAULT_OUTPUT_DIR, Path("pyaterochka") / "out")
 
 
 if __name__ == "__main__":

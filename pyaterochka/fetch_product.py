@@ -135,8 +135,8 @@ async def wait_for_sap_code(page, timeout_sec: int) -> tuple[str | None, dict[st
 def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description=(
-            "Fetch product data from 5ka API using real browser context "
-            "with optional manual anti-bot pass."
+            "Fetch a single 5ka product (debug utility). "
+            "Canonical multi-product ingest input is pyaterochka/out from fetch_catalog.py."
         )
     )
     parser.add_argument("--plu", required=True, help="Product PLU, e.g. 3403476")
@@ -159,7 +159,10 @@ def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
     parser.add_argument(
         "--output",
         default=str(DEFAULT_OUTPUT),
-        help="Output JSON path, relative to --data-root when not absolute.",
+        help=(
+            "Output JSON path, relative to --data-root when not absolute. "
+            "This single-file artifact is not the default ingest source; use fetch_catalog.py / pyaterochka/out."
+        ),
     )
     parser.add_argument(
         "--data-root",

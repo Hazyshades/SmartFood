@@ -3,6 +3,7 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
 import { KuperKorotkoAdapter } from "../adapters/kuper-korotko.adapter.js";
+import { PyaterochkaCatalogAdapter } from "../adapters/pyaterochka-catalog.adapter.js";
 import { PyaterochkaSampleAdapter } from "../adapters/pyaterochka-sample.adapter.js";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -15,17 +16,41 @@ const city = {
 };
 
 describe("retailer adapters", () => {
-  it("parses the 5ka sample with structured nutrients", async () => {
+  it("parses the 5ka catalog export with multiple products and store context", async () => {
+    const outDir = resolve(repoRoot, "pyaterochka", "out");
+    expect(existsSync(outDir)).toBe(true);
+    const adapter = new PyaterochkaCatalogAdapter(outDir);
+    const catalog = await adapter.fetchCatalog(city);
+    expect(catalog.length).toBeGreaterThanOrEqual(5);
+    expect(new Set(catalog.map((item) => item.sourceProductId)).size).toBe(catalog.length);
+    expect(catalog.some((item) => item.sourceProductId === "3403476")).toBe(true);
+
+    const butter = catalog.find((item) => item.sourceProductId === "3403476")!;
+    const memberships = (butter.payload as { categoryMemberships?: unknown[] }).categoryMemberships ?? [];
+    expect(memberships.length).toBeGreaterThanOrEqual(2);
+
+    const raw = adapter.mapToRawSnapshot(butter.payload, city);
+    const product = adapter.extractNormalizedFields(raw);
+    expect(product.name).toContain("Масло");
+    expect(product.ingredientsText).toContain("сливки");
+    expect(product.nutrition.fatPer100g).toBe(72.5);
+    expect(product.offer.retailerCode).toBe("pyaterochka");
+    expect(product.offer.referenceStoreCode).toBe("35XY");
+    expect(product.offer.observedAt.toISOString()).toBe("2026-07-22T06:00:00.000Z");
+
+    const unavailable = catalog
+      .map((item) => adapter.extractNormalizedFields(adapter.mapToRawSnapshot(item.payload, city)))
+      .find((item) => item.sourceProductId === "3403502");
+    expect(unavailable?.offer.availability).toBe("unavailable");
+  });
+
+  it("still parses the legacy 5ka sample utility file", async () => {
     const sample = resolve(repoRoot, "pyaterochka", "product_result.json");
     expect(existsSync(sample)).toBe(true);
     const adapter = new PyaterochkaSampleAdapter(sample);
     const catalog = await adapter.fetchCatalog(city);
     expect(catalog).toHaveLength(1);
-    const raw = adapter.mapToRawSnapshot(catalog[0].payload, city);
-    const product = adapter.extractNormalizedFields(raw);
-    expect(product.name).toContain("Масло");
-    expect(product.ingredientsText).toContain("сливки");
-    expect(product.nutrition.fatPer100g).toBe(72.5);
+    const product = adapter.extractNormalizedFields(adapter.mapToRawSnapshot(catalog[0].payload, city));
     expect(product.offer.retailerCode).toBe("pyaterochka");
   });
 

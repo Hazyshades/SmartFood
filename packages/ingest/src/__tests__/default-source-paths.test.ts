@@ -3,11 +3,11 @@ import { describe, expect, it } from "vitest";
 import { getDefaultSourcePaths } from "../index.js";
 
 describe("default ingestion source paths", () => {
-  it("keeps the Pyaterochka and Korotko fixture contract under one data root", () => {
+  it("keeps the Pyaterochka catalog and Korotko fixture contract under one data root", () => {
     const dataRoot = join("external", "smartfood-data");
 
     expect(getDefaultSourcePaths(dataRoot)).toEqual({
-      pyaterochkaProductResult: join(dataRoot, "pyaterochka", "product_result.json"),
+      pyaterochkaOut: join(dataRoot, "pyaterochka", "out"),
       korotkoOut: join(dataRoot, "Korotko", "out"),
     });
   });

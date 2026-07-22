@@ -1,0 +1,195 @@
+{
+  "source": "5ka-catalog-export",
+  "fetched_at": "2026-07-22T06:05:00.000Z",
+  "sap_code": "35XY",
+  "category": {
+    "id": "cat_bakery",
+    "name": "Бакалея",
+    "slug": "bakaleja"
+  },
+  "products": [
+    {
+      "status": 200,
+      "ok": true,
+      "url": "https://5d.5ka.ru/api/catalog/v2/stores/35XY/products/3403476?mode=store&include_restrict=true",
+      "payload": {
+        "plu": 3403476,
+        "name": "Масло сладкосливочное Красная цена Крестьянское 72.5% БЗМЖ 180г",
+        "image_links": {
+          "normal": [
+            "https://cdn.example/5ka/3403476.jpg"
+          ],
+          "small": []
+        },
+        "prices": [
+          {
+            "value": "129.99",
+            "placement_type": "regular_primary"
+          }
+        ],
+        "property_clarification": "180 г",
+        "description": "Описание: Масло сладкосливочное Красная цена Крестьянское 72.5% БЗМЖ 180г",
+        "nutrients": [
+          {
+            "value": "72.5",
+            "text": "жиры",
+            "name": "жиры"
+          },
+          {
+            "value": "0.5",
+            "text": "белки",
+            "name": "белки"
+          },
+          {
+            "value": "0.8",
+            "text": "углеводы",
+            "name": "углеводы"
+          },
+          {
+            "value": "650",
+            "text": "ккал",
+            "name": "ккал"
+          }
+        ],
+        "attributes": [
+          {
+            "name": "Бренд",
+            "value": "Красная цена",
+            "uom": null
+          },
+          {
+            "name": "Вес",
+            "value": "180 г",
+            "uom": null
+          }
+        ],
+        "ingredients": "высокожирные пастеризованные сливки",
+        "is_available": true
+      },
+      "sap_code": "35XY",
+      "source_page_url": "https://5ka.ru/product/item--3403476/"
+    },
+    {
+      "status": 200,
+      "ok": true,
+      "url": "https://5d.5ka.ru/api/catalog/v2/stores/35XY/products/4101001?mode=store&include_restrict=true",
+      "payload": {
+        "plu": 4101001,
+        "name": "Макароны спагетти 400г",
+        "image_links": {
+          "normal": [
+            "https://cdn.example/5ka/4101001.jpg"
+          ],
+          "small": []
+        },
+        "prices": [
+          {
+            "value": "59.90",
+            "placement_type": "regular_primary"
+          }
+        ],
+        "property_clarification": "400 г",
+        "description": "Описание: Макароны спагетти 400г",
+        "nutrients": [
+          {
+            "value": "1.5",
+            "text": "жиры",
+            "name": "жиры"
+          },
+          {
+            "value": "0.5",
+            "text": "белки",
+            "name": "белки"
+          },
+          {
+            "value": "0.8",
+            "text": "углеводы",
+            "name": "углеводы"
+          },
+          {
+            "value": "650",
+            "text": "ккал",
+            "name": "ккал"
+          }
+        ],
+        "attributes": [
+          {
+            "name": "Бренд",
+            "value": "Barilla",
+            "uom": null
+          },
+          {
+            "name": "Вес",
+            "value": "400 г",
+            "uom": null
+          }
+        ],
+        "ingredients": "мука из твердых сортов пшеницы",
+        "is_available": true
+      },
+      "sap_code": "35XY",
+      "source_page_url": "https://5ka.ru/product/item--4101001/"
+    },
+    {
+      "status": 200,
+      "ok": true,
+      "url": "https://5d.5ka.ru/api/catalog/v2/stores/35XY/products/4101002?mode=store&include_restrict=true",
+      "payload": {
+        "plu": 4101002,
+        "name": "Овсяные хлопья 400г",
+        "image_links": {
+          "normal": [
+            "https://cdn.example/5ka/4101002.jpg"
+          ],
+          "small": []
+        },
+        "prices": [
+          {
+            "value": "79.90",
+            "placement_type": "regular_primary"
+          }
+        ],
+        "property_clarification": "400 г",
+        "description": "Описание: Овсяные хлопья 400г",
+        "nutrients": [
+          {
+            "value": "6.0",
+            "text": "жиры",
+            "name": "жиры"
+          },
+          {
+            "value": "0.5",
+            "text": "белки",
+            "name": "белки"
+          },
+          {
+            "value": "0.8",
+            "text": "углеводы",
+            "name": "углеводы"
+          },
+          {
+            "value": "650",
+            "text": "ккал",
+            "name": "ккал"
+          }
+        ],
+        "attributes": [
+          {
+            "name": "Бренд",
+            "value": "Nordic",
+            "uom": null
+          },
+          {
+            "name": "Вес",
+            "value": "400 г",
+            "uom": null
+          }
+        ],
+        "ingredients": "овсяные хлопья",
+        "is_available": true
+      },
+      "sap_code": "35XY",
+      "source_page_url": "https://5ka.ru/product/item--4101002/"
+    }
+  ]
+}
