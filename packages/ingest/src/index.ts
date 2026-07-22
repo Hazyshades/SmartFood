@@ -1,5 +1,6 @@
 export * from "./types.js";
 export * from "./adapters/kuper-korotko.adapter.js";
+export * from "./adapters/pyaterochka-catalog.adapter.js";
 export * from "./adapters/pyaterochka-sample.adapter.js";
 export * from "./adapters/placeholder-retailer.adapter.js";
 export * from "./normalization/ingredients.js";
@@ -11,10 +12,10 @@ import { join } from "node:path";
 import type { CityContext, NormalizedProductInput, RetailerAdapter } from "./types.js";
 import { KuperKorotkoAdapter } from "./adapters/kuper-korotko.adapter.js";
 import { PlaceholderRetailerAdapter } from "./adapters/placeholder-retailer.adapter.js";
-import { PyaterochkaSampleAdapter } from "./adapters/pyaterochka-sample.adapter.js";
+import { PyaterochkaCatalogAdapter } from "./adapters/pyaterochka-catalog.adapter.js";
 
 export interface DefaultSourcePaths {
-  pyaterochkaProductResult: string;
+  pyaterochkaOut: string;
   korotkoOut: string;
 }
 
@@ -25,7 +26,7 @@ export interface DefaultSourcePaths {
  */
 export function getDefaultSourcePaths(dataRoot: string): DefaultSourcePaths {
   return {
-    pyaterochkaProductResult: join(dataRoot, "pyaterochka", "product_result.json"),
+    pyaterochkaOut: join(dataRoot, "pyaterochka", "out"),
     korotkoOut: join(dataRoot, "Korotko", "out"),
   };
 }
@@ -34,7 +35,7 @@ export function createDefaultAdapters(dataRoot: string): RetailerAdapter[] {
   const sourcePaths = getDefaultSourcePaths(dataRoot);
 
   return [
-    new PyaterochkaSampleAdapter(sourcePaths.pyaterochkaProductResult),
+    new PyaterochkaCatalogAdapter(sourcePaths.pyaterochkaOut),
     new KuperKorotkoAdapter(sourcePaths.korotkoOut),
     new PlaceholderRetailerAdapter("magnit", "Магнит"),
     new PlaceholderRetailerAdapter("vkusvill", "ВкусВилл"),

@@ -1,0 +1,195 @@
+{
+  "source": "5ka-catalog-export",
+  "fetched_at": "2026-07-22T06:00:00.000Z",
+  "sap_code": "35XY",
+  "category": {
+    "id": "cat_dairy",
+    "name": "Молочные продукты",
+    "slug": "molochnye-produkty"
+  },
+  "products": [
+    {
+      "status": 200,
+      "ok": true,
+      "url": "https://5d.5ka.ru/api/catalog/v2/stores/35XY/products/3403476?mode=store&include_restrict=true",
+      "payload": {
+        "plu": 3403476,
+        "name": "Масло сладкосливочное Красная цена Крестьянское 72.5% БЗМЖ 180г",
+        "image_links": {
+          "normal": [
+            "https://cdn.example/5ka/3403476.jpg"
+          ],
+          "small": []
+        },
+        "prices": [
+          {
+            "value": "129.99",
+            "placement_type": "regular_primary"
+          }
+        ],
+        "property_clarification": "180 г",
+        "description": "Описание: Масло сладкосливочное Красная цена Крестьянское 72.5% БЗМЖ 180г",
+        "nutrients": [
+          {
+            "value": "72.5",
+            "text": "жиры",
+            "name": "жиры"
+          },
+          {
+            "value": "0.5",
+            "text": "белки",
+            "name": "белки"
+          },
+          {
+            "value": "0.8",
+            "text": "углеводы",
+            "name": "углеводы"
+          },
+          {
+            "value": "650",
+            "text": "ккал",
+            "name": "ккал"
+          }
+        ],
+        "attributes": [
+          {
+            "name": "Бренд",
+            "value": "Красная цена",
+            "uom": null
+          },
+          {
+            "name": "Вес",
+            "value": "180 г",
+            "uom": null
+          }
+        ],
+        "ingredients": "высокожирные пастеризованные сливки",
+        "is_available": true
+      },
+      "sap_code": "35XY",
+      "source_page_url": "https://5ka.ru/product/item--3403476/"
+    },
+    {
+      "status": 200,
+      "ok": true,
+      "url": "https://5d.5ka.ru/api/catalog/v2/stores/35XY/products/3403501?mode=store&include_restrict=true",
+      "payload": {
+        "plu": 3403501,
+        "name": "Молоко питьевое 3.2% 1л",
+        "image_links": {
+          "normal": [
+            "https://cdn.example/5ka/3403501.jpg"
+          ],
+          "small": []
+        },
+        "prices": [
+          {
+            "value": "89.90",
+            "placement_type": "regular_primary"
+          }
+        ],
+        "property_clarification": "1 л",
+        "description": "Описание: Молоко питьевое 3.2% 1л",
+        "nutrients": [
+          {
+            "value": "3.2",
+            "text": "жиры",
+            "name": "жиры"
+          },
+          {
+            "value": "0.5",
+            "text": "белки",
+            "name": "белки"
+          },
+          {
+            "value": "0.8",
+            "text": "углеводы",
+            "name": "углеводы"
+          },
+          {
+            "value": "650",
+            "text": "ккал",
+            "name": "ккал"
+          }
+        ],
+        "attributes": [
+          {
+            "name": "Бренд",
+            "value": "Красная цена",
+            "uom": null
+          },
+          {
+            "name": "Вес",
+            "value": "1 л",
+            "uom": null
+          }
+        ],
+        "ingredients": "молоко цельное нормализованное",
+        "is_available": true
+      },
+      "sap_code": "35XY",
+      "source_page_url": "https://5ka.ru/product/item--3403501/"
+    },
+    {
+      "status": 200,
+      "ok": true,
+      "url": "https://5d.5ka.ru/api/catalog/v2/stores/35XY/products/3403502?mode=store&include_restrict=true",
+      "payload": {
+        "plu": 3403502,
+        "name": "Йогурт натуральный 2.5% 125г",
+        "image_links": {
+          "normal": [
+            "https://cdn.example/5ka/3403502.jpg"
+          ],
+          "small": []
+        },
+        "prices": [
+          {
+            "value": "49.90",
+            "placement_type": "regular_primary"
+          }
+        ],
+        "property_clarification": "125 г",
+        "description": "Описание: Йогурт натуральный 2.5% 125г",
+        "nutrients": [
+          {
+            "value": "2.5",
+            "text": "жиры",
+            "name": "жиры"
+          },
+          {
+            "value": "0.5",
+            "text": "белки",
+            "name": "белки"
+          },
+          {
+            "value": "0.8",
+            "text": "углеводы",
+            "name": "углеводы"
+          },
+          {
+            "value": "650",
+            "text": "ккал",
+            "name": "ккал"
+          }
+        ],
+        "attributes": [
+          {
+            "name": "Бренд",
+            "value": "Красная цена",
+            "uom": null
+          },
+          {
+            "name": "Вес",
+            "value": "125 г",
+            "uom": null
+          }
+        ],
+        "ingredients": "молоко, закваска",
+        "is_available": false
+      },
+      "sap_code": "35XY",
+      "source_page_url": "https://5ka.ru/product/item--3403502/"
+    }
+  ]
+}

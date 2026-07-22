@@ -61,6 +61,8 @@ npm run ingest:catalog
 `IngestionRun`, upsert-ит текущие офферы и append-ит raw snapshots. Перед первым
 `ingest:catalog` нужен хотя бы один успешный `db:seed`.
 
+> **BREAKING (R2/#14):** default ingest читает `pyaterochka/out`, а не одиночный `pyaterochka/product_result.json`. Если во внешнем data-root был только sample-файл — перенесите/соберите catalog export (`pyaterochka/fetch_catalog.py --sap-code …`) или используйте checked-in fixtures.
+
 ## Конфигурация приложений
 
 API читает `apps/api/.env`; web и Expo читают свои локальные файлы:
@@ -76,7 +78,7 @@ Copy-Item apps/mobile/.env.example apps/mobile/.env
 
 По умолчанию `SMARTFOOD_DATA_ROOT` не задаётся: R0-контракт использует данные,
 закоммиченные в текущем clone. Для внешней выгрузки задайте переменную только на
-время команды и передайте директорию с `pyaterochka/` и `Korotko/out`:
+время команды и передайте директорию с `pyaterochka/out` и `Korotko/out`:
 
 ```powershell
 $env:SMARTFOOD_DATA_ROOT = 'D:\SmartFood-data'

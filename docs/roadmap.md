@@ -60,7 +60,7 @@ Prisma/PostgreSQL, NestJS API, Vite web и Expo mobile. Сейчас это **э
 | Область | Состояние на старте | Следствие для плана |
 | --- | --- | --- |
 | Git | Browser profiles/logs удалены из рабочего дерева и из истории (`git filter-repo`, #7) | Держать profiles вне репо; bootstrap — в docs/browser-profiles.md |
-| Данные | Большая выгрузка Korotko/METRO, один sample Пятёрочки; прочие ритейлеры — заглушки | Не обещать кросс-магазинное сравнение до расширения источников |
+| Данные | Большая выгрузка Korotko/METRO, компактный catalog export Пятёрочки (`pyaterochka/out`); прочие ритейлеры — заглушки | Не обещать кросс-магазинное сравнение до расширения источников |
 | Качество | Состав покрыт заметно лучше БЖУ; данные о цене/наличии устарели | Нужны freshness, дедупликация и правила confidence |
 | Клиенты | Web и mobile уже используют единый API для каталога, фильтров и деталей | Рефакторить до роста экранов, а не переписывать всё сразу |
 | Операции | OpenSpec root есть; нет подтверждённого чистого CI/e2e запуска | Сначала сделать pipeline воспроизводимым (R1), затем масштабировать фичи |
@@ -68,14 +68,11 @@ Prisma/PostgreSQL, NestJS API, Vite web и Expo mobile. Сейчас это **э
 ### Непосредственно известные блокеры
 
 1. ~~Устаревший путь `5ka_product_result.json`~~ — закрыто в #8 / #24:
-   канонический fixture — `pyaterochka/product_result.json`.
+   канонический consumer path — `pyaterochka/out` (#14); `product_result.json` остаётся single-PLU utility.
 2. ~~`.env.example` с абсолютным путём старой машины~~ — закрыто в #8 / #24:
    используется `SMARTFOOD_DATA_ROOT` или корень репозитория.
 3. ~~Browser profiles в merge~~ — закрыто в #7 (ignore + history purge).
-4. ~~Seed пересоздаёт snapshots и offers~~ — частично закрыто в #12/#28
-   (idempotent upsert + `IngestionRun`); история цены/наличия и freshness API
-   добавлены узким срезом #13 (`OfferObservation` + `freshness` DTO). Остаются
-   quality gates и honest confidence.
+4. ~~Seed пересоздаёт snapshots и offers~~ — закрыто в #12/#13 (idempotent upsert, `OfferObservation`, freshness, quality gates, data-health).
 5. ~~Сломанные scraper imports после реорганизации~~ — закрыто в #8 / #24:
    `npm run test:foundation` и entrypoint smoke проходят из внешнего CWD.
 
@@ -329,7 +326,7 @@ R5  Public-beta operations
 3. ~~`preserve-offer-history-and-deduplicate-imports`~~ — дедуп закрыт в
    `idempotent-production-ingestion` (#12); история+freshness — в
    `preserve-offer-history-and-freshness` (#13 partial)
-4. `add-pyaterochka-catalog-ingestion` (#14)
+4. ~~`add-pyaterochka-catalog-ingestion`~~ (#14)
 5. ~~Остаток `#13`: quality gates + honest confidence (+ data-health)~~ — `ingestion-quality-gates-and-data-health`
 6. Versioned `/v1` + SQL pagination/search (#15)
 7. `ship-web-mobile-catalog-beta`
@@ -375,10 +372,13 @@ R0 и R1 закрыты. В R2 уже влиты:
   API `freshness` signal (`preserve-offer-history-and-freshness`)
 
 Bootstrap профилей: [browser-profiles.md](./browser-profiles.md). Data root:
-`SMARTFOOD_DATA_ROOT` или корень репозитория (`pyaterochka/`, `Korotko/out`).
+`SMARTFOOD_DATA_ROOT` или корень репозитория (`pyaterochka/out`, `Korotko/out`). **BREAKING:** ingest больше не читает только `product_result.json`.
 
 В R2 по [#13](https://github.com/Hazyshades/SmartFood/issues/13) закрыты history/freshness и
 остаток (quality gates + honest confidence + `GET /data-health`).
 
-Следующий продуктовый шаг внутри R2 — [#14](https://github.com/Hazyshades/SmartFood/issues/14)
-Пятёрочка, затем [#15](https://github.com/Hazyshades/SmartFood/issues/15) `/v1` + SQL search/pagination.
+По [#14](https://github.com/Hazyshades/SmartFood/issues/14) подключается полноценный catalog path
+Пятёрочки (`pyaterochka/out` + catalog adapter; sample больше не default ingest).
+
+Следующий продуктовый шаг внутри R2 после #14 — [#15](https://github.com/Hazyshades/SmartFood/issues/15)
+`/v1` + SQL search/pagination.

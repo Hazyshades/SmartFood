@@ -43,11 +43,11 @@ docker-compose.yml             # PostgreSQL 17
 ## Корень данных и офлайн-проверка
 
 По умолчанию ingest использует корень репозитория как `dataRoot` и читает
-`pyaterochka/product_result.json` и `Korotko/out`. Поэтому после обычного
+`pyaterochka/out` и `Korotko/out`. Поэтому после обычного
 клонирования дополнительная настройка пути не нужна.
 
 Если fixtures расположены вне репозитория, задайте `SMARTFOOD_DATA_ROOT` как
-каталог, внутри которого находятся папки `pyaterochka/` и `Korotko/`:
+каталог, внутри которого находятся `pyaterochka/out` и `Korotko/out`:
 
 ```powershell
 $env:SMARTFOOD_DATA_ROOT = "D:\data\smartfood"

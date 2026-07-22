@@ -45,8 +45,9 @@ The web app reads `VITE_API_URL` and defaults to `http://localhost:3000`. Vite s
 
 The initial import includes:
 
-- `pyaterochka/product_result.json` as the first Пятёрочка adapter sample.
+- `pyaterochka/out` as the Пятёрочка multi-product catalog export (compact fixtures in Git; full dumps via `SMARTFOOD_DATA_ROOT`).
 - `Korotko/out` as the Kuper/METRO batch export.
 - Placeholder adapters for Магнит, ВкусВилл, and Дикси behind the same contract.
+- **BREAKING:** default ingest no longer reads `pyaterochka/product_result.json`; that file remains a single-PLU debug artifact from `fetch_product.py`.
 
 Camera scanning, OCR, and Честный ЗНАК/Data Matrix are intentionally outside MVP. The schema keeps `barcode` and `/products/by-barcode/:barcode` ready for that later layer.
