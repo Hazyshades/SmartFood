@@ -6,15 +6,18 @@ SmartFood is structured as a TypeScript monorepo:
 - `apps/web`: Browser web app built with Vite + React.
 - `apps/mobile`: Expo React Native MVP.
 - `packages/shared`: DTOs, filter contracts, confidence states, presets.
-- `packages/ingest`: retailer adapters and normalization pipeline.
+- `packages/ingest`: retailer adapters and normalization pipeline (Prisma-free).
 
 ## Data Flow
 
 1. Retailer adapters fetch or read raw product observations.
-2. `packages/ingest` stores the original payload as a raw snapshot and derives normalized product fields.
-3. Prisma seed imports normalized observations into PostgreSQL.
-4. API filters products only when data is trusted enough: `confirmed` or `likely`.
-5. Mobile renders product cards with flags, reasons, and confidence.
+2. `packages/ingest` derives normalized product fields from raw payloads.
+3. `apps/api` persists catalogue data through a shared idempotent writer:
+   - `npm run db:seed` upserts reference data, then calls the writer;
+   - `npm run ingest:catalog` re-imports fixtures/`SMARTFOOD_DATA_ROOT` without wiping offers/snapshots.
+4. Each import creates an `IngestionRun` and upserts the current `ProductOffer` by `(productId, cityId, retailerCode)`.
+5. API filters products only when data is trusted enough: `confirmed` or `likely`.
+6. Mobile/web render product cards with flags, reasons, and confidence.
 
 ## Local Start
 
