@@ -1,5 +1,7 @@
 import { Prisma, type PrismaClient } from "@prisma/client";
 import type { NormalizedProductInput } from "@smartfood/ingest";
+import type { IngestionQualityReportDto, QualityGateStatus } from "@smartfood/shared";
+import { evaluateIngestionQuality } from "./quality-report.js";
 
 export type IngestionTrigger = "seed" | "cli";
 
@@ -15,6 +17,8 @@ export interface CatalogIngestionResult {
   productsUpserted: number;
   offersUpserted: number;
   snapshotsCreated: number;
+  qualityGateStatus?: QualityGateStatus;
+  qualityReport?: IngestionQualityReportDto;
   errorMessage?: string;
 }
 
@@ -46,6 +50,12 @@ export async function ingestCatalog(
       snapshotsCreated += counts.snapshotsCreated;
     }
 
+    const quality = evaluateIngestionQuality(products, {
+      productsUpserted,
+      offersUpserted,
+      snapshotsCreated,
+    });
+
     await prisma.ingestionRun.update({
       where: { id: run.id },
       data: {
@@ -54,6 +64,8 @@ export async function ingestCatalog(
         productsUpserted,
         offersUpserted,
         snapshotsCreated,
+        qualityGateStatus: quality.qualityGateStatus,
+        qualityReport: quality.qualityReport as Prisma.InputJsonValue,
         errorMessage: null,
       },
     });
@@ -64,9 +76,16 @@ export async function ingestCatalog(
       productsUpserted,
       offersUpserted,
       snapshotsCreated,
+      qualityGateStatus: quality.qualityGateStatus,
+      qualityReport: quality.qualityReport,
     };
   } catch (error) {
     const errorMessage = error instanceof Error ? error.message : String(error);
+    const quality = evaluateIngestionQuality(products.slice(0, Math.max(productsUpserted, 0)), {
+      productsUpserted,
+      offersUpserted,
+      snapshotsCreated,
+    });
     await prisma.ingestionRun.update({
       where: { id: run.id },
       data: {
@@ -75,6 +94,11 @@ export async function ingestCatalog(
         productsUpserted,
         offersUpserted,
         snapshotsCreated,
+        qualityGateStatus: productsUpserted > 0 ? quality.qualityGateStatus : "fail",
+        qualityReport: {
+          ...quality.qualityReport,
+          reasons: [...quality.qualityReport.reasons, `run failed: ${errorMessage}`],
+        } as Prisma.InputJsonValue,
         errorMessage,
       },
     });
@@ -85,6 +109,8 @@ export async function ingestCatalog(
       productsUpserted,
       offersUpserted,
       snapshotsCreated,
+      qualityGateStatus: productsUpserted > 0 ? quality.qualityGateStatus : "fail",
+      qualityReport: quality.qualityReport,
       errorMessage,
     };
   }

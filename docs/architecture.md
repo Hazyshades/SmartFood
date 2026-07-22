@@ -20,6 +20,8 @@ SmartFood is structured as a TypeScript monorepo:
 6. API filters products only when data is trusted enough: `confirmed` or `likely`.
 7. Mobile/web render product cards with flags, reasons, confidence, and offer freshness timestamps.
 
+Operators can inspect catalogue trust via `GET /data-health?cityId=moscow` (freshness mix, coverage, latest ingestion gates).
+
 ## Local Start
 
 For the reproducible clean-clone and CI-equivalent walkthrough, see

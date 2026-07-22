@@ -10,3 +10,4 @@ export {
   loadDefaultCatalogProducts,
   resolveCatalogDataRoot,
 } from "./load-default-catalog.js";
+export { evaluateIngestionQuality } from "./quality-report.js";
