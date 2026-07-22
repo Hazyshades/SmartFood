@@ -1,13 +1,9 @@
 import "../src/env.js";
-import { fileURLToPath } from "node:url";
-import { dirname, resolve } from "node:path";
 import { Prisma, PrismaClient } from "@prisma/client";
 import { filterPresets, type RetailerCode } from "@smartfood/shared";
-import { createDefaultAdapters, loadNormalizedProducts, type NormalizedProductInput } from "@smartfood/ingest";
+import { ingestDefaultCatalog } from "../src/ingestion/load-default-catalog.js";
 
 const prisma = new PrismaClient();
-const __dirname = dirname(fileURLToPath(import.meta.url));
-const dataRoot = process.env.SMARTFOOD_DATA_ROOT ?? resolve(__dirname, "..", "..", "..");
 
 const cities = [
   { id: "moscow", name: "Москва", timezone: "Europe/Moscow" },
@@ -35,15 +31,10 @@ async function main(): Promise<void> {
   await seedReferenceStores();
   await seedFilterPresets();
 
-  const products = await loadNormalizedProducts(createDefaultAdapters(dataRoot), {
-    cityId: "moscow",
-    cityName: "Москва",
-    referenceStoreCode: "moscow-reference",
-    referenceStoreName: "Reference store, Moscow",
-  });
-
-  await importNormalizedProducts(products);
-  console.log(`Seeded ${products.length} normalized product observations from ${dataRoot}`);
+  const { dataRoot, products, result } = await ingestDefaultCatalog(prisma, { trigger: "seed" });
+  console.log(
+    `Seeded reference data and ingested ${products} observations via run ${result.runId} from ${dataRoot}`,
+  );
 }
 
 async function seedReferenceStores(): Promise<void> {
@@ -91,132 +82,6 @@ async function seedFilterPresets(): Promise<void> {
         minProteinPer100g: decimalOrNull(preset.minProteinPer100g),
         maxCarbsPer100g: decimalOrNull(preset.maxCarbsPer100g),
       },
-    });
-  }
-}
-
-async function importNormalizedProducts(products: NormalizedProductInput[]): Promise<void> {
-  await prisma.rawProductSnapshot.deleteMany({});
-  await prisma.productOffer.deleteMany({});
-
-  for (const item of products) {
-    const product = await prisma.product.upsert({
-      where: { canonicalKey: item.canonicalKey },
-      create: {
-        canonicalKey: item.canonicalKey,
-        barcode: item.barcode,
-        name: item.name,
-        brand: item.brand,
-        packageText: item.packageText,
-        imageUrls: item.imageUrls,
-        searchText: item.searchText,
-      },
-      update: {
-        barcode: item.barcode,
-        name: item.name,
-        brand: item.brand,
-        packageText: item.packageText,
-        imageUrls: item.imageUrls,
-        searchText: item.searchText,
-      },
-    });
-
-    await prisma.productSourceLink.upsert({
-      where: {
-        retailerCode_sourceProductId: {
-          retailerCode: item.retailerCode,
-          sourceProductId: item.sourceProductId,
-        },
-      },
-      create: {
-        productId: product.id,
-        retailerCode: item.retailerCode,
-        sourceProductId: item.sourceProductId,
-        sourceUrl: item.sourceUrl,
-      },
-      update: {
-        productId: product.id,
-        sourceUrl: item.sourceUrl,
-      },
-    });
-
-    await prisma.rawProductSnapshot.create({
-      data: {
-        source: item.rawSnapshot.source,
-        retailerCode: item.rawSnapshot.retailerCode,
-        sourceProductId: item.rawSnapshot.sourceProductId,
-        sourceUrl: item.rawSnapshot.sourceUrl,
-        cityId: item.rawSnapshot.cityId,
-        referenceStoreCode: item.rawSnapshot.referenceStoreCode,
-        payload: item.rawSnapshot.payload as Prisma.InputJsonValue,
-        fetchedAt: item.rawSnapshot.fetchedAt,
-      },
-    });
-
-    await prisma.productOffer.create({
-      data: {
-        productId: product.id,
-        cityId: item.offer.cityId,
-        retailerCode: item.offer.retailerCode,
-        retailerName: item.offer.retailerName,
-        referenceStoreCode: item.offer.referenceStoreCode,
-        referenceStoreName: item.offer.referenceStoreName,
-        priceValue: decimalOrNull(item.offer.priceValue),
-        priceCurrency: item.offer.priceCurrency,
-        availability: item.offer.availability,
-        sourceUrl: item.offer.sourceUrl,
-        observedAt: item.offer.observedAt,
-      },
-    });
-
-    await prisma.nutritionFact.upsert({
-      where: { productId: product.id },
-      create: {
-        productId: product.id,
-        proteinPer100g: decimalOrNull(item.nutrition.proteinPer100g),
-        fatPer100g: decimalOrNull(item.nutrition.fatPer100g),
-        carbsPer100g: decimalOrNull(item.nutrition.carbsPer100g),
-        kcalPer100g: decimalOrNull(item.nutrition.kcalPer100g),
-        confidence: item.nutrition.confidence,
-        source: item.nutrition.source,
-      },
-      update: {
-        proteinPer100g: decimalOrNull(item.nutrition.proteinPer100g),
-        fatPer100g: decimalOrNull(item.nutrition.fatPer100g),
-        carbsPer100g: decimalOrNull(item.nutrition.carbsPer100g),
-        kcalPer100g: decimalOrNull(item.nutrition.kcalPer100g),
-        confidence: item.nutrition.confidence,
-        source: item.nutrition.source,
-      },
-    });
-
-    if (item.ingredientsText) {
-      await prisma.ingredientText.upsert({
-        where: { productId: product.id },
-        create: {
-          productId: product.id,
-          rawText: item.ingredientsText,
-          confidence: item.ingredientsConfidence,
-          source: item.source,
-        },
-        update: {
-          rawText: item.ingredientsText,
-          confidence: item.ingredientsConfidence,
-          source: item.source,
-        },
-      });
-    }
-
-    await prisma.ingredientFlag.deleteMany({ where: { productId: product.id } });
-    await prisma.ingredientFlag.createMany({
-      data: item.flags.map((flag) => ({
-        productId: product.id,
-        flagKey: flag.key,
-        value: flag.value,
-        confidence: flag.confidence,
-        matchedTerms: flag.matchedTerms,
-        reason: flag.reason,
-      })),
     });
   }
 }

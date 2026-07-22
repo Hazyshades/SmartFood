@@ -24,8 +24,9 @@ npm run demo:verify
 ```
 
 `demo:verify` выполняет build, реальные unit-проверки, `prisma migrate deploy`,
-seed, HTTP smoke API и Chromium smoke собранного web-приложения. Он останавливает
-временные API/Vite процессы при успехе, ошибке и прерывании.
+seed (reference data + idempotent catalogue ingest), HTTP smoke API и Chromium
+smoke собранного web-приложения. Он останавливает временные API/Vite процессы
+при успехе, ошибке и прерывании.
 
 Если база уже подготовлена и нужен только следующий полный прогон, достаточно:
 
@@ -40,12 +41,25 @@ npm run build
 npm run test:unit
 npm run db:migrate
 npm run db:seed
+npm run ingest:catalog
 npm run demo:prepare
 npm run validate:mobile
 ```
 
 `db:migrate` применяет только уже закоммиченные миграции и подходит для CI.
 Создание миграции — отдельная операция разработчика: `npm run db:migrate:dev`.
+
+`db:seed` upsert-ит города/ритейлеров/reference stores/presets и затем вызывает
+общий idempotent writer. Повторный импорт каталога без пересоздания reference
+data:
+
+```powershell
+npm run ingest:catalog
+```
+
+Команда читает checked-in fixtures либо `SMARTFOOD_DATA_ROOT`, создаёт
+`IngestionRun`, upsert-ит текущие офферы и append-ит raw snapshots. Перед первым
+`ingest:catalog` нужен хотя бы один успешный `db:seed`.
 
 ## Конфигурация приложений
 
@@ -67,6 +81,8 @@ Copy-Item apps/mobile/.env.example apps/mobile/.env
 ```powershell
 $env:SMARTFOOD_DATA_ROOT = 'D:\SmartFood-data'
 npm run demo:prepare
+# или только повторный импорт:
+npm run ingest:catalog
 Remove-Item Env:SMARTFOOD_DATA_ROOT
 ```
 

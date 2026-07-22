@@ -16,6 +16,7 @@ model City {
 
   referenceStores ReferenceStore[]
   offers          ProductOffer[]
+  ingestionRuns   IngestionRun[]
 }
 
 model Retailer {
@@ -45,6 +46,30 @@ model ReferenceStore {
   @@index([retailerCode])
 }
 
+model IngestionRun {
+  id               String    @id @default(cuid())
+  startedAt        DateTime  @default(now())
+  finishedAt       DateTime?
+  status           String
+  trigger          String
+  dataRoot         String
+  cityId           String
+  productsUpserted Int       @default(0)
+  offersUpserted   Int       @default(0)
+  snapshotsCreated Int       @default(0)
+  errorMessage     String?
+  createdAt        DateTime  @default(now())
+  updatedAt        DateTime  @updatedAt
+
+  city      City                @relation(fields: [cityId], references: [id])
+  snapshots RawProductSnapshot[]
+  offers    ProductOffer[]
+
+  @@index([cityId])
+  @@index([status])
+  @@index([startedAt])
+}
+
 model RawProductSnapshot {
   id                 String   @id @default(cuid())
   source             String
@@ -56,10 +81,14 @@ model RawProductSnapshot {
   payload            Json
   fetchedAt          DateTime
   createdAt          DateTime @default(now())
+  ingestionRunId     String?
+
+  ingestionRun IngestionRun? @relation(fields: [ingestionRunId], references: [id], onDelete: SetNull)
 
   @@index([retailerCode, sourceProductId])
   @@index([cityId])
   @@index([fetchedAt])
+  @@index([ingestionRunId])
 }
 
 model Product {
@@ -114,14 +143,18 @@ model ProductOffer {
   observedAt         DateTime
   createdAt          DateTime @default(now())
   updatedAt          DateTime @updatedAt
+  ingestionRunId     String?
 
-  product Product @relation(fields: [productId], references: [id], onDelete: Cascade)
-  city    City    @relation(fields: [cityId], references: [id])
+  product      Product       @relation(fields: [productId], references: [id], onDelete: Cascade)
+  city         City          @relation(fields: [cityId], references: [id])
+  ingestionRun IngestionRun? @relation(fields: [ingestionRunId], references: [id], onDelete: SetNull)
 
+  @@unique([productId, cityId, retailerCode])
   @@index([productId])
   @@index([cityId])
   @@index([retailerCode])
   @@index([cityId, retailerCode])
+  @@index([ingestionRunId])
 }
 
 model NutritionFact {
