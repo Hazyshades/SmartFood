@@ -72,8 +72,10 @@ Prisma/PostgreSQL, NestJS API, Vite web и Expo mobile. Сейчас это **э
 2. ~~`.env.example` с абсолютным путём старой машины~~ — закрыто в #8 / #24:
    используется `SMARTFOOD_DATA_ROOT` или корень репозитория.
 3. ~~Browser profiles в merge~~ — закрыто в #7 (ignore + history purge).
-4. Seed пересоздаёт snapshots и offers, поэтому не хранит историю наблюдений и
-   может размножать офферы при пересечении категорий.
+4. ~~Seed пересоздаёт snapshots и offers~~ — частично закрыто в #12/#28
+   (idempotent upsert + `IngestionRun`); история цены/наличия и freshness API
+   добавлены узким срезом #13 (`OfferObservation` + `freshness` DTO). Остаются
+   quality gates и honest confidence.
 5. ~~Сломанные scraper imports после реорганизации~~ — закрыто в #8 / #24:
    `npm run test:foundation` и entrypoint smoke проходят из внешнего CWD.
 
@@ -323,12 +325,16 @@ R5  Public-beta operations
 Очередь:
 
 1. ~~`stabilize-ingestion-foundation`~~ — заархивирован (R0/#8, #9, PR #24)
-2. `make-local-demo-reproducible`
-3. `preserve-offer-history-and-deduplicate-imports`
-4. `add-pyaterochka-catalog-ingestion`
-5. `ship-web-mobile-catalog-beta`
-6. `introduce-barcode-lookup`
-7. `prepare-public-beta-operations`
+2. ~~`make-local-demo-reproducible`~~ — заархивирован (R1/#10)
+3. ~~`preserve-offer-history-and-deduplicate-imports`~~ — дедуп закрыт в
+   `idempotent-production-ingestion` (#12); история+freshness — в
+   `preserve-offer-history-and-freshness` (#13 partial)
+4. `add-pyaterochka-catalog-ingestion` (#14)
+5. Остаток `#13`: quality gates + honest confidence (+ data-health)
+6. Versioned `/v1` + SQL pagination/search (#15)
+7. `ship-web-mobile-catalog-beta`
+8. `introduce-barcode-lookup`
+9. `prepare-public-beta-operations`
 
 Каждый change должен содержать outcome, границы, data/API/UI impact,
 миграции, тесты, rollout/rollback и измеримый критерий готовности. Не нужно
@@ -363,14 +369,14 @@ R5  Public-beta operations
 
 ## Ближайший следующий шаг
 
-OpenSpec baseline готов: root инициализирован, guide в `docs/openspec.md`,
-первый change `stabilize-ingestion-foundation` заархивирован
-(`openspec/changes/archive/2026-07-21-stabilize-ingestion-foundation/`,
-tracking [#9](https://github.com/Hazyshades/SmartFood/issues/9)).
+R0 и R1 закрыты. В R2 уже влиты:
+- [#12](https://github.com/Hazyshades/SmartFood/issues/12) idempotent ingest (`IngestionRun`, thin seed)
+- узкий срез [#13](https://github.com/Hazyshades/SmartFood/issues/13): `OfferObservation` history +
+  API `freshness` signal (`preserve-offer-history-and-freshness`)
 
-R0 закрыт: #7 (profiles), #8 (portable data paths / config), #9 (OpenSpec).
 Bootstrap профилей: [browser-profiles.md](./browser-profiles.md). Data root:
 `SMARTFOOD_DATA_ROOT` или корень репозитория (`pyaterochka/`, `Korotko/out`).
 
-Следующий продуктовый шаг — `make-local-demo-reproducible` / эпик
-[#2](https://github.com/Hazyshades/SmartFood/issues/2).
+Следующий продуктовый шаг внутри R2 — остаток [#13](https://github.com/Hazyshades/SmartFood/issues/13)
+(quality gates + honest confidence), затем [#14](https://github.com/Hazyshades/SmartFood/issues/14)
+Пятёрочка и [#15](https://github.com/Hazyshades/SmartFood/issues/15) `/v1` + SQL search/pagination.

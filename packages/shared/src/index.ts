@@ -3,6 +3,35 @@ import { z } from "zod";
 export const confidenceStates = ["confirmed", "likely", "unknown", "conflict"] as const;
 export type ConfidenceState = (typeof confidenceStates)[number];
 
+export const freshnessStates = ["fresh", "stale", "unknown"] as const;
+export type FreshnessState = (typeof freshnessStates)[number];
+
+/** Default offer freshness SLO window used by API/demo unless overridden. */
+export const DEFAULT_OFFER_FRESHNESS_MAX_AGE_HOURS = 72;
+
+export function resolveOfferFreshness(
+  observedAt: string | Date | null | undefined,
+  options: { now?: Date; maxAgeHours?: number } = {},
+): FreshnessState {
+  if (observedAt == null || observedAt === "") {
+    return "unknown";
+  }
+  const observed = observedAt instanceof Date ? observedAt : new Date(observedAt);
+  if (Number.isNaN(observed.getTime())) {
+    return "unknown";
+  }
+  const maxAgeHours = options.maxAgeHours ?? DEFAULT_OFFER_FRESHNESS_MAX_AGE_HOURS;
+  if (!Number.isFinite(maxAgeHours) || maxAgeHours < 0) {
+    return "unknown";
+  }
+  const now = options.now ?? new Date();
+  const ageMs = now.getTime() - observed.getTime();
+  if (ageMs < 0) {
+    return "fresh";
+  }
+  return ageMs <= maxAgeHours * 60 * 60 * 1000 ? "fresh" : "stale";
+}
+
 import {
   ingredientFlagKeys,
   retailerCodes,
@@ -74,6 +103,7 @@ export interface ProductOfferDto {
   availability: string;
   sourceUrl: string | null;
   observedAt: string;
+  freshness: FreshnessState;
 }
 
 export interface ProductCardDto {
