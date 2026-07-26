@@ -246,3 +246,20 @@ model FilterPreset {
   maxCarbsPer100g   Decimal? @db.Decimal(6, 2)
   updatedAt         DateTime @updatedAt
 }
+
+model ProductEvent {
+  id         String   @id @default(cuid())
+  eventId    String   @unique
+  installId  String
+  sessionId  String?
+  client     String
+  appVersion String?
+  name       String
+  occurredAt DateTime
+  receivedAt DateTime @default(now())
+  props      Json
+
+  @@index([name, occurredAt])
+  @@index([installId])
+  @@map("events")
+}

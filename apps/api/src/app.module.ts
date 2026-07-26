@@ -3,6 +3,8 @@ import { ConfigModule } from "@nestjs/config";
 import { envFilePaths } from "./env.js";
 import { CitiesController } from "./cities/cities.controller.js";
 import { DataHealthController } from "./data-health/data-health.controller.js";
+import { EventsController } from "./events/events.controller.js";
+import { EventsService } from "./events/events.service.js";
 import { DataHealthService } from "./data-health/data-health.service.js";
 import { FiltersController } from "./filters/filters.controller.js";
 import { ProductsController } from "./products/products.controller.js";
@@ -13,7 +15,7 @@ import { OpenFoodFactsClient } from "./external/open-food-facts.client.js";
 
 @Module({
   imports: [ConfigModule.forRoot({ isGlobal: true, envFilePath: envFilePaths }), PrismaModule],
-  controllers: [CitiesController, RetailersController, FiltersController, ProductsController, DataHealthController],
-  providers: [ProductsService, OpenFoodFactsClient, DataHealthService],
+  controllers: [CitiesController, RetailersController, FiltersController, ProductsController, DataHealthController, EventsController],
+  providers: [ProductsService, OpenFoodFactsClient, DataHealthService, EventsService],
 })
 export class AppModule {}

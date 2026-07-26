@@ -30,7 +30,8 @@
     "demo:verify": "tsx scripts/demo-verify.ts",
     "ingest:korotko": "npm --workspace @smartfood/ingest run inspect:korotko",
     "test:foundation": "python -m unittest discover -s Korotko/tests -v && npm --workspace @smartfood/shared run build && npm --workspace @smartfood/ingest run test",
-    "ingest:catalog": "npm --workspace @smartfood/api run prisma:ingest"
+    "ingest:catalog": "npm --workspace @smartfood/api run prisma:ingest",
+    "report:events": "npm --workspace @smartfood/api run events:report"
   },
   "devDependencies": {
     "@playwright/test": "^1.61.1",
