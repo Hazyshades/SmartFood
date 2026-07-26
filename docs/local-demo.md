@@ -123,3 +123,18 @@ Invoke-RestMethod http://localhost:3000 (API routes under `/v1`)/data-health?cit
 ```
 
 Ответ включает freshness mix, coverage состава/БЖУ по ритейлеру и последние `IngestionRun` с `qualityGateStatus`.
+
+## Product events и funnel-отчёт
+
+`POST /v1/events` принимает batch продуктовых событий от web/mobile beta
+(словарь имён и схемы — в `@smartfood/shared`). Отчёт по воронке
+«поиск → карточка → переход в магазин» и счётчикам stale/error строится
+локально по таблице `events`:
+
+```powershell
+npm run report:events
+# другой период (по умолчанию 7 дней) — аргумент пробрасывается только через workspace-форму:
+npm --workspace @smartfood/api run events:report -- --days=14
+```
+
+Требуется поднятая БД и применённые миграции (`npm run db:migrate`).

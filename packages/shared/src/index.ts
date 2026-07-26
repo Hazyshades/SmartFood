@@ -317,3 +317,25 @@ export type {
   CatalogueClient,
   ProductsListDto,
 } from "./api/index.js";
+
+export {
+  productEventNames,
+  eventClients,
+  EVENTS_BATCH_MAX,
+  EVENT_PROPS_MAX_BYTES,
+  productEventSchema,
+  eventsEnvelopeSchema,
+  eventsEnvelopeBaseSchema,
+  eventsAckSchema,
+} from "./events/schema.js";
+export type {
+  ProductEventName,
+  EventClient,
+  ProductEvent,
+  EventsEnvelope,
+  EventsEnvelopeBase,
+  EventsAckDto,
+} from "./events/schema.js";
+
+export { computePricePerUnit, pricePerUnitBases } from "./pricing/price-per-unit.js";
+export type { PricePerUnit, PricePerUnitBase } from "./pricing/price-per-unit.js";
