@@ -35,7 +35,9 @@ Run a 30-minute session with the same city and catalogue availability for every 
 
 ## Feedback channel
 
-Create a GitHub issue from the [usability finding issue template](https://github.com/Hazyshades/SmartFood/issues/new?template=usability-finding.md) placeholder for each confirmed finding. Participants may also use the [Google Form placeholder](https://forms.gle/REPLACE_WITH_BETA_FEEDBACK_FORM); triage form responses into the same issue labels without copying identifying text.
+Create a GitHub issue from the [`usability-finding`](https://github.com/Hazyshades/SmartFood/issues/new?template=usability-finding.yml) form for every confirmed finding — one issue per finding, following the fields required by the template. Participants may also use the [Google Form placeholder](https://forms.gle/REPLACE_WITH_BETA_FEEDBACK_FORM); triage form responses into the same issue labels without copying identifying text.
+
+Invitation, confirmation, reminder, and thank-you templates for participants live in [`docs/usability-beta-invitation.md`](./usability-beta-invitation.md) — use them verbatim, replacing every `{PLACEHOLDER}` before sending.
 
 ## Baseline checklist
 

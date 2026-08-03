@@ -31,3 +31,7 @@ All values remain **TBD (fill after week 1)** until the first seven-day beta rep
 | `api_error_rate` | TBD (fill after week 1) | `COUNT(name = 'api_error') / COUNT(name = 'session_started')` |
 
 Use `npm run report:events -- --days=7 --format=csv` to obtain the funnel rows by `all`, `web`, and `mobile`; JSON output also includes the health counters and time-to-detail medians.
+
+### Synthetic runs
+
+`npm run synth:events -- --dry-run --format=csv --installs=30` prints a deterministic funnel report from an in-memory fixture — useful for demoing the report shape without a database. Loading synthetic events into the database uses the same script without `--dry-run`; every row it inserts carries the `synthetic-` install-id prefix and MUST be purged with `npm run synth:events -- --purge --skip-insert --no-report` before the seven-day beta window starts, so baseline values in the table above are only ever filled from real usage.
