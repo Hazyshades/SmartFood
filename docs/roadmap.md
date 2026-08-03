@@ -329,9 +329,12 @@ R5  Public-beta operations
 4. ~~`add-pyaterochka-catalog-ingestion`~~ (#14)
 5. ~~Остаток `#13`: quality gates + honest confidence (+ data-health)~~ — `ingestion-quality-gates-and-data-health`
 6. ~~Versioned `/v1` + SQL pagination/search (#15)~~ — `version-catalogue-api-sql-search`
-7. `ship-web-mobile-catalog-beta`
-8. `introduce-barcode-lookup`
-9. `prepare-public-beta-operations`
+7. ~~Analytics-контракт и price-per-unit (#18 pre-req)~~ — `add-catalogue-events-contract`
+8. ~~Web catalogue beta (#16)~~ — `ship-web-catalogue-beta`
+9. ~~Mobile catalogue beta (#17)~~ — `ship-mobile-catalogue-beta`
+10. ~~Usability beta plan + funnel report по клиенту (#18)~~ — `usability-beta-plan-and-baseline`
+11. `introduce-barcode-lookup` (R4)
+12. `prepare-public-beta-operations` (R5)
 
 Каждый change должен содержать outcome, границы, data/API/UI impact,
 миграции, тесты, rollout/rollback и измеримый критерий готовности. Не нужно
@@ -366,22 +369,28 @@ R5  Public-beta operations
 
 ## Ближайший следующий шаг
 
-R0 и R1 закрыты. В R2 уже влиты:
-- [#12](https://github.com/Hazyshades/SmartFood/issues/12) idempotent ingest (`IngestionRun`, thin seed)
-- узкий срез [#13](https://github.com/Hazyshades/SmartFood/issues/13): `OfferObservation` history +
-  API `freshness` signal (`preserve-offer-history-and-freshness`)
+R0, R1, R2 и R3 закрыты. В R3 влиты:
+- [#16](https://github.com/Hazyshades/SmartFood/issues/16) `ship-web-catalogue-beta`:
+  compare 2–3 товаров (`buildComparisonRow` в `@smartfood/shared`), stale-баннер,
+  доступные loading/empty/error, ARIA + focus-outline, аналитика словарных событий
+  (`session_started`, `search_performed`, `product_opened`, `comparison_viewed`,
+  `stale_data_shown`, `store_link_clicked`, `api_error`).
+- [#17](https://github.com/Hazyshades/SmartFood/issues/17) `ship-mobile-catalogue-beta`:
+  compare-экран на shared util, touch-targets ≥ 44×44, freshness-pill,
+  navigation-reducer с `compare`, аналитика по тому же контракту, ephemeral
+  installId с чек-листом на persistent-storage в R4.
+- [#18](https://github.com/Hazyshades/SmartFood/issues/18) `usability-beta-plan-and-baseline`:
+  `events-report` даёт разрез по клиенту, median time-to-detail и CSV;
+  `docs/product-analytics.md` + `docs/usability-beta.md` фиксируют baseline
+  (`TBD (fill after week 1)`), сценарии сессий, канал feedback.
 
 Bootstrap профилей: [browser-profiles.md](./browser-profiles.md). Data root:
-`SMARTFOOD_DATA_ROOT` или корень репозитория (`pyaterochka/out`, `Korotko/out`). **BREAKING:** ingest больше не читает только `product_result.json`.
+`SMARTFOOD_DATA_ROOT` или корень репозитория (`pyaterochka/out`, `Korotko/out`).
 
-В R2 по [#13](https://github.com/Hazyshades/SmartFood/issues/13) закрыты history/freshness и
-остаток (quality gates + honest confidence + `GET /data-health`).
+Аналитика и compare полностью проходят через `@smartfood/shared` (`analytics/`,
+`comparison/`, `pricing/`) — web и mobile НЕ дублируют формулы. Функциональные
+гейты: `npm run test:unit` (packages/shared, api, mobile, web) — зелёные;
+`openspec validate --strict` — зелёные для всех активных changes.
 
-По [#14](https://github.com/Hazyshades/SmartFood/issues/14) подключается полноценный catalog path
-Пятёрочки (`pyaterochka/out` + catalog adapter; sample больше не default ingest).
-
-Следующий продуктовый шаг внутри R2 после #14 — [#15](https://github.com/Hazyshades/SmartFood/issues/15)
-`/v1` + SQL search/pagination.
-
-
-В R2 по [#15](https://github.com/Hazyshades/SmartFood/issues/15) добавлены `/v1` contract, SQL pagination/search и runtime-validated shared client.
+**Следующий шаг:** R4 in-store loop — начать с `introduce-barcode-lookup`
+(#19), затем персональные списки и persistent installId для mobile (#20).

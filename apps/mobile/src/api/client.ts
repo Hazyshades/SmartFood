@@ -1,20 +1,32 @@
-import {
-  buildProductQuery,
-  createCatalogueClient,
-  type ProductQueryInput,
+import { buildProductQuery, createCatalogueClient } from "@smartfood/shared";
+import type {
+  CityDto,
+  ProductDetailDto,
+  ProductsListDto,
+  RetailerDto,
+  ProductQueryInput,
 } from "@smartfood/shared";
+import type { FiltersResponse } from "./types.js";
 import { resolveApiUrl } from "../api-url.js";
 
 const API_URL = resolveApiUrl(process.env.EXPO_PUBLIC_API_URL);
 
 const catalogue = createCatalogueClient({ baseUrl: API_URL });
 
-export const api = {
-  cities: () => catalogue.getCities(),
-  filters: () => catalogue.getFilters(),
-  retailers: (cityId: string) => catalogue.getRetailers(cityId),
-  products: (queryString: string) => catalogue.getProducts(queryString),
-  product: (id: string) => catalogue.getProduct(id),
+export interface MobileCatalogueApi {
+  cities(): Promise<CityDto[]>;
+  filters(): Promise<FiltersResponse>;
+  retailers(cityId: string): Promise<RetailerDto[]>;
+  products(queryString: string): Promise<ProductsListDto>;
+  product(id: string): Promise<ProductDetailDto>;
+}
+
+export const api: MobileCatalogueApi = {
+  cities: catalogue.getCities.bind(catalogue),
+  filters: catalogue.getFilters.bind(catalogue),
+  retailers: catalogue.getRetailers.bind(catalogue),
+  products: catalogue.getProducts.bind(catalogue),
+  product: catalogue.getProduct.bind(catalogue),
 };
 
 export function buildCatalogueQuery(input: ProductQueryInput): string {

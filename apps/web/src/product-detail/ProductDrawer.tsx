@@ -1,8 +1,10 @@
 import { Info, X } from "lucide-react";
 import type { ProductDetailDto } from "@smartfood/shared";
 import { NutritionSummary, confidenceText, formatOfferFreshness, formatPrice } from "../shared-ui/index.js";
+import { useAnalytics } from "../analytics/index.js";
 
 export function ProductDrawer({ product, onClose }: { product: ProductDetailDto; onClose: () => void }) {
+  const { track } = useAnalytics();
   return (
     <div className="drawer-backdrop" role="presentation">
       <aside className="drawer" data-testid="product-detail" role="dialog" aria-modal="true" aria-label={product.name}>
@@ -65,6 +67,11 @@ export function ProductDrawer({ product, onClose }: { product: ProductDetailDto;
                 <strong>{formatPrice(offer)}</strong>
                 <p>{offer.availability}</p>
                 <p className={`freshness ${offer.freshness}`}>{formatOfferFreshness(offer)}</p>
+                {offer.sourceUrl ? (
+                  <a href={offer.sourceUrl} target="_blank" rel="noreferrer" onClick={() => track("store_link_clicked", { retailerCode: offer.retailerCode })}>
+                    Открыть у продавца
+                  </a>
+                ) : null}
               </div>
             ))}
           </div>

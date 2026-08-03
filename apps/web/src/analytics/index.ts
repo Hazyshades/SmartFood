@@ -1,0 +1,10 @@
+export { AnalyticsProvider } from "./analytics-context.js";
+export { createInstallStorage } from "./install-storage.js";
+export { createSearchTracker } from "./search-tracker.js";
+export type { SearchTracker, SearchTrackerOptions } from "./search-tracker.js";
+export { createStaleGuard } from "./stale-guard.js";
+export type { StaleGuard } from "./stale-guard.js";
+export { useAnalytics, useStaleShownOnce } from "./use-analytics.js";
+export { useSearchTracking } from "./use-search-tracking.js";
+export { wrapCatalogueClient } from "./wrap-catalogue-client.js";
+export type { CatalogueApi } from "./wrap-catalogue-client.js";

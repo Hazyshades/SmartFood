@@ -1,11 +1,12 @@
 import "../src/env.js";
 import { PrismaClient } from "@prisma/client";
-import { productEventNames } from "@smartfood/shared";
+import {
+  computeEventsReport,
+  formatEventsReport,
+  type EventsReportRow,
+} from "../src/events/events-report.js";
 
 const prisma = new PrismaClient();
-
-const FUNNEL_STEPS = ["search_performed", "product_opened", "store_link_clicked"] as const;
-const HEALTH_COUNTERS = ["stale_data_shown", "api_error"] as const;
 
 async function main(): Promise<void> {
   const daysArg = process.argv.find((arg) => arg.startsWith("--days="));
@@ -13,37 +14,30 @@ async function main(): Promise<void> {
   if (!Number.isFinite(days) || days <= 0) {
     throw new Error("--days must be a positive number, e.g. --days=7");
   }
-  const since = new Date(Date.now() - days * 24 * 60 * 60 * 1000);
 
-  const grouped = await prisma.productEvent.groupBy({
-    by: ["name"],
-    where: { occurredAt: { gte: since } },
-    _count: { _all: true },
-  });
-  const eventCounts = new Map(grouped.map((row) => [row.name, row._count._all]));
-
-  const funnel = [];
-  for (const step of FUNNEL_STEPS) {
-    const installs = await prisma.productEvent.groupBy({
-      by: ["installId"],
-      where: { name: step, occurredAt: { gte: since } },
-    });
-    funnel.push({ step, events: eventCounts.get(step) ?? 0, uniqueInstalls: installs.length });
+  const formatArg = process.argv.find((arg) => arg.startsWith("--format="));
+  const format = formatArg ? formatArg.slice("--format=".length) : "json";
+  if (format !== "json" && format !== "csv") {
+    throw new Error("--format must be json or csv");
   }
 
-  console.log(
-    JSON.stringify(
-      {
-        periodDays: days,
-        since: since.toISOString(),
-        funnel,
-        health: Object.fromEntries(HEALTH_COUNTERS.map((name) => [name, eventCounts.get(name) ?? 0])),
-        totalsByName: Object.fromEntries(productEventNames.map((name) => [name, eventCounts.get(name) ?? 0])),
-      },
-      null,
-      2,
-    ),
-  );
+  const since = new Date(Date.now() - days * 24 * 60 * 60 * 1000);
+  const rows = await prisma.productEvent.findMany({
+    where: { occurredAt: { gte: since } },
+    select: {
+      name: true,
+      client: true,
+      installId: true,
+      occurredAt: true,
+    },
+  });
+  const events: EventsReportRow[] = [];
+  for (const row of rows) {
+    events.push({ ...row, props: {} });
+  }
+
+  const report = computeEventsReport(events, { periodDays: days, since });
+  console.log(formatEventsReport(report, format));
 }
 
 main()

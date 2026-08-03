@@ -339,3 +339,25 @@ export type {
 
 export { computePricePerUnit, pricePerUnitBases } from "./pricing/price-per-unit.js";
 export type { PricePerUnit, PricePerUnitBase } from "./pricing/price-per-unit.js";
+
+export {
+  createAnalyticsClient,
+  resolveInstallId,
+  defaultRandomUUID,
+} from "./analytics/index.js";
+export type {
+  AnalyticsClient,
+  AnalyticsClientOptions,
+  EventProps,
+  InstallStorage,
+  ResolveInstallIdOptions,
+} from "./analytics/index.js";
+
+export {
+  buildComparisonRow,
+  toggleComparisonSelection,
+  canOpenComparison,
+  COMPARISON_MIN_ITEMS,
+  COMPARISON_MAX_ITEMS,
+} from "./comparison/index.js";
+export type { ComparisonProduct, ComparisonRow } from "./comparison/index.js";

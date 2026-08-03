@@ -18,19 +18,29 @@ import type {
   RetailerCode,
   RetailerDto,
 } from "@smartfood/shared";
-import { api, buildCatalogueQuery, type FiltersResponse } from "../api/index.js";
+import { useAnalytics, createStaleGuard, useSearchTracking } from "../analytics/index.js";
+import { buildCatalogueQuery } from "../api/index.js";
+import type { FiltersResponse } from "../api/index.js";
+import { ComparisonBar, ComparisonScreen } from "../comparison/index.js";
 import { FilterControls } from "../filters/index.js";
 import {
+  clearSelection,
   closeProductDetail,
   createInitialCatalogueNavState,
+  enterComparison,
+  isComparisonView,
   isProductDetailView,
+  leaveComparison,
   openProductDetail,
+  toggleSelection,
 } from "../navigation/index.js";
 import { ProductDetail } from "../product-detail/index.js";
 import { styles } from "../shared-ui/index.js";
 import { ProductCard } from "./ProductCard.js";
 
 export function CatalogueApp() {
+  const { analytics, catalogue } = useAnalytics();
+  const [staleGuard] = useState(createStaleGuard);
   const [cities, setCities] = useState<CityDto[]>([]);
   const [retailers, setRetailers] = useState<RetailerDto[]>([]);
   const [filters, setFilters] = useState<FiltersResponse>({ flags: [], presets: [] });
@@ -47,67 +57,85 @@ export function CatalogueApp() {
   const [detail, setDetail] = useState<ProductDetailDto | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [nav, setNav] = useState(createInitialCatalogueNavState);
+  const hasFilters = selectedRetailers.length > 0
+    || selectedPreset.length > 0
+    || excludeFlags.length > 0
+    || minProtein > 0
+    || sort !== "relevance";
+  const staleVisible = products.some((product) => product.bestOffer?.freshness === "stale");
+  const comparisonProducts = nav.selectedProductIds
+    .map((id) => products.find((product) => product.id === id))
+    .filter((product): product is ProductCardDto => product !== undefined);
+
+  useSearchTracking(q, hasFilters);
 
   useEffect(() => {
-    Promise.all([
-      api.cities(),
-      api.filters(),
-    ])
+    Promise.all([catalogue.cities(), catalogue.filters()])
       .then(([cityList, filterList]) => {
         setCities(cityList);
         setFilters(filterList);
       })
-      .catch((err: Error) => setError(err.message));
-  }, []);
+      .catch((requestError: Error) => setError(requestError.message));
+  }, [catalogue]);
 
   useEffect(() => {
-    api.retailers(cityId)
+    catalogue.retailers(cityId)
       .then(setRetailers)
-      .catch((err: Error) => setError(err.message));
-  }, [cityId]);
+      .catch((requestError: Error) => setError(requestError.message));
+  }, [catalogue, cityId]);
 
   const queryString = useMemo(
-    () =>
-      buildCatalogueQuery({
-        cityId,
-        pageSize: 40,
-        q,
-        dietPreset: selectedPreset || undefined,
-        minProteinPer100g: minProtein,
-        sort,
-        retailers: selectedRetailers,
-        excludeFlags,
-      }),
+    () => buildCatalogueQuery({
+      cityId,
+      pageSize: 40,
+      q,
+      dietPreset: selectedPreset || undefined,
+      minProteinPer100g: minProtein,
+      sort,
+      retailers: selectedRetailers,
+      excludeFlags,
+    }),
     [cityId, excludeFlags, minProtein, q, selectedPreset, selectedRetailers, sort],
   );
 
   const loadProducts = useCallback(() => {
     setLoading(true);
     setError(null);
-    api.products(queryString)
+    catalogue.products(queryString)
       .then((response) => {
         setProducts(response.items);
         setTotal(response.total);
       })
-      .catch((err: Error) => setError(err.message))
+      .catch((requestError: Error) => setError(requestError.message))
       .finally(() => setLoading(false));
-  }, [queryString]);
+  }, [catalogue, queryString]);
 
   useEffect(() => {
     loadProducts();
   }, [loadProducts]);
 
-  const openDetail = async (id: string) => {
+  useEffect(() => {
+    if (staleVisible && staleGuard.shouldEmit("catalogue")) {
+      analytics.track("stale_data_shown", { screen: "catalogue" });
+    }
+  }, [analytics, staleGuard, staleVisible]);
+
+  async function openDetail(id: string) {
     setError(null);
     setNav((current) => openProductDetail(current, id));
-    const product = await api.product(id);
-    setDetail(product);
-  };
+    analytics.track("product_opened", { productId: id, source: "list" });
+    try {
+      setDetail(await catalogue.product(id));
+    } catch (requestError) {
+      setNav((current) => closeProductDetail(current));
+      setError(requestError instanceof Error ? requestError.message : "Не удалось загрузить продукт");
+    }
+  }
 
-  const closeDetail = () => {
+  function closeDetail() {
     setNav((current) => closeProductDetail(current));
     setDetail(null);
-  };
+  }
 
   return (
     <SafeAreaView style={styles.safe}>
@@ -143,17 +171,50 @@ export function CatalogueApp() {
           setSort={setSort}
         />
 
-        {error ? <Text style={styles.error}>{error}</Text> : null}
+        {staleVisible ? (
+          <View style={styles.staleBanner}>
+            <Text style={styles.staleBannerText}>Часть цен может быть неактуальна — проверьте дату предложения.</Text>
+          </View>
+        ) : null}
+        {error ? (
+          <View style={styles.errorPanel}>
+            <Text style={styles.error}>{error}</Text>
+            <Pressable accessibilityLabel="Повторить загрузку" onPress={loadProducts} style={styles.retryButton}>
+              <Text style={styles.retryButtonText}>Повторить</Text>
+            </Pressable>
+          </View>
+        ) : null}
         {loading ? <ActivityIndicator style={styles.loader} color="#25734d" /> : null}
+        {!loading && !error && products.length === 0 ? (
+          <Text style={styles.subtle}>
+            {q.length > 0 || hasFilters ? "Ничего не найдено с текущими фильтрами." : "Каталог пока пуст."}
+          </Text>
+        ) : null}
 
         <View style={styles.productsList}>
           {products.map((product) => (
-            <ProductCard key={product.id} product={product} onPress={() => openDetail(product.id)} />
+            <ProductCard
+              key={product.id}
+              product={product}
+              selectedProductIds={nav.selectedProductIds}
+              onPress={() => void openDetail(product.id)}
+              onToggleSelection={(productId) => setNav((current) => toggleSelection(current, productId))}
+            />
           ))}
         </View>
       </ScrollView>
 
+      {nav.selectedProductIds.length > 0 ? (
+        <ComparisonBar
+          selectedProductIds={nav.selectedProductIds}
+          onCompare={() => setNav((current) => enterComparison(current))}
+          onClear={() => setNav((current) => clearSelection(current))}
+        />
+      ) : null}
       {isProductDetailView(nav) && detail ? <ProductDetail product={detail} onClose={closeDetail} /> : null}
+      {isComparisonView(nav) ? (
+        <ComparisonScreen products={comparisonProducts} onClose={() => setNav((current) => leaveComparison(current))} />
+      ) : null}
     </SafeAreaView>
   );
 }

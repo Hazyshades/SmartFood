@@ -1,4 +1,4 @@
-export { styles } from "./styles.js";
+export { pressableStyleNames, styles } from "./styles.js";
 export { confidenceTone } from "./confidence.js";
 export { sortLabel } from "./format.js";
 export { toggleArray } from "./toggle.js";
