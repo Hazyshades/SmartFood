@@ -138,3 +138,14 @@ npm --workspace @smartfood/api run events:report -- --days=14
 ```
 
 Требуется поднятая БД и применённые миграции (`npm run db:migrate`).
+
+### CSV и per-client output
+
+CSV-режим выводит по одной строке для каждого шага воронки и каждого среза
+`all`, `web`, `mobile`; колонки: `client,step,events,uniqueInstalls,medianSecondsToDetail`.
+
+```powershell
+npm run report:events -- --days=7 --format=csv
+# явная workspace-форма для другого периода:
+npm --workspace @smartfood/api run events:report -- --days=14 --format=csv
+```

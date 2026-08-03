@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { ArrowDownUp, Barcode, Search, ShieldCheck, SlidersHorizontal, X } from "lucide-react";
+import { ArrowDownUp, Barcode, RefreshCw, Search, ShieldCheck, SlidersHorizontal, X } from "lucide-react";
 import type {
   CityDto,
   IngredientFlagKey,
@@ -9,8 +9,13 @@ import type {
   RetailerCode,
   RetailerDto,
 } from "@smartfood/shared";
-import { api, buildCatalogueQuery, type FiltersResponse } from "../api/index.js";
-import { ActiveFilters, FilterPanel, FilterSheet, toggle, type ActiveFilter, type FilterPanelProps } from "../filters/index.js";
+import { createCatalogueApi } from "../api/client.js";
+import { buildCatalogueQuery } from "../api/index.js";
+import type { FiltersResponse } from "../api/index.js";
+import { useAnalytics, useSearchTracking, useStaleShownOnce } from "../analytics/index.js";
+import { ComparisonBar, ComparisonDrawer, ComparisonSelectionProvider, useComparisonSelection } from "../comparison/index.js";
+import { ActiveFilters, FilterPanel, FilterSheet, toggle } from "../filters/index.js";
+import type { ActiveFilter, FilterPanelProps } from "../filters/index.js";
 import { ProductDrawer } from "../product-detail/index.js";
 import { Chip, sortLabel } from "../shared-ui/index.js";
 import { EmptyState } from "./EmptyState.js";
@@ -19,6 +24,34 @@ import { ProductCard } from "./ProductCard.js";
 import { SkeletonGrid } from "./SkeletonGrid.js";
 
 export function App({ embedded = false }: { embedded?: boolean }) {
+  return (
+    <ComparisonSelectionProvider>
+      <CatalogueApp embedded={embedded} />
+    </ComparisonSelectionProvider>
+  );
+}
+
+function StaleBanner({ onRefresh }: { onRefresh: () => void }) {
+  useStaleShownOnce("catalogue");
+
+  return (
+    <div className="stale-banner" role="status">
+      <div>
+        <strong>Часть цен могла устареть</strong>
+        <p>Проверьте время последнего наблюдения перед покупкой.</p>
+      </div>
+      <button type="button" onClick={onRefresh} aria-label="Обновить цены">
+        <RefreshCw size={16} />
+        Обновить
+      </button>
+    </div>
+  );
+}
+
+function CatalogueApp({ embedded }: { embedded: boolean }) {
+  const { track } = useAnalytics();
+  const api = useMemo(() => createCatalogueApi(track), [track]);
+  const { selection, canOpen } = useComparisonSelection();
   const [cities, setCities] = useState<CityDto[]>([]);
   const [retailers, setRetailers] = useState<RetailerDto[]>([]);
   const [filters, setFilters] = useState<FiltersResponse>({ flags: [], presets: [] });
@@ -35,6 +68,13 @@ export function App({ embedded = false }: { embedded?: boolean }) {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [filtersOpen, setFiltersOpen] = useState(false);
+  const [comparisonOpen, setComparisonOpen] = useState(false);
+
+  const selectedCity = cities.find((city) => city.id === cityId);
+  const selectedPresetDto = filters.presets.find((preset) => preset.slug === selectedPreset);
+  const strictFiltersActive = Boolean(selectedPreset || excludeFlags.length || minProtein > 0);
+  const hasFilters = Boolean(selectedRetailers.length || strictFiltersActive);
+  useSearchTracking(q, hasFilters);
 
   useEffect(() => {
     Promise.all([api.cities(), api.filters()])
@@ -43,17 +83,13 @@ export function App({ embedded = false }: { embedded?: boolean }) {
         setFilters(filterList);
       })
       .catch((err: Error) => setError(err.message));
-  }, []);
+  }, [api]);
 
   useEffect(() => {
     api.retailers(cityId)
       .then(setRetailers)
       .catch((err: Error) => setError(err.message));
-  }, [cityId]);
-
-  const selectedCity = cities.find((city) => city.id === cityId);
-  const selectedPresetDto = filters.presets.find((preset) => preset.slug === selectedPreset);
-  const strictFiltersActive = Boolean(selectedPreset || excludeFlags.length || minProtein > 0);
+  }, [api, cityId]);
 
   const queryString = useMemo(
     () =>
@@ -80,16 +116,19 @@ export function App({ embedded = false }: { embedded?: boolean }) {
       })
       .catch((err: Error) => setError(err.message))
       .finally(() => setLoading(false));
-  }, [queryString]);
+  }, [api, queryString]);
 
   useEffect(() => {
     loadProducts();
   }, [loadProducts]);
 
-  const openDetail = async (id: string) => {
+  const openDetail = useCallback((id: string, source: "list" | "compare") => {
+    track("product_opened", { productId: id, source });
     setError(null);
-    setDetail(await api.product(id));
-  };
+    api.product(id)
+      .then(setDetail)
+      .catch((err: Error) => setError(err.message));
+  }, [api, track]);
 
   const activeFilters = useMemo<ActiveFilter[]>(() => {
     const chips: ActiveFilter[] = [];
@@ -136,6 +175,20 @@ export function App({ embedded = false }: { embedded?: boolean }) {
     setMinProtein,
     setQ,
   };
+  const staleVisible = products.some((product) => product.bestOffer?.freshness === "stale");
+  const comparisonProducts = useMemo(() => {
+    const productsById = new Map(products.map((product) => [product.id, product]));
+    return selection.flatMap((id) => {
+      const product = productsById.get(id);
+      return product === undefined ? [] : [product];
+    });
+  }, [products, selection]);
+
+  const openComparison = useCallback(() => {
+    if (!canOpen || comparisonOpen) return;
+    setComparisonOpen(true);
+    track("comparison_viewed", { itemCount: selection.length });
+  }, [canOpen, comparisonOpen, selection.length, track]);
 
   return (
     <main className={`app-shell ${embedded ? "embedded-app" : ""}`}>
@@ -155,7 +208,7 @@ export function App({ embedded = false }: { embedded?: boolean }) {
         </div>
         <label className="search-box">
           <Search size={18} />
-          <input value={q} onChange={(event) => setQ(event.target.value)} placeholder="Название, бренд, состав" />
+          <input aria-label="Поиск по каталогу" value={q} onChange={(event) => setQ(event.target.value)} placeholder="Название, бренд, состав" />
           {q ? (
             <button type="button" onClick={() => setQ("")} aria-label="Очистить поиск">
               <X size={16} />
@@ -163,7 +216,7 @@ export function App({ embedded = false }: { embedded?: boolean }) {
           ) : null}
         </label>
         <div className="mobile-filter-line">
-          <button className="mobile-filter-button" type="button" onClick={() => setFiltersOpen(true)}>
+          <button className="mobile-filter-button" type="button" onClick={() => setFiltersOpen(true)} aria-label="Открыть фильтры">
             <SlidersHorizontal size={18} />
             Фильтры
           </button>
@@ -184,6 +237,7 @@ export function App({ embedded = false }: { embedded?: boolean }) {
               <Chip key={option} label={sortLabel(option)} selected={sort === option} onClick={() => setSort(option)} compact />
             ))}
           </div>
+          {staleVisible ? <StaleBanner onRefresh={loadProducts} /> : null}
         </div>
 
         <div className="desktop-active-filters">
@@ -204,13 +258,15 @@ export function App({ embedded = false }: { embedded?: boolean }) {
         ) : products.length > 0 ? (
           <div className="product-grid" aria-busy={loading}>
             {products.map((product) => (
-              <ProductCard key={product.id} product={product} onOpen={() => openDetail(product.id)} />
+              <ProductCard key={product.id} product={product} onOpen={() => openDetail(product.id, "list")} />
             ))}
           </div>
         ) : !loading && !error ? (
-          <EmptyState strict={strictFiltersActive} />
+          <EmptyState variant={strictFiltersActive ? "strict" : q.trim() ? "query" : "no-data"} />
         ) : null}
       </section>
+
+      {selection.length > 0 ? <ComparisonBar onCompare={openComparison} /> : null}
 
       {filtersOpen ? (
         <FilterSheet onClose={() => setFiltersOpen(false)}>
@@ -219,6 +275,13 @@ export function App({ embedded = false }: { embedded?: boolean }) {
       ) : null}
 
       {detail ? <ProductDrawer product={detail} onClose={() => setDetail(null)} /> : null}
+      {comparisonOpen ? (
+        <ComparisonDrawer
+          products={comparisonProducts}
+          onClose={() => setComparisonOpen(false)}
+          onOpenProduct={(productId) => openDetail(productId, "compare")}
+        />
+      ) : null}
     </main>
   );
 }

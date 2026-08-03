@@ -1,9 +1,13 @@
-import { Pressable, ScrollView, Text, View } from "react-native";
+import { Linking, Pressable, ScrollView, Text, View } from "react-native";
 import { Info, X } from "lucide-react-native";
 import type { ProductDetailDto } from "@smartfood/shared";
+import { useAnalytics } from "../analytics/index.js";
 import { ConfidenceBadge, styles } from "../shared-ui/index.js";
 
 export function ProductDetail({ product, onClose }: { product: ProductDetailDto; onClose: () => void }) {
+  const { analytics } = useAnalytics();
+  const sourceUrl = product.sourceUrls[0];
+  const retailerCode = product.bestOffer?.retailerCode ?? "unknown";
   return (
     <View style={styles.sheetOverlay}>
       <View style={styles.sheet}>
@@ -27,6 +31,18 @@ export function ProductDetail({ product, onClose }: { product: ProductDetailDto;
               </View>
             ))}
           </View>
+          {sourceUrl ? (
+            <Pressable
+              accessibilityLabel="Открыть источник предложения"
+              onPress={() => {
+                analytics.track("store_link_clicked", { retailerCode });
+                void Linking.openURL(sourceUrl);
+              }}
+              style={styles.storeLinkButton}
+            >
+              <Text style={styles.storeLinkText}>К предложению</Text>
+            </Pressable>
+          ) : null}
         </ScrollView>
       </View>
     </View>
