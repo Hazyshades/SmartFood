@@ -8,11 +8,23 @@
     "assetBundlePatterns": ["**/*"],
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "ru.smartfood.mvp"
+      "bundleIdentifier": "ru.smartfood.mvp",
+      "infoPlist": {
+        "NSCameraUsageDescription": "SmartFood использует камеру, чтобы отсканировать штрихкод продукта у полки магазина."
+      }
     },
     "android": {
-      "package": "ru.smartfood.mvp"
+      "package": "ru.smartfood.mvp",
+      "permissions": ["android.permission.CAMERA"]
     },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Разрешите SmartFood использовать камеру, чтобы сканировать штрихкоды продуктов."
+        }
+      ]
+    ],
     "extra": {
       "apiUrl": "http://localhost:3000"
     }

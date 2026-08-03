@@ -21,25 +21,40 @@ import type {
 import { useAnalytics, createStaleGuard, useSearchTracking } from "../analytics/index.js";
 import { buildCatalogueQuery } from "../api/index.js";
 import type { FiltersResponse } from "../api/index.js";
+import { BarcodeScannerScreen } from "../barcode/index.js";
 import { ComparisonBar, ComparisonScreen } from "../comparison/index.js";
 import { FilterControls } from "../filters/index.js";
 import {
   clearSelection,
   closeProductDetail,
+  closeScanner,
   createInitialCatalogueNavState,
   enterComparison,
+  isCatalogueView,
   isComparisonView,
+  isPreferencesView,
   isProductDetailView,
+  isSavedView,
+  isScannerView,
+  isShoppingListView,
   leaveComparison,
   openProductDetail,
+  openScanner,
+  openTab,
   toggleSelection,
 } from "../navigation/index.js";
+import { PreferencesScreen, usePreferences } from "../preferences/index.js";
 import { ProductDetail } from "../product-detail/index.js";
-import { styles } from "../shared-ui/index.js";
+import { SavedScreen, useSaved } from "../saved/index.js";
+import { BottomTabBar, styles, type BottomTab } from "../shared-ui/index.js";
+import { ShoppingListScreen, useShoppingList } from "../shopping-list/index.js";
 import { ProductCard } from "./ProductCard.js";
 
 export function CatalogueApp() {
   const { analytics, catalogue } = useAnalytics();
+  const { preferences, ready: preferencesReady } = usePreferences();
+  const { list: savedList } = useSaved();
+  const { uncheckedCount } = useShoppingList();
   const [staleGuard] = useState(createStaleGuard);
   const [cities, setCities] = useState<CityDto[]>([]);
   const [retailers, setRetailers] = useState<RetailerDto[]>([]);
@@ -57,6 +72,22 @@ export function CatalogueApp() {
   const [detail, setDetail] = useState<ProductDetailDto | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [nav, setNav] = useState(createInitialCatalogueNavState);
+  const [preferencesSeeded, setPreferencesSeeded] = useState(false);
+
+  // Seed filters from persisted preferences once, on first hydration.
+  useEffect(() => {
+    if (!preferencesReady || preferencesSeeded) {
+      return;
+    }
+    if (preferences.retailerCodes.length > 0) {
+      setSelectedRetailers(preferences.retailerCodes);
+    }
+    if (preferences.excludeFlags.length > 0) {
+      setExcludeFlags(preferences.excludeFlags);
+    }
+    setPreferencesSeeded(true);
+  }, [preferencesReady, preferencesSeeded, preferences.retailerCodes, preferences.excludeFlags]);
+
   const hasFilters = selectedRetailers.length > 0
     || selectedPreset.length > 0
     || excludeFlags.length > 0
@@ -137,84 +168,126 @@ export function CatalogueApp() {
     setDetail(null);
   }
 
+  const activeTab: BottomTab = isSavedView(nav)
+    ? "saved"
+    : isShoppingListView(nav)
+      ? "list"
+      : isPreferencesView(nav)
+        ? "preferences"
+        : "catalogue";
+
   return (
     <SafeAreaView style={styles.safe}>
       <StatusBar barStyle="dark-content" />
       <View style={styles.header}>
         <View>
           <Text style={styles.appName}>SmartFood</Text>
-          <Text style={styles.subtle}>{total} продуктов</Text>
+          <Text style={styles.subtle}>{tabHeaderSubtitle(activeTab, total)}</Text>
         </View>
-        <Pressable style={styles.iconButton} accessibilityLabel="Barcode lookup">
+        <Pressable
+          style={styles.iconButton}
+          accessibilityLabel="Открыть сканер штрихкода"
+          onPress={() => setNav((current) => openScanner(current))}
+        >
           <Barcode size={22} color="#1d2633" />
         </Pressable>
       </View>
 
-      <ScrollView style={styles.scroll} contentContainerStyle={styles.content}>
-        <FilterControls
-          q={q}
-          setQ={setQ}
-          cities={cities}
-          cityId={cityId}
-          setCityId={setCityId}
-          retailers={retailers}
-          selectedRetailers={selectedRetailers}
-          setSelectedRetailers={setSelectedRetailers}
-          filters={filters}
-          selectedPreset={selectedPreset}
-          setSelectedPreset={setSelectedPreset}
-          excludeFlags={excludeFlags}
-          setExcludeFlags={setExcludeFlags}
-          minProtein={minProtein}
-          setMinProtein={setMinProtein}
-          sort={sort}
-          setSort={setSort}
-        />
+      {activeTab === "catalogue" ? (
+        <ScrollView style={styles.scroll} contentContainerStyle={styles.content}>
+          <FilterControls
+            q={q}
+            setQ={setQ}
+            cities={cities}
+            cityId={cityId}
+            setCityId={setCityId}
+            retailers={retailers}
+            selectedRetailers={selectedRetailers}
+            setSelectedRetailers={setSelectedRetailers}
+            filters={filters}
+            selectedPreset={selectedPreset}
+            setSelectedPreset={setSelectedPreset}
+            excludeFlags={excludeFlags}
+            setExcludeFlags={setExcludeFlags}
+            minProtein={minProtein}
+            setMinProtein={setMinProtein}
+            sort={sort}
+            setSort={setSort}
+          />
 
-        {staleVisible ? (
-          <View style={styles.staleBanner}>
-            <Text style={styles.staleBannerText}>Часть цен может быть неактуальна — проверьте дату предложения.</Text>
+          {staleVisible ? (
+            <View style={styles.staleBanner}>
+              <Text style={styles.staleBannerText}>Часть цен может быть неактуальна — проверьте дату предложения.</Text>
+            </View>
+          ) : null}
+          {error ? (
+            <View style={styles.errorPanel}>
+              <Text style={styles.error}>{error}</Text>
+              <Pressable accessibilityLabel="Повторить загрузку" onPress={loadProducts} style={styles.retryButton}>
+                <Text style={styles.retryButtonText}>Повторить</Text>
+              </Pressable>
+            </View>
+          ) : null}
+          {loading ? <ActivityIndicator style={styles.loader} color="#25734d" /> : null}
+          {!loading && !error && products.length === 0 ? (
+            <Text style={styles.subtle}>
+              {q.length > 0 || hasFilters ? "Ничего не найдено с текущими фильтрами." : "Каталог пока пуст."}
+            </Text>
+          ) : null}
+
+          <View style={styles.productsList}>
+            {products.map((product) => (
+              <ProductCard
+                key={product.id}
+                product={product}
+                selectedProductIds={nav.selectedProductIds}
+                onPress={() => void openDetail(product.id)}
+                onToggleSelection={(productId) => setNav((current) => toggleSelection(current, productId))}
+              />
+            ))}
           </View>
-        ) : null}
-        {error ? (
-          <View style={styles.errorPanel}>
-            <Text style={styles.error}>{error}</Text>
-            <Pressable accessibilityLabel="Повторить загрузку" onPress={loadProducts} style={styles.retryButton}>
-              <Text style={styles.retryButtonText}>Повторить</Text>
-            </Pressable>
-          </View>
-        ) : null}
-        {loading ? <ActivityIndicator style={styles.loader} color="#25734d" /> : null}
-        {!loading && !error && products.length === 0 ? (
-          <Text style={styles.subtle}>
-            {q.length > 0 || hasFilters ? "Ничего не найдено с текущими фильтрами." : "Каталог пока пуст."}
-          </Text>
-        ) : null}
+        </ScrollView>
+      ) : null}
 
-        <View style={styles.productsList}>
-          {products.map((product) => (
-            <ProductCard
-              key={product.id}
-              product={product}
-              selectedProductIds={nav.selectedProductIds}
-              onPress={() => void openDetail(product.id)}
-              onToggleSelection={(productId) => setNav((current) => toggleSelection(current, productId))}
-            />
-          ))}
-        </View>
-      </ScrollView>
+      {activeTab === "saved" ? <SavedScreen onOpenProduct={(id) => void openDetail(id)} /> : null}
+      {activeTab === "list" ? <ShoppingListScreen /> : null}
+      {activeTab === "preferences" ? <PreferencesScreen /> : null}
 
-      {nav.selectedProductIds.length > 0 ? (
+      {nav.selectedProductIds.length > 0 && isCatalogueView(nav) ? (
         <ComparisonBar
           selectedProductIds={nav.selectedProductIds}
           onCompare={() => setNav((current) => enterComparison(current))}
           onClear={() => setNav((current) => clearSelection(current))}
         />
       ) : null}
+
+      <BottomTabBar
+        active={activeTab}
+        onSelect={(tab) => setNav((current) => openTab(current, tab))}
+        savedCount={savedList.items.length}
+        uncheckedCount={uncheckedCount}
+      />
+
       {isProductDetailView(nav) && detail ? <ProductDetail product={detail} onClose={closeDetail} /> : null}
       {isComparisonView(nav) ? (
         <ComparisonScreen products={comparisonProducts} onClose={() => setNav((current) => leaveComparison(current))} />
       ) : null}
+      {isScannerView(nav) ? (
+        <BarcodeScannerScreen
+          onClose={() => setNav((current) => closeScanner(current))}
+          onOpenLocalProduct={(productId) => {
+            setNav((current) => closeScanner(current));
+            void openDetail(productId);
+          }}
+        />
+      ) : null}
     </SafeAreaView>
   );
+}
+
+function tabHeaderSubtitle(tab: BottomTab, total: number): string {
+  if (tab === "saved") return "Сохранённые";
+  if (tab === "list") return "Список покупок";
+  if (tab === "preferences") return "Настройки";
+  return `${total} продуктов`;
 }

@@ -7,6 +7,7 @@ export * from "./normalization/ingredients.js";
 export * from "./normalization/nutrition.js";
 export * from "./normalization/product.js";
 export * from "./normalization/text.js";
+export * from "./enrichment/index.js";
 
 import { join } from "node:path";
 import type { CityContext, NormalizedProductInput, RetailerAdapter } from "./types.js";

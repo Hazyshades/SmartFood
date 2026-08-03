@@ -1,6 +1,15 @@
 import { filterPresets, filterQuerySchema, type FilterQuery, type IngredientFlagKey, type RetailerCode } from "@smartfood/shared";
 
-export function parseProductsQuery(raw: Record<string, unknown>): FilterQuery & { maxCarbsPer100g?: number } {
+/**
+ * Result of `parseProductsQuery`: FilterQuery plus the derived `maxCarbsPer100g`
+ * that some presets inject. Exposed as a named type so consumers do not depend
+ * on `ReturnType<typeof parseProductsQuery>`.
+ */
+export interface ParsedProductsQuery extends FilterQuery {
+  maxCarbsPer100g?: number;
+}
+
+export function parseProductsQuery(raw: Record<string, unknown>): ParsedProductsQuery {
   const parsed = filterQuerySchema.parse({
     cityId: asSingle(raw.cityId) ?? "moscow",
     retailers: asArray(raw.retailers) as RetailerCode[],

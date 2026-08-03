@@ -1,5 +1,6 @@
 import { buildProductQuery, createCatalogueClient } from "@smartfood/shared";
 import type {
+  BarcodeLookupDtoParsed,
   CityDto,
   ProductDetailDto,
   ProductsListDto,
@@ -19,6 +20,7 @@ export interface MobileCatalogueApi {
   retailers(cityId: string): Promise<RetailerDto[]>;
   products(queryString: string): Promise<ProductsListDto>;
   product(id: string): Promise<ProductDetailDto>;
+  barcodeLookup(barcode: string, cityId?: string): Promise<BarcodeLookupDtoParsed>;
 }
 
 export const api: MobileCatalogueApi = {
@@ -27,6 +29,7 @@ export const api: MobileCatalogueApi = {
   retailers: catalogue.getRetailers.bind(catalogue),
   products: catalogue.getProducts.bind(catalogue),
   product: catalogue.getProduct.bind(catalogue),
+  barcodeLookup: catalogue.getBarcodeLookup.bind(catalogue),
 };
 
 export function buildCatalogueQuery(input: ProductQueryInput): string {

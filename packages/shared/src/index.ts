@@ -9,6 +9,9 @@ export type FreshnessState = (typeof freshnessStates)[number];
 export const qualityGateStatuses = ["pass", "warn", "fail"] as const;
 export type QualityGateStatus = (typeof qualityGateStatuses)[number];
 
+export const barcodeSources = ["retailer", "openfoodfacts"] as const;
+export type BarcodeSource = (typeof barcodeSources)[number];
+
 export const DEFAULT_INGEST_INGREDIENTS_COVERAGE_WARN = 0.5;
 export const DEFAULT_INGEST_NUTRITION_COVERAGE_WARN = 0.3;
 export const NUTRITION_CONFLICT_EPSILON = 0.05;
@@ -161,6 +164,31 @@ export interface ProductDetailDto extends ProductCardDto {
   sourceUrls: string[];
 }
 
+export interface ExternalProductDto {
+  source: "openfoodfacts";
+  barcode: string;
+  name: string;
+  brand: string | null;
+  imageUrl: string | null;
+  ingredientsText: string | null;
+  nutrition: NutritionDto | null;
+  sourceUrl: string;
+}
+
+export type BarcodeMatch = "local" | "external" | "none";
+export type BarcodeReason = "invalid-barcode" | "not-found" | "conflict";
+
+export interface BarcodeLookupDto {
+  barcode: string;
+  normalizedBarcode: string | null;
+  match: BarcodeMatch;
+  confidence: ConfidenceState;
+  freshness: FreshnessState;
+  reason: BarcodeReason | null;
+  product: ProductDetailDto | null;
+  externalProduct: ExternalProductDto | null;
+}
+
 export interface IngestionQualityReportDto {
   productCount: number;
   offerCount: number;
@@ -188,6 +216,8 @@ export interface DataHealthRetailerDto {
   ingredientsCoverage: number;
   nutritionCoverage: number;
   confirmedNutritionCoverage: number;
+  barcodeCoverage: number;
+  confirmedBarcodeCoverage: number;
 }
 
 export interface DataHealthRunDto {
@@ -217,6 +247,8 @@ export interface DataHealthReportDto {
     ingredientsCoverage: number;
     nutritionCoverage: number;
     confirmedNutritionCoverage: number;
+    barcodeCoverage: number;
+    confirmedBarcodeCoverage: number;
   };
   retailers: DataHealthRetailerDto[];
   latestRuns: DataHealthRunDto[];
@@ -308,6 +340,8 @@ export {
   productDetailDtoSchema,
   productsListDtoSchema,
   filtersResponseSchema,
+  externalProductDtoSchema,
+  barcodeLookupDtoSchema,
 } from "./api/index.js";
 export type {
   ProductQueryInput,
@@ -316,6 +350,8 @@ export type {
   FetchLike,
   CatalogueClient,
   ProductsListDto,
+  ExternalProductDtoParsed,
+  BarcodeLookupDtoParsed,
 } from "./api/index.js";
 
 export {
@@ -361,3 +397,5 @@ export {
   COMPARISON_MAX_ITEMS,
 } from "./comparison/index.js";
 export type { ComparisonProduct, ComparisonRow } from "./comparison/index.js";
+
+export { normalizeBarcode } from "./barcode/normalize.js";

@@ -13,5 +13,9 @@ export {
   productDetailDtoSchema,
   productsListDtoSchema,
   filtersResponseSchema,
+  externalProductDtoSchema,
+  barcodeLookupDtoSchema,
   type ProductsListDto,
+  type ExternalProductDtoParsed,
+  type BarcodeLookupDtoParsed,
 } from "./schemas.js";

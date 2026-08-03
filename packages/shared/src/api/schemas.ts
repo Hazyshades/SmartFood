@@ -92,9 +92,33 @@ export const filtersResponseSchema = z.object({
   ),
 });
 
+export const externalProductDtoSchema = z.object({
+  source: z.literal("openfoodfacts"),
+  barcode: z.string(),
+  name: z.string(),
+  brand: z.string().nullable(),
+  imageUrl: z.string().nullable(),
+  ingredientsText: z.string().nullable(),
+  nutrition: nutritionDtoSchema.nullable(),
+  sourceUrl: z.string(),
+});
+
+export const barcodeLookupDtoSchema = z.object({
+  barcode: z.string(),
+  normalizedBarcode: z.string().nullable(),
+  match: z.enum(["local", "external", "none"]),
+  confidence: confidenceStateSchema,
+  freshness: freshnessStateSchema,
+  reason: z.enum(["invalid-barcode", "not-found", "conflict"]).nullable(),
+  product: productDetailDtoSchema.nullable(),
+  externalProduct: externalProductDtoSchema.nullable(),
+});
+
 export type CityDtoParsed = z.infer<typeof cityDtoSchema>;
 export type RetailerDtoParsed = z.infer<typeof retailerDtoSchema>;
 export type ProductCardDtoParsed = z.infer<typeof productCardDtoSchema>;
 export type ProductDetailDtoParsed = z.infer<typeof productDetailDtoSchema>;
 export type ProductsListDto = z.infer<typeof productsListDtoSchema>;
 export type FiltersResponseParsed = z.infer<typeof filtersResponseSchema>;
+export type ExternalProductDtoParsed = z.infer<typeof externalProductDtoSchema>;
+export type BarcodeLookupDtoParsed = z.infer<typeof barcodeLookupDtoSchema>;

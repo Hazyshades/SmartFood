@@ -97,16 +97,18 @@ model RawProductSnapshot {
 }
 
 model Product {
-  id           String   @id @default(cuid())
-  canonicalKey String   @unique
-  barcode      String?  @unique
-  name         String
-  brand        String?
-  packageText  String?
-  imageUrls    Json
-  searchText   String   @db.Text
-  createdAt    DateTime @default(now())
-  updatedAt    DateTime @updatedAt
+  id                 String   @id @default(cuid())
+  canonicalKey       String   @unique
+  barcode            String?  @unique
+  barcodeSource      String?
+  barcodeConfidence  String   @default("unknown")
+  name               String
+  brand              String?
+  packageText        String?
+  imageUrls          Json
+  searchText         String   @db.Text
+  createdAt          DateTime @default(now())
+  updatedAt          DateTime @updatedAt
 
   sourceLinks       ProductSourceLink[]
   offers            ProductOffer[]
@@ -117,6 +119,7 @@ model Product {
 
   @@index([name])
   @@index([brand])
+  @@index([barcodeConfidence])
 }
 
 model ProductSourceLink {

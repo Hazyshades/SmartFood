@@ -1,4 +1,4 @@
-import type { ConfidenceState, IngredientFlagDto, RetailerCode } from "@smartfood/shared";
+import type { BarcodeSource, ConfidenceState, IngredientFlagDto, RetailerCode } from "@smartfood/shared";
 
 export interface CityContext {
   cityId: string;
@@ -63,6 +63,18 @@ export interface NormalizedProductInput {
   sourceProductId: string;
   sourceUrl: string | null;
   barcode: string | null;
+  /**
+   * Provenance of `barcode`; `null` when no EAN is known.
+   * `retailer` means the source system shipped it, `openfoodfacts` means we
+   * back-filled it from OFF and it should be `likely` at best.
+   */
+  barcodeSource: BarcodeSource | null;
+  /**
+   * Confidence of `barcode`. Ingest sets `confirmed` for retailer-provided EANs
+   * and `unknown` when the field is null; enrichment CLI is the only writer of
+   * `likely`/`conflict`.
+   */
+  barcodeConfidence: ConfidenceState;
   name: string;
   brand: string | null;
   packageText: string | null;

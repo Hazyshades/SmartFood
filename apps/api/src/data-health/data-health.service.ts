@@ -12,6 +12,19 @@ import {
 } from "@smartfood/shared";
 import { PrismaService } from "../prisma/prisma.service.js";
 
+interface RetailerRow {
+  retailerName: string;
+  offerCount: number;
+  freshOfferCount: number;
+  staleOfferCount: number;
+  unknownFreshnessCount: number;
+  withIngredients: number;
+  withNutrition: number;
+  withConfirmedNutrition: number;
+  withBarcode: number;
+  withConfirmedBarcode: number;
+}
+
 @Injectable()
 export class DataHealthService {
   constructor(@Inject(PrismaService) private readonly prisma: PrismaService) {}
@@ -27,7 +40,9 @@ export class DataHealthService {
         where: { cityId },
         include: {
           product: {
-            include: {
+            select: {
+              barcode: true,
+              barcodeConfidence: true,
               ingredients: true,
               nutrition: true,
             },
@@ -49,46 +64,19 @@ export class DataHealthService {
       withIngredients: 0,
       withNutrition: 0,
       withConfirmedNutrition: 0,
+      withBarcode: 0,
+      withConfirmedBarcode: 0,
     };
 
-    type Row = {
-      retailerName: string;
-      offerCount: number;
-      freshOfferCount: number;
-      staleOfferCount: number;
-      unknownFreshnessCount: number;
-      withIngredients: number;
-      withNutrition: number;
-      withConfirmedNutrition: number;
-    };
-
-    const byRetailer = new Map<string, Row>();
+    const byRetailer = new Map<string, RetailerRow>();
     for (const retailer of retailers) {
-      byRetailer.set(retailer.code, {
-        retailerName: retailer.name,
-        offerCount: 0,
-        freshOfferCount: 0,
-        staleOfferCount: 0,
-        unknownFreshnessCount: 0,
-        withIngredients: 0,
-        withNutrition: 0,
-        withConfirmedNutrition: 0,
-      });
+      byRetailer.set(retailer.code, emptyRetailerRow(retailer.name));
     }
 
     for (const offer of offers) {
       let row = byRetailer.get(offer.retailerCode);
       if (!row) {
-        row = {
-          retailerName: offer.retailerName,
-          offerCount: 0,
-          freshOfferCount: 0,
-          staleOfferCount: 0,
-          unknownFreshnessCount: 0,
-          withIngredients: 0,
-          withNutrition: 0,
-          withConfirmedNutrition: 0,
-        };
+        row = emptyRetailerRow(offer.retailerName);
         byRetailer.set(offer.retailerCode, row);
       }
 
@@ -118,6 +106,14 @@ export class DataHealthService {
         row.withConfirmedNutrition += 1;
         overall.withConfirmedNutrition += 1;
       }
+      if (offer.product.barcode) {
+        row.withBarcode += 1;
+        overall.withBarcode += 1;
+        if (offer.product.barcodeConfidence === "confirmed") {
+          row.withConfirmedBarcode += 1;
+          overall.withConfirmedBarcode += 1;
+        }
+      }
     }
 
     const retailerDtos: DataHealthRetailerDto[] = [...byRetailer.entries()].map(([code, row]) => ({
@@ -130,6 +126,8 @@ export class DataHealthService {
       ingredientsCoverage: ratio(row.withIngredients, row.offerCount),
       nutritionCoverage: ratio(row.withNutrition, row.offerCount),
       confirmedNutritionCoverage: ratio(row.withConfirmedNutrition, row.offerCount),
+      barcodeCoverage: ratio(row.withBarcode, row.offerCount),
+      confirmedBarcodeCoverage: ratio(row.withConfirmedBarcode, row.offerCount),
     }));
 
     const latestRuns: DataHealthRunDto[] = runs.map((run) => ({
@@ -159,11 +157,28 @@ export class DataHealthService {
         ingredientsCoverage: ratio(overall.withIngredients, overall.offerCount),
         nutritionCoverage: ratio(overall.withNutrition, overall.offerCount),
         confirmedNutritionCoverage: ratio(overall.withConfirmedNutrition, overall.offerCount),
+        barcodeCoverage: ratio(overall.withBarcode, overall.offerCount),
+        confirmedBarcodeCoverage: ratio(overall.withConfirmedBarcode, overall.offerCount),
       },
       retailers: retailerDtos,
       latestRuns,
     };
   }
+}
+
+function emptyRetailerRow(retailerName: string): RetailerRow {
+  return {
+    retailerName,
+    offerCount: 0,
+    freshOfferCount: 0,
+    staleOfferCount: 0,
+    unknownFreshnessCount: 0,
+    withIngredients: 0,
+    withNutrition: 0,
+    withConfirmedNutrition: 0,
+    withBarcode: 0,
+    withConfirmedBarcode: 0,
+  };
 }
 
 function ratio(part: number, whole: number): number {

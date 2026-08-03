@@ -1,4 +1,5 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
+import type { PrismaService } from "../prisma/prisma.service.js";
 import { DataHealthService } from "./data-health.service.js";
 
 describe("DataHealthService", () => {
@@ -6,7 +7,7 @@ describe("DataHealthService", () => {
     vi.useRealTimers();
   });
 
-  it("aggregates freshness and coverage by retailer", async () => {
+  it("aggregates freshness, coverage, and barcode presence by retailer", async () => {
     vi.useFakeTimers();
     vi.setSystemTime(new Date("2026-07-22T12:00:00.000Z"));
 
@@ -24,6 +25,8 @@ describe("DataHealthService", () => {
             retailerName: "METRO",
             observedAt: new Date("2026-07-22T10:00:00.000Z"),
             product: {
+              barcode: "4600000000001",
+              barcodeConfidence: "confirmed",
               ingredients: { rawText: "молоко" },
               nutrition: {
                 proteinPer100g: 3,
@@ -39,6 +42,8 @@ describe("DataHealthService", () => {
             retailerName: "METRO",
             observedAt: new Date("2026-01-01T00:00:00.000Z"),
             product: {
+              barcode: "4600000000002",
+              barcodeConfidence: "likely",
               ingredients: null,
               nutrition: {
                 proteinPer100g: 1,
@@ -47,6 +52,17 @@ describe("DataHealthService", () => {
                 kcalPer100g: null,
                 confidence: "likely",
               },
+            },
+          },
+          {
+            retailerCode: "kuper",
+            retailerName: "Kuper",
+            observedAt: new Date("2026-07-22T11:00:00.000Z"),
+            product: {
+              barcode: null,
+              barcodeConfidence: "unknown",
+              ingredients: null,
+              nutrition: null,
             },
           },
         ],
@@ -60,20 +76,20 @@ describe("DataHealthService", () => {
             cityId: "moscow",
             startedAt: new Date("2026-07-22T12:00:00.000Z"),
             finishedAt: new Date("2026-07-22T12:00:00.000Z"),
-            productsUpserted: 2,
-            offersUpserted: 2,
-            snapshotsCreated: 2,
+            productsUpserted: 3,
+            offersUpserted: 3,
+            snapshotsCreated: 3,
             qualityGateStatus: "pass",
             qualityReport: {
-              productCount: 2,
-              offerCount: 2,
-              snapshotCount: 2,
-              uniqueCanonicalKeys: 2,
+              productCount: 3,
+              offerCount: 3,
+              snapshotCount: 3,
+              uniqueCanonicalKeys: 3,
               duplicateCanonicalKeys: 0,
-              ingredientsCoverage: 0.5,
-              nutritionCoverage: 1,
-              completeNutritionCoverage: 0.5,
-              confirmedNutritionCoverage: 0.5,
+              ingredientsCoverage: 0.33,
+              nutritionCoverage: 0.66,
+              completeNutritionCoverage: 0.33,
+              confirmedNutritionCoverage: 0.33,
               thresholds: { ingredientsCoverageWarn: 0.5, nutritionCoverageWarn: 0.3 },
               reasons: ["coverage thresholds satisfied"],
             },
@@ -83,14 +99,27 @@ describe("DataHealthService", () => {
       },
     };
 
-    const service = new DataHealthService(prisma as any);
+    const service = new DataHealthService(prisma as unknown as PrismaService);
     const report = await service.getReport("moscow");
     expect(report.cityId).toBe("moscow");
-    expect(report.overall.offerCount).toBe(2);
-    expect(report.overall.freshOfferCount).toBe(1);
+    expect(report.overall.offerCount).toBe(3);
+    expect(report.overall.freshOfferCount).toBe(2);
     expect(report.overall.staleOfferCount).toBe(1);
-    expect(report.overall.ingredientsCoverage).toBe(0.5);
-    expect(report.retailers.find((row) => row.retailerCode === "metro")?.offerCount).toBe(2);
+    expect(report.overall.ingredientsCoverage).toBeCloseTo(1 / 3, 3);
+    expect(report.overall.barcodeCoverage).toBeCloseTo(2 / 3, 3);
+    expect(report.overall.confirmedBarcodeCoverage).toBeCloseTo(1 / 3, 3);
+
+    const metro = report.retailers.find((row) => row.retailerCode === "metro");
+    expect(metro?.offerCount).toBe(2);
+    expect(metro?.barcodeCoverage).toBe(1);
+    expect(metro?.confirmedBarcodeCoverage).toBe(0.5);
+
+    // Pyaterochka has zero offers — coverage must be a real 0, not NaN.
+    const py = report.retailers.find((row) => row.retailerCode === "pyaterochka");
+    expect(py?.offerCount).toBe(0);
+    expect(py?.barcodeCoverage).toBe(0);
+    expect(py?.confirmedBarcodeCoverage).toBe(0);
+
     expect(report.latestRuns[0]?.qualityGateStatus).toBe("pass");
   });
 });
