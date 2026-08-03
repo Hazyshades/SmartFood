@@ -13,7 +13,8 @@
     "prisma:migrate:dev": "prisma migrate dev",
     "prisma:seed": "tsx prisma/seed.ts",
     "prisma:ingest": "tsx prisma/ingest-catalog.ts",
-    "events:report": "tsx prisma/events-report.ts"
+    "events:report": "tsx prisma/events-report.ts",
+    "events:synthetic": "tsx prisma/events-synthetic.ts"
   },
   "dependencies": {
     "@nestjs/common": "^11.0.0",

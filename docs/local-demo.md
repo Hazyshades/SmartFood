@@ -149,3 +149,31 @@ npm run report:events -- --days=7 --format=csv
 # явная workspace-форма для другого периода:
 npm --workspace @smartfood/api run events:report -- --days=14 --format=csv
 ```
+
+### Synthetic events для проверки отчёта
+
+`npm run synth:events` строит детерминированную выгрузку событий (одинаковый
+seed → одинаковые числа) и умеет работать без БД. Все install id имеют
+префикс `synthetic-`, поэтому их легко отделить от реальной беты и удалить
+перед стартом настоящего week 1.
+
+Быстрая проверка формата без БД (JSON или CSV, на stdout):
+
+```powershell
+npm run synth:events -- --dry-run --format=csv --installs=30
+npm run synth:events -- --dry-run --format=json --installs=30
+```
+
+Загрузить синтетику в поднятую БД, посмотреть реальный отчёт и вычистить её
+до реальных сессий:
+
+```powershell
+npm run synth:events -- --purge --installs=30
+# … посмотреть npm run report:events как обычно …
+npm run synth:events -- --purge --skip-insert --no-report
+```
+
+`--seed=<n>` меняет распределение (по умолчанию 42), `--days=<n>` — окно
+(по умолчанию 7), `--installs=<n>` — количество синтетических install id
+(по умолчанию 20). Baseline в `docs/product-analytics.md` заполняется только
+по реальным событиям week 1, а не по этому фикстуру.

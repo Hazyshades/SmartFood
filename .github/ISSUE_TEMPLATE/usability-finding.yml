@@ -1,0 +1,113 @@
+name: Usability finding
+description: Log a single confirmed observation from the R3 usability beta. One finding per issue.
+title: "[usability] "
+labels: ["usability", "phase:r3"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use one issue per confirmed finding. Follow the observation protocol in `docs/usability-beta.md`. Never paste last names, phone numbers, email addresses, workplace details, screenshots with personal data, or analytics identifiers.
+  - type: input
+    id: session_date
+    attributes:
+      label: Session date (YYYY-MM-DD)
+      description: Date the session was run.
+      placeholder: 2026-08-11
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - web
+        - mobile
+        - both
+    validations:
+      required: true
+  - type: dropdown
+    id: task
+    attributes:
+      label: Task
+      description: Which of the four tasks from `docs/usability-beta.md` triggered the finding.
+      options:
+        - "1 · Web — поиск состава"
+        - "2 · Web — сравнение 3 товаров"
+        - "3 · Mobile — быстрый выбор"
+        - "4 · Mobile — сравнение"
+        - Other (describe in Observation)
+    validations:
+      required: true
+  - type: dropdown
+    id: funnel_step
+    attributes:
+      label: Funnel step most affected
+      description: Nearest step in `search_performed → product_opened → store_link_clicked`; pick `n/a` when the finding is outside the funnel.
+      options:
+        - search_performed
+        - product_opened
+        - comparison_viewed
+        - store_link_clicked
+        - stale_data_shown
+        - api_error
+        - n/a
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      description: Blocker = task cannot complete without moderator help. High = task completes but with a clear failure. Medium = friction. Low = polish.
+      options:
+        - blocker
+        - high
+        - medium
+        - low
+    validations:
+      required: true
+  - type: input
+    id: participant_alias
+    attributes:
+      label: Participant alias (initial + city only; e.g. `A/Moscow`)
+      placeholder: A/Moscow
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: Observation
+      description: What did you see the participant do or say? Keep it factual — one paragraph is enough.
+    validations:
+      required: true
+  - type: textarea
+    id: expected_vs_actual
+    attributes:
+      label: Expected vs actual
+      description: What did you expect the participant to do given the current UI? What did they do instead?
+    validations:
+      required: true
+  - type: textarea
+    id: quote
+    attributes:
+      label: Anonymized quote (optional)
+      description: Verbatim only if it preserves meaning. Remove first name, city, or any other identifying detail.
+    validations:
+      required: false
+  - type: textarea
+    id: suggested_next_step
+    attributes:
+      label: Suggested next step
+      description: One concrete action — for example "add empty-state hint to filters" or "raise stale banner contrast". Owner and prioritization happen during triage.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy checks
+      options:
+        - label: No last name, phone number, email, workplace, or other PII in this issue.
+          required: true
+        - label: No screenshots with personal data attached.
+          required: true
+        - label: Verbal consent to keep anonymous notes was obtained at session start.
+          required: true

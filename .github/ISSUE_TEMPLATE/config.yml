@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Usability beta plan
+    url: https://github.com/Hazyshades/SmartFood/blob/main/docs/usability-beta.md
+    about: Sessions protocol, feedback channel, and baseline checklist for the R3 beta.
+  - name: Product analytics reference
+    url: https://github.com/Hazyshades/SmartFood/blob/main/docs/product-analytics.md
+    about: Event catalogue and baseline metric definitions with formulas.
