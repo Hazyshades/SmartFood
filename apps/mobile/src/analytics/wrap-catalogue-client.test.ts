@@ -10,6 +10,7 @@ function createFailingClient(message: string): MobileCatalogueApi {
     retailers: fail,
     products: fail,
     product: fail,
+    barcodeLookup: fail,
   };
 }
 

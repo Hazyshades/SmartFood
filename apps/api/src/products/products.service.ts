@@ -1,7 +1,10 @@
 import { Inject, Injectable } from "@nestjs/common";
 import { Prisma, type Product, type ProductOffer, type IngredientFlag, type IngredientText, type NutritionFact, type ProductSourceLink } from "@prisma/client";
 import type {
+  BarcodeLookupDto,
   ConfidenceState,
+  ExternalProductDto,
+  FreshnessState,
   IngredientFlagDto,
   IngredientFlagKey,
   ProductCardDto,
@@ -9,11 +12,17 @@ import type {
   ProductOfferDto,
   RetailerCode,
 } from "@smartfood/shared";
-import { DEFAULT_OFFER_FRESHNESS_MAX_AGE_HOURS, flagLabels, resolveOfferFreshness } from "@smartfood/shared";
+import {
+  DEFAULT_OFFER_FRESHNESS_MAX_AGE_HOURS,
+  flagLabels,
+  normalizeBarcode,
+  resolveOfferFreshness,
+} from "@smartfood/shared";
 import { PrismaService } from "../prisma/prisma.service.js";
-import type { parseProductsQuery } from "./query.js";
+import { OpenFoodFactsClient } from "../external/open-food-facts.client.js";
+import type { ParsedProductsQuery } from "./query.js";
 
-type ParsedProductsQuery = ReturnType<typeof parseProductsQuery>;
+
 
 type ProductWithRelations = Product & {
   offers: ProductOffer[];
@@ -27,7 +36,10 @@ const trustedConfidence = ["confirmed", "likely"];
 
 @Injectable()
 export class ProductsService {
-  constructor(@Inject(PrismaService) private readonly prisma: PrismaService) {}
+  constructor(
+    @Inject(PrismaService) private readonly prisma: PrismaService,
+    @Inject(OpenFoodFactsClient) private readonly openFoodFacts: OpenFoodFactsClient,
+  ) {}
 
   async list(query: ParsedProductsQuery): Promise<{ items: ProductCardDto[]; page: number; pageSize: number; total: number }> {
     const where = this.buildWhere(query);
@@ -105,6 +117,88 @@ export class ProductsService {
       include: this.includeAll(),
     });
     return product ? this.toDetail(product) : null;
+  }
+
+  /**
+   * Source-aware barcode lookup: normalize → local → conflict guard → OFF fallback.
+   * Never throws for "not found" — always returns a `BarcodeLookupDto` describing
+   * why the search ended, so the client renders explicit provenance.
+   */
+  async lookupBarcode(rawBarcode: string, cityId: string): Promise<BarcodeLookupDto> {
+    const normalized = normalizeBarcode(rawBarcode);
+    if (normalized === null) {
+      return {
+        barcode: rawBarcode,
+        normalizedBarcode: null,
+        match: "none",
+        confidence: "unknown",
+        freshness: "unknown",
+        reason: "invalid-barcode",
+        product: null,
+        externalProduct: null,
+      };
+    }
+
+    const local = await this.prisma.product.findUnique({
+      where: { barcode: normalized },
+      include: this.includeAll(),
+    });
+
+    if (local && local.barcodeConfidence === "conflict") {
+      return {
+        barcode: rawBarcode,
+        normalizedBarcode: normalized,
+        match: "none",
+        confidence: "conflict",
+        freshness: "unknown",
+        reason: "conflict",
+        product: null,
+        externalProduct: null,
+      };
+    }
+
+    if (local) {
+      const detail = this.toDetail(local);
+      const cityOffers = detail.offers.filter((offer) => offer.cityId === cityId);
+      const bestOfferFreshness = pickBestOfferFreshness(cityOffers);
+      return {
+        barcode: rawBarcode,
+        normalizedBarcode: normalized,
+        match: "local",
+        confidence: (local.barcodeConfidence as ConfidenceState) ?? "unknown",
+        freshness: bestOfferFreshness,
+        reason: null,
+        product: detail,
+        externalProduct: null,
+      };
+    }
+
+    const external = await this.openFoodFacts.fetchByBarcode(normalized);
+    if (external) {
+      return {
+        barcode: rawBarcode,
+        normalizedBarcode: normalized,
+        match: "external",
+        // We never let external results claim more than "likely" — the OFF
+        // volunteer data quality is highly variable.
+        confidence: "likely",
+        freshness: "unknown",
+        reason: null,
+        product: null,
+        externalProduct: withExternalBarcode(external, normalized),
+      };
+    }
+
+    return {
+      barcode: rawBarcode,
+      normalizedBarcode: normalized,
+      match: "none",
+      confidence: "unknown",
+      freshness: "unknown",
+      reason: "not-found",
+      product: null,
+      externalProduct: null,
+    };
   }
 
   private buildWhere(query: ParsedProductsQuery): Prisma.ProductWhereInput {
@@ -328,4 +422,20 @@ function toNullableNumber(value: Prisma.Decimal | null | undefined): number | nu
   return value === null || value === undefined ? null : value.toNumber();
 }
 
+/**
+ * Picks the freshest freshness label from the offers list.
+ * Priority: fresh > stale > unknown; a single fresh offer overrides staleness.
+ */
+function pickBestOfferFreshness(offers: readonly ProductOfferDto[]): FreshnessState {
+  if (offers.some((offer) => offer.freshness === "fresh")) {
+    return "fresh";
+  }
+  if (offers.some((offer) => offer.freshness === "stale")) {
+    return "stale";
+  }
+  return "unknown";
+}
 
+function withExternalBarcode(external: ExternalProductDto, barcode: string): ExternalProductDto {
+  return external.barcode === barcode ? external : { ...external, barcode };
+}

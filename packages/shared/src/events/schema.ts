@@ -2,7 +2,7 @@ import { z } from "zod";
 
 /**
  * v1 dictionary of beta funnel events. Closed enum on purpose: adding an event
- * name is a PR to this file, which keeps web/mobile/API names aligned (#18).
+ * name is a PR to this file, which keeps web/mobile/API names aligned (#18, #19, #20).
  */
 export const productEventNames = [
   "session_started",
@@ -12,6 +12,15 @@ export const productEventNames = [
   "stale_data_shown",
   "store_link_clicked",
   "api_error",
+  // R4 barcode scanning (#19)
+  "barcode_scan_started",
+  "barcode_lookup_completed",
+  "barcode_scan_denied",
+  // R4 local preferences and lists (#20)
+  "saved_toggled",
+  "shopping_list_item_added",
+  "shopping_list_item_checked",
+  "preferences_updated",
 ] as const;
 export type ProductEventName = (typeof productEventNames)[number];
 

@@ -22,6 +22,8 @@ export function wrapCatalogueClient({ client, track }: WrapCatalogueClientOption
     retailers: (cityId) => request("/retailers", () => client.retailers(cityId)),
     products: (queryString) => request("/products", () => client.products(queryString)),
     product: (id) => request("/products", () => client.product(id)),
+    barcodeLookup: (barcode, cityId) =>
+      request("/products/by-barcode", () => client.barcodeLookup(barcode, cityId)),
   };
 }
 

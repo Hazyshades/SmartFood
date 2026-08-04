@@ -23,6 +23,9 @@ function failingCatalogue(message: string): CatalogueClient {
     async getProduct() {
       throw new Error(message);
     },
+    async getBarcodeLookup() {
+      throw new Error(message);
+    },
   };
 }
 

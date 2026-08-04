@@ -333,8 +333,10 @@ R5  Public-beta operations
 8. ~~Web catalogue beta (#16)~~ — `ship-web-catalogue-beta`
 9. ~~Mobile catalogue beta (#17)~~ — `ship-mobile-catalogue-beta`
 10. ~~Usability beta plan + funnel report по клиенту (#18)~~ — `usability-beta-plan-and-baseline`
-11. `introduce-barcode-lookup` (R4)
-12. `prepare-public-beta-operations` (R5)
+11. ~~`enrich-catalogue-barcodes` (R4/#33)~~ — barcode confidence, matcher, data-health coverage
+12. ~~`introduce-barcode-lookup` (R4/#19)~~ — source-aware `/products/by-barcode` + Expo scanner
+13. ~~`mobile-local-preferences-and-lists` (R4/#20)~~ — LocalStore + saved/list/preferences + persistent installId
+14. `prepare-public-beta-operations` (R5)
 
 Каждый change должен содержать outcome, границы, data/API/UI impact,
 миграции, тесты, rollout/rollback и измеримый критерий готовности. Не нужно
@@ -392,5 +394,11 @@ Bootstrap профилей: [browser-profiles.md](./browser-profiles.md). Data r
 гейты: `npm run test:unit` (packages/shared, api, mobile, web) — зелёные;
 `openspec validate --strict` — зелёные для всех активных changes.
 
-**Следующий шаг:** R4 in-store loop — начать с `introduce-barcode-lookup`
-(#19), затем персональные списки и persistent installId для mobile (#20).
+R0..R4 закрыты. В R4 влиты:
+- [#33](https://github.com/Hazyshades/SmartFood/issues/33) `enrich-catalogue-barcodes`: pure `matchBarcodeCandidates` + `FixtureOffSearcher`/`LiveOffSearcher`, CLI `npm run --workspace @smartfood/api prisma:enrich-barcodes -- --dry-run --source fixture`, confidence-модель `retailer` (confirmed) / `openfoodfacts` (likely) / `conflict`, миграция `20260804120000_barcode_confidence`, покрытие в `/v1/data-health` (`barcodeCoverage`, `confirmedBarcodeCoverage`).
+- [#19](https://github.com/Hazyshades/SmartFood/issues/19) `introduce-barcode-lookup`: `/v1/products/by-barcode/:barcode` возвращает `BarcodeLookupDto` (`match`, `confidence`, `freshness`, `product | externalProduct | reason`), fallback в Open Food Facts (capped `likely`), `normalizeBarcode` в `@smartfood/shared`, mobile-скрин `BarcodeScannerScreen` c `expo-camera`, manual-ввод, debounce, `BarcodeResultScreen` с явной провенансной пометкой.
+- [#20](https://github.com/Hazyshades/SmartFood/issues/20) `mobile-local-preferences-and-lists`: `LocalStore` (AsyncStorage + in-memory), persistent installId, `SavedProduct`/`ShoppingListItem`/`Preferences` с zod-схемами, bottom-tab bar `Каталог / Сохранённые / Список / Настройки`, preferences seed стартовые фильтры, аналитика `saved_toggled`, `shopping_list_item_added`, `shopping_list_item_checked`, `preferences_updated` только с агрегатами.
+
+Функциональные гейты: `npm run test:unit` (packages/shared, ingest, api, mobile, web) — зелёные 201/201; `npm run build` — зелёный; `openspec validate --strict` — зелёный для трёх R4 changes.
+
+**Следующий шаг:** R5 public beta — начать с `prepare-public-beta-operations`.

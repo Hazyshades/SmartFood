@@ -2,13 +2,20 @@ import { describe, expect, it } from "vitest";
 import {
   clearSelection,
   closeProductDetail,
+  closeScanner,
   createInitialCatalogueNavState,
   enterComparison,
   isCatalogueView,
   isComparisonView,
+  isPreferencesView,
   isProductDetailView,
+  isSavedView,
+  isScannerView,
+  isShoppingListView,
   leaveComparison,
   openProductDetail,
+  openScanner,
+  openTab,
   toggleSelection,
 } from "./catalogue-navigation.js";
 
@@ -19,6 +26,7 @@ describe("catalogue navigation state", () => {
     expect(isCatalogueView(state)).toBe(true);
     expect(isProductDetailView(state)).toBe(false);
     expect(isComparisonView(state)).toBe(false);
+    expect(isScannerView(state)).toBe(false);
   });
 
   it("opens product detail for a selected product id", () => {
@@ -49,5 +57,30 @@ describe("catalogue navigation state", () => {
     const selected = ["one", "two", "three", "four"].reduce(toggleSelection, createInitialCatalogueNavState());
     expect(selected.selectedProductIds).toEqual(["one", "two", "three"]);
     expect(clearSelection(selected).selectedProductIds).toEqual([]);
+  });
+
+  it("opens and closes the scanner without dropping selection", () => {
+    const selected = toggleSelection(toggleSelection(createInitialCatalogueNavState(), "one"), "two");
+    const scanning = openScanner(selected);
+    expect(isScannerView(scanning)).toBe(true);
+    expect(scanning.selectedProductIds).toEqual(["one", "two"]);
+    const back = closeScanner(scanning);
+    expect(isCatalogueView(back)).toBe(true);
+    expect(back.selectedProductIds).toEqual(["one", "two"]);
+  });
+
+  it("switches to saved/list/preferences tabs and back to catalogue preserving selection", () => {
+    const selected = toggleSelection(createInitialCatalogueNavState(), "one");
+    const saved = openTab(selected, "saved");
+    expect(isSavedView(saved)).toBe(true);
+    expect(saved.selectedProductIds).toEqual(["one"]);
+    const list = openTab(saved, "list");
+    expect(isShoppingListView(list)).toBe(true);
+    expect(list.selectedProductIds).toEqual(["one"]);
+    const prefs = openTab(list, "preferences");
+    expect(isPreferencesView(prefs)).toBe(true);
+    const back = openTab(prefs, "catalogue");
+    expect(isCatalogueView(back)).toBe(true);
+    expect(back.selectedProductIds).toEqual(["one"]);
   });
 });

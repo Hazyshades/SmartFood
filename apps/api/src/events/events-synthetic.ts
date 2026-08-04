@@ -124,7 +124,7 @@ const JOURNEYS: JourneyPlan[] = [
   {
     id: "hit_error_and_left",
     weight: 5,
-    build() {
+    build(): EmittedEvent[] {
       return [
         { name: "session_started", offsetSeconds: 0, props: {} },
         {

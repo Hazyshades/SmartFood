@@ -1,10 +1,12 @@
 import { z } from "zod";
 import {
+  barcodeLookupDtoSchema,
   cityDtoSchema,
   filtersResponseSchema,
   productDetailDtoSchema,
   productsListDtoSchema,
   retailerDtoSchema,
+  type BarcodeLookupDtoParsed,
   type CityDtoParsed,
   type FiltersResponseParsed,
   type ProductDetailDtoParsed,
@@ -31,6 +33,7 @@ export interface CatalogueClient {
   getRetailers(cityId: string): Promise<RetailerDtoParsed[]>;
   getProducts(queryString: string): Promise<ProductsListDto>;
   getProduct(id: string): Promise<ProductDetailDtoParsed>;
+  getBarcodeLookup(barcode: string, cityId?: string): Promise<BarcodeLookupDtoParsed>;
 }
 
 /**
@@ -61,6 +64,10 @@ export function createCatalogueClient(options: ApiTransportOptions): CatalogueCl
       getJson(`/retailers?cityId=${encodeURIComponent(cityId)}`, z.array(retailerDtoSchema)),
     getProducts: (queryString: string) => getJson(`/products?${queryString}`, productsListDtoSchema),
     getProduct: (id: string) => getJson(`/products/${encodeURIComponent(id)}`, productDetailDtoSchema),
+    getBarcodeLookup: (barcode: string, cityId?: string) => {
+      const suffix = cityId ? `?cityId=${encodeURIComponent(cityId)}` : "";
+      return getJson(`/products/by-barcode/${encodeURIComponent(barcode)}${suffix}`, barcodeLookupDtoSchema);
+    },
   };
 }
 

@@ -163,6 +163,8 @@ function sampleProduct(overrides: Partial<NormalizedProductInput> = {}): Normali
     sourceProductId: "sku-1",
     sourceUrl: "https://example.test/sku-1",
     barcode: "4600000000001",
+    barcodeSource: "retailer",
+    barcodeConfidence: "confirmed",
     name: "Test yogurt",
     brand: "TestBrand",
     packageText: "200 г",

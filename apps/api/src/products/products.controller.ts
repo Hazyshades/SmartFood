@@ -1,5 +1,5 @@
 import { Controller, Get, Inject, NotFoundException, Param, Query } from "@nestjs/common";
-import type { ProductCardDto, ProductDetailDto } from "@smartfood/shared";
+import type { BarcodeLookupDto, ProductCardDto, ProductDetailDto } from "@smartfood/shared";
 import { ProductsService } from "./products.service.js";
 import { parseProductsQuery } from "./query.js";
 
@@ -12,13 +12,16 @@ export class ProductsController {
     return this.products.list(parseProductsQuery(query));
   }
 
+  /**
+   * Always returns 200 with a `BarcodeLookupDto`. See design D1 in
+   * `openspec/changes/introduce-barcode-lookup/design.md`.
+   */
   @Get("by-barcode/:barcode")
-  async byBarcode(@Param("barcode") barcode: string): Promise<ProductDetailDto> {
-    const product = await this.products.findByBarcode(barcode);
-    if (!product) {
-      throw new NotFoundException(`Product with barcode ${barcode} was not found locally`);
-    }
-    return product;
+  async byBarcode(
+    @Param("barcode") barcode: string,
+    @Query("cityId") cityId = "moscow",
+  ): Promise<BarcodeLookupDto> {
+    return this.products.lookupBarcode(barcode, cityId);
   }
 
   @Get(":id")

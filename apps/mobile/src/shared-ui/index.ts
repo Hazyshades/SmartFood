@@ -6,3 +6,4 @@ export { Chip } from "./Chip.js";
 export { Macro } from "./Macro.js";
 export { ConfidenceBadge } from "./ConfidenceBadge.js";
 export { SectionTitle } from "./SectionTitle.js";
+export { BottomTabBar, type BottomTab, type BottomTabBarProps } from "./BottomTabBar.js";

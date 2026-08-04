@@ -10,6 +10,8 @@ function product(overrides: Partial<NormalizedProductInput> = {}): NormalizedPro
     sourceProductId: "sku-1",
     sourceUrl: null,
     barcode: null,
+    barcodeSource: null,
+    barcodeConfidence: "unknown",
     name: "Test",
     brand: null,
     packageText: null,

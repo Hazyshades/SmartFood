@@ -1,6 +1,6 @@
 import { toggleComparisonSelection } from "@smartfood/shared";
 
-export type CatalogueScreen = "catalogue" | "detail" | "compare";
+export type CatalogueScreen = "catalogue" | "detail" | "compare" | "scan" | "saved" | "list" | "preferences";
 
 export interface CatalogueNavState {
   screen: CatalogueScreen;
@@ -48,6 +48,30 @@ export function leaveComparison(state: CatalogueNavState): CatalogueNavState {
   };
 }
 
+export function openScanner(state: CatalogueNavState): CatalogueNavState {
+  return {
+    ...state,
+    screen: "scan",
+    selectedProductId: null,
+  };
+}
+
+export function closeScanner(state: CatalogueNavState): CatalogueNavState {
+  return {
+    ...state,
+    screen: "catalogue",
+    selectedProductId: null,
+  };
+}
+
+export function openTab(state: CatalogueNavState, tab: "catalogue" | "saved" | "list" | "preferences"): CatalogueNavState {
+  return {
+    ...state,
+    screen: tab,
+    selectedProductId: null,
+  };
+}
+
 export function toggleSelection(state: CatalogueNavState, productId: string): CatalogueNavState {
   return {
     ...state,
@@ -72,4 +96,20 @@ export function isProductDetailView(state: CatalogueNavState): boolean {
 
 export function isComparisonView(state: CatalogueNavState): boolean {
   return state.screen === "compare";
+}
+
+export function isScannerView(state: CatalogueNavState): boolean {
+  return state.screen === "scan";
+}
+
+export function isSavedView(state: CatalogueNavState): boolean {
+  return state.screen === "saved";
+}
+
+export function isShoppingListView(state: CatalogueNavState): boolean {
+  return state.screen === "list";
+}
+
+export function isPreferencesView(state: CatalogueNavState): boolean {
+  return state.screen === "preferences";
 }

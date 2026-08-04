@@ -34,8 +34,9 @@ export function buildNormalizedProduct(input: {
       : input.nutrition
     : textNutrition ?? nutritionFromRussianText("", "unavailable");
   const imageUrls = [...new Set(input.imageUrls ?? [])].filter(Boolean);
-  const canonicalKey = input.barcode
-    ? `barcode:${input.barcode}`
+  const barcode = input.barcode ?? null;
+  const canonicalKey = barcode
+    ? `barcode:${barcode}`
     : makeCanonicalKey([brand, name, packageText]);
 
   return {
@@ -44,7 +45,9 @@ export function buildNormalizedProduct(input: {
     retailerCode: input.rawSnapshot.retailerCode,
     sourceProductId: input.rawSnapshot.sourceProductId,
     sourceUrl: input.rawSnapshot.sourceUrl,
-    barcode: input.barcode ?? null,
+    barcode,
+    barcodeSource: barcode ? "retailer" : null,
+    barcodeConfidence: barcode ? "confirmed" : "unknown",
     name,
     brand,
     packageText,

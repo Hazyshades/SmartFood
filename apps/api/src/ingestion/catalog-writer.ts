@@ -126,6 +126,8 @@ async function upsertNormalizedProduct(
     create: {
       canonicalKey: item.canonicalKey,
       barcode: item.barcode,
+      barcodeSource: item.barcodeSource,
+      barcodeConfidence: item.barcodeConfidence,
       name: item.name,
       brand: item.brand,
       packageText: item.packageText,
@@ -134,6 +136,13 @@ async function upsertNormalizedProduct(
     },
     update: {
       barcode: item.barcode,
+      // Retailer-provided EAN is authoritative; do NOT downgrade an existing
+      // enrichment result to `unknown` when a later run lacks EAN. When EAN
+      // is present we trust the ingest verdict; when absent we leave whatever
+      // enrichment previously stamped in place.
+      ...(item.barcode
+        ? { barcodeSource: item.barcodeSource, barcodeConfidence: item.barcodeConfidence }
+        : {}),
       name: item.name,
       brand: item.brand,
       packageText: item.packageText,
