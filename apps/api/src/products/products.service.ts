@@ -43,13 +43,13 @@ export class ProductsService {
 
   async list(query: ParsedProductsQuery): Promise<{ items: ProductCardDto[]; page: number; pageSize: number; total: number }> {
     const where = this.buildWhere(query);
-    if (query.q) {
-      const ids = await this.searchProductIds(query.q);
-      if (!ids.length) {
-        return { items: [], page: query.page, pageSize: query.pageSize, total: 0 };
-      }
+    const searchIds = query.q ? await this.searchProductIds(query.q) : null;
+    if (searchIds && searchIds.length === 0) {
+      return { items: [], page: query.page, pageSize: query.pageSize, total: 0 };
+    }
+    if (searchIds) {
       const and = Array.isArray(where.AND) ? where.AND : where.AND ? [where.AND] : [];
-      where.AND = [...and, { id: { in: ids } }];
+      where.AND = [...and, { id: { in: searchIds } }];
     }
 
     const skip = (query.page - 1) * query.pageSize;
@@ -58,14 +58,13 @@ export class ProductsService {
       return { items: [], page: query.page, pageSize: query.pageSize, total: 0 };
     }
 
-    if (query.sort === "relevance" && query.q) {
-      const rankedIds = await this.searchProductIds(query.q);
+    if (query.sort === "relevance" && searchIds) {
       const matched = await this.prisma.product.findMany({ where, select: { id: true } });
       const matchedSet = new Set(matched.map((row) => row.id));
-      const orderedIds = rankedIds.filter((id) => matchedSet.has(id));
+      const orderedIds = searchIds.filter((id) => matchedSet.has(id));
       const pageIds = orderedIds.slice(skip, skip + query.pageSize);
       return {
-        items: await this.loadCardsByIds(pageIds, query.cityId),
+        items: await this.loadCardsByIds(pageIds, query.cityId, query.retailers),
         page: query.page,
         pageSize: query.pageSize,
         total: orderedIds.length,
@@ -78,9 +77,9 @@ export class ProductsService {
       if (!matchedIds.length) {
         return { items: [], page: query.page, pageSize: query.pageSize, total: 0 };
       }
-      const pageIds = await this.orderIdsByMinOfferPrice(matchedIds, query.cityId, skip, query.pageSize);
+      const pageIds = await this.orderIdsByMinOfferPrice(matchedIds, query.cityId, query.retailers, skip, query.pageSize);
       return {
-        items: await this.loadCardsByIds(pageIds, query.cityId),
+        items: await this.loadCardsByIds(pageIds, query.cityId, query.retailers),
         page: query.page,
         pageSize: query.pageSize,
         total,
@@ -89,7 +88,7 @@ export class ProductsService {
 
     const products = await this.prisma.product.findMany({
       where,
-      include: this.includeForCity(query.cityId),
+      include: this.includeForCity(query.cityId, query.retailers),
       orderBy: this.buildOrderBy(query),
       skip,
       take: query.pageSize,
@@ -111,13 +110,6 @@ export class ProductsService {
     return product ? this.toDetail(product) : null;
   }
 
-  async findByBarcode(barcode: string): Promise<ProductDetailDto | null> {
-    const product = await this.prisma.product.findUnique({
-      where: { barcode },
-      include: this.includeAll(),
-    });
-    return product ? this.toDetail(product) : null;
-  }
 
   /**
    * Source-aware barcode lookup: normalize → local → conflict guard → OFF fallback.
@@ -272,18 +264,28 @@ export class ProductsService {
 
   private async searchProductIds(q: string): Promise<string[]> {
     const likeQuery = `%${q.replace(/[%_]/g, "\\$&")}%`;
+    // A total order is required: without it, relevance pagination returns a
+    // different page on every request.
     const rows = await this.prisma.$queryRaw<Array<{ id: string }>>`
       SELECT "id"
       FROM "Product"
       WHERE to_tsvector('russian', COALESCE("searchText", '')) @@ plainto_tsquery('russian', ${q})
          OR "searchText" ILIKE ${likeQuery}
+      ORDER BY ts_rank(to_tsvector('russian', COALESCE("searchText", '')), plainto_tsquery('russian', ${q})) DESC, "id" ASC
     `;
     return rows.map((row) => row.id);
   }
 
-  private includeForCity(cityId: string) {
+  private offerScope(cityId: string, retailers: readonly string[]) {
     return {
-      offers: { where: { cityId }, orderBy: { priceValue: "asc" as const } },
+      cityId,
+      ...(retailers.length > 0 ? { retailerCode: { in: [...retailers] } } : {}),
+    };
+  }
+
+  private includeForCity(cityId: string, retailers: readonly string[] = []) {
+    return {
+      offers: { where: this.offerScope(cityId, retailers), orderBy: { priceValue: "asc" as const } },
       flags: true,
       nutrition: true,
       ingredients: true,
@@ -312,7 +314,13 @@ export class ProductsService {
     return [{ name: "asc" }];
   }
 
-  private async orderIdsByMinOfferPrice(ids: string[], cityId: string, skip: number, take: number): Promise<string[]> {
+  private async orderIdsByMinOfferPrice(
+    ids: string[],
+    cityId: string,
+    retailers: readonly string[],
+    skip: number,
+    take: number,
+  ): Promise<string[]> {
     if (!ids.length) {
       return [];
     }
@@ -323,6 +331,7 @@ export class ProductsService {
         SELECT "productId", MIN("priceValue") AS min_price
         FROM "ProductOffer"
         WHERE "cityId" = ${cityId}
+          ${retailers.length > 0 ? Prisma.sql`AND "retailerCode" IN (${Prisma.join(retailers)})` : Prisma.empty}
         GROUP BY "productId"
       ) prices ON prices."productId" = p.id
       WHERE p.id IN (${Prisma.join(ids)})
@@ -332,13 +341,17 @@ export class ProductsService {
     return rows.map((row) => row.id);
   }
 
-  private async loadCardsByIds(ids: string[], cityId: string): Promise<ProductCardDto[]> {
+  private async loadCardsByIds(
+    ids: string[],
+    cityId: string,
+    retailers: readonly string[] = [],
+  ): Promise<ProductCardDto[]> {
     if (!ids.length) {
       return [];
     }
     const unordered = await this.prisma.product.findMany({
       where: { id: { in: ids } },
-      include: this.includeForCity(cityId),
+      include: this.includeForCity(cityId, retailers),
     });
     const byId = new Map(unordered.map((product) => [product.id, product]));
     return ids

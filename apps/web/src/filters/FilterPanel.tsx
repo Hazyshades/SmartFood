@@ -1,4 +1,4 @@
-import { Barcode, Check, Filter, MapPin, Search, Store, X } from "lucide-react";
+import { Check, Filter, MapPin, Search, Store, X } from "lucide-react";
 import { Chip, ControlBlock } from "../shared-ui/index.js";
 import { toggle } from "./toggle.js";
 import type { FilterPanelProps } from "./types.js";
@@ -31,9 +31,6 @@ export function FilterPanel({
             <h1>SmartFood</h1>
             <p>{total.toLocaleString("ru-RU")} продуктов</p>
           </div>
-          <button className="icon-button" type="button" aria-label="Сканер штрихкода">
-            <Barcode size={20} />
-          </button>
         </div>
       ) : null}
 

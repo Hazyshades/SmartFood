@@ -18,6 +18,9 @@ from Korotko.nutrition import NUTRITION_FIELDS
 
 
 PLACEHOLDER_NAMES = {"ничего не нашлось", "товаров не найдено", ""}
+# `korotko` is the legacy v1 dump: it has no identity provenance and must not
+# pass a health-readiness check even under a v2 category header.
+PRODUCT_RECORD_MODES = {"korotko-v2"}
 
 
 def parse_args() -> argparse.Namespace:
@@ -208,6 +211,25 @@ def main() -> None:
                 {"file": relative, "issue": "product_identity_unverified", "count": invalid_identity_count}
             )
 
+        # A v2 category can still carry legacy product records, e.g. when a
+        # refresh failed and the previous row was kept. Check each record, not
+        # just the category header, or the export looks health-ready.
+        stale_records = [
+            external_id(product)
+            for product in products
+            if isinstance(product, dict)
+            and isinstance(product.get("source"), dict)
+            and str(product["source"].get("mode") or "") not in PRODUCT_RECORD_MODES
+        ]
+        if stale_records:
+            category_issues.append(
+                {
+                    "file": relative,
+                    "issue": "product_record_not_current_version",
+                    "count": len(stale_records),
+                    "sample": [product_id for product_id in stale_records[:5] if product_id],
+                }
+            )
         for product in products:
             if not isinstance(product, dict):
                 continue

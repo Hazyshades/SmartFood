@@ -149,6 +149,7 @@ function createFakePrisma() {
         return { count: data.length };
       }),
     },
+    $transaction: vi.fn(async (fn: (tx: any) => Promise<any>) => fn(prisma)),
   };
 
   return { prisma: prisma as any, state };
@@ -289,5 +290,45 @@ describe("ingestCatalog", () => {
     expect(run.status).toBe("failed");
     expect(run.errorMessage).toContain("barcode conflict");
     expect(run.finishedAt).toBeInstanceOf(Date);
+  });
+
+  it("wraps each product in a transaction so a mid-sequence failure cannot half-write it", async () => {
+    await ingestCatalog(fake.prisma, [sampleProduct(), sampleProduct({ canonicalKey: "metro:sku-2", sourceProductId: "sku-2" })], {
+      trigger: "seed",
+      dataRoot: "/tmp/data",
+      cityId: "moscow",
+    });
+
+    expect(fake.prisma.$transaction).toHaveBeenCalledTimes(2);
+  });
+
+  it("keeps an enriched barcode and its provenance when a later snapshot has no EAN", async () => {
+    const first = await ingestCatalog(fake.prisma, [sampleProduct()], {
+      trigger: "seed",
+      dataRoot: "/tmp/data",
+      cityId: "moscow",
+    });
+    expect(first.status).toBe("succeeded");
+
+    // Stand in for an Open Food Facts enrichment result.
+    const product = [...fake.state.productsByCanonical.values()][0];
+    Object.assign(product, {
+      barcode: "4600000000099",
+      barcodeSource: "openfoodfacts",
+      barcodeConfidence: "confirmed",
+    });
+
+    await ingestCatalog(fake.prisma, [
+      sampleProduct({ barcode: null, barcodeSource: null, barcodeConfidence: "unknown" }),
+    ], {
+      trigger: "seed",
+      dataRoot: "/tmp/data",
+      cityId: "moscow",
+    });
+
+    const after = [...fake.state.productsByCanonical.values()][0];
+    expect(after.barcode).toBe("4600000000099");
+    expect(after.barcodeSource).toBe("openfoodfacts");
+    expect(after.barcodeConfidence).toBe("confirmed");
   });
 });

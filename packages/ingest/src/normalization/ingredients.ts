@@ -28,7 +28,7 @@ const rules: FlagRule[] = [
       /декстроз/i,
       /fructose/i,
       /glucose/i,
-      /sugar/i,
+      /(^|\W)sugar/i,
     ],
     negative: [/без\s+сахара/i, /no\s+added\s+sugar/i, /sugar\s+free/i],
   },
@@ -55,6 +55,73 @@ const rules: FlagRule[] = [
   },
 ];
 
+/**
+ * Stubs retailers use where a product has no composition. Treating these as a
+ * real composition would emit confident negatives for every flag.
+ */
+const PLACEHOLDER_COMPOSITIONS: Record<string, true> = {
+  "-": true,
+  "--": true,
+  "—": true,
+  "–": true,
+  "н/д": true,
+  "нет данных": true,
+  "нет состава": true,
+  "по запросу": true,
+  "не указано": true,
+  "не указан": true,
+  "нет информации": true,
+  "информация не указана": true,
+  "состав не указан": true,
+  "состав неизвестен": true,
+  "состав не предоставлен": true,
+  "состав не доступен": true,
+  "без состава": true,
+  "n/a": true,
+  "na": true,
+  "none": true,
+  "unknown": true,
+  "нет": true,
+};
+
+const PLACEHOLDER_COMPOSITION_PATTERNS = [
+  /состав\s+(не\s+)?(указан|неизвестен|не предоставлен|отсутствует)/u,
+  /нет\s+данных\s+о\s+составе/u,
+  /состав\s+не\s+доступен/u,
+];
+
+/**
+ * Conservative by design: only short strings qualify, so a stub phrase inside
+ * a genuine ingredient list is still treated as data.
+ */
+function isPlaceholderComposition(text: string): boolean {
+  if (!text) {
+    return true;
+  }
+  if (text.length > 60) {
+    return false;
+  }
+  return PLACEHOLDER_COMPOSITIONS[text] === true
+    || PLACEHOLDER_COMPOSITION_PATTERNS.some((pattern) => pattern.test(text));
+}
+
+/**
+ * Removes negative claims ("без сахара", "gluten free") from the corpus used
+ * for positive matching. The ingredient list must still win when it genuinely
+ * contains the substance, so positives are not simply demoted below negatives.
+ */
+function stripNegativeClaims(rule: FlagRule, text: string): string {
+  if (!rule.negative?.length) {
+    return text;
+  }
+  let stripped = text;
+  for (const pattern of rule.negative) {
+    const global = new RegExp(pattern.source, `${pattern.flags.replaceAll("g", "")}g`);
+    stripped = stripped.replace(global, " ");
+  }
+  return normalizeWhitespace(stripped);
+}
+
 function findMatches(text: string, patterns: RegExp[]): string[] {
   const out = new Set<string>();
   for (const pattern of patterns) {
@@ -74,9 +141,11 @@ export function deriveIngredientFlags(input: {
   const marketing = normalizeForSearch(input.marketingText);
   const fullText = [ingredients, marketing].filter(Boolean).join(" ");
   const hasIngredients = ingredients.length > 0;
+  const hasRealIngredients = hasIngredients && !isPlaceholderComposition(ingredients);
+  const compositionIsStub = hasIngredients && !hasRealIngredients;
 
   return rules.map((rule) => {
-    const positiveMatches = findMatches(ingredients || fullText, rule.positive);
+    const positiveMatches = findMatches(stripNegativeClaims(rule, ingredients || fullText), rule.positive);
     const negativeMatches = rule.negative ? findMatches(fullText, rule.negative) : [];
 
     if (positiveMatches.length > 0) {
@@ -84,9 +153,9 @@ export function deriveIngredientFlags(input: {
         key: rule.key,
         label: flagLabels[rule.key],
         value: true,
-        confidence: hasIngredients ? "confirmed" : "likely",
+        confidence: hasRealIngredients ? "confirmed" : "likely",
         matchedTerms: positiveMatches,
-        reason: `Найдено в ${hasIngredients ? "составе" : "описании"}: ${positiveMatches.join(", ")}`,
+        reason: `Найдено в ${hasRealIngredients ? "составе" : "описании"}: ${positiveMatches.join(", ")}`,
       };
     }
 
@@ -95,13 +164,13 @@ export function deriveIngredientFlags(input: {
         key: rule.key,
         label: flagLabels[rule.key],
         value: false,
-        confidence: hasIngredients ? "confirmed" : "likely",
+        confidence: hasRealIngredients ? "confirmed" : "likely",
         matchedTerms: negativeMatches,
         reason: `Источник заявляет отсутствие признака: ${negativeMatches.join(", ")}`,
       };
     }
 
-    if (hasIngredients) {
+    if (hasRealIngredients) {
       return {
         key: rule.key,
         label: flagLabels[rule.key],
@@ -118,7 +187,9 @@ export function deriveIngredientFlags(input: {
       value: null,
       confidence: "unknown",
       matchedTerms: [],
-      reason: "Нет состава, чтобы подтвердить или исключить признак.",
+      reason: compositionIsStub
+        ? "Источник не содержит состава — признак не определён."
+        : "Нет состава, чтобы подтвердить или исключить признак.",
     };
   });
 }

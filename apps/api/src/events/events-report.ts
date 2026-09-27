@@ -1,5 +1,6 @@
 import {
   eventClients,
+  productEventNames,
   type EventClient,
   type EventProps,
   type ProductEventName,
@@ -73,15 +74,9 @@ export function computeEventsReport(
   events: EventsReportRow[],
   options: { periodDays: number; since: Date },
 ): EventsReport {
-  const totalsByName: Record<string, number> = {
-    session_started: 0,
-    search_performed: 0,
-    product_opened: 0,
-    comparison_viewed: 0,
-    stale_data_shown: 0,
-    store_link_clicked: 0,
-    api_error: 0,
-  };
+  const totalsByName = Object.fromEntries(
+    productEventNames.map((name) => [name, 0]),
+  ) as Record<ProductEventName, number>;
   const funnel: EventsReport["funnel"] = {
     total: {
       search_performed: { events: 0, uniqueInstalls: 0 },
@@ -136,8 +131,10 @@ export function computeEventsReport(
     }
     const client = event.client;
 
+    // Unknown names are rejected, but every name in the dictionary is counted:
+    // the guard must not be a second, divergent list of event names.
     if (event.name in totalsByName) {
-      totalsByName[event.name] += 1;
+      totalsByName[event.name as ProductEventName] += 1;
     }
 
     if (event.name === "stale_data_shown" || event.name === "api_error") {

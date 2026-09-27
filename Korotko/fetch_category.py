@@ -200,6 +200,19 @@ def make_quality(
     }
 
 
+async def select_category_page(context, cdp_url: str | None):
+    """Picks the tab this run should drive.
+
+    An external profile can hold several tabs; reusing whichever is first would
+    navigate an unrelated page and leave the real one stale.
+    """
+    host = "kuper.ru" if not cdp_url else ""
+    for existing in context.pages:
+        if not host or host in (existing.url or ""):
+            return existing
+    return await context.new_page()
+
+
 def build_payload(
     *,
     args: argparse.Namespace,
@@ -211,11 +224,9 @@ def build_payload(
 ) -> dict[str, Any]:
     products = [products_by_url[row["product_url"]] for row in items if row.get("product_url") in products_by_url]
     item_urls = {str(row.get("product_url")) for row in items if row.get("product_url")}
-    errors = [
-        errors_by_url[url]
-        for url in sorted(errors_by_url)
-        if url in item_urls and url not in products_by_url
-    ]
+    # A failed refresh of an already-known product must still surface its error,
+    # otherwise the stale row is kept and the category resolves to `done`.
+    errors = [errors_by_url[url] for url in sorted(errors_by_url) if url in item_urls]
     quality = make_quality(items=items, products=products, errors=errors, listing=listing)
     return {
         "source": {
@@ -315,7 +326,7 @@ async def run_category(args: argparse.Namespace) -> tuple[str, dict[str, Any]]:
             headed=args.headed,
             browser_channel=args.browser_channel,
         )
-        page = context.pages[0] if context.pages else await context.new_page()
+        page = await select_category_page(context, args.cdp_url)
         try:
             start_url = category_url(args.category_slug)
             await ensure_page_ready(

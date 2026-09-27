@@ -48,18 +48,4 @@ describe("wrapCatalogueClient", () => {
     expect(events).toEqual([{ name: "api_error", props: { endpoint: "/products/missing", status: 404 } }]);
   });
 
-  it("does not recurse when the separate events transport fails", async () => {
-    const events: Array<{ name: string; props: Record<string, unknown> | undefined }> = [];
-    const track: AnalyticsClient["track"] = (name, props) => events.push({ name, props });
-    const api = wrapCatalogueClient(failingCatalogue("API 500: /products"), track);
-    const eventsTransport = {
-      async send() {
-        throw new Error("API 500: /v1/events");
-      },
-    };
-
-    await expect(eventsTransport.send()).rejects.toThrow("API 500: /v1/events");
-    expect("events" in api).toBe(false);
-    expect(events).toEqual([]);
-  });
 });

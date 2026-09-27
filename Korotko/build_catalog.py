@@ -89,7 +89,8 @@ def inspect_output(path: Path) -> tuple[str, str | None, dict[str, Any]]:
         return "error", "Output root is not an object", {}
     items = payload.get("items") if isinstance(payload.get("items"), list) else []
     products = payload.get("products") if isinstance(payload.get("products"), list) else []
-    provided = payload.get("quality") if isinstance(payload.get("quality"), dict) else {}
+    # Computed counts must not be replaced by whatever the payload claims:
+    # status and resume decisions below read these numbers.
     quality = {
         "items_count": len(items),
         "products_count": len(products),
@@ -102,8 +103,9 @@ def inspect_output(path: Path) -> tuple[str, str | None, dict[str, Any]]:
             and all(product["nutrition"].get(field) is not None for field in NUTRITION_FIELDS)
             for product in products
         ),
-        **provided,
     }
+    if isinstance(payload.get("quality"), dict):
+        quality["reported_by_export"] = payload["quality"]
     if not items:
         return "partial", "Output has no listing items; verify the category", quality
     if len(products) < len(items):

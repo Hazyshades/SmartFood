@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useMemo, useRef } from "react";
+import { createContext, useContext, useEffect, useMemo, useRef, useState } from "react";
 import type { ReactNode } from "react";
 import {
   createAnalyticsClient,
@@ -9,7 +9,7 @@ import type { AnalyticsClient } from "@smartfood/shared";
 import { API_URL, api } from "../api/index.js";
 import type { MobileCatalogueApi } from "../api/index.js";
 import { useLocalStore } from "../local-store/index.js";
-import { createPersistentInstallStorage } from "./install-storage.js";
+import { createPersistentInstallStorage, type PersistentInstallStorage } from "./install-storage.js";
 import { wrapCatalogueClient } from "./wrap-catalogue-client.js";
 
 export interface AnalyticsContextValue {
@@ -21,41 +21,52 @@ const AnalyticsContext = createContext<AnalyticsContextValue | null>(null);
 
 export function AnalyticsProvider({ children }: { children: ReactNode }) {
   const store = useLocalStore();
-  const storageRef = useRef(createPersistentInstallStorage(store));
-  const clientRef = useRef<AnalyticsClient | null>(null);
-  const sessionStartedRef = useRef(false);
-
-  if (clientRef.current === null) {
-    clientRef.current = createAnalyticsClient({
-      baseUrl: API_URL,
-      client: "mobile",
-      installId: resolveInstallId({ storage: storageRef.current }),
-      sessionId: defaultRandomUUID(),
-      onFailure: (error) => console.warn("[analytics]", error.message),
-    });
+  const storageRef = useRef<PersistentInstallStorage | null>(null);
+  if (storageRef.current === null) {
+    storageRef.current = createPersistentInstallStorage(store);
   }
-
-  const analytics = clientRef.current;
-  const catalogue = useMemo(
-    () => wrapCatalogueClient({ client: api, track: analytics.track }),
-    [analytics],
-  );
-  const value = useMemo(() => ({ analytics, catalogue }), [analytics, catalogue]);
+  const storage = storageRef.current;
+  const [client, setClient] = useState<AnalyticsClient | null>(null);
 
   useEffect(() => {
-    // Hydrate installId from persistent storage on mount. If a persisted id
-    // exists and matches UUID shape, we adopt it going forward; otherwise
-    // the ephemeral id assigned above stays and gets persisted on write.
-    void storageRef.current.hydrate();
-    if (!sessionStartedRef.current) {
-      analytics.track("session_started");
-      sessionStartedRef.current = true;
-    }
+    let cancelled = false;
+    let created: AnalyticsClient | null = null;
+    // The client captures the install id at construction and cannot be
+    // corrected afterwards, so it must not exist until hydration has decided
+    // which id wins. Reading AsyncStorage is local and fast.
+    void (async () => {
+      await storage.hydrate();
+      if (cancelled) {
+        return;
+      }
+      created = createAnalyticsClient({
+        baseUrl: API_URL,
+        client: "mobile",
+        installId: resolveInstallId({ storage }),
+        sessionId: defaultRandomUUID(),
+        onFailure: (error) => console.warn("[analytics]", error.message),
+      });
+      created.track("session_started");
+      setClient(created);
+    })();
     return () => {
-      void analytics.shutdown();
+      cancelled = true;
+      void created?.shutdown();
     };
-  }, [analytics]);
+  }, [storage]);
 
+  const catalogue = useMemo(
+    () => (client === null ? null : wrapCatalogueClient({ client: api, track: client.track })),
+    [client],
+  );
+  const value = useMemo<AnalyticsContextValue | null>(
+    () => (client === null || catalogue === null ? null : { analytics: client, catalogue }),
+    [client, catalogue],
+  );
+
+  if (value === null) {
+    return null;
+  }
   return <AnalyticsContext.Provider value={value}>{children}</AnalyticsContext.Provider>;
 }
 

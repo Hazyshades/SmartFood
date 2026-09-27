@@ -73,13 +73,20 @@ export async function verifySeededApi(apiUrl: string): Promise<ApiSmokeResult> {
   expectArray(detailBody.offers, "GET /products/:id response.offers");
   console.log("✓ /products/:id returns the discovered product detail");
 
+  // /products/by-barcode is source-aware and always answers 200: a miss is a
+  // `match: "none"` envelope, not a 404. See openspec/specs/barcode-lookup.
   const barcode = await requestJson(endpointUrl(apiUrl, `v1/products/by-barcode/${missingBarcode}`));
-  expectStatus(barcode, 404, "GET /products/by-barcode/:barcode");
+  expectStatus(barcode, 200, "GET /products/by-barcode/:barcode");
   const barcodeBody = expectObject(barcode.body, "the missing barcode response");
-  const message = expectString(barcodeBody, "message", "the missing barcode response");
-  expect(message.includes(missingBarcode), "The missing-barcode response must identify the requested barcode.");
-  expect(message.toLowerCase().includes("not found locally"), "The missing-barcode response must state that it was not found locally.");
-  console.log("✓ /products/by-barcode/:barcode retains the missing-data 404 contract");
+  expectString(barcodeBody, "barcode", "the missing barcode response");
+  expect(barcodeBody.match === "none", "An unknown barcode must report match=\"none\".");
+  expect(barcodeBody.reason === "not-found", "An unknown barcode must state the reason it was not found.");
+  expect(barcodeBody.product === null, "An unknown barcode must not carry a local product.");
+  expect(
+    barcodeBody.externalProduct === null || barcodeBody.externalProduct === undefined,
+    "An unknown barcode must not claim an external product.",
+  );
+  console.log("✓ /products/by-barcode/:barcode keeps the source-aware 200 contract");
 
   return { apiUrl, productId, productName };
 }

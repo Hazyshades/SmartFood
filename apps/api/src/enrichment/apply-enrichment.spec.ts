@@ -90,6 +90,41 @@ describe("planEnrichment", () => {
     expect(onProgress).toHaveBeenCalledTimes(2);
     expect(sleep).toHaveBeenCalledTimes(1);
   });
+
+  it("keeps scanning after one product fails and records why", async () => {
+    const products: CatalogProductSignature[] = [
+      { productId: "p1", name: "Молоко 3,2%", brand: "Простоквашино", packageText: "950 мл" },
+      { productId: "p2", name: "Кефир 1%", brand: "Простоквашино", packageText: "500 мл" },
+      { productId: "p3", name: "Сметана 20%", brand: "Простоквашино", packageText: "400 г" },
+    ];
+    const good: Record<string, BarcodeCandidate[]> = {
+      "Простоквашино|Кефир 1%": [
+        { barcode: "4600000000002", name: "Кефир 1%", brand: "Простоквашино", packageText: "500 мл" },
+      ],
+      "Простоквашино|Сметана 20%": [
+        { barcode: "4600000000003", name: "Сметана 20%", brand: "Простоквашино", packageText: "400 г" },
+      ],
+    };
+    const plan = await planEnrichment({
+      products,
+      searcher: {
+        async search(input) {
+          if (input.name.startsWith("Молоко")) {
+            throw new Error("503 Service Unavailable");
+          }
+          return good[`${input.brand ?? ""}|${input.name}`] ?? [];
+        },
+      },
+    });
+
+    expect(plan.decisions).toHaveLength(3);
+    expect(plan.matched).toBe(2);
+    expect(plan.updates.get("p2")?.barcode).toBe("4600000000002");
+    expect(plan.updates.get("p3")?.barcode).toBe("4600000000003");
+    const failed = plan.decisions.find((d) => d.productId === "p1");
+    expect(failed).toMatchObject({ action: "skip" });
+    expect(failed?.error).toContain("503");
+  });
 });
 
 describe("applyEnrichmentPlan", () => {
