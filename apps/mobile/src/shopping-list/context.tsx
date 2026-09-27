@@ -1,4 +1,4 @@
-import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
+import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 import type { ReactNode } from "react";
 import { useAnalytics } from "../analytics/index.js";
 import { useLocalStore } from "../local-store/index.js";
@@ -33,6 +33,9 @@ export function ShoppingListProvider({ children }: { children: ReactNode }) {
   const store = useLocalStore();
   const { analytics } = useAnalytics();
   const [list, setList] = useState<ShoppingList>(EMPTY_SHOPPING_LIST);
+  // Authoritative copy: two taps dispatched before a re-render would both
+  // derive from the same `list` closure and the second would drop the first.
+  const listRef = useRef<ShoppingList>(EMPTY_SHOPPING_LIST);
   const [ready, setReady] = useState(false);
 
   useEffect(() => {
@@ -41,6 +44,7 @@ export function ShoppingListProvider({ children }: { children: ReactNode }) {
       const stored = await store.read(SHOPPING_LIST_KEY, shoppingListSchema);
       if (cancelled) return;
       if (stored) {
+        listRef.current = stored;
         setList(stored);
       }
       setReady(true);
@@ -51,32 +55,33 @@ export function ShoppingListProvider({ children }: { children: ReactNode }) {
   }, [store]);
 
   const persist = useCallback(async (next: ShoppingList) => {
+    listRef.current = next;
     setList(next);
     await store.write(SHOPPING_LIST_KEY, next, shoppingListSchema);
   }, [store]);
 
   const add = useCallback((item: ShoppingListItem) => {
     analytics.track("shopping_list_item_added", { hasProductId: item.productId !== null });
-    void persist(addItem(list, item));
-  }, [analytics, list, persist]);
+    void persist(addItem(listRef.current, item));
+  }, [analytics, persist]);
 
   const remove = useCallback((id: string) => {
-    void persist(removeItem(list, id));
-  }, [list, persist]);
+    void persist(removeItem(listRef.current, id));
+  }, [persist]);
 
   const toggle = useCallback((id: string) => {
-    const { list: next, checked } = toggleChecked(list, id, new Date().toISOString());
+    const { list: next, checked } = toggleChecked(listRef.current, id, new Date().toISOString());
     analytics.track("shopping_list_item_checked", { checked });
     void persist(next);
-  }, [analytics, list, persist]);
+  }, [analytics, persist]);
 
   const clearCheckedItems = useCallback(() => {
-    void persist(clearChecked(list));
-  }, [list, persist]);
+    void persist(clearChecked(listRef.current));
+  }, [persist]);
 
   const markAll = useCallback(() => {
-    void persist(markAllChecked(list, new Date().toISOString()));
-  }, [list, persist]);
+    void persist(markAllChecked(listRef.current, new Date().toISOString()));
+  }, [persist]);
 
   const value = useMemo<ShoppingListContextValue>(() => ({
     list,

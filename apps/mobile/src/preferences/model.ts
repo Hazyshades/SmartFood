@@ -5,7 +5,6 @@ export const preferencesSchema = z.object({
   version: z.literal(1),
   retailerCodes: z.array(z.enum(retailerCodes)),
   excludeFlags: z.array(z.enum(ingredientFlagKeys)),
-  maxPricePerUnit: z.number().nonnegative().optional(),
   updatedAt: z.string(),
 });
 
@@ -18,7 +17,6 @@ export function createDefaultPreferences(now: string): Preferences {
     version: 1,
     retailerCodes: [],
     excludeFlags: [],
-    maxPricePerUnit: undefined,
     updatedAt: now,
   };
 }
@@ -26,17 +24,14 @@ export function createDefaultPreferences(now: string): Preferences {
 export interface PreferencesUpdatePayload {
   retailerCodes: RetailerCode[];
   excludeFlags: IngredientFlagKey[];
-  maxPricePerUnit?: number;
 }
 
 export function analyticsPropsFor(prefs: PreferencesUpdatePayload): {
   retailerCount: number;
   excludeFlagCount: number;
-  hasMaxPrice: boolean;
 } {
   return {
     retailerCount: prefs.retailerCodes.length,
     excludeFlagCount: prefs.excludeFlags.length,
-    hasMaxPrice: prefs.maxPricePerUnit !== undefined,
   };
 }

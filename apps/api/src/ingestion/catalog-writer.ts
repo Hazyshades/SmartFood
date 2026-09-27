@@ -44,7 +44,10 @@ export async function ingestCatalog(
 
   try {
     for (const item of products) {
-      const counts = await upsertNormalizedProduct(prisma, item, run.id);
+      // Without this, a mid-sequence failure leaves a product with deleted
+      // flags and no replacements, and the product silently drops out of the
+      // catalogue because the API only surfaces trusted confidence.
+      const counts = await prisma.$transaction((tx) => upsertNormalizedProduct(tx, item, run.id));
       productsUpserted += counts.productsUpserted;
       offersUpserted += counts.offersUpserted;
       snapshotsCreated += counts.snapshotsCreated;
@@ -135,13 +138,12 @@ async function upsertNormalizedProduct(
       searchText: item.searchText,
     },
     update: {
-      barcode: item.barcode,
       // Retailer-provided EAN is authoritative; do NOT downgrade an existing
-      // enrichment result to `unknown` when a later run lacks EAN. When EAN
-      // is present we trust the ingest verdict; when absent we leave whatever
-      // enrichment previously stamped in place.
+      // enrichment result to `unknown` when a later run lacks EAN. The triple
+      // is written together or not at all, so the row can never claim Open
+      // Food Facts provenance for a barcode it no longer has.
       ...(item.barcode
-        ? { barcodeSource: item.barcodeSource, barcodeConfidence: item.barcodeConfidence }
+        ? { barcode: item.barcode, barcodeSource: item.barcodeSource, barcodeConfidence: item.barcodeConfidence }
         : {}),
       name: item.name,
       brand: item.brand,

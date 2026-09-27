@@ -1,5 +1,5 @@
-import { useCallback, useEffect, useMemo, useState } from "react";
-import { ArrowDownUp, Barcode, RefreshCw, Search, ShieldCheck, SlidersHorizontal, X } from "lucide-react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { ArrowDownUp, RefreshCw, Search, ShieldCheck, SlidersHorizontal, X } from "lucide-react";
 import type {
   CityDto,
   IngredientFlagKey,
@@ -22,6 +22,7 @@ import { EmptyState } from "./EmptyState.js";
 import { ErrorState } from "./ErrorState.js";
 import { ProductCard } from "./ProductCard.js";
 import { SkeletonGrid } from "./SkeletonGrid.js";
+import { createRequestGuard, SEARCH_DEBOUNCE_MS, useDebouncedValue } from "./request-guard.js";
 
 export function App({ embedded = false }: { embedded?: boolean }) {
   return (
@@ -62,6 +63,8 @@ function CatalogueApp({ embedded }: { embedded: boolean }) {
   const [minProtein, setMinProtein] = useState(0);
   const [sort, setSort] = useState<ProductSort>("relevance");
   const [q, setQ] = useState("");
+  // The input stays live; only the term that drives the query is delayed.
+  const debouncedQ = useDebouncedValue(q, SEARCH_DEBOUNCE_MS);
   const [products, setProducts] = useState<ProductCardDto[]>([]);
   const [total, setTotal] = useState(0);
   const [detail, setDetail] = useState<ProductDetailDto | null>(null);
@@ -69,6 +72,8 @@ function CatalogueApp({ embedded }: { embedded: boolean }) {
   const [error, setError] = useState<string | null>(null);
   const [filtersOpen, setFiltersOpen] = useState(false);
   const [comparisonOpen, setComparisonOpen] = useState(false);
+  const listGuard = useRef(createRequestGuard());
+  const detailGuard = useRef(createRequestGuard());
 
   const selectedCity = cities.find((city) => city.id === cityId);
   const selectedPresetDto = filters.presets.find((preset) => preset.slug === selectedPreset);
@@ -96,26 +101,32 @@ function CatalogueApp({ embedded }: { embedded: boolean }) {
       buildCatalogueQuery({
         cityId,
         pageSize: 48,
-        q,
+        q: debouncedQ,
         dietPreset: selectedPreset || undefined,
         minProteinPer100g: minProtein,
         sort,
         retailers: selectedRetailers,
         excludeFlags,
       }),
-    [cityId, excludeFlags, minProtein, q, selectedPreset, selectedRetailers, sort],
+    [cityId, debouncedQ, excludeFlags, minProtein, selectedPreset, selectedRetailers, sort],
   );
 
   const loadProducts = useCallback(() => {
+    const token = listGuard.current.next();
     setLoading(true);
     setError(null);
     api.products(queryString)
       .then((response) => {
+        if (!listGuard.current.isCurrent(token)) return;
         setProducts(response.items);
         setTotal(response.total);
       })
-      .catch((err: Error) => setError(err.message))
-      .finally(() => setLoading(false));
+      .catch((err: Error) => {
+        if (listGuard.current.isCurrent(token)) setError(err.message);
+      })
+      .finally(() => {
+        if (listGuard.current.isCurrent(token)) setLoading(false);
+      });
   }, [api, queryString]);
 
   useEffect(() => {
@@ -125,9 +136,14 @@ function CatalogueApp({ embedded }: { embedded: boolean }) {
   const openDetail = useCallback((id: string, source: "list" | "compare") => {
     track("product_opened", { productId: id, source });
     setError(null);
+    const token = detailGuard.current.next();
     api.product(id)
-      .then(setDetail)
-      .catch((err: Error) => setError(err.message));
+      .then((loaded) => {
+        if (detailGuard.current.isCurrent(token)) setDetail(loaded);
+      })
+      .catch((err: Error) => {
+        if (detailGuard.current.isCurrent(token)) setError(err.message);
+      });
   }, [api, track]);
 
   const activeFilters = useMemo<ActiveFilter[]>(() => {
@@ -202,9 +218,6 @@ function CatalogueApp({ embedded }: { embedded: boolean }) {
             <h1>SmartFood</h1>
             <p>{total.toLocaleString("ru-RU")} продуктов</p>
           </div>
-          <button className="icon-button" type="button" aria-label="Сканер штрихкода">
-            <Barcode size={20} />
-          </button>
         </div>
         <label className="search-box">
           <Search size={18} />

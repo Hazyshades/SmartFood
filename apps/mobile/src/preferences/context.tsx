@@ -45,7 +45,6 @@ export function PreferencesProvider({ children }: { children: ReactNode }) {
       version: 1,
       retailerCodes: update.retailerCodes,
       excludeFlags: update.excludeFlags,
-      maxPricePerUnit: update.maxPricePerUnit,
       updatedAt: new Date().toISOString(),
     };
     setPreferences(next);

@@ -8,6 +8,9 @@ import {
 import type { NormalizedNutritionInput } from "../types.js";
 import { normalizeForSearch, parseDecimal } from "./text.js";
 
+/** Per-100g macros cannot exceed 100 g; energy is capped well above any real product. */
+const MACRO_MAX = 100;
+const KCAL_MAX = 1200;
 const emptyNutrition = (source: string): NormalizedNutritionInput => ({
   proteinPer100g: null,
   fatPer100g: null,
@@ -24,22 +27,19 @@ export function nutritionFrom5kaNutrients(nutrients: unknown, source = "5ka.nutr
   }
 
   for (const item of nutrients) {
-    if (!item || typeof item !== "object") {
+    if (typeof item !== "object" || item === null) {
       continue;
     }
-    const text = normalizeForSearch(String((item as { text?: unknown }).text ?? ""));
-    const value = parseDecimal((item as { value?: unknown }).value);
-    if (value === null) {
-      continue;
-    }
+    const text = "text" in item ? normalizeForSearch(String(item.text ?? "")) : "";
+    const raw = "value" in item ? item.value : null;
     if (text.includes("бел")) {
-      result.proteinPer100g = value;
+      result.proteinPer100g = readBoundedValue(raw, MACRO_MAX);
     } else if (text.includes("жир")) {
-      result.fatPer100g = value;
+      result.fatPer100g = readBoundedValue(raw, MACRO_MAX);
     } else if (text.includes("углев")) {
-      result.carbsPer100g = value;
+      result.carbsPer100g = readBoundedValue(raw, MACRO_MAX);
     } else if (text.includes("ккал")) {
-      result.kcalPer100g = value;
+      result.kcalPer100g = readBoundedValue(raw, KCAL_MAX);
     }
   }
 
@@ -121,35 +121,44 @@ function hasMacroConflict(primary: NormalizedNutritionInput, fallback: Normalize
 function readMacro(text: string, labels: string[]): number | null {
   for (const label of labels) {
     const word = asWord(label);
-    const labelThenValue = new RegExp(`${word}[^\\p{L}\\d]{0,12}(\\d+(?:[,.]\\d+)?)\\s*(?:г|g)(?!\\p{L})`, "iu");
+    // The separator class must not swallow a leading minus, or "-50" parses as 50.
+    const labelThenValue = new RegExp(`${word}[^\\p{L}\\d-]{0,12}(-?\\d+(?:[,.]\\d+)?)\\s*(?:г|g)(?!\\p{L})`, "iu");
     const match = text.match(labelThenValue);
     if (match) {
-      return readBoundedNumber(match[1], 100);
+      return readBoundedNumber(match[1], MACRO_MAX);
     }
 
-    const valueThenLabel = new RegExp(`(\\d+(?:[,.]\\d+)?)\\s*(?:г|g)(?!\\p{L})\\s*${word}`, "iu");
+    const valueThenLabel = new RegExp(`(-?\\d+(?:[,.]\\d+)?)\\s*(?:г|g)(?!\\p{L})\\s*${word}`, "iu");
     const reverseMatch = text.match(valueThenLabel);
     if (reverseMatch) {
-      return readBoundedNumber(reverseMatch[1], 100);
+      return readBoundedNumber(reverseMatch[1], MACRO_MAX);
     }
   }
   return null;
 }
 
 function readKcal(text: string): number | null {
-  const explicitKcal = text.match(/(\d+(?:[,.]\d+)?)\s*(?:ккал|kcal)(?!\p{L})/iu);
+  const explicitKcal = text.match(/(-?\d+(?:[,.]\d+)?)\s*(?:ккал|kcal)(?!\p{L})/iu);
   if (explicitKcal) {
-    return readBoundedNumber(explicitKcal[1], 1200);
+    return readBoundedNumber(explicitKcal[1], KCAL_MAX);
   }
 
-  const labelKcal = text.match(/(?:калорийность|энергетическая ценность)[^\p{L}\d]{0,20}(\d+(?:[,.]\d+)?)\s*(?:ккал|kcal)?/iu);
-  return labelKcal ? readBoundedNumber(labelKcal[1], 1200) : null;
+  const labelKcal = text.match(/(?:калорийность|энергетическая ценность)[^\p{L}\d-]{0,20}(-?\d+(?:[,.]\d+)?)\s*(?:ккал|kcal)?/iu);
+  return labelKcal ? readBoundedNumber(labelKcal[1], KCAL_MAX) : null;
 }
 
 function readBoundedNumber(value: string, max: number): number | null {
   const parsed = parseDecimal(value);
   return parsed !== null && parsed >= 0 && parsed <= max ? parsed : null;
 }
+
+function readBoundedValue(value: unknown, max: number): number | null {
+  if (value === null || value === undefined) {
+    return null;
+  }
+  return readBoundedNumber(String(value), max);
+}
+
 
 function asWord(value: string): string {
   return `(?<!\\p{L})${escapeRegex(value)}(?!\\p{L})`;

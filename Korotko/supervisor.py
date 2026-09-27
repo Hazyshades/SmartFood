@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import socket
 import subprocess
 import sys
 import time
@@ -46,7 +47,6 @@ def parse_args() -> tuple[argparse.Namespace, list[str]]:
     parser.add_argument("--max-restarts", type=int, default=30)
     parser.add_argument("--restart-delay-sec", type=float, default=60.0)
     parser.add_argument("--max-runs", type=int, default=0, help="0 = без лимита.")
-    parser.add_argument("--stop-when-done", action="store_true")
     parser.add_argument("--log-file", default="Korotko/supervisor.log")
     parser.add_argument("--start-edge", action="store_true", help="Явно запустить Edge с CDP перед первым прогоном.")
     parser.add_argument("--edge-exe", default=None, help="Путь к Edge; иначе SMARTFOOD_EDGE_EXECUTABLE/PATH-поиск.")
@@ -129,6 +129,19 @@ def start_edge(data_root: Path, args: argparse.Namespace) -> None:
     )
 
 
+def wait_for_cdp(port: int, timeout_sec: float = 30.0) -> None:
+    """Blocks until the debugging endpoint answers, or reports it never did."""
+    deadline = time.monotonic() + timeout_sec
+    host = "127.0.0.1"
+    while time.monotonic() < deadline:
+        with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as probe:
+            probe.settimeout(1.0)
+            if probe.connect_ex((host, port)) == 0:
+                return
+        time.sleep(0.5)
+    raise TimeoutError(f"Edge CDP endpoint on {host}:{port} did not become ready within {timeout_sec:.0f}s.")
+
+
 def main() -> None:
     args, passthrough = parse_args()
     data_root = repo_root(args.workspace)
@@ -136,7 +149,7 @@ def main() -> None:
     log_path = resolve_data_path(args.log_file, data_root)
     if args.start_edge:
         start_edge(data_root, args)
-        time.sleep(2)
+        wait_for_cdp(args.edge_debug_port)
 
     runner_args = list(passthrough)
     has_catalog_argument = any(argument == "--catalog" or argument.startswith("--catalog=") for argument in runner_args)
@@ -166,7 +179,13 @@ def main() -> None:
             print("Catalog crawl completed, but the export is not health-ready; see the validation report.", flush=True)
             raise SystemExit(3)
         if args.max_runs and runs >= args.max_runs:
-            return
+            # Exhausting the run budget is not success: the catalog and the
+            # validator never confirmed health-ready.
+            print(
+                f"Stopped after {runs} run(s) without a health-ready export; see {catalog_path}.",
+                flush=True,
+            )
+            raise SystemExit(3)
 
         restarts += 1
         if restarts > args.max_restarts:

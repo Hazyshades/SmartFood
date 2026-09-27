@@ -21,8 +21,8 @@ export interface FixtureOffSearcherOptions {
 
 /**
  * Fixture-based searcher used in unit tests and CI. Looks up
- * `<fixturesDir>/<slug>.json` where slug is a stable digest of the query;
- * missing fixture returns an empty candidate list.
+ * `<fixturesDir>/<slug>.json`, where the slug is a filename-safe reduction of
+ * the query; a missing or malformed fixture returns an empty candidate list.
  */
 export class FixtureOffSearcher implements OpenFoodFactsSearcher {
   constructor(private readonly options: FixtureOffSearcherOptions) {}
@@ -34,7 +34,12 @@ export class FixtureOffSearcher implements OpenFoodFactsSearcher {
       return [];
     }
     const raw = await readFile(path, "utf-8");
-    const parsed = JSON.parse(raw) as unknown;
+    let parsed: unknown;
+    try {
+      parsed = JSON.parse(raw) as unknown;
+    } catch {
+      return [];
+    }
     if (!Array.isArray(parsed)) {
       return [];
     }
@@ -94,10 +99,19 @@ export class LiveOffSearcher implements OpenFoodFactsSearcher {
   }
 }
 
+/**
+ * Filesystem-safe reduction of the query. It is not a digest: the name is kept
+ * readable so a fixture can be authored by hand, and reduced to a single path
+ * segment so a product name cannot steer the lookup out of `fixturesDir`.
+ */
 export function fixtureSlug(input: SearcherInput): string {
-  const name = normalizeForSearch(input.name).replace(/\s+/g, "-");
-  const brand = normalizeForSearch(input.brand ?? "").replace(/\s+/g, "-");
+  const name = slugSegment(input.name);
+  const brand = slugSegment(input.brand ?? "");
   return brand ? `${brand}__${name}` : name;
+}
+
+function slugSegment(value: string): string {
+  return normalizeForSearch(value).replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 }
 
 function mapOffProduct(entry: unknown): BarcodeCandidate | null {

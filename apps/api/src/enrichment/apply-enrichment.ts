@@ -1,4 +1,5 @@
 import type {
+  BarcodeCandidate,
   BarcodeMatchResult,
   CatalogProductSignature,
   OpenFoodFactsSearcher,
@@ -10,6 +11,7 @@ export interface EnrichmentDecision {
   action: "match" | "skip" | "conflict";
   match?: BarcodeMatchResult;
   conflictWith?: string[];
+  error?: string;
 }
 
 export interface EnrichmentPlan {
@@ -49,7 +51,23 @@ export async function planEnrichment(input: EnrichmentInput): Promise<Enrichment
     const product = input.products[index];
     input.onProgress?.(index, total);
 
-    const candidates = await input.searcher.search({ name: product.name, brand: product.brand });
+    // A live source hiccup on one product must not discard the whole batch:
+    // a single 429 or malformed payload would otherwise lose every match.
+    let candidates: BarcodeCandidate[];
+    try {
+      candidates = await input.searcher.search({ name: product.name, brand: product.brand });
+    } catch (error) {
+      decisions.push({
+        productId: product.productId,
+        action: "skip",
+        error: error instanceof Error ? error.message : String(error),
+      });
+      skipped += 1;
+      if (input.sleepMs && input.sleepMs > 0 && index + 1 < total) {
+        await sleepFn(input.sleepMs);
+      }
+      continue;
+    }
     const match = matchBarcodeCandidates(product, candidates, {
       minScore: input.minScore,
       minDelta: input.minDelta,

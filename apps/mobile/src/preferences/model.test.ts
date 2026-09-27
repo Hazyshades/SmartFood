@@ -2,21 +2,26 @@ import { describe, expect, it } from "vitest";
 import { analyticsPropsFor, createDefaultPreferences, preferencesSchema } from "./model.js";
 
 describe("preferences model", () => {
-  it("default has no retailers, no flags, no max price", () => {
+  it("default has no retailers and no flags", () => {
     const prefs = createDefaultPreferences("2026-08-04T00:00:00Z");
     expect(prefs.retailerCodes).toEqual([]);
     expect(prefs.excludeFlags).toEqual([]);
-    expect(prefs.maxPricePerUnit).toBeUndefined();
   });
 
-  it("analytics props leak only aggregate counts and a hasMaxPrice flag", () => {
+  it("analytics props leak only aggregate counts", () => {
     const props = analyticsPropsFor({
       retailerCodes: ["pyaterochka", "kuper"],
       excludeFlags: ["contains_palm_oil"],
-      maxPricePerUnit: 200,
     });
-    expect(props).toEqual({ retailerCount: 2, excludeFlagCount: 1, hasMaxPrice: true });
-    expect(Object.keys(props)).toHaveLength(3);
+    expect(props).toEqual({ retailerCount: 2, excludeFlagCount: 1 });
+  });
+
+  it("drops a price ceiling persisted by an earlier build", () => {
+    const parsed = preferencesSchema.safeParse({
+      version: 1, retailerCodes: [], excludeFlags: [], maxPricePerUnit: 200, updatedAt: "x",
+    });
+    expect(parsed.success).toBe(true);
+    expect(parsed.success && "maxPricePerUnit" in parsed.data).toBe(false);
   });
 
   it("schema rejects unknown retailer codes and flag keys", () => {
@@ -26,7 +31,7 @@ describe("preferences model", () => {
     expect(badRetailer.success).toBe(false);
   });
 
-  it("schema accepts empty arrays and missing maxPricePerUnit", () => {
+  it("schema accepts empty arrays", () => {
     const parsed = preferencesSchema.safeParse({
       version: 1, retailerCodes: [], excludeFlags: [], updatedAt: "x",
     });

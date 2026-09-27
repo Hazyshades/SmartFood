@@ -1,4 +1,4 @@
-import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
+import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 import type { ReactNode } from "react";
 import { useAnalytics } from "../analytics/index.js";
 import { useLocalStore } from "../local-store/index.js";
@@ -27,6 +27,9 @@ export function SavedProvider({ children }: { children: ReactNode }) {
   const store = useLocalStore();
   const { analytics } = useAnalytics();
   const [list, setList] = useState<SavedList>(EMPTY_SAVED_LIST);
+  // Authoritative copy: two toggles dispatched before a re-render would both
+  // derive from the same `list` closure and the second would drop the first.
+  const listRef = useRef<SavedList>(EMPTY_SAVED_LIST);
   const [ready, setReady] = useState(false);
 
   useEffect(() => {
@@ -35,6 +38,7 @@ export function SavedProvider({ children }: { children: ReactNode }) {
       const stored = await store.read(SAVED_LIST_KEY, savedListSchema);
       if (cancelled) return;
       if (stored) {
+        listRef.current = stored;
         setList(stored);
       }
       setReady(true);
@@ -45,19 +49,20 @@ export function SavedProvider({ children }: { children: ReactNode }) {
   }, [store]);
 
   const persist = useCallback(async (next: SavedList) => {
+    listRef.current = next;
     setList(next);
     await store.write(SAVED_LIST_KEY, next, savedListSchema);
   }, [store]);
 
   const toggle = useCallback((product: SavedProduct) => {
-    const { list: next, action } = toggleSaved(list, product);
+    const { list: next, action } = toggleSaved(listRef.current, product);
     analytics.track("saved_toggled", { action });
     void persist(next);
-  }, [analytics, list, persist]);
+  }, [analytics, persist]);
 
   const remove = useCallback((productId: string) => {
-    void persist(removeSaved(list, productId));
-  }, [list, persist]);
+    void persist(removeSaved(listRef.current, productId));
+  }, [persist]);
 
   const isSaved = useCallback((productId: string) => isSavedImpl(list, productId), [list]);
 

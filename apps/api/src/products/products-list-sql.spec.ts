@@ -76,4 +76,122 @@ describe("ProductsService SQL pagination", () => {
       }),
     );
   });
+
+  it("applies the retailer predicate to the offer relation and the price subquery", async () => {
+    const findMany = vi.fn().mockResolvedValue([]);
+    const count = vi.fn().mockResolvedValue(7);
+    const queryRaw = vi.fn().mockResolvedValue([{ id: "p1" }]);
+    const service = new ProductsService(
+      { product: { findMany, count }, $queryRaw: queryRaw } as never,
+      { fetchByBarcode: async () => null } as never,
+    );
+    const base = {
+      cityId: "moscow",
+      excludeFlags: [],
+      includeFlags: [],
+      page: 1,
+      pageSize: 10,
+    };
+
+    await service.list({ ...base, retailers: ["pyaterochka"], sort: "name_asc" } as never);
+    expect(findMany).toHaveBeenCalledWith(
+      expect.objectContaining({
+        include: expect.objectContaining({
+          offers: expect.objectContaining({
+            where: { cityId: "moscow", retailerCode: { in: ["pyaterochka"] } },
+          }),
+        }),
+      }),
+    );
+
+    findMany.mockClear();
+    findMany.mockResolvedValueOnce([{ id: "p1" }]);
+    await service.list({ ...base, retailers: ["pyaterochka"], sort: "price_asc" } as never);
+
+    const [, ...bound] = queryRaw.mock.calls[0] as [TemplateStringsArray, ...unknown[]];
+    // Prisma flattens the nested fragment internally, so inspect the fragment
+    // itself: it must carry the predicate and bind the value, never inline it.
+    const fragments = bound.filter(
+      (value): value is { text: string; values: unknown[] } =>
+        typeof value === "object" && value !== null && "text" in value && "values" in value,
+    );
+    const predicate = fragments.find((fragment) => fragment.text.includes('"retailerCode" IN'));
+    expect(predicate).toBeDefined();
+    expect(predicate?.text).not.toContain("pyaterochka");
+    expect(predicate?.values).toEqual(["pyaterochka"]);
+  });
+
+  it("omits the retailer predicate when no retailer is selected", async () => {
+    const findMany = vi.fn().mockResolvedValue([]);
+    const count = vi.fn().mockResolvedValue(7);
+    const queryRaw = vi.fn().mockResolvedValue([{ id: "p1" }]);
+    const service = new ProductsService(
+      { product: { findMany, count }, $queryRaw: queryRaw } as never,
+      { fetchByBarcode: async () => null } as never,
+    );
+    const base = {
+      cityId: "moscow",
+      excludeFlags: [],
+      includeFlags: [],
+      page: 1,
+      pageSize: 10,
+    };
+
+    findMany.mockResolvedValueOnce([{ id: "p1" }]);
+    await service.list({ ...base, retailers: [], sort: "price_asc" } as never);
+
+    const [, ...bound] = queryRaw.mock.calls[0] as [TemplateStringsArray, ...unknown[]];
+    expect(
+      bound.some(
+        (value) =>
+          typeof value === "object" && value !== null && "text" in value
+          && String((value as { text: string }).text).includes('"retailerCode" IN'),
+      ),
+    ).toBe(false);
+    expect(findMany).toHaveBeenCalledWith(
+      expect.objectContaining({
+        include: expect.objectContaining({
+          offers: expect.objectContaining({ where: { cityId: "moscow" } }),
+        }),
+      }),
+    );
+  });
+
+  it("runs the search id query once and orders it deterministically", async () => {
+    const card = (id: string) => ({
+      id,
+      name: id,
+      brand: null,
+      packageText: null,
+      imageUrls: [],
+      offers: [],
+      flags: [],
+      nutrition: null,
+      ingredients: null,
+      sourceLinks: [],
+    });
+    const findMany = vi
+      .fn()
+      .mockResolvedValueOnce([{ id: "a" }, { id: "b" }])
+      .mockResolvedValue([card("a"), card("b")]);
+    const queryRaw = vi.fn().mockResolvedValue([{ id: "a" }, { id: "b" }]);
+    const service = new ProductsService(
+      { product: { findMany, count: vi.fn().mockResolvedValue(2) }, $queryRaw: queryRaw } as never,
+      { fetchByBarcode: async () => null } as never,
+    );
+    const result = await service.list({
+      cityId: "moscow",
+      q: "молоко",
+      retailers: [],
+      excludeFlags: [],
+      includeFlags: [],
+      sort: "relevance",
+      page: 1,
+      pageSize: 10,
+    } as never);
+
+    expect(queryRaw).toHaveBeenCalledTimes(1);
+    expect(JSON.stringify(queryRaw.mock.calls[0])).toContain("ORDER BY ts_rank");
+    expect(result.items).toHaveLength(2);
+  });
 });

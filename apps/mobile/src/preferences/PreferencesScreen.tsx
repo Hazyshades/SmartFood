@@ -1,5 +1,5 @@
-import { useState } from "react";
-import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from "react-native";
+import { useEffect, useRef, useState } from "react";
+import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import { retailerCodes, ingredientFlagKeys, flagLabels, type IngredientFlagKey, type RetailerCode } from "@smartfood/shared";
 import { usePreferences } from "./context.js";
 
@@ -13,22 +13,35 @@ const RETAILER_LABELS: Record<RetailerCode, string> = {
 };
 
 export function PreferencesScreen() {
-  const { preferences, save } = usePreferences();
-  const [retailerCodesState, setRetailerCodes] = useState<RetailerCode[]>(preferences.retailerCodes);
-  const [excludeFlags, setExcludeFlags] = useState<IngredientFlagKey[]>(preferences.excludeFlags);
-  const [maxPrice, setMaxPrice] = useState<string>(preferences.maxPricePerUnit ? String(preferences.maxPricePerUnit) : "");
+  const { preferences, ready, save } = usePreferences();
+  // Seeded empty and filled from the store once: seeding from props at first
+  // render would show defaults and let a save overwrite what was persisted.
+  const [retailerCodesState, setRetailerCodes] = useState<RetailerCode[]>([]);
+  const [excludeFlags, setExcludeFlags] = useState<IngredientFlagKey[]>([]);
+  const synced = useRef(false);
+
+  useEffect(() => {
+    if (ready && !synced.current) {
+      synced.current = true;
+      setRetailerCodes(preferences.retailerCodes);
+      setExcludeFlags(preferences.excludeFlags);
+    }
+  }, [ready, preferences]);
 
   const toggleChip = <T extends string>(collection: T[], value: T): T[] =>
     collection.includes(value) ? collection.filter((entry) => entry !== value) : [...collection, value];
 
   const commit = () => {
-    const parsedPrice = maxPrice.trim() ? Number(maxPrice.trim()) : Number.NaN;
-    save({
-      retailerCodes: retailerCodesState,
-      excludeFlags,
-      maxPricePerUnit: Number.isFinite(parsedPrice) && parsedPrice >= 0 ? parsedPrice : undefined,
-    });
+    save({ retailerCodes: retailerCodesState, excludeFlags });
   };
+
+  if (!ready) {
+    return (
+      <View style={prefStyles.body}>
+        <Text>Загрузка настроек…</Text>
+      </View>
+    );
+  }
 
   return (
     <ScrollView contentContainerStyle={prefStyles.body}>
@@ -65,18 +78,6 @@ export function PreferencesScreen() {
           );
         })}
       </View>
-
-      <Text style={prefStyles.sectionTitle}>Максимальная цена за единицу (₽)</Text>
-      <TextInput
-        accessibilityLabel="Максимальная цена"
-        placeholder="Например, 200"
-        placeholderTextColor="#8b95a5"
-        inputMode="numeric"
-        keyboardType="number-pad"
-        value={maxPrice}
-        onChangeText={setMaxPrice}
-        style={prefStyles.input}
-      />
 
       <Pressable accessibilityLabel="Сделать по умолчанию" onPress={commit} style={prefStyles.saveButton}>
         <Text style={prefStyles.saveButtonText}>Сделать по умолчанию</Text>

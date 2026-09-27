@@ -1,3 +1,4 @@
+import { normalizeBarcode } from "@smartfood/shared";
 import type { NormalizedProductInput, RawProductSnapshotInput } from "../types.js";
 import { deriveIngredientFlags } from "./ingredients.js";
 import { mergeNutrition, nutritionFromRussianText } from "./nutrition.js";
@@ -34,7 +35,10 @@ export function buildNormalizedProduct(input: {
       : input.nutrition
     : textNutrition ?? nutritionFromRussianText("", "unavailable");
   const imageUrls = [...new Set(input.imageUrls ?? [])].filter(Boolean);
-  const barcode = input.barcode ?? null;
+  // An unusable barcode must collapse to null: Product.barcode is unique, so a
+  // blank or malformed value would collide with the next product of the same
+  // kind and take the whole import down.
+  const barcode = normalizeBarcode(input.barcode);
   const canonicalKey = barcode
     ? `barcode:${barcode}`
     : makeCanonicalKey([brand, name, packageText]);

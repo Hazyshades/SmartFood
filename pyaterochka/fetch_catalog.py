@@ -72,35 +72,65 @@ async def get_delivery_panel_store(page) -> dict[str, Any] | None:
         return None
 
 
+BROWSER_FETCH_TIMEOUT_MS = 20_000
+FETCH_MAX_ATTEMPTS = 3
+FETCH_RETRY_BASE_DELAY_S = 1.5
+
+
 async def browser_fetch_json(page, url: str) -> dict[str, Any]:
-    result = await page.evaluate(
-        """async ({ url }) => {
-            const response = await fetch(url, {
-                method: 'GET',
-                credentials: 'include',
-                headers: {
-                    'accept': 'application/json, text/plain, */*',
-                },
-            });
-            const text = await response.text();
-            return {
-                status: response.status,
-                ok: response.ok,
-                text,
-            };
-        }""",
-        {"url": url},
-    )
-    try:
-        payload = json.loads(result["text"])
-    except json.JSONDecodeError:
-        payload = {"raw": result["text"]}
-    return {
-        "status": result["status"],
-        "ok": result["ok"],
-        "url": url,
-        "payload": payload,
-    }
+    """Fetches JSON through the page, with a timeout and bounded retries.
+
+    A transient 429, reset connection or HTML error page must not be recorded
+    as a finished category, so failures are retried before being reported.
+    """
+    last: dict[str, Any] | None = None
+    for attempt in range(1, FETCH_MAX_ATTEMPTS + 1):
+        try:
+            result = await asyncio.wait_for(
+                page.evaluate(
+                    """async ({ url, timeoutMs }) => {
+                        const controller = new AbortController();
+                        const timer = setTimeout(() => controller.abort(), timeoutMs);
+                        try {
+                            const response = await fetch(url, {
+                                method: 'GET',
+                                credentials: 'include',
+                                headers: { 'accept': 'application/json, text/plain, */*' },
+                                signal: controller.signal,
+                            });
+                            const text = await response.text();
+                            return { status: response.status, ok: response.ok, text };
+                        } finally {
+                            clearTimeout(timer);
+                        }
+                    }""",
+                    {"url": url, "timeoutMs": BROWSER_FETCH_TIMEOUT_MS},
+                ),
+                timeout=BROWSER_FETCH_TIMEOUT_MS / 1000 + 5,
+            )
+        except (asyncio.TimeoutError, PlaywrightError) as error:
+            last = {"status": 0, "ok": False, "url": url, "payload": {"error": str(error)}}
+        else:
+            try:
+                payload = json.loads(result["text"])
+            except json.JSONDecodeError:
+                # An HTML error page lands here; it is a failure, not a payload.
+                payload = None
+            succeeded = bool(result["ok"]) and isinstance(payload, (dict, list))
+            last = {
+                "status": result["status"],
+                "ok": succeeded,
+                "url": url,
+                "payload": payload if payload is not None else {"raw": result["text"]},
+            }
+            if succeeded:
+                return last
+
+        if attempt < FETCH_MAX_ATTEMPTS:
+            await asyncio.sleep(FETCH_RETRY_BASE_DELAY_S * attempt)
+
+    assert last is not None
+    return last
 
 
 def flatten_categories(nodes: Any, acc: list[dict[str, Any]] | None = None) -> list[dict[str, Any]]:
@@ -268,14 +298,40 @@ def save_checkpoint(path: Path, payload: dict[str, Any]) -> None:
     path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
-def write_manifest(output_dir: Path, *, sap_code: str, city_id: str, product_count: int, category_count: int) -> None:
+def count_export_on_disk(output_dir: Path) -> tuple[int, int]:
+    """Counts what is actually in the export, independent of this run."""
+    categories = 0
+    products = 0
+    for batch_path in sorted(output_dir.glob("*/batch-*.json")):
+        categories += 1
+        try:
+            batch = json.loads(batch_path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            continue
+        if isinstance(batch, dict) and isinstance(batch.get("products"), list):
+            products += len(batch["products"])
+    return products, categories
+
+
+def write_manifest(
+    output_dir: Path,
+    *,
+    sap_code: str,
+    city_id: str,
+    product_count: int,
+    category_count: int,
+    failed_category_count: int,
+) -> None:
+    on_disk_products, on_disk_categories = count_export_on_disk(output_dir)
     manifest = {
         "source": "5ka-catalog-export",
         "cityId": city_id,
         "sap_code": sap_code,
         "fetchedAt": utc_now_iso(),
-        "productCount": product_count,
-        "categoryCount": category_count,
+        "productCount": on_disk_products,
+        "categoryCount": on_disk_categories,
+        "writtenThisRun": {"productCount": product_count, "categoryCount": category_count},
+        "failedCategoryCount": failed_category_count,
     }
     (output_dir / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
@@ -315,14 +371,24 @@ async def main() -> None:
     checkpoint = {"completed_category_ids": [], "updated_at": None}
     if not args.reset_checkpoint:
         checkpoint = load_checkpoint(checkpoint_path)
-        if checkpoint.get("sap_code") and checkpoint["sap_code"] != args.sap_code:
+        stored_sap = checkpoint.get("sap_code")
+        if stored_sap and stored_sap != args.sap_code:
             print(
-                f"Checkpoint SAP {checkpoint['sap_code']} differs from --sap-code {args.sap_code}; "
+                f"Checkpoint SAP {stored_sap} differs from --sap-code {args.sap_code}; "
                 "starting a fresh completed-category list for this store."
+            )
+            checkpoint["completed_category_ids"] = []
+        elif checkpoint.get("output_dir") and checkpoint["output_dir"] != str(output_dir):
+            # Completed ids refer to files under the previous directory; reusing
+            # them here would skip every category and write an empty manifest.
+            print(
+                f"Checkpoint was written to {checkpoint['output_dir']} but this run writes to {output_dir}; "
+                "re-fetching every category."
             )
             checkpoint["completed_category_ids"] = []
 
     completed = set(checkpoint.get("completed_category_ids") or [])
+    failed_category_ids: list[str] = []
 
     async with async_playwright() as p:
         browser = None
@@ -365,6 +431,14 @@ async def main() -> None:
         categories = flatten_categories(categories_response["payload"])
         if args.max_categories > 0:
             categories = categories[: args.max_categories]
+        if not categories:
+            # A successful response that flattens to nothing is API schema
+            # drift, not an empty store; writing a manifest here would make a
+            # broken export indistinguishable from a complete one.
+            raise RuntimeError(
+                f"Category response for SAP {args.sap_code} contained no categories; "
+                "the export API shape has probably changed."
+            )
         print(f"Found {len(categories)} categories (completed previously: {len(completed)})")
 
         exported_products = 0
@@ -401,6 +475,15 @@ async def main() -> None:
                 }
                 products.append(envelope)
 
+            failed = [envelope["url"] for envelope in products if not envelope["ok"]]
+            if failed:
+                # Completion is gated on every detail having succeeded: a
+                # partially failed category must be retried on the next run
+                # rather than skipped forever.
+                failed_category_ids.append(category_id)
+                print(f"Category {category['name']}: {len(failed)} product fetches failed; leaving it incomplete")
+                continue
+
             category_dir = output_dir / category["slug"]
             category_dir.mkdir(parents=True, exist_ok=True)
             batch = {
@@ -433,6 +516,7 @@ async def main() -> None:
             city_id=args.city_id,
             product_count=exported_products,
             category_count=exported_categories,
+            failed_category_count=len(failed_category_ids),
         )
         print(f"Done. Export directory: {output_dir}")
         print(f"Categories written this run: {exported_categories}; products: {exported_products}")
@@ -440,6 +524,14 @@ async def main() -> None:
 
         if not args.cdp_url:
             await context.close()
+
+    if failed_category_ids:
+        print(
+            "Incomplete export: "
+            f"{len(failed_category_ids)} category/categories had failed product fetches "
+            f"and were left unchecked: {', '.join(failed_category_ids)}"
+        )
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":
