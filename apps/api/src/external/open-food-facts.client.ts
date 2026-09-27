@@ -1,4 +1,4 @@
-import { Injectable } from "@nestjs/common";
+import { Inject, Injectable } from "@nestjs/common";
 import type { ExternalProductDto, NutritionDto } from "@smartfood/shared";
 
 /**
@@ -21,12 +21,20 @@ interface RawOffProduct {
   status?: unknown;
 }
 
+/**
+ * Injection token for the fetch implementation. A bare `fetchImpl: typeof fetch
+ * = fetch` constructor parameter looks injectable to TypeScript but not to
+ * Nest: the emitted param type is `Function`, which resolves to nothing, and
+ * the API fails to boot with UnknownDependenciesException.
+ */
+export const OPEN_FOOD_FACTS_FETCH = "OPEN_FOOD_FACTS_FETCH";
+
 @Injectable()
 export class OpenFoodFactsClient {
   private readonly userAgent =
     process.env.OPEN_FOOD_FACTS_USER_AGENT ?? "SmartFood/0.1 (set OPEN_FOOD_FACTS_USER_AGENT)";
 
-  constructor(private readonly fetchImpl: typeof fetch = fetch) {}
+  constructor(@Inject(OPEN_FOOD_FACTS_FETCH) private readonly fetchImpl: typeof fetch) {}
 
   async fetchByBarcode(barcode: string): Promise<ExternalProductDto | null> {
     const url = `https://world.openfoodfacts.org/api/v2/product/${encodeURIComponent(barcode)}.json`;

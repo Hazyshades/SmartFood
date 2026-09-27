@@ -11,11 +11,17 @@ import { ProductsController } from "./products/products.controller.js";
 import { ProductsService } from "./products/products.service.js";
 import { PrismaModule } from "./prisma/prisma.module.js";
 import { RetailersController } from "./retailers/retailers.controller.js";
-import { OpenFoodFactsClient } from "./external/open-food-facts.client.js";
+import { OPEN_FOOD_FACTS_FETCH, OpenFoodFactsClient } from "./external/open-food-facts.client.js";
 
 @Module({
   imports: [ConfigModule.forRoot({ isGlobal: true, envFilePath: envFilePaths }), PrismaModule],
   controllers: [CitiesController, RetailersController, FiltersController, ProductsController, DataHealthController, EventsController],
-  providers: [ProductsService, OpenFoodFactsClient, DataHealthService, EventsService],
+  providers: [
+    ProductsService,
+    OpenFoodFactsClient,
+    { provide: OPEN_FOOD_FACTS_FETCH, useValue: fetch },
+    DataHealthService,
+    EventsService,
+  ],
 })
 export class AppModule {}
