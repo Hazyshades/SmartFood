@@ -1,0 +1,24 @@
+# The tracked tree carries ~375 MB of scraped retail exports (kuper/ 349 MB,
+# Korotko/out 25 MB) while the application itself is well under 1 MB. Uploading
+# them costs time on every deploy and the largest single file is 60 MB.
+kuper/
+Korotko/
+pyaterochka/
+smartfood_paths.py
+requirements.txt
+docker-compose.yml
+*.log
+
+# Mobile ships through EAS, not Vercel.
+apps/mobile/
+
+# Process artefacts: specs, issue templates and local planning notes.
+openspec/
+.github/
+docs/
+.local/
+test-results/
+razor/
+
+# Verification tooling. CI already runs these on its own runners.
+scripts/
