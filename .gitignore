@@ -29,3 +29,5 @@ kuper/progress/
 **/Network/Cookies-journal
 **/Login Data
 **/Login Data-journal
+.vercel
+.env*

@@ -2,8 +2,9 @@ import { describe, expect, it } from "vitest";
 import { resolveApiUrl } from "./api-url.js";
 
 describe("resolveApiUrl", () => {
-  it("uses the local API by default", () => {
-    expect(resolveApiUrl(undefined)).toBe("http://localhost:3000");
+  it("returns null when no API is configured so callers pick a fallback", () => {
+    expect(resolveApiUrl(undefined)).toBeNull();
+    expect(resolveApiUrl("   ")).toBeNull();
   });
 
   it("normalizes an explicitly configured API origin", () => {
