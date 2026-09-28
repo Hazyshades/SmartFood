@@ -19,8 +19,19 @@ def _normalise_text(value: object) -> str | None:
 
 
 def _extract_external_id(url: str) -> str | None:
-    match = re.search(r"/products/(\d+)", url)
-    return match.group(1) if match else None
+    """Product id for either Kuper surface.
+
+    The original site exposes `/products/<id>`; the redesigned storefront at
+    web.kuper.ru uses `/product/<slug>-<hash>`, so the slug itself is the
+    stable identifier there.
+    """
+    legacy = re.search(r"/products/(\d+)", url)
+    if legacy:
+        return legacy.group(1)
+    redesigned = re.search(r"/product/([^/?#]+)", url)
+    if not redesigned:
+        return None
+    return re.split(r"-\d{6,}$", redesigned.group(1))[0] or None
 
 
 def _nutrition_status(nutrition: dict[str, Any]) -> str:

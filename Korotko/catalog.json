@@ -12,7 +12,7 @@
     "partial": 127,
     "error": 3,
     "incomplete": 130,
-    "updated_at": "2026-07-20T16:59:42.029267+00:00"
+    "updated_at": "2026-09-28T20:54:07.366108+00:00"
   },
   "categories": [
     {
@@ -1029,15 +1029,22 @@
       "output_file": "Korotko/out/riba-ikra-dari-morya/riiba.json",
       "legacy_items_file": "kuper/data/section_details/fish_section_details/riiba.json",
       "status": "partial",
-      "error": "Export is not 2.1 with identity provenance; re-export required",
+      "error": "Listing ended with stalled; completeness is unverified",
       "fetched_at": null,
-      "updated_at": "2026-07-20T16:59:41.923992+00:00",
-      "products_count": 18,
+      "updated_at": "2026-09-28T20:36:46.602284+00:00",
+      "products_count": 0,
       "quality": {
-        "items_count": 18,
-        "products_count": 18,
-        "composition_present_count": 7,
-        "nutrition_complete_count": 0
+        "listing_complete": false,
+        "listing_stop_reason": "stalled",
+        "listing_scrolls": 8,
+        "items_count": 0,
+        "products_count": 0,
+        "failed_products_count": 0,
+        "missing_product_details_count": 0,
+        "composition_present_count": 0,
+        "nutrition_complete_count": 0,
+        "nutrition_partial_count": 0,
+        "nutrition_missing_count": 0
       }
     },
     {

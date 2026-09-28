@@ -45,6 +45,13 @@ def iso_now() -> str:
 
 
 def category_url(slug: str) -> str:
+    """Category URL for either Kuper surface.
+
+    `https://` slugs are used verbatim, which covers the redesigned storefront
+    at web.kuper.ru where a category is a full path rather than a bare slug.
+    """
+    if slug.startswith("http://") or slug.startswith("https://"):
+        return slug
     return f"https://kuper.ru/categories/{slug}"
 
 

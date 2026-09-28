@@ -18,7 +18,8 @@ from playwright.async_api import Browser, BrowserContext, Error as PlaywrightErr
 from playwright.async_api import Page, TimeoutError as PlaywrightTimeoutError
 
 
-PRODUCT_PATH_RE = re.compile(r"^/products/\d+")
+PRODUCT_PATH_RE = re.compile(r"^/products?/[^/?#]+")
+ALLOWED_KUPER_HOSTS = {"kuper.ru", "www.kuper.ru", "web.kuper.ru"}
 ANTIBOT_EXIT_CODE = 75
 
 
@@ -66,19 +67,33 @@ async def detect_antibot(page: Page) -> bool:
             await page.wait_for_timeout(500)
     return False
 
+def _product_key(path: str) -> str | None:
+    """Identity used to reject a stale product page.
+
+    The legacy `/products/222-any-slug` surface keys on the numeric id; the
+    redesigned `/product/<slug>-<hash>` surface has no id, so the slug is the
+    identity there.
+    """
+    match = re.match(r"^/products?/([^/?#]+)", path)
+    if not match:
+        return None
+    segment = match.group(1)
+    digits = re.match(r"^(\d+)", segment)
+    return digits.group(1) if digits else segment
+
 
 def page_matches_requested_url(actual_url: str, requested_url: str) -> bool:
     """Reject a stale page or a redirect to another Kuper entity."""
-    actual = urlparse(actual_url)
+
     requested = urlparse(requested_url)
+    actual = urlparse(actual_url)
     actual_host = actual.netloc.lower().removeprefix("www.")
     requested_host = requested.netloc.lower().removeprefix("www.")
     if actual_host != requested_host:
         return False
-    requested_product = re.match(r"^/products/(\d+)", requested.path)
+    requested_product = _product_key(requested.path)
     if requested_product:
-        actual_product = re.match(r"^/products/(\d+)", actual.path)
-        return bool(actual_product and actual_product.group(1) == requested_product.group(1))
+        return _product_key(actual.path) == requested_product
     return actual.path.rstrip("/") == requested.path.rstrip("/")
 
 
@@ -96,6 +111,7 @@ async def wait_for_page_ready(page: Page, timeout_sec: int, *, requested_url: st
                 ready = await page.evaluate(
                     """() => Boolean(
                         document.querySelector("h1") ||
+                        document.querySelector('a[href*="/product/"]') ||
                         document.querySelector('a[href*="/products/"]') ||
                         document.querySelector('script[type="application/ld+json"]')
                     )"""
@@ -237,12 +253,20 @@ async def collect_product_cards(
         batch = await page.evaluate(
             """({ baseUrl }) => {
                 const absolute = (href) => {
-                    try { return new URL(href, baseUrl).toString().split("?")[0].split("#")[0]; }
-                    catch (_e) { return null; }
+                    try {
+                        const url = new URL(href, baseUrl);
+                        // The redesigned storefront drops a product navigation
+                        // back to the homepage unless the session id survives,
+                        // so the query is preserved there and stripped elsewhere.
+                        if (url.hostname !== "web.kuper.ru") url.search = "";
+                        url.hash = "";
+                        return url.toString();
+                    } catch (_e) { return null; }
                 };
                 const clean = (value) => String(value || "").replace(/\\s+/g, " ").trim() || null;
                 const rows = [];
-                for (const anchor of document.querySelectorAll('a[href*="/products/"]')) {
+                for (const anchor of document.querySelectorAll('a[href*="/product/"], a[href*="/products/"]')) {
+                    if (anchor.getAttribute("href")?.startsWith("/products/") && anchor.closest('a[href*="/product/"]')) continue;
                     const productUrl = absolute(anchor.getAttribute("href") || "");
                     if (!productUrl) continue;
                     const card = anchor.closest("article, li, [data-testid*='product'], div") || anchor.parentElement || anchor;
@@ -253,7 +277,7 @@ async def collect_product_cards(
                         .filter(Boolean);
                     rows.push({
                         product_url: productUrl,
-                        external_id: (productUrl.match(/\\/products\\/(\\d+)/) || [null, null])[1],
+                        external_id: (productUrl.match(/\\/products?\\/([^/?#]+)/) || [null, null])[1],
                         name: clean(title?.textContent) || clean(anchor.textContent),
                         price_text: prices[0] || null,
                         old_price_text: prices[1] || null,
@@ -275,7 +299,7 @@ async def collect_product_cards(
             if not product_url:
                 continue
             parsed = urlparse(product_url)
-            if parsed.netloc != "kuper.ru" or not PRODUCT_PATH_RE.match(parsed.path):
+            if parsed.netloc not in ALLOWED_KUPER_HOSTS or not PRODUCT_PATH_RE.match(parsed.path):
                 continue
             items_by_url.setdefault(product_url, item)
             if max_products > 0 and len(items_by_url) >= max_products:

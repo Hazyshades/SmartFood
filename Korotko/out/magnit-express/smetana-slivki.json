@@ -1,0 +1,1268 @@
+{
+  "source": {
+    "retailer": "kuper",
+    "mode": "korotko-v2",
+    "extractor_version": "2.1",
+    "category_url": "https://web.kuper.ru/magnit_express/c/moloko-sir-yajtsa-rastitelnie-produkti-5e3add5/smetana-slivki-d216ca1?sid=3658",
+    "fetched_at": "2026-09-28T20:54:07.361106+00:00"
+  },
+  "section": {
+    "slug": "moloko-sir-yajtsa-rastitelnie-produkti-5e3add5",
+    "name": "Молоко, сыр, яйца, растительные продукты"
+  },
+  "category": {
+    "slug": "https://web.kuper.ru/magnit_express/c/moloko-sir-yajtsa-rastitelnie-produkti-5e3add5/smetana-slivki-d216ca1?sid=3658",
+    "name": "Сметана, сливки",
+    "breadcrumbs": [
+      "Магнит",
+      "Молоко, сыр, яйца, растительные продукты",
+      "Сметана, сливки"
+    ]
+  },
+  "listing": {
+    "source": "live",
+    "stop_reason": "limit_reached",
+    "complete": false,
+    "scrolls": 3
+  },
+  "items": [
+    {
+      "product_url": "https://web.kuper.ru/product/smetana-15-prostokvashino-bzmzh-300-g-2f5629c?sid=7173",
+      "external_id": "smetana-15-prostokvashino-bzmzh-300-g-2f5629c",
+      "name": "89,99 ₽Сметана 15% Простоквашино БЗМЖ 300 г300 г",
+      "price_text": "89,99 ₽",
+      "old_price_text": "89,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-170-170-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjQyOTIxL29yaWdpbmFsLzEvMjAyNi0wNy0yMCUyMDE0JTNBMjYlM0EyNC42NDA5MjUlMkIwMCUzQTAwLzE1MjQyOTIxXzEuanBn.avif",
+      "card_text": "89 ,99 ₽ Сметана 15% Простоквашино БЗМЖ 300 г 300 г"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/smetana-20-selo-zelenoe-bzmzh-300-g-168eee7?sid=7173",
+      "external_id": "smetana-20-selo-zelenoe-bzmzh-300-g-168eee7",
+      "name": "99,99 ₽Сметана 20% Село Зеленое БЗМЖ 300 г300 г",
+      "price_text": "99,99 ₽",
+      "old_price_text": "99,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-170-170-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwNjg3NC9vcmlnaW5hbC8xLzIwMjUtMDQtMTUlMjAxMSUzQTM0JTNBNDEuNjcwOTA0JTJCMDAlM0EwMC8xMDY4NzRfMS5qcGc=.avif",
+      "card_text": "99 ,99 ₽ Сметана 20% Село Зеленое БЗМЖ 300 г 300 г"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/smetana-25-volzhskie-prostory-bzmzh-450-g-b1ee370?sid=7173",
+      "external_id": "smetana-25-volzhskie-prostory-bzmzh-450-g-b1ee370",
+      "name": "164,99 ₽Сметана 25% Волжские Просторы БЗМЖ 450 г450 г",
+      "price_text": "164,99 ₽",
+      "old_price_text": "164,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-170-170-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3ODg3OC9vcmlnaW5hbC8xLzIwMjYtMDMtMzElMjAxMCUzQTE4JTNBMzEuNzQ2NTE0JTJCMDAlM0EwMC8yNzg4NzhfMS5qcGc=.avif",
+      "card_text": "164 ,99 ₽ Сметана 25% Волжские Просторы БЗМЖ 450 г 450 г"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/smetana-15-selo-zelenoe-bzmzh-300-g?sid=7173",
+      "external_id": "smetana-15-selo-zelenoe-bzmzh-300-g",
+      "name": "84,99 ₽Сметана 15% Село Зеленое БЗМЖ 300 г300 г",
+      "price_text": "84,99 ₽",
+      "old_price_text": "84,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-170-170-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3NjM3NDM2L29yaWdpbmFsLzEvMjAyNC0wOC0wOFQxOSUzQTE2JTNBMDQuMDc5ODIwJTJCMDAlM0EwMC8xNzYzNzQzNl8xLnBuZw==.avif",
+      "card_text": "84 ,99 ₽ Сметана 15% Село Зеленое БЗМЖ 300 г 300 г"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/smetana-30-iz-sela-udoevo-bzmzh-300-g?sid=7173",
+      "external_id": "smetana-30-iz-sela-udoevo-bzmzh-300-g",
+      "name": "−19%117,99 ₽144,99 ₽Сметана 30% Из села Удоево БЗМЖ 300 г300 г",
+      "price_text": "117,99 ₽144,99 ₽",
+      "old_price_text": "117,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-170-170-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3OTQzMzYwL29yaWdpbmFsLzEvMjAyNi0wOC0xMiUyMDE0JTNBNDUlM0E0MC4zMzA2NzclMkIwMCUzQTAwLzE3OTQzMzYwXzEuanBn.avif",
+      "card_text": "−19% 117 ,99 ₽ 144 ,99 ₽ Сметана 30% Из села Удоево БЗМЖ 300 г 300 г"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/slivki-magnit-pitievye-ul-trapasterizovannye-10-bzmzh-500-ml?sid=7173",
+      "external_id": "slivki-magnit-pitievye-ul-trapasterizovannye-10-bzmzh-500-ml",
+      "name": "−19%109,99 ₽135,99 ₽Сливки Магнит питьевые ультрапастеризованные 10% БЗМЖ 500 мл500 мл",
+      "price_text": "109,99 ₽135,99 ₽",
+      "old_price_text": "109,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-170-170-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2NjQzMzczL29yaWdpbmFsLzEvMjAyNi0wNy0yOCUyMDEyJTNBMTklM0E0Mi4xMzE0OTElMkIwMCUzQTAwLzI2NjQzMzczXzEuanBn.avif",
+      "card_text": "−19% 109 ,99 ₽ 135 ,99 ₽ Сливки Магнит питьевые ультрапастеризованные 10% БЗМЖ 500 мл 500 мл"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/smetana-10-prostokvashino-bzmzh-300-g-5817eca?sid=7173",
+      "external_id": "smetana-10-prostokvashino-bzmzh-300-g-5817eca",
+      "name": "71,99 ₽Сметана 10% Простоквашино БЗМЖ 300 г300 г",
+      "price_text": "71,99 ₽",
+      "old_price_text": "71,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-170-170-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MjQxNzY0L29yaWdpbmFsLzEvMjAyNi0wNy0wMSUyMDEzJTNBMjklM0EyOC4yNDgwOTglMkIwMCUzQTAwLzE1MjQxNzY0XzEuanBn.avif",
+      "card_text": "71 ,99 ₽ Сметана 10% Простоквашино БЗМЖ 300 г 300 г"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/smetana-20-prostokvashino-bzmzh-300-g-efb95c0?sid=7173",
+      "external_id": "smetana-20-prostokvashino-bzmzh-300-g-efb95c0",
+      "name": "99,99 ₽Сметана 20% Простоквашино БЗМЖ 300 г300 г",
+      "price_text": "99,99 ₽",
+      "old_price_text": "99,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-170-170-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE4MjY1MjMzL29yaWdpbmFsLzEvMjAyNi0wNy0wMSUyMDEzJTNBMzUlM0EyMi42NzYwMTIlMkIwMCUzQTAwLzE4MjY1MjMzXzEuanBn.avif",
+      "card_text": "99 ,99 ₽ Сметана 20% Простоквашино БЗМЖ 300 г 300 г"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/slivki-dlya-vzbivaniya-vkusnoteevo-ul-trapasterizovannye-33-bzmzh-250-ml-4918819?sid=7173",
+      "external_id": "slivki-dlya-vzbivaniya-vkusnoteevo-ul-trapasterizovannye-33-bzmzh-250-ml-4918819",
+      "name": "184,99 ₽Сливки для взбивания Вкуснотеево ультрапастеризованные 33% БЗМЖ 250 мл250 мл",
+      "price_text": "184,99 ₽",
+      "old_price_text": "184,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-170-170-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI5MjIzMS9vcmlnaW5hbC8xLzIwMjQtMDgtMTlUMTAlM0EzNyUzQTEyLjk0NTczOCUyQjAwJTNBMDAvMjkyMjMxXzEuanBn.avif",
+      "card_text": "184 ,99 ₽ Сливки для взбивания Вкуснотеево ультрапастеризованные 33% БЗМЖ 250 мл 250 мл"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/smetana-iz-sela-udoevo-15-300-g?sid=7173",
+      "external_id": "smetana-iz-sela-udoevo-15-300-g",
+      "name": "−27%79,99 ₽109,99 ₽Сметана Из села Удоево 15% 300 г300 г",
+      "price_text": "79,99 ₽109,99 ₽",
+      "old_price_text": "79,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-170-170-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3NzczOTYwL29yaWdpbmFsLzEvMjAyNi0wOC0xMiUyMDE0JTNBNDclM0EyNy42ODU2OTUlMkIwMCUzQTAwLzE3NzczOTYwXzEuanBn.avif",
+      "card_text": "−27% 79 ,99 ₽ 109 ,99 ₽ Сметана Из села Удоево 15% 300 г 300 г"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/smetana-20-domik-v-derevne-bzmzh-300-g-ec2195d?sid=7173",
+      "external_id": "smetana-20-domik-v-derevne-bzmzh-300-g-ec2195d",
+      "name": "99,99 ₽Сметана 20% Домик в Деревне БЗМЖ 300 г300 г",
+      "price_text": "99,99 ₽",
+      "old_price_text": "99,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-170-170-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMxMzk1L29yaWdpbmFsLzEvMjAyNi0wNy0xNiUyMDE1JTNBMTclM0EzMy42NDk5NTElMkIwMCUzQTAwLzMxMzk1XzEuanBn.avif",
+      "card_text": "99 ,99 ₽ Сметана 20% Домик в Деревне БЗМЖ 300 г 300 г"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/slivki-pitievye-moya-tsena-sterilizovannye-10-bzmzh-200-ml?sid=7173",
+      "external_id": "slivki-pitievye-moya-tsena-sterilizovannye-10-bzmzh-200-ml",
+      "name": "44,99 ₽Сливки питьевые Моя цена стерилизованные 10% БЗМЖ 200 мл202 г",
+      "price_text": "44,99 ₽",
+      "old_price_text": "44,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-170-170-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDU2Njc4L29yaWdpbmFsLzEvMjAyNi0wNy0yOCUyMDEyJTNBMTklM0E1OC4xMTM3NDklMkIwMCUzQTAwLzE1MDU2Njc4XzEuanBn.avif",
+      "card_text": "44 ,99 ₽ Сливки питьевые Моя цена стерилизованные 10% БЗМЖ 200 мл 202 г"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/slivki-vkusnoteevo-pitievye-ul-trapasterizovannye-20-bzmzh-125-ml-ff6321e?sid=7173",
+      "external_id": "slivki-vkusnoteevo-pitievye-ul-trapasterizovannye-20-bzmzh-125-ml-ff6321e",
+      "name": "74,99 ₽Сливки Вкуснотеево питьевые ультрапастеризованные 20% БЗМЖ 125 мл125 мл",
+      "price_text": "74,99 ₽",
+      "old_price_text": "74,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-170-170-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzExOTQzOC9vcmlnaW5hbC8xLzIwMjQtMDgtMTlUMTAlM0EwNiUzQTIyLjkyMTUzMiUyQjAwJTNBMDAvMTE5NDM4XzEuanBn.avif",
+      "card_text": "74 ,99 ₽ Сливки Вкуснотеево питьевые ультрапастеризованные 20% БЗМЖ 125 мл 125 мл"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/smetana-20-selo-zelenoe-bzmzh-180-g-4d60c45?sid=7173",
+      "external_id": "smetana-20-selo-zelenoe-bzmzh-180-g-4d60c45",
+      "name": "67,99 ₽Сметана 20% Село Зеленое БЗМЖ 180 г180 г",
+      "price_text": "67,99 ₽",
+      "old_price_text": "67,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-170-170-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzk5Njk3L29yaWdpbmFsLzEvMjAyNi0wNi0wOCUyMDEzJTNBNDMlM0E1MC4xMTg1NzQlMkIwMCUzQTAwLzk5Njk3XzEuanBn.avif",
+      "card_text": "67 ,99 ₽ Сметана 20% Село Зеленое БЗМЖ 180 г 180 г"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/smetana-30-iz-sela-udoevo-bzmzh-180-g-5cafecb?sid=7173",
+      "external_id": "smetana-30-iz-sela-udoevo-bzmzh-180-g-5cafecb",
+      "name": "−18%73,99 ₽89,99 ₽Сметана 30% Из села Удоево БЗМЖ 180 г180 г",
+      "price_text": "73,99 ₽89,99 ₽",
+      "old_price_text": "73,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-170-170-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIyODI3Mi9vcmlnaW5hbC8xLzIwMjYtMDQtMjglMjAxOCUzQTI3JTNBMjcuMzQxMDI2JTJCMDAlM0EwMC8yMjgyNzJfMS5qcGc=.avif",
+      "card_text": "−18% 73 ,99 ₽ 89 ,99 ₽ Сметана 30% Из села Удоево БЗМЖ 180 г 180 г"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/slivki-domik-v-derevne-pitievye-sterilizovannye-20-bzmzh-480-ml-63a7ebe?sid=7173",
+      "external_id": "slivki-domik-v-derevne-pitievye-sterilizovannye-20-bzmzh-480-ml-63a7ebe",
+      "name": "−16%229,99 ₽274,99 ₽Сливки Домик в Деревне питьевые стерилизованные 20% БЗМЖ 480 мл475 мл",
+      "price_text": "229,99 ₽274,99 ₽",
+      "old_price_text": "229,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-170-170-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1ODUyNzAvb3JpZ2luYWwvMS8yMDI2LTA4LTI0JTIwMTIlM0E1MyUzQTMzLjc2ODA5MiUyQjAwJTNBMDAvMTU4NTI3MF8xLmpwZw==.avif",
+      "card_text": "−16% 229 ,99 ₽ 274 ,99 ₽ Сливки Домик в Деревне питьевые стерилизованные 20% БЗМЖ 480 мл 475 мл"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/slivki-magnit-pitievye-ul-trapasterizovannye-20-bzmzh-500-ml?sid=7173",
+      "external_id": "slivki-magnit-pitievye-ul-trapasterizovannye-20-bzmzh-500-ml",
+      "name": "−13%199,99 ₽229,99 ₽Сливки Магнит питьевые ультрапастеризованные 20% БЗМЖ 500 мл500 мл",
+      "price_text": "199,99 ₽229,99 ₽",
+      "old_price_text": "199,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-170-170-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2NjQzMzc0L29yaWdpbmFsLzEvMjAyNi0wNy0yOCUyMDEyJTNBMjMlM0EyNy44NzU3OTUlMkIwMCUzQTAwLzI2NjQzMzc0XzEuanBn.avif",
+      "card_text": "−13% 199 ,99 ₽ 229 ,99 ₽ Сливки Магнит питьевые ультрапастеризованные 20% БЗМЖ 500 мл 500 мл"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/slivki-varvara-krasa-pitievye-sterilizovannye-10-bzmzh-500-ml?sid=7173",
+      "external_id": "slivki-varvara-krasa-pitievye-sterilizovannye-10-bzmzh-500-ml",
+      "name": "119,99 ₽Сливки Варвара Краса питьевые стерилизованные 10% БЗМЖ 500 мл500 г",
+      "price_text": "119,99 ₽",
+      "old_price_text": "119,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-170-170-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ4MzE2MjM0L29yaWdpbmFsLzEvMjAyNS0wOS0yNCUyMDE2JTNBNDclM0EzMi43NjM0NzElMkIwMCUzQTAwLzQ4MzE2MjM0XzEuanBn.avif",
+      "card_text": "119 ,99 ₽ Сливки Варвара Краса питьевые стерилизованные 10% БЗМЖ 500 мл 500 г"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/smetana-selo-zelyonoe-bzmzh-15-180-g?sid=7173",
+      "external_id": "smetana-selo-zelyonoe-bzmzh-15-180-g",
+      "name": "59,99 ₽Сметана Село Зелёное БЗМЖ 15% 180 г180 г",
+      "price_text": "59,99 ₽",
+      "old_price_text": "59,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-170-170-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE2NjM5NDMwL29yaWdpbmFsLzEvMjAyNi0wNi0wOCUyMDEzJTNBMzQlM0EzNi4zMTI3MDAlMkIwMCUzQTAwLzE2NjM5NDMwXzEuanBn.avif",
+      "card_text": "59 ,99 ₽ Сметана Село Зелёное БЗМЖ 15% 180 г 180 г"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/slivki-domik-v-derevne-pitievye-sterilizovannye-10-bzmzh-480-g-b066c70?sid=7173",
+      "external_id": "slivki-domik-v-derevne-pitievye-sterilizovannye-10-bzmzh-480-g-b066c70",
+      "name": "149,99 ₽Сливки Домик в Деревне питьевые стерилизованные 10% БЗМЖ 480 г480 г",
+      "price_text": "149,99 ₽",
+      "old_price_text": "149,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-170-170-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg0NjE2NS9vcmlnaW5hbC8xLzIwMjYtMDgtMjQlMjAwNyUzQTAyJTNBMTUuNjMxMzI3JTJCMDAlM0EwMC84NDYxNjVfMS5qcGc=.avif",
+      "card_text": "149 ,99 ₽ Сливки Домик в Деревне питьевые стерилизованные 10% БЗМЖ 480 г 480 г"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/slivki-selo-zelenoe-pitievye-sterilizovannye-10-bzmzh-500-ml?sid=7173",
+      "external_id": "slivki-selo-zelenoe-pitievye-sterilizovannye-10-bzmzh-500-ml",
+      "name": "−11%129,00 ₽144,99 ₽Сливки Село Зеленое питьевые стерилизованные 10% БЗМЖ 500 мл500 мл",
+      "price_text": "129,00 ₽144,99 ₽",
+      "old_price_text": "129,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-170-170-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzgzNTkzNy9vcmlnaW5hbC8xLzIwMjYtMDYtMDglMjAxMyUzQTQzJTNBNTkuNjc4NDAwJTJCMDAlM0EwMC84MzU5MzdfMS5qcGc=.avif",
+      "card_text": "−11% 129 ,00 ₽ 144 ,99 ₽ Сливки Село Зеленое питьевые стерилизованные 10% БЗМЖ 500 мл 500 мл"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/smetana-iz-sela-udoevo-15-bzmzh-180-g?sid=7173",
+      "external_id": "smetana-iz-sela-udoevo-15-bzmzh-180-g",
+      "name": "−26%48,99 ₽65,99 ₽Сметана Из села Удоево 15% БЗМЖ 180 г180 г",
+      "price_text": "48,99 ₽65,99 ₽",
+      "old_price_text": "48,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-170-170-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NjM3NzQzL29yaWdpbmFsLzEvMjAyNi0wOC0xMiUyMDE0JTNBNDQlM0E0Mi45NzEyMzElMkIwMCUzQTAwLzE1NjM3NzQzXzEuanBn.avif",
+      "card_text": "−26% 48 ,99 ₽ 65 ,99 ₽ Сметана Из села Удоево 15% БЗМЖ 180 г 180 г"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/slivki-pitievye-sterilizovannye-10-bzmzh-10-ml-h-10-sht-f2bc787?sid=7173",
+      "external_id": "slivki-pitievye-sterilizovannye-10-bzmzh-10-ml-h-10-sht-f2bc787",
+      "name": "59,99 ₽Сливки питьевые стерилизованные 10% БЗМЖ 10 мл х 10 шт100 мл",
+      "price_text": "59,99 ₽",
+      "old_price_text": "59,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-170-170-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NDY2NTcvb3JpZ2luYWwvMS8yMDIyLTA4LTIyVDE3JTNBNTUlM0EzMS42NDAwMDAlMkIwMCUzQTAwLzE1NDY2NTdfMS5qcGc=.avif",
+      "card_text": "59 ,99 ₽ Сливки питьевые стерилизованные 10% БЗМЖ 10 мл х 10 шт 100 мл"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/smetana-iz-sela-udoevo-20-300-g-220ee60?sid=7173",
+      "external_id": "smetana-iz-sela-udoevo-20-300-g-220ee60",
+      "name": "−17%99,99 ₽119,99 ₽Сметана Из села Удоево 20% 300 г300 г",
+      "price_text": "99,99 ₽119,99 ₽",
+      "old_price_text": "99,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-170-170-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5ODMwOTYzL29yaWdpbmFsLzEvMjAyNi0wOC0xMiUyMDE0JTNBNDUlM0E0Mi4xNTEyNDclMkIwMCUzQTAwLzE5ODMwOTYzXzEuanBn.avif",
+      "card_text": "−17% 99 ,99 ₽ 119 ,99 ₽ Сметана Из села Удоево 20% 300 г 300 г"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/slivki-vkusnoteevo-pitievye-ul-trapasterizovannye-10-bzmzh-125-ml-1ec4cd3?sid=7173",
+      "external_id": "slivki-vkusnoteevo-pitievye-ul-trapasterizovannye-10-bzmzh-125-ml-1ec4cd3",
+      "name": "52,99 ₽Сливки Вкуснотеево питьевые ультрапастеризованные 10% БЗМЖ 125 мл125 мл",
+      "price_text": "52,99 ₽",
+      "old_price_text": "52,99 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-170-170-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0MTUwNjgvb3JpZ2luYWwvMS8yMDI2LTA0LTI4JTIwMTglM0EyMyUzQTI4Ljc4MjAyMSUyQjAwJTNBMDAvMTQxNTA2OF8xLmpwZw==.avif",
+      "card_text": "52 ,99 ₽ Сливки Вкуснотеево питьевые ультрапастеризованные 10% БЗМЖ 125 мл 125 мл"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/slivki-dlya-vzbivaniya-selo-zelyonoe-ul-trapasterizovannye-33-bzmzh-500-ml?sid=7173",
+      "external_id": "slivki-dlya-vzbivaniya-selo-zelyonoe-ul-trapasterizovannye-33-bzmzh-500-ml",
+      "name": "349,00 ₽Сливки для взбивания Село Зелёное ультрапастеризованное 33% БЗМЖ 500 мл500 мл",
+      "price_text": "349,00 ₽",
+      "old_price_text": "349,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-170-170-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3OTQ5MzQxL29yaWdpbmFsLzEvMjAyNi0wMy0yNiUyMDE0JTNBNDUlM0ExMy4xMDYwNDAlMkIwMCUzQTAwLzE3OTQ5MzQxXzEuanBn.avif",
+      "card_text": "349 ,00 ₽ Сливки для взбивания Село Зелёное ультрапастеризованное 33% БЗМЖ 500 мл 500 мл"
+    }
+  ],
+  "products": [
+    {
+      "product_url": "https://web.kuper.ru/product/smetana-15-prostokvashino-bzmzh-300-g-2f5629c?sid=7173",
+      "external_id": "smetana-15-prostokvashino-bzmzh-300-g-2f5629c",
+      "observed_page_url": "https://web.kuper.ru/product/smetana-15-prostokvashino-bzmzh-300-g-2f5629c?sid=7173",
+      "observed_ld_product_url": null,
+      "name": "Сметана 15% Простоквашино БЗМЖ 300 г",
+      "price_line": "42,99 ₽ за 1 кг",
+      "composition": "Сливки нормализованные, заквасочные микроорганизмы.",
+      "composition_source": "page_heading.Состав",
+      "general_info": {},
+      "description": "Эта маложирная сметана не содержит усилителей вкуса и прочих вредных добавок. Продукт имеет хорошую плотность и густоту, насыщенный сливочный вкус и кисломолочный яркий аромат. Он идеально подходит для заправки овощных и мясных салатов. Сметану используют как добавку к сырникам и вареникам, пельменям и оладьям. Она широко применяется для изготовления крема для кондитерских изделий и заправки к первым блюдам.",
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://web.kuper.ru/assets/share_logo/share_logo_kuper.jpg"
+      ],
+      "categories": [
+        "Назад",
+        "Магнит",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Сметана, сливки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/smetana-20-selo-zelenoe-bzmzh-300-g-168eee7?sid=7173",
+      "external_id": "smetana-20-selo-zelenoe-bzmzh-300-g-168eee7",
+      "observed_page_url": "https://web.kuper.ru/product/smetana-20-selo-zelenoe-bzmzh-300-g-168eee7?sid=7173",
+      "observed_ld_product_url": null,
+      "name": "Сметана 20% Село Зеленое БЗМЖ 300 г",
+      "price_line": "42,99 ₽ за 1 кг",
+      "composition": "Сливки нормализованные, закваска.",
+      "composition_source": "page_heading.Состав",
+      "general_info": {},
+      "description": "Сметана «Село Зеленое» изготовлена из отборных сливок высокого качества имеет традиционный кисломолочный вкус и приятный аромат, не содержит сухого молока, растительных жиров, красителей и консервантов. Благодаря нежной густой консистенции сметана прекрасно сочетается с готовыми блюдами, подходит для приготовления соусов, заправок и выпечки.",
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://web.kuper.ru/assets/share_logo/share_logo_kuper.jpg"
+      ],
+      "categories": [
+        "Назад",
+        "Магнит",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Сметана, сливки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/smetana-25-volzhskie-prostory-bzmzh-450-g-b1ee370?sid=7173",
+      "external_id": "smetana-25-volzhskie-prostory-bzmzh-450-g-b1ee370",
+      "observed_page_url": "https://web.kuper.ru/product/smetana-25-volzhskie-prostory-bzmzh-450-g-b1ee370?sid=7173",
+      "observed_ld_product_url": null,
+      "name": "Сметана 25% Волжские Просторы БЗМЖ 450 г",
+      "price_line": "42,99 ₽ за 1 кг",
+      "composition": "Сливки нормализованные, закваска молочнокислых микроорганизмов.",
+      "composition_source": "page_heading.Состав",
+      "general_info": {},
+      "description": "Молочные продукты марки Волжские просторы изготовлены по классической рецептуре из 100% коровьего молока, чтобы проявлять заботу и любовь к родным и близким! Мы оберегаем Ваши семейные традиции и помогаем заботиться о главной ценности в жизни каждого человека - здоровье родных и близких Вам людей.",
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://web.kuper.ru/assets/share_logo/share_logo_kuper.jpg"
+      ],
+      "categories": [
+        "Назад",
+        "Магнит",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Сметана, сливки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/smetana-15-selo-zelenoe-bzmzh-300-g?sid=7173",
+      "external_id": "smetana-15-selo-zelenoe-bzmzh-300-g",
+      "observed_page_url": "https://web.kuper.ru/product/smetana-15-selo-zelenoe-bzmzh-300-g?sid=7173",
+      "observed_ld_product_url": null,
+      "name": "Сметана 15% Село Зеленое БЗМЖ 300 г",
+      "price_line": "42,99 ₽ за 1 кг",
+      "composition": "Сливки, закваска.",
+      "composition_source": "page_heading.Состав",
+      "general_info": {},
+      "description": "Сметана «Село Зеленое» изготовлена из отборных сливок высокого качества имеет традиционный кисломолочный вкус и приятный аромат, не содержит сухого молока, растительных жиров, красителей и консервантов. Благодаря нежной густой консистенции сметана прекрасно сочетается с готовыми блюдами, подходит для приготовления соусов, заправок и выпечки.",
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://web.kuper.ru/assets/share_logo/share_logo_kuper.jpg"
+      ],
+      "categories": [
+        "Назад",
+        "Магнит",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Сметана, сливки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/smetana-30-iz-sela-udoevo-bzmzh-300-g?sid=7173",
+      "external_id": "smetana-30-iz-sela-udoevo-bzmzh-300-g",
+      "observed_page_url": "https://web.kuper.ru/product/smetana-30-iz-sela-udoevo-bzmzh-300-g?sid=7173",
+      "observed_ld_product_url": null,
+      "name": "Сметана 30% Из села Удоево БЗМЖ 300 г",
+      "price_line": "42,99 ₽ за 1 кг",
+      "composition": "Пастеризованные сливки, закваска на чистых культурах молочнокислых бактерий.",
+      "composition_source": "page_heading.Состав",
+      "general_info": {},
+      "description": "Для того, чтобы каждый потребитель получил продукты питания неизменно высокого качества – на всех предприятиях компании осуществляется постоянная модернизация производственных процессов, внедрение передовых технологий отрасли, устанавливается ультрасовременное оборудование, а все технологические процессы находятся под жестким контролем.",
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://web.kuper.ru/assets/share_logo/share_logo_kuper.jpg"
+      ],
+      "categories": [
+        "Назад",
+        "Магнит",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Сметана, сливки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/slivki-magnit-pitievye-ul-trapasterizovannye-10-bzmzh-500-ml?sid=7173",
+      "external_id": "slivki-magnit-pitievye-ul-trapasterizovannye-10-bzmzh-500-ml",
+      "observed_page_url": "https://web.kuper.ru/product/slivki-magnit-pitievye-ul-trapasterizovannye-10-bzmzh-500-ml?sid=7173",
+      "observed_ld_product_url": null,
+      "name": "Сливки Магнит питьевые ультрапастеризованные 10% БЗМЖ 500 мл",
+      "price_line": null,
+      "composition": "Сливки нормализованные.",
+      "composition_source": "page_heading.Состав",
+      "general_info": {},
+      "description": null,
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://web.kuper.ru/assets/share_logo/share_logo_kuper.jpg"
+      ],
+      "categories": [
+        "Назад",
+        "Магнит",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Сметана, сливки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/smetana-10-prostokvashino-bzmzh-300-g-5817eca?sid=7173",
+      "external_id": "smetana-10-prostokvashino-bzmzh-300-g-5817eca",
+      "observed_page_url": "https://web.kuper.ru/product/smetana-10-prostokvashino-bzmzh-300-g-5817eca?sid=7173",
+      "observed_ld_product_url": null,
+      "name": "Сметана 10% Простоквашино БЗМЖ 300 г",
+      "price_line": "42,99 ₽ за 1 кг",
+      "composition": "Сливки нормализованные, заквасочные микроорганизмы.",
+      "composition_source": "page_heading.Состав",
+      "general_info": {},
+      "description": "Традиционная термостатная технология делает эту сметану практически неотличимой от домашней деревенской. Про такие продукты говорят: Вкус детства. Сметана идеально подходит для людей на диетическом питании благодаря своей небольшой жирности. Продукт используется как добавка к пельменям и вареникам, салатная заправка, самостоятельный соус. Хозяйки часто используют сметану в составе кондитерских кремов, а также добавляют в подливы для мясных, грибных и овощных блюд.",
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://web.kuper.ru/assets/share_logo/share_logo_kuper.jpg"
+      ],
+      "categories": [
+        "Назад",
+        "Магнит",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Сметана, сливки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/smetana-20-prostokvashino-bzmzh-300-g-efb95c0?sid=7173",
+      "external_id": "smetana-20-prostokvashino-bzmzh-300-g-efb95c0",
+      "observed_page_url": "https://web.kuper.ru/product/smetana-20-prostokvashino-bzmzh-300-g-efb95c0?sid=7173",
+      "observed_ld_product_url": null,
+      "name": "Сметана 20% Простоквашино БЗМЖ 300 г",
+      "price_line": "42,99 ₽ за 1 кг",
+      "composition": "Сливки нормализованные, заквасочные микроорганизмы.",
+      "composition_source": "page_heading.Состав",
+      "general_info": {},
+      "description": "Сметана идеально сочетается с овощами, мясными и грибными блюдами. Продукт имеет плотную и густую консистенцию, приятный сливочный вкус и насыщенный кисломолочный аромат. Сметану используют в качестве добавки к пельменям и вареникам, при изготовлении крема для кондитерских изделий и заправки для борща и рассольника. Тушеное мясо кролика трудно представить себе без густой сметанной подливы.",
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://web.kuper.ru/assets/share_logo/share_logo_kuper.jpg"
+      ],
+      "categories": [
+        "Назад",
+        "Магнит",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Сметана, сливки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/slivki-dlya-vzbivaniya-vkusnoteevo-ul-trapasterizovannye-33-bzmzh-250-ml-4918819?sid=7173",
+      "external_id": "slivki-dlya-vzbivaniya-vkusnoteevo-ul-trapasterizovannye-33-bzmzh-250-ml",
+      "observed_page_url": "https://web.kuper.ru/product/slivki-dlya-vzbivaniya-vkusnoteevo-ul-trapasterizovannye-33-bzmzh-250-ml-4918819?sid=7173",
+      "observed_ld_product_url": null,
+      "name": "Сливки для взбивания Вкуснотеево ультрапастеризованные 33% БЗМЖ 250 мл",
+      "price_line": null,
+      "composition": "Нормализованные сливки, комплексная пищевая добавка (стабилизатор каррагинан, эмульгатор Е471, декстроза).",
+      "composition_source": "page_heading.Состав",
+      "general_info": {},
+      "description": "Сливки Вкуснотеево ультрапастеризованные для взбивания жирностью 33% - безусловная составляющая при создании кулинарных шедевров. Сливки Вкуснотеево - это высококачественный продукт, обладающий изысканным насыщенным вкусом и нежным ароматом. Мы берем молоко от коров лучших пород с наших собственных ферм. Ответственный подход к формированию сбалансированного рациона коров позволяет получать высококачетсвенные сливки, которые легко взбиваются в плотную стойкую пену. Ультрапастеризация сливок гарантирует их долгое хранение, сохраняя при этом все полезные свойства. Таким образом, вы можете наслаждаться свежестью и великолепным вкусом в любой момент. Благодаря высокотемпературной обработке продукт хранится длительное время в закрытой упаковке при температуре до +25 °С. Сливки можно хранить без холодильника до открытия, поэтому их удобно взять с собой на работу, на дачу, на пикник. Сливки Вкуснотеево вырабатываются из 100% свежего молока. ● идеальная текстура ● без растительных жиров ● без сухого молока ● без ГМО Вкуснотеево - эталон качества и привычного вкуса для всех возрастов, для детей и взрослых. Натуральные и полезные сливки несут в себе не только классический вкус, но и аромат, который станет настоящим открытием для гурманов. Сливки идеально подходят для приготовления разнообразных блюд. Сливки прекрасно подойдут для самых разных видов пасты, а также для соусов, супов и горячих блюд. Сливки легко взбиваются и открывают бескрайние возможности для создания изысканных тортов, нежных пирожных, ароматного мороженого и разнообразных десертов. Сливки 33 процента для приготовления чизкейка, сливочных муссов быстро взбиваются в густой крем, который отлично держит форму и не оседает. Любое блюдо со сливками приобретают кремовую, бархатистую фактуру и насыщенный вкус. Ваш кулинарный талант найдет свое воплощение в каждом блюде, а высокое качество сливок станет вашим верным союзником на пути к созданию великолепных кулинарных шедевров. Сливки для взбивания Вкуснотеево идеально подходят как для домашней, так и для профессиональной кулинарии. Для лучших результатов следуйте рекомендациям по охлаждению и взбиванию. 1.Перед взбиванием охладить сливки минимум 6 часов. 2.Начать взбивать на низких оборотах. 3.Повысить скорость миксера через 10 секунд. В составе продукта присутствуют насыщенные жирные кислоты, органические кислоты и аминокислоты, минералы - магний, натрий, кальций, калий, железо и фосфор, а также витамины группы А, D, В, С, PP. Молочные продукты укрепляют иммунитет и положительно влияют практически на все системы и органы человека, являются хорошим средством для борьбы с простудными заболеваниями, помогают сохранить красоту и здоровье. Ассортимент молочной продукции Вкуснотеево включает в себя молоко 1,5%, 2,5%, 3,2%, сливки 10% и 20%, сметану, творог обезжиренный, сливочное масло, творог классической жирности, йогурты, безлактозное молоко, ряженку, молоко Barista для кофе, сырки глазированные и многое другое! Наслаждайтесь вкусной и полезной продукцией! Давайте жить вкусно!",
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://web.kuper.ru/assets/share_logo/share_logo_kuper.jpg"
+      ],
+      "categories": [
+        "Назад",
+        "Магнит",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Сметана, сливки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/smetana-iz-sela-udoevo-15-300-g?sid=7173",
+      "external_id": "smetana-iz-sela-udoevo-15-300-g",
+      "observed_page_url": "https://web.kuper.ru/product/smetana-iz-sela-udoevo-15-300-g?sid=7173",
+      "observed_ld_product_url": null,
+      "name": "Сметана Из села Удоево 15% 300 г",
+      "price_line": "42,99 ₽ за 1 кг",
+      "composition": "Пастеризованные сливки, закваска на чистых культурах молочнокислый бактерий.",
+      "composition_source": "page_heading.Состав",
+      "general_info": {},
+      "description": "Для производства молочной продукции используется только местное сырье, закупаемое в лучших фермерских хозяйствах.",
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://web.kuper.ru/assets/share_logo/share_logo_kuper.jpg"
+      ],
+      "categories": [
+        "Назад",
+        "Магнит",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Сметана, сливки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/smetana-20-domik-v-derevne-bzmzh-300-g-ec2195d?sid=7173",
+      "external_id": "smetana-20-domik-v-derevne-bzmzh-300-g-ec2195d",
+      "observed_page_url": "https://web.kuper.ru/product/smetana-20-domik-v-derevne-bzmzh-300-g-ec2195d?sid=7173",
+      "observed_ld_product_url": null,
+      "name": "Сметана 20% Домик в Деревне БЗМЖ 300 г",
+      "price_line": "42,99 ₽ за 1 кг",
+      "composition": "сливки нормализованные, закваска",
+      "composition_source": "page_heading.Состав",
+      "general_info": {},
+      "description": "Сметана Домик в деревне классической жирности 20% на основе сливок и закваски – вкусный продукт с натуральным сливочным вкусом. Сметану можно добавлять в любые блюда не только в качестве ингредиента, но и как дополнение к горячим и холодным супам, а также станет дополнением для сырников, блинов, оладьев, для запеканки и панкейков. Домик в Деревне – это 100% натуральные молочные продукты, приготовленные из свежего молока с проверенных ферм.",
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://web.kuper.ru/assets/share_logo/share_logo_kuper.jpg"
+      ],
+      "categories": [
+        "Назад",
+        "Магнит",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Сметана, сливки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/slivki-pitievye-moya-tsena-sterilizovannye-10-bzmzh-200-ml?sid=7173",
+      "external_id": "slivki-pitievye-moya-tsena-sterilizovannye-10-bzmzh-200-ml",
+      "observed_page_url": "https://web.kuper.ru/product/slivki-pitievye-moya-tsena-sterilizovannye-10-bzmzh-200-ml?sid=7173",
+      "observed_ld_product_url": null,
+      "name": "Сливки питьевые Моя цена стерилизованные 10% БЗМЖ 200 мл",
+      "price_line": null,
+      "composition": "Сливки нормализованные.",
+      "composition_source": "page_heading.Состав",
+      "general_info": {},
+      "description": "У сливок низкая жирность — всего 10%, поэтому их консистенция совсем не густая, сливки можно легко пить через трубочку. У сливок классический молочный вкус.",
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://web.kuper.ru/assets/share_logo/share_logo_kuper.jpg"
+      ],
+      "categories": [
+        "Назад",
+        "Магнит",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Сметана, сливки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/slivki-vkusnoteevo-pitievye-ul-trapasterizovannye-20-bzmzh-125-ml-ff6321e?sid=7173",
+      "external_id": "slivki-vkusnoteevo-pitievye-ul-trapasterizovannye-20-bzmzh-125-ml-ff6321e",
+      "observed_page_url": "https://web.kuper.ru/product/slivki-vkusnoteevo-pitievye-ul-trapasterizovannye-20-bzmzh-125-ml-ff6321e?sid=7173",
+      "observed_ld_product_url": null,
+      "name": "Сливки Вкуснотеево питьевые ультрапастеризованные 20% БЗМЖ 125 мл",
+      "price_line": null,
+      "composition": "Нормализованные сливки.",
+      "composition_source": "page_heading.Состав",
+      "general_info": {},
+      "description": "Сливки Вкуснотеево ультрапастеризованные — это высококачественный продукт, обладающий изысканным насыщенным вкусом и нежным ароматом. При производстве сливок используется бережный температурный режим, который сохраняет чистый вкус, свежесть, полезные свойства и питательную ценность продукта. Вкуснотеево – это 100% натуральные молочные продукты, приготовленные по традиционным рецептам. Мы берем молоко от коров лучших пород с наших собственных ферм. Ответственный подход к формированию сбалансированного рациона коров позволяет получать высококачественные сливки. Ультрапастеризация сливок гарантирует их долгое хранение, сохраняя при этом все полезные свойства. Таким образом, вы можете наслаждаться свежестью и великолепным вкусом в любой момент. Благодаря высокотемпературной обработке продукт хранится длительное время в закрытом состоянии при температуре до +25 °С. Сливки можно хранить без холодильника до открытия, поэтому их удобно взять с собой на работу, на дачу, на пикник. Сливки Вкуснотеево вырабатываются в соответствии с ГОСТ из свежего 100% молока. ● чистый состав ● идеальная текстура ● без растительных жиров ● без консервантов и красителей ● без искусственных добавок ● без сухого молока ● без ГМО Вкуснотеево - эталон качества и привычного вкуса для всех возрастов, для детей и взрослых. Сливки добавляют в кофе и кофейные напитки для придания сливочного вкуса и смягчения кофейной горчинки. Сладковатый вкус сливок позволяет пить кофе со сливками даже без сахара. Кофе со сливками – вкуснейший напиток для настоящих гурманов. Сливки используют для приготовления разнообразных блюд. Сливки прекрасно подойдут для самых разных видов пасты, а также для соусов и супов. Любое блюдо со сливками приобретают кремовую, бархатистую фактуру и насыщенный вкус. Ваш кулинарный талант найдет свое воплощение в каждом блюде, а высокое качество сливок станет вашим верным союзником на пути к созданию великолепных кулинарных изысков. Со сливками Вкуснотеево кулинарные шедевры ресторанного уровня легко можно приготовить дома для своей семьи. В составе продукта присутствуют насыщенные жирные кислоты, органические кислоты и аминокислоты, минералы - магний, натрий, кальций, калий, железо и фосфор, а также витамины группы А, D, В, С, PP. Натуральный и полезный молочный продукт укрепляет иммунитет и положительно влияют практически на все системы и органы человека, являются хорошим средством для борьбы с простудными заболеваниями, помогают сохранить красоту и здоровье. Ассортимент молочной продукции Вкуснотеево включает в себя молоко 1,5%, 2,5%, 3,2%, сливки 10% и 20%, сливки для взбивания 33%, сметану, творог обезжиренный, сливочное масло, творог классической жирности, йогурты, безлактозное молоко, ряженку, молоко Barista для кофе, сырки глазированные и многое другое! Наслаждайтесь вкусной и полезной продукцией! Давайте жить вкусно!",
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://web.kuper.ru/assets/share_logo/share_logo_kuper.jpg"
+      ],
+      "categories": [
+        "Назад",
+        "Магнит",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Сметана, сливки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/smetana-20-selo-zelenoe-bzmzh-180-g-4d60c45?sid=7173",
+      "external_id": "smetana-20-selo-zelenoe-bzmzh-180-g-4d60c45",
+      "observed_page_url": "https://web.kuper.ru/product/smetana-20-selo-zelenoe-bzmzh-180-g-4d60c45?sid=7173",
+      "observed_ld_product_url": null,
+      "name": "Сметана 20% Село Зеленое БЗМЖ 180 г",
+      "price_line": "42,99 ₽ за 1 кг",
+      "composition": "Сливки нормализованные, закваска.",
+      "composition_source": "page_heading.Состав",
+      "general_info": {},
+      "description": "Сметана «Село Зеленое» изготовлена из отборных сливок высокого качества имеет традиционный кисломолочный вкус и приятный аромат, не содержит сухого молока, растительных жиров, красителей и консервантов. Благодаря нежной густой консистенции сметана прекрасно сочетается с готовыми блюдами, подходит для приготовления соусов, заправок и выпечки.",
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://web.kuper.ru/assets/share_logo/share_logo_kuper.jpg"
+      ],
+      "categories": [
+        "Назад",
+        "Магнит",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Сметана, сливки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/smetana-30-iz-sela-udoevo-bzmzh-180-g-5cafecb?sid=7173",
+      "external_id": "smetana-30-iz-sela-udoevo-bzmzh-180-g-5cafecb",
+      "observed_page_url": "https://web.kuper.ru/product/smetana-30-iz-sela-udoevo-bzmzh-180-g-5cafecb?sid=7173",
+      "observed_ld_product_url": null,
+      "name": "Сметана 30% Из села Удоево БЗМЖ 180 г",
+      "price_line": "42,99 ₽ за 1 кг",
+      "composition": "Пастеризованные сливки, закваска на чистых культурах молочнокислых бактерий.",
+      "composition_source": "page_heading.Состав",
+      "general_info": {},
+      "description": "Издревле продукты из молока являются особенно ценными и полезными. Молочная продукция полезна своим белком, необходимыми аминокислотами и углеводами для развития организма, фосфором, калием, кальцием, витаминами D, А и В12. Йогурт, сыр и молоко полезны для зубов, суставов и костей.",
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://web.kuper.ru/assets/share_logo/share_logo_kuper.jpg"
+      ],
+      "categories": [
+        "Назад",
+        "Магнит",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Сметана, сливки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/slivki-domik-v-derevne-pitievye-sterilizovannye-20-bzmzh-480-ml-63a7ebe?sid=7173",
+      "external_id": "slivki-domik-v-derevne-pitievye-sterilizovannye-20-bzmzh-480-ml-63a7ebe",
+      "observed_page_url": "https://web.kuper.ru/product/slivki-domik-v-derevne-pitievye-sterilizovannye-20-bzmzh-480-ml-63a7ebe?sid=7173",
+      "observed_ld_product_url": null,
+      "name": "Сливки Домик в Деревне питьевые стерилизованные 20% БЗМЖ 480 мл",
+      "price_line": null,
+      "composition": "сливки нормализованные",
+      "composition_source": "page_heading.Состав",
+      "general_info": {},
+      "description": "Сливки Домик в деревне 20% жирности - 100% натуральные, приготовлены из свежего молока. Сливки походят к чаю, какао и к кофе. Сливки - универсальный ингредиент для приготовления различных блюд. Также подойдут для приготовления соусов для пасты, для запекания курицы и мяса, крем-супов и выпечки. Блюдо со сливками приобретет сливочный и насыщенный вкус. Бренд Домик в деревне следит за качеством молока, чтобы сохранить его истинный вкус и пользу.",
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://web.kuper.ru/assets/share_logo/share_logo_kuper.jpg"
+      ],
+      "categories": [
+        "Назад",
+        "Магнит",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Сметана, сливки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/slivki-magnit-pitievye-ul-trapasterizovannye-20-bzmzh-500-ml?sid=7173",
+      "external_id": "slivki-magnit-pitievye-ul-trapasterizovannye-20-bzmzh-500-ml",
+      "observed_page_url": "https://web.kuper.ru/product/slivki-magnit-pitievye-ul-trapasterizovannye-20-bzmzh-500-ml?sid=7173",
+      "observed_ld_product_url": null,
+      "name": "Сливки Магнит питьевые ультрапастеризованные 20% БЗМЖ 500 мл",
+      "price_line": null,
+      "composition": "Сливки нормализованные.",
+      "composition_source": "page_heading.Состав",
+      "general_info": {},
+      "description": "Сливки нашего бренда 20% с нежным вкусом и лёгким молочным ароматом. Подходят для добавления в кофе, соусы, кремы и десерты, придавая им мягкость и насыщенность.",
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://web.kuper.ru/assets/share_logo/share_logo_kuper.jpg"
+      ],
+      "categories": [
+        "Назад",
+        "Магнит",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Сметана, сливки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/slivki-varvara-krasa-pitievye-sterilizovannye-10-bzmzh-500-ml?sid=7173",
+      "external_id": "slivki-varvara-krasa-pitievye-sterilizovannye-10-bzmzh-500-ml",
+      "observed_page_url": "https://web.kuper.ru/product/slivki-varvara-krasa-pitievye-sterilizovannye-10-bzmzh-500-ml?sid=7173",
+      "observed_ld_product_url": null,
+      "name": "Сливки Варвара Краса питьевые стерилизованные 10% БЗМЖ 500 мл",
+      "price_line": null,
+      "composition": "сливки нормализованные",
+      "composition_source": "page_heading.Состав",
+      "general_info": {},
+      "description": null,
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://web.kuper.ru/assets/share_logo/share_logo_kuper.jpg"
+      ],
+      "categories": [
+        "Назад",
+        "Магнит",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Сметана, сливки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/smetana-selo-zelyonoe-bzmzh-15-180-g?sid=7173",
+      "external_id": "smetana-selo-zelyonoe-bzmzh-15-180-g",
+      "observed_page_url": "https://web.kuper.ru/product/smetana-selo-zelyonoe-bzmzh-15-180-g?sid=7173",
+      "observed_ld_product_url": null,
+      "name": "Сметана Село Зелёное БЗМЖ 15% 180 г",
+      "price_line": "42,99 ₽ за 1 кг",
+      "composition": "Сливки, закваска, приготовленная на чистых культурах молочнокислых микроорганизмов.",
+      "composition_source": "page_heading.Состав",
+      "general_info": {},
+      "description": "Далеко-далеко там, где воздух наполнен свежестью утренней росы и родниковая вода несет приятную прохладу, есть дивное место под названием Село Зеленое. Место это издавна славится своим полезным молоком. Его дают коровы, которые пасутся на бескрайних зеленых лугах и нежатся под ласковым солнцем. За каждой коровой в Селе Зеленом ухаживают с особой заботой, ведь только так можно получить по-настоящему вкусное молоко! Первозданный вкус и пользу деревенского молока мы бережно сохраняем в продуктах Село Зеленое: твороге и сметане, молоке и кефире, сырах и сливочном масле. Для их производства мы используем лучшее сырье, современное оборудование, сочетая передовые технологии со строгим контролем качества и безопасности по международным стандартам.",
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://web.kuper.ru/assets/share_logo/share_logo_kuper.jpg"
+      ],
+      "categories": [
+        "Назад",
+        "Магнит",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Сметана, сливки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/slivki-domik-v-derevne-pitievye-sterilizovannye-10-bzmzh-480-g-b066c70?sid=7173",
+      "external_id": "slivki-domik-v-derevne-pitievye-sterilizovannye-10-bzmzh-480-g-b066c70",
+      "observed_page_url": "https://web.kuper.ru/product/slivki-domik-v-derevne-pitievye-sterilizovannye-10-bzmzh-480-g-b066c70?sid=7173",
+      "observed_ld_product_url": null,
+      "name": "Сливки Домик в Деревне питьевые стерилизованные 10% БЗМЖ 480 г",
+      "price_line": null,
+      "composition": "сливки нормализованные",
+      "composition_source": "page_heading.Состав",
+      "general_info": {},
+      "description": "Сливки Домик в деревне 10% жирности - 100% натуральные, приготовлены из свежего молока. Сливки походят к утреннему чаю, какао и к кофе. Сливки - универсальный ингредиент для приготовления различных блюд: от десертов до супов; также подойдут для запекания и тушения. Блюдо со сливками приобретет сливочный и насыщенный вкус. Бренд «Домик в деревне» следит за качеством и натуральностью молока, чтобы сохранить его истинный вкус и пользу.",
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://web.kuper.ru/assets/share_logo/share_logo_kuper.jpg"
+      ],
+      "categories": [
+        "Назад",
+        "Магнит",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Сметана, сливки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/slivki-selo-zelenoe-pitievye-sterilizovannye-10-bzmzh-500-ml?sid=7173",
+      "external_id": "slivki-selo-zelenoe-pitievye-sterilizovannye-10-bzmzh-500-ml",
+      "observed_page_url": "https://web.kuper.ru/product/slivki-selo-zelenoe-pitievye-sterilizovannye-10-bzmzh-500-ml?sid=7173",
+      "observed_ld_product_url": null,
+      "name": "Сливки Село Зеленое питьевые стерилизованные 10% БЗМЖ 500 мл",
+      "price_line": null,
+      "composition": "Сливки нормализованные.",
+      "composition_source": "page_heading.Состав",
+      "general_info": {},
+      "description": "Сливки «Село Зелёное» изготовлены из 100% натурального, свежего молока. В составе нет растительных жиров, консервантов и красителей. Сливки 10% станут незаменимым помощником на вашей кухне, делая ваши блюда еще вкуснее: они идеально подойдут для приготовления соусов, а также для добавления в кофе и какао, придавая им нежный, сливочный вкус.",
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://web.kuper.ru/assets/share_logo/share_logo_kuper.jpg"
+      ],
+      "categories": [
+        "Назад",
+        "Магнит",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Сметана, сливки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/smetana-iz-sela-udoevo-15-bzmzh-180-g?sid=7173",
+      "external_id": "smetana-iz-sela-udoevo-15-bzmzh-180-g",
+      "observed_page_url": "https://web.kuper.ru/product/smetana-iz-sela-udoevo-15-bzmzh-180-g?sid=7173",
+      "observed_ld_product_url": null,
+      "name": "Сметана Из села Удоево 15% БЗМЖ 180 г",
+      "price_line": "42,99 ₽ за 1 кг",
+      "composition": "Пастеризованные сливки, закваска на чистых культурах молочнокислых бактерий.",
+      "composition_source": "page_heading.Состав",
+      "general_info": {},
+      "description": "Молочный комбинат Энгельсский был основан в 1977 году и на сегодняшний день является лидером молочной промышленности Саратовской области. Многолетние традиции качества в сочетании с новейшими производственными технологиями и исключительно натуральное сырье - залог высокого качества выпускаемой продукции.",
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://web.kuper.ru/assets/share_logo/share_logo_kuper.jpg"
+      ],
+      "categories": [
+        "Назад",
+        "Магнит",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Сметана, сливки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/slivki-pitievye-sterilizovannye-10-bzmzh-10-ml-h-10-sht-f2bc787?sid=7173",
+      "external_id": "slivki-pitievye-sterilizovannye-10-bzmzh-10-ml-h-10-sht-f2bc787",
+      "observed_page_url": "https://web.kuper.ru/product/slivki-pitievye-sterilizovannye-10-bzmzh-10-ml-h-10-sht-f2bc787?sid=7173",
+      "observed_ld_product_url": null,
+      "name": "Сливки питьевые стерилизованные 10% БЗМЖ 10 мл х 10 шт",
+      "price_line": "167,00 ₽ за 1 кг",
+      "composition": "Нормализованные сливки.",
+      "composition_source": "page_heading.Состав",
+      "general_info": {},
+      "description": "Сливки имеют нежно-белый цвет и насыщенный кремовый вкус. Они идеально подойдут для приготовления десертов и коктейлей, а также для добавления в кофе или чай. Благодаря удобной упаковке размером 100г, остаток в конце дня не пропадёт.",
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://web.kuper.ru/assets/share_logo/share_logo_kuper.jpg"
+      ],
+      "categories": [
+        "Назад",
+        "Магнит",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Сметана, сливки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/smetana-iz-sela-udoevo-20-300-g-220ee60?sid=7173",
+      "external_id": "smetana-iz-sela-udoevo-20-300-g-220ee60",
+      "observed_page_url": "https://web.kuper.ru/product/smetana-iz-sela-udoevo-20-300-g-220ee60?sid=7173",
+      "observed_ld_product_url": null,
+      "name": "Сметана Из села Удоево 20% 300 г",
+      "price_line": "42,99 ₽ за 1 кг",
+      "composition": "Пастеризованные сливки, закваска на чистых культурах молочнокислых бактерий.",
+      "composition_source": "page_heading.Состав",
+      "general_info": {},
+      "description": "Сметана – вкусный натуральный продукт. Биологическая ценность сметаны обусловливается наличием полноценного молочного белка, содержащего незаменимые аминокислоты, легкоусвояемые жиры и молочные сахара.",
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://web.kuper.ru/assets/share_logo/share_logo_kuper.jpg"
+      ],
+      "categories": [
+        "Назад",
+        "Магнит",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Сметана, сливки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/slivki-vkusnoteevo-pitievye-ul-trapasterizovannye-10-bzmzh-125-ml-1ec4cd3?sid=7173",
+      "external_id": "slivki-vkusnoteevo-pitievye-ul-trapasterizovannye-10-bzmzh-125-ml-1ec4cd3",
+      "observed_page_url": "https://web.kuper.ru/product/slivki-vkusnoteevo-pitievye-ul-trapasterizovannye-10-bzmzh-125-ml-1ec4cd3?sid=7173",
+      "observed_ld_product_url": null,
+      "name": "Сливки Вкуснотеево питьевые ультрапастеризованные 10% БЗМЖ 125 мл",
+      "price_line": null,
+      "composition": "Изготовлено из нормализованных сливок коровьего молока.",
+      "composition_source": "page_heading.Состав",
+      "general_info": {},
+      "description": "Сливки Вкуснотеево ультрапастеризованные — это высококачественный продукт, обладающий изысканным насыщенным вкусом и нежным ароматом. При производстве сливок используется бережный температурный режим, который сохраняет чистый вкус, свежесть, полезные свойства и питательную ценность продукта. Вкуснотеево – это 100% натуральные молочные продукты, приготовленные по традиционным рецептам. Мы берем молоко от коров лучших пород с наших собственных ферм. Ответственный подход к формированию сбалансированного рациона коров позволяет получать высококачественные сливки. Ультрапастеризация сливок гарантирует их долгое хранение, сохраняя при этом все полезные свойства. Таким образом, вы можете наслаждаться свежестью и великолепным вкусом в любой момент. Благодаря высокотемпературной обработке продукт хранится длительное время в закрытом состоянии при температуре до +25 °С. Сливки можно хранить без холодильника до открытия, поэтому их удобно взять с собой на работу, на дачу, на пикник. Сливки Вкуснотеево вырабатываются в соответствии с ГОСТ из свежего 100% молока. ● чистый состав ● идеальная текстура ● без растительных жиров ● без консервантов и красителей ● без искусственных добавок ● без сухого молока ● без ГМО Вкуснотеево - эталон качества и привычного вкуса для всех возрастов, для детей и взрослых. Сливки добавляют в кофе и кофейные напитки для придания сливочного вкуса и смягчения кофейной горчинки. Сладковатый вкус сливок позволяет пить кофе со сливками даже без сахара. Кофе со сливками – вкуснейший напиток для настоящих гурманов. Сливки используют для приготовления разнообразных блюд. Сливки прекрасно подойдут для самых разных видов пасты, а также для соусов и супов. Любое блюдо со сливками приобретают кремовую, бархатистую фактуру и насыщенный вкус. Ваш кулинарный талант найдет свое воплощение в каждом блюде, а высокое качество сливок станет вашим верным союзником на пути к созданию великолепных кулинарных изысков. Со сливками Вкуснотеево кулинарные шедевры ресторанного уровня легко можно приготовить дома для своей семьи. В составе продукта присутствуют насыщенные жирные кислоты, органические кислоты и аминокислоты, минералы - магний, натрий, кальций, калий, железо и фосфор, а также витамины группы А, D, В, С, PP. Натуральный и полезный молочный продукт укрепляет иммунитет и положительно влияют практически на все системы и органы человека, являются хорошим средством для борьбы с простудными заболеваниями, помогают сохранить красоту и здоровье. Ассортимент молочной продукции Вкуснотеево включает в себя молоко 1,5%, 2,5%, 3,2%, сливки 10% и 20%, сливки для взбивания 33%, сметану, творог обезжиренный, сливочное масло, творог классической жирности, йогурты, безлактозное молоко, ряженку, молоко Barista для кофе, сырки глазированные и многое другое! Наслаждайтесь вкусной и полезной продукцией! Давайте жить Вкусно!",
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://web.kuper.ru/assets/share_logo/share_logo_kuper.jpg"
+      ],
+      "categories": [
+        "Назад",
+        "Магнит",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Сметана, сливки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://web.kuper.ru/product/slivki-dlya-vzbivaniya-selo-zelyonoe-ul-trapasterizovannye-33-bzmzh-500-ml?sid=7173",
+      "external_id": "slivki-dlya-vzbivaniya-selo-zelyonoe-ul-trapasterizovannye-33-bzmzh-500-ml",
+      "observed_page_url": "https://web.kuper.ru/product/slivki-dlya-vzbivaniya-selo-zelyonoe-ul-trapasterizovannye-33-bzmzh-500-ml?sid=7173",
+      "observed_ld_product_url": null,
+      "name": "Сливки для взбивания Село Зелёное ультрапастеризованное 33% БЗМЖ 500 мл",
+      "price_line": null,
+      "composition": "Сливки нормализованные, комплексная пищевая добавка (загуститель каррагинан, фруктоза).",
+      "composition_source": "page_heading.Состав",
+      "general_info": {},
+      "description": "Сливки для взбивания Село Зеленое изготовлены из натурального, свежего молока. В составе нет растительных жиров, консервантов и красителей. Они очень легко взбиваются в нежный крем и прекрасно держат форму, благодаря чему идеально подходят для украшения коктейлей, пирожных и тортов. А нежная кремовая текстура станет отличной основой для приготовления муссов и густых соусов. Сливочный крем 33% станет незаменимым ингредиентом для ваших кулинарных шедевров, делая их вкуснее и аппетитнее!",
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://web.kuper.ru/assets/share_logo/share_logo_kuper.jpg"
+      ],
+      "categories": [
+        "Назад",
+        "Магнит",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Сметана, сливки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    }
+  ],
+  "errors": [],
+  "quality": {
+    "listing_complete": false,
+    "listing_stop_reason": "limit_reached",
+    "listing_scrolls": 3,
+    "items_count": 26,
+    "products_count": 26,
+    "failed_products_count": 0,
+    "missing_product_details_count": 0,
+    "composition_present_count": 26,
+    "nutrition_complete_count": 0,
+    "nutrition_partial_count": 0,
+    "nutrition_missing_count": 26
+  }
+}
