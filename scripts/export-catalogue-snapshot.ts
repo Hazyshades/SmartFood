@@ -41,7 +41,15 @@ export interface SnapshotProduct {
     kcalPer100g: number | null;
     confidence: string;
   } | null;
-  flags: Array<{ key: string; label: string; value: boolean | null; confidence: string }>;
+  flags: Array<{
+    key: string;
+    label: string;
+    value: boolean | null;
+    confidence: string;
+    matchedTerms: string[];
+    reason: string;
+  }>;
+  ingredientsText: string | null;
   searchText: string;
   offers: SnapshotOffer[];
 }
@@ -79,6 +87,7 @@ export async function buildCatalogueSnapshot(
         offers: { where: { cityId: CITY_ID }, orderBy: { priceValue: "asc" } },
         flags: true,
         nutrition: true,
+        ingredients: true,
       },
     }),
     prisma.retailer.findMany({ orderBy: { code: "asc" } }),
@@ -104,8 +113,9 @@ export async function buildCatalogueSnapshot(
             confidence: p.nutrition.confidence,
           }
         : null,
-      // `reason` and `matchedTerms` are the longest strings in a row and are
-      // only read on the detail screen, which the static build cannot reach.
+      // The detail drawer reads the reason behind every check, so it ships
+      // with the snapshot: without it the user sees a bare "?" next to each
+      // flag. Only matchedTerms is capped, since it is the longest field.
       flags: p.flags.map((f) => ({
         key: f.flagKey,
         // The column holds only the key; the label lives in the shared map,
@@ -113,7 +123,10 @@ export async function buildCatalogueSnapshot(
         label: flagLabels[f.flagKey as IngredientFlagKey] ?? f.flagKey,
         value: f.value,
         confidence: f.confidence,
+        matchedTerms: Array.isArray(f.matchedTerms) ? (f.matchedTerms as string[]).slice(0, 4) : [],
+        reason: f.reason ?? "",
       })),
+      ingredientsText: p.ingredients?.rawText ?? null,
       searchText: p.searchText.slice(0, 400),
       offers: p.offers.map((o) => ({
         retailerCode: o.retailerCode,

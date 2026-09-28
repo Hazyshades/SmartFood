@@ -30,7 +30,8 @@ const snapshot: CatalogueSnapshot = {
       packageText: "600 г",
       imageUrl: null,
       nutrition: { proteinPer100g: 15.7, fatPer100g: 0.5, carbsPer100g: 0, kcalPer100g: 78, confidence: "confirmed" },
-      flags: [{ key: "contains_added_sugar", label: "Добавленный сахар", value: false, confidence: "confirmed" }],
+      flags: [{ key: "contains_added_sugar", label: "Добавленный сахар", value: false, confidence: "confirmed", matchedTerms: [], reason: "В составе не найдено" }],
+      ingredientsText: "Рыба, соль",
       searchText: "минтай замороженный рыба",
       offers: [offer("kuper", 419), offer("pyaterochka", 399)],
     },
@@ -41,7 +42,8 @@ const snapshot: CatalogueSnapshot = {
       packageText: "400 г",
       imageUrl: null,
       nutrition: { proteinPer100g: 8, fatPer100g: 17, carbsPer100g: 3, kcalPer100g: 190, confidence: "likely" },
-      flags: [{ key: "contains_added_sugar", label: "Добавленный сахар", value: true, confidence: "confirmed" }],
+      flags: [{ key: "contains_added_sugar", label: "Добавленный сахар", value: true, confidence: "confirmed", matchedTerms: ["сахар"], reason: "Найдено в составе: сахар" }],
+      ingredientsText: null,
       searchText: "сыр творожный молочное",
       offers: [offer("kuper", 250)],
     },
@@ -94,7 +96,7 @@ describe("createSnapshotCatalogueApi", () => {
       products: [
         {
           ...snapshot.products[1],
-          flags: [{ key: "contains_added_sugar", label: "Добавленный сахар", value: true, confidence: "unknown" }],
+          flags: [{ key: "contains_added_sugar", label: "Добавленный сахар", value: true, confidence: "unknown", matchedTerms: ["сахар"], reason: "Низкая уверенность" }],
         },
       ],
     };
@@ -117,6 +119,17 @@ describe("createSnapshotCatalogueApi", () => {
   it("lists only retailers that actually appear in the snapshot", async () => {
     const retailers = await api.retailers("moscow");
     expect(retailers.map((r) => r.code).sort()).toEqual(["kuper", "pyaterochka"]);
+  });
+
+  it("returns the composition and flag reasons the detail drawer renders", async () => {
+    const detail = await api.product("p-fish");
+    expect(detail.ingredientsText).toBe("Рыба, соль");
+    expect(detail.flags?.[0]?.reason).toBe("В составе не найдено");
+  });
+
+  it("reports a missing composition as null rather than an empty string", async () => {
+    const detail = await api.product("p-cheese");
+    expect(detail.ingredientsText).toBeNull();
   });
 
   it("raises a 404-shaped error for an unknown product", async () => {

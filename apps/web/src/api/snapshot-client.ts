@@ -29,7 +29,15 @@ export interface SnapshotProduct {
   packageText: string | null;
   imageUrl: string | null;
   nutrition: ProductCardDto["nutrition"];
-  flags: Array<{ key: string; label: string; value: boolean | null; confidence: string }>;
+  flags: Array<{
+    key: string;
+    label: string;
+    value: boolean | null;
+    confidence: string;
+    matchedTerms: string[];
+    reason: string;
+  }>;
+  ingredientsText: string | null;
   searchText: string;
   offers: SnapshotOffer[];
 }
@@ -41,6 +49,7 @@ export interface CatalogueSnapshot {
   retailers: Array<{ code: string; name: string }>;
   products: SnapshotProduct[];
 }
+
 
 const FLAG_KEYS = new Set<string>(ingredientFlagKeys);
 // Mirrors the API's trusted set: only confirmed/likely may drive a filter.
@@ -228,7 +237,7 @@ export function createSnapshotCatalogueApi(
       return {
         ...toCard(product, []),
         barcode: null,
-        ingredientsText: null,
+        ingredientsText: product.ingredientsText,
         offers: product.offers as ProductDetailDto["offers"],
         sourceUrls: product.offers
           .map((offer) => offer.sourceUrl)
