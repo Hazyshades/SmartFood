@@ -12,7 +12,7 @@
     "partial": 127,
     "error": 3,
     "incomplete": 130,
-    "updated_at": "2026-09-28T21:05:49.101997+00:00"
+    "updated_at": "2026-09-28T21:14:23.357065+00:00"
   },
   "categories": [
     {
@@ -1031,20 +1031,20 @@
       "status": "partial",
       "error": "Listing ended with stalled; completeness is unverified",
       "fetched_at": null,
-      "updated_at": "2026-09-28T20:36:46.602284+00:00",
-      "products_count": 0,
+      "updated_at": "2026-09-28T21:14:23.357065+00:00",
+      "products_count": 17,
       "quality": {
         "listing_complete": false,
         "listing_stop_reason": "stalled",
-        "listing_scrolls": 8,
-        "items_count": 0,
-        "products_count": 0,
+        "listing_scrolls": 10,
+        "items_count": 17,
+        "products_count": 17,
         "failed_products_count": 0,
         "missing_product_details_count": 0,
-        "composition_present_count": 0,
+        "composition_present_count": 12,
         "nutrition_complete_count": 0,
         "nutrition_partial_count": 0,
-        "nutrition_missing_count": 0
+        "nutrition_missing_count": 17
       }
     },
     {

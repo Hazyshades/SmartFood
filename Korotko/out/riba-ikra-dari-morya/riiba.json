@@ -1,9 +1,10 @@
 {
   "source": {
     "retailer": "kuper",
-    "mode": "korotko",
+    "mode": "korotko-v2",
+    "extractor_version": "2.1",
     "category_url": "https://kuper.ru/categories/riiba",
-    "fetched_at": "2026-05-04T05:29:10.629246+00:00"
+    "fetched_at": "2026-09-28T21:14:23.346734+00:00"
   },
   "section": {
     "slug": "riba-ikra-dari-morya",
@@ -36,201 +37,213 @@
       "Рыба"
     ]
   },
+  "listing": {
+    "source": "live",
+    "stop_reason": "stalled",
+    "complete": false,
+    "scrolls": 10
+  },
   "items": [
     {
-      "product_url": "https://kuper.ru/products/20581798-forel-ohlazhdennaya-file-s-kozhey-f924039",
-      "external_id": "20581798",
-      "name": "Форель охлажденная филе с кожей",
-      "price_text": "Цена за 1 шт.1 449,00 ₽",
-      "old_price_text": "Цена за 1 шт.1 449,00 ₽",
-      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNTgxNzk4L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTU0JTNBNTUuNjA1OTMxJTJCMDAlM0EwMC8yMDU4MTc5OF8xLmpwZw==.avif",
-      "card_text": "3,7\nФорель охлажденная филе с кожей\n1 кг\nЦена за 1 шт.\n1 449,00 ₽\nВ корзину"
-    },
-    {
-      "product_url": "https://kuper.ru/products/20581797-forel-ohlazhdennaya-steyk-1-kg-96a0041",
-      "external_id": "20581797",
-      "name": "Форель охлажденная стейк ~1 кг",
-      "price_text": "Цена за 1 шт.1 449,00 ₽",
-      "old_price_text": "Цена за 1 шт.1 449,00 ₽",
-      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNTgxNzk3L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTU0JTNBNTUuNDIwMTEwJTJCMDAlM0EwMC8yMDU4MTc5N18xLmpwZw==.avif",
-      "card_text": "Форель охлажденная стейк ~1 кг\n1 кг\nЦена за 1 шт.\n1 449,00 ₽\nВ корзину"
+      "product_url": "https://kuper.ru/products/66043-losos-inarctica-murmanskiy-ohlazhdennyy-3-5-kg",
+      "external_id": "66043-losos-inarctica-murmanskiy-ohlazhdennyy-3-5-kg",
+      "name": "Лосось Inarctica Мурманский охлажденный ~3,5 кг",
+      "price_text": "Цена за 1 шт.5 701,50 ₽",
+      "old_price_text": "Цена за 1 шт.5 701,50 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY2MDQzL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUxJTNBMTEuMzQyNTM1JTJCMDAlM0EwMC82NjA0M18xLmpwZw==.avif",
+      "card_text": "4,4 16 Лосось Inarctica Мурманский охлажденный ~3,5 кг 3,5 кг Цена за 1 шт. 5 701,50 ₽ В корзину"
     },
     {
       "product_url": "https://kuper.ru/products/35528861-file-karpa-ohlazhdennoe",
-      "external_id": "35528861",
+      "external_id": "35528861-file-karpa-ohlazhdennoe",
       "name": "Филе карпа охлажденное",
-      "price_text": "Цена за 1 кг278,71 ₽",
-      "old_price_text": "Цена за 1 кг278,71 ₽",
+      "price_text": "Цена за 1 кг350,70 ₽",
+      "old_price_text": "Цена за 1 кг350,70 ₽",
       "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM1NTI4ODYxL29yaWdpbmFsLzEvMjAyNC0wNy0wOFQxMyUzQTAxJTNBMTMuNDY2MzY0JTJCMDAlM0EwMC8zNTUyODg2MV8xLmpwZw==.avif",
-      "card_text": "4,9\n20\nФиле карпа охлажденное\n929,02 ₽ за 1 кг\nЦена за 1 кг\n278,71 ₽\nВ корзину"
+      "card_text": "4,9 23 Филе карпа охлажденное 1 169,00 ₽ за 1 кг Цена за 1 кг 350,70 ₽ В корзину"
     },
     {
-      "product_url": "https://kuper.ru/products/266331-mintay-borealis-tihookeanskiy-file-blochnoe-bez-kozhi-bez-kosti-750-g-4981fb7",
-      "external_id": "266331",
+      "product_url": "https://kuper.ru/products/266331-mintay-borealis-tihookeanskiy-file-blochnoe-bez-kozhi-bez-kosti-750-g",
+      "external_id": "266331-mintay-borealis-tihookeanskiy-file-blochnoe-bez-kozhi-bez-kosti-750-g",
       "name": "Минтай Borealis Тихоокеанский филе блочное без кожи без...Заморозка",
-      "price_text": "Цена без скидки за 1 шт.719,00 ₽Цена со скидкой за 1 шт.659,00 ₽",
-      "old_price_text": "Цена со скидкой за 1 шт.659,00 ₽",
-      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2NjMzMS9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1MSUzQTQxLjY0ODIyNiUyQjAwJTNBMDAvMjY2MzMxXzEuanBn.avif",
-      "card_text": "4,9\n59\nСкидка\n-8%\nМинтай Borealis Тихоокеанский филе блочное без кожи без...\nЗаморозка\n750 г\nЦена без скидки за 1 шт.\n719,00 ₽\nЦена со скидкой за 1 шт.\n659,00 ₽\nВ корзину"
+      "price_text": "Цена без скидки за 1 шт.799,00 ₽Цена со скидкой за 1 шт.679,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.679,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2NjMzMS9vcmlnaW5hbC8xLzIwMjYtMDctMjIlMjAwOCUzQTIyJTNBMTcuMDMxNTUzJTJCMDAlM0EwMC8yNjYzMzFfMS5qcGc=.avif",
+      "card_text": "4,9 62 Скидка -15% Минтай Borealis Тихоокеанский филе блочное без кожи без... Заморозка 750 г Цена без скидки за 1 шт. 799,00 ₽ Цена со скидкой за 1 шт. 679,00 ₽ В корзину"
     },
     {
-      "product_url": "https://kuper.ru/products/122174-treska-borealis-zamorozhennaya-file-750-g-bf45530",
-      "external_id": "122174",
-      "name": "Треска Borealis замороженная филе 750 гЗаморозка",
-      "price_text": "Цена без скидки за 1 шт.1 299,00 ₽Цена со скидкой за 1 шт.1 019,00 ₽",
-      "old_price_text": "Цена со скидкой за 1 шт.1 019,00 ₽",
-      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMjE3NC9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E0NCUzQTM5LjY4MzI2OSUyQjAwJTNBMDAvMTIyMTc0XzEuanBn.avif",
-      "card_text": "4,7\n18\nСкидка\n-22%\nТреска Borealis замороженная филе 750 г\nЗаморозка\n750 г\nЦена без скидки за 1 шт.\n1 299,00 ₽\nЦена со скидкой за 1 шт.\n1 019,00 ₽\nВ корзину"
+      "product_url": "https://kuper.ru/products/137518-losos-fish-more-zamorozhennyy-s-kozhey-file-500-g-51e747c",
+      "external_id": "137518-losos-fish-more-zamorozhennyy-s-kozhey-file-500-g-51e747c",
+      "name": "Лосось Fish & More замороженный с кожей филе 500 гЗаморозка",
+      "price_text": "Цена за 1 шт.1 789,00 ₽",
+      "old_price_text": "Цена за 1 шт.1 789,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNzUxOC9vcmlnaW5hbC8xLzIwMjYtMDQtMTAlMjAxNiUzQTMwJTNBMzYuMTU2OTY3JTJCMDAlM0EwMC8xMzc1MThfMS5qcGc=.avif",
+      "card_text": "4,8 32 BMPL 10% от 3 шт Лосось Fish & More замороженный с кожей филе 500 г Заморозка 500 г Цена за 1 шт. 1 789,00 ₽ В корзину"
     },
     {
       "product_url": "https://kuper.ru/products/41891-tilapiya-agama-zamorozhennaya-file-400-g-d9c529f",
-      "external_id": "41891",
+      "external_id": "41891-tilapiya-agama-zamorozhennaya-file-400-g-d9c529f",
       "name": "Тилапия Agama замороженная филе 400 гЗаморозка",
-      "price_text": "Цена без скидки за 1 шт.579,00 ₽Цена со скидкой за 1 шт.466,00 ₽",
-      "old_price_text": "Цена со скидкой за 1 шт.466,00 ₽",
-      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQxODkxL29yaWdpbmFsLzEvMjAyNi0wMi0wMSUyMDA4JTNBMzIlM0EzNS42MTYzMjQlMkIwMCUzQTAwLzQxODkxXzEuanBn.avif",
-      "card_text": "4,6\n34\nСкидка\n-20%\nТилапия Agama замороженная филе 400 г\nЗаморозка\n400 г\nЦена без скидки за 1 шт.\n579,00 ₽\nЦена со скидкой за 1 шт.\n466,00 ₽\nВ корзину"
+      "price_text": "Цена без скидки за 1 шт.619,00 ₽Цена со скидкой за 1 шт.379,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.379,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQxODkxL29yaWdpbmFsLzEvMjAyNi0wOC0zMSUyMDE2JTNBNTElM0EzNi41MTAzMjglMkIwMCUzQTAwLzQxODkxXzEuanBn.avif",
+      "card_text": "4,7 35 Скидка -39% Тилапия Agama замороженная филе 400 г Заморозка 400 г Цена без скидки за 1 шт. 619,00 ₽ Цена со скидкой за 1 шт. 379,00 ₽ В корзину"
     },
     {
-      "product_url": "https://kuper.ru/products/24008671-karp-ohlazhdennyy-prihvostovaya-chast-200-g-5b49be8",
-      "external_id": "24008671",
-      "name": "Карп охлажденный прихвостовая часть ~200 г",
-      "price_text": "Цена за 1 шт.39,80 ₽",
-      "old_price_text": "Цена за 1 шт.39,80 ₽",
-      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MDA4NjcxL29yaWdpbmFsLzEvMjAyNi0wMS0xMSUyMDA2JTNBNDElM0E1OS41MzI5NDUlMkIwMCUzQTAwLzI0MDA4NjcxXzEuanBn.avif",
-      "card_text": "4,6\n5\nКарп охлажденный прихвостовая часть ~200 г\n200 г\nЦена за 1 шт.\n39,80 ₽\nВ корзину"
+      "product_url": "https://kuper.ru/products/15480-karp-karmanovskiy-rybhoz-ohlazhdennyy-potroshenyy-1-kg",
+      "external_id": "15480-karp-karmanovskiy-rybhoz-ohlazhdennyy-potroshenyy-1-kg",
+      "name": "Карп Кармановский Рыбхоз охлажденный потрошеный ~1 кг",
+      "price_text": "Цена за 1 шт.679,01 ₽",
+      "old_price_text": "Цена за 1 шт.679,01 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NDgwL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTI0JTNBMTEuMjI5NjkxJTJCMDAlM0EwMC8xNTQ4MF8xLmpwZw==.avif",
+      "card_text": "4,9 15 Карп Кармановский Рыбхоз охлажденный потрошеный ~1 кг 1 кг Цена за 1 шт. 679,01 ₽ В корзину"
     },
     {
-      "product_url": "https://kuper.ru/products/19638419-forel-ohlazhdennaya-file-na-kozhe-3a52a90",
-      "external_id": "19638419",
-      "name": "Форель охлажденная филе на коже",
-      "price_text": "Цена без скидки за 1 кг2 239,01 ₽Цена со скидкой за 1 кг2 099,00 ₽",
-      "old_price_text": "Цена со скидкой за 1 кг2 099,00 ₽",
-      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NjM4NDE5L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQ0JTNBMjQuMTg5MDQyJTJCMDAlM0EwMC8xOTYzODQxOV8xLmpwZw==.avif",
-      "card_text": "4,7\n14\nСкидка\n-6%\nФорель охлажденная филе на коже\n2 099,00 ₽ за 1 кг\nЦена без скидки за 1 кг\n2 239,01 ₽\nЦена со скидкой за 1 кг\n2 099,00 ₽\nВ корзину"
+      "product_url": "https://kuper.ru/products/844985-loyn-treski-metro-chef-agama-400-g-5d3357e",
+      "external_id": "844985-loyn-treski-metro-chef-agama-400-g-5d3357e",
+      "name": "Лойн трески Metro chef & Agama 400 гЗаморозка",
+      "price_text": "Цена без скидки за 1 шт.1 249,00 ₽Цена со скидкой за 1 шт.949,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.949,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg0NDk4NS9vcmlnaW5hbC8xLzIwMjUtMDItMjclMjAwOCUzQTU5JTNBMDIuOTYwNDAyJTJCMDAlM0EwMC84NDQ5ODVfMS5qcGc=.avif",
+      "card_text": "4,7 20 Скидка -24% Лойн трески Metro chef & Agama 400 г Заморозка 400 г Цена без скидки за 1 шт. 1 249,00 ₽ Цена со скидкой за 1 шт. 949,00 ₽ В корзину"
     },
     {
-      "product_url": "https://kuper.ru/products/1395216-mintay-okeanrybflot-zamorozhennyy-file-bez-kozhi-600-g-178fde3",
-      "external_id": "1395216",
-      "name": "Минтай Океанрыбфлот замороженный филе без кожи 600 гЗаморозка",
-      "price_text": "Цена за 1 шт.419,00 ₽",
-      "old_price_text": "Цена за 1 шт.419,00 ₽",
-      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzOTUyMTYvb3JpZ2luYWwvMS8yMDI1LTEyLTIzJTIwMTIlM0EyOCUzQTAyLjg1MjkwNSUyQjAwJTNBMDAvMTM5NTIxNl8xLmpwZw==.avif",
-      "card_text": "4,9\n49\nBMPL 5% от 3 шт\nМинтай Океанрыбфлот замороженный филе без кожи 600 г\nЗаморозка\n600 г\nЦена за 1 шт.\n419,00 ₽\nВ корзину"
+      "product_url": "https://kuper.ru/products/108837-paltus-borealis-zamorozhennyy-s-kozhey-steyk-400-g-547d80d",
+      "external_id": "108837-paltus-borealis-zamorozhennyy-s-kozhey-steyk-400-g-547d80d",
+      "name": "Палтус Borealis замороженный с кожей стейк 400 гЗаморозка",
+      "price_text": "Цена без скидки за 1 шт.1 299,00 ₽Цена со скидкой за 1 шт.1 039,01 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.1 039,01 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwODgzNy9vcmlnaW5hbC8xLzIwMjYtMDgtMTAlMjAxNyUzQTA1JTNBMjkuMjIzMzA3JTJCMDAlM0EwMC8xMDg4MzdfMS5qcGc=.avif",
+      "card_text": "4,9 51 Скидка -20% Палтус Borealis замороженный с кожей стейк 400 г Заморозка 400 г Цена без скидки за 1 шт. 1 299,00 ₽ Цена со скидкой за 1 шт. 1 039,01 ₽ В корзину"
     },
     {
-      "product_url": "https://kuper.ru/products/1477894-mintay-aro-zamorozhennyy-bez-golovy-1-1-kg-6c5bc8f",
-      "external_id": "1477894",
-      "name": "Минтай Aro замороженный без головы ~1,1 кгЗаморозка",
-      "price_text": "Цена за 1 шт.321,20 ₽",
-      "old_price_text": "Цена за 1 шт.321,20 ₽",
-      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0Nzc4OTQvb3JpZ2luYWwvMS8yMDI1LTAyLTI1JTIwMTMlM0EwOCUzQTUxLjkyOTU5OSUyQjAwJTNBMDAvMTQ3Nzg5NF8xLmpwZw==.avif",
-      "card_text": "4,5\n26\nМинтай Aro замороженный без головы ~1,1 кг\nЗаморозка\n1,1 кг\nЦена за 1 шт.\n321,20 ₽\nВ корзину"
+      "product_url": "https://kuper.ru/products/126750-mintay-borealis-svezhemorozhenyy-file-650-g",
+      "external_id": "126750-mintay-borealis-svezhemorozhenyy-file-650-g",
+      "name": "Минтай Borealis свежемороженый филе 650 гЗаморозка",
+      "price_text": "Цена без скидки за 1 шт.829,00 ₽Цена со скидкой за 1 шт.709,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.709,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNjc1MC9vcmlnaW5hbC8xLzIwMjYtMDgtMjAlMjAxNyUzQTA4JTNBMDQuNTQ3NTYyJTJCMDAlM0EwMC8xMjY3NTBfMS5qcGc=.avif",
+      "card_text": "4,9 33 Скидка -14% Минтай Borealis свежемороженый филе 650 г Заморозка 650 г Цена без скидки за 1 шт. 829,00 ₽ Цена со скидкой за 1 шт. 709,00 ₽ В корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/270314-karas-200-300-ohlazhdennyy-250-g-3a74626",
+      "external_id": "270314-karas-200-300-ohlazhdennyy-250-g-3a74626",
+      "name": "Карась 200/300 охлажденный ~250 г",
+      "price_text": "Цена за 1 шт.69,75 ₽",
+      "old_price_text": "Цена за 1 шт.69,75 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MDMxNC9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1MyUzQTAwLjQwODY4NSUyQjAwJTNBMDAvMjcwMzE0XzEuanBn.avif",
+      "card_text": "4,6 Карась 200/300 охлажденный ~250 г 250 г Цена за 1 шт. 69,75 ₽ В корзину"
+    },
+    {
+      "product_url": "https://kuper.ru/products/47129172-kambala-metro-chef-zamorozhennaya-potroshyonaya-bez-golovy-600-g",
+      "external_id": "47129172-kambala-metro-chef-zamorozhennaya-potroshyonaya-bez-golovy-600-g",
+      "name": "Камбала METRO Chef замороженная потрошёная без головы ~600 гЗаморозка",
+      "price_text": "Цена без скидки за 1 шт.395,40 ₽Цена со скидкой за 1 шт.323,40 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.323,40 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3MTI5MTcyL29yaWdpbmFsLzEvMjAyNS0wNi0yNCUyMDEzJTNBMzElM0EzNC4wMDg3NjclMkIwMCUzQTAwLzQ3MTI5MTcyXzEuanBn.avif",
+      "card_text": "5 6 Скидка -18% Камбала METRO Chef замороженная потрошёная без головы ~600 г Заморозка 600 г Цена без скидки за 1 шт. 395,40 ₽ Цена со скидкой за 1 шт. 323,40 ₽ В корзину"
     },
     {
       "product_url": "https://kuper.ru/products/17562343-rybnye-palochki-metro-chef-iz-mintaya-v-panirovke-zamorozhennye-1-kg-372aa99",
-      "external_id": "17562343",
+      "external_id": "17562343-rybnye-palochki-metro-chef-iz-mintaya-v-panirovke-zamorozhennye-1-kg-372aa99",
       "name": "Рыбные палочки Metro Chef из минтая в панировке...Заморозка",
       "price_text": "Цена за 1 шт.799,00 ₽",
       "old_price_text": "Цена за 1 шт.799,00 ₽",
       "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3NTYyMzQzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0EwMS4zMzgwNjYlMkIwMCUzQTAwLzE3NTYyMzQzXzEuanBn.avif",
-      "card_text": "4,8\n109\nBMPL 5% от 2 шт\nРыбные палочки Metro Chef из минтая в панировке...\nЗаморозка\n1 кг\nЦена за 1 шт.\n799,00 ₽\nВ корзину"
+      "card_text": "4,8 113 BMPL 10% от 2 шт Рыбные палочки Metro Chef из минтая в панировке... Заморозка 1 кг Цена за 1 шт. 799,00 ₽ В корзину"
     },
     {
-      "product_url": "https://kuper.ru/products/20825478-forel-gornaya-ostrov-ohlazhdennaya-potroshenaya-s-golovoy-1-5-kg-8ebd078",
-      "external_id": "20825478",
-      "name": "Форель горная Остров охлажденная потрошеная с головой ~1,5...",
-      "price_text": "Цена за 1 шт.1 768,50 ₽",
-      "old_price_text": "Цена за 1 шт.1 768,50 ₽",
-      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwODI1NDc4L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQ0JTNBNDUuOTQ1MjE3JTJCMDAlM0EwMC8yMDgyNTQ3OF8xLmpwZw==.avif",
-      "card_text": "4,9\n80\nФорель горная Остров охлажденная потрошеная с головой ~1,5...\n1,5 кг\nЦена за 1 шт.\n1 768,50 ₽\nВ корзину"
+      "product_url": "https://kuper.ru/products/727854-mintay-metro-chef-portsionnyy-zamorozhennyy-file-800-g-108044a",
+      "external_id": "727854-mintay-metro-chef-portsionnyy-zamorozhennyy-file-800-g-108044a",
+      "name": "Минтай Metro Chef порционный замороженный филе 800 гЗаморозка",
+      "price_text": "Цена за 1 шт.879,00 ₽",
+      "old_price_text": "Цена за 1 шт.879,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzcyNzg1NC9vcmlnaW5hbC8xLzIwMjUtMDItMjclMjAwOCUzQTU5JTNBMDQuNjE1MzQ5JTJCMDAlM0EwMC83Mjc4NTRfMS5qcGc=.avif",
+      "card_text": "4,7 97 BMPL 10% от 3 шт Минтай Metro Chef порционный замороженный филе 800 г Заморозка 800 г Цена за 1 шт. 879,00 ₽ В корзину"
     },
     {
-      "product_url": "https://kuper.ru/products/326715-nabor-dlya-uhi-iz-lososya-murmanskogo-ohlazhdennyy-1-1-kg",
-      "external_id": "326715",
-      "name": "Набор для ухи из лосося мурманского охлажденный ~1,1 кг",
-      "price_text": "Цена за 1 шт.317,91 ₽",
-      "old_price_text": "Цена за 1 шт.317,91 ₽",
-      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMyNjcxNS9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1OSUzQTQ3Ljk4NzY3MSUyQjAwJTNBMDAvMzI2NzE1XzEuanBn.jpg",
-      "card_text": "4,1\n12\nНабор для ухи из лосося мурманского охлажденный ~1,1 кг\n1 кг\nЦена за 1 шт.\n317,91 ₽\nВ корзину"
+      "product_url": "https://kuper.ru/products/36266658-mintay-borealis-farsh-blochnyy-zamorozhennyy-750-g",
+      "external_id": "36266658-mintay-borealis-farsh-blochnyy-zamorozhennyy-750-g",
+      "name": "Минтай Borealis фарш блочный замороженный 750 гЗаморозка",
+      "price_text": "Цена без скидки за 1 шт.619,00 ₽Цена со скидкой за 1 шт.449,00 ₽",
+      "old_price_text": "Цена со скидкой за 1 шт.449,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2MjY2NjU4L29yaWdpbmFsLzEvMjAyNi0wNy0yMiUyMDA4JTNBMDMlM0EzOS40OTEyNjclMkIwMCUzQTAwLzM2MjY2NjU4XzEuanBn.avif",
+      "card_text": "Скидка -27% Минтай Borealis фарш блочный замороженный 750 г Заморозка 750 г Цена без скидки за 1 шт. 619,00 ₽ Цена со скидкой за 1 шт. 449,00 ₽ В корзину"
     },
     {
-      "product_url": "https://kuper.ru/products/28963478-losos-ohlazhdennyy-na-kozhe-file-kusok-1-55-kg",
-      "external_id": "28963478",
-      "name": "Лосось охлажденный на коже филе кусок ~1,55 кг",
-      "price_text": "Цена за 1 шт.3 222,45 ₽",
-      "old_price_text": "Цена за 1 шт.3 222,45 ₽",
-      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4OTYzNDc4L29yaWdpbmFsLzEvMjAyNC0wNi0wM1QxMCUzQTQ3JTNBMTYuMTk3OTc0JTJCMDAlM0EwMC8yODk2MzQ3OF8xLnBuZw==.jpg",
-      "card_text": "мало оценок\nЛосось охлажденный на коже филе кусок ~1,55 кг\n1,55 кг\nЦена за 1 шт.\n3 222,45 ₽\nВ корзину"
+      "product_url": "https://kuper.ru/products/26919748-file-mintaya-metro-chef-v-panirovke-zamorozhennoe-800-g",
+      "external_id": "26919748-file-mintaya-metro-chef-v-panirovke-zamorozhennoe-800-g",
+      "name": "Филе минтая Metro Chef в панировке замороженное 800 гЗаморозка",
+      "price_text": "Цена за 1 шт.839,00 ₽",
+      "old_price_text": "Цена за 1 шт.839,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2OTE5NzQ4L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0EwMy4wMjI4NjIlMkIwMCUzQTAwLzI2OTE5NzQ4XzEuanBn.avif",
+      "card_text": "4,7 34 Филе минтая Metro Chef в панировке замороженное 800 г Заморозка 800 г Цена за 1 шт. 839,00 ₽ В корзину"
     },
     {
-      "product_url": "https://kuper.ru/products/24575740-forel-gornaya-ohlazhdennaya-steyk-200-g",
-      "external_id": "24575740",
-      "name": "Форель горная охлажденная стейк ~200 г",
-      "price_text": "Цена без скидки за 1 шт.399,80 ₽Цена со скидкой за 1 шт.379,80 ₽",
-      "old_price_text": "Цена со скидкой за 1 шт.379,80 ₽",
-      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0NTc1NzQwL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNSUzQTM3JTNBNDMuMzAyNDEzJTJCMDAlM0EwMC8yNDU3NTc0MF8xLmpwZw==.jpg",
-      "card_text": "4,9\n23\nСкидка\n-5%\nФорель горная охлажденная стейк ~200 г\n200 г\nЦена без скидки за 1 шт.\n399,80 ₽\nЦена со скидкой за 1 шт.\n379,80 ₽\nВ корзину"
+      "product_url": "https://kuper.ru/products/84640-okun-krasnyy-morskoy-potroshenyy-bez-golovy-400-g",
+      "external_id": "84640-okun-krasnyy-morskoy-potroshenyy-bez-golovy-400-g",
+      "name": "Окунь красный морской потрошеный без головы ~400 г",
+      "price_text": "Цена за 1 шт.307,60 ₽",
+      "old_price_text": "Цена за 1 шт.307,60 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg0NjQwL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTM5JTNBNDguMDkzMTk2JTJCMDAlM0EwMC84NDY0MF8xLmpwZw==.avif",
+      "card_text": "4,2 3 Окунь красный морской потрошеный без головы ~400 г 400 г Цена за 1 шт. 307,60 ₽ В корзину"
     },
     {
-      "product_url": "https://kuper.ru/products/15000235-losos-murmanskiy-steyk-ohlazhdennyy-8a08f95",
-      "external_id": "15000235",
-      "name": "Лосось Мурманский стейк охлажденный",
-      "price_text": "Цена за 1 кг1 179,50 ₽",
-      "old_price_text": "Цена за 1 кг1 179,50 ₽",
-      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDAwMjM1L29yaWdpbmFsLzEvMjAyMi0wOC0yM1QwMiUzQTU4JTNBNDguNjQyMDAwJTJCMDAlM0EwMC8xNTAwMDIzNV8xLmpwZw==.jpg",
-      "card_text": "4,5\n6\nЛосось Мурманский стейк охлажденный\n2 359,00 ₽ за 1 кг\nЦена за 1 кг\n1 179,50 ₽\nВ корзину"
-    },
-    {
-      "product_url": "https://kuper.ru/products/15480-karp-karmanovskiy-rybhoz-ohlazhdennyy-potroshenyy-1-kg",
-      "external_id": "15480",
-      "name": "Карп Кармановский Рыбхоз охлажденный потрошеный ~1 кг",
-      "price_text": "Цена за 1 шт.580,00 ₽",
-      "old_price_text": "Цена за 1 шт.580,00 ₽",
-      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NDgwL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTI0JTNBMTEuMjI5NjkxJTJCMDAlM0EwMC8xNTQ4MF8xLmpwZw==.jpg",
-      "card_text": "5\n9\nКарп Кармановский Рыбхоз охлажденный потрошеный ~1 кг\n1 кг\nЦена за 1 шт.\n580,00 ₽\nВ корзину"
-    },
-    {
-      "product_url": "https://kuper.ru/products/326570-forel-raduzhnaya-ohlazhdennaya-1-2-kg-1f7edba",
-      "external_id": "326570",
-      "name": "Форель радужная охлажденная ~1,2 кг",
-      "price_text": "Цена за 1 шт.1 186,80 ₽",
-      "old_price_text": "Цена за 1 шт.1 186,80 ₽",
-      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMyNjU3MC9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1OSUzQTQwLjE0MjQzNCUyQjAwJTNBMDAvMzI2NTcwXzEuanBn.jpg",
-      "card_text": "4,5\n11\nФорель радужная охлажденная ~1,2 кг\n1,2 кг\nЦена за 1 шт.\n1 186,80 ₽\nВ корзину"
+      "product_url": "https://kuper.ru/products/1462414-rybnoe-file-vici-dal-nevostochnoe-v-panirovke-zamorozhennoe-300-g-2dfddf4",
+      "external_id": "1462414-rybnoe-file-vici-dal-nevostochnoe-v-panirovke-zamorozhennoe-300-g-2dfddf4",
+      "name": "Рыбное филе Vici Дальневосточное в панировке замороженное...Заморозка",
+      "price_text": "Цена за 1 шт.319,00 ₽",
+      "old_price_text": "Цена за 1 шт.319,00 ₽",
+      "image": "https://imgproxy.kuper.ru/imgproxy/size-220-220-2x/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0NjI0MTQvb3JpZ2luYWwvMS8yMDI2LTA1LTA2JTIwMTIlM0E1MSUzQTA3LjE4NTM3OCUyQjAwJTNBMDAvMTQ2MjQxNF8xLmpwZw==.avif",
+      "card_text": "4,9 22 Шаг за покупку Рыбное филе Vici Дальневосточное в панировке замороженное... Заморозка 300 г Цена за 1 шт. 319,00 ₽ В корзину"
     }
   ],
   "products": [
     {
-      "product_url": "https://kuper.ru/products/20581798-forel-ohlazhdennaya-file-s-kozhey-f924039",
-      "external_id": "20581798",
-      "name": "Форель охлажденная филе с кожей",
-      "price_line": "1 329,00 ₽ за 1 кг",
-      "composition": null,
+      "product_url": "https://kuper.ru/products/66043-losos-inarctica-murmanskiy-ohlazhdennyy-3-5-kg",
+      "external_id": "66043",
+      "observed_page_url": "https://kuper.ru/products/66043-losos-inarctica-murmanskiy-ohlazhdennyy-3-5-kg",
+      "observed_ld_product_url": null,
+      "name": "Лосось Inarctica Мурманский охлажденный ~3,5 кг",
+      "price_line": "5701,5 ₽",
+      "composition": "Лосось.",
+      "composition_source": "page_heading.Состав",
       "general_info": {
         "Условия возврата": "Товар не подлежит возврату или обмену",
         "Тип продукта": "Охлажденная рыба",
-        "Вид рыбы": "Форель",
-        "Разделка": "Филе",
-        "Способ обработки": "С кожей",
-        "Вес": "1.0 кг",
+        "Вид рыбы": "Лосось",
+        "Разделка": "Тушка целая",
+        "Способ обработки": "Потрошеная, С головой",
+        "Вес": "3.5 кг",
         "Разновидность рыбы": "Красная",
         "Содержание жира": "Умеренно-жирная",
         "Тип рыбы": "Пресноводная",
         "Страна происхождения": "Россия",
-        "Вид упаковки": "Пластиковый пакет",
-        "Условия хранения": "при температуре от -2°С до +2°С",
-        "Срок хранения": "5 сут"
+        "Регион происхождения": "Мурманская область",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "При температуре от -2°C до 0°C",
+        "Срок хранения": "15 сут"
       },
-      "description": null,
-      "collections_line": "В подборках Тип продукта: Охлажденная рыбаТип рыбы: ПресноводнаяСодержание жира: Умеренно-жирнаяКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 701 - 1000Тип разделки: ФилеРазновидность рыбы: КраснаяВид упаковки: ПакетСпособ обработки: С кожейВид рыбы: ФорельБренд: Без бренда",
-      "reviews_summary": null,
-      "reviews_caption": null,
-      "reviews": [],
+      "description": "Охлажденный лосось Inarctica родом из Арктики, уникальной экосистемы с кристально чистой водой. Лосось Inarctica растет в идеальных условиях, созданных самой природой. Лосось обладает множеством полезных свойств и богат омега-3. Этот продукт любим во всем мире не только в ресторанах, но и домашней кухне. Свежий лосось — это кулинарная свобода. Вы можете его солить, коптить, жарить и запекать. Только свежий охлажденный продукт — гарантия превосходного вкуса и пользы для здоровья.",
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
       "images": [
-        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNTgxNzk4L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTU0JTNBNTUuNjA1OTMxJTJCMDAlM0EwMC8yMDU4MTc5OF8xLmpwZw=="
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzY2MDQzL29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTUxJTNBMTEuMzQyNTM1JTJCMDAlM0EwMC82NjA0M18xLmpwZw=="
       ],
       "categories": [
+        "Главная",
         "Каталог",
         "Продукты",
         "Рыба, икра, дары моря",
@@ -252,85 +265,19 @@
         "Подарочные корзины",
         "Рыба"
       ],
-      "store_name": "METRO",
-      "store_names": [
-        "METRO"
-      ],
-      "nutrition": {
-        "protein_g": null,
-        "fat_g": null,
-        "carb_g": null,
-        "kcal_per_100g": null
-      }
-    },
-    {
-      "product_url": "https://kuper.ru/products/20581797-forel-ohlazhdennaya-steyk-1-kg-96a0041",
-      "external_id": "20581797",
-      "name": "Форель охлажденная стейк ~1 кг",
-      "price_line": "879,00 ₽ за 1 кг",
-      "composition": null,
-      "general_info": {
-        "Условия возврата": "Товар не подлежит возврату или обмену",
-        "Тип продукта": "Охлажденная рыба",
-        "Вид рыбы": "Форель",
-        "Разделка": "Стейк",
-        "Способ обработки": "С кожей",
-        "Вес": "1.0 кг",
-        "Разновидность рыбы": "Красная",
-        "Содержание жира": "Умеренно-жирная",
-        "Тип рыбы": "Пресноводная",
-        "Страна происхождения": "Россия",
-        "Вид упаковки": "Пластиковый пакет",
-        "Условия хранения": "при температуре от -2°С до +2°С",
-        "Срок хранения": "5 сут"
-      },
-      "description": null,
-      "collections_line": "В подборках Бренд: Без брендаКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 701 - 1000Способ обработки: С кожейТип продукта: Охлажденная рыбаТип рыбы: ПресноводнаяТип разделки: СтейкРазновидность рыбы: КраснаяВид упаковки: ПакетСодержание жира: Умеренно-жирнаяВид рыбы: Форель",
-      "reviews_summary": null,
-      "reviews_caption": null,
-      "reviews": [],
-      "images": [
-        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwNTgxNzk3L29yaWdpbmFsLzEvMjAyMy0xMS0yOFQxNyUzQTU0JTNBNTUuNDIwMTEwJTJCMDAlM0EwMC8yMDU4MTc5N18xLmpwZw=="
-      ],
-      "categories": [
-        "Каталог",
-        "Продукты",
-        "Рыба, икра, дары моря",
-        "Овощи, фрукты",
-        "Орехи, сухофрукты, семечки",
-        "Сладости",
-        "Молоко, сыр, яйца, растительные продукты",
-        "Мясо, птица",
-        "Колбасы, сосиски, деликатесы",
-        "Заморозка",
-        "Макароны, крупы, мука",
-        "Хлеб, хлебцы, выпечка",
-        "Готовая еда",
-        "Вода, соки, напитки",
-        "Чай, кофе",
-        "Соусы, специи, масла",
-        "Чипсы, снеки, сухофрукты",
-        "Консервы, соленья, варенье",
-        "Подарочные корзины",
-        "Рыба"
-      ],
-      "store_name": "METRO",
-      "store_names": [
-        "METRO"
-      ],
-      "nutrition": {
-        "protein_g": null,
-        "fat_g": null,
-        "carb_g": null,
-        "kcal_per_100g": null
-      }
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
     },
     {
       "product_url": "https://kuper.ru/products/35528861-file-karpa-ohlazhdennoe",
       "external_id": "35528861",
+      "observed_page_url": "https://kuper.ru/products/35528861-file-karpa-ohlazhdennoe",
+      "observed_ld_product_url": null,
       "name": "Филе карпа охлажденное",
-      "price_line": "263,70 ₽ за 300 г",
+      "price_line": "350,7 ₽",
       "composition": "филе карпа с кожей",
+      "composition_source": "page_heading.Состав",
       "general_info": {
         "Условия возврата": "Товар не подлежит возврату или обмену",
         "Тип продукта": "Охлажденная рыба",
@@ -345,44 +292,25 @@
         "Срок хранения": "2 сут"
       },
       "description": "Филе карпа охлажденное на коже упростит приготовление и сократит время проведенное на кухне. Идеально разделанная рыба послужит основным ингредиентом для многих блюд. Нежное мясо карпа отлично раскрывает свои вкусовые качества в процессе жарки и запекания. Карп хорошо сочетается с грибами, мёдом, всевозможными овощами, лимоном, сладко-солёными азиатскими соусами, зеленью и пряными травами.",
-      "collections_line": "В подборках Вес, гр: 201 - 300Способ обработки: ПотрошенаяТип продукта: Охлажденная рыбаТип разделки: ФилеТип рыбы: ПресноводнаяВид рыбы: КарпБренд: Без брендаВид упаковки: Без упаковкиКалорийность на 100 гр, ккал: До 99",
-      "reviews_summary": {
-        "rating_value": 4.9,
-        "review_count": 20,
-        "best_rating": 5,
-        "worst_rating": 5
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
       },
-      "reviews_caption": null,
-      "reviews": [
-        {
-          "author": "Елена",
-          "date": "2026-04-24",
-          "text": "Свежая рыбка, кости есть, крупненькие, вытащить нет проблемы. И детям даже можно дать.",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        },
-        {
-          "author": "Марина",
-          "date": "2026-04-09",
-          "text": "Очень вкусное филе.",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        },
-        {
-          "author": "Наталия",
-          "date": "2026-04-05",
-          "text": "Изумительное филе",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        }
-      ],
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
       "images": [
         "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM1NTI4ODYxL29yaWdpbmFsLzEvMjAyNC0wNy0wOFQxMyUzQTAxJTNBMTMuNDY2MzY0JTJCMDAlM0EwMC8zNTUyODg2MV8xLmpwZw=="
       ],
       "categories": [
+        "Главная",
         "Каталог",
         "Продукты",
         "Рыба, икра, дары моря",
@@ -404,23 +332,19 @@
         "Подарочные корзины",
         "Рыба"
       ],
-      "store_name": "METRO",
-      "store_names": [
-        "METRO"
-      ],
-      "nutrition": {
-        "protein_g": null,
-        "fat_g": null,
-        "carb_g": null,
-        "kcal_per_100g": null
-      }
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
     },
     {
-      "product_url": "https://kuper.ru/products/266331-mintay-borealis-tihookeanskiy-file-blochnoe-bez-kozhi-bez-kosti-750-g-4981fb7",
+      "product_url": "https://kuper.ru/products/266331-mintay-borealis-tihookeanskiy-file-blochnoe-bez-kozhi-bez-kosti-750-g",
       "external_id": "266331",
+      "observed_page_url": "https://kuper.ru/products/266331-mintay-borealis-tihookeanskiy-file-blochnoe-bez-kozhi-bez-kosti-750-g",
+      "observed_ld_product_url": null,
       "name": "Минтай Borealis Тихоокеанский филе блочное без кожи без кости 750 г",
-      "price_line": "719,00 ₽ за 750 г · Заморозка",
+      "price_line": "679 ₽",
       "composition": "Минтай Тихоокеанский (Theraga chalcogramma) — 100%, глазурь — 0%.",
+      "composition_source": "page_heading.Состав",
       "general_info": {
         "Условия возврата": "Товар не подлежит возврату или обмену",
         "Тип продукта": "Замороженная рыба",
@@ -436,44 +360,25 @@
         "Срок хранения": "10 мес"
       },
       "description": "На фабрике используются новейшие мировые технологии и различные упаковочные решения, чтобы вы смогли почувствовать настоящий вкус дикой рыбы. Часть продукции Borealis отправляется в магазины в охлажденном виде в MAP-упаковке, способствующей сохранению внешнего вида, качества и текстуры продукта. Другая часть продукции предварительно проходит заморозку шоковым методом на фабрике, а разделанная и замороженная в море рыба сразу поступает на упаковку.",
-      "collections_line": "В подборках Вес, гр: 701 - 1000Вид рыбы: МинтайБренд: BorealisТип продукта: Замороженная рыбаРазновидность рыбы: БелаяТип рыбы: МорскаяСпособ обработки: Без кожиТип разделки: ФилеСодержание жира: НежирнаяВид упаковки: ПакетКалорийность на 100 гр, ккал: До 99",
-      "reviews_summary": {
-        "rating_value": 4.9,
-        "review_count": 60,
-        "best_rating": 5,
-        "worst_rating": 3
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
       },
-      "reviews_caption": null,
-      "reviews": [
-        {
-          "author": "Любовь",
-          "date": "2026-05-03",
-          "text": "Рыба вкусная, не разваливается.",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        },
-        {
-          "author": "Людмила",
-          "date": "2026-03-20",
-          "text": "Мне нравиться",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        },
-        {
-          "author": "Гайнажамал",
-          "date": "2026-03-16",
-          "text": "Очень вкусный нежный минтай",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        }
-      ],
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
       "images": [
-        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2NjMzMS9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1MSUzQTQxLjY0ODIyNiUyQjAwJTNBMDAvMjY2MzMxXzEuanBn"
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2NjMzMS9vcmlnaW5hbC8xLzIwMjYtMDctMjIlMjAwOCUzQTIyJTNBMTcuMDMxNTUzJTJCMDAlM0EwMC8yNjYzMzFfMS5qcGc="
       ],
       "categories": [
+        "Главная",
         "Каталог",
         "Продукты",
         "Заморозка",
@@ -495,79 +400,54 @@
         "Подарочные корзины",
         "Рыба, креветки, палочки"
       ],
-      "store_name": "METRO",
-      "store_names": [
-        "METRO"
-      ],
-      "nutrition": {
-        "protein_g": null,
-        "fat_g": null,
-        "carb_g": null,
-        "kcal_per_100g": null
-      }
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
     },
     {
-      "product_url": "https://kuper.ru/products/122174-treska-borealis-zamorozhennaya-file-750-g-bf45530",
-      "external_id": "122174",
-      "name": "Треска Borealis замороженная филе 750 г",
-      "price_line": "1 299,00 ₽ за 750 г · Заморозка",
-      "composition": "100% треска Атлантическая.",
+      "product_url": "https://kuper.ru/products/137518-losos-fish-more-zamorozhennyy-s-kozhey-file-500-g-51e747c",
+      "external_id": "137518",
+      "observed_page_url": "https://kuper.ru/products/137518-losos-fish-more-zamorozhennyy-s-kozhey-file-500-g-51e747c",
+      "observed_ld_product_url": null,
+      "name": "Лосось Fish & More замороженный с кожей филе 500 г",
+      "price_line": "2019 ₽",
+      "composition": "Лосось атлантический, вода (защитная ледяная глазурь).",
+      "composition_source": "page_heading.Состав",
       "general_info": {
         "Условия возврата": "Товар не подлежит возврату или обмену",
         "Тип продукта": "Замороженная рыба",
-        "Вид рыбы": "Треска",
+        "Вид рыбы": "Лосось",
         "Разделка": "Филе",
-        "Способ обработки": "Без кожи",
-        "Вес": "750.0 г",
-        "Разновидность рыбы": "Белая",
-        "Содержание жира": "Нежирная",
-        "Тип рыбы": "Морская",
+        "Способ обработки": "С кожей",
+        "Вес": "500.0 г",
+        "Разновидность рыбы": "Красная",
+        "Содержание жира": "Умеренно-жирная",
+        "Тип рыбы": "Пресноводная",
         "Страна происхождения": "Россия",
-        "Регион происхождения": "Камчатская область",
         "Вид упаковки": "Пластиковый пакет",
-        "Условия хранения": "При температуре не выше -18°С",
-        "Срок хранения": "1,0 г",
-        "Условия хранения 2": "Повторное замораживание продукта не рекомендуется"
+        "Условия хранения": "При температуре не выше -18°C",
+        "Срок хранения": "1 г"
       },
-      "description": "Мясо белое, имеет приятный нежный вкус. В составе трески большое количество белка, витаминов группы В, фосфора, натрия, магния, фтора и йода, незаменимых кислот. Особую ценность представляет витамин РР, регулярное употребление которого помогает при лечении болезней ЖКТ и печени.",
-      "collections_line": "В подборках Бренд: BorealisВид упаковки: ПакетТип разделки: ФилеРазновидность рыбы: БелаяКалорийность на 100 гр, ккал: До 99Вес, гр: 701 - 1000Способ обработки: Без кожиСодержание жира: НежирнаяТип продукта: Замороженная рыбаТип рыбы: МорскаяВид рыбы: Треска",
-      "reviews_summary": {
-        "rating_value": 4.7,
-        "review_count": 18,
-        "best_rating": 5,
-        "worst_rating": 3
+      "description": "Красная рыба ценится как вкусный и полезный деликатес — настоящее украшение праздничного стола! Филе-кусок из лосося атлантического (семги) представлен в виде нарезанного на порции филе на коже/без кожи. Это традиционный вид разделки красной рыбы. Мясо богато легкоусвояемым белком, витаминами, омега-3 жирными кислотами. Шоковая заморозка сохраняет свежесть и сочность мяса, а тонкий слой ледяной глазури и вакуумная упаковка — внешний вид. Идеально запекать под соусом, жарить на гриле, готовить на пару.",
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
       },
-      "reviews_caption": null,
-      "reviews": [
-        {
-          "author": "Екатерина",
-          "date": "2026-02-13",
-          "text": "Хорошая рыба, без костей. Хорошие порции. Регулярно покупаю и запекаю в духовке.",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        },
-        {
-          "author": "Карина",
-          "date": "2025-06-26",
-          "text": "Очень много воды , все пропитано водой . Такое ощущение , что залили водой , потом заморозили .",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        },
-        {
-          "author": "Покупатель",
-          "date": "2024-10-12",
-          "text": "Меня устраивант",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        }
-      ],
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
       "images": [
-        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyMjE3NC9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E0NCUzQTM5LjY4MzI2OSUyQjAwJTNBMDAvMTIyMTc0XzEuanBn"
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzNzUxOC9vcmlnaW5hbC8xLzIwMjYtMDQtMTAlMjAxNiUzQTMwJTNBMzYuMTU2OTY3JTJCMDAlM0EwMC8xMzc1MThfMS5qcGc="
       ],
       "categories": [
+        "Главная",
         "Каталог",
         "Продукты",
         "Заморозка",
@@ -589,23 +469,19 @@
         "Подарочные корзины",
         "Рыба, креветки, палочки"
       ],
-      "store_name": "METRO",
-      "store_names": [
-        "METRO"
-      ],
-      "nutrition": {
-        "protein_g": null,
-        "fat_g": null,
-        "carb_g": null,
-        "kcal_per_100g": null
-      }
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
     },
     {
       "product_url": "https://kuper.ru/products/41891-tilapiya-agama-zamorozhennaya-file-400-g-d9c529f",
       "external_id": "41891",
+      "observed_page_url": "https://kuper.ru/products/41891-tilapiya-agama-zamorozhennaya-file-400-g-d9c529f",
+      "observed_ld_product_url": null,
       "name": "Тилапия Agama замороженная филе 400 г",
-      "price_line": "466,00 ₽ за 400 г · Заморозка",
+      "price_line": "379 ₽",
       "composition": "Тилапия, защитная оболочка.",
+      "composition_source": "page_heading.Состав",
       "general_info": {
         "Условия возврата": "Товар не подлежит возврату или обмену",
         "Тип продукта": "Замороженная рыба",
@@ -623,44 +499,25 @@
         "Срок хранения 2": "3 сут"
       },
       "description": "Филе тилапии.",
-      "collections_line": "В подборках Тип продукта: Замороженная рыбаКалорийность на 100 гр, ккал: До 99Тип рыбы: ПресноводнаяРазновидность рыбы: БелаяБренд: AgamaВид упаковки: ПакетВес, гр: 301 - 400Способ обработки: ПотрошенаяТип разделки: ФилеСодержание жира: НежирнаяВид рыбы: Тилапия",
-      "reviews_summary": {
-        "rating_value": 4.6,
-        "review_count": 34,
-        "best_rating": 5,
-        "worst_rating": 2
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
       },
-      "reviews_caption": null,
-      "reviews": [
-        {
-          "author": "Юлия",
-          "date": "2025-02-16",
-          "text": "Очень вкусная рыба. Без костей, консистенция отличная, льда очень тонкая корочка",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        },
-        {
-          "author": "Елена",
-          "date": "2024-09-26",
-          "text": "Осень вкусное филе ! Без косточек, довольно упитанные кусочки. Буду брать еще.",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        },
-        {
-          "author": "Анна",
-          "date": "2024-09-06",
-          "text": "При разморке воды почти не было. Запекала в духовке, получилось отлично",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        }
-      ],
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
       "images": [
-        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQxODkxL29yaWdpbmFsLzEvMjAyNi0wMi0wMSUyMDA4JTNBMzIlM0EzNS42MTYzMjQlMkIwMCUzQTAwLzQxODkxXzEuanBn"
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQxODkxL29yaWdpbmFsLzEvMjAyNi0wOC0zMSUyMDE2JTNBNTElM0EzNi41MTAzMjglMkIwMCUzQTAwLzQxODkxXzEuanBn"
       ],
       "categories": [
+        "Главная",
         "Каталог",
         "Продукты",
         "Заморозка",
@@ -682,835 +539,19 @@
         "Подарочные корзины",
         "Рыба, креветки, палочки"
       ],
-      "store_name": "METRO",
-      "store_names": [
-        "METRO"
-      ],
-      "nutrition": {
-        "protein_g": null,
-        "fat_g": null,
-        "carb_g": null,
-        "kcal_per_100g": null
-      }
-    },
-    {
-      "product_url": "https://kuper.ru/products/24008671-karp-ohlazhdennyy-prihvostovaya-chast-200-g-5b49be8",
-      "external_id": "24008671",
-      "name": "Карп охлажденный прихвостовая часть ~200 г",
-      "price_line": "879,00 ₽ за 1 кг",
-      "composition": null,
-      "general_info": {
-        "Условия возврата": "Товар не подлежит возврату или обмену",
-        "Тип продукта": "Охлажденная рыба",
-        "Вид рыбы": "Карп",
-        "Разделка": "Кусок тушки",
-        "Способ обработки": "Без головы, Без хвоста, Потрошеная",
-        "Вес": "200.0 г",
-        "Разновидность рыбы": "Белая",
-        "Содержание жира": "Умеренно-жирная",
-        "Тип рыбы": "Пресноводная",
-        "Вид упаковки": "Без упаковки",
-        "Условия хранения": "При температуре не выше -18°C",
-        "Срок хранения": "1 г"
-      },
-      "description": "Карп — пресноводная рыба достаточно крупных размеров. Мясо карпа отличается нежной текстурой, сладковатым вкусом и низкой калорийностью. Эта рыба широко применяется в кулинарии не только благодаря своему восхитительному вкусу.",
-      "collections_line": "В подборках Бренд: Без брендаТип разделки: Кусок тушкиВид упаковки: Без упаковкиТип продукта: Охлажденная рыбаВес, гр: 101 - 200Способ обработки: Без головыРазновидность рыбы: БелаяСодержание жира: Умеренно-жирнаяВид рыбы: КарпКалорийность на 100 гр, ккал: 100 - 200Тип рыбы: Пресноводная",
-      "reviews_summary": {
-        "rating_value": 4.6,
-        "review_count": 6,
-        "best_rating": 5,
-        "worst_rating": 5
-      },
-      "reviews_caption": null,
-      "reviews": [
-        {
-          "author": "Лариса",
-          "date": "2026-05-02",
-          "text": "Отличные хвостики!!!!",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        },
-        {
-          "author": "Светлана",
-          "date": "2026-04-26",
-          "text": "Нам очень понравилось,и пожарить хорошо,и на уху отлично.",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        },
-        {
-          "author": "Виктория",
-          "date": "2026-04-21",
-          "text": "Свежие и вкусные!не мелкие!",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        }
-      ],
-      "images": [
-        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI0MDA4NjcxL29yaWdpbmFsLzEvMjAyNi0wMS0xMSUyMDA2JTNBNDElM0E1OS41MzI5NDUlMkIwMCUzQTAwLzI0MDA4NjcxXzEuanBn"
-      ],
-      "categories": [
-        "Каталог",
-        "Продукты",
-        "Рыба, икра, дары моря",
-        "Овощи, фрукты",
-        "Орехи, сухофрукты, семечки",
-        "Сладости",
-        "Молоко, сыр, яйца, растительные продукты",
-        "Мясо, птица",
-        "Колбасы, сосиски, деликатесы",
-        "Заморозка",
-        "Макароны, крупы, мука",
-        "Хлеб, хлебцы, выпечка",
-        "Готовая еда",
-        "Вода, соки, напитки",
-        "Чай, кофе",
-        "Соусы, специи, масла",
-        "Чипсы, снеки, сухофрукты",
-        "Консервы, соленья, варенье",
-        "Подарочные корзины",
-        "Рыба"
-      ],
-      "store_name": "METRO",
-      "store_names": [
-        "METRO"
-      ],
-      "nutrition": {
-        "protein_g": null,
-        "fat_g": null,
-        "carb_g": null,
-        "kcal_per_100g": null
-      }
-    },
-    {
-      "product_url": "https://kuper.ru/products/19638419-forel-ohlazhdennaya-file-na-kozhe-3a52a90",
-      "external_id": "19638419",
-      "name": "Форель охлажденная филе на коже",
-      "price_line": "2 099,00 ₽ за 1 кг",
-      "composition": null,
-      "general_info": {
-        "Условия возврата": "Товар не подлежит возврату или обмену",
-        "Тип продукта": "Охлажденная рыба",
-        "Вид рыбы": "Форель",
-        "Разделка": "Филе",
-        "Способ обработки": "С кожей",
-        "Разновидность рыбы": "Красная",
-        "Содержание жира": "Умеренно-жирная",
-        "Тип рыбы": "Морская",
-        "Вид упаковки": "Без упаковки",
-        "Условия хранения": "при температуре от -2°С до +2°С",
-        "Срок хранения": "5 сут"
-      },
-      "description": null,
-      "collections_line": "В подборках Калорийность на 100 гр, ккал: 100 - 200Разновидность рыбы: КраснаяТип рыбы: МорскаяВид рыбы: ФорельБренд: La MaréeВид упаковки: Без упаковкиСпособ обработки: С кожейТип разделки: ФилеСодержание жира: Умеренно-жирнаяТип продукта: Охлажденная рыба",
-      "reviews_summary": {
-        "rating_value": 4.7,
-        "review_count": 14,
-        "best_rating": 5,
-        "worst_rating": 4
-      },
-      "reviews_caption": null,
-      "reviews": [
-        {
-          "author": "Надежда",
-          "date": "2026-04-07",
-          "text": "Очень вкусная и свежая рыба 👌",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        },
-        {
-          "author": "Анна",
-          "date": "2026-04-05",
-          "text": "Очень вкусная рыба. Мякоть плотная без посторонних запахов.",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        },
-        {
-          "author": "Елена",
-          "date": "2026-03-26",
-          "text": "Отличный свежий кусочек,спасибо сборщице,очень вкусный,запекала в духовке",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        }
-      ],
-      "images": [
-        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE5NjM4NDE5L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQ0JTNBMjQuMTg5MDQyJTJCMDAlM0EwMC8xOTYzODQxOV8xLmpwZw=="
-      ],
-      "categories": [
-        "Каталог",
-        "Продукты",
-        "Рыба, икра, дары моря",
-        "Овощи, фрукты",
-        "Орехи, сухофрукты, семечки",
-        "Сладости",
-        "Молоко, сыр, яйца, растительные продукты",
-        "Мясо, птица",
-        "Колбасы, сосиски, деликатесы",
-        "Заморозка",
-        "Макароны, крупы, мука",
-        "Хлеб, хлебцы, выпечка",
-        "Готовая еда",
-        "Вода, соки, напитки",
-        "Чай, кофе",
-        "Соусы, специи, масла",
-        "Чипсы, снеки, сухофрукты",
-        "Консервы, соленья, варенье",
-        "Подарочные корзины",
-        "Рыба"
-      ],
-      "store_name": "METRO",
-      "store_names": [
-        "METRO"
-      ],
-      "nutrition": {
-        "protein_g": null,
-        "fat_g": null,
-        "carb_g": null,
-        "kcal_per_100g": null
-      }
-    },
-    {
-      "product_url": "https://kuper.ru/products/1395216-mintay-okeanrybflot-zamorozhennyy-file-bez-kozhi-600-g-178fde3",
-      "external_id": "1395216",
-      "name": "Минтай Океанрыбфлот замороженный филе без кожи 600 г",
-      "price_line": "419,00 ₽ за 600 г · Заморозка",
-      "composition": null,
-      "general_info": {
-        "Условия возврата": "Товар не подлежит возврату или обмену",
-        "Тип продукта": "Замороженная рыба",
-        "Вид рыбы": "Минтай",
-        "Разделка": "Филе",
-        "Способ обработки": "Без кожи",
-        "Вес": "600.0 г",
-        "Разновидность рыбы": "Белая",
-        "Содержание жира": "Нежирная",
-        "Тип рыбы": "Морская",
-        "Вид упаковки": "Картонная коробка",
-        "Условия хранения": "при температуре не выше -18°С",
-        "Срок хранения": "1 г"
-      },
-      "description": null,
-      "collections_line": "В подборках Бренд: ОкеанрыбфлотТип продукта: Замороженная рыбаКалорийность на 100 гр, ккал: До 99Тип разделки: ФилеРазновидность рыбы: БелаяТип рыбы: МорскаяСодержание жира: НежирнаяВид упаковки: КартоннаяВес, гр: 501 - 700Способ обработки: Без кожиВид рыбы: Минтай",
-      "reviews_summary": {
-        "rating_value": 4.9,
-        "review_count": 49,
-        "best_rating": 5,
-        "worst_rating": 4
-      },
-      "reviews_caption": null,
-      "reviews": [
-        {
-          "author": "Маргарита",
-          "date": "2026-04-21",
-          "text": "Очень чистое, хорошее филе",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        },
-        {
-          "author": "Айгуль",
-          "date": "2026-04-17",
-          "text": "Нежная рыба филе, всегда свежая, косточки крайне редко попадаются.",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        },
-        {
-          "author": "Аджмаль",
-          "date": "2026-03-05",
-          "text": "Белиссимо",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        }
-      ],
-      "images": [
-        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEzOTUyMTYvb3JpZ2luYWwvMS8yMDI1LTEyLTIzJTIwMTIlM0EyOCUzQTAyLjg1MjkwNSUyQjAwJTNBMDAvMTM5NTIxNl8xLmpwZw=="
-      ],
-      "categories": [
-        "Каталог",
-        "Продукты",
-        "Заморозка",
-        "Овощи, фрукты",
-        "Орехи, сухофрукты, семечки",
-        "Сладости",
-        "Молоко, сыр, яйца, растительные продукты",
-        "Мясо, птица",
-        "Колбасы, сосиски, деликатесы",
-        "Рыба, икра, дары моря",
-        "Макароны, крупы, мука",
-        "Хлеб, хлебцы, выпечка",
-        "Готовая еда",
-        "Вода, соки, напитки",
-        "Чай, кофе",
-        "Соусы, специи, масла",
-        "Чипсы, снеки, сухофрукты",
-        "Консервы, соленья, варенье",
-        "Подарочные корзины",
-        "Рыба, креветки, палочки"
-      ],
-      "store_name": "METRO",
-      "store_names": [
-        "METRO"
-      ],
-      "nutrition": {
-        "protein_g": null,
-        "fat_g": null,
-        "carb_g": null,
-        "kcal_per_100g": null
-      }
-    },
-    {
-      "product_url": "https://kuper.ru/products/1477894-mintay-aro-zamorozhennyy-bez-golovy-1-1-kg-6c5bc8f",
-      "external_id": "1477894",
-      "name": "Минтай Aro замороженный без головы ~1,1 кг",
-      "price_line": "324,50 ₽ за 1,1 кг · Заморозка",
-      "composition": null,
-      "general_info": {
-        "Условия возврата": "Товар не подлежит возврату или обмену",
-        "Тип продукта": "Замороженная рыба",
-        "Вид рыбы": "Минтай",
-        "Разделка": "Теша",
-        "Способ обработки": "Без головы",
-        "Вес": "1.1 кг",
-        "Разновидность рыбы": "Белая",
-        "Содержание жира": "Нежирная",
-        "Тип рыбы": "Морская",
-        "Страна происхождения": "Россия",
-        "Вид упаковки": "Пластиковый пакет",
-        "Примечание к составу": "Без ГМО.",
-        "Условия хранения": "при температуре не выше -18°С",
-        "Срок хранения": "1 г"
-      },
-      "description": "Минтай приносит нашему организму много полезных, необходимых нам веществ, при этом стоит он немного. Возможно, поэтому минтай стал одной из самых любимых в России рыб. Помимо витаминов А, В, С, 100 грамм минтая содержат макроэлементы магний (55мг), кальций (40мг), натрий (40мг), фосфор (240мг), хлор (165мг), калий (420мг), сера (170мг). Среди микроэлементов стоит отметить медь и йод, потому что их недостаток часто бывает у жителей мегаполиса. Особенно полезен минтай для детей. Детям, которые хотя бы раз в неделю едят рыбу, легче учиться в школе, потому что они более внимательны и им легче сконцентрироваться.",
-      "collections_line": "В подборках Тип рыбы: МорскаяТип продукта: Замороженная рыбаКалорийность на 100 гр, ккал: До 99Способ обработки: Без головыТип разделки: ТешаСодержание жира: НежирнаяВид упаковки: ПакетБренд: AROВес, гр: 1001 - 1500Разновидность рыбы: БелаяВид рыбы: Минтай",
-      "reviews_summary": {
-        "rating_value": 4.5,
-        "review_count": 26,
-        "best_rating": 5,
-        "worst_rating": 4
-      },
-      "reviews_caption": null,
-      "reviews": [
-        {
-          "author": "Александра",
-          "date": "2025-02-07",
-          "text": "Больно худые рыбки, но вкусные",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        },
-        {
-          "author": "Ирина",
-          "date": "2024-11-12",
-          "text": "Рыбки среднего размера:в одном пакете три рыбины покрупней, во втором четыре рыбки. Нормального качества, ничего лишнего. Тушила на сковороде с луком, перцем и лаврушкой. Вкусно!!!",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        },
-        {
-          "author": "Покупатель",
-          "date": "2024-10-22",
-          "text": "Очень вкусная рыбка, нам положили три тушки разного размера. Приготовила зажарку с морковью, луком и томатной пастой и добавила ее к предварительно обжареному минтаю, обваленному в панировке со специями. Ням-ням",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        }
-      ],
-      "images": [
-        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0Nzc4OTQvb3JpZ2luYWwvMS8yMDI1LTAyLTI1JTIwMTMlM0EwOCUzQTUxLjkyOTU5OSUyQjAwJTNBMDAvMTQ3Nzg5NF8xLmpwZw=="
-      ],
-      "categories": [
-        "Каталог",
-        "Продукты",
-        "Заморозка",
-        "Овощи, фрукты",
-        "Орехи, сухофрукты, семечки",
-        "Сладости",
-        "Молоко, сыр, яйца, растительные продукты",
-        "Мясо, птица",
-        "Колбасы, сосиски, деликатесы",
-        "Рыба, икра, дары моря",
-        "Макароны, крупы, мука",
-        "Хлеб, хлебцы, выпечка",
-        "Готовая еда",
-        "Вода, соки, напитки",
-        "Чай, кофе",
-        "Соусы, специи, масла",
-        "Чипсы, снеки, сухофрукты",
-        "Консервы, соленья, варенье",
-        "Подарочные корзины",
-        "Рыба, креветки, палочки"
-      ],
-      "store_name": "METRO",
-      "store_names": [
-        "METRO"
-      ],
-      "nutrition": {
-        "protein_g": null,
-        "fat_g": null,
-        "carb_g": null,
-        "kcal_per_100g": null
-      }
-    },
-    {
-      "product_url": "https://kuper.ru/products/17562343-rybnye-palochki-metro-chef-iz-mintaya-v-panirovke-zamorozhennye-1-kg-372aa99",
-      "external_id": "17562343",
-      "name": "Рыбные палочки Metro Chef из минтая в панировке замороженные 1 кг",
-      "price_line": "799,00 ₽ за 1 кг · Заморозка",
-      "composition": "Филе минтая (Theragra chalcogramma)*, сухари панировочные (пшеничная мука, специи (паприка, куркума), соль, дрожжи), вода, растительное рапсовое масло рафинированное дезодорированное, мука пшеничная хлебопекарная, картофельный крахмал, соль (содержит агент антислеживающий E536).",
-      "general_info": {
-        "Условия возврата": "Товар не подлежит возврату или обмену",
-        "Вид полуфабриката": "Палочки",
-        "Вид рыбы": "Минтай",
-        "Вес": "1.0 кг",
-        "Способ обработки": "Обжаренные",
-        "Режим хранения": "Замороженные",
-        "Способ приготовления": "Пожарить",
-        "Вид упаковки": "Пластиковый пакет",
-        "Примечание к составу": "Произведено из мороженого сырья. Продукт может содержать следы ракообразных, соевых, молочных продуктов (в том числе лактозы), горчицы, яичных продуктов и продукты их переработки.",
-        "Условия хранения": "При температуре не выше -18°С",
-        "Срок хранения": "1 г"
-      },
-      "description": null,
-      "collections_line": "В подборках Вид упаковки: ПакетТип продукта: Полуфабрикат из рыбыКалорийность на 100 гр, ккал: 100 - 200Вес, гр: 701 - 1000Способ обработки: ОбжаренныеСпособ приготовления полуфабриката: ПожаритьВид рыбы: МинтайБренд: METRO ChefВид полуфабриката: Палочки",
-      "reviews_summary": {
-        "rating_value": 4.8,
-        "review_count": 109,
-        "best_rating": 5,
-        "worst_rating": 4
-      },
-      "reviews_caption": null,
-      "reviews": [
-        {
-          "author": "Оксана",
-          "date": "2026-04-05",
-          "text": "Милые хозяюшки ! Рекомендую очень вкусные палочки ! Прям из рыбки , а не из фарша ! Рекомендую 👍 на скорую руку дежурное блюдо прекрасно",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        },
-        {
-          "author": "Елена",
-          "date": "2026-03-09",
-          "text": "Нежные, сочные, очень вкусные",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        },
-        {
-          "author": "Покупатель",
-          "date": "2026-02-08",
-          "text": "100 из 10. Очень вкусно",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        }
-      ],
-      "images": [
-        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3NTYyMzQzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0EwMS4zMzgwNjYlMkIwMCUzQTAwLzE3NTYyMzQzXzEuanBn"
-      ],
-      "categories": [
-        "Каталог",
-        "Продукты",
-        "Заморозка",
-        "Овощи, фрукты",
-        "Орехи, сухофрукты, семечки",
-        "Сладости",
-        "Молоко, сыр, яйца, растительные продукты",
-        "Мясо, птица",
-        "Колбасы, сосиски, деликатесы",
-        "Рыба, икра, дары моря",
-        "Макароны, крупы, мука",
-        "Хлеб, хлебцы, выпечка",
-        "Готовая еда",
-        "Вода, соки, напитки",
-        "Чай, кофе",
-        "Соусы, специи, масла",
-        "Чипсы, снеки, сухофрукты",
-        "Консервы, соленья, варенье",
-        "Подарочные корзины",
-        "Рыба, креветки, палочки"
-      ],
-      "store_name": "METRO",
-      "store_names": [
-        "METRO"
-      ],
-      "nutrition": {
-        "protein_g": null,
-        "fat_g": null,
-        "carb_g": null,
-        "kcal_per_100g": null
-      }
-    },
-    {
-      "product_url": "https://kuper.ru/products/20825478-forel-gornaya-ostrov-ohlazhdennaya-potroshenaya-s-golovoy-1-5-kg-8ebd078",
-      "external_id": "20825478",
-      "name": "Форель горная Остров охлажденная потрошеная с головой ~1,5 кг",
-      "price_line": "879,00 ₽ за 1 кг",
-      "composition": null,
-      "general_info": {
-        "Условия возврата": "Товар не подлежит возврату или обмену",
-        "Тип продукта": "Охлажденная рыба",
-        "Вид рыбы": "Форель",
-        "Разделка": "Тушка целая",
-        "Способ обработки": "Потрошеная, С головой",
-        "Вес": "1.5 кг",
-        "Разновидность рыбы": "Красная",
-        "Содержание жира": "Умеренно-жирная",
-        "Тип рыбы": "Пресноводная",
-        "Страна происхождения": "Россия",
-        "Вид упаковки": "Пластиковый пакет",
-        "Условия хранения": "При температуре +4(±2)°С",
-        "Срок хранения": "14 сут"
-      },
-      "description": null,
-      "collections_line": "В подборках Калорийность на 100 гр, ккал: 100 - 200Вес, гр: 1001 - 1500Разновидность рыбы: КраснаяВид рыбы: ФорельТип разделки: Тушка целаяТип рыбы: ПресноводнаяВид упаковки: ПакетСпособ обработки: С головойСодержание жира: Умеренно-жирнаяБренд: ОстровТип продукта: Охлажденная рыба",
-      "reviews_summary": {
-        "rating_value": 4.9,
-        "review_count": 81,
-        "best_rating": 5,
-        "worst_rating": 5
-      },
-      "reviews_caption": null,
-      "reviews": [
-        {
-          "author": "Дарья",
-          "date": "2026-04-29",
-          "text": "Вкусная, свежая",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        },
-        {
-          "author": "Лариса",
-          "date": "2026-04-04",
-          "text": "Отличная рыба, свежая,жирная. Я очень довольна. Спасибо за качественный товар.",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        },
-        {
-          "author": "Татьяна",
-          "date": "2026-04-03",
-          "text": "Отличная рыбка! Свежая, упитанная, чистенькая. Первый раз заказывала доставкой, переживала за качество, но всё супер!",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        }
-      ],
-      "images": [
-        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzIwODI1NDc4L29yaWdpbmFsLzEvMjAyNC0wNC0wMlQwOCUzQTQ0JTNBNDUuOTQ1MjE3JTJCMDAlM0EwMC8yMDgyNTQ3OF8xLmpwZw=="
-      ],
-      "categories": [
-        "Каталог",
-        "Продукты",
-        "Рыба, икра, дары моря",
-        "Овощи, фрукты",
-        "Орехи, сухофрукты, семечки",
-        "Сладости",
-        "Молоко, сыр, яйца, растительные продукты",
-        "Мясо, птица",
-        "Колбасы, сосиски, деликатесы",
-        "Заморозка",
-        "Макароны, крупы, мука",
-        "Хлеб, хлебцы, выпечка",
-        "Готовая еда",
-        "Вода, соки, напитки",
-        "Чай, кофе",
-        "Соусы, специи, масла",
-        "Чипсы, снеки, сухофрукты",
-        "Консервы, соленья, варенье",
-        "Подарочные корзины",
-        "Рыба"
-      ],
-      "store_name": "METRO",
-      "store_names": [
-        "METRO"
-      ],
-      "nutrition": {
-        "protein_g": null,
-        "fat_g": null,
-        "carb_g": null,
-        "kcal_per_100g": null
-      }
-    },
-    {
-      "product_url": "https://kuper.ru/products/326715-nabor-dlya-uhi-iz-lososya-murmanskogo-ohlazhdennyy-1-1-kg",
-      "external_id": "326715",
-      "name": "Набор для ухи из лосося мурманского охлажденный ~1,1 кг",
-      "price_line": "262,90 ₽ за 1 кг",
-      "composition": "Лосось.",
-      "general_info": {
-        "Условия возврата": "Товар не подлежит возврату или обмену",
-        "Вид полуфабриката": "Суповой набор",
-        "Вид рыбы": "Лосось",
-        "Вес": "1.0 кг",
-        "Режим хранения": "Охлажденные",
-        "Способ приготовления": "Варить",
-        "Вид упаковки": "Пластиковый пакет",
-        "Условия хранения": "При температуре от 0°C до +4°C",
-        "Срок хранения": "6 мес"
-      },
-      "description": "METRO Cash&amp;Carry — это имя стоит за одной из величайших историй успеха в современной торговле. На протяжении почти более 50 лет компания предлагает профессиональным клиентам широчайший ассортимент товаров, специально подобранных для их нужд.",
-      "collections_line": "В подборках Бренд: Без брендаВид упаковки: ПакетВес, гр: 701 - 1000Способ приготовления полуфабриката: ВаритьТип продукта: Полуфабрикат из рыбыКалорийность на 100 гр, ккал: 100 - 200Вид полуфабриката: Суповой наборВид рыбы: Лосось",
-      "reviews_summary": {
-        "rating_value": 4.1,
-        "review_count": 12,
-        "best_rating": 5,
-        "worst_rating": 1
-      },
-      "reviews_caption": null,
-      "reviews": [
-        {
-          "author": "Ирина",
-          "date": "2025-05-28",
-          "text": "Очень понравился! И вкус и по свежести ,и то ,что много мясной части .Восторг! Буду ещё заказывать.",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        },
-        {
-          "author": "Оксана",
-          "date": "2024-09-10",
-          "text": "Отличный набор! Свежий! Как на фото! Буду еще заказывать! Заказ м-н Метро г.Ижевск",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        },
-        {
-          "author": "Нэлли",
-          "date": "2023-10-19",
-          "text": "Привезли 2 кг голых хребтов. На картинке- годова, а где она. Варить нечего. Хребты длинные и 2 голых( без мяса) хаоста. Первый раз с таким столкнулась. Если бы аыбирала сама, никогда бы не взяла.",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        }
-      ],
-      "images": [
-        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMyNjcxNS9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1OSUzQTQ3Ljk4NzY3MSUyQjAwJTNBMDAvMzI2NzE1XzEuanBn"
-      ],
-      "categories": [
-        "Каталог",
-        "Продукты",
-        "Рыба, икра, дары моря",
-        "Овощи, фрукты",
-        "Орехи, сухофрукты, семечки",
-        "Сладости",
-        "Молоко, сыр, яйца, растительные продукты",
-        "Мясо, птица",
-        "Колбасы, сосиски, деликатесы",
-        "Заморозка",
-        "Макароны, крупы, мука",
-        "Хлеб, хлебцы, выпечка",
-        "Готовая еда",
-        "Вода, соки, напитки",
-        "Чай, кофе",
-        "Соусы, специи, масла",
-        "Чипсы, снеки, сухофрукты",
-        "Консервы, соленья, варенье",
-        "Подарочные корзины",
-        "Рыба"
-      ],
-      "store_name": "METRO",
-      "store_names": [
-        "METRO"
-      ],
-      "nutrition": {
-        "protein_g": null,
-        "fat_g": null,
-        "carb_g": null,
-        "kcal_per_100g": null
-      }
-    },
-    {
-      "product_url": "https://kuper.ru/products/28963478-losos-ohlazhdennyy-na-kozhe-file-kusok-1-55-kg",
-      "external_id": "28963478",
-      "name": "Лосось охлажденный на коже филе кусок ~1,55 кг",
-      "price_line": "2 943,45 ₽ за 1,55 кг",
-      "composition": null,
-      "general_info": {
-        "Условия возврата": "Товар не подлежит возврату или обмену",
-        "Тип продукта": "Охлажденная рыба",
-        "Вид рыбы": "Лосось",
-        "Разделка": "Филе",
-        "Способ обработки": "С кожей",
-        "Вес": "1.55 кг",
-        "Разновидность рыбы": "Красная",
-        "Содержание жира": "Умеренно-жирная",
-        "Тип рыбы": "Морская",
-        "Страна происхождения": "Россия",
-        "Вид упаковки": "Без упаковки",
-        "Условия хранения": "при температуре от -2°С до +2°С",
-        "Срок хранения": "3 сут"
-      },
-      "description": null,
-      "collections_line": "В подборках Бренд: Без брендаТип продукта: Охлажденная рыбаКалорийность на 100 гр, ккал: 100 - 200Тип разделки: ФилеВид упаковки: Без упаковкиСпособ обработки: С кожейВид рыбы: ЛососьВес, гр: 1501 - 2000Разновидность рыбы: КраснаяТип рыбы: МорскаяСодержание жира: Умеренно-жирная",
-      "reviews_summary": null,
-      "reviews_caption": null,
-      "reviews": [],
-      "images": [
-        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI4OTYzNDc4L29yaWdpbmFsLzEvMjAyNC0wNi0wM1QxMCUzQTQ3JTNBMTYuMTk3OTc0JTJCMDAlM0EwMC8yODk2MzQ3OF8xLnBuZw=="
-      ],
-      "categories": [
-        "Каталог",
-        "Продукты",
-        "Рыба, икра, дары моря",
-        "Овощи, фрукты",
-        "Орехи, сухофрукты, семечки",
-        "Сладости",
-        "Молоко, сыр, яйца, растительные продукты",
-        "Мясо, птица",
-        "Колбасы, сосиски, деликатесы",
-        "Заморозка",
-        "Макароны, крупы, мука",
-        "Хлеб, хлебцы, выпечка",
-        "Готовая еда",
-        "Вода, соки, напитки",
-        "Чай, кофе",
-        "Соусы, специи, масла",
-        "Чипсы, снеки, сухофрукты",
-        "Консервы, соленья, варенье",
-        "Подарочные корзины",
-        "Рыба"
-      ],
-      "store_name": "METRO",
-      "store_names": [
-        "METRO"
-      ],
-      "nutrition": {
-        "protein_g": null,
-        "fat_g": null,
-        "carb_g": null,
-        "kcal_per_100g": null
-      }
-    },
-    {
-      "product_url": "https://kuper.ru/products/24575740-forel-gornaya-ohlazhdennaya-steyk-200-g",
-      "external_id": "24575740",
-      "name": "Ничего не нашлось",
-      "price_line": null,
-      "composition": null,
-      "general_info": {},
-      "description": null,
-      "collections_line": null,
-      "reviews_summary": null,
-      "reviews_caption": null,
-      "reviews": [],
-      "images": [
-        "https://kuper.ru/_next/static/media/logo_share_kuper.48436a09.png"
-      ],
-      "categories": [],
       "store_name": null,
       "store_names": [],
-      "nutrition": {
-        "protein_g": null,
-        "fat_g": null,
-        "carb_g": null,
-        "kcal_per_100g": null
-      }
-    },
-    {
-      "product_url": "https://kuper.ru/products/15000235-losos-murmanskiy-steyk-ohlazhdennyy-8a08f95",
-      "external_id": "15000235",
-      "name": "Лосось Мурманский стейк охлажденный",
-      "price_line": "2 359,00 ₽ за 1 кг",
-      "composition": "Стейк лосося.",
-      "general_info": {
-        "Условия возврата": "Товар не подлежит возврату или обмену",
-        "Тип продукта": "Охлажденная рыба",
-        "Вид рыбы": "Лосось",
-        "Разделка": "Стейк",
-        "Способ обработки": "С кожей",
-        "Разновидность рыбы": "Красная",
-        "Содержание жира": "Умеренно-жирная",
-        "Тип рыбы": "Пресноводная",
-        "Вид упаковки": "Без упаковки",
-        "Условия хранения": "При температуре от +2°С до +6°С",
-        "Срок хранения": "1 сут"
-      },
-      "description": "Вес 1 штуки примерно 0,35 кг.",
-      "collections_line": "В подборках Тип продукта: Охлажденная рыбаСпособ обработки: С кожейВид рыбы: ЛососьКалорийность на 100 гр, ккал: 100 - 200Тип разделки: СтейкРазновидность рыбы: КраснаяТип рыбы: ПресноводнаяСодержание жира: Умеренно-жирнаяБренд: Без брендаВид упаковки: Без упаковки",
-      "reviews_summary": {
-        "rating_value": 4.6,
-        "review_count": 7,
-        "best_rating": 5,
-        "worst_rating": 5
-      },
-      "reviews_caption": null,
-      "reviews": [
-        {
-          "author": "Светлана",
-          "date": "2026-05-01",
-          "text": "Супер!",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        },
-        {
-          "author": "Анастасия",
-          "date": "2026-03-21",
-          "text": "Хорош",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        },
-        {
-          "author": "Андрей",
-          "date": "2025-12-02",
-          "text": "шикарно",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        }
-      ],
-      "images": [
-        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDAwMjM1L29yaWdpbmFsLzEvMjAyMi0wOC0yM1QwMiUzQTU4JTNBNDguNjQyMDAwJTJCMDAlM0EwMC8xNTAwMDIzNV8xLmpwZw=="
-      ],
-      "categories": [
-        "Каталог",
-        "Продукты",
-        "Рыба, икра, дары моря",
-        "Овощи, фрукты",
-        "Орехи, сухофрукты, семечки",
-        "Сладости",
-        "Молоко, сыр, яйца, растительные продукты",
-        "Мясо, птица",
-        "Колбасы, сосиски, деликатесы",
-        "Заморозка",
-        "Макароны, крупы, мука",
-        "Хлеб, хлебцы, выпечка",
-        "Готовая еда",
-        "Вода, соки, напитки",
-        "Чай, кофе",
-        "Соусы, специи, масла",
-        "Чипсы, снеки, сухофрукты",
-        "Консервы, соленья, варенье",
-        "Подарочные корзины",
-        "Рыба"
-      ],
-      "store_name": "METRO",
-      "store_names": [
-        "METRO"
-      ],
-      "nutrition": {
-        "protein_g": null,
-        "fat_g": null,
-        "carb_g": null,
-        "kcal_per_100g": null
-      }
+      "extractor_version": "2.1"
     },
     {
       "product_url": "https://kuper.ru/products/15480-karp-karmanovskiy-rybhoz-ohlazhdennyy-potroshenyy-1-kg",
       "external_id": "15480",
+      "observed_page_url": "https://kuper.ru/products/15480-karp-karmanovskiy-rybhoz-ohlazhdennyy-potroshenyy-1-kg",
+      "observed_ld_product_url": null,
       "name": "Карп Кармановский Рыбхоз охлажденный потрошеный ~1 кг",
-      "price_line": "879,00 ₽ за 1 кг",
+      "price_line": "679,01 ₽",
       "composition": null,
+      "composition_source": null,
       "general_info": {
         "Условия возврата": "Товар не подлежит возврату или обмену",
         "Тип продукта": "Охлажденная рыба",
@@ -1527,44 +568,25 @@
         "Срок хранения": "5 сут"
       },
       "description": null,
-      "collections_line": "В подборках Тип продукта: Охлажденная рыбаВес, гр: 701 - 1000Разновидность рыбы: БелаяСодержание жира: Умеренно-жирнаяВид рыбы: КарпКалорийность на 100 гр, ккал: 100 - 200Бренд: Кармановский РыбхозСпособ обработки: ПотрошенаяТип разделки: Тушка целаяТип рыбы: ПресноводнаяВид упаковки: Пакет",
-      "reviews_summary": {
-        "rating_value": 5,
-        "review_count": 9,
-        "best_rating": 5,
-        "worst_rating": 5
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
       },
-      "reviews_caption": null,
-      "reviews": [
-        {
-          "author": "Наталья",
-          "date": "2026-04-07",
-          "text": "Отличная рыба пришла - свежая, 1,2 кг штучка, не очень жирный/ мясистый . Мясо Обалденно вкусное, сладковатое и не супер жирное. Съели 😋 моментом, всем очень понравился. Спасибо!",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        },
-        {
-          "author": "Лариса",
-          "date": "2025-12-16",
-          "text": "Отличный карп 👍свежий рекомендую, спасибо производителю , привезли два зеркальных👍",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        },
-        {
-          "author": "Марина",
-          "date": "2025-12-02",
-          "text": "Отличный карп! Свежайший! Зеркального привезли.",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        }
-      ],
+      "quality": {
+        "composition": "missing",
+        "nutrition": "missing"
+      },
       "images": [
         "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1NDgwL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTI0JTNBMTEuMjI5NjkxJTJCMDAlM0EwMC8xNTQ4MF8xLmpwZw=="
       ],
       "categories": [
+        "Главная",
         "Каталог",
         "Продукты",
         "Рыба, икра, дары моря",
@@ -1586,78 +608,657 @@
         "Подарочные корзины",
         "Рыба"
       ],
-      "store_name": "METRO",
-      "store_names": [
-        "METRO"
-      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://kuper.ru/products/844985-loyn-treski-metro-chef-agama-400-g-5d3357e",
+      "external_id": "844985",
+      "observed_page_url": "https://kuper.ru/products/844985-loyn-treski-metro-chef-agama-400-g-5d3357e",
+      "observed_ld_product_url": null,
+      "name": "Лойн трески Metro chef & Agama 400 г",
+      "price_line": "949 ₽",
+      "composition": "Филе-кусок трески, спинная часть (лат. Gadus Morhua), вода.",
+      "composition_source": "page_heading.Состав",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Замороженная рыба",
+        "Вид рыбы": "Треска",
+        "Разделка": "Филе",
+        "Способ обработки": "С кожей",
+        "Вес": "400.0 г",
+        "Разновидность рыбы": "Белая",
+        "Содержание жира": "Нежирная",
+        "Тип рыбы": "Морская",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "15 мес"
+      },
+      "description": null,
       "nutrition": {
+        "basis_g": null,
         "protein_g": null,
         "fat_g": null,
         "carb_g": null,
-        "kcal_per_100g": null
-      }
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg0NDk4NS9vcmlnaW5hbC8xLzIwMjUtMDItMjclMjAwOCUzQTU5JTNBMDIuOTYwNDAyJTJCMDAlM0EwMC84NDQ5ODVfMS5qcGc="
+      ],
+      "categories": [
+        "Главная",
+        "Каталог",
+        "Продукты",
+        "Заморозка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Рыба, креветки, палочки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
     },
     {
-      "product_url": "https://kuper.ru/products/326570-forel-raduzhnaya-ohlazhdennaya-1-2-kg-1f7edba",
-      "external_id": "326570",
-      "name": "Форель радужная охлажденная ~1,2 кг",
-      "price_line": "879,00 ₽ за 1 кг",
+      "product_url": "https://kuper.ru/products/108837-paltus-borealis-zamorozhennyy-s-kozhey-steyk-400-g-547d80d",
+      "external_id": "108837",
+      "observed_page_url": "https://kuper.ru/products/108837-paltus-borealis-zamorozhennyy-s-kozhey-steyk-400-g-547d80d",
+      "observed_ld_product_url": null,
+      "name": "Палтус Borealis замороженный с кожей стейк 400 г",
+      "price_line": "1039,01 ₽",
+      "composition": "Палтус синекорый (Reinhardtius hippoglossoides).",
+      "composition_source": "page_heading.Состав",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Замороженная рыба",
+        "Вид рыбы": "Палтус",
+        "Разделка": "Стейк",
+        "Способ обработки": "С кожей",
+        "Вес": "400.0 г",
+        "Разновидность рыбы": "Белая",
+        "Содержание жира": "Жирная",
+        "Тип рыбы": "Морская",
+        "Страна происхождения": "Россия",
+        "Вид упаковки": "Лоток",
+        "Условия хранения": "При температуре не выше -18°C",
+        "Срок хранения": "9 мес",
+        "Условия хранения 2": "Повторное замораживание продукта не рекомендуется",
+        "Условия хранения 3": "После размораживания хранить при температупе от +2°С до +6°С",
+        "Срок хранения 3": "3 сут"
+      },
+      "description": "Мясо палтуса просто тает во рту — это самый нежнейший и вкусный рыбный деликатес с рекордным содержанием полиненасыщенных жирных кислот Омега-3, витаминов группы В, магния, фосфора и калия. Палтус Синекорый Borealis — это дикая рыба, которую мы ловим сами и с помощью современных технологий сохраняем ее вкус и пользу. Для этого мы применяем технологию однократной заморозки. Рыба, замороженная в море, размораживаются исключительно Вами перед приготовлением. Мы не используем искусственные добавки для увеличения веса и усиления вкуса, мы хотим, чтобы вы почувствовали настоящий вкус дикой рыбы.",
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEwODgzNy9vcmlnaW5hbC8xLzIwMjYtMDgtMTAlMjAxNyUzQTA1JTNBMjkuMjIzMzA3JTJCMDAlM0EwMC8xMDg4MzdfMS5qcGc="
+      ],
+      "categories": [
+        "Главная",
+        "Каталог",
+        "Продукты",
+        "Заморозка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Рыба, креветки, палочки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://kuper.ru/products/126750-mintay-borealis-svezhemorozhenyy-file-650-g",
+      "external_id": "126750",
+      "observed_page_url": "https://kuper.ru/products/126750-mintay-borealis-svezhemorozhenyy-file-650-g",
+      "observed_ld_product_url": null,
+      "name": "Минтай Borealis свежемороженый филе 650 г",
+      "price_line": "709 ₽",
       "composition": null,
+      "composition_source": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Замороженная рыба",
+        "Вид рыбы": "Минтай",
+        "Разделка": "Филе",
+        "Способ обработки": "Без кожи",
+        "Вес": "650.0 г",
+        "Разновидность рыбы": "Белая",
+        "Содержание жира": "Нежирная",
+        "Тип рыбы": "Морская",
+        "Страна происхождения": "Россия",
+        "Вид упаковки": "Вакуумная упаковка",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "10 мес",
+        "Условия хранения 2": "После разморозки хранить при температуре от +2°С до +6°С",
+        "Срок хранения 2": "3 сут",
+        "Условия хранения 3": "Повторное замораживание продукта не рекомендуется"
+      },
+      "description": "Однократно замороженная рыба представлена в skin-упаковке и в двойном вакуумном пакете. Skin — абсолютно новый вид упаковки в категории, получила свое название от английского skin, что значит кожа. Высокобарьерная пленка под давлением естественным образом облегает продукт, демонстрируя его качество, свежесть, цвет и структуру, надежно фиксируя и защищая. Двойной вакуумный пакет до выхода Borealis со skin-упаковкой считался самым инновационным в данной категории: внутренний слой защищает продукцию от воздействия световых лучей и обеспечивает сохранность, а внешний пакет содержит всю необходимую информацию о продукте.",
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "missing",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzEyNjc1MC9vcmlnaW5hbC8xLzIwMjYtMDgtMjAlMjAxNyUzQTA4JTNBMDQuNTQ3NTYyJTJCMDAlM0EwMC8xMjY3NTBfMS5qcGc="
+      ],
+      "categories": [
+        "Главная",
+        "Каталог",
+        "Продукты",
+        "Заморозка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Рыба, креветки, палочки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://kuper.ru/products/270314-karas-200-300-ohlazhdennyy-250-g-3a74626",
+      "external_id": "270314",
+      "observed_page_url": "https://kuper.ru/products/270314-karas-200-300-ohlazhdennyy-250-g-3a74626",
+      "observed_ld_product_url": null,
+      "name": "Карась 200/300 охлажденный ~250 г",
+      "price_line": "69,75 ₽",
+      "composition": null,
+      "composition_source": null,
       "general_info": {
         "Условия возврата": "Товар не подлежит возврату или обмену",
         "Тип продукта": "Охлажденная рыба",
-        "Вид рыбы": "Форель радужная",
+        "Вид рыбы": "Карась",
         "Разделка": "Тушка целая",
-        "Способ обработки": "С головой",
-        "Вес": "1.2 кг",
-        "Разновидность рыбы": "Красная",
+        "Способ обработки": "Непотрошеная",
+        "Вес": "250.0 г",
+        "Разновидность рыбы": "Белая",
+        "Содержание жира": "Умеренно-жирная",
+        "Тип рыбы": "Пресноводная",
+        "Вид упаковки": "Без упаковки",
+        "Условия хранения": "при температуре от -2°С до +2°С",
+        "Срок хранения": "5 сут",
+        "Условия хранения 2": "при температуре не менее -18°C",
+        "Срок хранения 2": "6 мес"
+      },
+      "description": null,
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "missing",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI3MDMxNC9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1MyUzQTAwLjQwODY4NSUyQjAwJTNBMDAvMjcwMzE0XzEuanBn"
+      ],
+      "categories": [
+        "Главная",
+        "Каталог",
+        "Продукты",
+        "Рыба, икра, дары моря",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Заморозка",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Рыба"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://kuper.ru/products/47129172-kambala-metro-chef-zamorozhennaya-potroshyonaya-bez-golovy-600-g",
+      "external_id": "47129172",
+      "observed_page_url": "https://kuper.ru/products/47129172-kambala-metro-chef-zamorozhennaya-potroshyonaya-bez-golovy-600-g",
+      "observed_ld_product_url": null,
+      "name": "Камбала METRO Chef замороженная потрошёная без головы ~600 г",
+      "price_line": "323,4 ₽",
+      "composition": "камбала потрошёная обезглавленная мороженая pleuronectes platessa, вода питьевая глазурь",
+      "composition_source": "page_heading.Состав",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Замороженная рыба",
+        "Вид рыбы": "Камбала",
+        "Разделка": "Кусок тушки",
+        "Способ обработки": "Без головы, Потрошеная",
+        "Вес": "600.0 г",
+        "Разновидность рыбы": "Белая",
+        "Содержание жира": "Нежирная",
+        "Тип рыбы": "Морская",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "9 мес"
+      },
+      "description": "Камбала является ценной морской промысловой рыбой, широко используемой в кулинарии. Филе камбалы можно жарить, запекать в кляре и даже вялить. В упаковке камбалы замороженной METRO Chef две небольшие тушки. Она уже выпотрошена и обезглавлена, благодаря чему её удобно использовать.",
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzQ3MTI5MTcyL29yaWdpbmFsLzEvMjAyNS0wNi0yNCUyMDEzJTNBMzElM0EzNC4wMDg3NjclMkIwMCUzQTAwLzQ3MTI5MTcyXzEuanBn"
+      ],
+      "categories": [
+        "Главная"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://kuper.ru/products/17562343-rybnye-palochki-metro-chef-iz-mintaya-v-panirovke-zamorozhennye-1-kg-372aa99",
+      "external_id": "17562343",
+      "observed_page_url": "https://kuper.ru/products/17562343-rybnye-palochki-metro-chef-iz-mintaya-v-panirovke-zamorozhennye-1-kg-372aa99",
+      "observed_ld_product_url": null,
+      "name": "Рыбные палочки Metro Chef из минтая в панировке замороженные 1 кг",
+      "price_line": "799 ₽",
+      "composition": "Филе минтая (Theragra chalcogramma)*, сухари панировочные (пшеничная мука, специи (паприка, куркума), соль, дрожжи), вода, растительное рапсовое масло рафинированное дезодорированное, мука пшеничная хлебопекарная, картофельный крахмал, соль (содержит агент антислеживающий E536).",
+      "composition_source": "page_heading.Состав",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Палочки",
+        "Вид рыбы": "Минтай",
+        "Вес": "1.0 кг",
+        "Способ обработки": "Обжаренные",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Пожарить",
+        "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Произведено из мороженого сырья. Продукт может содержать следы ракообразных, соевых, молочных продуктов (в том числе лактозы), горчицы, яичных продуктов и продукты их переработки.",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "1 г"
+      },
+      "description": null,
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3NTYyMzQzL29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMDclM0EwMS4zMzgwNjYlMkIwMCUzQTAwLzE3NTYyMzQzXzEuanBn"
+      ],
+      "categories": [
+        "Главная",
+        "Каталог",
+        "Продукты",
+        "Заморозка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Рыба, креветки, палочки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://kuper.ru/products/727854-mintay-metro-chef-portsionnyy-zamorozhennyy-file-800-g-108044a",
+      "external_id": "727854",
+      "observed_page_url": "https://kuper.ru/products/727854-mintay-metro-chef-portsionnyy-zamorozhennyy-file-800-g-108044a",
+      "observed_ld_product_url": null,
+      "name": "Минтай Metro Chef порционный замороженный филе 800 г",
+      "price_line": "879 ₽",
+      "composition": "Филе минтая замороженное порционное.",
+      "composition_source": "page_heading.Состав",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Замороженная рыба",
+        "Вид рыбы": "Минтай",
+        "Разделка": "Филе",
+        "Способ обработки": "Без кожи",
+        "Вес": "800.0 г",
+        "Разновидность рыбы": "Белая",
         "Содержание жира": "Нежирная",
         "Тип рыбы": "Морская",
         "Страна происхождения": "Россия",
         "Регион происхождения": "Камчатская область",
         "Вид упаковки": "Пластиковый пакет",
+        "Примечание к составу": "Без ГМО.",
+        "Условия хранения": "При температуре не выше -18°С",
+        "Срок хранения": "450,0 мес",
+        "Условия хранения 2": "Повторное замораживание продукта не рекомендуется"
+      },
+      "description": null,
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzcyNzg1NC9vcmlnaW5hbC8xLzIwMjUtMDItMjclMjAwOCUzQTU5JTNBMDQuNjE1MzQ5JTJCMDAlM0EwMC83Mjc4NTRfMS5qcGc="
+      ],
+      "categories": [
+        "Главная",
+        "Каталог",
+        "Продукты",
+        "Заморозка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Рыба, креветки, палочки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://kuper.ru/products/36266658-mintay-borealis-farsh-blochnyy-zamorozhennyy-750-g",
+      "external_id": "36266658",
+      "observed_page_url": "https://kuper.ru/products/36266658-mintay-borealis-farsh-blochnyy-zamorozhennyy-750-g",
+      "observed_ld_product_url": null,
+      "name": "Минтай Borealis фарш блочный замороженный 750 г",
+      "price_line": "449 ₽",
+      "composition": null,
+      "composition_source": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Фарш",
+        "Вид рыбы": "Минтай",
+        "Вес": "750.0 г",
+        "Способ обработки": "Прочие",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Тушить, Пожарить, Запечь, Приготовить на пару",
+        "Вид упаковки": "Вакуумная упаковка",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "1 г"
+      },
+      "description": "Минтай Тихоокеанский, фарш, без кожи без кости.",
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "missing",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzM2MjY2NjU4L29yaWdpbmFsLzEvMjAyNi0wNy0yMiUyMDA4JTNBMDMlM0EzOS40OTEyNjclMkIwMCUzQTAwLzM2MjY2NjU4XzEuanBn"
+      ],
+      "categories": [
+        "Главная",
+        "Каталог",
+        "Продукты",
+        "Заморозка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Рыба, креветки, палочки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://kuper.ru/products/26919748-file-mintaya-metro-chef-v-panirovke-zamorozhennoe-800-g",
+      "external_id": "26919748",
+      "observed_page_url": "https://kuper.ru/products/26919748-file-mintaya-metro-chef-v-panirovke-zamorozhennoe-800-g",
+      "observed_ld_product_url": null,
+      "name": "Филе минтая Metro Chef в панировке замороженное 800 г",
+      "price_line": "899 ₽",
+      "composition": "Филе минтая высшей категории, сухари панировочные, вода рапсовое масло, пшеничная мука,картофельный крахмал,соль пищевая.",
+      "composition_source": "page_heading.Состав",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Филе",
+        "Вид рыбы": "Минтай",
+        "Вес": "800.0 г",
+        "Способ обработки": "В панировке",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Пожарить, Запечь",
+        "Вид упаковки": "Пластиковый пакет",
+        "Условия хранения": "При температуре не выше -18℃",
+        "Срок хранения": "6 мес"
+      },
+      "description": null,
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI2OTE5NzQ4L29yaWdpbmFsLzEvMjAyNS0wMi0yNSUyMDEzJTNBMTAlM0EwMy4wMjI4NjIlMkIwMCUzQTAwLzI2OTE5NzQ4XzEuanBn"
+      ],
+      "categories": [
+        "Главная",
+        "Каталог",
+        "Продукты",
+        "Заморозка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Рыба, креветки, палочки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://kuper.ru/products/84640-okun-krasnyy-morskoy-potroshenyy-bez-golovy-400-g",
+      "external_id": "84640",
+      "observed_page_url": "https://kuper.ru/products/84640-okun-krasnyy-morskoy-potroshenyy-bez-golovy-400-g",
+      "observed_ld_product_url": null,
+      "name": "Окунь красный морской потрошеный без головы ~400 г",
+      "price_line": "307,6 ₽",
+      "composition": null,
+      "composition_source": null,
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Тип продукта": "Охлажденная рыба",
+        "Вид рыбы": "Окунь",
+        "Разделка": "Тушка целая",
+        "Способ обработки": "Потрошеная",
+        "Вес": "400.0 г",
+        "Разновидность рыбы": "Белая",
+        "Содержание жира": "Умеренно-жирная",
+        "Тип рыбы": "Морская",
+        "Страна происхождения": "Россия",
+        "Регион происхождения": "Республика Карелия",
+        "Вид упаковки": "Без упаковки",
+        "Примечание к составу": "Без ГМО.",
         "Условия хранения": "при температуре от -2°С до +2°С",
         "Срок хранения": "5 сут"
       },
-      "description": "СК Ритейл — является дистрибьютором охлажденной и свежемороженой рыбы в России. Компания работает с большим количеством поставщиков, многие из которых — ведущие международные и российские компании по вылову и выращиванию рыбы. Компания имеет сбалансированный ассортимент и присутствует в большинстве ценовых и продуктовых сегментов.",
-      "collections_line": "В подборках Вид упаковки: ПакетКалорийность на 100 гр, ккал: 100 - 200Содержание жира: НежирнаяВид рыбы: Форель радужнаяСпособ обработки: С головойТип разделки: Тушка целаяТип продукта: Охлажденная рыбаРазновидность рыбы: КраснаяБренд: Без брендаВес, гр: 1001 - 1500Тип рыбы: Морская",
-      "reviews_summary": {
-        "rating_value": 4.5,
-        "review_count": 11,
-        "best_rating": 5,
-        "worst_rating": 1
+      "description": null,
+      "nutrition": {
+        "basis_g": null,
+        "protein_g": null,
+        "fat_g": null,
+        "carb_g": null,
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
       },
-      "reviews_caption": null,
-      "reviews": [
-        {
-          "author": "Мария",
-          "date": "2026-04-25",
-          "text": "Хорошая рыбка, свежая. Ничем не пахнет, засол и суп получились очень вкусные",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        },
-        {
-          "author": "Юлия",
-          "date": "2025-12-21",
-          "text": "Я всем довольна, рыба хорошая",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        },
-        {
-          "author": "Виктория",
-          "date": "2025-12-21",
-          "text": "Всё отлично! Привезли 2 рыбки мальчика и девочку). У девочки мясо покранее, с прожилками, у мальчика попостнее. Посолила, уха по-фински, всё отлично! Рекомендую! Рыбка очень свежая!",
-          "pros": "",
-          "cons": "",
-          "comment": ""
-        }
-      ],
+      "quality": {
+        "composition": "missing",
+        "nutrition": "missing"
+      },
       "images": [
-        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzMyNjU3MC9vcmlnaW5hbC8xLzIwMjMtMTEtMzBUMTglM0E1OSUzQTQwLjE0MjQzNCUyQjAwJTNBMDAvMzI2NTcwXzEuanBn"
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzg0NjQwL29yaWdpbmFsLzEvMjAyMy0xMS0yNFQxNiUzQTM5JTNBNDguMDkzMTk2JTJCMDAlM0EwMC84NDY0MF8xLmpwZw=="
       ],
       "categories": [
+        "Главная",
         "Каталог",
         "Продукты",
         "Рыба, икра, дары моря",
@@ -1679,16 +1280,89 @@
         "Подарочные корзины",
         "Рыба"
       ],
-      "store_name": "METRO",
-      "store_names": [
-        "METRO"
-      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
+    },
+    {
+      "product_url": "https://kuper.ru/products/1462414-rybnoe-file-vici-dal-nevostochnoe-v-panirovke-zamorozhennoe-300-g-2dfddf4",
+      "external_id": "1462414",
+      "observed_page_url": "https://kuper.ru/products/1462414-rybnoe-file-vici-dal-nevostochnoe-v-panirovke-zamorozhennoe-300-g-2dfddf4",
+      "observed_ld_product_url": null,
+      "name": "Рыбное филе Vici Дальневосточное в панировке замороженное 300 г",
+      "price_line": "298 ₽",
+      "composition": "минтай (Theragra chalcogramma) филе; панировка: сухари панировочные (мука пшеничная, крахмал пшеничный, соль, дрожжи хлебопекарные, эмульгаторы (моно- и диглицериды жирных кислот, эфиры глицерина и диацетилвинной и жирных кислот), куркума, ароматизатор), стабилизатор (крахмал ацетилированный, дикрахмаладипат ацетилированный, дикрахмалофосфат), мука (пшеничная, кукурузная, рисовая), соль, разрыхлители (дигидропирофосфат натрия, гидрокарбонат натрия), чеснок, чеснок, загустители (гуаровая камедь, ксантановая камедь), усилитель вкуса и аромата глутамат натрия 1-замещённый, крупа манная, растительный белок (пшеница); вода; масло растительное; петрушка сушёная; соль",
+      "composition_source": "page_heading.Состав",
+      "general_info": {
+        "Условия возврата": "Товар не подлежит возврату или обмену",
+        "Вид полуфабриката": "Филе",
+        "Вид рыбы": "Минтай",
+        "Вес": "300.0 г",
+        "Способ обработки": "В панировке",
+        "Режим хранения": "Замороженные",
+        "Способ приготовления": "Пожарить",
+        "Вид упаковки": "Картонная коробка",
+        "Условия хранения": "при температуре не выше -18°С",
+        "Срок хранения": "2 г"
+      },
+      "description": null,
       "nutrition": {
+        "basis_g": null,
         "protein_g": null,
         "fat_g": null,
         "carb_g": null,
-        "kcal_per_100g": null
-      }
+        "kcal_per_100g": null,
+        "fields": {},
+        "confidence": "unknown",
+        "warnings": []
+      },
+      "quality": {
+        "composition": "present",
+        "nutrition": "missing"
+      },
+      "images": [
+        "https://imgproxy.kuper.ru/imgproxy/size-680-680/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE0NjI0MTQvb3JpZ2luYWwvMS8yMDI2LTA1LTA2JTIwMTIlM0E1MSUzQTA3LjE4NTM3OCUyQjAwJTNBMDAvMTQ2MjQxNF8xLmpwZw=="
+      ],
+      "categories": [
+        "Главная",
+        "Каталог",
+        "Продукты",
+        "Заморозка",
+        "Овощи, фрукты",
+        "Орехи, сухофрукты, семечки",
+        "Сладости",
+        "Молоко, сыр, яйца, растительные продукты",
+        "Мясо, птица",
+        "Колбасы, сосиски, деликатесы",
+        "Рыба, икра, дары моря",
+        "Макароны, крупы, мука",
+        "Хлеб, хлебцы, выпечка",
+        "Готовая еда",
+        "Вода, соки, напитки",
+        "Чай, кофе",
+        "Соусы, специи, масла",
+        "Чипсы, снеки, сухофрукты",
+        "Консервы, соленья, варенье",
+        "Подарочные корзины",
+        "Рыба, креветки, палочки"
+      ],
+      "store_name": null,
+      "store_names": [],
+      "extractor_version": "2.1"
     }
-  ]
+  ],
+  "errors": [],
+  "quality": {
+    "listing_complete": false,
+    "listing_stop_reason": "stalled",
+    "listing_scrolls": 10,
+    "items_count": 17,
+    "products_count": 17,
+    "failed_products_count": 0,
+    "missing_product_details_count": 0,
+    "composition_present_count": 12,
+    "nutrition_complete_count": 0,
+    "nutrition_partial_count": 0,
+    "nutrition_missing_count": 17
+  }
 }
