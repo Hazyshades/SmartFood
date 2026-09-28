@@ -149,8 +149,20 @@ EXTRACT_KOROTKO_JS = r"""() => {
         priceLine = offer.priceCurrency === "RUB" || !offer.priceCurrency ? `${price} ₽` : `${price} ${offer.priceCurrency}`;
     }
     if (!priceLine) {
-        const match = (document.body?.innerText || "").match(/(\d[\d\s,.]*\s*₽\s*за[^\n\r]{0,80})/);
-        if (match) priceLine = norm(match[1]);
+        // The redesigned storefront renders the same price components for
+        // delivery, per-unit rates and the "similar products" carousel, and on
+        // a page without a selected store the product panel has no price at
+        // all. A price is only recorded when it is inside the product panel,
+        // otherwise the row stays empty rather than carrying another
+        // product's number.
+        const titleNode = Array.from(document.querySelectorAll("h1"))
+            .find((node) => (node.textContent || "").trim());
+        const panel = titleNode?.closest('[class*="rightSide"], [class*="content"]') || null;
+        const scope = panel || document;
+        const current = scope.querySelector('[class*="price__price"]');
+        if (current) {
+            priceLine = norm(current.textContent);
+        }
     }
 
     const categories = Array.from(document.querySelectorAll('nav[aria-label*="breadcrumb"] a, [class*="breadcrumb"] a'))
