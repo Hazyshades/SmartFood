@@ -21,7 +21,11 @@ const snapshot: CatalogueSnapshot = {
   cityId: "moscow",
   cityName: "Москва",
   generatedAt: "2026-09-27T00:00:00.000Z",
-  retailers: [{ code: "kuper", name: "Kuper" }, { code: "pyaterochka", name: "Пятёрочка" }],
+  retailers: [
+    { code: "kuper", name: "Kuper" },
+    { code: "pyaterochka", name: "Пятёрочка" },
+    { code: "dixy", name: "Дикси" },
+  ],
   products: [
     {
       id: "p-fish",
@@ -116,9 +120,17 @@ describe("createSnapshotCatalogueApi", () => {
     expect(first.items).toHaveLength(1);
   });
 
-  it("lists only retailers that actually appear in the snapshot", async () => {
+  it("marks a snapshot retailer without offers as unavailable instead of hiding it", async () => {
     const retailers = await api.retailers("moscow");
-    expect(retailers.map((r) => r.code).sort()).toEqual(["kuper", "pyaterochka"]);
+    expect(retailers.map((r) => r.code).sort()).toEqual(["dixy", "kuper", "pyaterochka"]);
+    expect(retailers.find((r) => r.code === "dixy")?.hasData).toBe(false);
+    expect(retailers.find((r) => r.code === "kuper")?.hasData).toBe(true);
+  });
+
+  it("serves the same diet presets and ingredient flags as the API", async () => {
+    const filters = await api.filters();
+    expect(filters.presets.map((preset) => preset.slug)).toContain("no-added-sugar");
+    expect(filters.flags).toContainEqual({ key: "contains_palm_oil", label: "Пальмовое масло" });
   });
 
   it("returns the composition and flag reasons the detail drawer renders", async () => {

@@ -1,4 +1,4 @@
-import { confidenceStates, filterPresets, filterQuerySchema, ingredientFlagKeys } from "@smartfood/shared";
+import { confidenceStates, filterPresets, filterQuerySchema, flagLabels, ingredientFlagKeys } from "@smartfood/shared";
 import type {
   CityDto,
   ProductCardDto,
@@ -117,6 +117,7 @@ function parseQuery(queryString: string) {
     excludeFlags: [...new Set([...(preset?.excludeFlags ?? []), ...parsed.data.excludeFlags])],
     includeFlags: [...new Set([...(preset?.includeFlags ?? []), ...parsed.data.includeFlags])],
     minProteinPer100g: parsed.data.minProteinPer100g ?? preset?.minProteinPer100g ?? undefined,
+    maxCarbsPer100g: preset?.maxCarbsPer100g ?? undefined,
   };
 }
 
@@ -141,9 +142,21 @@ function select(products: SnapshotProduct[], query: ReturnType<typeof parseQuery
     for (const key of query.includeFlags) {
       if (FLAG_KEYS.has(key) && !trustedFlag(product, key)) return false;
     }
+    // Nutrition gates mirror the API: a value only counts when the nutrition
+    // block itself is trusted, so a preset never passes on an unverified row.
     if (query.minProteinPer100g !== undefined) {
-      const protein = product.nutrition?.proteinPer100g;
-      if (protein === null || protein === undefined || protein < query.minProteinPer100g) return false;
+      const nutrition = product.nutrition;
+      const protein = nutrition?.proteinPer100g;
+      if (!nutrition || !TRUSTED.has(nutrition.confidence) || protein === null || protein === undefined || protein < query.minProteinPer100g) {
+        return false;
+      }
+    }
+    if (query.maxCarbsPer100g !== undefined) {
+      const nutrition = product.nutrition;
+      const carbs = nutrition?.carbsPer100g;
+      if (!nutrition || !TRUSTED.has(nutrition.confidence) || carbs === null || carbs === undefined || carbs > query.maxCarbsPer100g) {
+        return false;
+      }
     }
     return true;
   });
@@ -200,21 +213,24 @@ export function createSnapshotCatalogueApi(
       return [{ id: snapshot.cityId, name: snapshot.cityName, timezone: "Europe/Moscow" } satisfies CityDto];
     },
     async filters(): Promise<FiltersResponse> {
-      return { flags: [], presets: [] };
+      return {
+        flags: ingredientFlagKeys.map((key) => ({ key, label: flagLabels[key] })),
+        presets: filterPresets,
+      };
     },
     async retailers(cityId: string) {
       const snapshot = await data();
-      return snapshot.retailers
-        .filter((retailer) =>
-          snapshot.products.some((product) =>
-            product.offers.some((offer) => offer.retailerCode === retailer.code),
-          ),
-        )
-        .map((retailer) => ({
-          code: retailer.code as RetailerCode,
-          name: retailer.name,
-          hasData: true,
-        })) satisfies RetailerDto[] as RetailerDto[];
+      // Every retailer the snapshot knows about is reported, and the ones
+      // without a single offer are marked unavailable. The API does the same,
+      // and the filter panel greys those chips instead of hiding them, so the
+      // user can see which networks this snapshot simply has no data for.
+      return snapshot.retailers.map((retailer) => ({
+        code: retailer.code as RetailerCode,
+        name: retailer.name,
+        hasData: snapshot.products.some((product) =>
+          product.offers.some((offer) => offer.retailerCode === retailer.code),
+        ),
+      })) satisfies RetailerDto[] as RetailerDto[];
     },
     async products(queryString: string) {
       const snapshot = await data();
