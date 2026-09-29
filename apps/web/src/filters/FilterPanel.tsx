@@ -22,6 +22,7 @@ export function FilterPanel({
   setQ,
   showBrand = false,
   showSearch = false,
+  themeControl,
 }: FilterPanelProps) {
   return (
     <div className="filter-panel">
@@ -46,6 +47,7 @@ export function FilterPanel({
               <p>{total.toLocaleString("ru-RU")} продуктов</p>
             </div>
           </div>
+          {themeControl}
         </div>
       ) : null}
 

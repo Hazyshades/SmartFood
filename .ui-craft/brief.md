@@ -16,11 +16,13 @@ Price-conscious, ingredient-conscious shoppers in Russian-speaking retail market
 
 ## 3. Design intent
 
+**Design Read:** Reading this as: a dense catalogue tool for Russian-speaking shoppers, in an editorial price-list / quiet utility style, dial ENERGY 1 / RHYTHM 2 / MOTION 2.
+
 **Editorial price-list, not dashboard.** The reference image is a printed grocery price tag or an ingredient label: aligned tabular columns, hairline rules, no colour noise, every number in the same place in every card. The grid should read as a *column of comparable rows*, not a collection of decorated boxes.
 
 - **CRAFT_LEVEL 8** — run the Polish Pass.
 - **VISUAL_DENSITY 7** — dense enough to compare 48 products without scrolling forever; not a spreadsheet.
-- **MOTION_INTENSITY 4** — hovers, overlay enter/exit, and a skeleton shimmer. No scroll-jacking, no magnetic cursor, no parallax. A price tool must feel instant.
+- **MOTION_INTENSITY 4** — hovers, overlay enter/exit, and a quiet solid skeleton state. No scroll-jacking, no magnetic cursor, no parallax. A price tool must feel instant.
 - **DESIGN_VARIANCE 5** — the card grid is symmetric on purpose (they are peer items in a collection, so uniformity is correct). The variance budget is spent on the *shell*: the sidebar gets a real brand mark, the toolbar gets a segmented sort control, and the card interior is composed rather than stacked.
 
 ## 4. Voice
@@ -72,7 +74,19 @@ resolved.
 
 ## 7. Signature detail
 
-**The tabular data rail.** Every numeric value in a product card — price, Б/Ж/У, ккал — sits in a fixed four-column grid with hairline column rules, rendered with tabular figures so digits align vertically down the whole catalogue. Confidence is a 7 px dot plus plain text, never a filled pill. This is the one motif that makes the grid look composed rather than generated, and it is functional: it lets a user compare macros across cards by scanning a column instead of reading cards one at a time.
+**The price-led card.** A shopper comparing oatmeal does not read cards, they
+scan a column. So a card is three zones split by hairlines: identity (image,
+name, brand), numbers (price as the largest element on the card, with the unit
+price beside it, because two packs rarely cost the same per 100 g) and trust
+(freshness dot and confidence dot sharing one line, then ingredient flags). The
+four macro columns keep their hairline rules and tabular figures, so digits
+align down the whole catalogue. Every row has a fixed height, which means a
+long product name never shifts the price sideways.
+
+**Why three columns.** At a 336 px minimum the catalogue rendered two columns
+on a 1440 px screen, so scrolling started before any comparison was possible.
+At 300 px it renders three: twelve products are visible at once, and the macro
+rules of neighbouring cards line up into continuous vertical columns.
 
 ## 8. What this UI must never do
 

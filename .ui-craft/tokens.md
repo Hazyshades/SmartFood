@@ -58,7 +58,7 @@ Two families, both with a named role: **sans** for all UI text, **mono** reserve
 | `--sf-text-md` | 15 px | card titles |
 | `--sf-text-lg` | 17 px | section headings |
 | `--sf-text-xl` | 20 px | drawer headings |
-| `--sf-text-2xl` | 24 px | app title |
+| `--sf-text-2xl` | 24 px | app title, product price |
 | `--sf-text-3xl` | 30 px | hero prices |
 
 Tracking: `--sf-track-tight: -0.022em` (≥ 24 px), `--sf-track-snug: -0.012em` (17–20 px), `--sf-track-normal: 0`, `--sf-track-wide: 0.07em` (11–12 px labels only).
@@ -111,7 +111,7 @@ Decision ladder applied: hover / list navigation is under 150 ms, overlays are 2
 
 Exit duration is 180 ms against a 260 ms enter: **exit faster than enter**.
 
-`@media (prefers-reduced-motion: reduce)` sets `--sf-dur-fast/base/slow/slower` to `0.01ms` and disables the skeleton shimmer, so the whole motion system collapses from one place instead of per-component overrides.
+`@media (prefers-reduced-motion: reduce)` sets `--sf-dur-fast/base/slow/slower` to `0.01ms`, so the whole motion system collapses from one place instead of per-component overrides.
 
 ## Dark theme
 
@@ -137,8 +137,8 @@ Both schemes are authored, not inverted. Dark is a *different* set of choices:
 --sf-bg-accent-subtle: --sf-a-50
 --sf-fg-default:     --sf-n-900
 --sf-fg-strong:      --sf-n-950
---sf-fg-muted:       --sf-n-600
---sf-fg-subtle:      --sf-n-500
+--sf-fg-muted:       --sf-n-700
+--sf-fg-subtle:      --sf-n-600
 --sf-fg-disabled:    --sf-n-400
 --sf-fg-accent:      --sf-a-700
 --sf-fg-onaccent:    --sf-n-0    see the dark note below
@@ -153,11 +153,10 @@ Status (both schemes, hue fixed, only lightness/chroma move):
 --sf-status-good:    oklch(0.523 0.121 155)   confirmed, fresh, cheaper
 --sf-status-warn:    oklch(0.611 0.129 68)    stale price, low confidence
 --sf-status-bad:     oklch(0.532 0.176 27)    conflict, flagged ingredient
---sf-status-neutral: --sf-n-400              unknown
+--sf-status-neutral: --sf-n-500              unknown
 ```
 
 `--sf-bg-active` is one step darker than `--sf-bg-hover`. It exists for
-controls that sit *on* an inset surface (the search field's clear button), where
 hovering needs to move away from the fill underneath rather than toward it.
 
 `--sf-fg-onaccent` inverts in dark. The high-contrast fill is near-black in

@@ -1,3 +1,5 @@
+import type { ReactNode } from "react";
+
 import type { CityDto, IngredientFlagKey, RetailerCode, RetailerDto } from "@smartfood/shared";
 import type { FiltersResponse } from "../api/index.js";
 
@@ -27,4 +29,5 @@ export type FilterPanelProps = {
   setQ: (value: string) => void;
   showBrand?: boolean;
   showSearch?: boolean;
+  themeControl?: ReactNode;
 };

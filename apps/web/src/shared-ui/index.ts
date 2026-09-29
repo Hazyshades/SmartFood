@@ -4,6 +4,8 @@ export { buildProductBadges } from "./badges.js";
 export {
   sortLabel,
   formatPrice,
+  formatProductName,
+  formatProductMeta,
   freshnessText,
   formatObservedAt,
   formatOfferFreshness,
