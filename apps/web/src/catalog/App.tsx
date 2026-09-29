@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { ArrowDownUp, RefreshCw, Search, ShieldCheck, SlidersHorizontal, X } from "lucide-react";
+import { ArrowDownUp, Moon, RefreshCw, Search, ShieldCheck, SlidersHorizontal, Sun, X } from "lucide-react";
 import type {
   CityDto,
   IngredientFlagKey,
@@ -23,6 +23,35 @@ import { ErrorState } from "./ErrorState.js";
 import { ProductCard } from "./ProductCard.js";
 import { SkeletonGrid } from "./SkeletonGrid.js";
 import { createRequestGuard, SEARCH_DEBOUNCE_MS, useDebouncedValue } from "./request-guard.js";
+
+type Theme = "light" | "dark";
+
+function getInitialTheme(): Theme {
+  if (typeof window === "undefined") return "light";
+  try {
+    const stored = window.localStorage.getItem("smartfood-theme");
+    if (stored === "light" || stored === "dark") return stored;
+  } catch {
+    // The system preference remains a safe fallback when storage is unavailable.
+  }
+  return typeof window.matchMedia === "function" && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+}
+
+function ThemeToggle({ theme, onToggle }: { theme: Theme; onToggle: () => void }) {
+  const nextTheme = theme === "dark" ? "светлую" : "тёмную";
+  return (
+    <button
+      className="theme-toggle"
+      type="button"
+      aria-label={`Переключить на ${nextTheme} тему`}
+      aria-pressed={theme === "dark"}
+      title={`Переключить на ${nextTheme} тему`}
+      onClick={onToggle}
+    >
+      {theme === "dark" ? <Sun size={17} aria-hidden="true" /> : <Moon size={17} aria-hidden="true" />}
+    </button>
+  );
+}
 
 export function App({ embedded = false }: { embedded?: boolean }) {
   return (
@@ -52,6 +81,7 @@ function StaleBanner({ onRefresh }: { onRefresh: () => void }) {
 function CatalogueApp({ embedded }: { embedded: boolean }) {
   const { track } = useAnalytics();
   const api = useMemo(() => createCatalogueApi(track), [track]);
+  const [theme, setTheme] = useState<Theme>(getInitialTheme);
   const { selection, canOpen } = useComparisonSelection();
   const [cities, setCities] = useState<CityDto[]>([]);
   const [retailers, setRetailers] = useState<RetailerDto[]>([]);
@@ -80,6 +110,14 @@ function CatalogueApp({ embedded }: { embedded: boolean }) {
   const strictFiltersActive = Boolean(selectedPreset || excludeFlags.length || minProtein > 0);
   const hasFilters = Boolean(selectedRetailers.length || strictFiltersActive);
   useSearchTracking(q, hasFilters);
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+    try {
+      window.localStorage.setItem("smartfood-theme", theme);
+    } catch {
+      // Theme still applies for this session when storage is unavailable.
+    }
+  }, [theme]);
 
   useEffect(() => {
     Promise.all([api.cities(), api.filters()])
@@ -190,6 +228,7 @@ function CatalogueApp({ embedded }: { embedded: boolean }) {
     setExcludeFlags,
     setMinProtein,
     setQ,
+    themeControl: <ThemeToggle theme={theme} onToggle={() => setTheme((current) => (current === "dark" ? "light" : "dark"))} />,
   };
   const staleVisible = products.some((product) => product.bestOffer?.freshness === "stale");
   const comparisonProducts = useMemo(() => {
@@ -237,6 +276,7 @@ function CatalogueApp({ embedded }: { embedded: boolean }) {
               <p>{total.toLocaleString("ru-RU")} продуктов</p>
             </div>
           </div>
+          <ThemeToggle theme={theme} onToggle={() => setTheme((current) => (current === "dark" ? "light" : "dark"))} />
         </div>
         <label className="search-box">
           <Search size={18} />
@@ -281,7 +321,7 @@ function CatalogueApp({ embedded }: { embedded: boolean }) {
         {strictFiltersActive ? (
           <div className="strict-note">
             <ShieldCheck size={18} />
-            <span>Строгий отбор: товары с неизвестным составом или нутриентами не проходят активные health-фильтры.</span>
+            <span>Строгий отбор: товары с неизвестным составом или нутриентами не проходят активные фильтры состава.</span>
           </div>
         ) : null}
 

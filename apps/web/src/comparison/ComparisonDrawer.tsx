@@ -5,6 +5,8 @@ import {
   Macro,
   confidenceText,
   formatPrice,
+  formatProductMeta,
+  formatProductName,
   formatProductsInComparison,
   freshnessText,
   useDialog,
@@ -24,7 +26,7 @@ function FlagList({ label, flags }: { label: string; flags: string[] }) {
   return (
     <div className="comparison-flags-group">
       <strong>{label}</strong>
-      {flags.length > 0 ? <ul>{flags.map((flag) => <li key={flag}>{flag}</li>)}</ul> : <span>—</span>}
+      {flags.length > 0 ? <ul>{flags.map((flag) => <li key={flag}>{flag}</li>)}</ul> : <span>нет данных</span>}
     </div>
   );
 }
@@ -32,10 +34,10 @@ function FlagList({ label, flags }: { label: string; flags: string[] }) {
 function MacroCells({ row }: { row: ComparisonRow }) {
   return (
     <div className="macro-row comparison-macros">
-      {row.proteinPer100g === null ? <span className="macro-empty">Б —</span> : <Macro label="Б" value={row.proteinPer100g} />}
-      {row.fatPer100g === null ? <span className="macro-empty">Ж —</span> : <Macro label="Ж" value={row.fatPer100g} />}
-      {row.carbsPer100g === null ? <span className="macro-empty">У —</span> : <Macro label="У" value={row.carbsPer100g} />}
-      {row.kcalPer100g === null ? <span className="macro-empty">ккал —</span> : <Macro label="ккал" value={row.kcalPer100g} />}
+      {row.proteinPer100g === null ? <span className="macro-empty">Б нет данных</span> : <Macro label="Б" value={row.proteinPer100g} />}
+      {row.fatPer100g === null ? <span className="macro-empty">Ж нет данных</span> : <Macro label="Ж" value={row.fatPer100g} />}
+      {row.carbsPer100g === null ? <span className="macro-empty">У нет данных</span> : <Macro label="У" value={row.carbsPer100g} />}
+      {row.kcalPer100g === null ? <span className="macro-empty">ккал нет данных</span> : <Macro label="ккал" value={row.kcalPer100g} />}
     </div>
   );
 }
@@ -87,19 +89,23 @@ export function ComparisonDrawer({
             <thead>
               <tr>
                 <th scope="col">Параметр</th>
-                {rows.map((row) => (
-                  <th key={row.id} scope="col">
-                    <button className="comparison-product-button" type="button" onClick={() => onOpenProduct(row.id)}>
-                      {row.name}
-                    </button>
-                    <span>{[row.brand, row.packageText].filter(Boolean).join(" · ") || "Карточка продукта"}</span>
-                  </th>
-                ))}
+                {rows.map((row) => {
+                  const displayName = formatProductName(row.name, row.packageText);
+                  const meta = formatProductMeta(displayName, row.brand, row.packageText);
+                  return (
+                    <th key={row.id} scope="col">
+                      <button className="comparison-product-button" type="button" onClick={() => onOpenProduct(row.id)}>
+                        {displayName}
+                      </button>
+                      {meta ? <span>{meta}</span> : null}
+                    </th>
+                  );
+                })}
               </tr>
             </thead>
             <tbody>
               <tr>
-                <th scope="row">Ритейлер и лучшее предложение</th>
+                <th scope="row">Ритейлер и цена</th>
                 {rows.map((row) => {
                   const offer = row.bestOffer;
                   const freshness = resolveOfferFreshness(offer?.observedAt, {

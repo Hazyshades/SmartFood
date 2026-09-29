@@ -14,6 +14,25 @@ export function formatPrice(offer: ProductOfferDto | null | undefined): string {
   return `${offer.priceValue.toFixed(2)} ₽`;
 }
 
+export function formatProductName(name: string, packageText: string | null | undefined): string {
+  const withoutPrice = name.replace(/^\s*\d[\d\s.,]*₽\s*/u, "").trim();
+  const normalizedPackage = packageText?.trim().replace(/\s+/g, " ");
+  if (!normalizedPackage) return withoutPrice;
+  const escapedPackage = normalizedPackage.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  return withoutPrice.replace(new RegExp(`(${escapedPackage})\\s*${escapedPackage}$`, "iu"), "$1").trim();
+}
+
+export function formatProductMeta(
+  name: string,
+  brand: string | null | undefined,
+  packageText: string | null | undefined,
+): string | null {
+  const normalizedName = name.toLocaleLowerCase("ru-RU");
+  const values = [brand, packageText].filter((value): value is string => Boolean(value?.trim()));
+  const uniqueValues = values.filter((value) => !normalizedName.includes(value.toLocaleLowerCase("ru-RU")));
+  return uniqueValues.length > 0 ? uniqueValues.join(" · ") : null;
+}
+
 export const freshnessText: Record<FreshnessState, string> = {
   fresh: "свежие данные",
   stale: "данные устарели",

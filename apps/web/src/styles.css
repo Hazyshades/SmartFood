@@ -114,8 +114,8 @@
 
   --sf-fg-default: var(--sf-n-900);
   --sf-fg-strong: var(--sf-n-950);
-  --sf-fg-muted: var(--sf-n-600);
-  --sf-fg-subtle: var(--sf-n-500);
+  --sf-fg-muted: var(--sf-n-700);
+  --sf-fg-subtle: var(--sf-n-600);
   --sf-fg-disabled: var(--sf-n-400);
   --sf-fg-accent: var(--sf-a-700);
   --sf-fg-onaccent: var(--sf-n-0);
@@ -124,7 +124,7 @@
   --sf-border-default: var(--sf-n-200);
   --sf-border-strong: var(--sf-n-300);
 
-  --sf-status-neutral: var(--sf-n-400);
+  --sf-status-neutral: var(--sf-n-500);
   --sf-focus-ring: var(--sf-a-600);
   --sf-scrim: oklch(0.171 0.011 264 / 0.44);
 
@@ -140,14 +140,14 @@
 
   /* Component layer */
   --sf-sidebar-width: clamp(300px, 24vw, 356px);
-  --sf-card-pad: var(--sf-space-4);
+  --sf-card-pad: var(--sf-space-3);
   --sf-touch-target: 44px;
 }
 
 /* Dark is authored, not inverted: re-stepped neutrals, a lifted accent,
    lighter low-chroma status hues, and elevation from surface tint. */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --sf-bg-canvas: oklch(0.171 0.011 264);
     --sf-bg-surface: oklch(0.216 0.012 264);
     --sf-bg-raised: oklch(0.259 0.013 264);
@@ -161,7 +161,7 @@
     --sf-fg-default: oklch(0.945 0.004 264);
     --sf-fg-strong: oklch(0.985 0.002 264);
     --sf-fg-muted: oklch(0.712 0.01 264);
-    --sf-fg-subtle: oklch(0.582 0.011 264);
+    --sf-fg-subtle: oklch(0.59 0.011 264);
     --sf-fg-disabled: oklch(0.452 0.012 264);
     --sf-fg-accent: oklch(0.788 0.116 292);
     /* The strong fill is near-white in dark, so ink must sit on it. */
@@ -208,7 +208,7 @@
   --sf-bg-active: oklch(0.318 0.014 264);
   --sf-fg-strong: oklch(0.985 0.002 264);
   --sf-fg-muted: oklch(0.712 0.01 264);
-  --sf-fg-subtle: oklch(0.582 0.011 264);
+  --sf-fg-subtle: oklch(0.59 0.011 264);
   --sf-fg-disabled: oklch(0.452 0.012 264);
   --sf-fg-accent: oklch(0.788 0.116 292);
   --sf-fg-onaccent: oklch(0.171 0.011 264);
@@ -433,6 +433,28 @@ img {
   margin-top: calc(var(--sf-space-5) * -1);
   background: var(--sf-bg-surface);
   border-bottom: 1px solid var(--sf-border-subtle);
+}
+
+.theme-toggle {
+  display: inline-grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  flex: 0 0 auto;
+  border: 1px solid var(--sf-border-default);
+  border-radius: var(--sf-radius-sm);
+  background: var(--sf-bg-surface);
+  color: var(--sf-fg-muted);
+  transition:
+    background-color var(--sf-dur-fast) var(--sf-ease-standard),
+    border-color var(--sf-dur-fast) var(--sf-ease-standard),
+    color var(--sf-dur-fast) var(--sf-ease-standard);
+}
+
+.theme-toggle:hover {
+  background: var(--sf-bg-hover);
+  border-color: var(--sf-border-strong);
+  color: var(--sf-fg-default);
 }
 
 .brand-lockup {
@@ -957,16 +979,14 @@ img {
    ------------------------------------------------------------------------- */
 .product-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(336px, 1fr));
-  gap: var(--sf-space-3);
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: var(--sf-space-2);
   align-items: start;
 }
 
 .product-card {
-  display: grid;
-  grid-template-columns: 76px minmax(0, 1fr);
-  gap: var(--sf-space-4);
-  padding: var(--sf-card-pad);
+  position: relative;
+  min-width: 0;
   background: var(--sf-bg-surface);
   border: 1px solid var(--sf-border-default);
   border-radius: var(--sf-radius-md);
@@ -979,16 +999,29 @@ img {
 }
 
 .product-card:hover,
-.product-card:focus-visible {
+.product-card:focus-within {
   border-color: var(--sf-border-strong);
   box-shadow: var(--sf-shadow-lg);
   transform: translateY(-1px);
 }
 
+.product-card-trigger {
+  display: grid;
+  gap: var(--sf-space-3);
+  width: 100%;
+  min-width: 0;
+  padding: var(--sf-card-pad);
+  border: 0;
+  border-radius: inherit;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+}
+
 .product-image {
   position: relative;
-  width: 76px;
-  height: 76px;
+  width: 64px;
+  height: 64px;
   display: grid;
   place-items: center;
   overflow: hidden;
@@ -1015,27 +1048,25 @@ img {
   color: var(--sf-fg-disabled);
 }
 
-.product-main {
+.product-head {
   display: grid;
-  gap: var(--sf-space-2);
-  min-width: 0;
-}
-
-.product-title-row {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
+  grid-template-columns: 64px minmax(0, 1fr);
   gap: var(--sf-space-3);
   min-width: 0;
+  padding-right: var(--sf-space-8);
 }
 
-.product-main h3 {
-  font-size: var(--sf-text-md);
+.product-heading {
+  min-width: 0;
+}
+
+.product-heading h3 {
+  font-size: var(--sf-text-base);
   line-height: var(--sf-leading-snug);
   color: var(--sf-fg-strong);
 }
 
-.product-main p {
+.product-heading p {
   font-size: var(--sf-text-xs);
   margin-top: 2px;
   overflow: hidden;
@@ -1043,24 +1074,11 @@ img {
   white-space: nowrap;
 }
 
-.product-card-actions {
-  display: flex;
-  align-items: center;
-  gap: var(--sf-space-1);
-  flex: 0 0 auto;
-}
-
-.card-arrow {
-  color: var(--sf-fg-disabled);
-  transition: transform var(--sf-dur-base) var(--sf-ease-standard);
-}
-
-.product-card:hover .card-arrow {
-  color: var(--sf-fg-muted);
-  transform: translateX(2px);
-}
-
 .compare-checkbox {
+  position: absolute;
+  top: var(--sf-card-pad);
+  right: var(--sf-card-pad);
+  z-index: 1;
   display: grid;
   place-items: center;
   width: 30px;
@@ -1075,7 +1093,7 @@ img {
     color var(--sf-dur-fast) var(--sf-ease-standard);
 }
 
-.compare-checkbox:hover {
+.compare-checkbox:hover:not(:disabled) {
   border-color: var(--sf-border-strong);
   color: var(--sf-fg-default);
 }
@@ -1086,45 +1104,62 @@ img {
   color: var(--sf-fg-onaccent);
 }
 
-.compare-checkbox[aria-disabled="true"] {
+.compare-checkbox:disabled {
   cursor: not-allowed;
   color: var(--sf-fg-disabled);
   opacity: 0.55;
 }
 
-/* Price: undecorated, tabular, largest number in the card. */
-.offer-row {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: var(--sf-space-3);
+/* Price is the anchor of the card: the one number a shopper scans for, with
+   the unit price next to it, because two packs rarely cost the same per 100 g.
+   The hairline above it closes the identity block, so name and numbers read as
+   two zones instead of one stack. */
+.price-block {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+  padding-top: var(--sf-space-2);
+  border-top: 1px solid var(--sf-border-subtle);
 }
 
-.retailer-note {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--sf-space-1);
-  min-width: 0;
+.price-value {
+  font-family: var(--sf-font-mono);
+  font-size: var(--sf-text-2xl);
+  font-weight: 600;
+  line-height: var(--sf-leading-tight);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: var(--sf-track-tight);
+  color: var(--sf-fg-strong);
+}
+
+.price-value.is-unknown {
+  font-family: var(--sf-font-sans);
   font-size: var(--sf-text-sm);
+  font-weight: 400;
+  letter-spacing: var(--sf-track-normal);
+  color: var(--sf-fg-disabled);
+}
+
+.price-source {
+  display: flex;
+  align-items: baseline;
+  gap: var(--sf-space-2);
+  min-width: 0;
+  font-size: var(--sf-text-xs);
   color: var(--sf-fg-muted);
+}
+
+.price-retailer {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
 
-.retailer-note svg {
+.price-unit {
   flex: 0 0 auto;
-  color: var(--sf-fg-subtle);
-}
-
-.offer-row strong {
   font-family: var(--sf-font-mono);
-  font-size: var(--sf-text-lg);
-  font-weight: 600;
   font-variant-numeric: tabular-nums;
-  letter-spacing: var(--sf-track-tight);
-  color: var(--sf-fg-strong);
-  white-space: nowrap;
+  color: var(--sf-fg-subtle);
 }
 
 /* Freshness: a dot plus plain text. Never a colour-coded pill. */
@@ -1201,6 +1236,13 @@ img {
   padding: var(--sf-space-3);
 }
 
+/* Without nutrition the rail would be two hairlines around a single muted word,
+   so the empty case drops the frame and keeps the sentence. */
+.macro-row:has(.macro-empty) {
+  border-top: 0;
+  padding-top: 0;
+}
+
 .macro-row.large .macro b {
   font-size: var(--sf-text-xl);
   letter-spacing: var(--sf-track-tight);
@@ -1224,36 +1266,47 @@ img {
   padding: var(--sf-space-3) 0;
 }
 
-/* Health badges: hairline chips with tone-tinted text. No fills. */
+/* Health flags stay inline so their labels carry the meaning, not a pill shape. */
 .badge-row {
-  min-height: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sf-space-1) var(--sf-space-3);
+  min-height: 0;
 }
 
 .product-badge {
   display: inline-flex;
   align-items: center;
   gap: var(--sf-space-1);
-  padding: 2px var(--sf-space-2);
-  border: 1px solid var(--sf-border-default);
-  border-radius: var(--sf-radius-sm);
-  background: var(--sf-bg-surface);
+  padding: 0;
+  background: none;
   font-size: var(--sf-text-xs);
   color: var(--sf-fg-muted);
 }
 
+.product-badge::before {
+  content: "";
+  flex: 0 0 auto;
+  width: 5px;
+  height: 5px;
+  border-radius: var(--sf-radius-pill);
+  background: currentColor;
+}
+
 .product-badge.good {
   color: var(--sf-status-good);
-  border-color: color-mix(in oklch, var(--sf-status-good) 32%, transparent);
 }
 
 .product-badge.warn {
-  color: var(--sf-status-warn);
-  border-color: color-mix(in oklch, var(--sf-status-warn) 32%, transparent);
+  color: var(--sf-fg-muted);
+}
+
+.product-badge.warn::before {
+  background: var(--sf-status-warn);
 }
 
 .product-badge.bad {
   color: var(--sf-status-bad);
-  border-color: color-mix(in oklch, var(--sf-status-bad) 32%, transparent);
 }
 
 .product-badge.neutral {
@@ -1282,39 +1335,45 @@ img {
 }
 
 .confidence-note.likely .confidence-dot {
-  background: color-mix(in oklch, var(--sf-status-good) 55%, var(--sf-bg-surface));
+  background: var(--sf-status-good);
 }
 
 .confidence-note.unknown .confidence-dot {
-  background: var(--sf-n-300);
+  background: var(--sf-status-neutral);
 }
 
 .confidence-note.conflict .confidence-dot {
   background: var(--sf-status-bad);
 }
 
+/* Freshness and confidence share one line: two facts, one scan, no extra rows. */
+.product-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sf-space-1) var(--sf-space-3);
+  min-width: 0;
+}
+
 /* ----------------------------------------------------------------------------
    11. Skeleton + empty
    ------------------------------------------------------------------------- */
 .skeleton-card {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  gap: var(--sf-space-3);
+  padding: var(--sf-card-pad);
   pointer-events: none;
 }
 
 .skeleton {
-  background: linear-gradient(
-    90deg,
-    var(--sf-bg-inset) 0%,
-    var(--sf-bg-hover) 40%,
-    var(--sf-bg-inset) 80%
-  );
-  background-size: 200% 100%;
+  background: var(--sf-bg-inset);
   border-radius: var(--sf-radius-sm);
-  animation: sf-shimmer 1.4s ease-in-out infinite;
 }
 
 .skeleton.image {
-  width: 76px;
-  height: 76px;
+  width: 64px;
+  height: 64px;
   border-radius: var(--sf-radius-sm);
 }
 
@@ -1338,15 +1397,6 @@ img {
   height: 20px;
   width: 70%;
   margin: var(--sf-space-1) 0;
-}
-
-@keyframes sf-shimmer {
-  from {
-    background-position: 200% 0;
-  }
-  to {
-    background-position: -200% 0;
-  }
 }
 
 .empty-state {
@@ -1388,7 +1438,6 @@ img {
   display: flex;
   padding: var(--sf-space-6);
   background: var(--sf-scrim);
-  backdrop-filter: blur(2px);
   transition:
     opacity var(--sf-dur-slow) var(--sf-ease-exit),
     display var(--sf-dur-slower) allow-discrete,
@@ -1729,7 +1778,7 @@ img {
 }
 
 .freshness.stale {
-  color: var(--sf-status-warn);
+  color: var(--sf-fg-muted);
 }
 
 .freshness.unknown {
@@ -1783,7 +1832,7 @@ img {
   padding: var(--sf-space-2) var(--sf-space-2) var(--sf-space-2) var(--sf-space-5);
   background: var(--sf-bg-raised);
   border: 1px solid var(--sf-border-default);
-  border-radius: var(--sf-radius-pill);
+  border-radius: var(--sf-radius-md);
   box-shadow: var(--sf-shadow-xl);
   transform: translateX(-50%);
   max-width: calc(100vw - var(--sf-space-8));
@@ -1803,11 +1852,11 @@ img {
 }
 
 .comparison-open-button {
-  border-radius: var(--sf-radius-pill);
+  border-radius: var(--sf-radius-sm);
 }
 
 .comparison-clear-button {
-  border-radius: var(--sf-radius-pill);
+  border-radius: var(--sf-radius-sm);
   background: none;
 }
 
@@ -2057,6 +2106,13 @@ img {
     font-weight: 500;
     flex: 0 0 auto;
   }
+  .search-box {
+    height: var(--sf-touch-target);
+  }
+
+  .protein-control input {
+    height: var(--sf-touch-target);
+  }
 
   .catalog {
     padding: var(--sf-space-4) var(--sf-space-4) var(--sf-space-16);
@@ -2096,12 +2152,23 @@ img {
     width: var(--sf-touch-target);
     height: var(--sf-touch-target);
   }
+  .theme-toggle,
+  .comparison-clear-button {
+    width: var(--sf-touch-target);
+    height: var(--sf-touch-target);
+  }
 
   .search-box button,
   .active-filter button,
   .compare-checkbox {
     width: var(--sf-touch-target);
     height: var(--sf-touch-target);
+  }
+  .button-primary,
+  .comparison-open-button,
+  .stale-banner button,
+  .error-state button {
+    min-height: var(--sf-touch-target);
   }
 
   .active-filter button,
@@ -2115,7 +2182,7 @@ img {
   }
 
   .chip.compact {
-    min-height: 36px;
+    min-height: var(--sf-touch-target);
   }
 }
 
@@ -2123,9 +2190,13 @@ img {
   .product-grid {
     grid-template-columns: minmax(0, 1fr);
   }
+  .product-head {
+    grid-template-columns: 56px minmax(0, 1fr);
+    gap: var(--sf-space-3);
+  }
 
-  .product-card {
-    grid-template-columns: 64px minmax(0, 1fr);
+  .skeleton-card {
+    grid-template-columns: 56px minmax(0, 1fr);
     gap: var(--sf-space-3);
   }
 

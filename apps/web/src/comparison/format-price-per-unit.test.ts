@@ -8,7 +8,7 @@ describe("formatPricePerUnit", () => {
     expect(formatPricePerUnit({ value: 12, base: "perPiece" })).toBe("12 ₽/шт");
   });
 
-  it("uses a dash when normalization cannot produce a unit price", () => {
-    expect(formatPricePerUnit(null)).toBe("—");
+  it("uses a clear label when normalization cannot produce a unit price", () => {
+    expect(formatPricePerUnit(null)).toBe("нет данных");
   });
 });
