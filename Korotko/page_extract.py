@@ -127,7 +127,36 @@ EXTRACT_KOROTKO_JS = r"""() => {
     }
 
     const description = norm(productLd?.description) || headingBlock(/описани/i, 4000) || null;
-    const nutritionText = headingBlock(/(?:пищевая|питательная|энергетическая)\s+ценность|кбжу|белки.*жиры/i, 4000);
+    // The storefront renders nutrition as one <li> per property, with the
+    // label and the number in sibling nodes. `propertyCell` wraps both, so the
+    // value must be read from `propertyValue` or the label gets duplicated into
+    // the number. The block is collapsed on a fresh load, so textContent is
+    // used throughout — innerText is empty while it stays hidden.
+    const nutritionFacts = Array.from(
+        document.querySelectorAll('li[class*="NutritionFacts_property"], [class*="NutritionFacts_property__"]')
+    )
+        .map((row) => {
+            const label = norm(row.querySelector('[class*="propertyName"]')?.textContent);
+            const value = norm(
+                row.querySelector('[class*="propertyValue"]')?.textContent
+                || row.querySelector('[class*="propertyCell"]')?.textContent
+            );
+            return label && value ? `${label}: ${value}` : null;
+        })
+        .filter(Boolean);
+    // The basis label ("на 100 г") is a sibling of the property list, so the
+    // heading alone does not carry it. Rebuild it as a clean label instead of
+    // copying the container text, which would repeat every value and confuse
+    // the windowing in the Python parser.
+    const basisText = [...document.querySelectorAll("h1, h2, h3, h4, div, span")]
+        .map((n) => n.textContent || "")
+        .find((text) => /пищевая\s+ценность\s+на\s+100\s*г/i.test(text) && text.length < 4000);
+    const nutritionHeading = /пищевая\s+ценность\s+на\s+100\s*г/i.test(basisText || "")
+        ? "Пищевая ценность на 100 г"
+        : norm(headingBlock(/(?:пищевая|питательная|энергетическая)\s+ценность|кбжу/i, 120));
+    const nutritionText = nutritionFacts.length
+        ? [nutritionHeading, ...nutritionFacts].filter(Boolean).join(". ")
+        : norm(headingBlock(/(?:пищевая|питательная|энергетическая)\s+ценность|кбжу|белки.*жиры/i, 4000));
     const nutritionPairs = Object.entries(generalInfo)
         .filter(([label]) => /бел|жир|углев|калор|энергет|пищевая|питательная|кбжу/i.test(label))
         .map(([label, value]) => `${label}: ${value}`)

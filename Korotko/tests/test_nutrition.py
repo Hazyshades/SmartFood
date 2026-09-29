@@ -133,3 +133,48 @@ class NutritionExtractionTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class NutritionFactsListTests(unittest.TestCase):
+    """The storefront renders nutrition as li.NutritionFacts_property rows.
+
+    The browser script rebuilds that block as "Пищевая ценность на 100 г. Белки: 3.0 г. …"
+    before handing it over. These tests pin that hand-off, because the block
+    itself is in the DOM but hidden and the Python parser only accepts a text
+    that names its own basis.
+    """
+
+    def test_parses_the_basis_and_pairs_emitted_for_the_nutrition_facts_list(self) -> None:
+        nutrition = extract_nutrition(
+            None,
+            None,
+            "Пищевая ценность на 100 г. Белки: 3.0 г. Жиры: 2.5 г. "
+            "Углеводы: 4.7 г. Калорийность: 53.0 ккал",
+        )
+        self.assertEqual(nutrition["basis_g"], 100)
+        self.assertEqual(nutrition["protein_g"], 3.0)
+        self.assertEqual(nutrition["fat_g"], 2.5)
+        self.assertEqual(nutrition["carb_g"], 4.7)
+        self.assertEqual(nutrition["kcal_per_100g"], 53.0)
+        self.assertEqual(nutrition["confidence"], "confirmed")
+
+    def test_rejects_the_block_when_the_basis_is_missing(self) -> None:
+        """The exact failure this fixes: values present, basis absent, all lost."""
+        nutrition = extract_nutrition(
+            None,
+            None,
+            "Пищевая ценность. Белки: 3.0 г. Жиры: 2.5 г. "
+            "Углеводы: 4.7 г. Калорийность: 53.0 ккал",
+        )
+        self.assertIsNone(nutrition["protein_g"])
+        self.assertEqual(nutrition["confidence"], "unknown")
+
+    def test_keeps_partial_values_instead_of_inventing_them(self) -> None:
+        nutrition = extract_nutrition(
+            None,
+            None,
+            "Пищевая ценность на 100 г. Белки: 20.0 г. Жиры: 1.0 г. Калорийность: 90.0 ккал",
+        )
+        self.assertEqual(nutrition["protein_g"], 20.0)
+        self.assertIsNone(nutrition["carb_g"])
+        self.assertNotEqual(nutrition["confidence"], "confirmed")
