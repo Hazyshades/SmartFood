@@ -127,33 +127,60 @@ EXTRACT_KOROTKO_JS = r"""() => {
     }
 
     const description = norm(productLd?.description) || headingBlock(/описани/i, 4000) || null;
-    // The storefront renders nutrition as one <li> per property, with the
-    // label and the number in sibling nodes. `propertyCell` wraps both, so the
-    // value must be read from `propertyValue` or the label gets duplicated into
-    // the number. The block is collapsed on a fresh load, so textContent is
-    // used throughout — innerText is empty while it stays hidden.
-    const nutritionFacts = Array.from(
-        document.querySelectorAll('li[class*="NutritionFacts_property"], [class*="NutritionFacts_property__"]')
-    )
+    // Nutrition is rendered as one row per property, but the two storefronts
+    // disagree on markup: kuper.ru uses li.NutritionFacts_propertyName__* with
+    // the "на 100 г" heading, web.kuper.ru uses nutrition-facts__propertyName-*
+    // with a bare "На 100 г" title. Both are found by anchoring on the label
+    // node and walking up to its row, which avoids matching the nested cell
+    // and value nodes that share the same class prefix. The block is collapsed
+    // on a fresh load, so textContent is used — innerText is empty while hidden.
+    // The row must be matched explicitly: a bare `[class*="property"]` closest()
+    // lands on propertyCell, which wraps both the number and the label.
+    const NUTRITION_ROW = '[class*="property"]:not([class*="propertyCell"]):not([class*="propertyName"]):not([class*="propertyValue"]):not([class*="propertyList"]):not([class*="propertyRoot"]):not([class*="propertyTitle"])';
+    const nutritionRows = Array.from(document.querySelectorAll('[class*="propertyName"]'))
+        .map((nameNode) => nameNode.closest(NUTRITION_ROW))
+        .filter(Boolean);
+    const nutritionFacts = nutritionRows
         .map((row) => {
             const label = norm(row.querySelector('[class*="propertyName"]')?.textContent);
-            const value = norm(
-                row.querySelector('[class*="propertyValue"]')?.textContent
-                || row.querySelector('[class*="propertyCell"]')?.textContent
-            );
-            return label && value ? `${label}: ${value}` : null;
+            if (!label) {
+                return null;
+            }
+            const dedicated = norm(row.querySelector('[class*="propertyValue"]')?.textContent);
+            const cell = norm(row.querySelector('[class*="propertyCell"]')?.textContent) || "";
+            // On web.kuper.ru the cell holds "0.8Белки" — number, then the label
+            // again, and no unit at all. Take the leading number and restore the
+            // unit the parser requires, since the block title fixes the basis
+            // and these four fields are grams and kilocalories.
+            const leading = cell.match(/^([\d]+(?:[.,]\d+)?)/);
+            const value = dedicated || (leading ? leading[1] : null);
+            if (!value) {
+                return null;
+            }
+            const unit = dedicated ? "" : (/калор|ккал/i.test(label) ? " ккал" : " г");
+            return `${label}: ${value}${unit}`;
         })
         .filter(Boolean);
-    // The basis label ("на 100 г") is a sibling of the property list, so the
-    // heading alone does not carry it. Rebuild it as a clean label instead of
-    // copying the container text, which would repeat every value and confuse
-    // the windowing in the Python parser.
-    const basisText = [...document.querySelectorAll("h1, h2, h3, h4, div, span")]
+
+    // The basis is a heading on one surface and a bare title on the other, and
+    // _parse_text_block discards a basis-less block outright, so it is rebuilt
+    // as a clean label rather than copied from the container text.
+    // The basis is a heading on one surface and a bare title on the other, and
+    // it only renders reliably inside the block root, so the whole block is
+    // scanned rather than one class that may or may not be present.
+    const nutritionBlockText = norm(
+        document.querySelector('[class*="nutrition-facts__root"], [class*="NutritionFacts_root"]')?.textContent
+        || document.querySelector('[class*="nutrition-facts__title"], [class*="NutritionFacts_title"]')?.textContent
+    );
+    const basisPhrase = [...document.querySelectorAll("h1, h2, h3, h4, div, span")]
         .map((n) => n.textContent || "")
         .find((text) => /пищевая\s+ценность\s+на\s+100\s*г/i.test(text) && text.length < 4000);
-    const nutritionHeading = /пищевая\s+ценность\s+на\s+100\s*г/i.test(basisText || "")
+    const basisMatch = (nutritionBlockText || "").match(/на\s*100\s*(?:г|гр)\b/i);
+    const nutritionHeading = /пищевая\s+ценность\s+на\s+100\s*г/i.test(basisPhrase || "")
         ? "Пищевая ценность на 100 г"
-        : norm(headingBlock(/(?:пищевая|питательная|энергетическая)\s+ценность|кбжу/i, 120));
+        : basisMatch
+            ? `Пищевая ценность ${basisMatch[0]}`
+            : norm(headingBlock(/(?:пищевая|питательная|энергетическая)\s+ценность|кбжу/i, 120));
     const nutritionText = nutritionFacts.length
         ? [nutritionHeading, ...nutritionFacts].filter(Boolean).join(". ")
         : norm(headingBlock(/(?:пищевая|питательная|энергетическая)\s+ценность|кбжу|белки.*жиры/i, 4000));
