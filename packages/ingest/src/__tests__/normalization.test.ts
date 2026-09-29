@@ -102,6 +102,42 @@ describe("nutrition normalization", () => {
     expect(nutrition.confidence).toBe("likely");
   });
 
+  it("drops an energy value that contradicts its own macros", () => {
+    // The checked-in 5ka export carries this shape across unrelated products:
+    // protein/carbs/energy frozen at 0.5 / 0.8 / 650 while only fat varies.
+    const nutrition = nutritionFrom5kaNutrients([
+      { value: "0.5", text: "белки" },
+      { value: "3.2", text: "жиры" },
+      { value: "0.8", text: "углеводы" },
+      { value: "650", text: "ккал" },
+    ]);
+    expect(nutrition.proteinPer100g).toBe(0.5);
+    expect(nutrition.fatPer100g).toBe(3.2);
+    expect(nutrition.kcalPer100g).toBeNull();
+    expect(nutrition.confidence).toBe("conflict");
+  });
+
+  it("keeps an energy value that agrees with its macros", () => {
+    const nutrition = nutritionFrom5kaNutrients([
+      { value: "0.5", text: "белки" },
+      { value: "72.5", text: "жиры" },
+      { value: "0.8", text: "углеводы" },
+      { value: "650", text: "ккал" },
+    ]);
+    expect(nutrition.kcalPer100g).toBe(650);
+    expect(nutrition.confidence).toBe("confirmed");
+  });
+
+  it("does not cross-check energy when any macro is missing", () => {
+    const nutrition = nutritionFrom5kaNutrients([
+      { value: "0.5", text: "белки" },
+      { value: "72.5", text: "жиры" },
+      { value: "650", text: "ккал" },
+    ]);
+    expect(nutrition.kcalPer100g).toBe(650);
+    expect(nutrition.confidence).toBe("likely");
+  });
+
   it("rejects out-of-range macros from the structured source instead of confirming them", () => {
     const nutrients = (protein: string, kcal: string) => [
       { value: protein, text: "белки" },

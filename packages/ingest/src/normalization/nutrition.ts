@@ -11,6 +11,20 @@ import { normalizeForSearch, parseDecimal } from "./text.js";
 /** Per-100g macros cannot exceed 100 g; energy is capped well above any real product. */
 const MACRO_MAX = 100;
 const KCAL_MAX = 1200;
+
+/**
+ * Atwater factors: 4 kcal per gram of protein and carbohydrate, 9 per gram of
+ * fat. Real packaged food deviates from this — fibre, polyols and rounding all
+ * move the number — so the check is a plausibility band, not an equality.
+ */
+const ATWATER_PROTEIN = 4;
+const ATWATER_FAT = 9;
+const ATWATER_CARB = 4;
+/** Relative band a real product may sit outside. */
+const ATWATER_TOLERANCE = 0.35;
+/** Below this the estimate is too small to judge, so only a wide miss trips it. */
+const ATWATER_FLOOR = 15;
+const ATWATER_ABSOLUTE_TOLERANCE = 25;
 const emptyNutrition = (source: string): NormalizedNutritionInput => ({
   proteinPer100g: null,
   fatPer100g: null,
@@ -42,9 +56,28 @@ export function nutritionFrom5kaNutrients(nutrients: unknown, source = "5ka.nutr
       result.kcalPer100g = readBoundedValue(raw, KCAL_MAX);
     }
   }
+  if (energyContradictsMacros(result)) {
+    // The record disagrees with itself, and nothing in it says which field is
+    // wrong. Drop the energy figure rather than print a number we know is
+    // wrong, and let the UI surface the contradiction it already has a state for.
+    result.kcalPer100g = null;
+    result.confidence = "conflict";
+    return result;
+  }
 
   result.confidence = resolveStructuredNutritionConfidence(result);
   return result;
+}
+
+function energyContradictsMacros(nutrition: NormalizedNutritionInput): boolean {
+  const { proteinPer100g, fatPer100g, carbsPer100g, kcalPer100g } = nutrition;
+  if (kcalPer100g === null || proteinPer100g === null || fatPer100g === null || carbsPer100g === null) {
+    return false;
+  }
+  const estimated =
+    proteinPer100g * ATWATER_PROTEIN + fatPer100g * ATWATER_FAT + carbsPer100g * ATWATER_CARB;
+  const tolerance = Math.max(estimated * ATWATER_TOLERANCE, ATWATER_ABSOLUTE_TOLERANCE);
+  return estimated >= ATWATER_FLOOR && Math.abs(kcalPer100g - estimated) > tolerance;
 }
 
 export function nutritionFromRussianText(text: string | null | undefined, source = "text"): NormalizedNutritionInput {
