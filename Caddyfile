@@ -1,0 +1,24 @@
+# Reverse proxy for the SmartFood catalogue API.
+#
+#   docker compose --env-file .env.production -f docker-compose.prod.yml up -d caddy
+#
+
+{$API_HOST} {
+	encode zstd gzip
+
+	# The API is the only upstream; it never terminates TLS itself.
+	reverse_proxy api:3000
+
+	# Catalogue responses are read-only reference data. Caches must not hold a
+	# response longer than the freshness window the UI already renders.
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		X-Content-Type-Options "nosniff"
+		-Server
+	}
+
+	log {
+		output stdout
+		format console
+	}
+}

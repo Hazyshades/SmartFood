@@ -3,6 +3,7 @@ dist/
 .expo/
 .env
 .env.local
+.env.production
 coverage/
 test-results/
 .local/

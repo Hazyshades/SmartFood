@@ -1,0 +1,120 @@
+# Production stack for the VPS. Separate from docker-compose.yml, which stays
+# the local-development Postgres.
+#
+#   docker compose -f docker-compose.prod.yml up -d --build
+#   docker compose -f docker-compose.prod.yml run --rm migrate
+#
+# Postgres deliberately publishes NO host port. It is reachable only on the
+# internal network, so the catalogue database is not exposed to the internet.
+# Put TLS in front of the API rather than opening 5432.
+
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: smartfood-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-smartfood}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD is required}
+      POSTGRES_DB: ${POSTGRES_DB:-smartfood}
+    volumes:
+      - smartfood-postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-smartfood} -d ${POSTGRES_DB:-smartfood}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+    # No `ports:` on purpose — see the note above.
+    networks:
+      - smartfood
+
+  # One-shot: applies migrations, then seeds reference data and ingests the
+  # catalogue. Kept as its own service so it never races the API on boot, and so
+  # a failed migration stops the deploy instead of starting a server against an
+  # old schema.
+  #
+  # The seed also runs the catalogue ingest, and the adapters read
+  # `pyaterochka/out` and `Korotko/out` relative to the repository root. Those
+  # exports are excluded from the image (~375 MB), so they are bind-mounted
+  # read-only for this service only. The API serves from the database and never
+  # needs them.
+  migrate:
+    build:
+      context: .
+      dockerfile: apps/api/Dockerfile
+    container_name: smartfood-migrate
+    restart: "no"
+    env_file: .env.production
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-smartfood}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-smartfood}?schema=public
+    command: ["sh", "-c", "npx prisma migrate deploy && npx prisma db seed"]
+    volumes:
+      - ./pyaterochka:/app/pyaterochka:ro
+      - ./Korotko:/app/Korotko:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - smartfood
+
+  api:
+    build:
+      context: .
+      dockerfile: apps/api/Dockerfile
+    container_name: smartfood-api
+    restart: unless-stopped
+    env_file: .env.production
+    environment:
+      NODE_ENV: production
+      PORT: "3000"
+      DATABASE_URL: postgresql://${POSTGRES_USER:-smartfood}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-smartfood}?schema=public
+    ports:
+      - "127.0.0.1:${API_PORT:-3000}:3000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - fetch('http://127.0.0.1:3000/v1/cities').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+    networks:
+      - smartfood
+
+  # TLS terminator. The API stays bound to loopback; this is the only service
+  # that faces the internet, and Caddy renews the certificate on its own.
+  # The hostname must already resolve to this host — sslip.io does that without
+  # a DNS zone, and ACME HTTP-01 validation works because ports 80/443 are open.
+  caddy:
+    image: caddy:2-alpine
+    container_name: smartfood-caddy
+    restart: unless-stopped
+    environment:
+      API_HOST: ${API_HOST:?API_HOST is required, e.g. api.1-2-3-4.sslip.io}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    ports:
+      - "80:80"
+      - "443:443"
+    depends_on:
+      api:
+        condition: service_healthy
+    networks:
+      - smartfood
+
+volumes:
+  smartfood-postgres:
+  caddy-data:
+  caddy-config:
+
+networks:
+  smartfood:
+    driver: bridge
