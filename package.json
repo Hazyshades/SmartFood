@@ -19,6 +19,7 @@
     "dev:api": "npm --workspace @smartfood/api run start:dev",
     "dev:mobile": "npm --workspace @smartfood/mobile run start",
     "dev:web": "npm --workspace @smartfood/web run dev",
+    "dev:api:local": "tsx scripts/dev-catalog-api.mts",
     "db:generate": "npm --workspace @smartfood/api run prisma:generate",
     "db:migrate": "npm --workspace @smartfood/api run prisma:migrate",
     "db:migrate:dev": "npm --workspace @smartfood/api run prisma:migrate:dev",

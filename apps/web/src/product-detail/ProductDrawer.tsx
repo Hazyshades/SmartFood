@@ -1,32 +1,50 @@
 import { Info, X } from "lucide-react";
 import type { ProductDetailDto } from "@smartfood/shared";
-import { NutritionSummary, confidenceText, formatOfferFreshness, formatPrice } from "../shared-ui/index.js";
+import { NutritionSummary, ProductImage, confidenceText, formatOfferFreshness, formatPrice, useDialog } from "../shared-ui/index.js";
 import { useAnalytics } from "../analytics/index.js";
 
 export function ProductDrawer({ product, onClose }: { product: ProductDetailDto; onClose: () => void }) {
   const { track } = useAnalytics();
+  const { panelRef, state, requestClose } = useDialog<HTMLElement>(onClose);
+
   return (
-    <div className="drawer-backdrop" role="presentation">
-      <aside className="drawer" data-testid="product-detail" role="dialog" aria-modal="true" aria-label={product.name}>
+    <div
+      className="drawer-backdrop"
+      data-state={state}
+      role="presentation"
+      onClick={(event) => {
+        if (event.target === event.currentTarget) requestClose();
+      }}
+    >
+      <aside
+        className="drawer"
+        ref={panelRef}
+        data-testid="product-detail"
+        role="dialog"
+        aria-modal="true"
+        aria-label={product.name}
+      >
         <div className="drawer-header">
           <div>
             <h2>{product.name}</h2>
             <p>{[product.brand, product.packageText].filter(Boolean).join(" · ") || "Карточка продукта"}</p>
           </div>
-          <button className="icon-button" type="button" onClick={onClose} aria-label="Закрыть">
+          <button className="icon-button" type="button" onClick={requestClose} aria-label="Закрыть">
             <X size={20} />
           </button>
         </div>
 
         <div className="drawer-hero">
           <div className="drawer-image">
-            {product.imageUrl ? <img src={product.imageUrl} alt="" /> : <span>SF</span>}
+            <ProductImage src={product.imageUrl} alt="" />
           </div>
           <div className="drawer-offer-card">
-            <span>Лучшая цена</span>
+            <span className="eyebrow">Лучшая цена</span>
             <strong>{formatPrice(product.bestOffer)}</strong>
             <p>{product.bestOffer?.retailerName ?? "Сеть неизвестна"}</p>
-            <p className={`freshness ${product.bestOffer?.freshness ?? "unknown"}`}>{formatOfferFreshness(product.bestOffer)}</p>
+            <p className={`freshness ${product.bestOffer?.freshness ?? "unknown"}`}>
+              {formatOfferFreshness(product.bestOffer)}
+            </p>
           </div>
         </div>
 
@@ -51,7 +69,8 @@ export function ProductDrawer({ product, onClose }: { product: ProductDetailDto;
                   <p>{flag.reason}</p>
                 </div>
                 <span className={`confidence ${flag.confidence}`}>
-                  {flag.value === true ? "есть" : flag.value === false ? "нет" : "?"} · {confidenceText[flag.confidence]}
+                  {flag.value === true ? "есть" : flag.value === false ? "нет" : "?"} ·{" "}
+                  {confidenceText[flag.confidence]}
                 </span>
               </div>
             ))}
@@ -68,7 +87,12 @@ export function ProductDrawer({ product, onClose }: { product: ProductDetailDto;
                 <p>{offer.availability}</p>
                 <p className={`freshness ${offer.freshness}`}>{formatOfferFreshness(offer)}</p>
                 {offer.sourceUrl ? (
-                  <a href={offer.sourceUrl} target="_blank" rel="noreferrer" onClick={() => track("store_link_clicked", { retailerCode: offer.retailerCode })}>
+                  <a
+                    href={offer.sourceUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    onClick={() => track("store_link_clicked", { retailerCode: offer.retailerCode })}
+                  >
                     Открыть у продавца
                   </a>
                 ) : null}

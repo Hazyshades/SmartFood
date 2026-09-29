@@ -1,8 +1,8 @@
-import { AlertCircle, ChevronRight, CircleHelp, ShieldCheck, ShoppingBag } from "lucide-react";
+import { Check, ChevronRight, Plus, ShoppingBag } from "lucide-react";
 import { COMPARISON_MAX_ITEMS, DEFAULT_OFFER_FRESHNESS_MAX_AGE_HOURS, resolveOfferFreshness } from "@smartfood/shared";
 import type { ProductCardDto } from "@smartfood/shared";
 import { isComparisonToggleKey, useComparisonSelection } from "../comparison/index.js";
-import { NutritionSummary, buildProductBadges, formatObservedAt, formatPrice, freshnessText, summarizeConfidence } from "../shared-ui/index.js";
+import { NutritionSummary, ProductImage, buildProductBadges, formatObservedAt, formatPrice, freshnessText, summarizeConfidence } from "../shared-ui/index.js";
 export function ProductCard({ product, onOpen }: { product: ProductCardDto; onOpen: () => void }) {
   const { selection, toggle, isSelected } = useComparisonSelection();
   const badges = buildProductBadges(product);
@@ -28,7 +28,7 @@ export function ProductCard({ product, onOpen }: { product: ProductCardDto; onOp
       }}
     >
       <div className="product-image">
-        {product.imageUrl ? <img src={product.imageUrl} alt="" /> : <span>SF</span>}
+        <ProductImage src={product.imageUrl} alt="" />
       </div>
 
       <div className="product-main">
@@ -58,20 +58,20 @@ export function ProductCard({ product, onOpen }: { product: ProductCardDto; onOp
                 }
               }}
             >
-              <span aria-hidden="true">{selected ? "✓" : "+"}</span>
+              {selected ? <Check size={16} aria-hidden="true" /> : <Plus size={16} aria-hidden="true" />}
             </span>
             <ChevronRight className="card-arrow" size={18} />
           </div>
         </div>
 
         <div className="offer-row">
-          <span className="retailer-pill">
+          <span className="retailer-note">
             <ShoppingBag size={14} />
             {product.bestOffer?.retailerName ?? "Сеть неизвестна"}
           </span>
           <strong>{formatPrice(product.bestOffer)}</strong>
         </div>
-        <span className={`freshness-pill ${freshness}`} title={formatObservedAt(product.bestOffer?.observedAt)}>
+        <span className={`freshness-note ${freshness}`} title={formatObservedAt(product.bestOffer?.observedAt)}>
           {freshnessText[freshness]}
         </span>
 
@@ -81,10 +81,10 @@ export function ProductCard({ product, onOpen }: { product: ProductCardDto; onOp
           {badges.length ? badges.map((badge) => <span key={badge.label} className={`product-badge ${badge.tone}`} title={badge.title}>{badge.label}</span>) : null}
         </div>
 
-        <div className={`confidence-note ${confidence.state}`}>
-          {confidence.state === "unknown" ? <CircleHelp size={15} /> : confidence.state === "conflict" ? <AlertCircle size={15} /> : <ShieldCheck size={15} />}
+        <p className={`confidence-note ${confidence.state}`}>
+          <span className="confidence-dot" aria-hidden="true" />
           <span>{confidence.label}</span>
-        </div>
+        </p>
       </div>
     </article>
   );

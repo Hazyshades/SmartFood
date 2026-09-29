@@ -207,16 +207,35 @@ function CatalogueApp({ embedded }: { embedded: boolean }) {
   }, [canOpen, comparisonOpen, selection.length, track]);
 
   return (
-    <main className={`app-shell ${embedded ? "embedded-app" : ""}`}>
+    <>
+      <a className="skip-link" href="#catalog">
+        Перейти к каталогу
+      </a>
+      <main className={`app-shell ${embedded ? "embedded-app" : ""}`}>
       <aside className="sidebar">
         <FilterPanel {...panelProps} showBrand showSearch />
       </aside>
 
       <header className="mobile-header">
         <div className="mobile-title-row">
-          <div>
-            <h1>SmartFood</h1>
-            <p>{total.toLocaleString("ru-RU")} продуктов</p>
+          <div className="brand-lockup">
+            <span className="brand-mark" aria-hidden="true">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.7"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              >
+                <path d="M12 3.2c3.5 2.8 5.7 5.6 5.7 8.3a5.7 5.7 0 0 1-11.4 0c0-2.7 2.2-5.5 5.7-8.3Z" />
+                <path d="M12 17.4V20.8" />
+              </svg>
+            </span>
+            <div>
+              <h1>SmartFood</h1>
+              <p>{total.toLocaleString("ru-RU")} продуктов</p>
+            </div>
           </div>
         </div>
         <label className="search-box">
@@ -238,11 +257,13 @@ function CatalogueApp({ embedded }: { embedded: boolean }) {
         <ActiveFilters filters={activeFilters} />
       </header>
 
-      <section className="catalog">
+      <section className="catalog" id="catalog">
         <div className="catalog-toolbar">
           <div>
             <h2>Каталог продуктов</h2>
-            <p>{loading ? "Обновляю результаты" : `${total.toLocaleString("ru-RU")} товаров в выдаче`}</p>
+            <p aria-live="polite">
+              {loading ? "Обновляю результаты" : `${total.toLocaleString("ru-RU")} товаров в выдаче`}
+            </p>
           </div>
           <div className="sort-row" aria-label="Сортировка">
             <ArrowDownUp size={18} />
@@ -250,9 +271,9 @@ function CatalogueApp({ embedded }: { embedded: boolean }) {
               <Chip key={option} label={sortLabel(option)} selected={sort === option} onClick={() => setSort(option)} compact />
             ))}
           </div>
-          {staleVisible ? <StaleBanner onRefresh={loadProducts} /> : null}
         </div>
 
+        {staleVisible ? <StaleBanner onRefresh={loadProducts} /> : null}
         <div className="desktop-active-filters">
           <ActiveFilters filters={activeFilters} />
         </div>
@@ -295,6 +316,7 @@ function CatalogueApp({ embedded }: { embedded: boolean }) {
           onOpenProduct={(productId) => openDetail(productId, "compare")}
         />
       ) : null}
-    </main>
+      </main>
+    </>
   );
 }

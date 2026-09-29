@@ -1,0 +1,39 @@
+# Build context for the API image. The tracked tree carries ~375 MB of scraped
+# retailer exports (kuper/ 349 MB, Korotko/out 26 MB) plus build output and
+# node_modules; none of it may enter the image or the build cache.
+
+node_modules
+**/node_modules
+dist
+**/dist
+.git
+.gitignore
+.github
+
+# Scraped retailer exports — read by the ingest pipeline, never by the API.
+kuper/
+Korotko/
+pyaterochka/
+out/
+smartfood_paths.py
+requirements.txt
+docker-compose*.yml
+
+# Not part of the API image.
+# The workspace manifests must survive: the image installs with
+# `npm ci --workspace`, which resolves the whole workspace graph and therefore
+# needs every apps/*/package.json present. Only the Expo source tree is large.
+apps/mobile/*
+!apps/mobile/package.json
+apps/web/dist
+scripts/
+docs/
+openspec/
+.ui-craft/
+profiles/
+.local/
+test-results/
+logs/
+**/*.log
+**/.env
+**/.env.*

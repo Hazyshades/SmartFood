@@ -5,7 +5,7 @@ export function ActiveFilters({ filters }: { filters: ActiveFilter[] }) {
   if (!filters.length) {
     return (
       <div className="active-filters">
-        <span className="active-filter muted">Без активных фильтров</span>
+        <span className="active-filter muted">Фильтры не заданы</span>
       </div>
     );
   }
