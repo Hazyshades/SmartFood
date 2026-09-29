@@ -27,9 +27,24 @@ export function FilterPanel({
     <div className="filter-panel">
       {showBrand ? (
         <div className="brand-row">
-          <div>
-            <h1>SmartFood</h1>
-            <p>{total.toLocaleString("ru-RU")} продуктов</p>
+          <div className="brand-lockup">
+            <span className="brand-mark" aria-hidden="true">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.7"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              >
+                <path d="M12 3.2c3.5 2.8 5.7 5.6 5.7 8.3a5.7 5.7 0 0 1-11.4 0c0-2.7 2.2-5.5 5.7-8.3Z" />
+                <path d="M12 17.4V20.8" />
+              </svg>
+            </span>
+            <div>
+              <h1>SmartFood</h1>
+              <p>{total.toLocaleString("ru-RU")} продуктов</p>
+            </div>
           </div>
         </div>
       ) : null}
@@ -37,7 +52,12 @@ export function FilterPanel({
       {showSearch ? (
         <label className="search-box">
           <Search size={18} />
-          <input value={q} onChange={(event) => setQ(event.target.value)} placeholder="Название, бренд, состав" />
+          <input
+            aria-label="Поиск по каталогу"
+            value={q}
+            onChange={(event) => setQ(event.target.value)}
+            placeholder="Название, бренд, состав"
+          />
           {q ? (
             <button type="button" onClick={() => setQ("")} aria-label="Очистить поиск">
               <X size={16} />
@@ -72,7 +92,12 @@ export function FilterPanel({
         <div className="chip-grid">
           <Chip label="Все" selected={!selectedPreset} onClick={() => setSelectedPreset("")} />
           {filters.presets.map((preset) => (
-            <Chip key={preset.slug} label={preset.name} selected={selectedPreset === preset.slug} onClick={() => setSelectedPreset(preset.slug)} />
+            <Chip
+              key={preset.slug}
+              label={preset.name}
+              selected={selectedPreset === preset.slug}
+              onClick={() => setSelectedPreset(preset.slug)}
+            />
           ))}
         </div>
       </ControlBlock>
@@ -94,10 +119,18 @@ export function FilterPanel({
 
       <div className="protein-control">
         <div>
-          <span>Белок от</span>
+          <span className="eyebrow">Белок от</span>
           <strong>{minProtein} г</strong>
         </div>
-        <input type="range" min="0" max="60" step="5" value={minProtein} onChange={(event) => setMinProtein(Number(event.target.value))} />
+        <input
+          type="range"
+          aria-label="Минимальное количество белка на 100 грамм"
+          min="0"
+          max="60"
+          step="5"
+          value={minProtein}
+          onChange={(event) => setMinProtein(Number(event.target.value))}
+        />
       </div>
     </div>
   );

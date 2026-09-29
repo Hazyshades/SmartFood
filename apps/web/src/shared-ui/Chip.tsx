@@ -12,7 +12,13 @@ export function Chip({
   onClick: () => void;
 }) {
   return (
-    <button type="button" className={`chip ${selected ? "selected" : ""} ${compact ? "compact" : ""}`} disabled={disabled} onClick={onClick}>
+    <button
+      type="button"
+      className={`chip ${selected ? "selected" : ""} ${compact ? "compact" : ""}`}
+      aria-pressed={selected}
+      disabled={disabled}
+      onClick={onClick}
+    >
       {label}
     </button>
   );

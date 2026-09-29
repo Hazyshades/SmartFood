@@ -1,7 +1,14 @@
 import { X } from "lucide-react";
 import { resolveOfferFreshness, DEFAULT_OFFER_FRESHNESS_MAX_AGE_HOURS } from "@smartfood/shared";
 import type { ComparisonProduct, ComparisonRow } from "@smartfood/shared";
-import { Macro, confidenceText, formatPrice, freshnessText } from "../shared-ui/index.js";
+import {
+  Macro,
+  confidenceText,
+  formatPrice,
+  formatProductsInComparison,
+  freshnessText,
+  useDialog,
+} from "../shared-ui/index.js";
 import { useAnalytics } from "../analytics/index.js";
 import { buildComparisonRows } from "./comparison-rows.js";
 import { formatPricePerUnit } from "./format-price-per-unit.js";
@@ -43,23 +50,40 @@ export function ComparisonDrawer({
   onOpenProduct: (productId: string) => void;
 }) {
   const { track } = useAnalytics();
+  const { panelRef, state, requestClose } = useDialog<HTMLElement>(onClose);
   const rows = buildComparisonRows(products);
 
   return (
-    <div className="drawer-backdrop comparison-backdrop" role="presentation">
-      <aside className="drawer comparison-drawer" role="dialog" aria-modal="true" aria-label="Сравнение товаров">
-        <div className="drawer-header">
+    <div
+      className="drawer-backdrop comparison-backdrop"
+      data-state={state}
+      role="presentation"
+      onClick={(event) => {
+        if (event.target === event.currentTarget) requestClose();
+      }}
+    >
+      <aside
+        className="comparison-drawer"
+        ref={panelRef}
+        role="dialog"
+        aria-modal="true"
+        aria-label="Сравнение товаров"
+      >
+        <div className="comparison-header">
           <div>
             <h2>Сравнение товаров</h2>
-            <p>{rows.length} товара рядом, чтобы выбрать осознанно</p>
+            <p>{formatProductsInComparison(rows.length)}</p>
           </div>
-          <button className="icon-button" type="button" onClick={onClose} aria-label="Закрыть сравнение">
+          <button className="icon-button" type="button" onClick={requestClose} aria-label="Закрыть сравнение">
             <X size={20} />
           </button>
         </div>
 
         <div className="comparison-table-scroll">
           <table className="comparison-table">
+            <caption className="sr-only">
+              Сравнение цены, состава, БЖУ и достоверности выбранных товаров
+            </caption>
             <thead>
               <tr>
                 <th scope="col">Параметр</th>
@@ -84,8 +108,8 @@ export function ComparisonDrawer({
                   return (
                     <td key={row.id}>
                       <strong>{offer?.retailerName ?? "Сеть неизвестна"}</strong>
-                      <p>{formatPrice(offer)}</p>
-                      <span className={`freshness-pill ${freshness}`} title={offer?.observedAt}>
+                      <p className="tabular">{formatPrice(offer)}</p>
+                      <span className={`freshness-note ${freshness}`} title={offer?.observedAt}>
                         {freshnessText[freshness]}
                       </span>
                       {offer?.sourceUrl ? (
@@ -107,7 +131,7 @@ export function ComparisonDrawer({
                 <th scope="row">Цена за единицу</th>
                 {rows.map((row) => (
                   <td key={row.id}>
-                    <strong>{formatPricePerUnit(row.pricePerUnit)}</strong>
+                    <strong className="tabular">{formatPricePerUnit(row.pricePerUnit)}</strong>
                   </td>
                 ))}
               </tr>
