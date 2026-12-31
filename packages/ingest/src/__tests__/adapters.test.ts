@@ -71,7 +71,7 @@ describe("retailer adapters", () => {
     expect(catalog.some((item) => item.sourceProductId === "291768")).toBe(true);
   }, 30000);
 
-  it("accepts nutrition only from a v2 per-100g payload with provenance", () => {
+  it.each(["2.1", "2.2"])("imports complete per-100g nutrition with provenance from Korotko %s", (version) => {
     const adapter = new KuperKorotkoAdapter(resolve(repoRoot, "Korotko", "out"));
     const raw = adapter.mapToRawSnapshot(
       {
@@ -79,7 +79,7 @@ describe("retailer adapters", () => {
         product_url: "https://kuper.ru/products/123-test",
         name: "Тестовый продукт",
         composition: "Молоко, закваска.",
-        source: { extractor_version: "2.1" },
+        source: { extractor_version: version },
         nutrition: {
           basis_g: 100,
           confidence: "confirmed",
@@ -102,6 +102,27 @@ describe("retailer adapters", () => {
     expect(product.nutrition.confidence).toBe("confirmed");
   });
 
+  it("keeps partial 2.2 nutrition without inferring carbs or using the cheese fat percentage", () => {
+    const adapter = new KuperKorotkoAdapter("");
+    const raw = adapter.mapToRawSnapshot({
+      external_id: "332512",
+      name: "Умалат Сулугуни 45% 200 г",
+      source: { extractor_version: "2.2" },
+      general_info: { Жирность: "45 %" },
+      nutrition: {
+        basis_g: 100, confidence: "likely", protein_g: 21.9, fat_g: 21.2, carb_g: null, kcal_per_100g: 279,
+        fields: {
+          protein_g: { value: 21.9, source: "nutrition_text", raw_label: "Белки", raw_text: "21.9 г", confidence: "confirmed" },
+          fat_g: { value: 21.2, source: "nutrition_text", raw_label: "Жиры", raw_text: "21.2 г", confidence: "confirmed" },
+          kcal_per_100g: { value: 279, source: "nutrition_text", raw_label: "Калорийность", raw_text: "279 ккал", confidence: "confirmed" },
+        },
+      },
+    }, city);
+    expect(adapter.extractNormalizedFields(raw).nutrition).toMatchObject({
+      proteinPer100g: 21.9, fatPer100g: 21.2, carbsPer100g: null, kcalPer100g: 279, confidence: "likely",
+    });
+  });
+
   it("does not treat missing v2 provenance as nutrition", () => {
     const adapter = new KuperKorotkoAdapter(resolve(repoRoot, "Korotko", "out"));
     const raw = adapter.mapToRawSnapshot(
@@ -109,7 +130,7 @@ describe("retailer adapters", () => {
         external_id: "124",
         product_url: "https://kuper.ru/products/124-test",
         name: "Тестовый продукт",
-        source: { extractor_version: "2.0" },
+        source: { extractor_version: "2.2" },
         nutrition: { basis_g: 100, confidence: "confirmed", fat_g: 26 },
       },
       city,
