@@ -313,7 +313,7 @@ function isTrustedNutrition(
 ): nutrition is KorotkoNutrition {
   if (
     !nutrition ||
-    source?.extractor_version !== "2.1" ||
+    (source?.extractor_version !== "2.1" && source?.extractor_version !== "2.2") ||
     Number(nutrition.basis_g) !== 100 ||
     !nutrition.confidence ||
     nutrition.confidence === "unknown" ||
