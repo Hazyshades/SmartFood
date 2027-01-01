@@ -29,6 +29,8 @@ def has_any_nutrition(nutrition: dict) -> bool:
 
 
 def nutrition_status(nutrition: dict) -> str:
+    if nutrition.get("confidence") == "conflict":
+        return "conflict"
     count = sum(nutrition.get(field) is not None for field in NUTRITION_FIELDS)
     if count == len(NUTRITION_FIELDS) and nutrition.get("confidence") == "confirmed":
         return "complete"
@@ -51,6 +53,7 @@ def refresh_payload_quality(payload: dict, products: list[dict]) -> None:
             "nutrition_complete_count": states.count("complete"),
             "nutrition_partial_count": states.count("partial"),
             "nutrition_missing_count": states.count("missing"),
+            "nutrition_conflict_count": states.count("conflict"),
         }
     )
 

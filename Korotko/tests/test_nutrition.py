@@ -178,3 +178,134 @@ class NutritionFactsListTests(unittest.TestCase):
         self.assertEqual(nutrition["protein_g"], 20.0)
         self.assertIsNone(nutrition["carb_g"])
         self.assertNotEqual(nutrition["confidence"], "confirmed")
+
+
+class NutritionConflictAndPlausibilityTests(unittest.TestCase):
+    def test_records_a_conflict_instead_of_keeping_the_first_source(self) -> None:
+        nutrition = extract_nutrition(
+            {
+                "Пищевая ценность": "на 100 г",
+                "Белки": "3 г",
+                "Жиры": "2,5 г",
+                "Углеводы": "4,7 г",
+                "Энергетическая ценность": "55 ккал",
+            },
+            nutrition_text=(
+                "Пищевая ценность на 100 г. Белки: 10 г. Жиры: 2,5 г. "
+                "Углеводы: 4,7 г. Калорийность: 55 ккал"
+            ),
+        )
+        self.assertIsNone(nutrition["protein_g"])
+        self.assertNotIn("protein_g", nutrition["fields"])
+        self.assertEqual(nutrition["fat_g"], 2.5)
+        self.assertEqual(nutrition["confidence"], "conflict")
+        sources = {row["source"] for row in nutrition["conflicts"]["protein_g"]}
+        self.assertEqual(sources, {"general_info", "nutrition_text"})
+        self.assertEqual({row["value"] for row in nutrition["conflicts"]["protein_g"]}, {3.0, 10.0})
+
+    def test_keeps_agreeing_sources_without_a_conflict(self) -> None:
+        nutrition = extract_nutrition(
+            {
+                "Пищевая ценность": "на 100 г",
+                "Белки": "3 г",
+                "Жиры": "2,5 г",
+                "Углеводы": "4,7 г",
+                "Энергетическая ценность": "55 ккал",
+            },
+            nutrition_text=(
+                "Пищевая ценность на 100 г. Белки: 3 г. Жиры: 2,5 г. "
+                "Углеводы: 4,7 г. Калорийность: 55 ккал"
+            ),
+        )
+        self.assertEqual(nutrition["confidence"], "confirmed")
+        self.assertEqual(nutrition["conflicts"], {})
+        self.assertEqual(nutrition["protein_g"], 3.0)
+
+    def test_quarantines_impossible_macro_mass(self) -> None:
+        nutrition = extract_nutrition(
+            {
+                "Пищевая ценность": "на 100 г",
+                "Белки": "40 г",
+                "Жиры": "40 г",
+                "Углеводы": "40 г",
+                "Энергетическая ценность": "680 ккал",
+            }
+        )
+        self.assertEqual(nutrition["confidence"], "conflict")
+        self.assertIn("macro_sum_exceeds_100g", nutrition["warnings"])
+
+    def test_quarantines_energy_below_the_macro_floor(self) -> None:
+        nutrition = extract_nutrition(
+            {
+                "Пищевая ценность": "на 100 г",
+                "Белки": "20 г",
+                "Жиры": "20 г",
+                "Углеводы": "5 г",
+                "Энергетическая ценность": "50 ккал",
+            }
+        )
+        self.assertEqual(nutrition["confidence"], "conflict")
+        self.assertIn("energy_below_macro_floor", nutrition["warnings"])
+
+    def test_quarantines_implausible_kcal(self) -> None:
+        nutrition = extract_nutrition(
+            {
+                "Пищевая ценность": "на 100 г",
+                "Белки": "1 г",
+                "Жиры": "1 г",
+                "Углеводы": "1 г",
+                "Энергетическая ценность": "911 ккал",
+            }
+        )
+        self.assertEqual(nutrition["confidence"], "conflict")
+        self.assertIn("kcal_exceeds_plausible", nutrition["warnings"])
+
+    def test_keeps_a_soft_kcal_mismatch_as_likely(self) -> None:
+        nutrition = extract_nutrition(
+            {
+                "Пищевая ценность": "на 100 г",
+                "Белки": "10 г",
+                "Жиры": "10 г",
+                "Углеводы": "10 г",
+                "Энергетическая ценность": "260 ккал",
+            }
+        )
+        self.assertEqual(nutrition["confidence"], "likely")
+        self.assertIn("kcal_macro_mismatch", nutrition["warnings"])
+
+    def test_does_not_treat_bare_100g_as_a_nutrition_basis(self) -> None:
+        nutrition = extract_nutrition(
+            {"Сахар": "100 г", "Белки": "3 г", "Жиры": "2 г", "Углеводы": "4 г", "Калорийность": "46 ккал"}
+        )
+        self.assertIsNone(nutrition["protein_g"])
+        self.assertEqual(nutrition["confidence"], "unknown")
+
+    def test_accepts_a_nutrition_header_without_na(self) -> None:
+        nutrition = extract_nutrition(
+            {},
+            nutrition_text="Пищевая ценность 100 г: белки 10 г, жиры 4 г, углеводы 15 г, энергетическая ценность 136 ккал.",
+        )
+        self.assertEqual([nutrition[field] for field in NUTRITION_FIELDS], [10.0, 4.0, 15.0, 136.0])
+        self.assertEqual(nutrition["confidence"], "confirmed")
+
+    def test_compact_product_marks_conflict_quality(self) -> None:
+        product = compact_product_from_page_data(
+            {
+                "name": "Тест",
+                "composition": "Молоко.",
+                "general_info": {
+                    "Пищевая ценность": "на 100 г",
+                    "Белки": "3 г",
+                    "Жиры": "2,5 г",
+                    "Углеводы": "4,7 г",
+                    "Энергетическая ценность": "55 ккал",
+                },
+                "nutrition_text": (
+                    "Пищевая ценность на 100 г. Белки: 10 г. Жиры: 2,5 г. "
+                    "Углеводы: 4,7 г. Калорийность: 55 ккал"
+                ),
+            },
+            "https://kuper.ru/products/123-test",
+        )
+        self.assertEqual(product["nutrition"]["confidence"], "conflict")
+        self.assertEqual(product["quality"]["nutrition"], "conflict")

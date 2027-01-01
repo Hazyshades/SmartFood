@@ -138,6 +138,32 @@ describe("retailer adapters", () => {
     expect(adapter.extractNormalizedFields(raw).nutrition.confidence).toBe("unknown");
   });
 
+  it("quarantines conflicting Korotko nutrition instead of importing the numbers", () => {
+    const adapter = new KuperKorotkoAdapter("");
+    const raw = adapter.mapToRawSnapshot({
+      external_id: "126",
+      name: "Тестовый продукт",
+      source: { extractor_version: "2.2" },
+      nutrition: {
+        basis_g: 100,
+        confidence: "conflict",
+        protein_g: 40,
+        fat_g: 40,
+        carb_g: 40,
+        kcal_per_100g: 100,
+        fields: {
+          protein_g: { value: 40, source: "nutrition_text", raw_label: "Белки", raw_text: "40 г", confidence: "confirmed" },
+          fat_g: { value: 40, source: "nutrition_text", raw_label: "Жиры", raw_text: "40 г", confidence: "confirmed" },
+          carb_g: { value: 40, source: "nutrition_text", raw_label: "Углеводы", raw_text: "40 г", confidence: "confirmed" },
+          kcal_per_100g: { value: 100, source: "nutrition_text", raw_label: "Калорийность", raw_text: "100 ккал", confidence: "confirmed" },
+        },
+      },
+    }, city);
+    expect(adapter.extractNormalizedFields(raw).nutrition).toMatchObject({
+      proteinPer100g: null, fatPer100g: null, carbsPer100g: null, kcalPer100g: null, confidence: "conflict",
+    });
+  });
+
   it("does not trust a pre-2.1 Korotko nutrition payload", () => {
     const adapter = new KuperKorotkoAdapter(resolve(repoRoot, "Korotko", "out"));
     const raw = adapter.mapToRawSnapshot(
