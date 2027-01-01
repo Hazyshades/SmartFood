@@ -50,7 +50,7 @@ interface KorotkoProduct {
 
 interface KorotkoNutrition {
   basis_g?: number | string | null;
-  confidence?: "confirmed" | "likely" | "unknown" | null;
+  confidence?: "confirmed" | "likely" | "unknown" | "conflict" | null;
   protein_g?: number | string | null;
   fat_g?: number | string | null;
   carb_g?: number | string | null;
@@ -282,6 +282,19 @@ function normalizeKorotkoNutrition(
   nutrition: KorotkoNutrition | null | undefined,
   source: KorotkoSource | undefined,
 ): NormalizedNutritionInput | undefined {
+  if (
+    nutrition?.confidence === "conflict" &&
+    (source?.extractor_version === "2.1" || source?.extractor_version === "2.2")
+  ) {
+    return {
+      proteinPer100g: null,
+      fatPer100g: null,
+      carbsPer100g: null,
+      kcalPer100g: null,
+      confidence: "conflict",
+      source: "korotko.v2.nutrition",
+    };
+  }
   if (!isTrustedNutrition(nutrition, source)) {
     return undefined;
   }
@@ -317,6 +330,7 @@ function isTrustedNutrition(
     Number(nutrition.basis_g) !== 100 ||
     !nutrition.confidence ||
     nutrition.confidence === "unknown" ||
+    nutrition.confidence === "conflict" ||
     nutrition.carbs_g !== null && nutrition.carbs_g !== undefined
   ) {
     return false;

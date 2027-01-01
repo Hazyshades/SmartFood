@@ -204,6 +204,7 @@ def make_quality(
         "nutrition_complete_count": nutrition_states.count("complete"),
         "nutrition_partial_count": nutrition_states.count("partial"),
         "nutrition_missing_count": nutrition_states.count("missing"),
+        "nutrition_conflict_count": nutrition_states.count("conflict"),
     }
 
 

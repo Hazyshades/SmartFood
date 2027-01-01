@@ -35,6 +35,8 @@ def _extract_external_id(url: str) -> str | None:
 
 
 def _nutrition_status(nutrition: dict[str, Any]) -> str:
+    if nutrition.get("confidence") == "conflict":
+        return "conflict"
     count = sum(nutrition.get(field) is not None for field in NUTRITION_FIELDS)
     if count == len(NUTRITION_FIELDS) and nutrition.get("confidence") == "confirmed":
         return "complete"
@@ -63,7 +65,94 @@ EXTRACT_KOROTKO_JS = r"""() => {
     for (const script of document.querySelectorAll('script[type="application/ld+json"]')) {
         try { collectProducts(JSON.parse(script.textContent || "{}")); } catch (_error) {}
     }
-    const productLd = productNodes.find((product) => norm(product?.name) === h1) || productNodes[0] || null;
+    const pageId = location.pathname.match(/^\/products\/(\d+)(?:-|$)/)?.[1];
+    const productLd = productNodes.find((product) => pageId && norm(product?.sku) === pageId)
+        || productNodes.find((product) => norm(product?.name) === h1)
+        || productNodes[0]
+        || null;
+
+    // Nutrition must belong to this product, not just occur somewhere on its page.
+    const NUTRITION_ROOT = '[class*="NutritionFacts_root"],[class*="nutrition-facts__root"],[data-nutrition]';
+    const PRODUCT_SCOPE = '[data-product-id],[data-sku],[data-product-url],[itemscope][itemtype$="Product"],a[href*="/products/"],a[href*="/product/"]';
+    const RECOMMENDATIONS = 'aside,[data-recommendations],[class*="recommend" i],[class*="similar" i],[class*="carousel" i]';
+    const nutritionLabel = /бел|жир|углев|калор|энергет|пищевая|питательная|кбжу/i;
+    const urlPath = (value) => {
+        try {
+            const url = new URL(value, location.href);
+            return `${url.origin}${url.pathname.replace(/\/$/, "")}`;
+        } catch (_error) {
+            return null;
+        }
+    };
+    const pagePath = urlPath(location.href);
+    const pageSlug = location.pathname.match(/^\/product\/([^/]+)/)?.[1]?.replace(/-\d{6,}$/, "");
+    const identityProducts = productNodes.filter(product =>
+        (pageId && norm(product.sku) === pageId) || (product.url && urlPath(product.url) === pagePath));
+    const knownIds = new Set([pageId, pageSlug, ...identityProducts.map(product => norm(product.sku))].filter(Boolean));
+    const scopeIdentity = (scope) => {
+        const id = norm(scope.dataset.productId || scope.dataset.sku);
+        const url = scope.dataset.productUrl || scope.getAttribute("itemid") || (scope.matches("a") ? scope.href : "");
+        if ((id && !knownIds.has(id)) || (url && urlPath(url) !== pagePath)) return -1;
+        return id || url ? 1 : 0;
+    };
+    const headings = [...document.querySelectorAll("h1")].filter(heading => {
+        if (!norm(heading.textContent) || heading.closest(RECOMMENDATIONS)) return false;
+        for (let node = heading; node; node = node.parentElement) {
+            if (node.matches(PRODUCT_SCOPE) && scopeIdentity(node) < 0) return false;
+        }
+        return true;
+    });
+    const productHeading = headings.length === 1 ? headings[0] : null;
+    const nutritionOwner = productHeading?.closest(PRODUCT_SCOPE)
+        || productHeading?.closest('main,[role="main"]')
+        || productHeading?.closest('[class*="ProductPage_"],[class*="product-page__"],[class*="ProductDetails_"],[class*="product-details__"],[class*="product-detail__"],[class*="content"],[class*="rightSide"]')
+        || null;
+    const ownsNutrition = (node) => {
+        if (!nutritionOwner?.contains(node)) return false;
+        for (let parent = node; parent; parent = parent.parentElement) {
+            if (parent.matches(RECOMMENDATIONS)) return false;
+            if (parent.matches(PRODUCT_SCOPE)) {
+                if (scopeIdentity(parent) < 0) return false;
+                if (parent !== nutritionOwner && !parent.contains(productHeading) && scopeIdentity(parent) !== 1) return false;
+                const name = norm(parent.dataset.productName);
+                if (name && name !== norm(productHeading.textContent)) return false;
+            }
+            if (parent === nutritionOwner) return true;
+        }
+        return false;
+    };
+    const nutritionRoots = nutritionOwner ? [...nutritionOwner.querySelectorAll(NUTRITION_ROOT)].filter(ownsNutrition) : [];
+    // Ordinary tables/definition lists are also independent nutrition blocks.
+    // Do not turn a table nested in a storefront block into a second candidate.
+    for (const table of nutritionOwner?.querySelectorAll("table,dl") || []) {
+        if (!ownsNutrition(table) || table.closest(NUTRITION_ROOT)) continue;
+        if ([...table.querySelectorAll("dt,th,td:first-child")].some(node => nutritionLabel.test(norm(node.textContent)))) {
+            nutritionRoots.push(table);
+        }
+    }
+    const rootFor = (node) => {
+        for (let parent = node; parent && parent !== nutritionOwner.parentElement; parent = parent.parentElement) {
+            if (nutritionRoots.includes(parent)) return parent;
+        }
+        return null;
+    };
+    const basis100 = /(?:на\s*)?100\s*(?:гр\.?|г|g)(?![\p{L}\d])/iu;
+    const portionBasis = /порци/iu;
+    const blockBasis = (root) => {
+        const titles = [...root.querySelectorAll(
+            'h2,h3,h4,caption,dt,th,td:first-child,[class*="NutritionFacts_title"],[class*="nutrition-facts__title"],[data-nutrition-basis]'
+        )].filter(node => ownsNutrition(node) && rootFor(node) === root).map(node => norm(node.textContent));
+        const per100 = titles.filter(text => basis100.test(text));
+        const portion = titles.some(text => portionBasis.test(text));
+        const otherBasis = titles.some(text => /(?:на|за)\s*\d/iu.test(text) && !basis100.test(text));
+        if (portion && !per100.length && !otherBasis) return "portion";
+        if (!per100.length || portion || otherBasis) return "unknown";
+        return "100g";
+    };
+    const nutritionBlocks = nutritionRoots.map(root => ({root, basis: blockBasis(root)}))
+        .filter(block => block.basis !== "portion");
+    const selectedNutritionRoot = nutritionBlocks.length === 1 && nutritionBlocks[0].basis === "100g"
+        ? nutritionBlocks[0].root : null;
 
     const generalInfo = {};
     const setInfo = (label, value) => {
@@ -92,13 +181,21 @@ EXTRACT_KOROTKO_JS = r"""() => {
     };
     readProperties(productLd?.additionalProperty);
 
+    const readRow = (label, value) => {
+        if (!nutritionLabel.test(norm(label?.textContent))
+            || (ownsNutrition(label) && ownsNutrition(value) && selectedNutritionRoot
+                && rootFor(label) === selectedNutritionRoot && rootFor(value) === selectedNutritionRoot
+                && !portionBasis.test(norm(label.textContent) + " " + norm(value?.textContent)))) {
+            setInfo(label?.textContent, value?.textContent);
+        }
+    };
     for (const list of document.querySelectorAll("dl")) {
         const labels = list.querySelectorAll("dt");
-        for (const label of labels) setInfo(label.textContent, label.nextElementSibling?.textContent);
+        for (const label of labels) readRow(label, label.nextElementSibling);
     }
     for (const row of document.querySelectorAll("tr")) {
         const cells = row.querySelectorAll("th, td");
-        if (cells.length >= 2) setInfo(cells[0]?.textContent, cells[1]?.textContent);
+        if (cells.length >= 2) readRow(cells[0], cells[1]);
     }
 
     const headingBlock = (pattern, maxLength = 3500) => {
@@ -127,67 +224,37 @@ EXTRACT_KOROTKO_JS = r"""() => {
     }
 
     const description = norm(productLd?.description) || headingBlock(/описани/i, 4000) || null;
-    // Nutrition is rendered as one row per property, but the two storefronts
-    // disagree on markup: kuper.ru uses li.NutritionFacts_propertyName__* with
-    // the "на 100 г" heading, web.kuper.ru uses nutrition-facts__propertyName-*
-    // with a bare "На 100 г" title. Both are found by anchoring on the label
-    // node and walking up to its row, which avoids matching the nested cell
-    // and value nodes that share the same class prefix. The block is collapsed
-    // on a fresh load, so textContent is used — innerText is empty while hidden.
-    // The row must be matched explicitly: a bare `[class*="property"]` closest()
-    // lands on propertyCell, which wraps both the number and the label.
+    // Collapsed blocks still carry textContent. Read each row only once and
+    // only inside the selected root; headings from another block prove nothing.
     const NUTRITION_ROW = '[class*="property"]:not([class*="propertyCell"]):not([class*="propertyName"]):not([class*="propertyValue"]):not([class*="propertyList"]):not([class*="propertyRoot"]):not([class*="propertyTitle"])';
-    const nutritionRows = Array.from(document.querySelectorAll('[class*="propertyName"]'))
-        .map((nameNode) => nameNode.closest(NUTRITION_ROW))
-        .filter(Boolean);
-    const nutritionFacts = nutritionRows
-        .map((row) => {
-            const label = norm(row.querySelector('[class*="propertyName"]')?.textContent);
-            if (!label) {
-                return null;
-            }
-            const dedicated = norm(row.querySelector('[class*="propertyValue"]')?.textContent);
-            const cell = norm(row.querySelector('[class*="propertyCell"]')?.textContent) || "";
-            // On web.kuper.ru the cell holds "0.8Белки" — number, then the label
-            // again, and no unit at all. Take the leading number and restore the
-            // unit the parser requires, since the block title fixes the basis
-            // and these four fields are grams and kilocalories.
-            const leading = cell.match(/^([\d]+(?:[.,]\d+)?)/);
-            const value = dedicated || (leading ? leading[1] : null);
-            if (!value) {
-                return null;
-            }
-            const unit = dedicated ? "" : (/калор|ккал/i.test(label) ? " ккал" : " г");
-            return `${label}: ${value}${unit}`;
-        })
-        .filter(Boolean);
-
-    // The basis is a heading on one surface and a bare title on the other, and
-    // _parse_text_block discards a basis-less block outright, so it is rebuilt
-    // as a clean label rather than copied from the container text.
-    // The basis is a heading on one surface and a bare title on the other, and
-    // it only renders reliably inside the block root, so the whole block is
-    // scanned rather than one class that may or may not be present.
-    const nutritionBlockText = norm(
-        document.querySelector('[class*="nutrition-facts__root"], [class*="NutritionFacts_root"]')?.textContent
-        || document.querySelector('[class*="nutrition-facts__title"], [class*="NutritionFacts_title"]')?.textContent
-    );
-    const basisPhrase = [...document.querySelectorAll("h1, h2, h3, h4, div, span")]
-        .map((n) => n.textContent || "")
-        .find((text) => /пищевая\s+ценность\s+на\s+100\s*г/i.test(text) && text.length < 4000);
-    const basisMatch = (nutritionBlockText || "").match(/на\s*100\s*(?:г|гр)\b/i);
-    const nutritionHeading = /пищевая\s+ценность\s+на\s+100\s*г/i.test(basisPhrase || "")
-        ? "Пищевая ценность на 100 г"
-        : basisMatch
-            ? `Пищевая ценность ${basisMatch[0]}`
-            : norm(headingBlock(/(?:пищевая|питательная|энергетическая)\s+ценность|кбжу/i, 120));
-    const nutritionText = nutritionFacts.length
-        ? [nutritionHeading, ...nutritionFacts].filter(Boolean).join(". ")
-        : norm(headingBlock(/(?:пищевая|питательная|энергетическая)\s+ценность|кбжу|белки.*жиры/i, 4000));
-    const nutritionPairs = Object.entries(generalInfo)
-        .filter(([label]) => /бел|жир|углев|калор|энергет|пищевая|питательная|кбжу/i.test(label))
-        .map(([label, value]) => `${label}: ${value}`)
-        .join("; ");
+    const nutritionNames = selectedNutritionRoot?.querySelectorAll(
+        '[class*="NutritionFacts_propertyName"],[class*="nutrition-facts__propertyName"]'
+    ) || [];
+    const nutritionRows = [...new Set([...nutritionNames].map(node => node.closest(NUTRITION_ROW)))]
+        .filter(row => row && ownsNutrition(row) && rootFor(row) === selectedNutritionRoot);
+    const nutritionFacts = nutritionRows.map(row => {
+        const label = norm(row.querySelector('[class*="propertyName"]')?.textContent);
+        if (!label || portionBasis.test(norm(row.textContent))) return null;
+        const dedicated = norm(row.querySelector('[class*="propertyValue"]')?.textContent);
+        const cell = norm(row.querySelector('[class*="propertyCell"]')?.textContent);
+        const leading = cell.match(/^(\d+(?:[.,]\d+)?)/);
+        const value = dedicated || leading?.[1];
+        if (!value) return null;
+        // The redesigned cell is "0.8Белки". Its known field and this root's
+        // own per-100g title supply the omitted unit, including for real zeros.
+        const unit = dedicated ? "" : (/калор|ккал|энергет/i.test(label) ? " ккал" : " г");
+        return `${label}: ${value}${unit}`;
+    }).filter(Boolean);
+    let nutritionText = null;
+    if (selectedNutritionRoot) {
+        const facts = nutritionFacts.length ? nutritionFacts : [...selectedNutritionRoot.querySelectorAll("dt,tr")]
+            .filter(row => ownsNutrition(row) && rootFor(row) === selectedNutritionRoot)
+            .map(row => row.matches("dt")
+                ? `${norm(row.textContent)}: ${ownsNutrition(row.nextElementSibling) ? norm(row.nextElementSibling.textContent) : ""}`
+                : [...row.querySelectorAll("th,td")].map(cell => norm(cell.textContent)).join(": "))
+            .filter(text => !portionBasis.test(text));
+        if (facts.length) nutritionText = ["Пищевая ценность на 100 г", ...facts].join(". ").slice(0, 4000);
+    }
 
     const images = [];
     const addImage = (value) => {
@@ -237,7 +304,7 @@ EXTRACT_KOROTKO_JS = r"""() => {
         composition_source: compositionSource,
         general_info: generalInfo,
         description,
-        nutrition_text: [nutritionText ? "Пищевая ценность " + nutritionText : null, nutritionPairs].filter(Boolean).join("\n") || null,
+        nutrition_text: nutritionText,
         images: images.slice(0, 8),
         categories: [...new Set(categories)],
         store_name: storeName,
@@ -254,7 +321,8 @@ def compact_product_from_page_data(data: dict[str, Any], product_url: str) -> di
     raw = data if isinstance(data, dict) else {}
     general_info = raw.get("general_info") if isinstance(raw.get("general_info"), dict) else {}
     composition = _normalise_text(raw.get("composition"))
-    nutrition_text = _normalise_text(raw.get("nutrition_text"))
+    nutrition_text = raw.get("nutrition_text")
+    nutrition_text = nutrition_text[:4000] if isinstance(nutrition_text, str) and nutrition_text.strip() else None
     nutrition = extract_nutrition(
         general_info,
         _normalise_text(raw.get("description")),

@@ -13,7 +13,12 @@ from typing import Any
 
 NUTRITION_FIELDS = ("protein_g", "fat_g", "carb_g", "kcal_per_100g")
 _MAXIMUMS = {"protein_g": 100.0, "fat_g": 100.0, "carb_g": 100.0, "kcal_per_100g": 1_200.0}
-_BASIS_RE = re.compile(r"(?:на\s*)?100\s*(?:г|гр\.?|g)\b", flags=re.IGNORECASE)
+# Require an explicit per-100g marker. Bare «100 г» is a package weight or a
+# sugar claim often enough that it must not open a nutrition window.
+_BASIS_RE = re.compile(
+    r"(?:(?:на|в)\s*100\s*(?:г|гр\.?|g)|(?:пищевая|питательная)\s+ценность\s+100\s*(?:г|гр\.?|g))\b",
+    flags=re.IGNORECASE,
+)
 _NUMBER_RE = re.compile(r"(?<![\d.,])-?\d+(?:[.,]\d+)?")
 _PORTION_RE = re.compile(r"\b(?:на|за)?\s*(?:\d+(?:[.,]\d+)?\s*)?порци\w*", flags=re.IGNORECASE)
 _FAT_SUBTYPE_RE = re.compile(
@@ -30,6 +35,7 @@ def empty_nutrition() -> dict[str, Any]:
         "carb_g": None,
         "kcal_per_100g": None,
         "fields": {},
+        "conflicts": {},
         "confidence": "unknown",
         "warnings": [],
     }
@@ -45,7 +51,7 @@ def _field_for_label(label: object) -> str | None:
     if not text or any(word in text for word in ("аннотац", "насыщ", "клетчат", "сахар", "аминокислот", "транс")):
         return None
     text = re.sub(r"^(?:содержание|количество)\s+", "", text)
-    text = re.sub(r"\s+(?:на\s*)?100\s*(?:г|гр\.?|g)\b.*$", "", text)
+    text = re.sub(r"\s+(?:(?:на|в)\s*)?100\s*(?:г|гр\.?|g)\b.*$", "", text)
     text = re.sub(r"(?:[,;:]?\s*)(?:ккал|kcal|г|гр\.?|g)\b$", "", text, flags=re.IGNORECASE)
     text = text.strip(" :;.-")
     if re.fullmatch(r"бел(?:ок|ки|ка|ков)", text):
@@ -159,16 +165,41 @@ def _add_field(
     raw_label: str,
     raw_text: str,
 ) -> None:
-    if result[field] is not None:
-        return
-    result[field] = value
-    result["fields"][field] = {
-        "value": value,
-        "source": source,
-        "raw_label": raw_label,
-        "raw_text": raw_text,
-        "confidence": "confirmed",
-    }
+    result.setdefault("_candidates", {}).setdefault(field, []).append(
+        {
+            "value": value,
+            "source": source,
+            "raw_label": raw_label,
+            "raw_text": raw_text,
+            "confidence": "confirmed",
+        }
+    )
+
+
+def _resolve_candidates(result: dict[str, Any]) -> None:
+    """Keep a field only when every collected source agrees on its value."""
+    candidates = result.pop("_candidates", {})
+    for field in NUTRITION_FIELDS:
+        rows = candidates.get(field) or []
+        if not rows:
+            continue
+        values = {row["value"] for row in rows}
+        if len(values) > 1:
+            result[field] = None
+            result["fields"].pop(field, None)
+            result["conflicts"][field] = [
+                {
+                    "value": row["value"],
+                    "source": row["source"],
+                    "raw_label": row["raw_label"],
+                    "raw_text": row["raw_text"],
+                }
+                for row in rows
+            ]
+            continue
+        chosen = rows[0]
+        result[field] = chosen["value"]
+        result["fields"][field] = chosen
 
 
 def _parse_explicit_pairs(result: dict[str, Any], general_info: dict[str, Any]) -> None:
@@ -197,8 +228,6 @@ def _parse_explicit_pairs(result: dict[str, Any], general_info: dict[str, Any]) 
             raw_label=str(label),
             raw_text=str(raw),
         )
-    if any(result[field] is not None for field in NUTRITION_FIELDS):
-        result["basis_g"] = 100
 
 
 def _parse_text_block(result: dict[str, Any], text: str | None, *, source: str) -> None:
@@ -214,8 +243,6 @@ def _parse_text_block(result: dict[str, Any], text: str | None, *, source: str) 
             ("carb_g", (r"углеводы", r"углеводов", r"carbs?", r"carbohydrates?"), r"(?:г|гр\.?|g)"),
             ("kcal_per_100g", (r"энергетическ(?:ая|ой)\s+ценность", r"калорийность", r"ккал", r"kcal"), r"(?:ккал|kcal)"),
         ):
-            if result[field] is not None:
-                continue
             label_pattern = "|".join(labels)
             match = re.search(
                 rf"(?P<label>(?:{label_pattern}))[^\d]{{0,32}}(?P<value>\d+(?:[.,]\d+)?)\s*{unit}\b",
@@ -230,14 +257,30 @@ def _parse_text_block(result: dict[str, Any], text: str | None, *, source: str) 
             value = _to_value(raw_text, field)
             if value is not None:
                 _add_field(result, field, value, source=source, raw_label="nutrition_text", raw_text=raw_text)
-    if any(result[field] is not None for field in NUTRITION_FIELDS):
-        result["basis_g"] = 100
+
+
+def _known_macro_sum(result: dict[str, Any]) -> float:
+    return sum(value for value in (result["protein_g"], result["fat_g"], result["carb_g"]) if value is not None)
+
+
+def _hard_implausible(result: dict[str, Any]) -> bool:
+    protein, fat, _carb, kcal = (result[key] for key in NUTRITION_FIELDS)
+    if _known_macro_sum(result) > 101:
+        result["warnings"].append("macro_sum_exceeds_100g")
+        return True
+    if kcal is not None and kcal > 910:
+        result["warnings"].append("kcal_exceeds_plausible")
+        return True
+    if kcal is not None and protein is not None and fat is not None:
+        floor = 4 * protein + 9 * fat
+        if floor > kcal + max(25, kcal * 0.15):
+            result["warnings"].append("energy_below_macro_floor")
+            return True
+    return False
 
 
 def _add_plausibility_warnings(result: dict[str, Any]) -> None:
     protein, fat, carb, kcal = (result[key] for key in NUTRITION_FIELDS)
-    if all(value is not None for value in (protein, fat, carb)) and protein + fat + carb > 105:
-        result["warnings"].append("macro_sum_exceeds_100g")
     if all(value is not None for value in (protein, fat, carb, kcal)):
         calculated = 4 * protein + 9 * fat + 4 * carb
         if abs(kcal - calculated) > max(80, calculated * 0.28):
@@ -256,9 +299,15 @@ def extract_nutrition(
     _parse_text_block(result, nutrition_text, source="nutrition_text")
     # Description is deliberately a fallback: it must itself include a nearby «100 г» marker.
     _parse_text_block(result, description, source="description")
+    _resolve_candidates(result)
+    if any(result[field] is not None for field in NUTRITION_FIELDS) or result["conflicts"]:
+        result["basis_g"] = 100
+    hard_conflict = _hard_implausible(result)
     _add_plausibility_warnings(result)
     present = [field for field in NUTRITION_FIELDS if result[field] is not None]
-    if len(present) == len(NUTRITION_FIELDS) and not result["warnings"]:
+    if result["conflicts"] or hard_conflict:
+        result["confidence"] = "conflict"
+    elif len(present) == len(NUTRITION_FIELDS) and not result["warnings"]:
         result["confidence"] = "confirmed"
     elif present:
         result["confidence"] = "likely"
